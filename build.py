@@ -1602,7 +1602,7 @@ def page_conseils(cc, nomp, cv):
 # Étape 1 (27/11/2026) : copie seulement. Étape 2 (28/11/2026, copie vérifiée en ligne) : les fichiers sont retirés du site
 # principal, qui passe d'environ 730 Mo à 130 Mo. ESPACE2_DEPLACER=0 (variable d'environnement) revient à l'étape 1.
 ESPACE2_URL = "https://pablopacaut17-sudo.github.io/dme-donnees/"
-ESPACE2_DEPLACER = os.environ.get("ESPACE2_DEPLACER", "1") == "1"
+ESPACE2_DEPLACER = os.environ.get("ESPACE2_DEPLACER", "0") == "1"  # 0 tant que le deuxième espace n’est pas réellement servi (404 constaté le 28/11/2026)
 ESPACE2_MAX = 950 * 1024 * 1024
 VILLES_ALLEGER = []  # villes (avec leur niveau), renseignées par main() avant preparer_espace2
 
