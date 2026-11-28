@@ -17,6 +17,8 @@ self.addEventListener('fetch', function (e) {
   var r = e.request;
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
   var statique = /\/static\/[^?]+\.(js|css|svg|png|webmanifest)$/.test(r.url);
+  // En ligne, le service worker reste transparent (le navigateur charge tout lui-même) ; il ne répond qu'hors connexion.
+  if (self.navigator && self.navigator.onLine !== false && !statique && r.mode !== 'navigate') return;
   e.respondWith(fetch(r).then(function (rep) {
     if (statique && rep.ok) { var copie = rep.clone(); caches.open(STATIQUE).then(function (c) { c.put(r, copie); }); }
     return rep;
