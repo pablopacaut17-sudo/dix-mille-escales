@@ -3,7 +3,18 @@
  "traitees": [
   "|Fréquentation gare de Lyon"
  ],
- "sans_reponse": [],
+ "sans_reponse": [
+  {
+   "q": "fréquentation gare de Lyon",
+   "slug": "",
+   "d": "2026-11-28"
+  },
+  {
+   "q": "Quelle est la hauteur de Saut de la Cuve à Épinal ?",
+   "slug": "",
+   "d": "2026-11-28"
+  }
+ ],
  "signalements": [],
- "maj": "2026-11-28T07:39:01Z"
+ "maj": "2026-11-29T07:39:33Z"
 }
