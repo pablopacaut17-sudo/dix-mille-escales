@@ -25,14 +25,15 @@ import robot_lieux as L
 INDEX = "https://download.geofabrik.de/index-v1-nogeom.json"
 COMPOSITES = {"alps", "britain-and-ireland", "dach", "us-midwest", "us-northeast", "us-pacific", "us-south", "us-west"}
 FREQUENCE_JOURS = 7
-VERSION_FILTRES = 3  # à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
+VERSION_FILTRES = 4  # 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
 TRAVAIL = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "osm")
 FILTRES = [
-    "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal",
+    "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal,bicycle_rental",
     "nwr/tourism=hotel,hostel,guest_house,museum,attraction,viewpoint,gallery,zoo,aquarium,theme_park,camp_site",
     "nwr/historic=monument,castle,memorial,ruins,archaeological_site,fort,monastery,city_gate",
-    "nwr/leisure=park,garden,nature_reserve,water_park,marina,golf_course,swimming_area,beach_resort,ice_rink,horse_riding",
-    "nwr/shop=books,wine,deli,bakery,pastry,craft,art,antiques,gift,chocolate",
+    "nwr/leisure=park,garden,nature_reserve,water_park,marina,golf_course,swimming_area,beach_resort,ice_rink,horse_riding,sports_centre,fitness_centre,swimming_pool,stadium,playground",
+    "nwr/sport=climbing", "nwr/place=suburb,neighbourhood,quarter",
+    "nwr/shop=books,wine,deli,bakery,pastry,craft,art,antiques,gift,chocolate,sports,outdoor,bicycle",
     "nwr/natural=beach,waterfall,peak,cave_entrance,bay,cliff,volcano,glacier",
     "nwr/landuse=winter_sports", "nwr/boundary=national_park,protected_area", "nwr/railway=station", "nwr/heritage=1",
     "r/route=hiking",

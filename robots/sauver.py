@@ -43,7 +43,7 @@ def principal():
 
 
 def branche(nom, chemins):
-    with tempfile.TemporaryDirectory() as d:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         copies = 0
         for c in chemins:
             s = os.path.join(DONNEES, c)

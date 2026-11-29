@@ -21,8 +21,10 @@ jour** (point 3, avant toute autre idée), le teste, puis le coche ici avec la d
 ## Regard du voyageur (à relire chaque matin par la tâche Amélioration)
 Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille, sportif, petit budget, personne âgée ou à mobilité réduite, voyage d'affaires), ajoute ici au moins une idée nouvelle de ce qui lui manque, puis réalise la première idée non cochée (demande de Pablo du 28/11/2026 : « que le site s'améliore en continu sans que je donne les idées »). Idées notées le 28/11/2026, à traiter une par une, du plus utile au moins utile :
 - [ ] Qualité des eaux de baignade (voir plus haut).
-- [ ] Accessibilité : lieux accessibles en fauteuil (déjà dans les données : champ « fauteuil ») mis en avant, question « accessible en fauteuil à X ».
-- [ ] Avec des enfants : aires de jeux (leisure=playground), parcs, zoos, aquariums ; question « que faire avec des enfants à X ».
+- [x] Accessibilité (fait le 29/11/2026) : question « lieux accessibles en fauteuil à X » (par rubrique, accès partiel signalé, filtre restaurants/hôtels/à voir) et accès en fauteuil affiché quand on nomme un lieu ; 0 octet ajouté.
+- [x] Avec des enfants (fait le 29/11/2026) : question « que faire avec des enfants à X » (zoos, aquariums, parcs d’attractions et aquatiques, aires de jeux, piscines, plages, parcs, musées, glaciers) ; aires de jeux nommées (leisure=playground, privées écartées) collectées par robot_osm.py et robot_lieux.py, quota de 10 par ville dans lieux.json.gz.
+- [ ] Enfants, suite : changer de bébé (changing_table=yes) et restaurants avec menu enfant, si la couverture OpenStreetMap le justifie (à mesurer après le passage du 30/11).
+- [ ] Personnes âgées : bancs et toilettes publiques près des lieux à voir (amenity=toilets, compact : nombre par lieu plutôt que liste).
 - [ ] Petit budget : musées gratuits (fee=no), points d'eau potable (amenity=drinking_water), toilettes publiques (amenity=toilets).
 - [ ] Ouvert maintenant / dimanche : à partir des horaires OpenStreetMap (« restaurants ouverts maintenant à X »).
 - [ ] Wi-Fi et recharge : cafés avec internet_access=wlan, bornes de recharge pour véhicules électriques (amenity=charging_station).

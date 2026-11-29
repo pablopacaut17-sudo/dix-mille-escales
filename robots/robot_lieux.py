@@ -29,7 +29,7 @@ CIBLES = {
     "railway": ("station", None),
     "tourism": ("hotel|hostel|guest_house|museum|attraction|viewpoint|gallery|zoo|aquarium", None),
     "historic": ("monument|castle|memorial|ruins|archaeological_site|fort", None),
-    "leisure": ("park|garden|nature_reserve|sports_centre|fitness_centre|swimming_pool|stadium", None),
+    "leisure": ("park|garden|nature_reserve|sports_centre|fitness_centre|swimming_pool|stadium|playground", None),
     "sport": ("climbing", None),  # murs et salles d’escalade
     "shop": ("books|wine|deli|bakery|pastry|craft|art|antiques|gift|chocolate|sports|outdoor|bicycle", None),
     "place": ("suburb|neighbourhood|quarter", None),  # quartiers : nom + coordonnées seulement (compacts)
@@ -73,7 +73,7 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "sports": ("Magasin de sport", "acheter"), "outdoor": ("Magasin d’outdoor (randonnée, camping)", "acheter"),
         "bicycle": ("Magasin de vélos", "acheter"), "sports_centre": ("Centre sportif", "faire"),
         "fitness_centre": ("Salle de sport", "faire"), "swimming_pool": ("Piscine", "faire"), "stadium": ("Stade", "faire"),
-        "climbing": ("Escalade", "faire"), "bicycle_rental": ("Location de vélos", "bouger"),
+        "climbing": ("Escalade", "faire"), "playground": ("Aire de jeux", "faire"), "bicycle_rental": ("Location de vélos", "bouger"),
         "suburb": ("Quartier", "quartiers"), "neighbourhood": ("Quartier", "quartiers"), "quarter": ("Quartier", "quartiers"),
         "hospital": ("Hôpital", "sante"), "clinic": ("Clinique", "sante"), "pharmacy": ("Pharmacie", "sante"),
         "doctors": ("Médecin", "sante"), "dentist": ("Dentiste", "sante"),
@@ -169,7 +169,7 @@ def normaliser(el, date, v=None, alentours=False):
     lon = el["lon"] if "lon" in el else el.get("center", {}).get("lon")
     if not cle or not nom or lat is None:
         return None
-    if t.get("access") in ("private", "no", "customers") and cle in ("swimming_pool", "sports_centre", "fitness_centre", "climbing", "stadium"):
+    if t.get("access") in ("private", "no", "customers") and cle in ("swimming_pool", "sports_centre", "fitness_centre", "climbing", "stadium", "playground"):
         return None  # piscines d'hôtel ou privées, clubs fermés : inutiles au voyageur
     type_, rubrique = TYPE[cle]
     if cle == "station":  # distinguer les vraies gares des stations de métro et de tram
@@ -223,6 +223,7 @@ def demo_elements(v):
           ("tourism", "viewpoint", "Belvédère Exemple", {}),
           ("tourism", "hotel", "Hôtel Modèle", {"stars": "3", "addr:street": "Avenida Exemplo", "addr:housenumber": "100"}),
           ("leisure", "park", "Parc Exemple", {}),
+          ("leisure", "playground", "Aire de jeux Exemple", {"wheelchair": "limited"}),
           ("shop", "books", "Librairie Fictive", {"opening_hours": "Mo-Sa 10:00-19:00"})]
     return [{"type": "node", "id": i, "lat": v["lat"] + (i % 3 - 1) * 0.006, "lon": v["lon"] + (i % 4 - 1.5) * 0.007,
              "tags": dict(t, **{k: val, "name": n})} for i, (k, val, n, t) in enumerate(ex, 1)]

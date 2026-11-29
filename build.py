@@ -1186,9 +1186,12 @@ def page_ville(v, ctx):
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)
         gardes = {}
         # Les adresses de sport (magasins, salles, piscines, vélos) ont leur propre quota de 30 : elles ne chassent pas les autres
+        # et les aires de jeux (pour les familles) un quota de 10 (29/11/2026)
         sport_ = set(essentiels.get("_types_sport", ()))
-        export = [f for f in export if gardes.setdefault("sport" if f.get("type") in sport_ else f["rubrique"], []).append(1)
-                  or len(gardes["sport" if f.get("type") in sport_ else f["rubrique"]]) <= (max(plafond, 30) if f.get("type") in sport_ else plafond)]
+        def quota_(f):
+            t_ = f.get("type")
+            return ("sport", max(plafond, 30)) if t_ in sport_ else ("jeux", 10) if t_ == "Aire de jeux" else (f["rubrique"], plafond)
+        export = [f for f in export if gardes.setdefault(quota_(f)[0], []).append(1) or len(gardes[quota_(f)[0]]) <= quota_(f)[1]]
         ecrire_gz(f"villes/{v['slug']}/lieux.json.gz", {"date": rubs["date"], "rayon_km": rubs.get("rayon_km"),
                                                          "rayon_alentours_km": rubs.get("rayon_alentours_km"), "lieux": export})
     # Ligne compacte pour les outils (itinéraire, « où partir », comparateur)

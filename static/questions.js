@@ -277,10 +277,48 @@
     if (f.histoire && f.histoire.r) h += '<p>' + E(f.histoire.r) + '</p>';
     if (f.adresse) h += '<p>Adresse : ' + E(f.adresse) + '</p>';
     if (f.horaires) h += '<p>Horaires (OpenStreetMap, à vérifier) : ' + E(heuresFr(f.horaires)) + '</p>';
+    if (f.fauteuil) h += '<p>Accès en fauteuil (OpenStreetMap) : ' + ({ oui: 'oui', partiel: 'partiel', non: 'non' }[f.fauteuil] || E(f.fauteuil)) + '.</p>';
     if (f.distance_km) h += '<p>À ' + String(f.distance_km).replace('.', ',') + ' km ' + E(f.direction || '') + ' ' + deV(d.nom) + '.</p>';
     if (f.wikivoyage) h += '<p>Wikivoyage : « ' + E(f.wikivoyage) + ' »</p>';
     if (!f.histoire && !f.horaires && !f.adresse) h += '<p>Nous n’avons pas encore de détails sur ce lieu.</p>';
     return h + '<p><a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(f.nom + ' ' + d.nom) + '" target="_blank" rel="noopener">Avis et photos</a></p>';
+  }
+  /* « Que faire avec des enfants à Lyon ? » et « lieux accessibles en fauteuil à Nantes » (29/11/2026) : tirés des lieux
+     de la fiche (OpenStreetMap, champ wheelchair pour l'accessibilité). Rien n'est stocké en plus. */
+  var ENFANTS = [['Les sorties préférées des enfants', /^(Zoo|Aquarium|Parc d’attractions|Parc aquatique)$/],
+    ['Pour se dépenser', /^(Aire de jeux|Patinoire|Piscine|Plage|Plage aménagée|Baignade|Équitation)$/],
+    ['Parcs et jardins', /^(Parc|Jardin)$/], ['Musées', /^Musée$/]];
+  var RUBR = { voir: 'À voir', manger: 'Manger et boire', dormir: 'Dormir', faire: 'Activités', acheter: 'Shopping', bouger: 'Se déplacer', sante: 'Santé', alentours: 'Aux alentours' };
+  function thematique(q, d, L) {
+    var n = ' ' + norm(q) + ' ', h = '';
+    function ligne(f) { return '<b>' + E(f.nom) + '</b>, ' + E((f.type || '').toLowerCase()) + (f.rubrique === 'alentours' && f.distance_km ? ', ' + virg(f.distance_km) + ' km ' + E(f.direction || '') : '') + (f.fauteuil === 'oui' ? ' ♿' : ''); }
+    if (/ (enfants?|en famille|famille|familial|bebes?|kids|ados|adolescents?|aires? de jeux|jeux pour) /.test(n)) {
+      var vus = {}, tot = 0;
+      ENFANTS.forEach(function (g) {
+        var l = (L || []).filter(function (f) { var k = norm(f.nom); if (!g[1].test(f.type || '') || vus[k]) return false; vus[k] = 1; return true; })
+          .sort(function (a, b) { return (b.wikidata ? 1 : 0) - (a.wikidata ? 1 : 0) || (a.distance_km || 0) - (b.distance_km || 0); });
+        if (l.length) { tot += l.length; h += '<p><b>' + g[0] + '</b> (' + l.length + ')</p>' + liste(l.slice(0, 6), ligne); }
+      });
+      var gl = (L || []).filter(function (f) { return f.type === 'Glacier' && f.rubrique === 'manger'; });
+      if (gl.length) h += '<p><b>Une glace pour finir</b></p>' + liste(gl.slice(0, 3), ligne);
+      if (!tot) return manque(d, 'les sorties pour les enfants (zoos, aires de jeux, parcs, piscines)');
+      return 'Avec des enfants ' + aV(d.nom) + ', ' + cpt(tot, 'idée de sortie recensée', 'idées de sortie recensées') + ' par OpenStreetMap :' + h
+        + '<p class="note">Horaires et tarifs à vérifier sur place. ♿ = accessible en fauteuil.</p>' + lien(d, 'faire', 'Voir toutes les activités');
+    }
+    if (/ (fauteuils?|handicap|handicapes?|pmr|mobilite reduite|personnes a mobilite|accessibles? aux? (personnes|handicap)) /.test(n)) {
+      var ok = (L || []).filter(function (f) { return f.fauteuil === 'oui'; }), part = (L || []).filter(function (f) { return f.fauteuil === 'partiel'; });
+      if (!ok.length && !part.length) return 'Aucun lieu de la fiche ' + deV(d.nom) + ' n’est encore signalé accessible en fauteuil dans OpenStreetMap. Cette information est ajoutée lieu par lieu par les contributeurs : renseignez-vous auprès de chaque lieu.' + lien(d);
+      var veut = /(manger|restaurant|resto|cafe|bar )/.test(n) ? 'manger' : /(dormir|hotel|loger|hebergement)/.test(n) ? 'dormir' : /(voir|visiter|musee|monument)/.test(n) ? 'voir' : '';
+      Object.keys(RUBR).forEach(function (r) {
+        if (veut && r !== veut) return;
+        var l = ok.concat(part).filter(function (f) { return f.rubrique === r; });
+        if (l.length) h += '<p><b>' + RUBR[r] + '</b> (' + l.length + ')</p>' + liste(l.slice(0, 8), function (f) { return ligne(f) + (f.fauteuil === 'partiel' ? ' (accès partiel)' : ''); });
+      });
+      if (!h) return 'Aucun lieu de ce type n’est signalé accessible en fauteuil ' + aV(d.nom) + ' dans OpenStreetMap, mais ' + cpt(ok.length + part.length, 'autre lieu l’est', 'autres lieux le sont') + ' (entièrement ou en partie) : demandez « lieux accessibles en fauteuil ' + aV(d.nom) + ' ».' + lien(d);
+      return 'Lieux signalés accessibles en fauteuil ' + aV(d.nom) + ' (' + cpt(ok.length, 'lieu', 'lieux') + (part.length ? ', plus ' + cpt(part.length, 'partiellement accessible', 'partiellement accessibles') : '') + ', d’après OpenStreetMap) :' + h
+        + '<p class="note">Information déclarée par les contributeurs d’OpenStreetMap, à confirmer auprès du lieu avant de vous déplacer.</p>';
+    }
+    return '';
   }
   /* « Que faire en 2 jours à Lisbonne ? » : programme jour par jour à partir des lieux à voir de la fiche,
      regroupés par proximité (un quartier par jour), avec une adresse pour manger près de chaque étape. Rien n'est stocké. */
@@ -754,6 +792,8 @@
               return;
             }
             if (rk) { rep.innerHTML = tete + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
+            var th = !f || / (enfants?|famille) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
+            if (th) { rep.innerHTML = tete + th + boutonIA(q, d, 1) + '</div>'; return; }
             if (f) {
               rep.innerHTML = tete + repLieu(f, d) + (/^(Plage|Plage aménagée|Baignade)$/.test(f.type) ? '<div class="q-plage"><p>Conditions en ce moment…</p></div>' : '') + boutonIA(q, d, 1) + '</div>';
               var zp = rep.querySelector('.q-plage'); if (zp) plageDirect(f, d).then(function (h) { zp.innerHTML = h; });
