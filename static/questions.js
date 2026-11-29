@@ -450,7 +450,7 @@
     if (a(/(unesco|patrimoine)/)) return d.unesco && d.unesco.length ? 'Inscrit au patrimoine mondial de l’UNESCO ' + aV(d.nom) + ' :' + liste(d.unesco_details || d.unesco.map(function (n) { return { nom: n }; }), function (u) { return (u.lien ? '<a href="' + E(u.lien) + '" target="_blank" rel="noopener">' + E(u.nom) + '</a>' : '<b>' + E(u.nom) + '</b>') + (u.annee ? ', inscrit en ' + u.annee : '') + (u.criteres && u.criteres.length ? ' (critères ' + u.criteres.join(', ') + ')' : ''); }) : 'Aucun site du patrimoine mondial n’est recensé dans ' + E(d.nom) + ' même.' + (d.alentours && d.alentours.some(function (x) { return x.patrimoine_mondial; }) ? ' Il y en a aux alentours :' + liste(d.alentours.filter(function (x) { return x.patrimoine_mondial; }), function (x) { return E(x.nom) + ' (' + virg(x.km) + ' km ' + E(x.direction) + ')'; }) : '');
     if (a(/(histoire|historique|fonde|fondation|origine|passe |ancien)/)) {
       if (!d.histoire && !d.fondation && !d.evenements) return manque(d, 'l’histoire');
-      return (d.fondation ? '<b>Fondation : ' + E(d.fondation) + '.</b> ' : '') + (d.histoire ? '<p>' + E(d.histoire) + '</p>' : '')
+      return (d.fondation ? '<b>' + E(d.fondation_libelle || 'Fondation') + ' : ' + E(d.fondation) + '.</b> ' : '') + (d.histoire ? '<p>' + E(d.histoire) + '</p>' : '')
         + (d.evenements ? 'Dates clés :' + liste(d.evenements.slice(0, 6), function (e) { return '<b>' + E(e.date || '?') + '</b> : ' + E(e.nom); }) : '') + lien(d, 'histoire', 'Lire toute l’histoire');
     }
     if (a(/(autour|alentour|excursion|environs|a proximite|aux environs|journee| pres de )/)) {
@@ -489,6 +489,8 @@
     }
     if (a(/(arnaque|escroc|fraude|piege)/) && d.arnaques) return 'Arnaques signalées (' + E(d.pays) + ') :' + liste(d.arnaques, function (x) { return E(x); }) + '<p><a href="' + root + 'pays/' + d.cc.toLowerCase() + '/conseils/#arnaques">Toutes les arnaques signalées</a></p>';
     if (a(/(bonjour|merci|mots|phrase|dire|parler|langue|traduire|traduction)/) && d.phrases) return 'Quelques mots en ' + E(d.phrases.langue) + ' :' + liste(d.phrases.lignes.slice(0, 8), function (x) { return E(x); }) + lien(d, 'langue', 'Voir tous les mots utiles');
+    // liste vide = types inconnus : ne pas conclure « vos prises conviennent » (le cas de 209 pays jusqu’au 29/11/2026)
+    if (a(/(prise|adaptateur|voltage|tension|electri)/) && d.pratique && !(d.pratique.prises || []).length) return d.pratique.tension ? 'Tension du courant ' + aV(d.nom) + ' : ' + d.pratique.tension + ' V. Les types de prises ne sont pas encore renseignés : vérifiez-les avant de partir.' : manque(d, 'les prises électriques');
     if (a(/(prise|adaptateur|voltage|tension|electri)/) && d.pratique) return 'Prises ' + aV(d.nom) + ' : type ' + E((d.pratique.prises || []).join(', ')) + (d.pratique.tension ? ', ' + d.pratique.tension + ' V' : '') + '. ' + ((d.pratique.prises || []).every(function (x) { return 'CEF'.indexOf(x) > -1; }) ? 'Vos prises françaises conviennent.' : 'Prévoyez un adaptateur.');
     if (a(/(metro|tram|bus |transport en commun|transports en commun|conduite|conduire)/)) {
       var tx = '';

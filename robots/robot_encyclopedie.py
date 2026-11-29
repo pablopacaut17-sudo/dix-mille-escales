@@ -182,7 +182,7 @@ def sections_wikipedia(titre, maxi):
         return None
     texte = pages[0]["extract"]
     blocs = re.split(r"\n(==+)\s*(.*?)\s*==+\n", "\n" + texte)
-    intro = blocs[0].strip()
+    intro = nettoyer_wp(blocs[0].strip())
     out = {"resume": couper(intro, 1600), "sections": {}}
     i = 1
     while i < len(blocs) - 2:
@@ -196,13 +196,33 @@ def sections_wikipedia(titre, maxi):
             t = titre_s.lower()
             for rub, mots in SECTIONS.items():
                 if rub not in out["sections"] and any(t.startswith(m) for m in mots):
-                    propre = couper(corps.strip(), maxi)
+                    propre = couper(nettoyer_wp(corps.strip(), queue=False), maxi)
                     if len(propre) > 120:
                         out["sections"][rub] = {"titre": titre_s, "texte": propre}
             i = j
         else:
             i += 3
     return out
+
+
+# Restes de la mise en page Wikipédia dans les extraits (chasseur d'erreurs, 29/11/2026) : « Portail des Philippines »,
+# titre de section seul en dernière ligne (« Histoire »), lien d'image collé à la fin (« https://postimg.cc/… »).
+WP_PORTAIL = re.compile(r"(?:\s*\n\s*|\s{2,}|(?<=[.!?])\s+)Portail (?:de la |de l[’']|des |du |de |d[’'])[^\n.]{1,60}\s*$")
+WP_QUEUE = re.compile(r"(?<=[.!?»)])[ \t]*\n\s*(?:[A-ZÉÈÀÂÎÔ][\w’'-]*(?: [\w’'-]+){0,2}|https?://\S+)\s*$")
+
+
+def nettoyer_wp(t, queue=True):
+    """Retire de la fin d'un extrait Wikipédia les portails, un titre de section orphelin ou une adresse web seule
+    (queue=False pour les sections, dont la dernière ligne peut être un élément de liste)."""
+    if not isinstance(t, str):
+        return t
+    t0 = None
+    while t0 != t:
+        t0 = t
+        t = WP_PORTAIL.sub("", t).rstrip()
+        t = WP_QUEUE.sub("", t).rstrip() if queue else t
+        t = re.sub(r"\s+https?://\S+$", "", t).rstrip() if re.search(r"[.!?»]\s+https?://\S+$", t) else t
+    return t
 
 
 def couper(texte, maxi):

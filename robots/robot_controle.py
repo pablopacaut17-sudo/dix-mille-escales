@@ -21,6 +21,7 @@ Il écrit son rapport dans journal/controle.json (branche donnees-controle), lu 
 import argparse, gzip, json, math, os, re, sys, tempfile, time, unicodedata
 from datetime import date, datetime
 import commun as c
+from robot_encyclopedie import nettoyer_wp
 
 ALERTES_MAX = 60          # par contrôle, pour garder un rapport lisible
 AN = date.today().year
@@ -100,7 +101,7 @@ def controler_villes(R, V, P):
             if len(autres) >= 8 and v["population"] < 200000:
                 larges = [w for di in range(-6, 7) for dj in range(-6, 7) for w in grille.get((gi + di, gj + dj), [])
                           if w["pays"] == v["pays"] and w["id"] != v["id"]]
-                if not larges:
+                if not larges and not (v["pays"] == "GB" and norm(v["nom"]) in ("dhekelia", "akrotiri", "episkopi")):  # bases souveraines britanniques à Chypre
                     pays_voisin = max(set(w["pays"] for w in autres), key=lambda x: sum(1 for w in autres if w["pays"] == x))
                     R.alerte("mauvais_pays", f"{v['nom']} ({v['pays']})", f"aucune autre ville de ce pays à 600 km, mais {len(autres)} villes de {pays_voisin} à moins de 40 km : pays probablement faux")
 
@@ -131,7 +132,8 @@ def controler_climat(R, V, dossier):
                 R.alerte("climat", nom, f"mois {i + 1} : température manquante"); break
             if tmax < tmin:
                 R.alerte("climat", nom, f"mois {i + 1} : maximum {tmax} °C sous le minimum {tmin} °C"); break
-            if tmax > 47 or tmin < -55:
+            # Ahvaz, Bassora, Koweït : jusqu’à ≈ 48,5 °C de maximum moyen en juillet (grille NASA) ; 47 donnait 18 fausses alertes (29/11/2026)
+            if tmax > 49.5 or tmin < -55:
                 R.alerte("climat", nom, f"mois {i + 1} : moyenne impossible ({tmax} / {tmin} °C)"); break
             if pl is None or not 0 <= pl <= 2500:
                 R.alerte("climat", nom, f"mois {i + 1} : pluie impossible ({pl} mm)"); break
@@ -208,6 +210,8 @@ def controler_feries(R, dossier):
                     # Noël orthodoxe (7 janvier) et jours reportés (« observed ») : normaux
                     vrai = date(dt.year if md != "01-01" or dt.month == 1 else dt.year + 1, int(md[:2]), int(md[3:]))
                     reporte = vrai.weekday() >= 5 and abs((dt - vrai).days) <= 3
+                    if md == "01-01":  # 2 janvier chômé (Albanie, Monténégro…) tombé un samedi : reporté au lundi 4
+                        reporte = reporte or (date(vrai.year, 1, 2).weekday() >= 5 and 0 < (dt - vrai).days <= 4)
                     if md == "12-25" and dt.month == 1 or re.match(r"day after", j.get("nom") or "", re.I):
                         continue  # Noël arménien et orthodoxe (5-7 janvier), « lendemain du jour de l'an »  # tombé un week-end : jour chômé reporté
                     if not reporte and not re.search(r"orthodox|observed|substitute|\(", (j.get("nom") or "") + (j.get("nom_local") or ""), re.I) and dt.strftime("%m-%d") not in ("01-07", "12-26", "01-02"):
@@ -246,7 +250,7 @@ def controler_encyclo(R, V, dossier):
         wp = d.get("wikipedia") or {}
         if wp and not (wp.get("resume") or "").strip():
             R.alerte("textes", nom, "résumé Wikipédia vide")
-        elif texte_coupe(wp.get("resume")):
+        elif texte_coupe(nettoyer_wp(wp.get("resume"))):  # portails et titres orphelins sont retirés par build.py
             R.alerte("textes", nom, f"résumé coupé : « …{wp['resume'].strip()[-60:]} »")
         for k, t in (wp.get("sections") or {}).items():
             if isinstance(t, str) and not t.strip():
@@ -305,7 +309,7 @@ def controler_lieux(R, V, dossier, duree_max):
                 R.alerte("lieux", nom, f"lieu sans nom ({f.get('id')})")
             site = (f.get("site") or "").strip()
             if site and not URL_OK.match(site) and not DOMAINE.match(site):
-                R.alerte("liens_mal_formes", nom, f"« {f.get('nom')} » : adresse web « {site[:80]} »")
+                R.alerte("liens_mal_formes", nom, f"« {f.get('nom')} » : adresse web « {site[:80]} » (lien masqué par build.py)")
 
 
 # ---------------------------------------------------------------- histoires des lieux célèbres
@@ -413,6 +417,37 @@ def controler_questions(R, site, fichier):
         nav.close()
 
 
+# ---------------------------------------------------------------- prises, tension, formalités (29/11/2026)
+FRANCE_OM = {"FR", "GF", "GP", "MQ", "RE", "YT", "BL", "MF", "PM", "NC", "PF", "WF", "TF"}  # build.py : « territoire français »
+
+
+def controler_pratique(R, P, pratique, formalites, avec_villes=None):
+    """Pays sans type de prise (la boîte à questions concluait « vos prises conviennent »), tensions impossibles,
+    et formalités du passeport français manquantes ou de valeur inconnue."""
+    pays = (pratique or {}).get("pays") or {}
+    for cc, x in pays.items():
+        R.vu("pratique")
+        if cc not in P:
+            continue
+        if not x.get("prises"):
+            R.alerte("pratique", cc, "aucun type de prise électrique connu")
+        elif not set(x["prises"]) <= set("ABCDEFGHIJKLMNO"):
+            R.alerte("pratique", cc, f"type de prise inconnu : {x['prises']}")
+        t = x.get("tension")
+        if t is not None and not (100 <= t <= 240):
+            R.alerte("pratique", cc, f"tension impossible : {t} V")
+    fr = ((formalites or {}).get("passeports") or {}).get("FR") or {}
+    connues = {"visa free", "visa on arrival", "eta", "e-visa", "visa required", "no admission", "-1"}
+    for cc, val in fr.items():
+        R.vu("formalites")
+        if not (val in connues or (val.isdigit() and 1 <= int(val) <= 360)):
+            R.alerte("formalites", cc, f"passeport français : valeur inconnue « {val} »")
+    if fr:
+        for cc in P:
+            if cc not in fr and cc not in FRANCE_OM and (avec_villes is None or cc in avec_villes):
+                R.alerte("formalites", cc, "aucune formalité pour le passeport français")
+
+
 # ---------------------------------------------------------------- démo
 def jeu_demo(dossier):
     """Petit jeu de données avec une erreur de chaque sorte (et des valeurs justes à ne pas signaler)."""
@@ -437,11 +472,13 @@ def jeu_demo(dossier):
     w("histoires/h00.json", {"Q1001": {"t": "Mohandas Karamchand Gandhi", "r": "Mohandas Karamchand Gandhi, né à Porbandar le 2 octobre 1869, est un avocat indien.", "f": {"hauteur": 1.64}},
                              "Q1": {"t": "Pyramide de Khéops", "r": "La pyramide de Khéops, construite vers 2560 av. J.-C., est la plus grande des pyramides de Gizeh.", "f": {"hauteur": 138.5, "creation": 2560}},
                              "Q2": {"t": "Tour Eiffel", "r": "La tour Eiffel est une tour de fer puddlé de 330 m de hauteur.", "f": {"hauteur": 330, "creation": 1889}}})
-    return V, {"PT": {}}
+    w("pratique.json", {"pays": {"PT": {"prises": ["C", "F"], "tension": 230}, "US": {"prises": [], "tension": 1200}}})
+    w("formalites.json", {"passeports": {"FR": {"PT": "visa free", "US": "visa sans papier"}}})
+    return V, {"PT": {}, "US": {}}
 
 
 ATTENDU_DEMO = {"villes", "doublons", "climat", "climat_a_recalculer", "change", "feries", "encyclopedie", "textes", "lieux_trop_loin",
-                "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates"}
+                "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates", "pratique", "formalites"}
 
 
 # ---------------------------------------------------------------- principal
@@ -469,6 +506,7 @@ def main():
               ("encyclopedie", lambda: controler_encyclo(R, V, os.path.join(base, "encyclo"))),
               ("histoires", lambda: controler_histoires(R, os.path.join(base, "histoires"))),
               ("liens", lambda: controler_liens(R, lire_json(os.path.join(base, "liens.json.gz")))),
+              ("pratique", lambda: controler_pratique(R, P, lire_json(os.path.join(base, "pratique.json")), lire_json(os.path.join(base, "formalites.json")), {v.get("pays") for v in V})),
               ("reponses", lambda: controler_reponses(R, os.path.join(c.RACINE, "static", "reponses.json"))),
               ("lieux", lambda: controler_lieux(R, V, os.path.join(base, "lieux"), a.duree_max))]
     if a.site:

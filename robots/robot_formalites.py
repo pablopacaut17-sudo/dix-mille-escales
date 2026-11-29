@@ -14,6 +14,15 @@ import commun as c
 SOURCE = "https://raw.githubusercontent.com/imorte/passport-index-data/main/passport-index-tidy-iso2.csv"
 PASSEPORTS = ["FR", "BE", "CH", "CA"]
 
+# Corrections locales vérifiées à la main quand Passport Index Data n'a pas encore suivi un changement de règle
+# (chasseur d'erreurs). Clé : (passeport, destination) ; None = tous les passeports suivis.
+CORRECTIONS = {
+    # Thaïlande : l'exemption de visa passe de 60 à 30 jours le 15 septembre 2026 (source encore à 60 le 29/11/2026)
+    (None, "TH"): "30",
+    # Sri Lanka : autorisation électronique (ETA, gratuite pour 40 pays depuis mai 2026) à demander avant le départ
+    (None, "LK"): "eta",
+}
+
 
 def main():
     p = argparse.ArgumentParser()
@@ -31,6 +40,10 @@ def main():
     for l in csv.DictReader(io.StringIO(texte)):
         if l["Passport"] in res:
             res[l["Passport"]][l["Destination"]] = l["Requirement"]
+    for (pp, dest), val in CORRECTIONS.items():
+        for p_ in ([pp] if pp else PASSEPORTS):
+            if res.get(p_) and res[p_].get(dest) not in (None, "visa required", "no admission"):
+                res[p_][dest] = val
     if not res["FR"]:
         c.journal("formalites", "echec")
         raise SystemExit("Données vides : format changé ?")

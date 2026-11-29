@@ -131,9 +131,15 @@ def texte_html(t, ouvert=3):
             + "".join(blocs[coupe:]) + "</details></div>")
 
 
+FRANCE_OM = {"GF", "GP", "MQ", "RE", "YT", "BL", "MF", "PM", "NC", "PF", "WF", "TF"}
+
+
 def formalite_fr(val, passeport, dest):
     if dest == passeport or val == "-1":
         return "Ressortissants du pays"
+    if passeport == "FR" and dest in FRANCE_OM:
+        # outre-mer absent de la source (Guyane, Saint-Barthélemy… « Information non disponible » ; 29/11/2026)
+        return "Territoire français : carte d’identité ou passeport"
     if passeport in UE and dest in UE and passeport != "CH" or (passeport == "CH" and dest in UE):
         return "Libre circulation : carte d’identité ou passeport"
     if val.isdigit():
@@ -549,6 +555,55 @@ def lire_json_config(nom):
         return {}
 
 
+# Restes de la mise en page Wikipédia dans les extraits (chasseur d'erreurs, 29/11/2026) : « Portail des Philippines »,
+# titre de section seul en dernière ligne (« Histoire »), lien d'image collé à la fin (« https://postimg.cc/… »).
+WP_PORTAIL = re.compile(r"(?:\s*\n\s*|\s{2,}|(?<=[.!?])\s+)Portail (?:de la |de l[’']|des |du |de |d[’'])[^\n.]{1,60}\s*$")
+WP_QUEUE = re.compile(r"(?<=[.!?»)])[ \t]*\n\s*(?:[A-ZÉÈÀÂÎÔ][\w’'-]*(?: [\w’'-]+){0,2}|https?://\S+)\s*$")
+
+
+def nettoyer_wp(t, queue=True):
+    """Retire de la fin d'un extrait Wikipédia les portails, un titre de section orphelin ou une adresse web seule
+    (queue=False pour les sections, dont la dernière ligne peut être un élément de liste)."""
+    if not isinstance(t, str):
+        return t
+    t0 = None
+    while t0 != t:
+        t0 = t
+        t = WP_PORTAIL.sub("", t).rstrip()
+        t = WP_QUEUE.sub("", t).rstrip() if queue else t
+        t = re.sub(r"\s+https?://\S+$", "", t).rstrip() if re.search(r"[.!?»]\s+https?://\S+$", t) else t
+    return t
+
+
+# Pays où la « fondation » de Wikidata est presque toujours la création de la municipalité actuelle (chasseur d'erreurs,
+# 29/11/2026 : 1 164 villes japonaises « fondées » en 1889 ou après une fusion de communes).
+PAYS_MUNICIPAUX = {"JP", "KR", "CN", "TW", "HK", "MO", "VN", "TH", "PH", "ID", "IN"}
+
+# Noms des jours fériés dans la boîte à questions et les fiches légères : le nom local en écriture coréenne,
+# chinoise, arabe… (« 크리스마스 ») n'aide pas un lecteur francophone (chasseur d'erreurs, 29/11/2026).
+FERIES_FR = {"new year's day": "Jour de l’an", "christmas day": "Noël", "christmas": "Noël", "lunar new year": "Nouvel An lunaire",
+             "chinese new year": "Nouvel An chinois", "spring festival": "Fête du Printemps (Nouvel An chinois)",
+             "labour day": "Fête du Travail", "labor day": "Fête du Travail", "may day": "Fête du Travail",
+             "independence day": "Fête de l’indépendance", "national day": "Fête nationale", "good friday": "Vendredi saint",
+             "easter sunday": "Pâques", "easter monday": "Lundi de Pâques", "ascension day": "Ascension", "whit monday": "Lundi de Pentecôte",
+             "assumption day": "Assomption", "all saints' day": "Toussaint", "boxing day": "Lendemain de Noël",
+             "children's day": "Fête des enfants", "constitution day": "Fête de la Constitution", "buddha's birthday": "Anniversaire de Bouddha",
+             "mid-autumn festival": "Fête de la mi-automne", "dragon boat festival": "Fête des bateaux-dragons",
+             "eid al-fitr": "Aïd el-Fitr", "eid al-adha": "Aïd el-Kébir", "islamic new year": "Nouvel An musulman",
+             "memorial day": "Jour du souvenir", "liberation day": "Fête de la Libération", "republic day": "Fête de la République",
+             "new year's eve": "Saint-Sylvestre", "christmas eve": "Veille de Noël", "epiphany": "Épiphanie", "corpus christi": "Fête-Dieu",
+             "immaculate conception": "Immaculée Conception", "victory day": "Jour de la Victoire", "thanksgiving day": "Thanksgiving"}
+
+
+def nom_ferie(j):
+    """Nom local s'il s'écrit en alphabet latin, sinon traduction française (ou nom anglais suivi du nom local)."""
+    loc, en = (j.get("nom_local") or "").strip(), (j.get("nom") or "").strip()
+    if loc and all(ord(ch) < 0x370 or 0x1E00 <= ord(ch) <= 0x1EFF or ch in "’‘–—" for ch in loc):
+        return loc
+    fr = FERIES_FR.get(en.lower().replace("’", "'"))
+    return fr or (f"{en} ({loc})" if en and loc else en or loc)
+
+
 def est_biographie(h):
     """Résumé Wikipédia d'une personne (« X, né le 2 octobre 1869 à Porbandar… »), et non d'un lieu."""
     return isinstance(h, dict) and bool(BIO_PERSONNE.search((h.get("r") or "")[:300])) and not BIO_LIEU.search(h.get("t") or "")
@@ -652,6 +707,10 @@ def lieux_ville(chemins):
             s_ = (x.get("site") or "").strip()
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):
                 x["site"] = s_ = "https://" + s_  # « www.statemuseumpa.org » : 22 000 sites sans « https:// » qui n'étaient pas affichés
+            if s_.startswith("http") and " " in s_:
+                x["site"] = s_ = re.sub(r"(?<=://)\s+|(?<=www\.)\s+", "", s_)  # « https://www. instagram.com/… »
+            if s_ and not re.match(r"https?://[^\s/]+\.[^\s]+$", s_):
+                x["site"] = s_ = ""  # courriel, téléphone ou nom pris pour un site (« alem-tejo@sapo.pt ») : lien cassé sur les pages des grandes villes
             if LIENS_MORTS and s_ in LIENS_MORTS:
                 x["site"] = ""
         if res is None:
@@ -695,6 +754,15 @@ def page_ville(v, ctx):
     autour = sorted([f for f in tous if f["rubrique"] == "alentours"], key=lambda f: f.get("distance_km", 0))
     meteo = lire(f"meteo/{v['id']}.json")
     enc = lire(f"encyclo/{v['id']}.json") or {}
+    if "_corr_villes" not in ctx:  # corrections locales des villes (data/corrections.json), lues une fois
+        ctx["_corr_villes"] = lire_json_config("corrections.json").get("villes") or {}
+    corr_v = ctx["_corr_villes"].get(str(v["id"]))
+    if corr_v:
+        enc = dict(enc, **{k: x for k, x in corr_v.items() if not k.startswith("_")})
+        enc = {k: x for k, x in enc.items() if x is not None}
+    if re.match(r"^\d{1,2} \S+ (18[5-9]\d|19\d\d|20\d\d)$", str(enc.get("fondation") or "")) and v["pays"] in PAYS_MUNICIPAUX:
+        # Wikidata date souvent la commune moderne (Kyoto « 1 avril 1889 », Taipei 1967, Hong Kong 1997) : « Statut actuel depuis »
+        enc = dict(enc, fondation_libelle="Statut actuel depuis")
     if enc.get("unites") != 2 and v["pays"] in PAYS_PIEDS:
         # Fiches d'avant la conversion des unités : altitudes en pieds et superficies en miles carrés de Wikidata
         # affichées comme des mètres (Phoenix « 1 086 m » au lieu de 331 m). Masquées jusqu'à leur nouvelle lecture.
@@ -715,6 +783,11 @@ def page_ville(v, ctx):
     alerte = ctx["securite"].get("pays", {}).get(v["pays"])
     cout = ctx["cout"].get("pays", {}).get(v["pays"])
     wp = enc.get("wikipedia") or {}
+    if wp.get("resume"):
+        wp["resume"] = nettoyer_wp(wp["resume"])
+    for x in (wp.get("sections") or {}).values():
+        if isinstance(x, dict) and x.get("texte"):
+            x["texte"] = nettoyer_wp(x["texte"], queue=False)
     wps = wp.get("sections", {})
     if v["niveau"] == "autre":
         wps = {k: x for k, x in wps.items() if k in SECTIONS_AUTRES}
@@ -756,7 +829,7 @@ def page_ville(v, ctx):
     if aeros:
         facts.append(("Aéroport le plus proche", f'{aeros[0][1]} ({aeros[0][0]}), {nombre(aeros[0][2])} km'))
     if enc.get("fondation"):
-        facts.append(("Fondation", enc["fondation"]))
+        facts.append((enc.get("fondation_libelle", "Fondation"), enc["fondation"]))
     if enc.get("altitude_m") is not None:
         facts.append(("Altitude", f'{nombre(enc["altitude_m"])} m'))
     if enc.get("superficie_km2"):
@@ -827,7 +900,7 @@ def page_ville(v, ctx):
     # Histoire : frise + texte
     frise = []
     if enc.get("fondation"):
-        frise.append(("Fondation", enc["fondation"], True))
+        frise.append((enc.get("fondation_libelle", "Fondation"), enc["fondation"], True))
     frise += [(x["nom"], x["date"], False) for x in enc.get("evenements", [])]
     if frise or "histoire" in wps or enc.get("anciens_noms"):
         h = '<section class="block" id="histoire"><h2>Histoire</h2>'
@@ -1099,7 +1172,7 @@ def page_ville(v, ctx):
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
                "infos": total_infos, "maj": ctx["date_txt"]}
-    for k in ("fondation", "altitude_m", "superficie_km2", "maire", "surnoms", "eaux", "anciens_noms", "unesco", "unesco_details", "site_officiel", "description"):
+    for k in ("fondation", "fondation_libelle", "altitude_m", "superficie_km2", "maire", "surnoms", "eaux", "anciens_noms", "unesco", "unesco_details", "site_officiel", "description"):
         if enc.get(k):
             donnees[k] = enc[k]
     if enc.get("jumelages"):
@@ -1132,7 +1205,7 @@ def page_ville(v, ctx):
         donnees["securite"] = {"niveau": alerte["niveau"], "libelle": NIVEAU_ALERTE[alerte["niveau"]][0]}
     if feries:
         auj = date.today().isoformat()
-        donnees["feries"] = [{"date": date_fr(j["date"]), "nom": j["nom_local"] or j["nom"]} for j in feries["jours"] if j["date"] >= auj][:6]
+        donnees["feries"] = [{"date": date_fr(j["date"]), "nom": nom_ferie(j)} for j in feries["jours"] if j["date"] >= auj][:6]
     for rub, n in (("voir", 10), ("manger", 10), ("dormir", 8), ("faire", 8), ("acheter", 6)):
         t = top(rub, n)
         if t:
@@ -1771,6 +1844,8 @@ def main():
             if k in ctx["histoires"]:
                 f_ = ctx["histoires"][k].setdefault("f", {})
                 f_.update({c_: x for c_, x in corr.items() if not c_.startswith("_")})
+                for c_ in [c_ for c_, x in f_.items() if x is None]:
+                    del f_[c_]  # null : valeur fausse retirée
         # Dates avant Jésus-Christ enregistrées sans signe moins (Erebouni « 782 » alors que le texte dit 782 av. J.-C.)
         n_av = 0
         for x in ctx["histoires"].values():

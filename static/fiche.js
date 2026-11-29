@@ -92,7 +92,7 @@
     if (c.resume) h += sec('en-bref', 'En bref', prose(c.resume, 4));
     var txt = c.textes || {};
     if (txt.histoire || (c.evenements && c.evenements.length) || d.fondation) {
-      var fr = (d.fondation ? [{ nom: 'Fondation', date: d.fondation, big: 1 }] : []).concat(c.evenements || []);
+      var fr = (d.fondation ? [{ nom: d.fondation_libelle || 'Fondation', date: d.fondation, big: 1 }] : []).concat(c.evenements || []);
       h += sec('histoire', 'Histoire', (fr.length ? '<ol class="timeline">' + fr.map(function (e) { return '<li class="' + (e.big ? 'big' : '') + '"><b>' + E(e.date || 'Date inconnue') + '</b>' + E(e.nom) + '</li>'; }).join('') + '</ol>' : '') + (txt.histoire ? prose(txt.histoire, 4) : ''));
     }
     if (d.meteo) h += sec('meteo', 'Météo des 7 prochains jours', '<div class="weather">' + d.meteo.map(function (j) { return '<div><p class="d" style="margin:0">' + E(j.date.slice(8, 10) + '/' + j.date.slice(5, 7)) + '</p><p class="w">' + E(j.ciel) + '</p><p class="t" style="margin:0">' + Math.round(j.max) + '°</p><p class="d" style="margin:0">' + Math.round(j.min) + '°</p></div>'; }).join('') + '</div>');

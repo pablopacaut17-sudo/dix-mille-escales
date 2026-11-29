@@ -1,5 +1,5 @@
 {
- "_lisez_moi": "Corrections locales vérifiées à la main, appliquées par build.py quand la source ouverte (Wikidata, Wikipédia) se trompe. Clé : élément Wikidata du lieu. Les champs commençant par « _ » sont des notes (source, date).",
+ "_lisez_moi": "Corrections locales vérifiées à la main, appliquées par build.py quand la source ouverte (Wikidata, Wikipédia) se trompe. « histoires » : clé = élément Wikidata du lieu. « villes » : clé = identifiant GeoNames de la ville (champs de l'encyclopédie, null pour masquer). Les champs commençant par « _ » sont des notes (source, date).",
  "histoires": {
   "Q10285": {
    "creation": 70,
@@ -20,6 +20,70 @@
   "Q43473": {
    "creation": 1113,
    "_note": "Angkor Vat : construction commencée sous Suryavarman II (règne à partir de 1113), achevée vers 1150 ; Wikidata donne « XIIe siècle », lu à tort comme l'année 1200. Vérifié le 28/11/2026."
+  },
+  "Q47672": {
+   "creation": -210,
+   "_note": "Armée de terre cuite : 210-209 av. J.-C. (texte Wikipédia) ; enregistrée « 248 » sans signe. Vérifié le 29/11/2026."
+  },
+  "Q172613": {
+   "creation": -100,
+   "_note": "Teotihuacan : ville développée à partir de 100 av. J.-C. (Wikipédia) ; enregistrée « 180 ». Vérifié le 29/11/2026."
+  },
+  "Q5788": {
+   "creation": null,
+   "_note": "Pétra : fondée vers la fin du VIIIᵉ siècle av. J.-C. (date au siècle près, lue « 800 » après J.-C.) : date retirée, le texte la donne. Vérifié le 29/11/2026."
+  },
+  "Q10288": {
+   "creation": -447,
+   "ouverture": -438,
+   "_note": "Parthénon : construit de 447 à 438 av. J.-C. (décor achevé en 432) ; Wikidata « Vᵉ siècle av. J.-C. » lu 500. Vérifié le 29/11/2026."
+  },
+  "Q958961": {
+   "creation": null,
+   "ouverture": null,
+   "_note": "Théâtre antique d'Orange : construit sous Auguste au Iᵉʳ siècle av. J.-C. ; « 100 av. J.-C. · ouverture 50 » était faux : dates retirées. Vérifié le 29/11/2026."
+  },
+  "Q214944": {
+   "creation": -9300,
+   "_note": "Göbekli Tepe : occupé d'environ 9300 à 7500 av. J.-C. (Wikipédia) ; Wikidata « -9999 ». Vérifié le 29/11/2026."
+  },
+  "Q99309": {
+   "visiteurs_an": null,
+   "_note": "Panthéon de Rome : « 30 millions de visiteurs par an » impossible (le Colisée, premier site d'Italie, en reçoit ≈ 12 millions ; ANSA, 2024) : chiffre retiré. Vérifié le 29/11/2026."
+  },
+  "Q83101": {
+   "creation": 1999,
+   "ouverture": 2004,
+   "_note": "Taipei 101 : construction de 1999 à 2004, inauguration le 31 décembre 2004 (Wikidata : 2005 · 2005). Vérifié le 29/11/2026."
+  },
+  "Q57965": {
+   "creation": 2008,
+   "ouverture": 2012,
+   "_note": "Tokyo Skytree : travaux commencés en juillet 2008, ouverture le 22 mai 2012 (Wikidata : construction 2012). Vérifié le 29/11/2026."
+  },
+  "Q80290": {
+   "creation": 1406,
+   "ouverture": 1925,
+   "_note": "Cité interdite : construite de 1406 à 1420 ; musée du Palais ouvert le 10 octobre 1925 (Wikidata : 1420 · 1923). Vérifié le 29/11/2026."
+  },
+  "Q45957": {
+   "creation": 1639,
+   "ouverture": 1648,
+   "_note": "Fort Rouge de Delhi : construit de 1639 à 1648 sous Shah Jahan (Wikidata : 1648 · 1648). Vérifié le 29/11/2026."
+  },
+  "Q39231": {
+   "altitude": 3776,
+   "_note": "Mont Fuji : 3 776 m (3 776,24 m selon l'Autorité géospatiale du Japon) ; Wikidata 3 777,24 m. Vérifié le 29/11/2026."
+  }
+ },
+ "villes": {
+  "1857910": {
+   "fondation": "794",
+   "_note": "Kyoto : fondée en 794 sous le nom de Heian-kyō, capitale impériale ; Wikidata donne le 1er avril 1889 (création de la municipalité moderne). Vérifié le 29/11/2026."
+  },
+  "1566083": {
+   "fondation": "1698",
+   "_note": "Hô Chi Minh-Ville (Saïgon) : administration vietnamienne de Gia Định fondée en 1698 par Nguyễn Hữu Cảnh ; Wikidata donne 1976 (changement de nom après la réunification). Vérifié le 29/11/2026."
   }
  }
 }

@@ -161,5 +161,44 @@
   "contient": [
    "accessible"
   ]
+ },
+ {
+  "q": "Quelle prise électrique à Osaka ?",
+  "contient": [
+   "Osaka"
+  ],
+  "interdit": [
+   "Vos prises françaises conviennent"
+  ]
+ },
+ {
+  "q": "Quels sont les jours fériés à Séoul ?",
+  "contient": [
+   "Noël|Jour de l’an|Nouvel An"
+  ],
+  "interdit": [
+   "크리스마스"
+  ]
+ },
+ {
+  "q": "Faut-il un visa pour Bangkok ?",
+  "contient": [
+   "30 jours"
+  ],
+  "interdit": [
+   "60 jours"
+  ]
+ },
+ {
+  "q": "Quand a été construite l'armée de terre cuite ?",
+  "contient": [
+   "av. J.-C."
+  ]
+ },
+ {
+  "q": "Quelle est la hauteur de Taipei 101 ?",
+  "contient": [
+   "508 m"
+  ]
  }
 ]
