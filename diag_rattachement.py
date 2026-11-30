@@ -1,15 +1,31 @@
-import json, sys, os
-sys.path.insert(0, "robots")
-os.environ.setdefault("DME_DONNEES", "/tmp/dd")
-import robot_encyclopedie as r
-V = {v["slug"]: v for v in json.load(open("data/villes.json"))}
-actuels = {"madrid-es": "Q116170766", "shenzhen-cn": "Q28795105", "singapour-sg": "Q49755161", "bamako-ml": "Q49755115",
-           "belo-horizonte-br": "Q31859976", "salvador-br": "Q32148682", "nuremberg-de": "Q116874675", "chongqing-cn": "Q15897817",
-           "malaga-es": "Q116450968", "bakou-az": "Q31900267", "medellin-co": "Q23686302", "pudong-cn": "Q49275241"}
-for slug, q in actuels.items():
-    v = V.get(slug) or next((x for x in V.values() if x["slug"].startswith(slug.split("-")[0])), None)
-    if not v:
-        print(slug, "introuvable"); continue
-    m = r.meilleur_element(v, q)
-    f = r.traiter(v, m) if m else None
-    print(slug, v["nom"], q, "->", m, (f or {}).get("wikipedia", {}).get("titre"), (f or {}).get("altitude_m"), (f or {}).get("superficie_km2"), flush=True)
+import urllib.request, io, sys, json
+def get(u):
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "DixMilleEscales/1.0"}), timeout=90)
+        b = r.read(); print(u, "->", r.status, len(b), r.headers.get("Content-Type")); return b
+    except Exception as e:
+        print(u, "ERREUR", e); return None
+for u in ["https://population.un.org/wup/Download/Files/WUP2018-F12-Cities_Over_300K.xls",
+          "https://population.un.org/wup/assets/Download/WUP2018-F12-Cities_Over_300K.xls",
+          "https://population.un.org/wup/Download/Files/WUP2018-F22-Cities_Over_300K_Annual.xls",
+          "https://population.un.org/wup/Download/"]:
+    b = get(u)
+    if b and u.endswith(".xls"):
+        import subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "xlrd"])
+        import xlrd
+        wb = xlrd.open_workbook(file_contents=b); sh = wb.sheet_by_index(0)
+        print(sh.nrows, sh.ncols)
+        for i in range(14, 22): print(sh.row_values(i)[:12], sh.row_values(i)[-8:])
+        for i in range(sh.nrows):
+            r = sh.row_values(i)
+            if any(str(x) in ("Oslo", "Dublin", "Stockholm", "Paris", "Madrid") for x in r): print(r[:8], r[-6:])
+        break
+    if b and u.endswith("/"):
+        import re; print(sorted(set(re.findall(r'href="([^"]+\.(?:xls|xlsx|csv|zip))"', b.decode("utf-8", "ignore"))))[:40])
+q = "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q585|Q1754|Q1761|Q90|Q2807&props=claims&format=json"
+b = get(q)
+if b:
+    d = json.loads(b)["entities"]
+    for k, e in d.items():
+        l = e["claims"].get("P1082", [])
+        print(k, [(s["rank"], s["mainsnak"]["datavalue"]["value"]["amount"], [x["datavalue"]["value"]["time"][:5] for x in s.get("qualifiers", {}).get("P585", [])]) for s in l][-4:])
