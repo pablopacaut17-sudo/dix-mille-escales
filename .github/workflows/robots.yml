@@ -74,6 +74,7 @@ jobs:
           python3 robots/robot_pratique.py || true
           python3 robots/robot_langues.py || true
           python3 robots/robot_avis.py || true
+          pip install xlrd && python3 robots/robot_agglomerations.py || true
       - name: Météo et qualité de l'air
         continue-on-error: true
         run: python3 robots/robot_meteo.py
@@ -85,6 +86,7 @@ jobs:
           cout.json meteo aeroports.json.gz aeroports_meta.json journal/change.json journal/feries.json
           journal/securite.json journal/formalites.json journal/cout.json journal/meteo.json journal/aeroports.json
           urgences.json journal/urgences.json conseils journal/conseils.json pratique.json journal/pratique.json langues.json journal/langues.json avis.json journal/avis.json
+          agglomerations.json journal/agglomerations.json
 
   encyclopedie:
     needs: villes

@@ -240,6 +240,16 @@ def controler_encyclo(R, V, dossier):
         R.vu("encyclopedie")
         # Grande ville sans article Wikipédia : presque toujours rattachée à un élément Wikidata secondaire (Madrid →
         # « Ville de Madrid ») ; robot_encyclopedie la rattache par le nom (chasseur d'erreurs, 30/11/2026)
+        # Population de la ville (Wikidata) incohérente avec GeoNames : build.py l'écarte et n'affiche que GeoNames
+        # (Chongqing : la municipalité de 32 millions, grande comme l'Autriche) ; ou chiffre trop ancien (Pablo veut
+        # ville et agglomération, 30/11/2026)
+        pv = (d.get("population_ville") or {})
+        if v and isinstance(pv.get("n"), (int, float)) and v.get("population", 0) >= 20000:
+            r_ = pv["n"] / max(1, v["population"])
+            if r_ > 1.2 or r_ < 0.15:
+                R.alerte("populations", nom, f"ville {pv['n']:,} ({pv.get('an') or 'sans date'}) contre {v['population']:,} pour GeoNames : écartée".replace(",", " "))
+            elif pv.get("an") and pv["an"] < 2000:
+                R.alerte("populations", nom, f"population de la ville datée de {pv['an']}".replace(",", " "))
         if v and v.get("population", 0) >= 100000 and not d.get("wikipedia") and d.get("qid"):
             sans_article.append((v["population"], nom, d["qid"]))
         alt = d.get("altitude_m")
@@ -472,7 +482,7 @@ def jeu_demo(dossier):
     w("change.json", {"date": c.horodatage(), "taux": {"USD": 1.09, "GBP": 0.84, "JPY": 1748.1}})
     w("feries/PT.json", {"jours": [{"date": f"{AN}-12-25", "nom": "Christmas Day"}, {"date": f"{AN}-12-24", "nom": "Christmas Day"}, {"date": f"{AN}-02-30", "nom": "Carnaval"}]})
     V.append({"id": 4, "nom": "Madrid", "pays": "ES", "lat": 40.42, "lon": -3.70, "population": 3255944, "fuseau": "Europe/Madrid", "slug": "madrid-es"})
-    w("encyclo/4.json", {"qid": "Q116170766", "description": "capitale et plus grande ville d'Espagne"})
+    w("encyclo/4.json", {"qid": "Q116170766", "description": "capitale et plus grande ville d'Espagne", "population_ville": {"n": 9000000, "an": 2025}})
     w("encyclo/1.json", {"altitude_m": 9000, "superficie_km2": 100, "wikipedia": {"resume": "Lisbonne est la capitale du Portugal et la plus grande ville du pays, située sur l", "sections": {"Histoire": ""}}})
     w("lieux/0/1.json", {"ville": 1, "rayon_km": 5, "lieux": [
         {"id": "a", "nom": "Tour de Belém", "rubrique": "voir", "lat": 38.69, "lon": -9.22, "distance_km": 7.4, "site": "https://www.museusemonumentos.pt"},
@@ -487,7 +497,7 @@ def jeu_demo(dossier):
 
 ATTENDU_DEMO = {"villes", "doublons", "climat", "climat_a_recalculer", "change", "feries", "encyclopedie", "textes", "lieux_trop_loin",
                 "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates", "pratique", "formalites",
-                "encyclopedie_sans_article"}
+                "encyclopedie_sans_article", "populations"}
 
 
 # ---------------------------------------------------------------- principal

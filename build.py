@@ -609,16 +609,31 @@ def est_biographie(h):
     return isinstance(h, dict) and bool(BIO_PERSONNE.search((h.get("r") or "")[:300])) and not BIO_LIEU.search(h.get("t") or "")
 
 
+_AGGLO = {}
+
+
 def populations(v, enc):
-    """Habitants de la ville et de l'agglomération (demande de Pablo, 30/11/2026). GeoNames donne tantôt la commune,
-    tantôt l'agglomération (Oslo 1 082 575 pour ≈ 711 000 habitants dans la commune) : la population de la ville vient
-    de Wikidata (datée) quand elle est cohérente, et le chiffre GeoNames, nettement plus grand, est alors présenté
-    comme celui de l'agglomération. Renvoie {"ville", "an", "agglo"} (agglo = None si inconnue)."""
+    """Habitants de la ville et de l'agglomération (demande de Pablo, 30/11/2026).
+    Ville : Wikidata (datée) quand elle est cohérente avec GeoNames, sinon GeoNames (qui donne tantôt la commune,
+    tantôt l'agglomération : Oslo 1 082 575 pour ≈ 711 000 habitants dans la commune).
+    Agglomération : projection de l'ONU (World Urbanization Prospects, agglomérations de plus de 300 000 habitants,
+    robot_agglomerations) ; à défaut, le chiffre GeoNames quand il dépasse nettement celui de la ville.
+    Renvoie {"ville", "an", "agglo", "agglo_src"} (agglo = None si inconnue)."""
+    if "villes" not in _AGGLO:
+        d = lire("agglomerations.json") or {}
+        _AGGLO.update(villes=d.get("villes") or {}, annee=d.get("annee"))
     pg, pv = v["population"], (enc or {}).get("population_ville") or {}
     n = pv.get("n") if isinstance(pv.get("n"), (int, float)) else None
     if n and 0.15 * pg <= n <= 1.2 * pg and n >= 100:
-        return {"ville": int(n), "an": pv.get("an"), "agglo": (round(pg, -3) if pg >= 10000 else pg) if pg > 1.2 * n else None}
-    return {"ville": pg, "an": None, "agglo": None}
+        po = {"ville": int(n), "an": pv.get("an"), "agglo": None, "agglo_src": None}
+    else:
+        po = {"ville": pg, "an": None, "agglo": None, "agglo_src": None}
+    onu = _AGGLO["villes"].get(str(v["id"]))
+    if onu and onu.get("n", 0) > 1.1 * po["ville"]:
+        po.update(agglo=round(onu["n"], -3), agglo_src=f"projection ONU {_AGGLO['annee']}" if _AGGLO.get("annee") else "ONU")
+    elif po["ville"] != pg and pg > 1.2 * po["ville"]:
+        po.update(agglo=round(pg, -3) if pg >= 10000 else pg, agglo_src="GeoNames")
+    return po
 
 
 def texte_population(po):
@@ -865,7 +880,7 @@ def page_ville(v, ctx):
     po = populations(v, enc)
     facts = [("Pays", nom_pays), ("Habitants (ville)", nombre(po["ville"]) + (f' ({po["an"]})' if po["an"] else ""))]
     if po["agglo"]:
-        facts.append(("Agglomération", "≈ " + nombre(po["agglo"]) + " habitants"))
+        facts.append(("Agglomération", "≈ " + nombre(po["agglo"]) + " habitants" + (f' ({po["agglo_src"]})' if po.get("agglo_src") else "")))
     facts += [("Rang dans le guide", f'{nombre(v["rang"])}ᵉ ville'),
              ("Heure locale", f'<span data-tz="{E(v["fuseau"])}">–</span>'), ("Décalage", f'<span data-offset="{E(v["fuseau"])}">–</span>'),
              ("Saison", f'<span data-season="{v["lat"]}">–</span>'),
@@ -2125,6 +2140,7 @@ def main():
 
     # Page Sources
     sources = [("GeoNames", "https://www.geonames.org/", "Liste des villes, population, coordonnées, fuseaux horaires", "CC BY 4.0"),
+               ("Nations unies, World Urbanization Prospects 2018", "https://zenodo.org/records/10475196", "Population des agglomérations de plus de 300 000 habitants (projections)", "CC BY 3.0 IGO"),
                ("OpenStreetMap", "https://www.openstreetmap.org/copyright", "Lieux, adresses, horaires", "© contributeurs OpenStreetMap, ODbL"),
                ("Open-Meteo", "https://open-meteo.com/", "Prévisions météo", "CC BY 4.0"),
                ("Nager.Date", "https://date.nager.at/", "Jours fériés", "Données publiques"),

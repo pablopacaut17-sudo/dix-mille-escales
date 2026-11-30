@@ -15,6 +15,7 @@ Outils :
 | 28/11/2026 | Afrique + Amérique du Sud | monuments très connus (monde) | types variés (visa, heure, climat, prix, langue, hauteur) |
 | 29/11/2026 | Asie (fait) | sites antiques + Asie (fait) | jours fériés, change, sécurité, prises (fait) |
 | 30/11/2026 | Europe (hors France) (fait) | stades, gares, ponts d'Europe (fait) | comparaisons de villes, alentours, rayon (fait) |
+| chaque jour | populations (rapport « populations ») | | « combien d’habitants à … » (1 ou 2) |
 | ensuite | France et outre-mer | musées, cathédrales (France) | questions de lecteurs (reponses.json) |
 | ensuite | Amérique du Nord, Océanie | ponts, tours, gratte-ciel | lieux ambigus, homonymes |
 
@@ -162,9 +163,13 @@ Reste à faire (prochains passages) :
 - Populations : Pablo veut **la ville et l’agglomération** (30/11). Fait le soir même : population de la ville tirée de
   Wikidata (P1082, datée ; robot_encyclopedie, ≈ 20 min par nuit pour les fiches déjà faites), chiffre GeoNames présenté
   comme agglomération quand il dépasse la ville de plus de 20 % (Oslo 711 300 en 2023, ≈ 1 083 000 avec l’agglomération).
-  Limite : sans source d’agglomérations, Paris n’affiche que la ville (2,1 millions). Source envisagée : ONU, World
-  Urbanization Prospects (fichier des agglomérations de plus de 300 000 habitants, copie sur Zenodo, enregistrement
-  10475196) ; la sonde depuis GitHub Actions a été refusée dans cette session : à faire avec l’accord de Pablo.
+  Agglomérations (accord de Pablo, 30/11 au soir) : robots/robot_agglomerations.py, ONU World Urbanization Prospects
+  2018 (1 860 agglomérations de plus de 300 000 habitants, projection de l’année, copie Zenodo 10475196, CC BY 3.0 IGO),
+  lancé avec les robots « base » (tous les 90 jours). Testé depuis GitHub : 1 799 rattachées (Paris ≈ 11,4 M, Lyon 1,8 M,
+  Tokyo 37 M, Osaka « Kinki » 18,9 M) ; 52 sans ville du guide (petites villes chinoises). En Chine, GeoNames donne la
+  préfecture (Chongqing 22 M > agglomération 18,5 M) : l’agglomération n’est alors pas affichée.
+  Contrôle quotidien : robot_controle « populations » (population Wikidata écartée ou datée d’avant 2000) ; à relire
+  chaque jour avec le rapport.
 - Alentours des grandes villes trop proches et peu parlants (Munich : « Museum Peter Gehring » à 7,5 km ; Barcelone :
   sentiers à 7,8 km) au lieu des vraies excursions (Neuschwanstein, Montserrat…) : revoir la sélection des alentours.
 - Grands chiffres des lieux (robot_chiffres) : aucun passage enregistré → pas de capacité des stades ni de fréquentation
