@@ -2,6 +2,16 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 30 novembre 2026
+- Compteur : 156 037 588 informations (+6 655 181 depuis le relevé précédent, rapport du matin n° 16 ; effet du retraitement de toutes les régions OpenStreetMap la nuit du 29/11 avec sport, quartiers et aires de jeux). Taille du site : 802 Mo sur 1 024 Mo.
+- Questions de lecteurs : aucune issue « Question » ouverte. Réponses de l'IA : 0 à vérifier. Questions sans réponse : 4 traitées (gare de Lyon : déjà dans reponses.json ; « enfants à Paris » et « fauteuil à Paris » : posées avant la mise en ligne des questions du 29/11, désormais traitées par la boîte ; « hauteur du Saut de la Cuve à Épinal » : réponse ajoutée, le site est à Gérardmer/Xonrupt-Longemer et aucune source officielle ne donne de hauteur).
+- Réparation 1 : robot Chiffres en échec chaque semaine (« invalid literal for int() : 'http' ») : une date Wikidata « inconnue » arrive sous forme d'adresse genid ; année lue prudemment (annee()).
+- Réparation 2 : robot Fêtes à 0 fête, 1 lot en échec chaque nuit (erreur 504 sur le lot des grandes villes) : un lot refusé est réessayé en petits lots de 10.
+- Robot testeur (issue 15) : 2 « erreurs » tirées au hasard (SuperSplash 24 m / 24,1 m, Mil Mi-8 5,6 m / 5,7 m) venaient du testeur : round() de Python arrondit au pair, le site au supérieur. nombre() aligné sur Math.round. Les 2 erreurs du 29/11 (jours fériés de Séoul en coréen, visa Thaïlande) étaient déjà corrigées par le chasseur d'erreurs.
+- Santé : 4 robots Lieux à « 0 région » = normal (toutes les régions retraitées le 29/11 en version 4) ; Rédaction de nouveau en marche (80 villes, 0 échec, clé acceptée).
+- Eaux de baignade (feuille de route) : sonde lancée depuis GitHub Actions : les serveurs ArcGIS de l'EEA (water. et marine.discomap) ne répondent pas depuis GitHub → robot impossible par cette voie ; pistes notées dans la feuille de route. Une branche « amelioration-diag » reste sur le dépôt (suppression refusée depuis cette tâche ; sans effet).
+- Chantier du jour (Regard du voyageur : personnes âgées, petit budget, familles) : toilettes publiques et points d'eau potable (OpenStreetMap, même sans nom, VERSION_FILTRES 4 → 5 : retraitement de toutes les régions la nuit prochaine) ; affichés dans la fiche (section « … et commodités ») ; questions « toilettes publiques à X », « toilettes près de <lieu> » (gratuites, en fauteuil, table à langer), « où remplir ma gourde à X », « musées gratuits à X ». Poids limité : 10 toilettes et 5 points d'eau par fiche. Seuls les champs affichés sont comptés. Tests : robot_lieux --demo, repartir() de robot_osm sur des points factices, build --limite 50 (fiche de Tokyo vérifiée), boîte à questions testée sous node. 2 questions fixes ajoutées au testeur.
+
 ## 29 novembre 2026
 - Compteur : 151 755 144 informations au dernier relevé (rapport du matin du 28/11 ; celui du 29/11 n'était pas encore passé à 7 h 20 UTC). Taille du site : 741 Mo sur 1 024 Mo (publication de 00 h 20 UTC ; les fichiers des villes restent sur le site principal depuis l'urgence du 28/11).
 - Questions de lecteurs : aucune issue « Question » ouverte. Réponses de l'IA : 0 à vérifier, 0 question sans réponse (data/ia-a-verifier.json du 28/11 ; le robot du 29/11 n'était pas encore passé).

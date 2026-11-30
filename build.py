@@ -731,6 +731,9 @@ def page_ville(v, ctx):
     tous = rubs["lieux"] if rubs else []
     quartiers = sorted([f for f in tous if f["rubrique"] == "quartiers"], key=lambda f: (f.get("distance_km", 99), f["nom"]))
     tous = [f for f in tous if f["rubrique"] != "quartiers"]  # les quartiers ne sont pas des adresses : liste compacte à part
+    # Toilettes publiques et eau potable (30/11/2026) : les plus proches du centre, en liste compacte à part (ni rubrique ni carte)
+    pratique_ = [f for f in tous if f["rubrique"] == "pratique"]
+    tous = [f for f in tous if f["rubrique"] != "pratique"]
     lieux = [f for f in tous if f["rubrique"] != "alentours"]
     essentiels = {}
     essentiels["_types_sport"] = ("Magasin de sport", "Magasin d’outdoor (randonnée, camping)", "Magasin de vélos", "Centre sportif",
@@ -746,6 +749,14 @@ def page_ville(v, ctx):
             essentiels[cle_] = [{k: f[k] for k in ("nom", "type", "lat", "lon", "distance_km", "direction") if f.get(k) not in (None, "")}
                              for f in l_[:20]]
             essentiels["nb_" + cle_] = len(l_)
+    infos_pratique = 0
+    for cle_, type_, n_max in (("toilettes", "Toilettes publiques", 10), ("eau_potable", "Eau potable", 5)):  # peu, pour le poids du site
+        l_ = sorted([f for f in pratique_ if f["type"] == type_], key=lambda f: f.get("distance_km", 99))
+        if l_:
+            essentiels[cle_] = [{k: (round(f[k], 5) if k in ("lat", "lon") else f[k]) for k in ("nom", "lat", "lon", "distance_km", "direction", "payant", "fauteuil", "table_a_langer", "horaires")
+                                 if f.get(k) not in (None, "") and not (k == "nom" and f[k] == type_)} for f in l_[:n_max]]
+            essentiels["nb_" + cle_] = len(l_)
+            infos_pratique += sum(len(x) for x in essentiels[cle_])  # chaque champ affiché (position, gratuit, fauteuil, table à langer…)
     if quartiers:
         vus_ = set()
         q_ = [f for f in quartiers if not (f["nom"].lower() in vus_ or vus_.add(f["nom"].lower()))]
@@ -816,7 +827,7 @@ def page_ville(v, ctx):
         + infos_histoires(tous, ctx)
     total_infos = infos_base + sum(f["infos"] + (2 if f.get("distance_km") else 0) for f in tous) + (len(meteo["jours"]) * 4 if meteo else 0) + (len(feries["jours"]) * 2 if feries else 0)
     dec_html, dec_infos = decouvertes(v, ctx)
-    total_infos += dec_infos
+    total_infos += dec_infos + infos_pratique
     coords = (f'{abs(v["lat"]):.2f}° {"N" if v["lat"] >= 0 else "S"} / {abs(v["lon"]):.2f}° {"E" if v["lon"] >= 0 else "O"}').replace(".", ",")
     badge = f'<span class="badge">{NIVEAUX[v["niveau"]]}</span>' if v["niveau"] == "phare" else ""
 
@@ -1112,8 +1123,22 @@ def page_ville(v, ctx):
         if essentiels.get(cle_):
             n_ = essentiels["nb_" + cle_]
             blocs_q.append(f'<p class="lead"><b>{titre_}</b> ({n_}) : ' + ", ".join(E(x["nom"]) for x in essentiels[cle_][:15]) + (" …" if n_ > 15 else "") + "</p>")
+    for cle_, titre_ in (("toilettes", "Toilettes publiques"), ("eau_potable", "Points d’eau potable")):
+        l_ = essentiels.get(cle_)
+        if l_:
+            n_ = essentiels["nb_" + cle_]
+            det_ = []
+            if cle_ == "toilettes":
+                for k_, lib_ in (("payant", "gratuite"), ("fauteuil", "accessible en fauteuil"), ("table_a_langer", "avec table à langer")):
+                    m_ = sum(1 for x in l_ if x.get(k_) == ("non" if k_ == "payant" else "oui"))
+                    if m_:
+                        det_.append(f"{m_} " + (lib_.replace("gratuite", "gratuites").replace("accessible ", "accessibles ") if m_ > 1 else lib_))
+            proche_ = l_[0]
+            blocs_q.append(f'<p class="lead"><b>{titre_}</b> ({n_}) : {"la plus proche" if cle_ == "toilettes" else "le plus proche"} du centre à {str(proche_.get("distance_km", 0)).replace(".", ",")} km'
+                           + (f" {E(proche_['direction'])}" if proche_.get("direction") and proche_.get("distance_km", 0) >= 0.3 else "")
+                           + (f" ; parmi les {len(l_)} plus proches : " + ", ".join(det_) if det_ else "") + ". Demandez « " + ("toilettes" if cle_ == "toilettes" else "point d’eau potable") + " près de… » dans la boîte à questions.</p>")
     if blocs_q:
-        corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport et quartiers</h2>' + "".join(blocs_q)
+        corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport, quartiers et commodités</h2>' + "".join(blocs_q)
                      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p></section>')
 
     # Patrimoine

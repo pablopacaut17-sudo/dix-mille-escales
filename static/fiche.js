@@ -128,9 +128,17 @@
     }
     try {
     var ESS = [['plages', 'Plages et baignade'], ['marches', 'Marchés'], ['randonnees', 'Sentiers de randonnée'], ['sport', 'Sport (magasins, salles, piscines, vélos)'], ['quartiers', 'Quartiers']].filter(function (x) { return d[x[0]] && d[x[0]].length; });
-    if (ESS.length) h += sec('essentiels', 'Plages, marchés, randonnées, sport et quartiers', ESS.map(function (x) {
+    var COM = [['toilettes', 'Toilettes publiques'], ['eau_potable', 'Points d’eau potable']].filter(function (x) { return d[x[0]] && d[x[0]].length; });
+    if (ESS.length || COM.length) h += sec('essentiels', 'Plages, marchés, randonnées, sport, quartiers et commodités', ESS.map(function (x) {
       var n = d['nb_' + x[0]] || d[x[0]].length;
       return '<p class="lead"><b>' + x[1] + '</b> (' + nb(n) + ') : ' + d[x[0]].slice(0, 15).map(function (f) { return E(f.nom) + (x[0] === 'sport' && f.type ? ' <span class="d">(' + E(f.type.toLowerCase()) + ')</span>' : '') + (f.distance_km > 3 && f.direction ? ' <span class="d">(' + String(f.distance_km).replace('.', ',') + ' km ' + E(f.direction) + ')</span>' : ''); }).join(', ') + (n > 15 ? ' …' : '') + '</p>';
+    }).join('') + COM.map(function (x) {
+      var l = d[x[0]], p = l[0], det = [];
+      if (x[0] === 'toilettes') [['payant', 'non', 'gratuite'], ['fauteuil', 'oui', 'accessible en fauteuil'], ['table_a_langer', 'oui', 'avec table à langer']].forEach(function (k) {
+        var m = l.filter(function (f) { return f[k[0]] === k[1]; }).length; if (m) det.push(m + ' ' + (m > 1 ? k[2].replace('gratuite', 'gratuites').replace('accessible ', 'accessibles ') : k[2]));
+      });
+      return '<p class="lead"><b>' + x[1] + '</b> (' + nb(d['nb_' + x[0]] || l.length) + ') : ' + (x[0] === 'toilettes' ? 'la plus proche' : 'le plus proche') + ' du centre à ' + String(p.distance_km || 0).replace('.', ',') + ' km' + (p.direction && p.distance_km >= 0.3 ? ' ' + E(p.direction) : '')
+        + (det.length ? ' ; parmi les ' + l.length + ' plus proches : ' + det.join(', ') : '') + '. Demandez « ' + (x[0] === 'toilettes' ? 'toilettes' : 'point d’eau potable') + ' près de… » dans la boîte à questions.</p>';
     }).join('') + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p>');
     } catch (e3) {}
     if (!tous.length) {

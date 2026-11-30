@@ -309,6 +309,16 @@
       return 'Avec des enfants ' + aV(d.nom) + ', ' + cpt(tot, 'idée de sortie recensée', 'idées de sortie recensées') + ' par OpenStreetMap :' + h
         + '<p class="note">Horaires et tarifs à vérifier sur place. ♿ = accessible en fauteuil.</p>' + lien(d, 'faire', 'Voir toutes les activités');
     }
+    if (/ (gratuite?s?|gratos|sans payer|entree libre|free) /.test(n) && / (musees?|visites?|visiter|voir|faire|sorties?|monuments?|activites?|que faire) /.test(n)) {
+      var gr = (L || []).filter(function (f) { return f.payant === 'non' && /^(voir|faire|alentours)$/.test(f.rubrique); });
+      var pay = (L || []).filter(function (f) { return f.payant === 'oui' && /^(voir|faire)$/.test(f.rubrique); }).length;
+      var parcs = (L || []).filter(function (f) { return !f.payant && /^(Parc|Jardin|Belvédère|Plage)$/.test(f.type) && f.rubrique !== 'alentours'; });
+      if (gr.length) h += '<p><b>Signalés gratuits</b> (' + gr.length + ')</p>' + liste(gr.slice(0, 10), ligne);
+      if (parcs.length) h += '<p><b>Généralement en accès libre</b> : parcs, jardins, belvédères et plages (' + parcs.length + ')</p>' + liste(parcs.slice(0, 6), ligne);
+      if (!h) return manque(d, 'les visites gratuites');
+      return 'Visites et sorties gratuites ' + aV(d.nom) + ' d’après OpenStreetMap' + (pay ? ' (' + cpt(pay, 'autre lieu est signalé payant', 'autres lieux sont signalés payants') + ')' : '') + ' :' + h
+        + '<p class="note">Gratuité déclarée par les contributeurs d’OpenStreetMap : elle peut ne concerner que les collections permanentes ou certains jours. À vérifier avant de partir.</p>';
+    }
     if (/ (fauteuils?|handicap|handicapes?|pmr|mobilite reduite|personnes a mobilite|accessibles? aux? (personnes|handicap)) /.test(n)) {
       var ok = (L || []).filter(function (f) { return f.fauteuil === 'oui'; }), part = (L || []).filter(function (f) { return f.fauteuil === 'partiel'; });
       if (!ok.length && !part.length) return 'Aucun lieu de la fiche ' + deV(d.nom) + ' n’est encore signalé accessible en fauteuil dans OpenStreetMap. Cette information est ajoutée lieu par lieu par les contributeurs : renseignez-vous auprès de chaque lieu.' + lien(d);
@@ -323,6 +333,32 @@
         + '<p class="note">Information déclarée par les contributeurs d’OpenStreetMap, à confirmer auprès du lieu avant de vous déplacer.</p>';
     }
     return '';
+  }
+  /* « Toilettes publiques à Lyon », « toilettes près de la tour Eiffel », « où boire de l’eau potable à Rome » (30/11/2026) :
+     les plus proches du centre (ou du lieu nommé) parmi celles de la fiche (OpenStreetMap), avec gratuité, accès en fauteuil et table à langer. */
+  function commodites(q, d, f) {
+    var n = ' ' + norm(q) + ' ', eau = !/ robinet /.test(n) && (/ (fontaines? (a eau|d eau|publiques?|pour boire)|points? d eau|gourdes?|(ou|trouver) (boire )?de l eau) /.test(n) || (/ eau potable /.test(n) && / (ou|pres|proche|proches|autour|trouver) /.test(n)));
+    if (!eau && !/ (toilettes?|wc|w c|sanitaires?|pipi|urinoirs?|table a langer|changer (un|mon|le) bebe) /.test(n)) return '';
+    var cle = eau ? 'eau_potable' : 'toilettes', l = (d[cle] || []).slice(), quoi = eau ? 'point d’eau potable' : 'toilettes publiques';
+    if (!l.length) return 'Aucun ' + (eau ? 'point d’eau potable' : 'lieu de toilettes publiques') + ' n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (ou les robots ne sont pas encore passés). Les gares, centres commerciaux et musées en ont généralement.' + lien(d);
+    var o = f && f.lat != null ? f : d, de = f && f.lat != null ? 'de ' + E(f.nom) : 'du centre ' + deV(d.nom);
+    l.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+    var bebe = / (table a langer|changer (un|mon|le) bebe|bebes?) /.test(n), grat = / (gratuite?s?|sans payer) /.test(n), pmr = / (fauteuils?|handicap|pmr|accessibles?) /.test(n);
+    var filtre = l.filter(function (x) { return (!bebe || x.table_a_langer === 'oui') && (!grat || x.payant === 'non') && (!pmr || x.fauteuil === 'oui'); });
+    var note = '';
+    if (filtre.length) l = filtre; else if (bebe || grat || pmr) note = '<p>Aucune n’est signalée ' + (bebe ? 'avec table à langer' : grat ? 'gratuite' : 'accessible en fauteuil') + ' parmi celles que nous connaissons : voici les plus proches.</p>';
+    l.sort(function (a, b) { return a._d - b._d; });
+    var h = (eau ? 'Points d’eau potable' : 'Toilettes publiques') + ' les plus proches ' + de + ' (' + cpt(d['nb_' + cle] || l.length, 'recensé' + (eau ? '' : 'e'), 'recensé' + (eau ? 's' : 'es')) + ' ' + aV(d.nom) + ') :' + note
+      + liste(l.slice(0, 6), function (x) {
+        var m = x._d < 1 ? Math.max(10, Math.round(x._d * 100) * 10) + ' m' : virg(Math.round(x._d * 10) / 10) + ' km', det = [];
+        if (x.payant === 'non') det.push('gratuit'); else if (x.payant === 'oui') det.push('payant');
+        if (x.fauteuil === 'oui') det.push('accessible en fauteuil'); else if (x.fauteuil === 'partiel') det.push('accès partiel en fauteuil');
+        if (x.table_a_langer === 'oui') det.push('table à langer');
+        if (x.horaires) det.push(x.horaires === '24/7' ? 'ouvert 24 h/24' : 'horaires : ' + E(x.horaires));
+        return '<b>' + (x.nom ? E(x.nom) : m) + '</b>' + (x.nom ? ', ' + m : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '')
+          + ' · <a href="https://www.openstreetmap.org/?mlat=' + x.lat + '&mlon=' + x.lon + '#map=19/' + x.lat + '/' + x.lon + '" target="_blank" rel="noopener">voir sur la carte</a>';
+      });
+    return h + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Ouverture et propreté à vérifier sur place.</p>';
   }
   /* « Que faire en 2 jours à Lisbonne ? » : programme jour par jour à partir des lieux à voir de la fiche,
      regroupés par proximité (un quartier par jour), avec une adresse pour manger près de chaque étape. Rien n'est stocké. */
@@ -806,7 +842,9 @@
             var gen = rk && f && /^(the |l |le |la )?(hotel|hostel|auberge|appartement|gare|centre)( (hotel|hostel))?$/.test(norm(f.nom).trim());
             if (gen) f = null;
             if (rk) { rep.innerHTML = tete + (gen ? '<p>Donnez le nom de votre hôtel (« autour de l’hôtel Avenida ») pour chercher autour de lui ; en attendant, voici les adresses autour du centre.</p>' : '') + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
-            var th = !f || / (enfants?|famille) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
+            var cm = commodites(q, d, f);
+            if (cm) { rep.innerHTML = tete + cm + boutonIA(q, d, 1) + '</div>'; return; }
+            var th = !f || / (enfants?|famille|gratuite?s?) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
             if (th) { rep.innerHTML = tete + th + boutonIA(q, d, 1) + '</div>'; return; }
             if (f) {
               rep.innerHTML = tete + repLieu(f, d) + (/^(Plage|Plage aménagée|Baignade)$/.test(f.type) ? '<div class="q-plage"><p>Conditions en ce moment…</p></div>' : '') + boutonIA(q, d, 1) + '</div>';

@@ -77,6 +77,7 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "suburb": ("Quartier", "quartiers"), "neighbourhood": ("Quartier", "quartiers"), "quarter": ("Quartier", "quartiers"),
         "hospital": ("Hôpital", "sante"), "clinic": ("Clinique", "sante"), "pharmacy": ("Pharmacie", "sante"),
         "doctors": ("Médecin", "sante"), "dentist": ("Dentiste", "sante"),
+        "toilets": ("Toilettes publiques", "pratique"), "drinking_water": ("Eau potable", "pratique"),
         "station": ("Gare ou station", "bouger"), "bus_station": ("Gare routière", "bouger"), "ferry_terminal": ("Terminal de ferry", "bouger")}
 CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport")
 DIRECTIONS = ["au nord", "au nord-est", "à l’est", "au sud-est", "au sud", "au sud-ouest", "à l’ouest", "au nord-ouest"]
@@ -91,7 +92,8 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
-          "site", "telephone", "fauteuil", "terrasse")
+          "site", "telephone", "fauteuil", "terrasse", "table_a_langer")
+COMMODITES = {"toilets", "drinking_water"}  # toilettes publiques et points d'eau potable (30/11/2026) : gardés même sans nom
 
 
 def rayon_km(v):
@@ -167,6 +169,10 @@ def normaliser(el, date, v=None, alentours=False):
     nom = t.get("name:fr") or t.get("name")
     lat = el["lat"] if "lat" in el else el.get("center", {}).get("lat")
     lon = el["lon"] if "lon" in el else el.get("center", {}).get("lon")
+    if cle in COMMODITES:
+        if t.get("access") in ("private", "no", "customers", "permit") or t.get("drinking_water") == "no":
+            return None  # toilettes réservées aux clients d'un café, eau non potable : inutiles au voyageur
+        nom = t.get("name:fr") or t.get("name") or TYPE[cle][0]
     if not cle or not nom or lat is None:
         return None
     if t.get("access") in ("private", "no", "customers") and cle in ("swimming_pool", "sports_centre", "fitness_centre", "climbing", "stadium", "playground"):
@@ -192,6 +198,8 @@ def normaliser(el, date, v=None, alentours=False):
          "fauteuil": {"yes": "oui", "limited": "partiel", "no": "non"}.get(t.get("wheelchair"), ""),
          "terrasse": {"yes": "oui", "no": "non"}.get(t.get("outdoor_seating"), ""),
          "wikidata": t.get("wikidata", ""), "patrimoine_mondial": t.get("heritage") == "1", "verifie_le": date}
+    if cle == "toilets" and t.get("changing_table") in ("yes", "no"):
+        f["table_a_langer"] = "oui" if t["changing_table"] == "yes" else "non"
     if rubrique == "sante" and t.get("emergency") in ("yes", "no"):
         f["urgences"] = "oui" if t["emergency"] == "yes" else "non"  # service d'urgences ouvert au public
     if v is not None:
@@ -224,9 +232,14 @@ def demo_elements(v):
           ("tourism", "hotel", "Hôtel Modèle", {"stars": "3", "addr:street": "Avenida Exemplo", "addr:housenumber": "100"}),
           ("leisure", "park", "Parc Exemple", {}),
           ("leisure", "playground", "Aire de jeux Exemple", {"wheelchair": "limited"}),
-          ("shop", "books", "Librairie Fictive", {"opening_hours": "Mo-Sa 10:00-19:00"})]
+          ("shop", "books", "Librairie Fictive", {"opening_hours": "Mo-Sa 10:00-19:00"}),
+          ("tourism", "museum", "Musée Gratuit Exemple", {"fee": "no"}),
+          ("amenity", "toilets", None, {"fee": "no", "wheelchair": "yes", "changing_table": "yes", "opening_hours": "24/7"}),
+          ("amenity", "toilets", "Toilettes du Marché", {"fee": "yes"}),
+          ("amenity", "toilets", None, {"access": "customers"}),
+          ("amenity", "drinking_water", None, {})]
     return [{"type": "node", "id": i, "lat": v["lat"] + (i % 3 - 1) * 0.006, "lon": v["lon"] + (i % 4 - 1.5) * 0.007,
-             "tags": dict(t, **{k: val, "name": n})} for i, (k, val, n, t) in enumerate(ex, 1)]
+             "tags": dict(t, **{k: val}, **({"name": n} if n else {}))} for i, (k, val, n, t) in enumerate(ex, 1)]
 
 
 def demo_alentours(v):

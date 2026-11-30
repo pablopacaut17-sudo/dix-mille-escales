@@ -25,7 +25,7 @@ import robot_lieux as L
 INDEX = "https://download.geofabrik.de/index-v1-nogeom.json"
 COMPOSITES = {"alps", "britain-and-ireland", "dach", "us-midwest", "us-northeast", "us-pacific", "us-south", "us-west"}
 FREQUENCE_JOURS = 7
-VERSION_FILTRES = 4  # 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
+VERSION_FILTRES = 5  # 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
 TRAVAIL = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "osm")
 FILTRES = [
     "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal,bicycle_rental",
@@ -38,8 +38,10 @@ FILTRES = [
     "nwr/landuse=winter_sports", "nwr/boundary=national_park,protected_area", "nwr/railway=station", "nwr/heritage=1",
     "r/route=hiking",
     "nwr/amenity=hospital,clinic,pharmacy,doctors,dentist,embassy", "nwr/office=diplomatic",
+    "nwr/amenity=toilets,drinking_water",
     "r/route=bus,trolleybus,tram,subway,light_rail,monorail,ferry,train",
 ]
+COMMODITES = ("toilets", "drinking_water")  # gardées même sans nom (toilettes publiques, eau potable)
 MODES = {"bus": "bus", "trolleybus": "bus", "tram": "tram", "subway": "metro", "light_rail": "tram", "monorail": "metro", "ferry": "ferry", "train": "train"}
 PAYS_REPRESENTES = {"FR", "BE", "CH", "CA"}  # ambassades et consulats recherchés
 
@@ -154,12 +156,12 @@ def lire_lieux(fichier):
 
     class Elements(osmium.SimpleHandler):
         def node(self, n):
-            if len(n.tags) and "name" in n.tags:
+            if len(n.tags) and ("name" in n.tags or n.tags.get("amenity") in COMMODITES):
                 t = {k.k: k.v for k in n.tags}
                 points.append(("node", n.id, n.location.lat, n.location.lon, t))
 
         def way(self, w):
-            utile = "name" in w.tags
+            utile = "name" in w.tags or w.tags.get("amenity") in COMMODITES
             if not utile and w.id not in membres:
                 return
             try:
@@ -255,10 +257,13 @@ def ecrire(accu, part, date):
         fusion.update(lieux)
         liste = list(fusion.values())
         autour = sorted([f for f in liste if f["rubrique"] == "alentours"], key=lambda f: f.get("distance_km", 99))[:300]
-        urbains = [f for f in liste if f["rubrique"] != "alentours"]
+        urbains = [f for f in liste if f["rubrique"] not in ("alentours", "pratique")]
+        pratique = []
+        for t_ in ("Toilettes publiques", "Eau potable"):  # les 60 plus proches du centre suffisent (poids des données)
+            pratique += sorted([f for f in liste if f["rubrique"] == "pratique" and f["type"] == t_], key=lambda f: f.get("distance_km", 99))[:60]
         if niveaux.get(vid) == "autre" and len(urbains) > MAX_AUTRES:  # petites villes et quartiers : les plus complets
             urbains = sorted(urbains, key=lambda f: -f["infos"])[:MAX_AUTRES]
-        liste = urbains + autour
+        liste = urbains + pratique + autour
         c.ecrire_gz(f"lieux/osm-{part}/{vid}.json.gz", {"ville": vid, "date": date, "source": "OpenStreetMap (Geofabrik)",
                                                          "rayon_km": rayons.get(vid, (3, 30))[0], "rayon_alentours_km": rayons.get(vid, (3, 30))[1],
                                                          "lieux": liste})
