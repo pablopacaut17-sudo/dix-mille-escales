@@ -300,6 +300,24 @@ def traiter(v, qid):
         k = UNITES_LONGUEUR.get(alt.get("unit", "").rsplit("/", 1)[-1])
         if k:
             fiche["altitude_m"] = round(float(alt["amount"]) * k)
+    # Population de la ville elle-même (commune), datée : GeoNames donne souvent celle de l'agglomération (Oslo
+    # 1 082 575 au lieu de ≈ 720 000). Valeur « préférée » de Wikidata, sinon la plus récente (Pablo veut les deux :
+    # ville et agglomération, 30/11/2026).
+    pops = []
+    for val, qual, rang in valeurs(cl, "P1082"):
+        try:
+            n = round(float(val["amount"]))
+        except (TypeError, KeyError, ValueError):
+            continue
+        an = None
+        for qv in qual.get("P585", []):
+            m = re.match(r"[+](\d{4})", (qv.get("datavalue", {}).get("value") or {}).get("time", ""))
+            an = int(m.group(1)) if m else an
+        pops.append((rang == "preferred", an or 0, n))
+    if pops:
+        _, an, n = max(pops)
+        if n > 0:
+            fiche["population_ville"] = {"n": n, "an": an or None}
     sup = premier("P2046")
     if isinstance(sup, dict):
         k = UNITES_SURFACE.get(sup.get("unit", "").rsplit("/", 1)[-1])
@@ -400,7 +418,7 @@ def traiter(v, qid):
 def demo(v):
     t = "Texte d’exemple produit en mode démo. Sur le vrai site, cette section reprend l’article Wikipédia de la ville. "
     return {"qid": "Q0", "date": c.horodatage(), "description": "ville d’exemple (mode démo)", "fondation": "VIIIᵉ siècle av. J.-C.",
-            "altitude_m": 45, "superficie_km2": 100.1, "surnoms": ["La ville aux exemples"], "anciens_noms": ["Exemplum"],
+            "altitude_m": 45, "superficie_km2": 100.1, "population_ville": {"n": 545000, "an": 2021}, "surnoms": ["La ville aux exemples"], "anciens_noms": ["Exemplum"],
             "fondateurs": [], "eaux": ["Fleuve d’exemple"], "jumelages": ["Ville jumelle A", "Ville jumelle B", "Ville jumelle C"],
             "maire": "Maire d’exemple", "site_officiel": "https://exemple.org",
             "evenements": [{"nom": "Fondation d’exemple", "date": "1147", "an": 1147}, {"nom": "Grand événement d’exemple", "date": "1 novembre 1755", "an": 1755},
@@ -411,6 +429,48 @@ def demo(v):
                           "sections": {"histoire": {"titre": "Histoire", "texte": (t * 4 + "\n\n") * 3},
                                        "culture": {"titre": "Culture", "texte": t * 3},
                                        "gastronomie": {"titre": "Gastronomie", "texte": t * 2}}}}
+
+
+def completer_populations(V, duree_s):
+    """Ajoute la population de la ville (Wikidata P1082, datée) aux fiches déjà faites qui ne l'ont pas encore, par
+    paquets de 200 villes (SPARQL), les plus peuplées d'abord ; les fiches refaites la reçoivent de toute façon."""
+    t0, faites = time.monotonic(), 0
+    a_faire = []
+    for v in sorted(V, key=lambda v: -v["population"]):
+        f = c.lire(f"encyclo/{v['id']}.json")
+        if f and f.get("qid", "Q0") != "Q0" and "population_ville" not in f and "population_lue" not in f:
+            a_faire.append((v, f))
+    for i in range(0, len(a_faire), 200):
+        if time.monotonic() - t0 > duree_s:
+            break
+        lot = a_faire[i:i + 200]
+        rep = sparql("SELECT ?item ?pop ?date ?rang WHERE { VALUES ?item { %s } ?item p:P1082 ?st . ?st ps:P1082 ?pop ; "
+                     "wikibase:rank ?rang . FILTER(?rang != wikibase:DeprecatedRank) OPTIONAL { ?st pq:P585 ?date } }"
+                     % " ".join("wd:" + f["qid"] for _, f in lot))
+        if rep is None:
+            break
+        meilleur = {}
+        for r in rep:
+            q = qid_de(r["item"]["value"])
+            try:
+                n = round(float(r["pop"]["value"]))
+            except ValueError:
+                continue
+            an = int(r["date"]["value"][:4]) if r.get("date", {}).get("value", "")[:4].isdigit() else 0
+            cle = (r["rang"]["value"].endswith("PreferredRank"), an, n)
+            if n > 0 and cle > meilleur.get(q, (False, -1, 0)):
+                meilleur[q] = cle
+        for v, f in lot:
+            x = meilleur.get(f["qid"])
+            if x:
+                f["population_ville"] = {"n": x[2], "an": x[1] or None}
+            else:
+                f["population_lue"] = True
+            c.ecrire(f"encyclo/{v['id']}.json", f, compact=True)
+            faites += 1
+        time.sleep(1)
+    print(f"Population des villes (Wikidata) : {faites} fiches complétées, {max(0, len(a_faire) - faites)} restantes.")
+    return faites
 
 
 def main():
@@ -473,6 +533,7 @@ def main():
         if a_rattacher:
             print(f"{len(a_rattacher)} fiches sans article Wikipédia à rattacher à un meilleur élément.")
         lot = a_rattacher + lot[:max(0, a.max_villes - len(a_rattacher))]
+    populations = 0 if (a.demo or a.ville) else completer_populations(V, 20 * 60)
     print(f"{len(lot)} ville(s) à traiter.")
     LIMITE_S[0] = a.duree_max * 60
     table = {} if a.demo else correspondances(lot)
@@ -523,7 +584,7 @@ def main():
         if not a.demo:
             time.sleep(0.3)
     c.journal("encyclopedie", "ok" if ech == 0 else "partiel", villes_a_jour=ok, sans_wikidata=sans, echecs=ech,
-              villes_couvertes=len(suivi), rattachees_par_le_nom=rattachees, mode="démo" if a.demo else "réel")
+              villes_couvertes=len(suivi), rattachees_par_le_nom=rattachees, populations_ajoutees=populations, mode="démo" if a.demo else "réel")
     print(f"Encyclopédie : {ok} villes à jour, {sans} sans fiche Wikidata, {ech} échecs.")
 
 

@@ -159,8 +159,12 @@ fiche n’a pas d’article Wikipédia, les plus peuplées d’abord) pour suivr
 
 Reste à faire (prochains passages) :
 - Ensoleillement : trouver une source fiable (normales de stations, ou correction calibrée) pour le réafficher.
-- Populations GeoNames souvent celles de l’agglomération (Oslo 1 082 575 au lieu de ≈ 720 000 pour la commune, Dublin
-  1 024 027, Stockholm 1 515 017) : préciser « agglomération » ou prendre la population de Wikidata.
+- Populations : Pablo veut **la ville et l’agglomération** (30/11). Fait le soir même : population de la ville tirée de
+  Wikidata (P1082, datée ; robot_encyclopedie, ≈ 20 min par nuit pour les fiches déjà faites), chiffre GeoNames présenté
+  comme agglomération quand il dépasse la ville de plus de 20 % (Oslo 711 300 en 2023, ≈ 1 083 000 avec l’agglomération).
+  Limite : sans source d’agglomérations, Paris n’affiche que la ville (2,1 millions). Source envisagée : ONU, World
+  Urbanization Prospects (fichier des agglomérations de plus de 300 000 habitants, copie sur Zenodo, enregistrement
+  10475196) ; la sonde depuis GitHub Actions a été refusée dans cette session : à faire avec l’accord de Pablo.
 - Alentours des grandes villes trop proches et peu parlants (Munich : « Museum Peter Gehring » à 7,5 km ; Barcelone :
   sentiers à 7,8 km) au lieu des vraies excursions (Neuschwanstein, Montserrat…) : revoir la sélection des alentours.
 - Grands chiffres des lieux (robot_chiffres) : aucun passage enregistré → pas de capacité des stades ni de fréquentation

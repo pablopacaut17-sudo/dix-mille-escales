@@ -609,6 +609,23 @@ def est_biographie(h):
     return isinstance(h, dict) and bool(BIO_PERSONNE.search((h.get("r") or "")[:300])) and not BIO_LIEU.search(h.get("t") or "")
 
 
+def populations(v, enc):
+    """Habitants de la ville et de l'agglomération (demande de Pablo, 30/11/2026). GeoNames donne tantôt la commune,
+    tantôt l'agglomération (Oslo 1 082 575 pour ≈ 711 000 habitants dans la commune) : la population de la ville vient
+    de Wikidata (datée) quand elle est cohérente, et le chiffre GeoNames, nettement plus grand, est alors présenté
+    comme celui de l'agglomération. Renvoie {"ville", "an", "agglo"} (agglo = None si inconnue)."""
+    pg, pv = v["population"], (enc or {}).get("population_ville") or {}
+    n = pv.get("n") if isinstance(pv.get("n"), (int, float)) else None
+    if n and 0.15 * pg <= n <= 1.2 * pg and n >= 100:
+        return {"ville": int(n), "an": pv.get("an"), "agglo": (round(pg, -3) if pg >= 10000 else pg) if pg > 1.2 * n else None}
+    return {"ville": pg, "an": None, "agglo": None}
+
+
+def texte_population(po):
+    t = f'{nombre(po["ville"])} habitants' + (f' ({po["an"]})' if po.get("an") else "")
+    return t + (f', ≈ {nombre(po["agglo"])} avec l’agglomération' if po.get("agglo") else "")
+
+
 def chiffres_plausibles(f):
     """Retire d'un dictionnaire de caractéristiques les valeurs impossibles ; renvoie le nombre de valeurs retirées."""
     if not isinstance(f, dict):
@@ -831,7 +848,11 @@ def page_ville(v, ctx):
     coords = (f'{abs(v["lat"]):.2f}° {"N" if v["lat"] >= 0 else "S"} / {abs(v["lon"]):.2f}° {"E" if v["lon"] >= 0 else "O"}').replace(".", ",")
     badge = f'<span class="badge">{NIVEAUX[v["niveau"]]}</span>' if v["niveau"] == "phare" else ""
 
-    facts = [("Pays", nom_pays), ("Habitants", nombre(v["population"])), ("Rang dans le guide", f'{nombre(v["rang"])}ᵉ ville'),
+    po = populations(v, enc)
+    facts = [("Pays", nom_pays), ("Habitants (ville)", nombre(po["ville"]) + (f' ({po["an"]})' if po["an"] else ""))]
+    if po["agglo"]:
+        facts.append(("Agglomération", "≈ " + nombre(po["agglo"]) + " habitants"))
+    facts += [("Rang dans le guide", f'{nombre(v["rang"])}ᵉ ville'),
              ("Heure locale", f'<span data-tz="{E(v["fuseau"])}">–</span>'), ("Décalage", f'<span data-offset="{E(v["fuseau"])}">–</span>'),
              ("Saison", f'<span data-season="{v["lat"]}">–</span>'),
              ("Soleil aujourd’hui", f'<span data-sun="{v["lat"]},{v["lon"]}" data-suntz="{E(v["fuseau"])}">–</span>'),
@@ -851,7 +872,7 @@ def page_ville(v, ctx):
     if enc.get("superficie_km2"):
         facts.append(("Superficie", f'{str(enc["superficie_km2"]).replace(".", ",")} km²'))
         if enc["superficie_km2"] > 0.5:
-            facts.append(("Densité", f'{nombre(round(v["population"] / enc["superficie_km2"]))} habitants par km²'))
+            facts.append(("Densité", f'{nombre(round(po["ville"] / enc["superficie_km2"]))} habitants par km²'))
     if enc.get("eaux"):
         facts.append(("Au bord de", ", ".join(enc["eaux"])))
     if enc.get("maire"):
@@ -879,7 +900,7 @@ def page_ville(v, ctx):
     blason = (f'<img class="blason" src="{E(enc["blason"]["url"])}" alt="Blason de {E(v["nom"])}" loading="lazy">' if enc.get("blason") else "")
     corps = [photo + f'''<section class="hero"><p class="crumbs"><a href="../../">Accueil</a> › <a href="../../pays/#{pays.get("continent", "")}">{E(cont)}</a> › <a href="../../pays/{v["pays"].lower()}/">{E(nom_pays)}</a></p>
 <h1 class="city">{blason}{E(v["nom"])}{badge}</h1><p class="coords">{coords}{(" · " + E(v["nom_local"])) if v["nom_local"] != v["nom"] else ""}</p>
-<p class="tagline">{E(v["nom"])}, {nombre(v["population"])} habitants, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche, collectées et vérifiées automatiquement.</p></section>
+<p class="tagline">{E(v["nom"])}, {texte_population(po)}, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche, collectées et vérifiées automatiquement.</p></section>
 <section class="facts" aria-label="Fiche d’identité"><dl>{dl}</dl></section>''']
     if alerte and alerte["niveau"] >= 2:
         lib, coul = NIVEAU_ALERTE[alerte["niveau"]]
@@ -1199,6 +1220,7 @@ def page_ville(v, ctx):
                  **({"adresse": f["adresse"]} if f.get("adresse") else {})}
                 for f in sorted([f for f in lieux if f["rubrique"] == rub], key=lambda f: (-f["infos"], f["nom"]))[:n]]
     donnees = {"nom": v["nom"], "slug": v["slug"], "cc": v["pays"], "pays": nom_pays, "population": v["population"], "rang": v["rang"],
+               "pop": populations(v, enc),
                "niveau": v["niveau"], "fuseau": v["fuseau"], "lat": v["lat"], "lon": v["lon"], "distance_paris": round(d_paris),
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
@@ -1336,7 +1358,7 @@ def page_ville(v, ctx):
         ecrire_gz(f"villes/{v['slug']}/donnees.json.gz", donnees)
         leger = (f'<section class="hero"><p class="crumbs"><a href="../../">Accueil</a> › <a href="../../pays/#{pays.get("continent", "")}">{E(cont)}</a> › <a href="../../pays/{v["pays"].lower()}/">{E(nom_pays)}</a></p>'
                  f'<h1 class="city">{E(v["nom"])}</h1><p class="coords">{coords}</p>'
-                 f'<p class="tagline">{E(v["nom"])}, {nombre(v["population"])} habitants, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche.</p></section>'
+                 f'<p class="tagline">{E(v["nom"])}, {texte_population(populations(v, enc))}, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche.</p></section>'
                  f'<div id="fiche-dyn" data-slug="{v["slug"]}" data-niveau="{v["niveau"]}"><p class="note">Chargement de la fiche…</p></div>')
         return page_legere("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, leger, image=(enc.get("photo") or {}).get("url"))
     return page("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, "\n".join(corps), image=(enc.get("photo") or {}).get("url"))

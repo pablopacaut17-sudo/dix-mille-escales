@@ -558,7 +558,8 @@
         + (d.aller ? '<p>' + E(d.aller) + '</p>' : '') + lien(d, 'guide-aller', 'Voir comment s’y rendre');
     }
     if (a(/(distance|loin| km |kilometre|vol |avion|combien de temps|depuis paris|de paris)/)) return E(d.nom) + ' est à environ <b>' + nb(d.distance_paris) + ' km</b> de Paris à vol d’oiseau' + (d.distance_paris > 15500 ? ' : aucun vol ne la relie à Paris sans escale, comptez au moins ' + (Math.round(d.distance_paris / 800 + 0.5) + 2) + ' h de voyage.' : d.distance_paris > 350 ? ', soit environ ' + Math.max(1, Math.round(d.distance_paris / 800 + 0.5)) + ' h de vol sans escale.' : ', faisable en train ou en voiture.');
-    if (a(/(habitant|population|combien de personnes|taille de la ville|grande ville)/)) return E(d.nom) + ' compte <b>' + nb(d.population) + ' habitants</b> et se classe ' + nb(d.rang) + 'ᵉ ville du guide.';
+    if (a(/(habitant|population|combien de personnes|taille de la ville|grande ville)/)) return E(d.nom) + ' compte <b>' + nb(d.pop ? d.pop.ville : d.population) + ' habitants</b>' + (d.pop && d.pop.an ? ' (' + d.pop.an + ')' : '')
+      + (d.pop && d.pop.agglo ? ', et environ <b>' + nb(d.pop.agglo) + '</b> avec son agglomération' : '') + ' ; elle se classe ' + nb(d.rang) + 'ᵉ ville du guide.';
     if (a(/(voisin|proche|ville a cote)/)) return 'Villes du guide les plus proches ' + deV(d.nom) + ' :' + liste(d.proches, function (p) { return '<a href="' + root + 'villes/' + p.slug + '/">' + E(p.nom) + '</a> (' + p.km + ' km)'; });
     return null;  // pas de sujet reconnu : recherche dans les textes (voir chercherTextes)
   }
@@ -750,7 +751,7 @@
     return '<p class="q-envoi">Pas la réponse que vous cherchiez ? <a href="' + url + '" target="_blank" rel="noopener">Envoyez votre question</a> : elle sera traitée sous 24 h et sa réponse ajoutée au site (compte GitHub gratuit nécessaire).</p>';
   }
   function portrait(d) {
-    return '<b>' + E(d.nom) + '</b> (' + E(d.pays) + '), ' + nb(d.population) + ' habitants.' + (d.resume ? '<p>' + E(d.resume) + '</p>' : '')
+    return '<b>' + E(d.nom) + '</b> (' + E(d.pays) + '), ' + nb(d.pop ? d.pop.ville : d.population) + ' habitants' + (d.pop && d.pop.agglo ? ' (≈ ' + nb(d.pop.agglo) + ' avec l’agglomération)' : '') + '.' + (d.resume ? '<p>' + E(d.resume) + '</p>' : '')
       + ' Je peux vous répondre sur : visa, météo, quand partir, budget, monnaie, langue, heure, que voir, où manger, où dormir, activités, alentours, histoire, sécurité…'
       + lien(d, '', 'Ouvrir la fiche complète') + ' <span class="q-infos">' + nb(d.infos) + ' informations dans cette fiche.</span>';
   }
