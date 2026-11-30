@@ -50,6 +50,13 @@ def sparql(requete):
     return None
 
 
+def annee(texte):
+    """Année d'une date Wikidata (« 2023-01-01T00:00:00Z ») ; 0 si la date est inconnue (Wikidata renvoie alors
+    une adresse « http://www.wikidata.org/.well-known/genid/… », qui faisait planter le robot le 30/11/2026)."""
+    t = str(texte)
+    return int(t[:4]) if len(t) >= 4 and t[:4].isdigit() else 0
+
+
 def grille(villes):
     g = {}
     for v in villes:
@@ -125,7 +132,7 @@ def main():
                 if not v:
                     continue
                 x = trouves[q] = {"q": q, "t": r["l"]["value"], "s": v["slug"], "v": v["nom"], "m": {}}
-            prop, an = r["prop"]["value"], int(r["date"]["value"][:4]) if r.get("date") else 0
+            prop, an = r["prop"]["value"], annee(r.get("date", {}).get("value", ""))
             if prop == "ca":
                 x["m"]["ca"] = max(x["m"].get("ca", 0), int(val))
             elif an >= x["m"].get(prop + "_an", -1):  # la valeur la plus récente

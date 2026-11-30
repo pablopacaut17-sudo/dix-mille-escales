@@ -12,7 +12,7 @@ Deux sortes de questions :
   pip install playwright && python3 -m playwright install --with-deps chromium
   python3 tests/testeur.py --site dix-mille-escales --hasard 40
 """
-import argparse, gzip, json, os, random, re, sys, time, urllib.request
+import math, argparse, gzip, json, os, random, re, sys, time, urllib.request
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get("TESTEUR_BASE", "https://pablopacaut17-sudo.github.io/")
@@ -25,10 +25,15 @@ def lire(url, gz=False):
     return json.loads(gzip.decompress(b) if gz else b)
 
 
+def arrondi(x):  # comme Math.round du navigateur (5,65 → 5,7) : round() de Python arrondit au pair (5,65 → 5,6)
+    return math.floor(x + 0.5)
+
+
 def nombre(x):  # même présentation que le site : 58,4 m · 209 m · 1 250 m
     if x < 100:
-        return (str(round(x * 10) / 10).rstrip("0").rstrip(".") if round(x * 10) % 10 else str(int(round(x)))).replace(".", ",") + "m"
-    return f"{int(round(x)):,}".replace(",", "") + "m"
+        d = arrondi(x * 10)
+        return (str(d / 10).rstrip("0").rstrip(".") if d % 10 else str(d // 10)).replace(".", ",") + "m"
+    return f"{arrondi(x):,}".replace(",", "") + "m"
 
 
 def hasard_dme(n):

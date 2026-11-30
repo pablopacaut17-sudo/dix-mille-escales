@@ -71,10 +71,21 @@ def main():
             res = {v["id"]: [{"nom": "Festival d’exemple", "desc": "festival de musique", "depuis": "1998", "mois": "juin", "qid": "Q1"}] for v in lot}
         else:
             rep = sparql(REQUETE % " ".join("wd:" + q for q in paquet))
-            if rep is None:
-                ech += 1
+            if rep is None:  # lot trop lourd (grandes villes : erreur 504) : on réessaie en petits lots de 10
                 time.sleep(20)
-                continue
+                rep, reussis = [], []
+                for j in range(0, len(paquet), 10):
+                    r10 = sparql(REQUETE % " ".join("wd:" + q for q in paquet[j:j + 10]))
+                    if r10 is None:
+                        ech += 1
+                        time.sleep(10)
+                        continue
+                    rep += r10
+                    reussis += paquet[j:j + 10]
+                    time.sleep(2)
+                paquet = reussis
+                if not paquet:
+                    continue
             res = {}
             for r in rep:
                 v = par_qid.get(r["v"]["value"].rsplit("/", 1)[-1])
