@@ -1,31 +1,28 @@
-import urllib.request, io, sys, json
+import urllib.request, json, sys, subprocess, re, io
 def get(u):
     try:
-        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "DixMilleEscales/1.0"}), timeout=90)
+        r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "DixMilleEscales/1.0"}), timeout=120)
         b = r.read(); print(u, "->", r.status, len(b), r.headers.get("Content-Type")); return b
     except Exception as e:
         print(u, "ERREUR", e); return None
-for u in ["https://population.un.org/wup/Download/Files/WUP2018-F12-Cities_Over_300K.xls",
-          "https://population.un.org/wup/assets/Download/WUP2018-F12-Cities_Over_300K.xls",
-          "https://population.un.org/wup/Download/Files/WUP2018-F22-Cities_Over_300K_Annual.xls",
-          "https://population.un.org/wup/Download/"]:
-    b = get(u)
-    if b and u.endswith(".xls"):
-        import subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "xlrd"])
-        import xlrd
-        wb = xlrd.open_workbook(file_contents=b); sh = wb.sheet_by_index(0)
-        print(sh.nrows, sh.ncols)
-        for i in range(14, 22): print(sh.row_values(i)[:12], sh.row_values(i)[-8:])
-        for i in range(sh.nrows):
-            r = sh.row_values(i)
-            if any(str(x) in ("Oslo", "Dublin", "Stockholm", "Paris", "Madrid") for x in r): print(r[:8], r[-6:])
-        break
-    if b and u.endswith("/"):
-        import re; print(sorted(set(re.findall(r'href="([^"]+\.(?:xls|xlsx|csv|zip))"', b.decode("utf-8", "ignore"))))[:40])
-q = "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q585|Q1754|Q1761|Q90|Q2807&props=claims&format=json"
-b = get(q)
-if b:
-    d = json.loads(b)["entities"]
-    for k, e in d.items():
-        l = e["claims"].get("P1082", [])
-        print(k, [(s["rank"], s["mainsnak"]["datavalue"]["value"]["amount"], [x["datavalue"]["value"]["time"][:5] for x in s.get("qualifiers", {}).get("P585", [])]) for s in l][-4:])
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "xlrd", "openpyxl"])
+d = json.loads(get("https://zenodo.org/api/records/10475196"))
+print(d["metadata"]["title"], d["metadata"].get("license"))
+for f in d["files"]:
+    print(f["key"], f["size"], f["links"]["self"])
+    b = get(f["links"]["self"])
+    if not b: continue
+    if f["key"].endswith(".xls"):
+        import xlrd; sh = xlrd.open_workbook(file_contents=b).sheet_by_index(0); rows = [sh.row_values(i) for i in range(sh.nrows)]
+    elif f["key"].endswith(".xlsx"):
+        import openpyxl; wb = openpyxl.load_workbook(io.BytesIO(b), read_only=True); rows = [list(r) for r in wb.worksheets[0].iter_rows(values_only=True)]
+    elif f["key"].endswith(".csv"):
+        import csv; rows = list(csv.reader(io.StringIO(b.decode("utf-8", "ignore"))))
+    else:
+        continue
+    print("lignes", len(rows))
+    for r in rows[10:20]: print(r[:9], r[-12:])
+    for r in rows:
+        if any(str(x) in ("Oslo", "Dublin", "Stockholm", "Paris", "Madrid", "Lyon") for x in r): print(r[:9], r[-12:])
+b = get("https://www.un.org/development/desa/pd/content/world-urbanization-prospects-2025-dataset")
+if b: print([x for x in sorted(set(re.findall(r'href="([^"]+)"', b.decode("utf-8", "ignore")))) if re.search(r"(xls|csv|zip|download|data)", x, re.I)][:80])
