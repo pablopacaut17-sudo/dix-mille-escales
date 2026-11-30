@@ -17,7 +17,7 @@ Les textes de Wikipédia sont affichés avec leur source et un lien, comme l'exi
   python3 robots/robot_encyclopedie.py --ville lisbonne-pt
   python3 robots/robot_encyclopedie.py --demo
 """
-import argparse, json, re, time, urllib.parse
+import argparse, json, math, re, time, urllib.parse
 from datetime import datetime
 import commun as c
 
@@ -30,6 +30,7 @@ VERSION_UNITES = 2   # fiches refaites avec la conversion des unités (28/11/202
 UNITES_LONGUEUR = {"Q11573": 1, "Q3710": 0.3048, "Q828224": 1000, "1": 1}          # mètre, pied, kilomètre
 UNITES_SURFACE = {"Q712226": 1, "Q25343": 1e-6, "Q35852": 0.01, "Q232291": 2.589988, "Q81292": 0.00404686, "Q857027": 9.2903e-8}
 PAYS_PIEDS = {"US", "PR", "GU", "VI", "AS", "MP", "UM", "LR", "MM", "GB", "CA", "BS", "BZ", "KY", "BM", "TC", "VG", "AG"}
+MAX_RATTACHER = 600  # fiches sans article Wikipédia relues par nuit (voir meilleur_element)
 LONGUEUR = {"phare": 14000, "intermediaire": 5000, "autre": 2000}  # caractères max par section
 SECTIONS = {  # rubrique du guide -> mots qui peuvent ouvrir la section dans l'article Wikipédia
     "histoire": ("histoire", "historique"),
@@ -76,6 +77,47 @@ def par_nom(v):
                 if (dx * dx + dy * dy) ** 0.5 < 20:
                     return q
     return ""
+
+
+# Rattachement par le nom : en Espagne, en Chine, au Brésil… l'identifiant GeoNames d'une grande ville est souvent porté
+# par un élément Wikidata secondaire, sans article Wikipédia (Madrid → « Ville de Madrid » Q116170766, Shenzhen,
+# Singapour, Bamako, Belo Horizonte…), et l'élément principal n'a pas d'identifiant GeoNames : la fiche n'avait ni
+# résumé, ni altitude, ni superficie (3 754 villes de plus de 50 000 habitants, chasseur d'erreurs, 30/11/2026).
+# Quand la fiche sort sans article Wikipédia, le robot cherche l'élément qui porte le même nom, à moins de 20 km, avec
+# un article en français, et garde celui qui a le plus d'articles. Le choix est noté dans encyclo/_qid_force.json
+# (« » = cherché sans succès) pour que la correspondance du robot Noms ne le défasse pas.
+def norm_nom(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def meilleur_element(v, actuel):
+    noms = {norm_nom(x) for x in [v["nom"], v.get("nom_local"), *(v.get("alts") or [])[:40]] if x and norm_nom(x)}
+    ids = []
+    for nom in dict.fromkeys(x for x in (v["nom"], v.get("nom_local")) if x):
+        for lang in ("fr", "en"):
+            rep = api(WIKIDATA, action="wbsearchentities", search=nom, language=lang, type="item", limit=10)
+            ids += [x["id"] for x in (rep or {}).get("search", []) if x["id"] not in ids and x["id"] != actuel]
+    meilleur, n_max = "", 0
+    for i in range(0, min(len(ids), 40), 20):
+        rep = api(WIKIDATA, action="wbgetentities", ids="|".join(ids[i:i + 20]), props="claims|sitelinks")
+        for q, e in ((rep or {}).get("entities") or {}).items():
+            sl = e.get("sitelinks") or {}
+            if not (sl.get("frwiki") or {}).get("title"):
+                continue
+            titres = {norm_nom(re.sub(r"\s*[(,].*$", "", sl[k]["title"])) for k in ("frwiki", "enwiki") if sl.get(k)}
+            if not titres & noms:
+                continue
+            proche = False
+            for val, _, _ in valeurs(e.get("claims") or {}, "P625"):
+                if isinstance(val, dict) and "latitude" in val:
+                    dx = (val["longitude"] - v["lon"]) * 111.32 * abs(math.cos(math.radians(v["lat"])))
+                    dy = (val["latitude"] - v["lat"]) * 110.57
+                    proche = proche or (dx * dx + dy * dy) ** 0.5 < 20
+            if proche and len(sl) > n_max:
+                meilleur, n_max = q, len(sl)
+    return meilleur
 
 
 DEBUT = time.monotonic()  # le temps de travail compte dès le lancement (limite de 6 h des machines de GitHub)
@@ -384,8 +426,11 @@ def main():
     if not a.demo:  # correspondances corrigées par le robot Noms (élément Wikidata qui a le plus d'articles) : fiche à refaire
         noms = (c.lire_gz_brut("noms.json.gz") or {}).get("villes", {})
         table = c.lire("encyclo/_qid.json", {}) or {}
+        force = c.lire("encyclo/_qid_force.json", {}) or {}
         corrigees = 0
         for g, x in noms.items():
+            if force.get(g):  # élément choisi par le nom (voir meilleur_element) : ne pas le défaire
+                continue
             if x and x[0] and table.get(g) and table[g] != x[0]:
                 table[g] = x[0]
                 suivi.pop(g, None)
@@ -411,10 +456,31 @@ def main():
                 dues.append(({"phare": 0, "intermediaire": 1, "autre": 2}[v["niveau"]], -retard, -v["population"], v))
         dues.sort(key=lambda x: x[:3])
         lot = [x[3] for x in dues[:a.max_villes]]
+        # Fiches déjà faites sans article Wikipédia (élément secondaire, voir meilleur_element) : refaites en priorité,
+        # les plus peuplées d'abord, quelques centaines par nuit.
+        force = c.lire("encyclo/_qid_force.json", {}) or {}
+        deja = {v["id"] for v in lot}
+        a_rattacher = []
+        for v in sorted(V, key=lambda v: -v["population"]):
+            if len(a_rattacher) >= MAX_RATTACHER or v["population"] < 15000:
+                break
+            g = str(v["id"])
+            if g in force or v["id"] in deja or g not in suivi:
+                continue
+            ancienne = c.lire(f"encyclo/{g}.json") or {}
+            if ancienne and not ancienne.get("wikipedia"):
+                a_rattacher.append(v)
+        if a_rattacher:
+            print(f"{len(a_rattacher)} fiches sans article Wikipédia à rattacher à un meilleur élément.")
+        lot = a_rattacher + lot[:max(0, a.max_villes - len(a_rattacher))]
     print(f"{len(lot)} ville(s) à traiter.")
     LIMITE_S[0] = a.duree_max * 60
     table = {} if a.demo else correspondances(lot)
-    ok = sans = ech = 0
+    force = {} if a.demo else (c.lire("encyclo/_qid_force.json", {}) or {})
+    for g, q in force.items():
+        if q:
+            table[g] = q
+    ok = sans = ech = rattachees = 0
     for n, v in enumerate(lot, 1):
         if temps_ecoule():
             print("Durée maximale atteinte : la suite passera la nuit prochaine.")
@@ -432,6 +498,22 @@ def main():
         if fiche is None:
             ech += 1
             continue
+        g = str(v["id"])
+        if not a.demo and not fiche.get("wikipedia") and v["population"] >= 15000 and g not in force:
+            try:
+                q2 = meilleur_element(v, qid)
+                fiche2 = traiter(v, q2) if q2 else None
+            except Exception as err:
+                print(f"    {v['nom']} (rattachement) : {err}")
+                q2, fiche2 = "", None
+            if fiche2 and fiche2.get("wikipedia"):
+                print(f"    {v['nom']} : rattachée à {q2} (au lieu de {qid}, sans article)")
+                fiche, table[g], force[g] = fiche2, q2, q2
+                rattachees += 1
+                c.ecrire("encyclo/_qid.json", table, compact=True)
+            else:
+                force[g] = ""
+            c.ecrire("encyclo/_qid_force.json", force, compact=True)
         c.ecrire(f"encyclo/{v['id']}.json", fiche, compact=True)
         suivi[str(v["id"])] = t.isoformat()
         c.ecrire("encyclo/_suivi.json", suivi, compact=True)
@@ -441,7 +523,7 @@ def main():
         if not a.demo:
             time.sleep(0.3)
     c.journal("encyclopedie", "ok" if ech == 0 else "partiel", villes_a_jour=ok, sans_wikidata=sans, echecs=ech,
-              villes_couvertes=len(suivi), mode="démo" if a.demo else "réel")
+              villes_couvertes=len(suivi), rattachees_par_le_nom=rattachees, mode="démo" if a.demo else "réel")
     print(f"Encyclopédie : {ok} villes à jour, {sans} sans fiche Wikidata, {ech} échecs.")
 
 
