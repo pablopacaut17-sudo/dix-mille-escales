@@ -22,7 +22,7 @@ REQUETE = """SELECT ?iso ?priseLabel ?tension ?frequence ?conduiteLabel WHERE {
 # Types de prises par pays (IEC, « World Plugs ») : Wikidata ne nomme « type X » que quelques prises (les autres
 # s'appellent « Europlug », « BS 1363 », « NEMA 5-15 »…) et 209 pays restaient sans type ; la boîte à questions
 # répondait alors « vos prises françaises conviennent » aux États-Unis ou au Japon (chasseur d'erreurs, 29/11/2026).
-VERSION = 2
+VERSION = 3
 PRISES_IEC = {
     "AD": "CF", "AE": "CDG", "AL": "CF", "AM": "CF", "AR": "CI", "AT": "CF", "AU": "I", "AZ": "CF", "BA": "CF", "BB": "AB",
     "BD": "ACDGK", "BE": "CE", "BG": "CF", "BH": "G", "BO": "AC", "BR": "CN", "BS": "AB", "BY": "CF", "CA": "AB", "CH": "CJ",
@@ -36,6 +36,18 @@ PRISES_IEC = {
     "PE": "ABC", "PH": "ABC", "PK": "CD", "PL": "CE", "PT": "CF", "PY": "C", "QA": "DG", "RO": "CF", "RS": "CF", "RU": "CF",
     "SA": "G", "SE": "CF", "SG": "G", "SI": "CF", "SK": "CE", "SN": "CDEK", "TH": "ABCO", "TN": "CE", "TR": "CF", "TW": "AB",
     "TZ": "DG", "UA": "CF", "UG": "G", "US": "AB", "UY": "CFIL", "UZ": "CF", "VE": "AB", "VN": "AC", "ZA": "CDMN",
+    # Version 3 (chasseur d'erreurs, 30/11/2026) : 60 pays et territoires restaient sans type (Afghanistan, Moldavie,
+    # Yémen, Guyana, Samoa, Macao…), d'après la carte « World Plugs » de l'IEC.
+    "AF": "CF", "AG": "AB", "AI": "AB", "AO": "CF", "AS": "ABFI", "AW": "ABF", "AX": "CF", "BL": "CE", "BM": "AB",
+    "BN": "G", "BQ": "ABCF", "BT": "CDFGM", "BW": "DGM", "BZ": "ABG", "CC": "I", "CK": "I", "CU": "ABCL", "CV": "CF",
+    "CW": "AB", "CX": "I", "DM": "DG", "EH": "CE", "FK": "G", "FM": "AB", "GA": "C", "GD": "G", "GG": "CG", "GI": "CG",
+    "GM": "G", "GU": "AB", "GW": "C", "GY": "ABDG", "HN": "AB", "IM": "CG", "JE": "CG", "KG": "CF", "KI": "I", "KP": "ACF",
+    "KY": "AB", "LC": "G", "LI": "CJ", "LS": "M", "MD": "CF", "MF": "CE", "MH": "AB", "MO": "DGM", "MP": "AB", "MR": "C",
+    "MS": "AB", "MW": "G", "MZ": "CFM", "NA": "DM", "NC": "CF", "NF": "I", "NI": "AB", "NR": "I", "NU": "I", "PF": "ABE",
+    "PG": "I", "PM": "CE", "PN": "I", "PR": "AB", "PW": "AB", "SB": "GI", "SC": "G", "SD": "CD", "SH": "G", "SJ": "CF",
+    "SL": "DG", "SO": "C", "SR": "CF", "SS": "CD", "ST": "CF", "SV": "AB", "SX": "AB", "SZ": "M", "TC": "AB", "TF": "CE",
+    "TG": "C", "TJ": "CF", "TK": "I", "TM": "BCF", "TO": "I", "TT": "AB", "TV": "I", "UM": "AB", "VA": "CFL", "VG": "AB",
+    "VI": "AB", "VU": "I", "WF": "CE", "WS": "I", "XK": "CF", "YE": "ADG", "YT": "CE", "ZM": "CDG", "ZW": "DG",
 }
 
 

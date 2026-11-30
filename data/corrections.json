@@ -74,6 +74,28 @@
   "Q39231": {
    "altitude": 3776,
    "_note": "Mont Fuji : 3 776 m (3 776,24 m selon l'Autorité géospatiale du Japon) ; Wikidata 3 777,24 m. Vérifié le 29/11/2026."
+  },
+  "Q45671": {
+   "ouverture": 1884,
+   "_note": "Anfield : ouvert en 1884 (premier match d'Everton le 28 septembre 1884) ; Wikidata donne 1885. Vérifié le 30/11/2026."
+  },
+  "Q202150": {
+   "architecte": [
+    "Henri Ploquin",
+    "Jean-Pierre Buffi (rénovation 1998)"
+   ],
+   "_note": "Stade Vélodrome : conçu par Henri Ploquin (1937) ; Jean-Pierre Buffi n'a fait que la rénovation pour la Coupe du monde 1998. Vérifié le 30/11/2026."
+  },
+  "Q285467": {
+   "creation": 1973,
+   "ouverture": 1976,
+   "_note": "Stade olympique de Montréal : chantier commencé en 1973, ouvert pour les Jeux de 1976 (1987 = achèvement de la tour, affiché à tort comme date). Vérifié le 30/11/2026."
+  },
+  "Q189663": {
+   "architecte": [
+    "Santiago Calatrava (toit et rénovation de 2004)"
+   ],
+   "_note": "Stade olympique d'Athènes : ouvert en 1982 ; Calatrava n'a conçu que le toit et la rénovation pour les Jeux de 2004. Vérifié le 30/11/2026."
   }
  },
  "villes": {
@@ -84,6 +106,14 @@
   "1566083": {
    "fondation": "1698",
    "_note": "Hô Chi Minh-Ville (Saïgon) : administration vietnamienne de Gia Định fondée en 1698 par Nguyễn Hữu Cảnh ; Wikidata donne 1976 (changement de nom après la réunification). Vérifié le 29/11/2026."
+  },
+  "3054643": {
+   "fondation_libelle": "Réunion de Buda, Pest et Óbuda",
+   "_note": "Budapest : le 17 novembre 1873 est la réunion des trois villes, pas une fondation (Aquincum romain, Buda et Pest médiévales). Vérifié le 30/11/2026."
+  },
+  "2673730": {
+   "fondation": "vers 1250 (première mention en 1252)",
+   "_note": "Stockholm : première mention écrite en 1252 (lettre de Birger Jarl) ; Wikidata donne 1187, date légendaire. Vérifié le 30/11/2026."
   }
  }
 }

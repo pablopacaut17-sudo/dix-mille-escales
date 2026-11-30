@@ -30,6 +30,15 @@ def arrondi(x):  # comme Math.round du navigateur (5,65 → 5,7) : round() de Py
 
 
 def nombre(x):  # même présentation que le site : 58,4 m · 209 m · 1 250 m
+    # Valeur pile entre deux arrondis (24,05 m) : Python arrondit au pair (24), le site en JavaScript au-dessus (24,1) ;
+    # les deux présentations sont acceptées (fausses alertes SuperSplash, Mil Mi-8, menhir El Cabezudo, 30/11/2026).
+    pas = 0.1 if x < 100 else 1
+    if abs((x / pas) % 1 - 0.5) < 1e-6:
+        return "|".join(dict.fromkeys(nombre_simple(v) for v in (x - pas / 4, x + pas / 4)))
+    return nombre_simple(x)
+
+
+def nombre_simple(x):
     if x < 100:
         d = arrondi(x * 10)
         return (str(d / 10).rstrip("0").rstrip(".") if d % 10 else str(d // 10)).replace(".", ",") + "m"

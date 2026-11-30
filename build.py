@@ -779,6 +779,11 @@ def page_ville(v, ctx):
         # Anciennes normales NASA POWER : températures EXTRÊMES du mois prises pour des moyennes (Calcutta : 3 °C
         # la nuit en janvier). Masquées jusqu'à leur nouveau calcul par robot_climat (chasseur d'erreurs, 28/11/2026).
         clim = {}
+    if clim.get("mois") and clim.get("source") != "NASA POWER":
+        # Heures de soleil de l'archive ERA5 (Open-Meteo, « sunshine_duration ») : 30 à 90 % trop élevées (Paris
+        # ≈ 2 880 h par an au lieu de ≈ 1 660, Dublin 10 h par jour en juillet au lieu de 5 à 6). Masquées tant
+        # qu'aucune source fiable n'est branchée (chasseur d'erreurs, 30/11/2026).
+        clim = dict(clim, mois=[dict(m, soleil_h=None) for m in clim["mois"]])
     red = lire(f"redaction/{v['id']}.json") or {}
     alerte = ctx["securite"].get("pays", {}).get(v["pays"])
     cout = ctx["cout"].get("pays", {}).get(v["pays"])
@@ -935,15 +940,16 @@ def page_ville(v, ctx):
         ideaux = [MOIS_LONG[i] for i, k in best.items() if k == "ideal"]
         phrase = (f"Les mois les plus agréables pour visiter {E(v['nom'])} : {', '.join(ideaux)}." if ideaux
                   else "Aucun mois n’est vraiment tempéré et sec : choisissez selon la chaleur et la pluie que vous tolérez.")
+        avec_soleil = any(m.get("soleil_h") is not None for m in mois)
         lignes = "".join(f'<tr><td>{MOIS_LONG[i].capitalize()}</td><td>{round(m["tmax"]) if m["tmax"] is not None else "–"}°</td>'
                          f'<td>{round(m["tmin"]) if m["tmin"] is not None else "–"}°</td><td>{m["pluie_mm"]} mm</td><td>{m["jours_pluie"] if m.get("jours_pluie") is not None else "–"}</td>'
-                         f'<td>{str(m["soleil_h"]).replace(".", ",") + " h" if m["soleil_h"] is not None else "–"}</td></tr>' for i, m in enumerate(mois))
+                         + (f'<td>{str(m["soleil_h"]).replace(".", ",") + " h" if m["soleil_h"] is not None else "–"}</td>' if avec_soleil else "") + '</tr>' for i, m in enumerate(mois))
         corps.append(f'<section class="block" id="quand-partir"><h2>Quand partir</h2><p class="lead">{phrase} {E(red.get("quand_partir", ""))}</p>'
                      f'<div class="climat" aria-hidden="true">{barres}</div>'
                      '<p class="legend"><span style="--c:var(--sea)">Période idéale</span><span style="--c:var(--dot)">Possible</span>'
                      '<span style="--c:#c5ced0">Moins favorable</span><span style="--c:#5B8DC9">Pluie</span></p>'
                      f'<details class="more"><summary>Voir le tableau mois par mois</summary><div class="table-scroll"><table><thead><tr><th>Mois</th><th>Max.</th><th>Min.</th>'
-                     f'<th>Pluie</th><th>Jours de pluie</th><th>Soleil par jour</th></tr></thead><tbody>{lignes}</tbody></table></div></details>'
+                     f'<th>Pluie</th><th>Jours de pluie</th>{"<th>Soleil par jour</th>" if avec_soleil else ""}</tr></thead><tbody>{lignes}</tbody></table></div></details>'
                      f'<p class="note">Moyennes {clim["periode"].replace("-", " à ")}, '
                      + ("normales climatiques de la NASA (POWER)" if clim.get("source") == "NASA POWER" else "archive météo ERA5 (Open-Meteo)")
                      + (f", reprises de {E(clim["partage_avec"])}, ville voisine." if clim.get("partage_avec") else ".") + '</p></section>')

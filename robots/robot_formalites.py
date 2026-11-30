@@ -21,6 +21,9 @@ CORRECTIONS = {
     (None, "TH"): "30",
     # Sri Lanka : autorisation électronique (ETA, gratuite pour 40 pays depuis mai 2026) à demander avant le départ
     (None, "LK"): "eta",
+    # Géorgie : séjour sans visa d'un an (365 jours) pour l'Union européenne, la Suisse et le Canada ; la source dit 360
+    # (chasseur d'erreurs, 30/11/2026)
+    (None, "GE"): "365",
 }
 
 

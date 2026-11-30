@@ -230,6 +230,7 @@ def controler_encyclo(R, V, dossier):
     if not os.path.isdir(dossier):
         return
     ids = {str(v["id"]): v for v in V}
+    sans_article = []
     for fn in os.listdir(dossier):
         d = lire_json(os.path.join(dossier, fn))
         if not d:
@@ -237,6 +238,10 @@ def controler_encyclo(R, V, dossier):
         v = ids.get(fn.split(".")[0])
         nom = f"{v['nom']} ({v['pays']})" if v else fn
         R.vu("encyclopedie")
+        # Grande ville sans article Wikipédia : presque toujours rattachée à un élément Wikidata secondaire (Madrid →
+        # « Ville de Madrid ») ; robot_encyclopedie la rattache par le nom (chasseur d'erreurs, 30/11/2026)
+        if v and v.get("population", 0) >= 100000 and not d.get("wikipedia") and d.get("qid"):
+            sans_article.append((v["population"], nom, d["qid"]))
         alt = d.get("altitude_m")
         if isinstance(alt, (int, float)) and not -430 <= alt <= 5100:
             R.alerte("encyclopedie", nom, f"altitude impossible pour une ville : {alt} m")
@@ -255,6 +260,8 @@ def controler_encyclo(R, V, dossier):
         for k, t in (wp.get("sections") or {}).items():
             if isinstance(t, str) and not t.strip():
                 R.alerte("textes", nom, f"section « {k} » vide")
+    for pop, nom, q in sorted(sans_article, reverse=True):
+        R.alerte("encyclopedie_sans_article", nom, f"{pop:,} habitants, élément Wikidata {q} sans article Wikipédia".replace(",", " "))
 
 
 # ---------------------------------------------------------------- lieux
@@ -465,6 +472,8 @@ def jeu_demo(dossier):
     w("climat/3.json", {"source": "NASA POWER", "mois": mois_ok})
     w("change.json", {"date": c.horodatage(), "taux": {"USD": 1.09, "GBP": 0.84, "JPY": 1748.1}})
     w("feries/PT.json", {"jours": [{"date": f"{AN}-12-25", "nom": "Christmas Day"}, {"date": f"{AN}-12-24", "nom": "Christmas Day"}, {"date": f"{AN}-02-30", "nom": "Carnaval"}]})
+    V.append({"id": 4, "nom": "Madrid", "pays": "ES", "lat": 40.42, "lon": -3.70, "population": 3255944, "fuseau": "Europe/Madrid", "slug": "madrid-es"})
+    w("encyclo/4.json", {"qid": "Q116170766", "description": "capitale et plus grande ville d'Espagne"})
     w("encyclo/1.json", {"altitude_m": 9000, "superficie_km2": 100, "wikipedia": {"resume": "Lisbonne est la capitale du Portugal et la plus grande ville du pays, située sur l", "sections": {}}})
     w("lieux/0/1.json", {"ville": 1, "rayon_km": 5, "lieux": [
         {"id": "a", "nom": "Tour de Belém", "rubrique": "voir", "lat": 38.69, "lon": -9.22, "distance_km": 7.4, "site": "https://www.museusemonumentos.pt"},
@@ -478,7 +487,8 @@ def jeu_demo(dossier):
 
 
 ATTENDU_DEMO = {"villes", "doublons", "climat", "climat_a_recalculer", "change", "feries", "encyclopedie", "textes", "lieux_trop_loin",
-                "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates", "pratique", "formalites"}
+                "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates", "pratique", "formalites",
+                "encyclopedie_sans_article"}
 
 
 # ---------------------------------------------------------------- principal

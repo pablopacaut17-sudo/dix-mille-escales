@@ -227,8 +227,12 @@
      Lieux de la fiche (OpenStreetMap) à vol d'oiseau du point choisi, rangés par rubrique. Rien n'est envoyé ni gardé. */
   function rayonQ(q0) {
     var qn = ' ' + norm(q0) + ' ';
-    if (!/(rayon|autour d|a moins de|a proximite|pres de (mon|l hotel|notre|chez)|proche de (mon|l hotel|notre)|a cote de (mon|l hotel|notre)|a pied de)/.test(qn)) return null;
     var m = qn.match(/(\d+(?:[.,]\d+)?)\s*(km|kilometres?|m|metres?)\b/), km = 1;
+    // « Que faire autour de Barcelone ? » demande les excursions (rubrique alentours), pas un rayon de 1 km autour du
+    // centre : « autour de » ne vaut rayon que suivi d'un point précis ou d'une distance (chasseur d'erreurs, 30/11/2026)
+    var autour = / autour (de |d |du )?(mon|ma|mes|notre|nos|moi|nous|l hotel|hotel|la gare|l appartement|l airbnb|chez|du centre|centre|ici)\b/.test(qn);
+    if (!/(rayon|a moins de|a proximite|pres de (mon|l hotel|notre|chez)|proche de (mon|l hotel|notre)|a cote de (mon|l hotel|notre)|a pied de)/.test(qn)
+        && !(/autour d/.test(qn) && (autour || m))) return null;
     if (m) { km = parseFloat(m[1].replace(',', '.')); if (/^m/.test(m[2])) km = km / 1000; }
     return Math.max(0.1, Math.min(km, 10));
   }
@@ -517,7 +521,7 @@
       return (d.aeroports ? 'Aéroports les plus proches ' + deV(d.nom).replace(/^de /, 'de ') + ' :' + liste(d.aeroports, function (x) { return '<b>' + E(x.nom) + '</b> (' + E(x.code) + '), ' + nb(x.km) + ' km' + (x.international ? ', international' : ''); }) : '')
         + (d.aller ? '<p>' + E(d.aller) + '</p>' : '') + lien(d, 'guide-aller', 'Voir comment s’y rendre');
     }
-    if (a(/(distance|loin| km |kilometre|vol |avion|combien de temps|depuis paris|de paris)/)) return E(d.nom) + ' est à environ <b>' + nb(d.distance_paris) + ' km</b> de Paris à vol d’oiseau' + (d.distance_paris > 350 ? ', soit environ ' + Math.max(1, Math.round(d.distance_paris / 800 + 0.5)) + ' h de vol sans escale.' : ', faisable en train ou en voiture.');
+    if (a(/(distance|loin| km |kilometre|vol |avion|combien de temps|depuis paris|de paris)/)) return E(d.nom) + ' est à environ <b>' + nb(d.distance_paris) + ' km</b> de Paris à vol d’oiseau' + (d.distance_paris > 15500 ? ' : aucun vol ne la relie à Paris sans escale, comptez au moins ' + (Math.round(d.distance_paris / 800 + 0.5) + 2) + ' h de voyage.' : d.distance_paris > 350 ? ', soit environ ' + Math.max(1, Math.round(d.distance_paris / 800 + 0.5)) + ' h de vol sans escale.' : ', faisable en train ou en voiture.');
     if (a(/(habitant|population|combien de personnes|taille de la ville|grande ville)/)) return E(d.nom) + ' compte <b>' + nb(d.population) + ' habitants</b> et se classe ' + nb(d.rang) + 'ᵉ ville du guide.';
     if (a(/(voisin|proche|ville a cote)/)) return 'Villes du guide les plus proches ' + deV(d.nom) + ' :' + liste(d.proches, function (p) { return '<a href="' + root + 'villes/' + p.slug + '/">' + E(p.nom) + '</a> (' + p.km + ' km)'; });
     return null;  // pas de sujet reconnu : recherche dans les textes (voir chercherTextes)
@@ -535,7 +539,10 @@
     liste.forEach(function (x) {
       if (x.ville && x.ville !== d.slug) return;
       var mx = motsCles(x.q), communs = mq.filter(function (m) { return mx.indexOf(m) > -1; }).length;
-      var s = communs / Math.max(mq.length, mx.length);
+      // Tous les mots de la question enregistrée doivent figurer dans celle du lecteur : « fréquentation de la gare
+      // du Nord » ne doit pas recevoir la réponse sur la gare de Lyon (2 mots sur 3 en commun, chasseur d'erreurs, 30/11/2026)
+      var tous = mx.every(function (m) { return mq.indexOf(m) > -1; });
+      var s = tous ? communs / mq.length + 0.2 : communs / Math.max(mq.length, mx.length) - 0.15;
       if (s > score) { score = s; best = x; }
     });
     return score >= 0.6 ? best : null;
@@ -571,7 +578,8 @@
       var vol = km / 820 + 0.5, hv = Math.floor(vol), mv = Math.round((vol - hv) * 60 / 5) * 5;
       if (mv === 60) { hv++; mv = 0; }
       h += '<p>Distance à vol d’oiseau entre ' + E(a.nom) + ' et ' + E(b.nom) + ' : <b>' + nb(Math.round(km)) + ' km</b>.'
-        + (km > 250 ? ' En avion, un vol direct dure environ <b>' + hv + ' h ' + String(mv).padStart(2, '0') + '</b> (estimation à 820 km/h de moyenne ; la durée réelle dépend de la route suivie et des vents).' : '')
+        + (km > 15500 ? ' Aucun vol commercial ne relie ces deux villes sans escale : comptez au moins <b>' + (hv + 2) + ' h</b> de voyage avec une escale (estimation).'
+          : km > 250 ? ' En avion, un vol direct dure environ <b>' + hv + ' h ' + String(mv).padStart(2, '0') + '</b> (estimation à 820 km/h de moyenne ; la durée réelle dépend de la route suivie et des vents).' : '')
         + (km < 700 ? ' Sur une telle distance, le train ou la route sont souvent aussi rapides que l’avion, de centre-ville à centre-ville.' : '') + '</p>';
     }
     if (a.fuseau && b.fuseau) {
@@ -793,7 +801,11 @@
               }, function () { rep.innerHTML = tete + '<p>Position non disponible : voici les adresses autour du centre.</p>' + autourDe(q, d, L, d.lat, d.lon, '', rk) + '</div>'; }, { timeout: 10000, maximumAge: 300000 });
               return;
             }
-            if (rk) { rep.innerHTML = tete + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
+            // « autour de mon hôtel » sans nom d'hôtel : le mot « hôtel » désignait un établissement appelé « Hotel »
+            // (Lisbonne, chasseur d'erreurs, 30/11/2026) ; on répond autour du centre et on demande le nom.
+            var gen = rk && f && /^(the |l |le |la )?(hotel|hostel|auberge|appartement|gare|centre)( (hotel|hostel))?$/.test(norm(f.nom).trim());
+            if (gen) f = null;
+            if (rk) { rep.innerHTML = tete + (gen ? '<p>Donnez le nom de votre hôtel (« autour de l’hôtel Avenida ») pour chercher autour de lui ; en attendant, voici les adresses autour du centre.</p>' : '') + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
             var th = !f || / (enfants?|famille) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
             if (th) { rep.innerHTML = tete + th + boutonIA(q, d, 1) + '</div>'; return; }
             if (f) {

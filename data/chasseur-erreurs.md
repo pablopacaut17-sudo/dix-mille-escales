@@ -14,7 +14,7 @@ Outils :
 |---|---|---|---|
 | 28/11/2026 | Afrique + Amérique du Sud | monuments très connus (monde) | types variés (visa, heure, climat, prix, langue, hauteur) |
 | 29/11/2026 | Asie (fait) | sites antiques + Asie (fait) | jours fériés, change, sécurité, prises (fait) |
-| prochain | Europe (hors France) | gares, aéroports, stades (fréquentation, capacité) | comparaisons de villes, alentours |
+| 30/11/2026 | Europe (hors France) (fait) | stades, gares, ponts d'Europe (fait) | comparaisons de villes, alentours, rayon (fait) |
 | ensuite | France et outre-mer | musées, cathédrales (France) | questions de lecteurs (reponses.json) |
 | ensuite | Amérique du Nord, Océanie | ponts, tours, gratte-ciel | lieux ambigus, homonymes |
 
@@ -117,3 +117,55 @@ Reste à faire (prochains passages) :
 - Toujours en attente : 16 doublons de villes GeoNames, ≈ 730 résumés sans point final (souvent justes), lieux
   linéaires trop loin (Grande Muraille rattachée à Pékin à 877 km : point central du tracé).
 - Cité interdite : 15 millions de visiteurs (chiffre 2019 ?) à revoir ; Lotte World Tower 555,7 m (554,5 m officiels ?).
+
+## 2026-11-30
+
+Vérifié : 22 fiches d’Europe (Berlin, Madrid, Rome, Budapest, Stockholm, Prague, Oslo, Dublin, Amsterdam, Zagreb, Helsinki,
+Tallinn, Ljubljana, Dubrovnik, Lisbonne, Paris, Lyon, Marseille, Valette, Sofia, Belgrade, Bruxelles : identité, fondation,
+climat, ensoleillement) + formalités et alertes de sécurité de 23 pays d’Europe, 34 lieux célèbres (stades, gares, ponts :
+Anfield, Old Trafford, Wembley, Vélodrome, Stade de France, Camp Nou, San Siro, stades olympiques de Montréal, Athènes,
+Munich, Helsinki, Amsterdam, Stockholm, Kiev ; gares de Berlin, Atocha, Helsinki ; Tower Bridge, pont Charles, Rialto,
+Atomium, Manneken-Pis, Pont du Gard…), 34 questions sur une copie locale complète du site (Playwright), static/reponses.json
+(1 réponse), l’issue « Robot testeur » n° 15 et son commentaire (5 alertes), le rapport du robot de contrôle (3 673 alertes).
+Signalements des visiteurs : aucun.
+
+Erreurs trouvées et corrigées :
+1. **Heures de soleil fausses sur tout le site** : « sunshine_duration » de l’archive ERA5 (Open-Meteo) 30 à 90 % trop
+   élevé (Paris ≈ 2 880 h/an au lieu de ≈ 1 660 ; Dublin 10,2 h par jour en juillet au lieu de 5 à 6 ; Helsinki 14 h).
+   build.py masque ces heures (colonne retirée du tableau, boîte à questions muette sur le soleil) ; la page de Lisbonne,
+   rédigée à la main, garde ses vraies valeurs. Page d’accueil : « heures de soleil » remplacé.
+2. **Grandes villes rattachées à un élément Wikidata secondaire, sans article Wikipédia** : 3 754 villes de plus de
+   50 000 habitants sans résumé, altitude ni superficie (Madrid → « Ville de Madrid » Q116170766, Shenzhen, Singapour,
+   Bamako, Belo Horizonte, Nuremberg, Málaga, Bakou…). robot_encyclopedie cherche l’élément de même nom à moins de 20 km
+   avec un article en français (le plus d’articles l’emporte), 600 fiches par nuit, choix gardé dans
+   encyclo/_qid_force.json. Testé depuis GitHub Actions sur 12 villes : Madrid → Q2807, Shenzhen → Q15174, Singapour → Q334,
+   Bamako → Q3703, Salvador → Q36947, Nuremberg → Q2090… tous justes.
+3. **Prises électriques** : 60 pays encore sans type après la v2 (Afghanistan, Moldavie, Yémen, Guyana, Samoa, Macao…) :
+   table IEC complétée (robot_pratique v3). La boîte à questions répondait « types non renseignés » pour Chisinau.
+4. **Boîte à questions** : « Fréquentation de la gare du Nord » recevait la réponse rédigée sur la gare de Lyon (2 mots
+   sur 3 en commun) ; « Que faire autour de Barcelone ? » (exemple de la page d’accueil !) donnait un rayon de 1 km autour
+   du centre au lieu des alentours ; « autour de mon hôtel » prenait un établissement appelé « Hotel Hotel » ; Paris-Sydney
+   « vol direct 21 h 10 » (aucun vol sans escale). Corrigé dans questions.js.
+5. **Géorgie** : séjour sans visa d’un an (365 jours), pas « 360 » (robot_formalites).
+6. Corrections locales (data/corrections.json) : Anfield ouvert en 1884 (pas 1885), stade Vélodrome (Henri Ploquin ;
+   Buffi = rénovation 1998), stade olympique de Montréal (1973 · 1976, pas « 1987 », date de la tour), stade olympique
+   d’Athènes (Calatrava = toit de 2004), Stockholm (vers 1250, première mention 1252 ; pas « 1187 »), Budapest
+   (« Réunion de Buda, Pest et Óbuda » le 17/11/1873, pas une fondation).
+7. Robot testeur : fausses alertes d’arrondi (SuperSplash 24,05 m, Mil Mi-8 5,65 m, menhir 3,85 m : Python arrondit au
+   pair, le site au-dessus) ; tests/testeur.py accepte les deux arrondis.
+
+Robot de contrôle amélioré : nouveau contrôle « encyclopedie_sans_article » (villes de plus de 100 000 habitants dont la
+fiche n’a pas d’article Wikipédia, les plus peuplées d’abord) pour suivre le rattachement ; démo complétée (Madrid).
+
+Reste à faire (prochains passages) :
+- Ensoleillement : trouver une source fiable (normales de stations, ou correction calibrée) pour le réafficher.
+- Populations GeoNames souvent celles de l’agglomération (Oslo 1 082 575 au lieu de ≈ 720 000 pour la commune, Dublin
+  1 024 027, Stockholm 1 515 017) : préciser « agglomération » ou prendre la population de Wikidata.
+- Alentours des grandes villes trop proches et peu parlants (Munich : « Museum Peter Gehring » à 7,5 km ; Barcelone :
+  sentiers à 7,8 km) au lieu des vraies excursions (Neuschwanstein, Montserrat…) : revoir la sélection des alentours.
+- Grands chiffres des lieux (robot_chiffres) : aucun passage enregistré → pas de capacité des stades ni de fréquentation
+  des gares (« capacité du Stade de France » : le site le dit honnêtement).
+- Vérifier demain : prises (v3) remplies, Géorgie 365 jours, premières villes rattachées par le nom (journal
+  encyclopedie : « rattachees_par_le_nom ») et baisse de l’alerte « encyclopedie_sans_article ».
+- Branche « chasseur-diag » (diagnostic du 30/11) à supprimer : la suppression n’est pas permise depuis cette session.
+- Toujours en attente : 16 doublons GeoNames, 23 territoires sans formalité, pluies ERA5 surestimées, prix estimés.
