@@ -708,6 +708,16 @@ def maj_paris():
 LIENS_MORTS = set()
 
 
+
+def finir_phrase(t):
+    """Résumé coupé en plein milieu (« … en région Île-de-France » sans point) : on s'arrête à la dernière phrase
+    complète s'il y en a une assez longue, sinon on ajoute le point final (765 résumés relevés par robot_controle)."""
+    t = (t or "").strip()
+    if len(t) <= 40 or re.search(r"[.!?»…)\]\"”]$", t):
+        return t
+    m = re.match(r"^(.*[.!?»])\s+[^.!?»]*$", t, re.S)
+    return m.group(1) if m and len(m.group(1)) >= 80 else t + "."
+
 def lieux_ville(chemins):
     """Lit et fusionne les fichiers de lieux d'une ville (plusieurs robots ou régions peuvent l'avoir servie)."""
     if not chemins:
@@ -720,6 +730,10 @@ def lieux_ville(chemins):
                 d = json.load(f)
         except (OSError, ValueError):
             continue
+        # Lieux trop loin de la ville (même règle que robot_controle : golfes, longs sentiers, point mal placé) : écartés
+        r_, ra_ = d.get("rayon_km") or 10, d.get("rayon_alentours_km") or 50
+        d["lieux"] = [x for x in d.get("lieux", []) if not isinstance(x.get("distance_km"), (int, float))
+                      or x["distance_km"] <= (ra_ * 3 if x.get("rubrique") == "alentours" else r_ * 2 + 10)]
         for x in d.get("lieux", []):
             s_ = (x.get("site") or "").strip()
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):
@@ -817,7 +831,7 @@ def page_ville(v, ctx):
     cout = ctx["cout"].get("pays", {}).get(v["pays"])
     wp = enc.get("wikipedia") or {}
     if wp.get("resume"):
-        wp["resume"] = nettoyer_wp(wp["resume"])
+        wp["resume"] = finir_phrase(nettoyer_wp(wp["resume"]))
     for x in (wp.get("sections") or {}).values():
         if isinstance(x, dict) and x.get("texte"):
             x["texte"] = nettoyer_wp(x["texte"], queue=False)

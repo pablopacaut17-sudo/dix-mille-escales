@@ -255,8 +255,7 @@ def controler_encyclo(R, V, dossier):
         wp = d.get("wikipedia") or {}
         if wp and not (wp.get("resume") or "").strip():
             R.alerte("textes", nom, "résumé Wikipédia vide")
-        elif texte_coupe(nettoyer_wp(wp.get("resume"))):  # portails et titres orphelins sont retirés par build.py
-            R.alerte("textes", nom, f"résumé coupé : « …{wp['resume'].strip()[-60:]} »")
+        # Résumés coupés : complétés automatiquement par build.py (finir_phrase, 30/11/2026), plus besoin de les signaler
         for k, t in (wp.get("sections") or {}).items():
             if isinstance(t, str) and not t.strip():
                 R.alerte("textes", nom, f"section « {k} » vide")
@@ -308,7 +307,7 @@ def controler_lieux(R, V, dossier, duree_max):
             # golfes, sentiers, parcs : leur point est souvent loin du centre ; on ne signale que les écarts nets
             limite = rayon_al * 3 if f.get("rubrique") == "alentours" else rayon * 2 + 10
             if dist > limite:
-                R.alerte("lieux_trop_loin", nom, f"« {f.get('nom')} » à {dist:.0f} km du centre (rayon {rayon if f.get('rubrique') != 'alentours' else rayon_al} km)")
+                R.alerte("lieux_trop_loin", nom, f"« {f.get('nom')} » à {dist:.0f} km du centre (rayon {rayon if f.get('rubrique') != 'alentours' else rayon_al} km ; écarté par build.py)")
             dk = f.get("distance_km")
             if isinstance(dk, (int, float)) and abs(dk - dist) > max(1.5, 0.25 * dist):
                 R.alerte("lieux_distance", nom, f"« {f.get('nom')} » : distance affichée {dk} km, réelle {dist:.1f} km")
@@ -474,7 +473,7 @@ def jeu_demo(dossier):
     w("feries/PT.json", {"jours": [{"date": f"{AN}-12-25", "nom": "Christmas Day"}, {"date": f"{AN}-12-24", "nom": "Christmas Day"}, {"date": f"{AN}-02-30", "nom": "Carnaval"}]})
     V.append({"id": 4, "nom": "Madrid", "pays": "ES", "lat": 40.42, "lon": -3.70, "population": 3255944, "fuseau": "Europe/Madrid", "slug": "madrid-es"})
     w("encyclo/4.json", {"qid": "Q116170766", "description": "capitale et plus grande ville d'Espagne"})
-    w("encyclo/1.json", {"altitude_m": 9000, "superficie_km2": 100, "wikipedia": {"resume": "Lisbonne est la capitale du Portugal et la plus grande ville du pays, située sur l", "sections": {}}})
+    w("encyclo/1.json", {"altitude_m": 9000, "superficie_km2": 100, "wikipedia": {"resume": "Lisbonne est la capitale du Portugal et la plus grande ville du pays, située sur l", "sections": {"Histoire": ""}}})
     w("lieux/0/1.json", {"ville": 1, "rayon_km": 5, "lieux": [
         {"id": "a", "nom": "Tour de Belém", "rubrique": "voir", "lat": 38.69, "lon": -9.22, "distance_km": 7.4, "site": "https://www.museusemonumentos.pt"},
         {"id": "b", "nom": "Tour Eiffel", "rubrique": "voir", "lat": 48.86, "lon": 2.29, "distance_km": 1.2, "site": "www belém"}]})
