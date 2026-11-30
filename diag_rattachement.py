@@ -5,7 +5,7 @@ def get(u):
         b = r.read(); print(u, "->", r.status, len(b), r.headers.get("Content-Type")); return b
     except Exception as e:
         print(u, "ERREUR", e); return None
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "xlrd", "openpyxl"])
+print(subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--user", "--break-system-packages", "xlrd", "openpyxl"], capture_output=True, text=True).stderr[-500:]); import site, importlib; sys.path.append(site.getusersitepackages()); importlib.invalidate_caches()
 d = json.loads(get("https://zenodo.org/api/records/10475196"))
 print(d["metadata"]["title"], d["metadata"].get("license"))
 for f in d["files"]:
