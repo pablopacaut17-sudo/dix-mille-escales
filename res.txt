@@ -1,0 +1,57 @@
+== discodata tables
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+
+== [WISE_BWD].[latest].[BWD_BathingWaterSiteStatus]
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+
+== [WISE_BWD].[latest].[BathingWaterStatus]
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+
+== [WISE_BWD].[latest].[v_BWD_BathingWaterQuality]
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>Microsoft-Azure-Application-Gateway/v2</center>
+</body>
+</html>
+
+== opendatasoft pndb
+{"total_count": 0, "results": []}
+{"visibility": "domain", "fields": [], "dataset_id": "bathing-water-quality-in-europe", "dataset_uid": "da_idte3z", "has_records": false, "features": [], "attachments": [], "alternative_exports": [], "data_visible": true, "metas": {"default": {"title": "Bathing water quality in Europe", "title_en": "Bathing water quality in Europe", "title_fr": "Bathing water quality in Europe", "description": "<a href=\"https://sextant.ifremer.fr/Donnees/Catalogue#/metadata/6b7b7f62-659f-4df7-8b54-88c5113a9400\" target=\"_blank\">Lien vers la fiche source</a> <br>\nThe bathing water quality data services include all coastal and inland bathing waters reported and assessed in the European Union Member States, Albania, Switzerland and the United Kingdom. \nThe data is reported annually in the scope of the Bathing Water Directive (Directive 2006/7/EC of the European Parliament and of the Council of 15 February 2006, BWD) reporting obligations.\n\nThe map services in https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater show the location of the bathing waters and the assessment of bathing water quality for the last reported bathing season, as well as for the ten previous bathing seasons.\n\nEach bathing  water is assessed for three statuses:\n1) monitoring calendar status,\n2) management status,\n3) bathing water quality status.\nThe monitoring calendar status evaluates the implementation of the monitoring calendar in the last reported season (as defined in Annex IV of the Bathing Water Directive).\nThe management status evaluates the management in the last assessment period, whether the bathing water was continuously monitored or not.\nThe bathing quality status evaluates the quality of bathing waters according to the two microbiological parameters: Escherichia coli and Intestinal enterococci (as defined in Annexes I and II of the Bathing Water Directive). \nThe bathing water quality is classified in one of four classes: \u201cExcellent\u201d, \u201cGood\u201d, \u201cSufficient\u201d or \u201cPoor\u201d. \nThe status \u201cNot classified\u201d is applied if there are not enough available samples to evaluate the water quality.\n\nThe data service in https://discodata.eea.europa.eu/ contains the results of the bathing water status since 1990:\n[WISE_BWD].[latest].[assessment_BathingWaterStatus]\n\nIt also contains the reported data in the following tables:\n[WISE_BWD].[latest].[timeseries_Characterisation]\n[WISE_BWD].[latest].[timeseries_SeasonalPeriod]\n[WISE_BWD].[latest].[timeseries_MonitoringResult]\n[WISE_BWD].[latest].[spatial_SpatialProtected]", "description_en": "<a href=\"https://sextant.ifremer.fr/Donnees/Catalogue#/metadata/6b7b7f62-659f-4df7-8b54-88c5113a9400\" target=\"_blank\">Lien vers la fiche source</a> <br>\nThe bathing water quality data services include all coastal and inland bathing waters reported and assessed in the European Union Member States, Albania, Switzerland and the United Kingdom. \nThe data is reported annually in the
+== data.gouv baignade
+Stations de mesure de la qualité des eaux de baignade sur le territoire de Haut-Léon Communauté | lov2 | https://www.data.gouv.fr/datasets/stations-de-mesure-de-la-qualite-des-eaux-de-baignade-sur-le-territoire-de-haut-leon-communaute
+    esri shapefile qualite_eaux_baignade_station https://geobretagne.fr/geoserver/hlc/wms?REQUEST=GetCapabilities&amp;SERVICE=WMS
+    esri shapefile hlc:qualite_eaux_baignade_station https://geobretagne.fr/geoserver/hlc/wfs?REQUEST=GetCapabilities&amp;SERVICE=WFS
+    esri shapefile qualite_eaux_baignade_station https://geobretagne.fr/geoserver/hlc/wms?REQUEST=GetCapabilities&SERVICE=WMS
+    wfs hlc:qualite_eaux_baignade_station https://geobretagne.fr/geoserver/hlc/wfs?REQUEST=GetCapabilities&SERVICE=WFS
+Historique des analyses de la qualité des eaux de baignade – Golfe de Saint-Tropez (Données communautaires) | lov2 | https://www.data.gouv.fr/datasets/historique-des-analyses-de-la-qualite-des-eaux-de-baignade-golfe-de-saint-tropez-donnees-communautaires
+    csv historique-des-analyses-de-la-qualite-des-eaux-de-baignade-golfe-de-saint-tropez-donnees-communautaires-.csv https://static.data.gouv.fr/resources/historique-des-analyses-de-la-qualite-des-eaux-de-baignade-golfe-de-saint-tropez-donnees-communautaires/20261001-103216/historique-des-analyses-de-la-qualite-des-eaux-de-baignade-golfe-de-saint-tropez-donnees-communautaires-.csv
+Qualité des eaux de baignade de Nouméa, Nouvelle-Calédonie | odc-odbl | https://www.data.gouv.fr/datasets/qualite-des-eaux-de-baignade-de-noumea-nouvelle-caledonie
+    csv plages-2019-12-02.csv https://static.data.gouv.fr/resources/qualite-des-eaux-de-baignade-de-noumea-nouvelle-caledonie/20191208-210720/plages-2019-12-02.csv
+    xlsx plages.xlsx https://static.data.gouv.fr/resources/qualite-des-eaux-de-baignade-de-noumea-nouvelle-caledonie/20190929-012415/plages.xlsx
+Nombre de sites de baignade par qualité des eaux | fr-lo | https://www.data.gouv.fr/datasets/nombre-de-sites-de-baignade-par-qualite-des-eaux
+    csv Description des champs https://static.data.gouv.fr/resources/nombre-de-sites-de-baignade-par-qualite-des-eaux/20260930-074937/description-des-champs.csv
+    csv Nombre de sites de baignade par qualité des eaux - region https://static.data.gouv.fr/resources/nombre-de-sites-de-baignade-par-qualite-des-eaux/20260930-074936/nombre-de-sites-de-baignade-par-qualite-des-eaux-region.csv
+    csv Nombre de sites de baignade par qualité des eaux - departement https://static.data.gouv.fr/resources/nombre-de-sites-de-baignade-par-qualite-des-eaux/20260930-074934/nombre-de-sites-de-baignade-par-qualite-des-eaux-departement.csv
+    csv Nombre de sites de baignade par qualité des eaux - epci https://static.data.gouv.fr/resources/nombre-de-sites-de-baignade-par-qualite-des-eaux/20260930-074933/nombre-de-sites-de-baignade-par-qualite-des-eaux-epci.csv
+Qualité des eaux de baignade (Agence européenne de l'environnement - EEA) | notspecified | https://www.data.gouv.fr/datasets/qualite-des-eaux-de-baignade-agence-europeenne-de-l-environnement-eea
+    csv Qualité des eaux de baignade (Agence européenne de l'environnement) https://docs.google.com/spreadsheet/ccc?key=0AvW9Q_v2XAGTdDZ3Y3p2eEVtbm5FeEYwSjgzekIzMUE&usp=sharing
