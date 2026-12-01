@@ -308,6 +308,17 @@ jobs:
           git config user.name "robot-dix-mille-escales"; git config user.email "robot-dix-mille-escales@users.noreply.github.com"
           git add -A && git commit -qm "Deuxième espace : $(cat version.txt)"
           git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" espace2
+      - name: Troisième espace (l'autre moitié des villes → branche espace3, recopiée par le dépôt dix-mille-escales-donnees-2)
+        continue-on-error: true
+        timeout-minutes: 25
+        run: |
+          [ -d espace3 ] || { echo "Pas de troisième espace préparé"; exit 0; }
+          du -sm espace3
+          cd espace3
+          git init -q -b espace3
+          git config user.name "robot-dix-mille-escales"; git config user.email "robot-dix-mille-escales@users.noreply.github.com"
+          git add -A && git commit -qm "Troisième espace : $(cat version.txt)"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" espace3
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

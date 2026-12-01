@@ -1,0 +1,73 @@
+name: Test des espaces de données (vrai navigateur)
+
+# 01/12/2026 : les fichiers des villes sont répartis entre le deuxième espace (pablopacaut17-sudo.github.io/dme-donnees)
+# et le troisième (dépôt dix-mille-escales-donnees-2). Ce robot ouvre de vraies fiches sur le site en ligne dans Chromium
+# et vérifie qu'elles se chargent depuis les espaces. S'il réussit, il crée data/espaces-ok.txt : build.py retire alors
+# ces fichiers du site principal (place libérée). S'il échoue, il retire ce fichier : les fichiers reviennent sur le site
+# principal à la publication suivante. Rien n'est jamais perdu (ils restent aussi dans les branches espace2 et espace3).
+
+on:
+  schedule:
+    - cron: "50 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: test-espaces, cancel-in-progress: false }
+
+jobs:
+  tester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q playwright && python3 -m playwright install --with-deps chromium
+      - name: Ouvrir des fiches dans un vrai navigateur
+        run: |
+          python3 - <<'PYEOF'
+          import asyncio, pathlib, sys
+          from playwright.async_api import async_playwright
+          BASE = 'https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/'
+          VILLES = ['chalon-sur-saone-fr', 'autun-fr', 'beaune-fr', 'macon-fr']  # deux par espace
+          async def main():
+              ok = 0
+              async with async_playwright() as p:
+                  b = await p.chromium.launch()
+                  for v in VILLES:
+                      for essai in range(2):  # deux visites : la seconde passe par le service worker du carnet
+                          pg = await b.new_page()
+                          srcs = []
+                          pg.on('response', lambda r: srcs.append((r.status, r.url)) if 'donnees.json.gz' in r.url else None)
+                          try:
+                              await pg.goto(BASE + v + '/', wait_until='networkidle', timeout=60000)
+                              await pg.wait_for_timeout(3000)
+                              t = await pg.inner_text('body')
+                          except Exception as e:
+                              t = 'ERREUR ' + str(e)
+                          bon = [u for s, u in srcs if s == 200 and '/dix-mille-escales/villes/' not in u]
+                          rendu = 'pas pu être chargée' not in t and 'ERREUR' not in t[:10]
+                          print(v, essai, 'fiche affichée' if rendu else 'FICHE NON AFFICHÉE', '| espace :', bon[:1] or 'aucun', '| requêtes :', srcs[:4])
+                          ok += bool(rendu and bon)
+                          await pg.close()
+                  await b.close()
+              return ok == 2 * len(VILLES)
+          reussi = asyncio.run(main())
+          f = pathlib.Path('data/espaces-ok.txt')
+          if reussi:
+              if not f.exists():
+                  f.parent.mkdir(exist_ok=True)
+                  f.write_text('Fiches chargées depuis les espaces 2 et 3 dans un vrai navigateur (test-espaces.yml).\n', encoding='utf-8')
+              print('✅ Les espaces fonctionnent : les fichiers des villes peuvent quitter le site principal.')
+          else:
+              if f.exists():
+                  f.unlink()
+              print('⚠️ Les espaces ne répondent pas partout : les fichiers des villes restent sur le site principal.')
+          PYEOF
+          git config user.name "robot-dix-mille-escales"; git config user.email "robot-dix-mille-escales@users.noreply.github.com"
+          git add -A data/espaces-ok.txt 2>/dev/null || git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -qm "Test des espaces : $( [ -f data/espaces-ok.txt ] && echo 'réussi, fichiers des villes déplacés' || echo 'échec, fichiers des villes gardés sur le site')"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 10; done

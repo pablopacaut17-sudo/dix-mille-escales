@@ -213,10 +213,16 @@ PROMO_VOISIN = '<a class="voisin" href="https://pablopacaut17-sudo.github.io/cot
 # Lecture des gros fichiers des villes dans le deuxième espace d'abord, puis à l'ancienne adresse (sécurité pendant le déménagement).
 ESPACE2_JS = ("<script>(function(){var F=window.fetch;if(!F||window.__e2)return;window.__e2=1;"
               "var R=/(?:^|\\/)villes\\/([^\\/?#]+)\\/(lieux|donnees)\\.json\\.gz(?:[?#].*)?$/;"
+              # Deux espaces (moitié des villes chacun, même calcul que espace_de() de build.py), puis copies de secours
+              "var E2='https://pablopacaut17-sudo.github.io/dme-donnees/villes/',"
+              "E3='https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/',"
+              "B='https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/';"
               "window.fetch=function(u,o){var s=typeof u==='string'?u:(u&&u.url)||'',m=R.exec(s),t=this,a=arguments;"
-              "if(!m)return F.apply(t,a);"
-              "return F.call(t,'https://pablopacaut17-sudo.github.io/dme-donnees/villes/'+m[1]+'/'+m[2]+'.json.gz',o)"
-              ".then(function(r){return r.ok?r:F.apply(t,a);},function(){return F.apply(t,a);});};})();</script>")
+              "if(!m)return F.apply(t,a);var h=0;for(var i=0;i<m[1].length;i++)h+=m[1].charCodeAt(i);"
+              "var f=m[1]+'/'+m[2]+'.json.gz',L=h%2?[E3+f,B+'espace3/villes/'+f,E2+f]:[E2+f,B+'espace2/villes/'+f,E3+f];"
+              "function essai(k){if(k>=L.length)return F.apply(t,a);"
+              "return F.call(t,L[k]).then(function(r){return r.ok?r:essai(k+1);},function(){return essai(k+1);});}"
+              "return essai(0);};})();</script>")
 
 
 def tetes(root, titre, description, image=None):
@@ -1841,14 +1847,24 @@ def page_conseils(cc, nomp, cv):
 # Étape 1 (27/11/2026) : copie seulement. Étape 2 (28/11/2026, copie vérifiée en ligne) : les fichiers sont retirés du site
 # principal, qui passe d'environ 730 Mo à 130 Mo. ESPACE2_DEPLACER=0 (variable d'environnement) revient à l'étape 1.
 ESPACE2_URL = "https://pablopacaut17-sudo.github.io/dme-donnees/"
-ESPACE2_DEPLACER = os.environ.get("ESPACE2_DEPLACER", "0") == "1"  # 0 tant que le deuxième espace n’est pas réellement servi (404 constaté le 28/11/2026)
+# Déplacement des fichiers des villes hors du site principal : seulement quand le robot test-espaces.yml a vérifié, dans un
+# vrai navigateur sur le site en ligne, que les fiches se chargent depuis les espaces (fichier data/espaces-ok.txt).
+# S'il échoue plus tard, il retire ce fichier et les fichiers reviennent sur le site principal au passage suivant.
+ESPACE2_DEPLACER = os.environ.get("ESPACE2_DEPLACER") == "1" or (os.environ.get("ESPACE2_DEPLACER") != "0" and os.path.exists(os.path.join(RACINE, "data", "espaces-ok.txt")))
+
+
+def espace_de(slug):
+    """Répartition stable des villes entre le deuxième espace (0) et le troisième (1) ; même calcul dans ESPACE2_JS."""
+    return sum(ord(ch) for ch in slug) % 2
 ESPACE2_MAX = 950 * 1024 * 1024
 VILLES_ALLEGER = []  # villes (avec leur niveau), renseignées par main() avant preparer_espace2
 
 
 def preparer_espace2(cpt):
     dossier = os.path.join(os.path.dirname(os.path.abspath(SITE)), "espace2")
+    dossier3 = os.path.join(os.path.dirname(os.path.abspath(SITE)), "espace3")
     shutil.rmtree(dossier, ignore_errors=True)
+    shutil.rmtree(dossier3, ignore_errors=True)
     base = os.path.join(SITE, "villes")
     tailles = {}
     for r, _, fs in os.walk(SITE):
@@ -1864,13 +1880,15 @@ def preparer_espace2(cpt):
         print("Deuxième espace : les fichiers de lieux dépassent à eux seuls 950 Mo, rien n'est déplacé.")
         cpt["espace2"] = {"fichiers": [], "taille_mo": 0, "deplace": False}
         return
-    n = poids = 0
+    n = poids = poids3 = 0
     for slug in os.listdir(base) if os.path.isdir(base) else []:
         for nom in noms:
             src = os.path.join(base, slug, nom)
             if not os.path.exists(src):
                 continue
-            dst = os.path.join(dossier, "villes", slug, nom)
+            if espace_de(slug):
+                poids3 += os.path.getsize(src)
+            dst = os.path.join(dossier3 if espace_de(slug) else dossier, "villes", slug, nom)
             os.makedirs(os.path.dirname(dst), exist_ok=True)
             shutil.copy2(src, dst)
             n += 1
@@ -1878,13 +1896,17 @@ def preparer_espace2(cpt):
             if ESPACE2_DEPLACER:
                 os.remove(src)
     os.makedirs(dossier, exist_ok=True)
+    os.makedirs(dossier3, exist_ok=True)
+    with open(os.path.join(dossier3, "version.txt"), "w") as f:
+        f.write(datetime.now().strftime("%Y-%m-%d %H:%M") + "\n")
+    poids -= poids3  # le deuxième espace ne porte plus que sa moitié des villes
     if poids > ESPACE2_MAX and VILLES_ALLEGER:  # deuxième espace plein lui aussi : réduction en tout dernier recours, signalée
         poids, mesure = alleger(VILLES_ALLEGER, poids, racine=dossier)
         cpt["allegement_espace2"] = mesure
         print(f"Deuxième espace au-delà de 950 Mo : allègement en dernier recours ({mesure}).")
     with open(os.path.join(dossier, "version.txt"), "w") as f:
         f.write(datetime.now().strftime("%Y-%m-%d %H:%M") + "\n")
-    cpt["espace2"] = {"fichiers": noms, "nombre": n, "taille_mo": round(poids / 1024 / 1024), "deplace": ESPACE2_DEPLACER}
+    cpt["espace2"] = {"fichiers": noms, "nombre": n, "taille_mo": round(poids / 1024 / 1024), "taille_espace3_mo": round(poids3 / 1024 / 1024), "deplace": ESPACE2_DEPLACER}
     print(f"Deuxième espace : {n} fichiers ({', '.join(noms)}), {poids / 1024 / 1024:.0f} Mo"
           + (" déplacés hors du site principal." if ESPACE2_DEPLACER else " copiés (le site principal les garde encore)."))
 
