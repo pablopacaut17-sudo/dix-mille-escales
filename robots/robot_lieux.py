@@ -14,7 +14,7 @@ Source : OpenStreetMap via l'API Overpass (© contributeurs OpenStreetMap, ODbL)
   python3 robots/robot_lieux.py --ville lisbonne-pt
   python3 robots/robot_lieux.py --demo
 """
-import argparse, json, math, sys, time, urllib.parse
+import argparse, json, math, re, sys, time, urllib.parse
 from datetime import datetime
 import commun as c
 
@@ -25,7 +25,8 @@ DELAI_REQUETE = 240  # secondes accordées au serveur pour une requête ; au-del
 FREQUENCE = {"phare": 7, "intermediaire": 30, "autre": 120}
 PAUSE = {"phare": 8, "intermediaire": 6, "autre": 2}  # secondes entre deux villes (politesse envers Overpass)
 CIBLES = {
-    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental", None),
+    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental|coworking_space", None),
+    "office": ("coworking", None),  # espaces de coworking (01/12/2026)
     "railway": ("station", None),
     "tourism": ("hotel|hostel|guest_house|museum|attraction|viewpoint|gallery|zoo|aquarium", None),
     "historic": ("monument|castle|memorial|ruins|archaeological_site|fort", None),
@@ -78,8 +79,10 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "hospital": ("Hôpital", "sante"), "clinic": ("Clinique", "sante"), "pharmacy": ("Pharmacie", "sante"),
         "doctors": ("Médecin", "sante"), "dentist": ("Dentiste", "sante"),
         "toilets": ("Toilettes publiques", "pratique"), "drinking_water": ("Eau potable", "pratique"),
+        "charging_station": ("Borne de recharge", "pratique"), "coworking_space": ("Espace de coworking", "pratique"),
+        "coworking": ("Espace de coworking", "pratique"),
         "station": ("Gare ou station", "bouger"), "bus_station": ("Gare routière", "bouger"), "ferry_terminal": ("Terminal de ferry", "bouger")}
-CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport")
+CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport", "office")
 DIRECTIONS = ["au nord", "au nord-est", "à l’est", "au sud-est", "au sud", "au sud-ouest", "à l’ouest", "au nord-ouest"]
 CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poisson", "italian": "italienne",
             "pizza": "pizza", "burger": "burgers", "japanese": "japonaise", "sushi": "sushis", "chinese": "chinoise",
@@ -92,8 +95,25 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
-          "site", "telephone", "fauteuil", "terrasse", "table_a_langer")
-COMMODITES = {"toilets", "drinking_water"}  # toilettes publiques et points d'eau potable (30/11/2026) : gardés même sans nom
+          "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant")
+COMMODITES = {"toilets", "drinking_water", "charging_station"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
+# Prises des bornes de recharge (clés socket:* d'OpenStreetMap) → noms courants
+PRISES = {"type2_combo": "CCS", "type2": "Type 2", "chademo": "CHAdeMO", "tesla_supercharger": "Tesla", "type1_combo": "CCS1",
+          "type1": "Type 1", "gb_t_dc": "GB/T DC", "gb_t_ac": "GB/T", "schuko": "domestique", "type3c": "Type 3"}
+
+
+def kw(x):
+    """Puissance d'une prise (« 50 kW », « 22000 W », « 150 ») → kW, ou None."""
+    m = re.match(r"\s*([\d.,]+)\s*(kw|w|kva)?\b", str(x or "").lower())
+    if not m:
+        return None
+    try:
+        v = float(m.group(1).replace(",", "."))
+    except ValueError:
+        return None
+    if m.group(2) == "w" or (not m.group(2) and v > 1000):
+        v /= 1000
+    return v if 1 <= v <= 1000 else None
 
 
 def rayon_km(v):
@@ -170,7 +190,8 @@ def normaliser(el, date, v=None, alentours=False):
     lat = el["lat"] if "lat" in el else el.get("center", {}).get("lat")
     lon = el["lon"] if "lon" in el else el.get("center", {}).get("lon")
     if cle in COMMODITES:
-        if t.get("access") in ("private", "no", "customers", "permit") or t.get("drinking_water") == "no":
+        if t.get("access") in ("private", "no", "customers", "permit") or t.get("drinking_water") == "no" or \
+                (cle == "charging_station" and (t.get("motorcar") == "no" or t.get("bicycle") == "designated")):
             return None  # toilettes réservées aux clients d'un café, eau non potable : inutiles au voyageur
         nom = t.get("name:fr") or t.get("name") or TYPE[cle][0]
     if not cle or not nom or lat is None:
@@ -198,6 +219,26 @@ def normaliser(el, date, v=None, alentours=False):
          "fauteuil": {"yes": "oui", "limited": "partiel", "no": "non"}.get(t.get("wheelchair"), ""),
          "terrasse": {"yes": "oui", "no": "non"}.get(t.get("outdoor_seating"), ""),
          "wikidata": t.get("wikidata", ""), "patrimoine_mondial": t.get("heritage") == "1", "verifie_le": date}
+    acces_net = t.get("internet_access", "")
+    if acces_net in ("wlan", "yes", "wifi", "public"):  # Wi-Fi (01/12/2026)
+        f["wifi"] = "payant" if t.get("internet_access:fee") == "yes" else "oui"
+    elif acces_net == "no" and rubrique in ("manger", "dormir", "pratique"):
+        f["wifi"] = "non"
+    if cle == "charging_station":
+        pr, pmax = [], None
+        for k_, nom_ in PRISES.items():
+            if t.get("socket:" + k_) not in (None, "", "no", "0"):
+                pr.append(nom_)
+                p_ = kw(t.get(f"socket:{k_}:output"))
+                pmax = max(pmax or 0, p_) if p_ else pmax
+        p_ = kw(t.get("charging_station:output"))
+        pmax = max(pmax or 0, p_) if p_ else pmax
+        if pr:
+            f["prises"] = ", ".join(pr)
+        if pmax:
+            f["puissance_kw"] = round(pmax) if pmax >= 10 else round(pmax, 1)
+        if t.get("operator") or t.get("network") or t.get("brand"):
+            f["exploitant"] = t.get("operator") or t.get("network") or t.get("brand")
     if cle == "toilets" and t.get("changing_table") in ("yes", "no"):
         f["table_a_langer"] = "oui" if t["changing_table"] == "yes" else "non"
     if rubrique == "sante" and t.get("emergency") in ("yes", "no"):
@@ -237,7 +278,13 @@ def demo_elements(v):
           ("amenity", "toilets", None, {"fee": "no", "wheelchair": "yes", "changing_table": "yes", "opening_hours": "24/7"}),
           ("amenity", "toilets", "Toilettes du Marché", {"fee": "yes"}),
           ("amenity", "toilets", None, {"access": "customers"}),
-          ("amenity", "drinking_water", None, {})]
+          ("amenity", "drinking_water", None, {}),
+          ("amenity", "charging_station", None, {"operator": "Réseau Exemple", "socket:type2": "2", "socket:type2:output": "22 kW",
+                                                  "socket:type2_combo": "1", "socket:type2_combo:output": "150 kW", "fee": "yes"}),
+          ("amenity", "charging_station", None, {"access": "private"}),
+          ("amenity", "coworking_space", "Coworking Exemple", {"internet_access": "wlan", "opening_hours": "Mo-Fr 08:00-20:00",
+                                                                 "website": "https://example.org"}),
+          ("amenity", "cafe", "Café Wi-Fi Exemple", {"internet_access": "wlan", "internet_access:fee": "no"})]
     return [{"type": "node", "id": i, "lat": v["lat"] + (i % 3 - 1) * 0.006, "lon": v["lon"] + (i % 4 - 1.5) * 0.007,
              "tags": dict(t, **{k: val}, **({"name": n} if n else {}))} for i, (k, val, n, t) in enumerate(ex, 1)]
 

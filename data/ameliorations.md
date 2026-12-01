@@ -2,6 +2,14 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 1er décembre 2026
+- Compteur : 156 037 588 informations au dernier rapport (30/11) ; le rapport du matin du 01/12 n'était pas encore passé à 7 h 40 UTC. Taille du site : 820 Mo sur 1 024 Mo (publication de 05 h 17 UTC, réussie ; deuxième espace 688 Mo).
+- Questions de lecteurs : aucune issue « Question » ouverte. Réponses de l'IA : relais interrogé (workflow lancé à la main à 7 h 25) : 0 réponse à vérifier, 0 question sans réponse, 0 signalement.
+- Santé : tous les robots de la nuit en succès. Lieux à « 0 région » = normal : le passage du 30/11 à 18 h 55 a retraité toutes les régions en version 5 (toilettes, eau potable). Fêtes de nouveau sans lot en échec ; Chiffres partiel (3 pays sur 227 en échec, sans gravité) ; Rédaction 80 villes, 0 échec.
+- Eaux de baignade : 2e sonde (DISCODATA, Opendatasoft, data.gouv.fr) : l'EEA refuse aussi les machines de GitHub ; chantier en pause (détails dans la feuille de route).
+- Chantier du jour (Regard du voyageur : voyage d'affaires, voiture électrique) : bornes de recharge, espaces de coworking et Wi-Fi (OpenStreetMap, VERSION_FILTRES 6 : toutes les régions retraitées la nuit prochaine) ; affichage dans la fiche (build.py et fiche.js) et 3 nouveaux types de questions (bornes, coworking, wifi). Poids : 6 bornes et 10 coworkings au plus par fiche. Seuls les champs affichés sont comptés. Tests : robot_lieux --demo, repartir()/ecrire() de robot_osm sur des points factices, build --limite 50 (fiche de Tokyo, rendu serveur et navigateur vérifiés sous Chromium), 8 questions posées à la boîte. 2 questions fixes ajoutées au testeur.
+- Idée nouvelle notée (petit budget) : « dormir pas cher » et « manger pas cher » à partir des lieux de la fiche.
+
 ## 30 novembre 2026
 - Compteur : 156 037 588 informations (+6 655 181 depuis le relevé précédent, rapport du matin n° 16 ; effet du retraitement de toutes les régions OpenStreetMap la nuit du 29/11 avec sport, quartiers et aires de jeux). Taille du site : 802 Mo sur 1 024 Mo.
 - Questions de lecteurs : aucune issue « Question » ouverte. Réponses de l'IA : 0 à vérifier. Questions sans réponse : 4 traitées (gare de Lyon : déjà dans reponses.json ; « enfants à Paris » et « fauteuil à Paris » : posées avant la mise en ligne des questions du 29/11, désormais traitées par la boîte ; « hauteur du Saut de la Cuve à Épinal » : réponse ajoutée, le site est à Gérardmer/Xonrupt-Longemer et aucune source officielle ne donne de hauteur).

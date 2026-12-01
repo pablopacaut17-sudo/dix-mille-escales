@@ -375,6 +375,7 @@ def liste_lieux(rub, items, niveau="phare"):
                                       "payant" if f.get("payant") == "oui" else "gratuit" if f.get("payant") == "non" else "",
                                       "accessible en fauteuil" if f.get("fauteuil") == "oui" else "",
                                       "terrasse" if f.get("terrasse") == "oui" else "",
+                                      "Wi-Fi payant" if f.get("wifi") == "payant" else "Wi-Fi" if f.get("wifi") == "oui" else "",
                                       "service d’urgences" if f.get("urgences") == "oui" else "") if x)
         reperes = []
         if f.get("wikidata") or f.get("patrimoine_mondial"):
@@ -796,10 +797,15 @@ def page_ville(v, ctx):
                              for f in l_[:20]]
             essentiels["nb_" + cle_] = len(l_)
     infos_pratique = 0
-    for cle_, type_, n_max in (("toilettes", "Toilettes publiques", 10), ("eau_potable", "Eau potable", 5)):  # peu, pour le poids du site
+    # Bornes de recharge et espaces de coworking (01/12/2026) : mêmes listes compactes
+    for cle_, type_, n_max in (("toilettes", "Toilettes publiques", 10), ("eau_potable", "Eau potable", 5),
+                               ("bornes", "Borne de recharge", 6), ("coworking", "Espace de coworking", 10)):  # peu, pour le poids du site
         l_ = sorted([f for f in pratique_ if f["type"] == type_], key=lambda f: f.get("distance_km", 99))
         if l_:
-            essentiels[cle_] = [{k: (round(f[k], 5) if k in ("lat", "lon") else f[k]) for k in ("nom", "lat", "lon", "distance_km", "direction", "payant", "fauteuil", "table_a_langer", "horaires")
+            champs_ = ("nom", "lat", "lon", "distance_km", "direction", "payant", "fauteuil", "table_a_langer", "horaires") if cle_ in ("toilettes", "eau_potable") \
+                else ("nom", "lat", "lon", "distance_km", "direction", "payant", "prises", "puissance_kw", "exploitant") if cle_ == "bornes" \
+                else ("nom", "lat", "lon", "distance_km", "direction", "adresse", "horaires", "site", "wifi", "fauteuil")
+            essentiels[cle_] = [{k: (round(f[k], 5) if k in ("lat", "lon") else f[k]) for k in champs_
                                  if f.get(k) not in (None, "") and not (k == "nom" and f[k] == type_)} for f in l_[:n_max]]
             essentiels["nb_" + cle_] = len(l_)
             infos_pratique += sum(len(x) for x in essentiels[cle_])  # chaque champ affiché (position, gratuit, fauteuil, table à langer…)
@@ -1184,9 +1190,25 @@ def page_ville(v, ctx):
                     if m_:
                         det_.append(f"{m_} " + (lib_.replace("gratuite", "gratuites").replace("accessible ", "accessibles ") if m_ > 1 else lib_))
             proche_ = l_[0]
+            if cle_ in ("bornes", "coworking"):
+                continue
             blocs_q.append(f'<p class="lead"><b>{titre_}</b> ({n_}) : {"la plus proche" if cle_ == "toilettes" else "le plus proche"} du centre à {str(proche_.get("distance_km", 0)).replace(".", ",")} km'
                            + (f" {E(proche_['direction'])}" if proche_.get("direction") and proche_.get("distance_km", 0) >= 0.3 else "")
                            + (f" ; parmi les {len(l_)} plus proches : " + ", ".join(det_) if det_ else "") + ". Demandez « " + ("toilettes" if cle_ == "toilettes" else "point d’eau potable") + " près de… » dans la boîte à questions.</p>")
+    if essentiels.get("bornes"):
+        l_ = essentiels["bornes"]
+        p_ = [x["puissance_kw"] for x in l_ if x.get("puissance_kw")]
+        rap_ = sum(1 for x in p_ if x >= 50)
+        prises_ = sorted({y.strip() for x in l_ for y in x.get("prises", "").split(",") if y.strip()})
+        blocs_q.append(f'<p class="lead"><b>Bornes de recharge pour voitures électriques</b> ({essentiels["nb_bornes"]}) : la plus proche du centre à {str(l_[0].get("distance_km", 0)).replace(".", ",")} km'
+                       + (f" {E(l_[0]['direction'])}" if l_[0].get("direction") and l_[0].get("distance_km", 0) >= 0.3 else "")
+                       + (f" ; prises : {E(', '.join(prises_))}" if prises_ else "")
+                       + (f" ; {rap_} rapide{'s' if rap_ > 1 else ''} (50 kW ou plus)" + (f" parmi les {len(l_)} plus proches" if len(l_) > 1 else "") if rap_ else "")
+                       + ". Demandez « borne de recharge près de… » dans la boîte à questions.</p>")
+    if essentiels.get("coworking"):
+        l_ = essentiels["coworking"]
+        n_ = essentiels["nb_coworking"]
+        blocs_q.append(f'<p class="lead"><b>Espaces de coworking</b> ({n_}) : ' + ", ".join(E(x.get("nom", "")) + (" <span class=\"d\">(Wi-Fi)</span>" if x.get("wifi") == "oui" else "") for x in l_[:10]) + (" …" if n_ > 10 else "") + "</p>")
     if blocs_q:
         corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport, quartiers et commodités</h2>' + "".join(blocs_q)
                      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p></section>')
@@ -1335,7 +1357,7 @@ def page_ville(v, ctx):
     ecrire_gz(f"villes/{v['slug']}/donnees.json.gz", donnees)
     if tous:
         cles = ("nom", "type", "rubrique", "adresse", "horaires", "cuisine", "etoiles", "payant", "site", "telephone",
-                "fauteuil", "terrasse", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "urgences",
+                "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "urgences",
                 "wikivoyage", "histoire", "avis_moy", "avis_n", "avis")
         export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -f["infos"], f["nom"]))]
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)

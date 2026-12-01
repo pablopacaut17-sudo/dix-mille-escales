@@ -360,6 +360,65 @@
       });
     return h + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Ouverture et propreté à vérifier sur place.</p>';
   }
+  /* Voyageurs d'affaires et en voiture électrique (01/12/2026) : « borne de recharge près de la gare de Lyon »,
+     « coworking à Lisbonne », « café avec wifi à Nantes », « hôtel avec wifi gratuit à Rome ». Données OpenStreetMap de la fiche. */
+  function pratiquesPro(q, d, f, L) {
+    var n = ' ' + norm(q) + ' ';
+    function m_(x) { return x < 1 ? Math.max(10, Math.round(x * 100) * 10) + ' m' : virg(Math.round(x * 10) / 10) + ' km'; }
+    function carte(x) { return ' · <a href="https://www.openstreetmap.org/?mlat=' + x.lat + '&mlon=' + x.lon + '#map=19/' + x.lat + '/' + x.lon + '" target="_blank" rel="noopener">voir sur la carte</a>'; }
+    var o = f && f.lat != null ? f : d, de = f && f.lat != null ? 'de ' + E(f.nom) : 'du centre ' + deV(d.nom);
+    if (/ (superchargeurs?|superchargers?) /.test(n) || (/ (bornes?|recharger?|recharges?) /.test(n) && / (electriques?|voitures?|vehicules?|autos?|tesla|bornes? de recharge) /.test(n) && !/ (telephone|portable|batterie externe|velo) /.test(n))) {
+      var l = (d.bornes || []).filter(function (x) { return x.lat != null; });
+      if (!l.length) return 'Aucune borne de recharge pour voiture électrique n’est encore recensée ' + aV(d.nom) + ' dans nos données (OpenStreetMap ; les robots les ajoutent au fil des nuits depuis le 1er décembre 2026). Les cartes Chargemap ou Open Charge Map recensent aussi les bornes du monde entier.' + lien(d);
+      var rap = / (rapides?|superchargeurs?|superchargers?|ccs|chademo|dc) /.test(n);
+      l.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      var fl = rap ? l.filter(function (x) { return x.puissance_kw >= 50 || /CCS|CHAdeMO|Tesla|DC/.test(x.prises || ''); }) : l, note = '';
+      if (rap && !fl.length) { fl = l; note = '<p>Aucune borne rapide (50 kW ou plus) n’est signalée parmi les plus proches du centre : voici les autres.</p>'; }
+      fl.sort(function (a, b) { return a._d - b._d; });
+      return 'Bornes de recharge les plus proches ' + de + ' (' + cpt(d.nb_bornes || l.length, 'recensée', 'recensées') + ' ' + aV(d.nom) + ') :' + note
+        + liste(fl.slice(0, 6), function (x) {
+          var det = [];
+          if (x.prises) det.push('prises : ' + E(x.prises));
+          if (x.puissance_kw) det.push('jusqu’à ' + virg(x.puissance_kw) + ' kW');
+          if (x.payant === 'non') det.push('gratuite'); else if (x.payant === 'oui') det.push('payante');
+          if (x.exploitant) det.push(E(x.exploitant));
+          return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
+        }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Disponibilité et prix à vérifier dans l’application de l’opérateur avant de vous déplacer.</p>';
+    }
+    if (/ (co ?working|coworkings?|espaces? de travail partages?|bureaux? partages?) /.test(n)) {
+      var c = (d.coworking || []).filter(function (x) { return x.lat != null; });
+      if (!c.length) return 'Aucun espace de coworking n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (ou les robots ne sont pas encore passés). Les cafés signalés avec Wi-Fi peuvent dépanner : demandez « café avec wifi ' + aV(d.nom) + ' ».' + lien(d);
+      c.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      c.sort(function (a, b) { return a._d - b._d; });
+      return 'Espaces de coworking ' + aV(d.nom) + ' (' + cpt(d.nb_coworking || c.length, 'recensé', 'recensés') + '), du plus proche au plus loin ' + de + ' :'
+        + liste(c.slice(0, 8), function (x) {
+          var det = [];
+          if (x.adresse) det.push(E(x.adresse));
+          if (x.horaires) det.push('horaires : ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires));
+          if (x.wifi === 'oui') det.push('Wi-Fi');
+          if (x.fauteuil === 'oui') det.push('accessible en fauteuil');
+          return '<b>' + E(x.nom || 'Espace de coworking') + '</b>, ' + m_(x._d) + (det.length ? ' (' + det.join(', ') + ')' : '')
+            + (x.site && /^https?:/.test(x.site) ? ' · <a href="' + E(x.site) + '" target="_blank" rel="noopener nofollow">site</a>' : '') + carte(x);
+        }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Tarifs et réservation sur le site de chaque espace.</p>';
+    }
+    if ((/ (wifi|wi fi) /.test(n) || (/ internet /.test(n) && / (cafes?|bars?|restaurants?|hotels?) /.test(n))) && !/ (code|mot de passe|carte sim|esim) /.test(n)) {
+      if (f && f.rubrique !== 'voir' && !/ (avec|ou|quels?|quelles?|liste) /.test(n.replace(' ' + norm(f.nom) + ' ', ' ')))
+        return E(f.nom) + ' : ' + (f.wifi === 'oui' ? 'Wi-Fi signalé' : f.wifi === 'payant' ? 'Wi-Fi payant signalé' : f.wifi === 'non' ? 'pas de Wi-Fi signalé' : 'Wi-Fi non renseigné') + ' dans OpenStreetMap (à confirmer sur place).';
+      var rub = / (hotels?|dormir|logements?|auberges?|hebergements?) /.test(n) ? 'dormir' : 'manger';
+      var w = (L || []).filter(function (x) { return x.rubrique === rub && (x.wifi === 'oui' || x.wifi === 'payant') && x.lat != null; });
+      if (/ gratuits? /.test(n)) w = w.filter(function (x) { return x.wifi === 'oui'; });
+      if (rub === 'manger' && / (cafes?|salons? de the) /.test(n)) { var w2 = w.filter(function (x) { return x.type === 'Café'; }); if (w2.length) w = w2; }
+      var quoi = rub === 'dormir' ? 'hébergements' : 'cafés, bars et restaurants';
+      if (!w.length) return 'Aucun de nos ' + quoi + ' ' + aV(d.nom) + ' n’est signalé avec Wi-Fi dans OpenStreetMap. Beaucoup en proposent sans que ce soit renseigné : demandez sur place.' + lien(d);
+      w.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      w.sort(function (a, b) { return a._d - b._d; });
+      return E(quoi.charAt(0).toUpperCase() + quoi.slice(1)) + ' avec Wi-Fi ' + aV(d.nom) + ' (' + cpt(w.length, 'adresse signalée', 'adresses signalées') + '), les plus proches ' + de + ' :'
+        + liste(w.slice(0, 8), function (x) {
+          return '<b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + ', ' + m_(x._d) + (x.wifi === 'payant' ? ' (Wi-Fi payant)' : '') + (x.adresse ? ' · ' + E(x.adresse) : '') + carte(x);
+        }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL), champ « internet_access ». À confirmer sur place.</p>';
+    }
+    return '';
+  }
   /* « Que faire en 2 jours à Lisbonne ? » : programme jour par jour à partir des lieux à voir de la fiche,
      regroupés par proximité (un quartier par jour), avec une adresse pour manger près de chaque étape. Rien n'est stocké. */
   var NB_JOURS = { un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5 };
@@ -843,6 +902,8 @@
             var gen = rk && f && /^(the |l |le |la )?(hotel|hostel|auberge|appartement|gare|centre)( (hotel|hostel))?$/.test(norm(f.nom).trim());
             if (gen) f = null;
             if (rk) { rep.innerHTML = tete + (gen ? '<p>Donnez le nom de votre hôtel (« autour de l’hôtel Avenida ») pour chercher autour de lui ; en attendant, voici les adresses autour du centre.</p>' : '') + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
+            var pp = pratiquesPro(q, d, f, L);
+            if (pp) { rep.innerHTML = tete + pp + boutonIA(q, d, 1) + '</div>'; return; }
             var cm = commodites(q, d, f);
             if (cm) { rep.innerHTML = tete + cm + boutonIA(q, d, 1) + '</div>'; return; }
             var th = !f || / (enfants?|famille|gratuite?s?) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';

@@ -25,7 +25,7 @@ import robot_lieux as L
 INDEX = "https://download.geofabrik.de/index-v1-nogeom.json"
 COMPOSITES = {"alps", "britain-and-ireland", "dach", "us-midwest", "us-northeast", "us-pacific", "us-south", "us-west"}
 FREQUENCE_JOURS = 7
-VERSION_FILTRES = 5  # 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
+VERSION_FILTRES = 6  # 6 (01/12/2026) : bornes de recharge, coworking, Wi-Fi ; 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
 TRAVAIL = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "osm")
 FILTRES = [
     "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal,bicycle_rental",
@@ -38,7 +38,7 @@ FILTRES = [
     "nwr/landuse=winter_sports", "nwr/boundary=national_park,protected_area", "nwr/railway=station", "nwr/heritage=1",
     "r/route=hiking",
     "nwr/amenity=hospital,clinic,pharmacy,doctors,dentist,embassy", "nwr/office=diplomatic",
-    "nwr/amenity=toilets,drinking_water",
+    "nwr/amenity=toilets,drinking_water,charging_station,coworking_space", "nwr/office=coworking",
     "r/route=bus,trolleybus,tram,subway,light_rail,monorail,ferry,train",
 ]
 COMMODITES = ("toilets", "drinking_water")  # gardées même sans nom (toilettes publiques, eau potable)
@@ -259,8 +259,8 @@ def ecrire(accu, part, date):
         autour = sorted([f for f in liste if f["rubrique"] == "alentours"], key=lambda f: f.get("distance_km", 99))[:300]
         urbains = [f for f in liste if f["rubrique"] not in ("alentours", "pratique")]
         pratique = []
-        for t_ in ("Toilettes publiques", "Eau potable"):  # les 60 plus proches du centre suffisent (poids des données)
-            pratique += sorted([f for f in liste if f["rubrique"] == "pratique" and f["type"] == t_], key=lambda f: f.get("distance_km", 99))[:60]
+        for t_, n_ in (("Toilettes publiques", 60), ("Eau potable", 60), ("Borne de recharge", 40), ("Espace de coworking", 40)):  # les plus proches du centre suffisent (poids des données)
+            pratique += sorted([f for f in liste if f["rubrique"] == "pratique" and f["type"] == t_], key=lambda f: f.get("distance_km", 99))[:n_]
         if niveaux.get(vid) == "autre" and len(urbains) > MAX_AUTRES:  # petites villes et quartiers : les plus complets
             urbains = sorted(urbains, key=lambda f: -f["infos"])[:MAX_AUTRES]
         liste = urbains + pratique + autour
