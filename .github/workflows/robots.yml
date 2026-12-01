@@ -11,6 +11,8 @@ on:
   schedule:
     - cron: "0 18 * * *"     # le soir : 18 h UTC = 19 h à Paris en hiver (20 h en été), fini vers 1 h
     - cron: "30 0 * * *"     # la nuit : 0 h 30 UTC = 1 h 30 à Paris en hiver (2 h 30 en été), fini avant 9 h 30
+    - cron: "0 6 * * *"      # 01/12/2026 (Pablo : robots « à fond ») : troisième passage, le matin
+    - cron: "0 12 * * *"     # quatrième passage, l'après-midi
   workflow_dispatch:          # bouton « Run workflow » pour lancer à la main
     inputs:
       groupes:
@@ -261,7 +263,7 @@ jobs:
       - name: Réunir les données
         run: python3 robots/preparer.py
       - name: Rédaction (si une clé API Claude est fournie)
-        if: github.event.schedule != '0 18 * * *'
+        if: github.event.schedule == '30 0 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 80 }}
         env:
