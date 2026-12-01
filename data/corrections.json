@@ -96,6 +96,47 @@
     "Santiago Calatrava (toit et rénovation de 2004)"
    ],
    "_note": "Stade olympique d'Athènes : ouvert en 1982 ; Calatrava n'a conçu que le toit et la rénovation pour les Jeux de 2004. Vérifié le 30/11/2026."
+  },
+  "Q19675": {
+   "visiteurs_an": 9000000,
+   "visiteurs_annee": 2025,
+   "_note": "Musée du Louvre : ≈ 9 millions de visiteurs en 2025 (8,7 millions en 2024, communiqué du Louvre) ; Wikidata donnait 5 163 925 (chiffre ancien). Vérifié le 01/12/2026."
+  },
+  "Q64436": {
+   "creation": 1806,
+   "ouverture": 1836,
+   "_note": "Arc de triomphe de l'Étoile : première pierre le 15 août 1806, inauguré le 29 juillet 1836 (Wikidata : construction 1836). Vérifié le 01/12/2026."
+  },
+  "Q188856": {
+   "creation": 1758,
+   "ouverture": 1790,
+   "_note": "Panthéon de Paris : travaux de 1758 (première pierre posée par Louis XV en 1764) à 1790 ; « ouverture 1781 » ne correspond à rien. Vérifié le 01/12/2026."
+  },
+  "Q188977": {
+   "creation": 1671,
+   "ouverture": 1674,
+   "_note": "Hôtel des Invalides : travaux commencés en 1671, premiers pensionnaires accueillis en octobre 1674 (Wikidata : 1687). Vérifié le 01/12/2026."
+  },
+  "Q650519": {
+   "ouverture": 1919,
+   "_note": "Musée Rodin : créé par la loi de 1916, ouvert au public le 4 août 1919 ; « 2018 » est une date de rénovation. Vérifié le 01/12/2026."
+  },
+  "Q206823": {
+   "creation": 1211,
+   "ouverture": null,
+   "_note": "Cathédrale de Reims : chantier ouvert en 1211 (Jean d'Orbais), gros œuvre achevé vers 1275 ; « ouverture 1275 » trompeur, retiré. Vérifié le 01/12/2026."
+  },
+  "Q476516": {
+   "ouverture": null,
+   "_note": "Cathédrale de Rouen : 1876 est l'achèvement de la flèche en fonte, pas une ouverture : retiré. Vérifié le 01/12/2026."
+  },
+  "Q106934": {
+   "superficie": 7700,
+   "_note": "Cathédrale d'Amiens : 7 700 m² au sol (200 000 m³, la plus vaste de France) ; Wikidata 15 400 m². Vérifié le 01/12/2026."
+  },
+  "Q243": {
+   "hauteur": 330,
+   "_note": "Tour Eiffel : 330 m depuis la nouvelle antenne de mars 2022 (324 m auparavant ; site officiel toureiffel.paris). Vérifié le 01/12/2026."
   }
  },
  "villes": {
@@ -114,6 +155,10 @@
   "2673730": {
    "fondation": "vers 1250 (première mention en 1252)",
    "_note": "Stockholm : première mention écrite en 1252 (lettre de Birger Jarl) ; Wikidata donne 1187, date légendaire. Vérifié le 30/11/2026."
+  },
+  "3382160": {
+   "altitude_m": null,
+   "_note": "Cayenne : Wikidata donne 143 m (point culminant de la commune) ; la ville est au bord de la mer (≈ 10 m) : altitude retirée. Vérifié le 01/12/2026."
   }
  }
 }

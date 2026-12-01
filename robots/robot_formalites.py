@@ -24,6 +24,9 @@ CORRECTIONS = {
     # Géorgie : séjour sans visa d'un an (365 jours) pour l'Union européenne, la Suisse et le Canada ; la source dit 360
     # (chasseur d'erreurs, 30/11/2026)
     (None, "GE"): "365",
+    # Côte d'Ivoire : visa obligatoire, demandé en ligne avant le départ (e-visa, pré-enrôlement sur snedai.ci) et
+    # remis à l'arrivée à l'aéroport d'Abidjan ; la source dit « eta » (chasseur d'erreurs, 01/12/2026)
+    (None, "CI"): "e-visa",
 }
 
 

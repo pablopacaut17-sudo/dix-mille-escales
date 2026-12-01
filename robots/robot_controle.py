@@ -89,6 +89,18 @@ def controler_villes(R, V, P):
                 R.alerte("villes", nom, f"{cle} en double avec {vu_[k]}")
             vu_[k] = nom
         grille.setdefault((int(lat // 1), int(lon // 1)), []).append(v)
+    # Arrondissements en double sous deux noms (« Paris 13 Gobelins » et « Paris 13e Arrondissement », à 0,7 km) ;
+    # pas les sous-quartiers « Zürich (Kreis 11) / Oerlikon » (chasseur d'erreurs, 01/12/2026)
+    numeros = {}
+    for v in V:
+        m = re.match(r"^(\D+?)\s+0*(\d{1,2})(?:e|er|ème|ᵉ)?\b", v.get("nom") or "")
+        if m and "/" not in v["nom"]:
+            numeros.setdefault((v["pays"], norm(m.group(1)), int(m.group(2))), []).append(v)
+    for (pays, _, _), l in numeros.items():
+        for i, v in enumerate(l):
+            for w in l[i + 1:]:
+                if km(v["lat"], v["lon"], w["lat"], w["lon"]) < 4:
+                    R.alerte("doublons", f"{v['nom']} ({pays})", f"même arrondissement que « {w['nom']} » : {v['slug']} et {w['slug']}")
     # Doublons (même nom, même pays, à moins de 3 km) et villes isolées au milieu d'un autre pays
     for (gi, gj), l in grille.items():
         voisins = [w for di in (-1, 0, 1) for dj in (-1, 0, 1) for w in grille.get((gi + di, gj + dj), [])]
@@ -252,6 +264,10 @@ def controler_encyclo(R, V, dossier):
                 R.alerte("populations", nom, f"population de la ville datée de {pv['an']}".replace(",", " "))
         if v and v.get("population", 0) >= 100000 and not d.get("wikipedia") and d.get("qid"):
             sans_article.append((v["population"], nom, d["qid"]))
+        # Ville rattachée à une place, un quartier ou une butte qui partage son identifiant GeoNames (« Paris 09 Opéra »
+        # → place de l'Opéra) : robot_noms version 2 les fait passer après (chasseur d'erreurs, 01/12/2026)
+        if v and v.get("population", 0) >= 5000 and re.match(r"(place|rue|avenue|boulevard|square|gare|butte|parc|pont)\b", d.get("description") or "", re.I):
+            R.alerte("encyclopedie_mauvais_element", nom, f"élément Wikidata {d.get('qid')} : « {d.get('description')} »")
         alt = d.get("altitude_m")
         if isinstance(alt, (int, float)) and not -430 <= alt <= 5100:
             R.alerte("encyclopedie", nom, f"altitude impossible pour une ville : {alt} m")
@@ -483,6 +499,9 @@ def jeu_demo(dossier):
     w("feries/PT.json", {"jours": [{"date": f"{AN}-12-25", "nom": "Christmas Day"}, {"date": f"{AN}-12-24", "nom": "Christmas Day"}, {"date": f"{AN}-02-30", "nom": "Carnaval"}]})
     V.append({"id": 4, "nom": "Madrid", "pays": "ES", "lat": 40.42, "lon": -3.70, "population": 3255944, "fuseau": "Europe/Madrid", "slug": "madrid-es"})
     w("encyclo/4.json", {"qid": "Q116170766", "description": "capitale et plus grande ville d'Espagne", "population_ville": {"n": 9000000, "an": 2025}})
+    V.append({"id": 5, "nom": "Paris 13 Gobelins", "pays": "FR", "lat": 48.83, "lon": 2.36, "population": 181271, "fuseau": "Europe/Paris", "slug": "paris-13-gobelins-fr"})
+    V.append({"id": 6, "nom": "Paris 13e Arrondissement", "pays": "FR", "lat": 48.832, "lon": 2.355, "population": 177833, "fuseau": "Europe/Paris", "slug": "paris-13e-arrondissement-fr"})
+    w("encyclo/5.json", {"qid": "Q2756450", "description": "place de Paris, en France", "wikipedia": {"resume": "La place de l'Opéra est une place de Paris."}})
     w("encyclo/1.json", {"altitude_m": 9000, "superficie_km2": 100, "wikipedia": {"resume": "Lisbonne est la capitale du Portugal et la plus grande ville du pays, située sur l", "sections": {"Histoire": ""}}})
     w("lieux/0/1.json", {"ville": 1, "rayon_km": 5, "lieux": [
         {"id": "a", "nom": "Tour de Belém", "rubrique": "voir", "lat": 38.69, "lon": -9.22, "distance_km": 7.4, "site": "https://www.museusemonumentos.pt"},
@@ -492,12 +511,12 @@ def jeu_demo(dossier):
                              "Q2": {"t": "Tour Eiffel", "r": "La tour Eiffel est une tour de fer puddlé de 330 m de hauteur.", "f": {"hauteur": 330, "creation": 1889}}})
     w("pratique.json", {"pays": {"PT": {"prises": ["C", "F"], "tension": 230}, "US": {"prises": [], "tension": 1200}}})
     w("formalites.json", {"passeports": {"FR": {"PT": "visa free", "US": "visa sans papier"}}})
-    return V, {"PT": {}, "US": {}}
+    return V, {"PT": {}, "US": {}, "FR": {}}
 
 
 ATTENDU_DEMO = {"villes", "doublons", "climat", "climat_a_recalculer", "change", "feries", "encyclopedie", "textes", "lieux_trop_loin",
                 "lieux_distance", "liens_mal_formes", "histoires_biographies", "histoires_dates", "pratique", "formalites",
-                "encyclopedie_sans_article", "populations"}
+                "encyclopedie_sans_article", "populations", "encyclopedie_mauvais_element"}
 
 
 # ---------------------------------------------------------------- principal

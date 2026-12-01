@@ -120,6 +120,16 @@ def meilleur_element(v, actuel):
     return meilleur
 
 
+# Élément qui n'est pas la ville mais une gare, une place, une avenue… portant le même identifiant GeoNames
+# (Gallarate → « gare ferroviaire italienne », « Paris 09 Opéra » → place de l'Opéra) : à rattacher par le nom,
+# comme une fiche sans article (chasseur d'erreurs, 01/12/2026).
+SECONDAIRE = re.compile(r"^(gare|station|place|avenue|rue|boulevard|square|parc|jardin|pont|butte)\b", re.I)
+
+
+def mal_rattachee(fiche):
+    return not fiche.get("wikipedia") or bool(SECONDAIRE.match(fiche.get("description") or ""))
+
+
 DEBUT = time.monotonic()  # le temps de travail compte dès le lancement (limite de 6 h des machines de GitHub)
 LIMITE_S = [300 * 60]
 
@@ -528,7 +538,7 @@ def main():
             if g in force or v["id"] in deja or g not in suivi:
                 continue
             ancienne = c.lire(f"encyclo/{g}.json") or {}
-            if ancienne and not ancienne.get("wikipedia"):
+            if ancienne and mal_rattachee(ancienne):
                 a_rattacher.append(v)
         if a_rattacher:
             print(f"{len(a_rattacher)} fiches sans article Wikipédia à rattacher à un meilleur élément.")
@@ -560,14 +570,14 @@ def main():
             ech += 1
             continue
         g = str(v["id"])
-        if not a.demo and not fiche.get("wikipedia") and v["population"] >= 15000 and g not in force:
+        if not a.demo and mal_rattachee(fiche) and v["population"] >= 15000 and g not in force:
             try:
                 q2 = meilleur_element(v, qid)
                 fiche2 = traiter(v, q2) if q2 else None
             except Exception as err:
                 print(f"    {v['nom']} (rattachement) : {err}")
                 q2, fiche2 = "", None
-            if fiche2 and fiche2.get("wikipedia"):
+            if fiche2 and not mal_rattachee(fiche2):
                 print(f"    {v['nom']} : rattachée à {q2} (au lieu de {qid}, sans article)")
                 fiche, table[g], force[g] = fiche2, q2, q2
                 rattachees += 1

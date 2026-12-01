@@ -7,7 +7,7 @@
   var root = document.body.getAttribute('data-root') || '';
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne').split(' ');
+  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   var index = null, noms = null, paysNoms = null, cache = {};
 
@@ -161,6 +161,9 @@
         l.forEach(function (x) {
           var mt = motsLieu(x[0]);
           if (mt.length > 2 && GENERIQUES[mt[0]]) mt = mt.slice(1);  // « avenue des Champs-Élysées » : « Champs-Élysées » suffit
+          // « cathédrale de Chartres » = « Cathédrale Notre-Dame de Chartres » (chasseur d'erreurs, 01/12/2026)
+          if (mt.length > 2 && mt.indexOf('notre') > 0 && !present.notre) mt = mt.filter(function (m) { return m !== 'notre' && m !== 'dame'; });
+          if (mt.length > 2 && mt[mt.length - 1] === 'etoile' && !present.etoile) mt = mt.slice(0, -1);  // « Arc de triomphe » = celui de l'Étoile
           if (!mt.length) return;
           if (!mt.every(function (m) { return present[m] || present[m.replace(/s$/, '')]; })) return;
           // les mots du lieu doivent venir dans le même ordre que dans la question (au plus 2 mots intercalés) :
@@ -205,6 +208,10 @@
     return lireJson(root + 'villes/' + slug + '/lieux.json.gz').then(function (x) { lieuxCache[slug] = x.lieux || []; return lieuxCache[slug]; }).catch(function () { return []; });
   }
   /* Un lieu cité dans la question (tous les mots significatifs de son nom y figurent) */
+  var MOTS_COURANTS = { cafe: 1, cafes: 1, bar: 1, bars: 1, restaurant: 1, resto: 1, hotel: 1, hostel: 1, auberge: 1, musee: 1, gare: 1,
+    eglise: 1, parc: 1, plage: 1, marche: 1, boulangerie: 1, pharmacie: 1, hopital: 1, cinema: 1, theatre: 1, piscine: 1,
+    the: 1, pizza: 1, pizzeria: 1, brasserie: 1, bistro: 1, bistrot: 1, snack: 1, kebab: 1, sushi: 1, glacier: 1, tabac: 1,
+    supermarche: 1, banque: 1, poste: 1, taxi: 1, metro: 1, bus: 1, aeroport: 1, port: 1, centre: 1, ville: 1, vieux: 1 };
   function lieuCite(q0, lieux, ville) {
     var qn = ' ' + norm(q0).replace(/[^a-z0-9 ]/g, ' ') + ' ', meilleur = null, lg = 0;
     var vn = ' ' + norm(ville || '').replace(/[^a-z0-9 ]/g, ' ') + ' ';
@@ -212,6 +219,9 @@
       var ws = norm(f.nom).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(function (w) { return w.length >= 3 && VIDES.indexOf(' ' + w + ' ') < 0; });
       if (!ws.length || ws.join('').length < 5) return;
       if (ws.every(function (w) { return vn.indexOf(' ' + w + ' ') > -1; })) return;  // « Quimper » (la gare) : c'est le nom de la ville, pas un lieu cité
+      // « DS Café Bordeaux » : hors nom de la ville, il ne reste qu'un mot courant ; « combien coûte un café à Bordeaux ? »
+      // demande un prix, pas ce bar (chasseur d'erreurs, 01/12/2026)
+      if (!ws.some(function (w) { return vn.indexOf(' ' + w + ' ') < 0 && !MOTS_COURANTS[w]; })) return;
       if (ws.every(function (w) { return qn.indexOf(' ' + w + ' ') > -1 || qn.indexOf(' ' + w.replace(/s$/, '') + ' ') > -1; }) && ws.join('').length > lg) { meilleur = f; lg = ws.join('').length; }
     });
     return meilleur;
@@ -556,6 +566,15 @@
       if (!d.alentours) return manque(d, 'les sites des alentours') + (d.proches ? ' Villes voisines du guide : ' + d.proches.map(function (p) { return E(p.nom) + ' (' + p.km + ' km)'; }).join(', ') + '.' : '');
       return 'À visiter autour ' + deV(d.nom) + ' :' + liste(d.alentours, function (x) { return '<b>' + E(x.nom) + '</b>, ' + E(x.type.toLowerCase()) + ', ' + virg(x.km) + ' km ' + E(x.direction) + (x.patrimoine_mondial ? ' (patrimoine mondial)' : ''); }) + lien(d, 'alentours', 'Voir toutes les excursions');
     }
+    // « Quel temps en été à Rome ? » : le climat de la saison, pas les prévisions de la semaine (chasseur d'erreurs, 01/12/2026)
+    var sai = q.match(/ (en |l )(ete|hiver|printemps|automne) /);
+    if (sai && m < 0 && d.climat) {
+      var sud = d.lat != null && d.lat < 0, S = { ete: [5, 6, 7], hiver: [11, 0, 1], printemps: [2, 3, 4], automne: [8, 9, 10] }[sai[2]];
+      if (sud) S = S.map(function (i) { return (i + 6) % 12; });
+      return 'En ' + ({ ete: 'été', hiver: 'hiver', printemps: 'printemps', automne: 'automne' })[sai[2]] + (sud ? ' austral' : '') + ' ' + aV(d.nom) + ' :'
+        + liste(S, function (i) { var c = d.climat[i]; return '<b>' + MOIS_AFF[i] + '</b> : ' + Math.round(c.tmax) + ' °C l’après-midi, ' + Math.round(c.tmin) + ' °C la nuit, ' + c.pluie_mm + ' mm de pluie'; })
+        + lien(d, 'quand-partir', 'Voir le climat mois par mois');
+    }
     if (m > -1 || a(/(quand partir|quand aller|meilleure periode|meilleur moment|meilleure saison|saison|climat|quel mois)/)) {
       if (!d.climat) return manque(d, 'le climat');
       if (m > -1) return climatMois(d, m) + lien(d, 'quand-partir', 'Voir le climat mois par mois');
@@ -854,6 +873,9 @@
         chercherCelebre(q).catch(function () { return null; }).then(function (cel) {
         var vc = trouverVille(q);
         var ch = chiffreDemande(q);
+        // un lieu d'un seul mot courant situé dans une autre ville que celle de la question n'est pas la réponse :
+        // « Quelle monnaie à Papeete ? » n'est pas le théâtre de « La Monnaie » à Bruxelles (chasseur d'erreurs, 01/12/2026)
+        if (cel && vc && vc[1] !== cel[1] && motsLieu(cel[0]).length < 2) cel = null;
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;

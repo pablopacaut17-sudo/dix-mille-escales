@@ -526,6 +526,8 @@ def noms_francais(villes):
         fr = re.sub(r"\s*\(.*\)$", "", x[1]).strip()
         if not fr or fr == v["nom"] or len(fr) > 40 or not latin.match(fr):
             continue
+        if re.match(r"(place|rue|avenue|boulevard|square|gare|parc|pont) ", fr, re.I):
+            continue  # place ou rue qui partage l'identifiant GeoNames (« Paris 09 Opéra » → « place de l'Opéra », 01/12/2026)
         if n(fr) in {n(a) for a in v.get("alts", [])} or n(fr)[:3] == n(v["nom"])[:3]:
             v["alts"] = [v["nom"]] + [a for a in v.get("alts", []) if a != fr]
             v["nom"] = fr
@@ -578,7 +580,12 @@ def nettoyer_wp(t, queue=True):
 
 # Pays où la « fondation » de Wikidata est presque toujours la création de la municipalité actuelle (chasseur d'erreurs,
 # 29/11/2026 : 1 164 villes japonaises « fondées » en 1889 ou après une fusion de communes).
-PAYS_MUNICIPAUX = {"JP", "KR", "CN", "TW", "HK", "MO", "VN", "TH", "PH", "ID", "IN"}
+PAYS_MUNICIPAUX = {"JP", "KR", "CN", "TW", "HK", "MO", "VN", "TH", "PH", "ID", "IN",
+                   # France, outre-mer et Europe : date au jour près = création ou fusion de la commune, ou quartier
+                   # administratif (Dunkerque « 9 décembre 2010 », Mamoudzou « 31 mars 2011 », Marseille 1er « 1946 »)
+                   # (chasseur d'erreurs, 01/12/2026)
+                   "FR", "RE", "YT", "GP", "MQ", "GF", "PM", "BL", "MF", "NC", "PF", "WF", "IT", "ES", "PT", "DE",
+                   "AT", "CH", "BE", "NL", "LU", "HU", "CZ", "SK", "PL", "UA", "TR", "SE", "GB"}
 
 # Noms des jours fériés dans la boîte à questions et les fiches légères : le nom local en écriture coréenne,
 # chinoise, arabe… (« 크리스마스 ») n'aide pas un lecteur francophone (chasseur d'erreurs, 29/11/2026).
@@ -594,6 +601,22 @@ FERIES_FR = {"new year's day": "Jour de l’an", "christmas day": "Noël", "chri
              "memorial day": "Jour du souvenir", "liberation day": "Fête de la Libération", "republic day": "Fête de la République",
              "new year's eve": "Saint-Sylvestre", "christmas eve": "Veille de Noël", "epiphany": "Épiphanie", "corpus christi": "Fête-Dieu",
              "immaculate conception": "Immaculée Conception", "victory day": "Jour de la Victoire", "thanksgiving day": "Thanksgiving"}
+
+
+# Alsace-Moselle (Bas-Rhin, Haut-Rhin, Moselle) : deux jours fériés de plus, le Vendredi saint et le 26 décembre
+# (Saint-Étienne), absents de la liste nationale (Strasbourg, Metz, Colmar, Mulhouse… ; chasseur d'erreurs, 01/12/2026).
+ALSACE_MOSELLE = re.compile(r"Bas-Rhin|Haut-Rhin|(?<!Meurthe-et-)\bMoselle\b")
+
+
+def feries_alsace_moselle(feries):
+    from datetime import date as _d, timedelta as _td
+    jours = list(feries.get("jours") or [])
+    for j in list(jours):
+        if (j.get("nom") or "") == "Easter Monday":
+            jours.append({"date": (_d.fromisoformat(j["date"]) - _td(3)).isoformat(), "nom": "Good Friday", "nom_local": "Vendredi saint (Alsace-Moselle)"})
+        if j["date"][5:] == "12-25":
+            jours.append({"date": j["date"][:5] + "12-26", "nom": "St. Stephen's Day", "nom_local": "Saint-Étienne (Alsace-Moselle)"})
+    return dict(feries, jours=sorted(jours, key=lambda j: j["date"]))
 
 
 def nom_ferie(j):
@@ -656,6 +679,38 @@ def chiffres_plausibles(f):
             del f[k]
             n += 1
     return n
+
+
+def rattacher_celebres_proches(ctx, villes):
+    """Lieu célèbre trouvé seulement dans les « alentours » d'une ville : rattaché à la ville du guide la plus proche
+    (au moins 5 000 habitants) plutôt qu'à la première ville voisine lue. La cathédrale d'Amiens était donnée
+    à Albert, à 28 km (chasseur d'erreurs, 01/12/2026)."""
+    import math
+    grille, par_slug = {}, {v["slug"]: v for v in villes}
+    for v in villes:
+        if v["population"] >= 5000:
+            grille.setdefault((int(v["lat"] * 4), int(v["lon"] * 4)), []).append(v)
+    n = 0
+    for qid, (la, lo) in (ctx.get("_cel_pos") or {}).items():
+        x = ctx["celebres"].get(qid)
+        if not x or not x[2]:
+            continue
+        gi, gj = int(la * 4), int(lo * 4)
+        cos = math.cos(math.radians(la))
+        def d2(v):
+            return (v["lat"] - la) ** 2 + ((v["lon"] - lo) * cos) ** 2
+        proches = [v for di in (-1, 0, 1) for dj in (-1, 0, 1) for v in grille.get((gi + di, gj + dj), [])]
+        if not proches:
+            continue
+        best = min(proches, key=d2)
+        act = par_slug.get(x[0])
+        # seulement quand la ville actuelle est loin (> 15 km) : Croke Park reste à Dublin, pas au quartier de Marino
+        if act and d2(act) ** 0.5 * 111 <= 15:
+            continue
+        if best["slug"] != x[0] and (not act or d2(best) * 4 < d2(act)):
+            ctx["celebres"][qid] = (best["slug"], best["nom"], True)
+            n += 1
+    print(f"Lieux célèbres des alentours rattachés à la ville la plus proche : {n}")
 
 
 def index_celebres(ctx):
@@ -860,6 +915,8 @@ def page_ville(v, ctx):
     if v["niveau"] == "autre":
         wps = {k: x for k, x in wps.items() if k in SECTIONS_AUTRES}
     feries = ctx["feries"].get(v["pays"])
+    if feries and v["pays"] == "FR" and ALSACE_MOSELLE.search(enc.get("description") or ""):
+        feries = feries_alsace_moselle(feries)
     d_paris = dist((48.8566, 2.3522), (v["lat"], v["lon"]))
     trajet = (f"≈ {nombre(round(d_paris))} km, train ou voiture" if d_paris < 350
               else f"≈ {nombre(int(round(d_paris, -1)))} km à vol d’oiseau, ≈ {max(1, round(d_paris / 800 + .5))} h de vol")
@@ -1088,6 +1145,8 @@ def page_ville(v, ctx):
             ancien = ctx["celebres"].get(f["wikidata"])
             if not ancien or (ancien[2] and f["rubrique"] != "alentours"):  # un lieu célèbre est rattaché à sa ville plutôt qu'aux villes voisines
                 ctx["celebres"][f["wikidata"]] = (v["slug"], v["nom"], f["rubrique"] == "alentours")
+                if f["rubrique"] == "alentours" and isinstance(f.get("lat"), (int, float)) and isinstance(f.get("lon"), (int, float)):
+                    ctx.setdefault("_cel_pos", {})[f["wikidata"]] = (f["lat"], f["lon"])
         la = av_ville.get(f["id"])
         if la:
             f["avis"] = la
@@ -2249,6 +2308,7 @@ def main():
     else:
         ecrire("robots.txt", "User-agent: *\nAllow: /\n")
 
+    rattacher_celebres_proches(ctx, villes)
     index_celebres(ctx)
     VILLES_ALLEGER[:] = villes
     preparer_espace2(cpt)

@@ -224,5 +224,30 @@
   "contient": [
    "Espaces de coworking"
   ]
+ },
+ {
+  "q": "Quelle monnaie à Papeete ?",
+  "contient": [
+   "franc CFP"
+  ],
+  "interdit": [
+   "Bruxelles"
+  ]
+ },
+ {
+  "q": "Quelle est la hauteur de la cathédrale de Chartres ?",
+  "contient": [
+   "113 m",
+   "Chartres"
+  ]
+ },
+ {
+  "q": "Combien coûte un café à Bordeaux ?",
+  "contient": [
+   "Café : ≈"
+  ],
+  "interdit": [
+   "Adresse"
+  ]
  }
 ]

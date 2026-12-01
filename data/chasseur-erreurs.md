@@ -16,8 +16,9 @@ Outils :
 | 29/11/2026 | Asie (fait) | sites antiques + Asie (fait) | jours fériés, change, sécurité, prises (fait) |
 | 30/11/2026 | Europe (hors France) (fait) | stades, gares, ponts d'Europe (fait) | comparaisons de villes, alentours, rayon (fait) |
 | chaque jour | populations (rapport « populations ») | | « combien d’habitants à … » (1 ou 2) |
-| ensuite | France et outre-mer | musées, cathédrales (France) | questions de lecteurs (reponses.json) |
-| ensuite | Amérique du Nord, Océanie | ponts, tours, gratte-ciel | lieux ambigus, homonymes |
+| 01/12/2026 | France et outre-mer (fait) | musées, cathédrales, monuments de France (fait) | France, outre-mer, homonymes (fait) |
+| ensuite | Amérique du Nord, Océanie | ponts, tours, gratte-ciel | questions de lecteurs (reponses.json) |
+| ensuite | Moyen-Orient, Asie centrale, Caraïbes | parcs nationaux, sites naturels | lieux ambigus, prix, budget |
 
 ## 2026-11-28 (premier passage)
 
@@ -126,7 +127,7 @@ Tallinn, Ljubljana, Dubrovnik, Lisbonne, Paris, Lyon, Marseille, Valette, Sofia,
 climat, ensoleillement) + formalités et alertes de sécurité de 23 pays d’Europe, 34 lieux célèbres (stades, gares, ponts :
 Anfield, Old Trafford, Wembley, Vélodrome, Stade de France, Camp Nou, San Siro, stades olympiques de Montréal, Athènes,
 Munich, Helsinki, Amsterdam, Stockholm, Kiev ; gares de Berlin, Atocha, Helsinki ; Tower Bridge, pont Charles, Rialto,
-Atomium, Manneken-Pis, Pont du Gard…), 34 questions sur une copie locale complète du site (Playwright), static/reponses.json
+Atomium, Manneken-Pis, Pont du Gard…), 50 questions sur une copie locale complète du site (Playwright), static/reponses.json
 (1 réponse), l’issue « Robot testeur » n° 15 et son commentaire (5 alertes), le rapport du robot de contrôle (3 673 alertes).
 Signalements des visiteurs : aucun.
 
@@ -178,3 +179,62 @@ Reste à faire (prochains passages) :
   encyclopedie : « rattachees_par_le_nom ») et baisse de l’alerte « encyclopedie_sans_article ».
 - Branche « chasseur-diag » (diagnostic du 30/11) à supprimer : la suppression n’est pas permise depuis cette session.
 - Toujours en attente : 16 doublons GeoNames, 23 territoires sans formalité, pluies ERA5 surestimées, prix estimés.
+
+## 2026-12-01
+
+Vérifié : 31 fiches de France et d’outre-mer (Toulouse, Nice, Nantes, Strasbourg, Bordeaux, Montpellier, Lille, Rennes,
+Reims, Angers, Dijon, Grenoble, Nîmes, Clermont-Ferrand, Avignon, Colmar, Annecy, Ajaccio, Bastia, Biarritz, Carcassonne,
+Chamonix, Saint-Denis de La Réunion, Saint-Pierre, Nouméa, Fort-de-France, Cayenne, Mamoudzou, Papeete, Pointe-à-Pitre,
+Saint-Pierre-et-Miquelon : population, fondation, altitude, superficie, jours fériés, formalités), les 49 arrondissements
+de Paris, Lyon et Marseille, 27 lieux célèbres de France (avec la tour Eiffel) (Louvre, Orsay, Orangerie, Rodin, cathédrales de Chartres, Reims,
+Amiens, Strasbourg, Rouen, Bourges, Beauvais, Albi, Sacré-Cœur, Sainte-Chapelle, basilique Saint-Denis, Arc de triomphe,
+Panthéon, Invalides, Versailles, Chambord, Cité de Carcassonne…), 50 questions sur une copie locale complète du site
+(Playwright, 69 441 pages, 824 Mo), static/reponses.json (2 réponses), le rapport du robot de contrôle du 30/11 (3 673 alertes),
+les « à vérifier » d’hier (prises v3 : il ne reste que 15 codes sans pays réel ; Géorgie 365 jours ; 355 villes rattachées
+par le nom cette nuit). Signalements des visiteurs : aucun. Pas de nouvelle issue « Robot testeur » (le contrôle et le
+testeur de ce matin n’avaient pas encore tourné).
+
+Erreurs trouvées et corrigées :
+1. **Arrondissements de Paris rattachés à une place ou un quartier** : « Paris 09 Opéra » affiché « place de l’Opéra »
+   (57 000 habitants, résumé d’une place), « Paris 04 » = place de l’Hôtel-de-Ville, Paris 18 = Montmartre, Paris 20 =
+   Ménilmontant, Paris 17 = Batignolles : ces éléments Wikidata portent le même identifiant GeoNames et ont plus d’articles.
+   robot_noms version 2 lit la description et fait passer places, buttes, gares… après, les arrondissements et communes
+   devant (toutes les villes relues une fois, ≈ 2 nuits) ; build.py refuse un nom français qui commence par « place »,
+   « rue », « gare »… Même défaut pour ≈ 250 villes rattachées à une **gare** (Gallarate « gare ferroviaire italienne »,
+   Guaianases, Airoli, Highland…) : robot_encyclopedie les rattache par le nom, comme les fiches sans article.
+2. **« Fondation » = date de création ou de fusion de la commune** en France et en Europe (Dunkerque « 9 décembre 2010 »,
+   Mamoudzou et toutes les communes de Mayotte « 31 mars 2011 » = départementalisation, Cherbourg 2000, Marseille 1er
+   « 1946 ») : libellé « Statut actuel depuis » étendu à la France, l’outre-mer et 18 pays d’Europe.
+3. **Boîte à questions** : « Quelle monnaie à Papeete ? » répondait le théâtre de « La Monnaie » à Bruxelles ;
+   « Combien coûte un café à Bordeaux ? » répondait l’adresse du bar « DS Café » ; « hauteur de la cathédrale de Chartres »
+   introuvable (titre « Notre-Dame de Chartres ») ; « Quand a été construit l’Arc de triomphe ? » répondait la ville
+   d’**Ete (Nigeria)** (« a été ») ; « Quel temps en été à Rome ? » donnait les prévisions de la semaine. Corrigé dans
+   questions.js (franc CFP, budget, 113 m, 1806 · 1836, climat de juin à août ; hémisphère sud inversé).
+4. **Cathédrale d’Amiens donnée à Albert** (à 28 km), King’s College Chapel à Saint Neots, citadelle d’Amiens à Albert… :
+   un lieu célèbre trouvé seulement « aux alentours » d’une ville à plus de 15 km est rattaché à la ville du guide la plus
+   proche (build.py, rattacher_celebres_proches : 7 456 lieux sur 60 859 changent de ville, vérifiés par échantillon).
+5. **Jours fériés** : La Réunion (20 décembre), Mayotte (27 avril), Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon
+   n’avaient aucun jour férié (absents de Nager.Date) : calculés par robot_feries ; Alsace-Moselle (Strasbourg, Metz, Colmar,
+   Mulhouse…) : Vendredi saint et 26 décembre ajoutés par build.py (département lu dans la description Wikidata).
+6. **Côte d’Ivoire** : visa obligatoire à demander en ligne (e-visa, remis à l’arrivée), pas une « autorisation électronique
+   type ESTA » (robot_formalites).
+7. Corrections locales (data/corrections.json) : Louvre ≈ 9 millions de visiteurs en 2025 (pas 5,16 millions), Arc de
+   triomphe 1806 · 1836 (pas « construction 1836 »), Panthéon 1758 · 1790, Invalides 1671 · 1674, musée Rodin ouvert en 1919
+   (pas 2018), cathédrale de Reims commencée en 1211, cathédrale de Rouen (« ouverture 1876 » = flèche, retiré), cathédrale
+   d’Amiens 7 700 m² (pas 15 400), tour Eiffel 330 m depuis 2022 (pas 324), Cayenne (altitude 143 m = point culminant, retirée).
+
+Robot de contrôle amélioré : arrondissements en double sous deux noms (« Paris 13 Gobelins » / « Paris 13e Arrondissement »,
+4 paires à Paris) et villes rattachées à une place, une gare, une avenue… (« encyclopedie_mauvais_element », 255 alertes) ;
+démo complétée.
+
+Reste à faire (prochains passages) :
+- 4 arrondissements de Paris en double (10e à 13e, fiches GeoNames 128086xx) : décider lesquelles garder (aucun mécanisme
+  pour retirer une ville sans casser ses adresses).
+- Vérifier demain : robot_noms v2 (journal noms : « changements »), arrondissements de Paris renommés, baisse de
+  « encyclopedie_mauvais_element », Côte d’Ivoire « e-visa », jours fériés de La Réunion et Mayotte.
+- « Que voir à Lyon ? » commence par une boutique de souvenirs (ordre alphabétique) : mettre les lieux célèbres d’abord.
+- Notre-Dame de Paris « 13,6 millions de visiteurs » (avant l’incendie ?) ; basilique Saint-Denis « architecte : Suger »
+  (abbé commanditaire) ; Sacré-Cœur introuvable sans « basilique » ni « Montmartre » dans la question.
+- Formalités des DOM pour les passeports belge, suisse et canadien : « Information non disponible ».
+- Toujours en attente : 16 doublons GeoNames, 23 territoires sans formalité, pluies ERA5 surestimées, ensoleillement,
+  prix estimés, alentours des grandes villes, branche « chasseur-diag » à supprimer.
