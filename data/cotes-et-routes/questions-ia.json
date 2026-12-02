@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 0.2022,
+ "depense_cumulee": 0.333,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -8,9 +8,25 @@
    "jetons_entree": 35110,
    "jetons_sortie": 33420,
    "cout_estime": 0.2022
+  },
+  {
+   "date": "2026-12-02",
+   "reponses": 0,
+   "dont_visiteurs": 0,
+   "jetons_entree": 5780,
+   "jetons_sortie": 25000,
+   "cout_estime": 0.1308,
+   "detail": {
+    "questions_proposees": 0,
+    "doublons": 0,
+    "sans_article": 0,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 11,
+ "rubrique_suivante": 21,
  "modele": "claude-haiku-5-5",
  "plafond": 6.0,
  "fin": "2027-01-11",
