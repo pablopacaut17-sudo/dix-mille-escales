@@ -31,7 +31,13 @@ jobs:
           cd cr && python3 .github/questions_ia.py
           cd .. && D=$(date -u +%F)
           if [ -f /tmp/qr-nouvelles.json ]; then
-            cp /tmp/qr-nouvelles.json data/cotes-et-routes/qr-$D.json
+            python3 -c "
+          import json, os
+          f = 'data/cotes-et-routes/qr-$D.json'; n = json.load(open('/tmp/qr-nouvelles.json'))
+          if os.path.exists(f):  # plusieurs passages le même jour : on additionne
+              a = json.load(open(f)); vus = {x[0] for x in n['nouvelles']}
+              n['nouvelles'] = [x for x in a.get('nouvelles', []) if x[0] not in vus] + n['nouvelles']
+          json.dump(n, open(f, 'w'), ensure_ascii=False)"
             python3 -c "import json,sys;p='data/cotes-et-routes/questions-ia.json';j=json.load(open(p));j['dernier_fichier']='qr-$D.json';json.dump(j,open(p,'w'),ensure_ascii=False,indent=1)"
           fi
           ls data/cotes-et-routes/qr-*.json 2>/dev/null | head -n -10 | xargs -r rm
