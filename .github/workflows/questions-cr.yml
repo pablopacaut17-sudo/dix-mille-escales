@@ -1,0 +1,51 @@
+name: Questions-réponses pour Cotes & Routes (clé API)
+# Accord écrit de Pablo du 02/12/2026 : utiliser ses crédits API jusqu'au 11/01/2027.
+# Chaque nuit, rédige de nouvelles questions-réponses pour Cotes & Routes, UNIQUEMENT à partir d'articles de Wikipédia en français,
+# source affichée. Plafonds : 0,20 $ par nuit, 6 $ au total (journal data/cotes-et-routes/questions-ia.json).
+# Le dépôt cotes-et-routes récupère ensuite le fichier du jour (son robot questions-ia.yml).
+on:
+  schedule:
+    - cron: "40 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: questions-cr, cancel-in-progress: false }
+jobs:
+  rediger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with: { repository: pablopacaut17-sudo/cotes-et-routes, path: cr, sparse-checkout: "data/faq\ndata/logs/ia-a-verifier.json\n.github/questions_ia.py", sparse-checkout-cone-mode: false }
+      - name: Une seule fois par jour
+        id: garde
+        run: |
+          J=data/cotes-et-routes/questions-ia.json
+          if [ -f $J ] && grep -q "\"maj\": \"$(date -u +%F)\"" $J; then echo "Déjà fait aujourd'hui"; echo "ok=0" >> $GITHUB_OUTPUT; else echo "ok=1" >> $GITHUB_OUTPUT; fi
+      - name: Rédiger
+        if: steps.garde.outputs.ok == '1'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_QR: ${{ vars.MAX_QR }}
+          QR_NUIT: ${{ vars.QR_NUIT }}
+          QR_PLAFOND: ${{ vars.QR_PLAFOND }}
+          QR_JOURNAL: ${{ github.workspace }}/data/cotes-et-routes/questions-ia.json
+        run: |
+          cd cr && python3 .github/questions_ia.py
+          cd .. && D=$(date -u +%F)
+          if [ -f /tmp/qr-nouvelles.json ]; then
+            cp /tmp/qr-nouvelles.json data/cotes-et-routes/qr-$D.json
+            python3 -c "import json,sys;p='data/cotes-et-routes/questions-ia.json';j=json.load(open(p));j['dernier_fichier']='qr-$D.json';json.dump(j,open(p,'w'),ensure_ascii=False,indent=1)"
+          fi
+          ls data/cotes-et-routes/qr-*.json 2>/dev/null | head -n -10 | xargs -r rm
+      - name: Enregistrer
+        if: steps.garde.outputs.ok == '1'
+        run: |
+          git config user.name "robot-dix-mille-escales"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cotes-et-routes
+          git diff --cached --quiet && exit 0
+          git commit -qm "Questions-réponses rédigées pour Cotes & Routes [skip ci]"
+          for i in 1 2 3 4 5 6; do git push && exit 0; sleep 15; git pull -q --rebase origin main; done
+          exit 1
