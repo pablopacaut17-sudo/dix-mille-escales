@@ -40,3 +40,4 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
 ## Robots ajoutés le 27/11/2026 (à vérifier le 28/11)
 - [x] **Liens cassés** (robots/robot_liens.py, groupe « decouvertes ») : 4 000 sites de lieux testés par jour ; mort après deux échecs nets à un jour d'écart ; build.py masque les liens morts. État : liens.json.gz (branche donnees-decouvertes).
 - Déjà en place avant (pas refaits) : jours fériés (robot_feries.py, Nager.Date) et niveau de sécurité par pays (robot_securite.py, Département d'État américain + lien vers les Conseils aux voyageurs français).
+- [x] **Budget de la clé API (02/12/2026, accord écrit de Pablo)** : rédaction portée à 160 villes par nuit pour utiliser les crédits (24,22 $ restants le 02/12) jusqu'au 11/01/2027 environ (≈ 0,4 $ par nuit). Ne pas réduire ni augmenter sans nouvel accord de Pablo ; si le solde passe sous 3 $ avant le 11/01, revenir à 80 et le dire dans le bilan.
