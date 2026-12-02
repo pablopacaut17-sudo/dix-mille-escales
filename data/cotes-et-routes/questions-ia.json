@@ -1,0 +1,20 @@
+{
+ "depense_cumulee": 0.2022,
+ "nuits": [
+  {
+   "date": "2026-12-02",
+   "reponses": 2,
+   "dont_visiteurs": 0,
+   "jetons_entree": 35110,
+   "jetons_sortie": 33420,
+   "cout_estime": 0.2022
+  }
+ ],
+ "rubrique_suivante": 11,
+ "modele": "claude-haiku-5-5",
+ "plafond": 6.0,
+ "fin": "2027-01-11",
+ "maj": "2026-12-02",
+ "total_reponses": 2,
+ "dernier_fichier": "qr-2026-12-02.json"
+}
