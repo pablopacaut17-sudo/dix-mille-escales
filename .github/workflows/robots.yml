@@ -265,7 +265,12 @@ jobs:
       - name: Rédaction (si une clé API Claude est fournie)
         if: github.event.schedule == '30 0 * * *' || github.event_name == 'workflow_dispatch'
         continue-on-error: true
-        run: python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 80 }}
+        # 02/12/2026 : Pablo autorise à utiliser ses crédits API jusqu'au 11/01/2027 (24 $ restants) : 160 villes par nuit
+        # au lieu de 80 (≈ 0,4 $ par nuit). Une seule fois par nuit : un lancement manuel ou par le battement de cœur
+        # ne rédige qu'entre 0 h et 7 h UTC.
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$(date -u +%H)" -ge 7 ]; then echo "Rédaction réservée à la nuit"; exit 0; fi
+          python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 160 }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
