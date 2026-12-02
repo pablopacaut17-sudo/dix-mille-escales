@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 0.8524,
+ "depense_cumulee": 1.0572,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -92,13 +92,49 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-02",
+   "reponses": 48,
+   "dont_visiteurs": 0,
+   "jetons_entree": 13281,
+   "jetons_sortie": 38309,
+   "cout_estime": 0.2048,
+   "detail": {
+    "questions_proposees": 48,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 1,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 35,
+ "rubrique_suivante": 37,
  "modele": "claude-haiku-5-5",
  "plafond": 6.0,
  "fin": "2027-01-11",
  "maj": "2026-12-02",
- "total_reponses": 16,
- "dernier_fichier": "qr-2026-12-02.json"
+ "total_reponses": 64,
+ "dernier_fichier": "qr-2026-12-02.json",
+ "articles_faits": [
+  "Transport aérien",
+  "Aviation civile",
+  "Organisation de l'aviation civile internationale",
+  "Association du transport aérien international",
+  "Contrôle de la circulation aérienne",
+  "Ciel unique européen",
+  "EUROCONTROL",
+  "Aéroport international Hartsfield-Jackson d'Atlanta",
+  "Aéroports les plus fréquentés au monde",
+  "Airbus Commercial Aircraft",
+  "Boeing",
+  "Airbus A380",
+  "Boeing 787",
+  "Embraer",
+  "Turboréacteur",
+  "Compagnie aérienne"
+ ]
 }
