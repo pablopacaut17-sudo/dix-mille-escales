@@ -280,7 +280,11 @@ def script_leger():
             '<a href="__R__mentions-legales/">Mentions légales</a></p></div></footer>')
     boite = BOITE_QUESTIONS.replace("{nom}", "__NOM__").replace("{slug}", "__SLUG__")
     fontes = FONTS
-    return ("/* Dix Mille Escales : parties communes des fiches légères (généré par build.py). */\n(function () {\n"
+    # 02/12/2026 : les fiches légères n'avaient pas le relais vers les espaces 2 et 3 (ESPACE2_JS n'est que dans page()) :
+    # test-espaces.yml voyait leurs fichiers lus sur le site principal et ne donnait jamais le feu vert. Relais installé ici,
+    # avant le chargement de fiche.js et des autres scripts (ajoutés plus bas par ce même fichier).
+    relais = ESPACE2_JS[len("<script>"):-len("</script>")]
+    return ("/* Dix Mille Escales : parties communes des fiches légères (généré par build.py). */\n" + relais + "\n(function () {\n"
             f"  var r = document.body.getAttribute('data-root') || '', E = {json.dumps(entete, ensure_ascii=False)}, P = {json.dumps(pied, ensure_ascii=False)}, B = {json.dumps(boite, ensure_ascii=False)};\n"
             f"  document.head.insertAdjacentHTML('beforeend', {json.dumps(fontes, ensure_ascii=False)} + '<link rel=\"icon\" href=\"' + r + 'static/icones/favicon.svg\" type=\"image/svg+xml\"><link rel=\"apple-touch-icon\" href=\"' + r + 'static/icones/apple-touch-icon.png\"><link rel=\"manifest\" href=\"' + r + 'static/manifest.webmanifest\"><meta name=\"theme-color\" content=\"#12313B\">');\n"
             "  function esc(t) { return String(t).replace(/[&<>\"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]; }); }\n"
