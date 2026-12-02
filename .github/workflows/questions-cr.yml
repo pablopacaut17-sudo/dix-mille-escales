@@ -1,12 +1,14 @@
 name: Questions-réponses pour Cotes & Routes (clé API)
 # Accord écrit de Pablo du 02/12/2026 : utiliser ses crédits API jusqu'au 11/01/2027.
 # Chaque nuit, rédige de nouvelles questions-réponses pour Cotes & Routes, UNIQUEMENT à partir d'articles de Wikipédia en français,
-# source affichée. Plafonds : 0,20 $ par nuit, 6 $ au total (journal data/cotes-et-routes/questions-ia.json).
+# source affichée. Plafonds (vérifiés par le robot lui-même, même s'il est relancé) : 0,20 $ par jour, 6 $ au total (journal data/cotes-et-routes/questions-ia.json).
 # Le dépôt cotes-et-routes récupère ensuite le fichier du jour (son robot questions-ia.yml).
 on:
   schedule:
     - cron: "40 1 * * *"
   workflow_dispatch:
+    inputs:
+      nuit: { description: "Budget du jour en dollars (vide = 0,20)", required: false, default: "" }
 permissions:
   contents: write
 concurrency: { group: questions-cr, cancel-in-progress: false }
@@ -18,17 +20,11 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/checkout@v5
         with: { repository: pablopacaut17-sudo/cotes-et-routes, path: cr, sparse-checkout: "data/faq\ndata/logs/ia-a-verifier.json\n.github/questions_ia.py", sparse-checkout-cone-mode: false }
-      - name: Une seule fois par jour
-        id: garde
-        run: |
-          J=data/cotes-et-routes/questions-ia.json
-          if [ -f $J ] && grep -q "\"maj\": \"$(date -u +%F)\"" $J; then echo "Déjà fait aujourd'hui"; echo "ok=0" >> $GITHUB_OUTPUT; else echo "ok=1" >> $GITHUB_OUTPUT; fi
       - name: Rédiger
-        if: steps.garde.outputs.ok == '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_QR: ${{ vars.MAX_QR }}
-          QR_NUIT: ${{ vars.QR_NUIT }}
+          QR_NUIT: ${{ inputs.nuit || vars.QR_NUIT }}
           QR_PLAFOND: ${{ vars.QR_PLAFOND }}
           QR_JOURNAL: ${{ github.workspace }}/data/cotes-et-routes/questions-ia.json
         run: |
@@ -40,7 +36,6 @@ jobs:
           fi
           ls data/cotes-et-routes/qr-*.json 2>/dev/null | head -n -10 | xargs -r rm
       - name: Enregistrer
-        if: steps.garde.outputs.ok == '1'
         run: |
           git config user.name "robot-dix-mille-escales"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
