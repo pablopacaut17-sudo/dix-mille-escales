@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 0.7084,
+ "depense_cumulee": 0.8524,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -74,13 +74,31 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-02",
+   "reponses": 4,
+   "dont_visiteurs": 0,
+   "jetons_entree": 31219,
+   "jetons_sortie": 22550,
+   "cout_estime": 0.144,
+   "detail": {
+    "questions_proposees": 17,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 0,
+    "impossibles": 13,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 33,
+ "rubrique_suivante": 35,
  "modele": "claude-haiku-5-5",
  "plafond": 6.0,
  "fin": "2027-01-11",
  "maj": "2026-12-02",
- "total_reponses": 12,
+ "total_reponses": 16,
  "dernier_fichier": "qr-2026-12-02.json"
 }
