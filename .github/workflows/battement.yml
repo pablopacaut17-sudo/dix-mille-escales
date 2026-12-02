@@ -36,12 +36,38 @@ jobs:
               return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip().startswith(('{', '[')) else {}
           def ts(s):
               return datetime.datetime.strptime(s, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
+          import re
+          def rythme_cron(texte):
+              """Intervalle prévu (secondes) d'après la ligne cron la plus fréquente du fichier."""
+              mieux = 7 * 86400
+              for c in re.findall(r'cron:\s*["\']([^"\']+)["\']', texte):
+                  p = c.split()
+                  if len(p) < 5:
+                      continue
+                  mi, h, jm, mo, js = p[:5]
+                  if mi.startswith('*/'):
+                      v = int(mi[2:]) * 60
+                  elif ',' in mi and h == '*':
+                      v = 3600 / len(mi.split(','))
+                  elif h == '*':
+                      v = 3600
+                  elif h.startswith('*/'):
+                      v = int(h[2:]) * 3600
+                  elif ',' in h:
+                      v = 86400 / len(h.split(','))
+                  elif js != '*' or jm != '*':
+                      v = 7 * 86400 if js != '*' else 30 * 86400
+                  else:
+                      v = 86400
+                  mieux = min(mieux, v)
+                  quot = locals().get('quot', 0) + (v == 86400)
+              return min(mieux, 86400 / quot) if locals().get('quot') else mieux
           # robots concernés : programmés (schedule) et relançables (workflow_dispatch), sauf les gardiens eux-mêmes
           fichiers = {}
           for f in pathlib.Path('.github/workflows').glob('*.yml'):
               t = f.read_text(encoding='utf-8', errors='replace')
               if 'schedule:' in t and 'workflow_dispatch' in t and f.name not in ('battement.yml', 'relance-auto.yml'):
-                  fichiers[f.name] = t
+                  fichiers[f.name] = rythme_cron(t)
           print(len(fichiers), 'robots programmés surveillés')
           for tour in range(6):
               now = datetime.datetime.now(datetime.timezone.utc)
@@ -55,7 +81,7 @@ jobs:
                   t = sorted(ts(r['created_at']) for r in runs)
                   tp = sorted(ts(r['created_at']) for r in runs if r.get('event') == 'schedule')  # rythme : passages programmés seulement
                   ecarts = [(b - a).total_seconds() for a, b in zip(tp, tp[1:]) if (b - a).total_seconds() > 300]
-                  rythme = statistics.median(ecarts) if ecarts else 86400
+                  rythme = min(statistics.median(ecarts), fichiers[nom]) if ecarts else fichiers[nom]
                   attente = (now - t[-1]).total_seconds()
                   if attente > max(2 * rythme, 75 * 60):
                       print(f'{now:%H:%M} relance de {nom} : rien depuis {attente / 60:.0f} min (rythme habituel {rythme / 60:.0f} min)')
