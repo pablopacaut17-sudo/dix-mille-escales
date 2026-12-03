@@ -1,0 +1,26 @@
+name: Compteur toutes les heures
+# 03/12/2026, demande de Pablo : compteur recalculé toutes les heures, comme sur Cotes & Routes.
+# Sur Dix Mille Escales, le compteur est calculé en regénérant le site : on relance donc « publier » seul,
+# avec les données déjà enregistrées par les robots, sauf si une publication est déjà en cours.
+on:
+  schedule:
+    - cron: "50 * * * *"
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  relancer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          R=${{ github.repository }}
+          for r in $(gh api "repos/$R/actions/workflows/robots.yml/runs?per_page=10" --jq '.workflow_runs[]|select(.status!="completed")|.id'); do
+            if gh api "repos/$R/actions/runs/$r/jobs?per_page=50" --jq '.jobs[]|select(.name=="publier")|.status' | grep -qv completed; then
+              echo "Publication déjà en cours ou en attente : rien à faire"; exit 0
+            fi
+          done
+          gh api -X POST "repos/$R/actions/workflows/robots.yml/dispatches" -f ref=main -f "inputs[groupes]=publier" && echo "Publication lancée"

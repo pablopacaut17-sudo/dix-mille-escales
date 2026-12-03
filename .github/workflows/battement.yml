@@ -69,6 +69,7 @@ jobs:
               if 'schedule:' in t and 'workflow_dispatch' in t and f.name not in ('battement.yml', 'relance-auto.yml'):
                   fichiers[f.name] = rythme_cron(t)
           print(len(fichiers), 'robots programmés surveillés')
+          VUS = {}
           for tour in range(6):
               now = datetime.datetime.now(datetime.timezone.utc)
               for nom in sorted(fichiers):
@@ -78,12 +79,23 @@ jobs:
                       continue
                   if any(r.get('status') in ('queued', 'in_progress', 'waiting', 'pending', 'requested') for r in runs[:5]):
                       continue
-                  t = sorted(ts(r['created_at']) for r in runs)
+                  # activité réelle : passages programmés, et relances à la main qui ont vraiment fait travailler des robots
+                  # (une simple publication du site, déclenchée par un envoi ou par « publier » seul, ne compte pas)
+                  def reel(r):
+                      if r.get('event') == 'schedule':
+                          return True
+                      if r.get('event') != 'workflow_dispatch':
+                          return False
+                      if r['id'] not in VUS:
+                          jobs = api(f"repos/{REPO}/actions/runs/{r['id']}/jobs?per_page=50").get('jobs', [])
+                          VUS[r['id']] = not jobs or any(j.get('conclusion') != 'skipped' and not j.get('name', '').startswith('publier') for j in jobs)
+                      return VUS[r['id']]
+                  t = sorted(ts(r['created_at']) for r in runs if reel(r)) or sorted(ts(r['created_at']) for r in runs)
                   tp = sorted(ts(r['created_at']) for r in runs if r.get('event') == 'schedule')  # rythme : passages programmés seulement
                   ecarts = [(b - a).total_seconds() for a, b in zip(tp, tp[1:]) if (b - a).total_seconds() > 300]
                   rythme = min(statistics.median(ecarts), fichiers[nom]) if ecarts else fichiers[nom]
                   attente = (now - t[-1]).total_seconds()
-                  if attente > max(2 * rythme, 75 * 60):
+                  if attente > max(1.5 * rythme, 75 * 60):
                       print(f'{now:%H:%M} relance de {nom} : rien depuis {attente / 60:.0f} min (rythme habituel {rythme / 60:.0f} min)')
                       api(f'repos/{REPO}/actions/workflows/{nom}/dispatches', '-X', 'POST', '-f', 'ref=main')
               if tour < 5:
