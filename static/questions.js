@@ -233,6 +233,112 @@
       .replace(/\b0?(\d{1,2}):(\d\d)\b/g, function (m, hh, mm) { return +hh + ' h' + (mm === '00' ? '' : ' ' + mm); })
       .replace(/\boff\b|\bclosed\b/g, 'fermé').replace(/24\/7/, '24 h sur 24, 7 jours sur 7').replace(/;\s*/g, ' ; ').replace(/,(?=\S)/g, ', ');
   }
+  /* « Restaurants ouverts maintenant à Lyon », « pharmacie ouverte dimanche à Nice », « le Louvre est-il ouvert le mardi ? »
+     (feuille de route, 03/12/2026) : horaires OpenStreetMap de la fiche lus ici, à l'heure locale de la ville (fuseau).
+     Sous-ensemble sûr du format : jours (Mo-Fr, Sa,Su), plages horaires, « off », 24/7 ; tout le reste (mois, semaines,
+     jours fériés seuls, « sunrise », « 18:00+ ») est compté comme horaire inconnu plutôt que deviné. */
+  var JOURS_OSM = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'], JOURS_FR = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+  function planHoraires(h) {
+    h = String(h || '').trim();
+    if (/^24\/7$/.test(h)) return 'toujours';
+    if (!h || /(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|week|sunrise|sunset|dawn|dusk|easter|\+|"|\[)/i.test(h)) return null;
+    var plan = [[], [], [], [], [], [], []], ok = false;
+    var segs = h.split(/\s*;\s*/);
+    for (var i = 0; i < segs.length; i++) {
+      if (!segs[i]) continue;
+      var parts = segs[i].split(/,\s*(?=(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/), remis = {};
+      for (var k = 0; k < parts.length; k++) {
+        var m = parts[k].match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?\s*,?\s*)*)\s*(.*)$/);
+        if (!m) return null;
+        var jours = [], dj = m[1].replace(/\s/g, ''), reste = m[2].trim();
+        if (!dj) jours = [0, 1, 2, 3, 4, 5, 6];
+        else dj.split(',').forEach(function (t) {
+          if (!t || t === 'PH') return;
+          var ab = t.split('-'), a = JOURS_OSM.indexOf(ab[0]), b = ab[1] ? JOURS_OSM.indexOf(ab[1]) : a;
+          for (var j = a; ; j = (j + 1) % 7) { jours.push(j); if (j === b) break; }
+        });
+        if (!jours.length) continue;  // « PH off » seul : jours fériés, ignorés
+        var plages = [];
+        if (/^(off|closed)$/i.test(reste)) plages = [];
+        else if (/^24\/7$/.test(reste)) plages = [[0, 1440]];
+        else {
+          var tr = reste.split(/\s*,\s*/);
+          for (var t = 0; t < tr.length; t++) {
+            var x = tr[t].match(/^(\d{1,2}):(\d\d)\s*-\s*(\d{1,2}):(\d\d)$/);
+            if (!x) return null;
+            var d0 = +x[1] * 60 + +x[2], d1 = +x[3] * 60 + +x[4];
+            if (d1 <= d0) d1 += 1440;
+            plages.push([d0, d1]);
+          }
+        }
+        jours.forEach(function (j) { if (!remis[j]) { plan[j] = []; remis[j] = 1; } plan[j] = plan[j].concat(plages); });
+        ok = true;
+      }
+    }
+    return ok ? plan : null;
+  }
+  // true / false / null (inconnu) ; mn = minutes depuis minuit ; mn < 0 : « ouvert ce jour-là » à n'importe quelle heure
+  function ouvertA(h, j, mn) {
+    var p = planHoraires(h);
+    if (p === 'toujours') return true;
+    if (!p) return null;
+    if (mn < 0) return p[j].length > 0;
+    var veille = p[(j + 6) % 7];
+    return p[j].some(function (r) { return r[0] <= mn && mn < r[1]; }) || veille.some(function (r) { return r[1] > 1440 && mn < r[1] - 1440; });
+  }
+  function fermeA(h, j, mn) {  // heure de fermeture de la plage en cours, pour « jusqu'à 22 h »
+    var p = planHoraires(h), f = null;
+    if (!p || p === 'toujours') return null;
+    p[j].forEach(function (r) { if (r[0] <= mn && mn < r[1]) f = r[1]; });
+    p[(j + 6) % 7].forEach(function (r) { if (r[1] > 1440 && mn < r[1] - 1440) f = r[1] - 1440; });
+    return f == null ? null : f % 1440;
+  }
+  function hmFr(mn) { var hh = Math.floor(mn / 60) % 24, mm = mn % 60; if (!hh && !mm) return 'minuit'; return hh + ' h' + (mm ? ' ' + (mm < 10 ? '0' : '') + mm : ''); }
+  function heureLocale(z) {
+    var o = {};
+    try { new Intl.DateTimeFormat('en-US', { timeZone: z || undefined, hour12: false, weekday: 'short', hour: '2-digit', minute: '2-digit' }).formatToParts(new Date()).forEach(function (x) { o[x.type] = x.value; }); }
+    catch (e) { var n = new Date(); return [(n.getDay() + 6) % 7, n.getHours() * 60 + n.getMinutes()]; }
+    return [['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(o.weekday), (+o.hour % 24) * 60 + +o.minute];
+  }
+  function ouvertQ(q0, d, L, f) {
+    var qn = ' ' + norm(q0).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ';
+    if (!/ (ouverts?|ouvertes?|ouvre|open) /.test(qn) && !/ (24 ?h ?(sur |\/ ?)?24|toute la nuit) /.test(qn)) return '';
+    var quand = qn.match(/ (maintenant|en ce moment|actuellement|tout de suite|ce soir|cette nuit|la nuit|tard|aujourd hui|demain|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|le week end|24 ?h|toute la nuit|now) /);
+    if (!quand) return '';
+    var hl = heureLocale(d.fuseau), j = hl[0], mn = hl[1], w = quand[1], libelle;
+    var jn = JOURS_FR.indexOf(w);
+    if (jn >= 0) { j = jn; mn = -1; libelle = 'le ' + w; }
+    else if (w === 'demain') { j = (j + 1) % 7; mn = -1; libelle = 'demain (' + JOURS_FR[j] + ')'; }
+    else if (w === 'le week end') { j = 6; mn = -1; libelle = 'le dimanche'; }
+    else if (w === 'ce soir') { mn = Math.max(mn, 21 * 60); libelle = 'ce soir à ' + hmFr(mn); }
+    else if (/nuit|tard/.test(w)) { mn = 23 * 60 + 30; libelle = 'tard le soir (23 h 30)'; }
+    else if (/24/.test(w)) { mn = -2; libelle = '24 h sur 24'; }
+    else if (w === 'aujourd hui') { mn = -1; libelle = 'aujourd’hui (' + JOURS_FR[j] + ')'; }
+    else libelle = 'en ce moment (' + JOURS_FR[j] + ' ' + hmFr(mn) + ', heure locale)';
+    var etat = function (x) { return mn === -2 ? (/^24\/7$/.test(String(x.horaires || '').trim()) ? true : (x.horaires ? false : null)) : ouvertA(x.horaires, j, mn); };
+    if (f) {  // un lieu nommé : sa réponse à lui
+      if (!f.horaires) return '<p>Les horaires de <b>' + E(f.nom) + '</b> ne sont pas renseignés dans OpenStreetMap. Vérifiez sur son site ou par téléphone avant de vous déplacer.</p>';
+      var e1 = etat(f);
+      return '<p><b>' + E(f.nom) + '</b> : ' + (e1 == null ? 'horaires trop particuliers pour que je les lise sans risque d’erreur' : e1 ? '<b>ouvert</b> ' + libelle : '<b>fermé</b> ' + libelle) + '.</p><p>Horaires : ' + E(heuresFr(f.horaires)) + '</p><p class="note">D’après OpenStreetMap ; jours fériés et fermetures exceptionnelles non pris en compte.</p>';
+    }
+    var R = { manger: /(restaurant|resto|manger|boire|bar|bars|cafe|cafes|diner|dejeuner|brasserie|pizz)/, acheter: /(magasin|commerce|boutique|supermarche|superette|epicerie|boulangerie|courses|acheter|shopping)/,
+      sante: /(pharmacie|medecin|sante|dentiste)/, voir: /(musee|musees|monument|visiter|voir|galerie|exposition)/, faire: /(piscine|sport|cinema|activite|loisir)/ };
+    var rub = Object.keys(R).filter(function (r) { return R[r].test(qn); });
+    // type précis demandé (« pharmacie », « boulangerie », « supermarché ») : seulement ce type
+    var types = {}; (L || []).forEach(function (x) { if (x.type) types[x.type] = 1; });
+    var tq = Object.keys(types).filter(function (t) { var n = norm(t).replace(/[^a-z0-9 ]/g, ' ').trim(); return n.length >= 3 && (qn.indexOf(' ' + n + ' ') > -1 || qn.indexOf(' ' + n + 's ') > -1); });
+    var cand = (L || []).filter(function (x) { return x.rubrique && !/^(alentours|quartiers|pratique)$/.test(x.rubrique) && (tq.length ? tq.indexOf(x.type) > -1 : !rub.length || rub.indexOf(x.rubrique) > -1); });
+    if (!cand.length) return '';
+    var connus = cand.filter(function (x) { return x.horaires; }), ouverts = connus.filter(function (x) { return etat(x) === true; })
+      .sort(function (a, b) { return (a.distance_km || 99) - (b.distance_km || 99); });
+    var quoi = tq.length ? tq.join(', ').toLowerCase() : rub.length ? rub.map(function (r) { return { manger: 'restaurants, cafés et bars', acheter: 'commerces', sante: 'santé', voir: 'lieux à visiter', faire: 'activités' }[r]; }).join(', ') : 'adresses';
+    var h = '<p><b>Ouverts ' + libelle + '</b> (' + E(quoi) + ') : ' + (ouverts.length ? nb(ouverts.length) + ' adresse' + (ouverts.length > 1 ? 's' : '') + ', les plus proches du centre d’abord.' : 'aucune parmi celles dont les horaires sont connus.') + '</p>';
+    if (ouverts.length) h += liste(ouverts.slice(0, 12), function (x) {
+      var fin = mn >= 0 ? fermeA(x.horaires, j, mn) : null;
+      return '<b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + (x.distance_km != null ? ' · ' + virg(x.distance_km) + ' km du centre' : '') + (fin != null && !/^24\/7$/.test(x.horaires) ? ' · jusqu’à ' + hmFr(fin) : '') + (mn < 0 ? ' · ' + E(heuresFr(x.horaires)) : '');
+    });
+    return h + '<p class="note">Horaires OpenStreetMap connus pour ' + nb(connus.length) + ' adresse' + (connus.length > 1 ? 's' : '') + ' sur ' + nb(cand.length) + ' ; jours fériés et fermetures exceptionnelles non pris en compte. Vérifiez avant de vous déplacer.</p>';
+  }
   /* « Dans un rayon de 1 km autour de mon hôtel X / du centre / de moi : quoi faire, manger, commerces ? »
      Lieux de la fiche (OpenStreetMap) à vol d'oiseau du point choisi, rangés par rubrique. Rien n'est envoyé ni gardé. */
   function rayonQ(q0) {
@@ -875,7 +981,8 @@
         var ch = chiffreDemande(q);
         // un lieu d'un seul mot courant situé dans une autre ville que celle de la question n'est pas la réponse :
         // « Quelle monnaie à Papeete ? » n'est pas le théâtre de « La Monnaie » à Bruxelles (chasseur d'erreurs, 01/12/2026)
-        if (cel && vc && vc[1] !== cel[1] && motsLieu(cel[0]).length < 2) cel = null;
+        // … sauf si la ville citée porte le même nom (homonymes : « Verbolten à Williamsburg », robot testeur 02/12/2026)
+        if (cel && vc && vc[1] !== cel[1] && motsLieu(cel[0]).length < 2 && norm(vc[0]) !== norm(cel[2])) cel = null;
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;
@@ -910,6 +1017,8 @@
             var f = lieuCite(q, L, d.nom);
             var pg = programme(q, d, L);
             if (pg) { rep.innerHTML = tete + pg + boutonIA(q, d, 1) + '</div>'; return; }
+            var ov = ouvertQ(q, d, L, f);
+            if (ov) { rep.innerHTML = tete + ov + boutonIA(q, d, 1) + '</div>'; return; }
             var rk = rayonQ(q);
             if (rk && / (moi|ici|je suis|ou je suis|ma position) /.test(' ' + norm(q) + ' ') && navigator.geolocation) {
               rep.innerHTML = tete + '<p>Recherche de votre position…</p></div>';

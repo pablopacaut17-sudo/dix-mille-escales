@@ -2,6 +2,13 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 3 décembre 2026
+- Compteur : 159 268 607 informations ; taille du site 132 Mo (deuxième espace à part), d'après le rapport du matin du 02/12 (celui du 03/12 n'était pas encore publié à 7 h UTC). Robots : 17 passages, 0 échec. Aucune urgence.
+- Robot testeur (02/12) : bornes et coworkings « absents » à Paris = données arrivées après le test (vérifié : 40 bornes et 40 coworkings dans la fiche publiée de Paris) ; « Verbolten à Williamsburg » sans réponse : le filtre anti-homonymes du 01/12 écartait un lieu d'un seul mot dès que la ville citée avait un autre identifiant (plusieurs Williamsburg) → gardé si la ville citée porte le même nom (questions.js) ; question fixe ajoutée au testeur.
+- Robot de contrôle → correction automatique : adresses web OpenStreetMap « a; b » (première gardée) et « https://site com » (point oublié) réparées par build.py (reparer_site) au lieu d'être masquées ; robot_controle applique la même réparation et n'alerte plus que sur ce qui reste masqué.
+- Questions : aucune issue « Question », 0 réponse à vérifier, 0 signalement ; 1 question sans réponse traitée (hauteur de la cathédrale de Chartres : corrigée le 01/12, déjà dans le testeur).
+- Chantier du jour (Regard du voyageur) : « ouvert maintenant / dimanche / tard / 24h/24 » et « le lieu X est-il ouvert mardi ? » à partir des horaires OpenStreetMap, à l'heure locale de la ville (questions.js ouvertQ ; testé sur les 38 111 lieux de Paris : 88 % des horaires lisibles). 2 questions fixes ajoutées au testeur. Idée nouvelle : restaurants végétariens et végans (diet:vegetarian / diet:vegan).
+
 ## 1er décembre 2026
 - Compteur : 156 037 588 informations au dernier rapport (30/11) ; le rapport du matin du 01/12 n'était pas encore passé à 7 h 40 UTC. Taille du site : 820 Mo sur 1 024 Mo (publication de 05 h 17 UTC, réussie ; deuxième espace 688 Mo).
 - Questions de lecteurs : aucune issue « Question » ouverte. Réponses de l'IA : relais interrogé (workflow lancé à la main à 7 h 25) : 0 réponse à vérifier, 0 question sans réponse, 0 signalement.

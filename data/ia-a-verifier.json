@@ -3,13 +3,7 @@
  "traitees": [
   "|Fréquentation gare de Lyon"
  ],
- "sans_reponse": [
-  {
-   "q": "Quelle est la hauteur de la cathédrale de Chartres ?",
-   "slug": "",
-   "d": "2026-12-01"
-  }
- ],
+ "sans_reponse": [],
  "signalements": [],
  "maj": "2026-12-02T08:55:48Z",
  "sans_reponse_traites": [
@@ -32,6 +26,11 @@
    "paris-fr",
    "Lieux accessibles en fauteuil à Paris",
    "2026-11-29"
+  ],
+  [
+   "",
+   "Quelle est la hauteur de la cathédrale de Chartres ?",
+   "2026-12-01"
   ]
  ]
 }

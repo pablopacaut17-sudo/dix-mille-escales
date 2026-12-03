@@ -249,5 +249,23 @@
   "interdit": [
    "Adresse"
   ]
+ },
+ {
+  "q": "Quelle est la hauteur de Verbolten à Williamsburg ?",
+  "contient": [
+   "26,8"
+  ]
+ },
+ {
+  "q": "Pharmacie ouverte dimanche à Paris",
+  "contient": [
+   "Ouverts le dimanche"
+  ]
+ },
+ {
+  "q": "Restaurants ouverts maintenant à Lyon",
+  "contient": [
+   "Ouverts en ce moment"
+  ]
  }
 ]

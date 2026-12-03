@@ -294,6 +294,17 @@ URL_OK = re.compile(r"^https?://[^\s/$.?#][^\s]*\.[^\s]+$", re.I)
 DOMAINE = re.compile(r"^(?:www\.)?[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?:[/?#]\S*)?$", re.I)  # complété par build.py
 
 
+def reparer_site(s):
+    """Copie de build.py reparer_site : « a; b » → a ; « https://x com » → https://x.com."""
+    s = (s or "").strip()
+    if ";" in s:
+        s = s.split(";")[0].strip()
+    m = re.match(r"^(https?://\S+|www\.\S+)\s(com|org|net|fr|de|it|es|uk|be|ch|ca|au|ro|ru|jp|br|pl|nl|info|co\.uk|com\.au)(/\S*)?$", s, re.I)
+    if m:
+        s = m.group(1) + "." + m.group(2) + (m.group(3) or "")
+    return s
+
+
 def controler_lieux(R, V, dossier, duree_max):
     if not os.path.isdir(dossier):
         return
@@ -339,7 +350,7 @@ def controler_lieux(R, V, dossier, duree_max):
                 R.alerte("lieux_distance", nom, f"« {f.get('nom')} » : distance affichée {dk} km, réelle {dist:.1f} km")
             if not (f.get("nom") or "").strip():
                 R.alerte("lieux", nom, f"lieu sans nom ({f.get('id')})")
-            site = (f.get("site") or "").strip()
+            site = reparer_site(f.get("site"))  # mêmes réparations que build.py : n'alerter que sur ce qui reste masqué
             if site and not URL_OK.match(site) and not DOMAINE.match(site):
                 R.alerte("liens_mal_formes", nom, f"« {f.get('nom')} » : adresse web « {site[:80]} » (lien masqué par build.py)")
 

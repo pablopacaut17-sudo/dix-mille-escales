@@ -551,6 +551,17 @@ def noms_francais(villes):
 BORNES = {"hauteur": (0.5, 900), "longueur": (0.05, 25_000_000), "largeur": (0.05, 2_000_000), "superficie": (1, 1e12),
           "altitude": (-450, 8849), "visiteurs_an": (1, 120_000_000), "capacite": (1, 400_000), "frequentation": (1, 2_000_000_000)}
 DOMAINE = re.compile(r"^(?:www\.)?[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?:[/?#]\S*)?$", re.I)
+
+def reparer_site(s):
+    """Adresses web d'OpenStreetMap réparables sans risque (robot de contrôle, « liens_mal_formes », 03/12/2026) :
+    plusieurs adresses séparées par « ; » → la première ; « https://africacoffeeandtea com » → point oublié avant l'extension."""
+    s = (s or "").strip()
+    if ";" in s:
+        s = s.split(";")[0].strip()
+    m = re.match(r"^(https?://\S+|www\.\S+)\s(com|org|net|fr|de|it|es|uk|be|ch|ca|au|ro|ru|jp|br|pl|nl|info|co\.uk|com\.au)(/\S*)?$", s, re.I)
+    if m:
+        s = m.group(1) + "." + m.group(2) + (m.group(3) or "")
+    return s
 AV_JC = re.compile(r"(\d{1,4})\s*(?:av\.?\s*J\.?-?C\.?|avant J(?:ésus)?\.?-?C(?:hrist)?\.?|av\. notre ère|avant notre ère)", re.I)
 PAYS_PIEDS = {"US", "PR", "GU", "VI", "AS", "MP", "UM", "LR", "MM", "GB", "CA", "BS", "BZ", "KY", "BM", "TC", "VG", "AG"}  # = robot_encyclopedie
 BIO_PERSONNE = re.compile(r"^[^.]{0,250}?(,|\)) (né|née|nés|nées) (le |à |en |vers |dans |au |\d)")
@@ -816,7 +827,7 @@ def lieux_ville(chemins):
         d["lieux"] = [x for x in d.get("lieux", []) if not isinstance(x.get("distance_km"), (int, float))
                       or x["distance_km"] <= (ra_ * 3 if x.get("rubrique") == "alentours" else r_ * 2 + 10)]
         for x in d.get("lieux", []):
-            s_ = (x.get("site") or "").strip()
+            s_ = reparer_site(x.get("site"))
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):
                 x["site"] = s_ = "https://" + s_  # « www.statemuseumpa.org » : 22 000 sites sans « https:// » qui n'étaient pas affichés
             if s_.startswith("http") and " " in s_:
