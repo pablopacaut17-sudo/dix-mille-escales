@@ -358,4 +358,13 @@ jobs:
     permissions: { actions: write }
     steps:
       - env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/robots.yml/dispatches" -f ref=main && echo "Passage suivant lancé"
+        run: |
+          # un seul passage complet à la fois : si un autre passage (autre que « publier » seul) est déjà lancé, c'est lui qui enchaînera
+          R=${{ github.repository }}
+          for r in $(gh api "repos/$R/actions/workflows/robots.yml/runs?per_page=20" --jq '.workflow_runs[]|select(.status!="completed")|.id'); do
+            [ "$r" = "${{ github.run_id }}" ] && continue
+            J=$(gh api "repos/$R/actions/runs/$r/jobs?per_page=50" --jq '[.jobs[]|select(.name!="publier" and .name!="enchainer" and .conclusion!="skipped")]|length') || J=1
+            T=$(gh api "repos/$R/actions/runs/$r/jobs?per_page=50" --jq '.jobs|length') || T=1
+            if [ "$J" -gt 0 ] || [ "$T" -eq 0 ]; then echo "Un passage est déjà en route ($r)"; exit 0; fi
+          done
+          gh api -X POST "repos/$R/actions/workflows/robots.yml/dispatches" -f ref=main && echo "Passage suivant lancé"
