@@ -44,3 +44,11 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
 - [x] **Budget de la clé API (02/12/2026, accord écrit de Pablo)** : rédaction portée à 160 villes par nuit pour utiliser les crédits (24,22 $ restants le 02/12) jusqu'au 11/01/2027 environ (≈ 0,4 $ par nuit). Ne pas réduire ni augmenter sans nouvel accord de Pablo ; si le solde passe sous 3 $ avant le 11/01, revenir à 80 et le dire dans le bilan.
 
 - [x] **03/12/2026 : GitHub Pro pris par Pablo (40 robots en parallèle).** Vérifié le soir même : doubler Lieux et Encyclopédie est INUTILE, ils sont à jour (Lieux : 0 région restante, rafraîchies tous les 7 jours ; Encyclopédie : 69 441 villes couvertes, 600 relues par passage). Les passages s'enchaînent désormais sans arrêt. Pour faire monter les données : nouvelles sources et rubriques, pas plus de robots.
+- [ ] **PRIORITÉ (demande de Pablo, 04/12/2026) : « D'où viennent les visiteurs » sur chaque fiche ville** : part des visiteurs français, belges, britanniques, etc., et part des voyages d'affaires / de loisirs. RÈGLE DE FIABILITÉ : aucune source ne donne ces chiffres pour 69 441 villes ; afficher le chiffre au niveau où il existe, en l'écrivant clairement (« dans la région Bourgogne-Franche-Comté », « en France »), avec source et année, jamais un chiffre de pays présenté comme celui de la ville. Sources libres à brancher :
+  - Eurostat `tour_occ_nin2` (nuitées résidents / non-résidents par région NUTS 2, UE) → part des visiteurs étrangers dans la région de la ville ;
+  - Eurostat `tour_occ_ninraw` / `tour_occ_arnraw` (nuitées et arrivées par pays de résidence, niveau pays) → top 10 des pays d'origine ;
+  - INSEE, enquête de fréquentation hôtelière (par région et département : part de clientèle étrangère, principaux pays, part de clientèle d'affaires) → France ;
+  - Eurostat `tour_dem_ttpur` (voyages par motif personnel / professionnel) → part affaires / loisirs ;
+  - OCDE, statistiques du tourisme (arrivées par pays de résidence) → pays hors UE ;
+  - chiffres officiels de quelques grandes villes quand l'office de tourisme les publie (Paris, Londres…), avec lien.
+  Bloc sur la fiche : « D'où viennent les visiteurs » + petite barre par pays, et une question dans « Poser une question » (« d'où viennent les touristes à Chalon ? »).
