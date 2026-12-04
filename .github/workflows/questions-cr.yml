@@ -1,4 +1,5 @@
 name: Questions-réponses pour Cotes & Routes (clé API)
+# 04/12/2026 : crédits ajoutés, accord écrit de Pablo : 100 réponses par nuit (0,45 $ par jour au plus, 20 $ au total) jusqu'au 11/01/2027.
 # Accord écrit de Pablo du 02/12/2026 : utiliser ses crédits API jusqu'au 11/01/2027.
 # Chaque nuit, rédige de nouvelles questions-réponses pour Cotes & Routes, UNIQUEMENT à partir d'articles de Wikipédia en français,
 # source affichée. Plafonds (vérifiés par le robot lui-même, même s'il est relancé) : 0,20 $ par jour, 6 $ au total (journal data/cotes-et-routes/questions-ia.json).
@@ -23,9 +24,9 @@ jobs:
       - name: Rédiger
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          MAX_QR: ${{ vars.MAX_QR }}
-          QR_NUIT: ${{ inputs.nuit || vars.QR_NUIT }}
-          QR_PLAFOND: ${{ vars.QR_PLAFOND }}
+          MAX_QR: ${{ vars.MAX_QR || '100' }}
+          QR_NUIT: ${{ inputs.nuit || vars.QR_NUIT || '0.45' }}
+          QR_PLAFOND: ${{ vars.QR_PLAFOND || '20' }}
           QR_JOURNAL: ${{ github.workspace }}/data/cotes-et-routes/questions-ia.json
         run: |
           cd cr && python3 .github/questions_ia.py

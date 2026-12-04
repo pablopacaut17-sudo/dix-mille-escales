@@ -52,3 +52,5 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
   - OCDE, statistiques du tourisme (arrivées par pays de résidence) → pays hors UE ;
   - chiffres officiels de quelques grandes villes quand l'office de tourisme les publie (Paris, Londres…), avec lien.
   Bloc sur la fiche : « D'où viennent les visiteurs » + petite barre par pays, et une question dans « Poser une question » (« d'où viennent les touristes à Chalon ? »).
+
+- [x] **Budget de la clé API, mise à jour du 04/12/2026 (accord écrit de Pablo)** : Pablo a ajouté des crédits (solde 53,75 $). Jusqu'au 11/01/2027 : rédaction des villes 500 par nuit (au lieu de 160), questions-réponses de Cotes & Routes 100 par nuit (au plus 0,45 $ par jour, 20 $ au total). Dépense prévue ≈ 1,3 $ par jour. Règle inchangée : si le solde passe sous 3 $ avant le 11/01, revenir à 80 villes et 30 questions-réponses par nuit et le dire dans le bilan.
