@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 1.0572,
+ "depense_cumulee": 1.2675,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -110,15 +110,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-04",
+   "reponses": 48,
+   "dont_visiteurs": 0,
+   "jetons_entree": 14678,
+   "jetons_sortie": 39127,
+   "cout_estime": 0.2103,
+   "detail": {
+    "questions_proposees": 48,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 0,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 37,
+ "rubrique_suivante": 39,
  "modele": "claude-haiku-5-5",
  "plafond": 6.0,
  "fin": "2027-01-11",
- "maj": "2026-12-02",
- "total_reponses": 64,
- "dernier_fichier": "qr-2026-12-02.json",
+ "maj": "2026-12-04",
+ "total_reponses": 112,
+ "dernier_fichier": "qr-2026-12-04.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -135,6 +153,23 @@
   "Boeing 787",
   "Embraer",
   "Turboréacteur",
-  "Compagnie aérienne"
+  "Compagnie aérienne",
+  "Air France",
+  "Lufthansa",
+  "British Airways",
+  "Ryanair",
+  "EasyJet",
+  "Singapore Airlines",
+  "Qatar Airways",
+  "Star Alliance",
+  "Oneworld",
+  "SkyTeam",
+  "Décalage horaire",
+  "Avion de ligne",
+  "Vol à voile",
+  "Montgolfière",
+  "Hélicoptère",
+  "Boeing 747",
+  "Airbus A320"
  ]
 }
