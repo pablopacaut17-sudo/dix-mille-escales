@@ -436,6 +436,7 @@
       }
       if (x.jour < t[0][0]) return '<p>Les taux de la BCE commencent le ' + dateLongue(t[0][0]) + ' pour la devise ' + E(dev) + '.</p>' + src;
       var r = null; for (var i = 0; i < t.length && t[i][0] <= x.jour; i++) r = t[i];
+      if (!r || r[0] < iso(new Date(new Date(x.jour).getTime() - 10 * 864e5))) return '<p>Pas de taux ' + E(dev) + ' archivé autour du ' + dateLongue(x.jour) + ' (devise plus publiée par la BCE à cette date ?).</p>' + src;
       var der = t[t.length - 1];
       return '<p>Le <b>' + dateLongue(x.jour) + '</b>, 1 € valait <b>' + f(r[1]) + ' ' + E(dev) + '</b>' + (r[0] !== x.jour ? ' (taux du ' + dateLongue(r[0]) + ', dernier jour de cotation avant cette date)' : '') + '.</p>'
         + '<p>Dernier taux connu : ' + f(der[1]) + ' ' + E(dev) + ' (' + dateLongue(der[0]) + '), soit ' + (der[1] >= r[1] ? '+' : '') + virg(Math.round((der[1] / r[1] - 1) * 1000) / 10) + ' % pour l’euro depuis.</p>' + src;
