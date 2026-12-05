@@ -32,7 +32,7 @@ GROUPES = {"villes": "villes", "base": "base", "encyclopedie": "encyclopedie", "
 # robot -> (groupe, âge maximal en heures, nom lisible)
 ATTENDUS = {
     "change": ("base", 30, "Change"), "feries": ("base", 30, "Jours fériés"), "securite": ("base", 30, "Sécurité"),
-    "formalites": ("base", 30, "Formalités"), "cout": ("base", 30, "Coût de la vie"), "meteo": ("base", 30, "Météo"),
+    "formalites": ("base", 30, "Formalités"), "cout": ("base", 30, "Coût de la vie"), "visiteurs": ("base", 24 * 8, "Visiteurs (Eurostat)"), "meteo": ("base", 30, "Météo"),
     "climat": ("climat", 30, "Climat"), "encyclopedie": ("encyclopedie", 30, "Encyclopédie"),
     "lieux_0": ("lieux", 30, "Lieux, robot 1"), "lieux_1": ("lieux", 30, "Lieux, robot 2"), "lieux_2": ("lieux", 30, "Lieux, robot 3"), "lieux_3": ("lieux", 30, "Lieux, robot 4"),
     "guides": ("guides", 30, "Guides Wikivoyage"), "aeroports": ("base", 24 * 35, "Aéroports"), "urgences": ("base", 24 * 35, "Numéros d’urgence"), "conseils": ("base", 30, "Conseils aux voyageurs (Canada)"), "pratique": ("base", 24 * 35, "Prises et conduite (Wikidata)"), "langues": ("base", 24 * 35, "Mots utiles (Wikivoyage)"), "histoires": ("histoires", 30, "Histoire des lieux (Wikipédia)"), "avis": ("base", 30, "Avis des lecteurs"),
@@ -132,6 +132,22 @@ def visite(url_site):
     return ok, ko
 
 
+def non_enregistres():
+    """Robots dont le journal n'est jamais enregistré par un workflow (oubli dans « sauver.py --chemins ») :
+    leurs données seraient perdues à chaque passage, sans aucune erreur visible (cas de robot_visiteurs le 05/12/2026)."""
+    import glob, re
+    racine = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    flux = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(racine, ".github", "workflows", "*.yml")))
+    manque = []
+    for f in sorted(glob.glob(os.path.join(racine, "robots", "robot_*.py"))):
+        if os.path.basename(f) in ("robot_villes.py",):  # enregistré avec --principal
+            continue
+        for nom in sorted(set(re.findall(r'c\.journal\(\s*"([^"]+)"', open(f, encoding="utf-8").read()))):
+            if f"journal/{nom}.json" not in flux:
+                manque.append(f"{os.path.basename(f)} (journal/{nom}.json)")
+    return manque
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--essai", action="store_true", help="vérifier seulement : ne rien relancer, ne rien publier")
@@ -207,6 +223,11 @@ def main():
     red = c.lire("journal/redaction.json")
     if red and red.get("etat") == "désactivé":
         infos.append("Rédaction : inactive (pas de clé API Claude), c’est normal.")
+
+    oublis = non_enregistres()
+    if oublis:
+        problemes.append("Robots dont les données ne sont jamais enregistrées (ajouter leurs fichiers à « sauver.py --chemins » "
+                         "dans .github/workflows/robots.yml) : " + ", ".join(oublis) + ".")
 
     # 3. Branches de données
     st, br = gh("/branches?per_page=100")

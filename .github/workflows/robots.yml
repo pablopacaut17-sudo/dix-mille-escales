@@ -89,7 +89,7 @@ jobs:
           cout.json meteo aeroports.json.gz aeroports_meta.json journal/change.json journal/feries.json
           journal/securite.json journal/formalites.json journal/cout.json journal/meteo.json journal/aeroports.json
           urgences.json journal/urgences.json conseils journal/conseils.json pratique.json journal/pratique.json langues.json journal/langues.json avis.json journal/avis.json
-          agglomerations.json journal/agglomerations.json
+          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json
 
   encyclopedie:
     needs: villes
