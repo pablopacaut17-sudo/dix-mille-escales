@@ -77,3 +77,5 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
   7. **Jours fériés et fêtes** : garder les années passées et à venir.
   Le compteur ne compte que des données réellement enregistrées. Bilan : progression des archives par thème.
 - [ ] **Compteur (05/12/2026)** : le compteur de Dix Mille Escales doit compter les archives rangées dans les dépôts dix-mille-escales-donnees-3…6 (météo quotidienne, etc.), sinon Pablo ne voit pas les archives grandir.
+
+- [ ] **RÈGLE PERMANENTE (Pablo, 05/12/2026) : « l'ensemble des données des deux sites doit pouvoir être lu ».** Aucune donnée ne compte si un visiteur ne peut pas la consulter sur le site. Toute nouvelle source ou archive est livrée AVEC son affichage (rubrique, fiche ou réponse de la recherche), testée sur téléphone et ordinateur et ajoutée au testeur. **Audit à faire** : pour chaque robot et chaque archive (dont la météo quotidienne des villes, branche archives : « quel temps faisait-il à Chalon le 3 décembre ? » + historique sur la fiche), vérifier qu'il existe un endroit du site où on la lit ; noter ici chaque source sans affichage et la traiter comme urgente.
