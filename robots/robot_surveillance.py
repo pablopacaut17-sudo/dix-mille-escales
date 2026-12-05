@@ -75,6 +75,31 @@ def heure_paris():
     return datetime.now(ZoneInfo("Europe/Paris"))
 
 
+def adresse_reelle(url_site, chemin):
+    """05/12/2026 : les donnees.json.gz / lieux.json.gz des villes ont déménagé vers les espaces 2 et 3 ; le navigateur
+    les y lit (ESPACE2_JS de build.py, même répartition par somme des codes du slug). Le robot suit le même chemin,
+    sinon il signale à tort des « 404 ». Renvoie la première adresse qui répond, ou l'adresse du site principal."""
+    import re
+    m = re.match(r"villes/([^/]+)/(lieux|donnees)\.json\.gz$", chemin)
+    principale = url_site.rstrip("/") + "/" + chemin
+    if not m:
+        return principale
+    f = m.group(1) + "/" + m.group(2) + ".json.gz"
+    e2 = "https://pablopacaut17-sudo.github.io/dme-donnees/villes/" + f
+    e3 = "https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/" + f
+    b = "https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/"
+    essais = [e3, b + "espace3/villes/" + f, e2] if sum(ord(ch) for ch in m.group(1)) % 2 else [e2, b + "espace2/villes/" + f, e3]
+    for u in essais + [principale]:
+        try:
+            req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "dix-mille-escales-surveillance"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if r.status == 200:
+                    return u
+        except Exception:
+            continue
+    return principale
+
+
 def visite(url_site):
     """Visite du site comme un visiteur : accueil, pages principales, outils, et trois fiches de villes au hasard."""
     import gzip, random
@@ -89,7 +114,7 @@ def visite(url_site):
     ok, ko = [], []
     for nom, chemin in pages:
         try:
-            req = urllib.request.Request(url_site.rstrip("/") + "/" + chemin, headers={"User-Agent": "dix-mille-escales-surveillance"})
+            req = urllib.request.Request(adresse_reelle(url_site, chemin), headers={"User-Agent": "dix-mille-escales-surveillance"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 corps = r.read()
                 if r.status != 200 or len(corps) < 200:
