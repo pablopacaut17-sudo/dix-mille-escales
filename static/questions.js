@@ -377,6 +377,9 @@
     var q = ' ' + norm(q0) + ' ';
     if (!/(meteo|quel temps|temps (faisait|a t il fait|il a fait|avez|du)|il faisait|a t il (plu|neige|fait)|il a (plu|neige|fait)|pleuvait|pluie|temperature|faisait (il )?(chaud|froid)|neigeait|vent )/.test(q)) return null;
     if (/(lever|coucher|prevision|demain|cette semaine|climat|en moyenne|d habitude| fera | va faire | prevu)/.test(q)) return null;
+    return dateCitee(q);
+  }
+  function dateCitee(q) {  // date passée citée dans la question normalisée (« le 3 décembre », « 04/12/2026 », « hier ») ou null
     var auj = new Date(), dt = null, m;
     if (/ avant hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 2);
     else if (/ hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 1);
@@ -389,6 +392,54 @@
     }
     if (!dt || isNaN(dt) || dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) return null;
     return iso(dt);
+  }
+  /* Archives du change (robot_archives_change.py, BCE depuis le 4 janvier 1999), 05/12/2026 :
+     « combien valait le yen le 15 août 2015 ? », « taux de change euro dollar en 2010 » */
+  var ARCHC = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/change/';
+  var DEV_NOMS = [[/franc suisse|chf/, 'CHF'], [/dollar canadien|cad /, 'CAD'], [/dollar australien|aud /, 'AUD'], [/dollar (americain|us)|usd| dollars? /, 'USD'], [/ yens? |jpy/, 'JPY'], [/livre turque|lire turque|try /, 'TRY'], [/livre|sterling|gbp/, 'GBP'],
+    [/yuan|renminbi|cny/, 'CNY'], [/couronne suedoise|sek/, 'SEK'], [/couronne norvegienne|nok/, 'NOK'], [/couronne danoise|dkk/, 'DKK'], [/zloty|pln/, 'PLN'], [/forint|huf/, 'HUF'], [/ wons? |krw/, 'KRW'], [/roupie indienne|inr/, 'INR'], [/real|reais|brl/, 'BRL'], [/peso mexicain|mxn/, 'MXN'], [/rand|zar/, 'ZAR'], [/baht|thb/, 'THB']];
+  function derniersJours(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(ces derniers jours|derniers jours|la semaine derniere|cette semaine|depuis une semaine|ces jours ci)/.test(q)) return null;
+    if (!/(plu|pluie|pleuv|neig|temps|meteo|chaud|froid|boue|sec |secheresse|temperature)/.test(q) || / (fera|va |prevision|demain|prochain)/.test(q)) return null;
+    var l = d.meteo_passee || [];
+    if (!l.length) return '<p>Les archives météo de ' + E(d.nom) + ' ne sont pas encore disponibles sur la fiche (aucun relevé des derniers jours).</p>';
+    var pl = l.reduce(function (s_, j) { return s_ + (j.pluie || 0); }, 0), jp = l.filter(function (j) { return j.pluie >= 1; }).length;
+    var lignes = l.slice().reverse().map(function (j) { return '<li>' + dateLongue(j.date) + ' : ' + Math.round(j.min) + ' à ' + Math.round(j.max) + ' °C' + (j.pluie >= 0.1 ? ', ' + virg(j.pluie) + ' mm' : ', sec') + '</li>'; }).join('');
+    var bilan = pl < 1 ? 'Temps <b>sec</b> : pratiquement pas de pluie' : '<b>' + virg(Math.round(pl * 10) / 10) + ' mm</b> de pluie au total, ' + jp + ' jour' + (jp > 1 ? 's' : '') + ' de pluie (1 mm ou plus)';
+    return '<p>Les ' + l.length + ' derniers jours archivés ' + aV(d.nom) + ' : ' + bilan + '.' + (pl >= 20 ? ' Sentiers probablement boueux et cours d’eau hauts : prudence en randonnée.' : '') + '</p><ul>' + lignes + '</ul>'
+      + '<p class="note">Archives du guide (' + (l.some(function (j) { return j.station; }) ? 'relevés de station NOAA et ' : '') + 'Open-Meteo, CC BY 4.0).</p>';
+  }
+  function changeQ(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(taux de change| change |valait|valeur de l euro|cours de l euro|cours du|combien (valait|coutait|faisait))/.test(q)) return null;
+    if (!/(euro|dollar|yen|livre|franc|yuan|couronne|zloty|forint|won|roupie|real|peso|lire|rand|baht|monnaie|devise| change )/.test(q)) return null;
+    var dev = null; DEV_NOMS.some(function (x) { if (x[0].test(q)) { dev = x[1]; return true; } return false; });
+    var jour = dateCitee(q), an = !jour && q.match(/ (?:en|annee) (199\d|20\d\d) /);
+    if (!jour && !an) return null;
+    return { jour: jour, an: an ? an[1] : null, dev: dev };
+  }
+  function changePasse(x, d) {
+    var dev = x.dev || (d.devise !== 'EUR' ? d.devise : null);
+    if (!dev) return Promise.resolve('<p>' + aV(d.nom, 1) + ', on paie en euros. Précisez une devise (« combien valait le dollar le 15 août 2015 ? ») pour lire les archives du change.</p>');
+    var url = ARCHC + dev + '.json.gz';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (a) {
+      var t = a && a.taux, src = '<p class="note">Archives du guide : taux de référence de la Banque centrale européenne, gardés depuis le 4 janvier 1999.</p>';
+      if (!t || !t.length) return '<p>Pas d’archives du change pour la devise ' + E(dev) + ' (la BCE ne la publie pas, ou les archives ne sont pas encore prêtes).</p>';
+      function f(v) { return virg(v < 10 ? Math.round(v * 10000) / 10000 : Math.round(v * 100) / 100); }
+      if (x.an) {
+        var l = t.filter(function (y) { return y[0].slice(0, 4) === x.an; });
+        if (!l.length) return '<p>Pas de taux ' + E(dev) + ' archivé pour ' + E(x.an) + ' (premier taux : ' + dateLongue(t[0][0]) + ').</p>' + src;
+        var moy = l.reduce(function (s_, y) { return s_ + y[1]; }, 0) / l.length, hi = l.reduce(function (m_, y) { return y[1] > m_[1] ? y : m_; }), lo = l.reduce(function (m_, y) { return y[1] < m_[1] ? y : m_; });
+        return '<p>En <b>' + E(x.an) + '</b>, 1 € valait en moyenne <b>' + f(moy) + ' ' + E(dev) + '</b> (' + l.length + ' jours de cotation).</p><ul><li>Plus haut : ' + f(hi[1]) + ' ' + E(dev) + ' le ' + dateLongue(hi[0]) + '</li><li>Plus bas : ' + f(lo[1]) + ' ' + E(dev) + ' le ' + dateLongue(lo[0]) + '</li><li>Dernier taux connu : ' + f(t[t.length - 1][1]) + ' ' + E(dev) + ' (' + dateLongue(t[t.length - 1][0]) + ')</li></ul>' + src;
+      }
+      if (x.jour < t[0][0]) return '<p>Les taux de la BCE commencent le ' + dateLongue(t[0][0]) + ' pour la devise ' + E(dev) + '.</p>' + src;
+      var r = null; for (var i = 0; i < t.length && t[i][0] <= x.jour; i++) r = t[i];
+      var der = t[t.length - 1];
+      return '<p>Le <b>' + dateLongue(x.jour) + '</b>, 1 € valait <b>' + f(r[1]) + ' ' + E(dev) + '</b>' + (r[0] !== x.jour ? ' (taux du ' + dateLongue(r[0]) + ', dernier jour de cotation avant cette date)' : '') + '.</p>'
+        + '<p>Dernier taux connu : ' + f(der[1]) + ' ' + E(dev) + ' (' + dateLongue(der[0]) + '), soit ' + (der[1] >= r[1] ? '+' : '') + virg(Math.round((der[1] / r[1] - 1) * 1000) / 10) + ' % pour l’euro depuis.</p>' + src;
+    });
   }
   function dateLongue(j) { var p = j.split('-'); return (+p[2] === 1 ? '1er' : +p[2]) + ' ' + MOIS_AFF[+p[1] - 1] + ' ' + p[0]; }
   function meteoPassee(jour, d) {
@@ -1074,6 +1125,10 @@
             var f = lieuCite(q, L, d.nom);
             var pg = programme(q, d, L);
             if (pg) { rep.innerHTML = tete + pg + boutonIA(q, d, 1) + '</div>'; return; }
+            var dj = derniersJours(q, d);  // « a-t-il plu ces derniers jours ? » (randonneurs, 05/12/2026) : archives de la fiche, 0 octet de plus
+            if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
+            var cp = changeQ(q);
+            if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var ov = ouvertQ(q, d, L, f);

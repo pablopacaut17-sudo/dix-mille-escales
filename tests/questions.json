@@ -293,5 +293,18 @@
    "Eurostat",
    "Royaume-Uni"
   ]
+ },
+ {
+  "q": "a-t-il plu ces derniers jours à Lyon ?",
+  "contient": [
+   "derniers jours"
+  ]
+ },
+ {
+  "q": "combien valait l'euro en dollars le 15 août 2015 à New York ?",
+  "contient": [
+   "15 août 2015",
+   "USD"
+  ]
  }
 ]

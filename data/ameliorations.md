@@ -2,6 +2,13 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026 (6e passage, séance supplémentaire du soir demandée par Pablo)
+- Partie 1 (séance précédente) : météo des derniers jours, « quel temps faisait-il… », compteur et audit étaient finis ; ajouté « a-t-il plu ces derniers jours à X ? » (idée Randonneurs du 05/12 : cumul de pluie des 7 jours archivés, alerte sentiers boueux au-delà de 20 mm).
+- D'où viennent les visiteurs (étape 2, URGENT de l'audit) : chiffres vérifiés (Île-de-France 54,2 % de nuitées étrangères, Bourgogne-Franche-Comté 35,8 %, France : 71,2 % de résidents puis Allemagne 5,1 %, Pays-Bas 4,4 %, Royaume-Uni 4,1 %, 2025). Section « D'où viennent les visiteurs » sur chaque fiche européenne (build.py + fiche.js : niveau écrit clairement, région ou pays, jamais la ville) et question « d'où viennent les touristes à X ? ». Le robot garde désormais le nom des régions (GISCO). Royaume-Uni absent des données Eurostat récentes.
+- Archives du change (point 2 de la priorité n°1) : nouveau robot robots/robot_archives_change.py (workflow Archives) : tous les taux de référence de la BCE depuis le 4 janvier 1999, une série par devise sur la branche « archives » (change/<DEVISE>.json.gz), jamais réécrite ; résumé copié à la publication. Fiche : « Le change dans le temps » (aujourd'hui, il y a 1 mois, 1, 5 et 10 ans, plus haut et plus bas sur 12 mois) ; boîte : « combien valait le yen le 15 août 2015 ? », « taux de change euro dollar en 2010 » (moyenne, plus haut, plus bas). Compté dans le compteur.
+- Archives des conseils aux voyageurs (point 4) : nouveau robot robots/robot_archives_conseils.py (workflow Archives, sans appel réseau) : chaque changement de niveau des États-Unis et du Canada gardé avec sa date (conseils/historique.json, 230 pays au relevé initial) ; « Archives des niveaux de sécurité » dans la section Formalités et sécurité de chaque fiche.
+- Tests : --demo des 3 robots, build --limite 50 avec données de démo, fiches et boîte vérifiées sous Chromium (téléphone). 3 questions fixes ajoutées au testeur.
+
 ## 5 décembre 2026 (5e passage, avec Pablo : archives météo par les stations NOAA)
 - Nouveau robot robots/robot_archives_noaa.py (workflow Archives, après Open-Meteo) : relevés des stations NOAA GHCN-Daily (domaine public, sans quota) pour les villes qu'Open-Meteo gratuit ne sert pas (station la plus proche à moins de 25 km, températures min et max obligatoires, contrôle qualité NOAA) ; repasse sur les 10 derniers jours, n'ajoute que des villes absentes ; tient le décompte (compte.json). Station et distance citées sur la fiche (build.py, fiche.js) et dans la boîte à questions ; NOAA ajouté aux sources.
 
