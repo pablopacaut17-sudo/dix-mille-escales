@@ -74,3 +74,4 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
   6. **Population** : séries historiques (Wikidata, recensements) par ville.
   7. **Jours fériés et fêtes** : garder les années passées et à venir.
   Le compteur ne compte que des données réellement enregistrées. Bilan : progression des archives par thème.
+- [ ] **Compteur (05/12/2026)** : le compteur de Dix Mille Escales doit compter les archives rangées dans les dépôts dix-mille-escales-donnees-3…6 (météo quotidienne, etc.), sinon Pablo ne voit pas les archives grandir.
