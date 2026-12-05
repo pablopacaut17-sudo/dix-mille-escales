@@ -27,7 +27,7 @@
         cand.forEach(function (n) {
           var k = norm(n); if (!k) return;
           var sans = k.replace(/^(le|la|les|l) /, '');
-          [k, sans].forEach(function (x) { if (x.length >= 3 && (!noms[x] || poids(noms[x]) < poids(r))) noms[x] = r; });
+          [k, sans].forEach(function (x) { if (x.length >= 3 && !x.split(' ').every(function (m) { return vide[m]; }) && (!noms[x] || poids(noms[x]) < poids(r))) noms[x] = r; });  // nom fait de petits mots (« a la », alias GeoNames d'Arrah, 05/12/2026) : ignoré
         });
       });
       cb();

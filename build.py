@@ -2115,6 +2115,11 @@ def main():
     ecrire("static/leger.js", script_leger())
 
     # Index de recherche
+    # Noms alternatifs faits uniquement de petits mots (« a la » pour Arrah dans GeoNames : la question « SuperSplash
+    # à la Panne » partait en Inde, 05/12/2026) : écartés de l'index, la boîte à questions les ignore aussi.
+    _petits = {"a", "au", "aux", "de", "des", "du", "en", "et", "la", "le", "les", "l", "d", "un", "une", "y", "o", "e", "el", "al", "il", "lo", "da", "do", "di"}
+    for v in villes:
+        v["alts"] = [a for a in v.get("alts", []) if not set(re.split(r"[\s'’\-]+", a.lower().strip())) <= _petits]
     index = [[v["nom"], v["slug"], pays.get(v["pays"], {}).get("nom", v["pays"]), v["population"],
               "|".join(v["alts"]) if (v["population"] >= 30000 or v["niveau"] != "autre") else "|".join(v["alts"][:1]),
               1 if v["niveau"] == "phare" else 0] for v in villes]
