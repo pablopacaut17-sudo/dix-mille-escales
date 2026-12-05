@@ -678,6 +678,16 @@
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
     if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit)/)) return soleil(d, m);
     if (a(/(robinet|potable|moustique|piqure|tenue|vetement|pourboire|marchand|taxi|tuk|rickshaw|mendi|voler|vol a la tire|pickpocket|femme seule|enfant|bebe|handicap|animal|chien|chat|drone|alcool|ramadan|religieu|temple|mosquee|eglise|photo)/)) return null;
+    // D'où viennent les visiteurs (Eurostat, 05/12/2026) : chiffres de la région ou du pays, jamais présentés comme ceux de la ville
+    if (a(/(d ou viennent|d ou vient|origine des (touristes|visiteurs|voyageurs)|nationalite des (touristes|visiteurs)|(touristes|visiteurs|voyageurs) etrangers|clientele etrangere|part des etrangers|combien d etrangers|beaucoup d etrangers|beaucoup de touristes (francais|etrangers|allemands|anglais|britanniques|belges))/)) {
+      var vis = d.visiteurs;
+      if (!vis) return 'Aucune statistique officielle sur l’origine des visiteurs n’est disponible pour ' + E(d.nom) + ' ni pour sa région (les chiffres d’Eurostat ne couvrent que l’Europe).' + lien(d);
+      var rv = '';
+      if (vis.region) rv += 'Dans ' + (vis.region.nom ? 'la région ' + E(vis.region.nom) + ', où se trouve ' + E(d.nom) : 'la région où se trouve ' + E(d.nom)) + ', <b>' + virg(vis.region.etrangers_pct) + ' %</b> des nuitées en hébergement touristique sont le fait de visiteurs venus de l’étranger (' + E(vis.region.annee) + '). ';
+      if (vis.pays && vis.pays.origines.length) rv += 'Pour l’ensemble du pays (' + E(d.pays) + ', ' + E(vis.pays.annee) + '), part des nuitées selon le pays de résidence :'
+        + liste(vis.pays.origines, function (o) { return E(o[1]) + (o[0] === d.cc ? ' (habitants du pays)' : '') + ' : ' + virg(o[2]) + ' %'; });
+      return rv + 'Source : Eurostat. Aucun chiffre officiel n’existe pour la ville elle-même.' + lien(d, 'visiteurs', 'Voir sur la fiche');
+    }
     if (a(/ (quelle heure|l heure|heure locale|decalage|fuseau)/)) return heure(d);
     if (a(/(visa|passeport|formalit| entrer | entree |frontiere|esta |autorisation)/)) {
       if (!d.formalites) return manque(d, 'les formalités');

@@ -906,6 +906,46 @@ def meteo_passee_html(jours):
             f'({source_meteo_passee(jours)}). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p></section>')
 
 
+def visiteurs_ville(v, ctx):
+    """« D'où viennent les visiteurs » (Eurostat, robot_visiteurs.py). RÈGLE DE FIABILITÉ : chaque chiffre est donné au
+    niveau où il existe (région NUTS 2 ou pays), jamais comme celui de la ville. None si rien pour cette ville."""
+    vis = ctx.get("visiteurs") or {}
+    res = {}
+    code = (vis.get("villes") or {}).get(v["slug"])
+    r = (vis.get("regions") or {}).get(code) if code else None
+    if r and isinstance(r.get("etrangers_pct"), (int, float)) and 0 <= r["etrangers_pct"] <= 100:
+        res["region"] = {"nom": r.get("nom") or "", "code": code, "annee": r.get("annee", ""), "etrangers_pct": r["etrangers_pct"],
+                         "nuitees": r.get("nuitees")}
+    o = (vis.get("pays") or {}).get(v["pays"])
+    if o and o.get("origines"):
+        noms = ctx["pays"]
+        res["pays"] = {"annee": o.get("annee", ""), "origines": [[cc, (noms.get(cc) or {}).get("nom", cc), pct]
+                                                                for cc, pct in o["origines"] if isinstance(pct, (int, float)) and 0 < pct <= 100]}
+    return res or None
+
+
+def visiteurs_html(x, v, nom_pays):
+    """Section « D'où viennent les visiteurs » (même rendu que static/fiche.js)."""
+    h = []
+    r = x.get("region")
+    if r:
+        reg = f'la région {E(r["nom"])}' if r["nom"] else f'sa région (code européen {E(r["code"])})'
+        h.append(f'<p class="lead">Dans {reg}, où se trouve {E(v["nom"])}, <b>{str(r["etrangers_pct"]).replace(".", ",")} %</b> des nuitées '
+                 f'en hébergement touristique (hôtels, campings, locations) sont le fait de visiteurs venus de l’étranger ({E(r["annee"])}).</p>')
+    p = x.get("pays")
+    if p and p["origines"]:
+        mx = max(o[2] for o in p["origines"]) or 1
+        h.append(f'<p class="lead">D’où viennent les voyageurs en {E(nom_pays)} (part des nuitées selon le pays de résidence, {E(p["annee"])}) :</p>'
+                 '<div class="table-scroll"><table class="tab-visiteurs"><tbody>'
+                 + "".join(f'<tr><td>{E(nom)}{" <small>(habitants du pays)</small>" if cc == v["pays"] else ""}</td><td class="num">{str(pct).replace(".", ",")} %</td>'
+                           f'<td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;background:var(--sea);width:{max(2, round(pct / mx * 100))}%"></span></td></tr>'
+                           for cc, nom, pct in p["origines"])
+                 + '</tbody></table></div>')
+    return ('<section class="block" id="visiteurs"><h2>D’où viennent les visiteurs</h2>' + "".join(h)
+            + '<p class="note">Eurostat (statistiques du tourisme, réutilisation libre). Aucun chiffre officiel n’existe à l’échelle de chaque ville : '
+            'ces parts valent pour la région ou le pays, comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p></section>')
+
+
 def page_ville(v, ctx):
     pays = ctx["pays"].get(v["pays"], {})
     nom_pays = pays.get("nom", v["pays"])
@@ -988,6 +1028,7 @@ def page_ville(v, ctx):
     red = lire(f"redaction/{v['id']}.json") or {}
     alerte = ctx["securite"].get("pays", {}).get(v["pays"])
     cout = ctx["cout"].get("pays", {}).get(v["pays"])
+    vis_ = visiteurs_ville(v, ctx)
     wp = enc.get("wikipedia") or {}
     if wp.get("resume"):
         wp["resume"] = finir_phrase(nettoyer_wp(wp["resume"]))
@@ -1016,7 +1057,8 @@ def page_ville(v, ctx):
         + (60 if clim.get("mois") else 0) + (8 if cout else 0) + (4 if ctx["formalites"] else 0) + (1 if alerte else 0) \
         + sum(len(red.get(k, [])) for k in ("pourquoi", "conseils", "a_eviter", "un_jour", "trois_jours")) + (3 if red else 0) \
         + sum(max(1, len(x["texte"]) // 300) for x in gs.values()) + len(aeros) * 4 \
-        + infos_histoires(tous, ctx)
+        + infos_histoires(tous, ctx) \
+        + (((1 if vis_.get("region") else 0) + len((vis_.get("pays") or {}).get("origines", []))) if vis_ else 0)
     total_infos = infos_base + sum(f["infos"] + (2 if f.get("distance_km") else 0) for f in tous) + (len(meteo["jours"]) * 4 if meteo else 0) + (len(feries["jours"]) * 2 if feries else 0)
     dec_html, dec_infos = decouvertes(v, ctx)
     total_infos += dec_infos + infos_pratique
@@ -1196,6 +1238,8 @@ def page_ville(v, ctx):
                      f'<div class="cols"><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
                      f'<div class="table-scroll"><table><thead><tr><th>Par jour, hébergement compris</th><th></th></tr></thead><tbody>{jours}</tbody></table></div></div>'
                      f'<p class="note">Estimation tirée du niveau général des prix du pays (Banque mondiale, {cout["annee"]}). Les grandes villes touristiques sont souvent plus chères que la moyenne nationale.</p></section>')
+    if vis_:
+        corps.append(visiteurs_html(vis_, v, nom_pays))
     # Formalités et sécurité
     if ctx["formalites"] or alerte:
         h = '<section class="block" id="formalites"><h2>Formalités et sécurité</h2>'
@@ -1450,6 +1494,8 @@ def page_ville(v, ctx):
                            "prix": {"café": round(2.5 * cout["indice"], 1), "repas simple": round(15 * cout["indice"]),
                                     "dîner au restaurant": round(35 * cout["indice"]), "ticket de transport": round(2.2 * cout["indice"], 1),
                                     "nuit d’hôtel moyen": round(110 * cout["indice"]), "budget par jour (moyen)": round(150 * cout["indice"])}}
+    if vis_:
+        donnees["visiteurs"] = vis_
     if ctx["formalites"]:
         donnees["formalites"] = {n: formalite_fr(ctx["formalites"].get(pp, {}).get(v["pays"], ""), pp, v["pays"]) for pp, n in PASSEPORTS.items()}
     if alerte:
@@ -2080,6 +2126,7 @@ def main():
                 ctx["lieux"].setdefault(vid, []).append(os.path.join(racine, fn))
     ctx["securite"] = lire("securite.json", {}) or {}
     ctx["cout"] = lire("cout.json", {}) or {}
+    ctx["visiteurs"] = lire("visiteurs.json", {}) or {}  # robot_visiteurs.py (Eurostat), affiché depuis le 05/12/2026
     ctx["formalites"] = (lire("formalites.json", {}) or {}).get("passeports", {})
     ctx["aeroports"] = {}
     for base in (DONNEES, DATA):

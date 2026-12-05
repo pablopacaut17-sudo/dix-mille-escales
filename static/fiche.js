@@ -211,6 +211,17 @@
     }
     if (d.cout) h += sec('budget', 'Budget', '<p class="lead">Pays : ' + E(d.pays) + '. Les prix y sont en moyenne à <b>' + Math.round(d.cout.indice * 100) + ' %</b> de ceux de la France.</p><div class="table-scroll"><table><tbody>'
       + Object.keys(d.cout.prix).map(function (k) { return '<tr><td>' + E(k.charAt(0).toUpperCase() + k.slice(1)) + '</td><td class="num">≈ ' + v(d.cout.prix[k]) + ' €</td></tr>'; }).join('') + '</tbody></table></div><p class="note">Estimation à partir du niveau des prix national (Banque mondiale, ' + E(d.cout.annee) + ').</p>');
+    // D'où viennent les visiteurs (Eurostat, 05/12/2026) : même rendu que visiteurs_html() de build.py
+    if (d.visiteurs) {
+      var vr = d.visiteurs.region, vp = d.visiteurs.pays, vh = '';
+      if (vr) vh += '<p class="lead">Dans ' + (vr.nom ? 'la région ' + E(vr.nom) : 'sa région (code européen ' + E(vr.code) + ')') + ', où se trouve ' + E(d.nom) + ', <b>' + v(vr.etrangers_pct) + ' %</b> des nuitées en hébergement touristique (hôtels, campings, locations) sont le fait de visiteurs venus de l’étranger (' + E(vr.annee) + ').</p>';
+      if (vp && vp.origines.length) {
+        var vmx = Math.max.apply(null, vp.origines.map(function (o) { return o[2]; })) || 1;
+        vh += '<p class="lead">D’où viennent les voyageurs en ' + E(d.pays) + ' (part des nuitées selon le pays de résidence, ' + E(vp.annee) + ') :</p><div class="table-scroll"><table class="tab-visiteurs"><tbody>'
+          + vp.origines.map(function (o) { return '<tr><td>' + E(o[1]) + (o[0] === d.cc ? ' <small>(habitants du pays)</small>' : '') + '</td><td class="num">' + v(o[2]) + ' %</td><td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;background:var(--sea);width:' + Math.max(2, Math.round(o[2] / vmx * 100)) + '%"></span></td></tr>'; }).join('') + '</tbody></table></div>';
+      }
+      h += sec('visiteurs', 'D’où viennent les visiteurs', vh + '<p class="note">Eurostat (statistiques du tourisme, réutilisation libre). Aucun chiffre officiel n’existe à l’échelle de chaque ville : ces parts valent pour la région ou le pays, comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p>');
+    }
     if (d.formalites) h += sec('formalites', 'Formalités et sécurité', '<div class="table-scroll"><table><tbody>' + Object.keys(d.formalites).map(function (k) { return '<tr><td>' + E(k) + '</td><td>' + E(d.formalites[k]) + '</td></tr>'; }).join('') + '</tbody></table></div>'
       + (d.securite ? '<p class="alerte" style="--a:#2F7D6D"><b>Niveau de sécurité : ' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '.</b></p>' : '')
       + '<p class="note">Vérifiez toujours avant de partir sur les <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/" rel="noopener" target="_blank">Conseils aux voyageurs</a>.</p>');

@@ -24,6 +24,7 @@ NUTS2 = ("https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_
 # Jeux possibles pour les nuitées par pays de résidence (le premier qui répond avec une dimension c_resid détaillée)
 JEUX_ORIGINE = ("tour_occ_ninraw", "tour_occ_ninat", "tour_occ_nin_r", "tour_occ_ninrmw")
 NUTS_VERS_ISO = {"EL": "GR", "UK": "GB"}
+NOMS_REGIONS = {}  # code NUTS 2 → nom (contours GISCO)
 AGREGATS = {"TOTAL", "DOM", "FOR", "NAT", "EU27_2020", "EU28", "EU27_2007", "EU_V", "EXT_EU27_2020", "EXT_EU28",
             "EFTA", "OTH", "NSP", "UNK", "WRL_X_REP"}
 
@@ -134,6 +135,13 @@ def rattacher(villes, geo):
                 xs, ys = [q[0] for q in p[0]], [q[1] for q in p[0]]
                 zones.append((min(xs), max(xs), min(ys), max(ys), code, p))
     res = {}
+    for f in geo.get("features", []):  # noms des régions (05/12/2026 soir : la fiche écrit « dans la région X »)
+        pr = f.get("properties") or {}
+        nom = pr.get("NUTS_NAME") or ""
+        if not nom or any(ord(ch) > 0x24F for ch in nom):  # écriture non latine (grec, cyrillique) : nom translittéré
+            nom = pr.get("NAME_LATN") or nom
+        if pr.get("NUTS_ID") and nom:
+            NOMS_REGIONS[pr["NUTS_ID"]] = nom
     for v in villes:
         x, y = v.get("lon"), v.get("lat")
         if x is None or y is None:
@@ -154,7 +162,7 @@ def main():
         reg = {"FR10": {"annee": "2023", "nuitees": 70000000, "etrangers_pct": 46.2}}
         jeu, org = "démo", {"FR": {"annee": "2023", "origines": [["GB", 12.0], ["DE", 11.5], ["BE", 9.8]]}}
         carre = [[[2.0, 48.5], [2.8, 48.5], [2.8, 49.1], [2.0, 49.1], [2.0, 48.5]]]
-        geo = {"features": [{"properties": {"NUTS_ID": "FR10"}, "geometry": {"type": "Polygon", "coordinates": carre}}]}
+        geo = {"features": [{"properties": {"NUTS_ID": "FR10", "NAME_LATN": "Ile-de-France"}, "geometry": {"type": "Polygon", "coordinates": carre}}]}
     else:
         reg = regions()
         jeu, org = origines()
@@ -171,6 +179,9 @@ def main():
             c.journal("visiteurs", "echec", raison="Eurostat ne répond pas")
             raise SystemExit("Visiteurs : Eurostat ne répond pas. Données précédentes conservées.")
     rattache = rattacher(villes, geo) if (geo and reg) else (c.lire("visiteurs.json", {}) or {}).get("villes", {})
+    for code, x in (reg or {}).items():
+        if NOMS_REGIONS.get(code):
+            x["nom"] = NOMS_REGIONS[code]
     c.ecrire("visiteurs.json", {"date": c.horodatage(), "source": "Eurostat (tour_occ_nin2" + (", " + jeu if jeu else "") + ") ; contours GISCO",
                                 "regions": reg or {}, "pays": org or {}, "villes": rattache}, compact=True)
     c.journal("visiteurs", "ok" if (reg and org) else "partiel", regions=len(reg or {}), pays=len(org or {}),
