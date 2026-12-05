@@ -1,0 +1,58 @@
+# Archives (05/12/2026, PRIORITÉ N°1 de Pablo) : chaque jour, le temps qu'il a fait la veille dans les 69 441 villes,
+# ajouté à la branche « archives » (un fichier par jour, jamais réécrit : l'historique grandit, rien n'est remplacé).
+# Clone partiel (sans télécharger les jours passés) pour rester rapide quand les archives auront plusieurs années.
+# Plus tard : déplacer vers les dépôts de réserve dix-mille-escales-donnees-3…6 (voir data/feuille-de-route.md).
+name: Archives
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+    - cron: "23 9 * * *"   # second passage : complète le jour si le premier a été interrompu ou sauté
+  workflow_dispatch:
+    inputs:
+      jour:
+        description: "Jour à archiver (AAAA-MM-JJ), vide = la veille"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: { group: archives, cancel-in-progress: false }
+
+env:
+  DME_DONNEES: ${{ github.workspace }}/donnees
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  meteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Branche des archives (sans les fichiers des jours passés)
+        run: |
+          JOUR="${{ inputs.jour }}"; [ -n "$JOUR" ] || JOUR=$(date -u -d yesterday +%F)
+          echo "JOUR=$JOUR" >> "$GITHUB_ENV"
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$URL" archives >/dev/null; then
+            git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
+            cd arch && git sparse-checkout set --no-cone "/LISEZMOI.md" "/meteo/${JOUR:0:4}/${JOUR}.json.gz" && git checkout --quiet archives
+          else
+            git init --quiet -b archives arch && cd arch && git remote add origin "$URL"
+            printf '# Archives de Dix Mille Escales\n\nUn fichier par jour, jamais remplacé.\n\n- meteo/AAAA/AAAA-MM-JJ.json.gz : temps de la veille dans chaque ville (Open-Meteo, CC BY 4.0) ; clé = identifiant GeoNames (data/villes.json), champs dans le fichier.\n' > LISEZMOI.md
+          fi
+      - name: Météo de la veille
+        run: python3 robots/robot_archives_meteo.py --dossier arch --jour "$JOUR"
+        env: { OPENMETEO_KEY: "${{ secrets.OPENMETEO_KEY }}" }
+      - name: Enregistrer le jour (ajout, sans réécrire le passé)
+        run: |
+          cd arch
+          git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
+          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archives météo du $JOUR")
+          for i in 1 2 3; do git push --quiet origin archives && break; git pull --quiet --rebase origin archives; done
+      - name: Journal (page « État des robots » et surveillance)
+        if: always()
+        run: python3 robots/sauver.py --branche donnees-archives --chemins journal/archives_meteo.json

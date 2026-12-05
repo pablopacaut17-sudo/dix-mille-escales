@@ -2,6 +2,13 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026 (2e passage)
+- Taille du site : 141 Mo sur 1 024 Mo (rapport du matin du 05/12, « tout va bien », 0 échec). Compteur : 159 775 427 informations.
+- Réparation : robot Visiteurs (Eurostat, ajouté ce matin) collectait sans jamais enregistrer (fichiers absents de « sauver.py --chemins ») → ajoutés. Nouveau contrôle automatique dans robot_surveillance.py : tout robot dont le journal n'est enregistré par aucun workflow est signalé dans le rapport du matin ; Visiteurs ajouté aux robots attendus.
+- Fiabilité (chantier du 05/12) : robot_controle sépare les doutes « à trancher » (totaux, repris par le rapport du matin) de ceux que build.py écarte déjà sur le site avec la même règle (masques_auto : encyclopédie, chiffres et dates des histoires, biographies, liens morts ou mal formés, lieux trop loin, populations écartées) ; sur le relevé du 04/12, ≈ 2 700 des 7 267 alertes étaient déjà masquées. « Fondée dans le futur » désormais masqué par build.py.
+- Questions : aucune issue « Question », 0 réponse à vérifier, 0 question sans réponse, 0 signalement.
+- Chantier du jour (PRIORITÉ N°1, archives) : météo de la veille pour les 69 441 villes, chaque jour, gardée pour toujours (robot_archives_meteo.py, workflow archives.yml, branche « archives », un fichier par jour, clone partiel). Tests : --demo, enchaînement git simulé (clone partiel, ajout d'un jour, ancien jour conservé), build --limite 50. Idée nouvelle : heure dorée et lever/coucher du soleil.
+
 ## 5 décembre 2026
 - Taille du site : 133 Mo sur 1 024 Mo (rapport du matin du 04/12 ; celui du 05/12 pas encore publié à 8 h UTC). Robots : 0 échec.
 - Urgence (rapport du 04/12, issue 20) : « Données de Saint-Pétersbourg, Balikpapan, Rancho San Diego : 404 » = fausse alerte : ces fichiers ont déménagé vers les espaces 2 et 3 (vérifié : tous présents). robot_surveillance.py suit désormais le même chemin que le navigateur (adresse_reelle(), même répartition que ESPACE2_JS).
