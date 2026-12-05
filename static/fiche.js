@@ -55,6 +55,11 @@
     return { avant: h, liens: liens };
   }
   function reperes(f) { return [(f.wikidata || f.patrimoine_mondial) ? '★ incontournable' : '', f.wikivoyage ? '✓ recommandé par Wikivoyage' : '', f.avis_n ? String(Math.round(f.avis_moy * 10) / 10).replace('.', ',') + '/5 (' + f.avis_n + ' avis de lecteurs)' : '']; }
+  function srcMeteo(l) {  // même texte que source_meteo_passee() de build.py
+    var st = l.map(function (j) { return j.station; }).filter(function (x, i, t) { return x && t.indexOf(x) === i; }).sort();
+    if (!st.length) return 'Open-Meteo, CC BY 4.0';
+    return (l.some(function (j) { return !j.station; }) ? 'Open-Meteo, CC BY 4.0 ; ' : '') + 'relevés de la station météo ' + E(st.join(', ')) + ', NOAA GHCN-Daily, domaine public';
+  }
   function sec(id, titre, corps) { return '<section class="block" id="' + id + '"><h2>' + titre + '</h2>' + corps + '</section>'; }
   function prose(t, ouvert) {
     var b = [], p = 0;
@@ -99,7 +104,7 @@
     // Archives (règle de Pablo du 05/12/2026 : toute donnée doit pouvoir être lue) : même rendu que meteo_passee_html() de build.py
     if (d.meteo_passee && d.meteo_passee.length) h += sec('meteo-passee', 'Le temps des derniers jours', '<div style="overflow-x:auto"><table class="tab-meteo"><thead><tr><th>Jour</th><th>Températures</th><th>Pluie</th><th>Vent max</th><th>Soleil</th></tr></thead><tbody>'
       + d.meteo_passee.slice().reverse().map(function (j) { return '<tr><td>' + E(j.date.slice(8, 10) + '/' + j.date.slice(5, 7)) + '</td><td>' + Math.round(j.min) + ' à ' + Math.round(j.max) + ' °C</td><td>' + (j.pluie ? String(j.pluie).replace('.', ',') + ' mm' : '–') + '</td><td>' + (j.vent == null ? '' : Math.round(j.vent) + ' km/h') + '</td><td>' + (j.soleil == null ? '' : String(j.soleil).replace('.', ',') + ' h') + '</td></tr>'; }).join('')
-      + '</tbody></table></div><p class="note">Archives du guide : le temps de chaque jour est gardé pour toujours (Open-Meteo, CC BY 4.0). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p>');
+      + '</tbody></table></div><p class="note">Archives du guide : le temps de chaque jour est gardé pour toujours (' + srcMeteo(d.meteo_passee) + '). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p>');
     if (d.climat) {
       var tmax = Math.max.apply(null, d.climat.map(function (m) { return m.tmax || 0; })), bas = Math.min(0, Math.min.apply(null, d.climat.map(function (m) { return m.tmin || 0; })));
       var best = d.meilleurs_mois || [];

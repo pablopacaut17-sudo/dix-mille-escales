@@ -371,7 +371,7 @@
   /* Archives météo (05/12/2026, règle de Pablo « toute donnée doit pouvoir être lue ») : « quel temps faisait-il à Chalon
      le 3 décembre ? », « a-t-il plu hier à Lyon ? ». Le robot Archives garde chaque jour le temps de la veille de chaque
      ville (branche « archives », un fichier par jour, Open-Meteo CC BY 4.0) ; le navigateur lit le fichier du jour demandé. */
-  var ARCH = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/meteo/', ARCH_DEBUT = '2026-12-04', archCache = {};
+  var ARCH = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/meteo/', ARCH_DEBUT = '2026-11-25', archCache = {};
   function iso(dt) { return dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2); }
   function jourPasse(q0) {
     var q = ' ' + norm(q0) + ' ';
@@ -396,21 +396,23 @@
     var repli = function (pourquoi) {
       return '<p>' + pourquoi + '</p>' + (d.climat ? '<p>Climat habituel en ' + MOIS_AFF[+jour.slice(5, 7) - 1] + ' :</p>' + climatMois(d, +jour.slice(5, 7) - 1) : '');
     };
-    if (jour < ARCH_DEBUT) return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateLongue(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateLongue(jour) + '.'));
+    if (jour < '2026-01-01') return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateLongue(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateLongue(jour) + '.'));
     if (d.gid == null) return Promise.resolve(repli('Les archives météo de cette fiche seront lisibles après la prochaine mise à jour du site.'));
     var url = ARCH + jour.slice(0, 4) + '/' + jour + '.json.gz';
     var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
     return p.then(function (a) {
-      if (!a) return repli('Le relevé du ' + dateLongue(jour) + ' n’est pas encore archivé (il est enregistré le lendemain matin).');
+      if (!a) return repli(jour < ARCH_DEBUT ? 'Les archives quotidiennes du guide commencent le ' + dateLongue(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateLongue(jour) + '.' : 'Le relevé du ' + dateLongue(jour) + ' n’est pas encore archivé (il est enregistré le lendemain matin, parfois quelques jours plus tard pour les stations météo).');
       var v = a.villes && a.villes[String(d.gid)], c = a.champs || [];
-      if (!v) return repli('Pas de relevé pour ' + E(d.nom) + ' ce jour-là.');
+      if (!v) return repli('Pas de relevé pour ' + E(d.nom) + ' ce jour-là (aucune station météo à moins de 25 km, ou relevé pas encore transmis).');
       var x = {}; c.forEach(function (k, i) { x[k] = v[i]; });
       var l = [];
       if (x.tmax_c != null) l.push('Température : <b>' + Math.round(x.tmin_c) + ' à ' + Math.round(x.tmax_c) + ' °C</b>');
       if (x.pluie_mm != null) l.push(x.pluie_mm >= 0.1 ? 'Pluie (ou neige fondue) : <b>' + virg(x.pluie_mm) + ' mm</b>' : 'Pas de pluie');
       if (x.vent_max_kmh != null) l.push('Vent maximal : <b>' + Math.round(x.vent_max_kmh) + ' km/h</b>');
       if (x.soleil_h != null) l.push('Soleil : <b>' + virg(x.soleil_h) + ' h</b>');
-      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateLongue(ARCH_DEBUT) + ' (Open-Meteo, CC BY 4.0).</p>';
+      var st = a.stations && a.stations[String(d.gid)];  // relevé d'une station NOAA (robot_archives_noaa.py)
+      var src = st && st.length >= 3 ? 'relevé de la station météo ' + E(st[2]) + ', à ' + virg(st[1]) + ' km ; NOAA GHCN-Daily, domaine public' : 'Open-Meteo, CC BY 4.0';
+      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateLongue(ARCH_DEBUT) + ' (' + src + ').</p>';
     });
   }
   /* Plage : conditions du moment (Open-Meteo, CC BY 4.0) : eau, vagues, vent, UV. Les drapeaux de baignade

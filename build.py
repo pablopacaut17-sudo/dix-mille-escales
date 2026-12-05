@@ -872,14 +872,26 @@ def archives_meteo():
         except (OSError, ValueError):
             continue
         champs, jour = j.get("champs") or [], j.get("jour") or os.path.basename(chemin)[:10]
+        stations = j.get("stations") or {}  # villes complétées par une station NOAA (robot_archives_noaa.py)
         compte.setdefault(jour, len(j.get("villes") or {}) * len(champs))
         for gid, val in (j.get("villes") or {}).items():
             x = dict(zip(champs, val))
             if x.get("tmax_c") is None or x.get("tmin_c") is None:
                 continue
             par_ville.setdefault(gid, []).append({"date": jour, "max": x["tmax_c"], "min": x["tmin_c"], "pluie": x.get("pluie_mm"),
-                                                   "vent": x.get("vent_max_kmh"), "soleil": x.get("soleil_h")})
+                                                   "vent": x.get("vent_max_kmh"), "soleil": x.get("soleil_h"),
+                                                   **({"station": f"{stations[gid][2]} ({str(stations[gid][1]).replace('.', ',')} km)"}
+                                                      if len(stations.get(gid) or []) >= 3 else {})})
     return par_ville, {"jours": len(compte), "informations": sum(compte.values()), "dernier": max(compte) if compte else ""}
+
+
+def source_meteo_passee(jours):
+    """Même texte que srcMeteo() de static/fiche.js."""
+    st = sorted({j["station"] for j in jours if j.get("station")})
+    if not st:
+        return "Open-Meteo, CC BY 4.0"
+    return ("Open-Meteo, CC BY 4.0 ; " if any(not j.get("station") for j in jours) else "") + \
+        "relevés de la station météo " + E(", ".join(st)) + ", NOAA GHCN-Daily, domaine public"
 
 
 def meteo_passee_html(jours):
@@ -891,7 +903,7 @@ def meteo_passee_html(jours):
     return ('<section class="block" id="meteo-passee"><h2>Le temps des derniers jours</h2><div style="overflow-x:auto">'
             '<table class="tab-meteo"><thead><tr><th>Jour</th><th>Températures</th><th>Pluie</th><th>Vent max</th><th>Soleil</th></tr></thead>'
             f'<tbody>{lignes}</tbody></table></div><p class="note">Archives du guide : le temps de chaque jour est gardé pour toujours '
-            '(Open-Meteo, CC BY 4.0). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p></section>')
+            f'({source_meteo_passee(jours)}). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p></section>')
 
 
 def page_ville(v, ctx):
@@ -2324,7 +2336,8 @@ def main():
     sources = [("GeoNames", "https://www.geonames.org/", "Liste des villes, population, coordonnées, fuseaux horaires", "CC BY 4.0"),
                ("Nations unies, World Urbanization Prospects 2018", "https://zenodo.org/records/10475196", "Population des agglomérations de plus de 300 000 habitants (projections)", "CC BY 3.0 IGO"),
                ("OpenStreetMap", "https://www.openstreetmap.org/copyright", "Lieux, adresses, horaires", "© contributeurs OpenStreetMap, ODbL"),
-               ("Open-Meteo", "https://open-meteo.com/", "Prévisions météo", "CC BY 4.0"),
+               ("Open-Meteo", "https://open-meteo.com/", "Prévisions météo et archives quotidiennes", "CC BY 4.0"),
+               ("NOAA GHCN-Daily", "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily", "Archives météo quotidiennes (relevés des stations)", "Domaine public"),
                ("Nager.Date", "https://date.nager.at/", "Jours fériés", "Données publiques"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
@@ -2360,7 +2373,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():

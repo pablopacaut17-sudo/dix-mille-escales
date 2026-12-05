@@ -2,6 +2,9 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026 (5e passage, avec Pablo : archives météo par les stations NOAA)
+- Nouveau robot robots/robot_archives_noaa.py (workflow Archives, après Open-Meteo) : relevés des stations NOAA GHCN-Daily (domaine public, sans quota) pour les villes qu'Open-Meteo gratuit ne sert pas (station la plus proche à moins de 25 km, températures min et max obligatoires, contrôle qualité NOAA) ; repasse sur les 10 derniers jours, n'ajoute que des villes absentes ; tient le décompte (compte.json). Station et distance citées sur la fiche (build.py, fiche.js) et dans la boîte à questions ; NOAA ajouté aux sources.
+
 ## 5 décembre 2026 (4e passage, séance demandée par Pablo : « toute donnée doit pouvoir être lue »)
 - Fiches : nouvelle section « Le temps des derniers jours » (7 derniers jours archivés : températures, pluie, vent, soleil) sur les pages complètes (build.py, meteo_passee_html) et légères (fiche.js) ; la publication récupère les 7 derniers jours de la branche « archives » par clone partiel. Testé sous Chromium (téléphone) : section et question « quel temps faisait-il à Shanghai le 4 décembre 2026 ? » correctes. Correction au passage : ma fonction dateFr du 3e passage portait le même nom qu'une autre de questions.js (la date sortait en 04/12/2026) → renommée dateLongue.
 - Compteur : les archives sont comptées (meteo/compte.json tenu par le robot, total dans compteur.json et dans le rapport du matin). Chantier « Compteur » coché.
