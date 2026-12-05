@@ -1,0 +1,42 @@
+{
+ "accroche": "Berlin est une capitale qui se réinvente sans cesse : les traces de la Seconde Guerre mondiale et de la guerre froide y côtoient galeries, clubs et cuisines venues du monde entier. La ville se découvre à pied, quartier après quartier, et garde toujours une part d'inattendu.",
+ "pourquoi": [
+  "Une histoire lisible au détour des rues : fondée au XIIIe siècle, la ville a été capitale de la Prusse, de l'Empire allemand, de la république de Weimar et du Troisième Reich, puis divisée pendant la guerre froide.",
+  "Une scène culturelle très dense, avec plus de 170 théâtres et autres scènes, plus de 175 musées et collections et environ 300 galeries (chiffres de 2023).",
+  "Une vie nocturne et musicale connue dans le monde entier, née en partie dans les bâtiments abandonnés du quartier de Mitte après 1989.",
+  "Un patrimoine inscrit à l'UNESCO, avec les châteaux et parcs de Potsdam et Berlin, les cités du modernisme de Berlin et la Pfaueninsel.",
+  "Une ville ouverte et multiculturelle, où l'on mange aussi bien de la cuisine allemande et bavaroise que persane, indienne ou asiatique."
+ ],
+ "conseils": [
+  "Prévoyez de marcher et de prendre les transports : la ville compte 892 km² et chaque quartier a son caractère, de Mitte à Friedrichshain-Kreuzberg.",
+  "Pour comprendre la division, commencez par le Musée du Mur et le Stasimuseum, qui se répondent bien.",
+  "Si l'art contemporain vous intéresse, le Hamburger Bahnhof - Nationalgalerie der Gegenwart est une étape centrale.",
+  "Pour un déjeuner rapide et typique, Konnopke's Imbiß propose saucisses et frites, un classique de la restauration rapide.",
+  "Pour goûter la cuisine allemande et la bière, Haus der 100 Biere et Lutter & Wegner figurent parmi les adresses citées.",
+  "Le niveau des prix est d'environ 5 % supérieur à celui de la France (indice 1,048) : votre budget se calcule donc à peu près comme chez nous.",
+  "Pour la vie nocturne, le Tresor, le Kitkatclub et le Berghain sont légendaires ; vérifiez à l'avance leur programmation et leurs modalités d'entrée.",
+  "Les noms de nombreux lieux sont en allemand : consultez le programme et les horaires sur place, car ce guide ne les garantit pas."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : avec plus de 175 musées et collections, mieux vaut choisir un thème par jour.",
+  "Ignorer la division de la ville : sans les musées de la guerre froide, on passe à côté de la logique de nombreux quartiers.",
+  "Réserver à la dernière minute pour les clubs : leur programmation varie, et il vaut mieux la vérifier à l'avance.",
+  "Sous-estimer les distances : entre le centre et des secteurs comme Pankow ou Lichtenberg, les trajets prennent du temps.",
+  "Limiter son voyage au centre : la région métropolitaine Berlin-Brandebourg regroupe près de six millions d'habitants, et Potsdam fait partie du patrimoine UNESCO."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales de 19,2 °C en mai et de 24,7 °C en juin et juillet. Juillet est aussi le mois le plus arrosé (92 mm en moyenne, 13 jours de pluie), tandis que mars et septembre sont parmi les moins pluvieux. Janvier et décembre, avec des maximales autour de 4,6 à 4,7 °C, sont les plus froids.",
+ "un_jour": [
+  "Matin : visite du Stasimuseum pour comprendre la surveillance en RDA.",
+  "Midi : déjeuner rapide à Konnopke's Imbiß, saucisses et frites.",
+  "Après-midi : Musée du Mur, puis le Hamburger Bahnhof pour l'art contemporain.",
+  "Soirée : dîner chez Simorgh ou Vedi's, puis une sortie au Berghain ou au Kitkatclub."
+ ],
+ "trois_jours": [
+  "jour 1 : histoire et mémoire — Memorial de la Résistance Allemande, Musée du Mur, Stasimuseum, dîner à Haus der 100 Biere.",
+  "jour 2 : art et culture — Hamburger Bahnhof - Nationalgalerie der Gegenwart, Forum Willy Brandt Berlin, Museum für Kommunikation, déjeuner à Julchen Hoppe, soirée au Tresor.",
+  "jour 3 : patrimoine — châteaux et parcs de Potsdam et Berlin, Pfaueninsel, déjeuner à Paris-Moskau, dîner à Madame Ngo."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire contemporaine, de musées et d'art, qui aime marcher dans la ville et sortir tard le soir, trouvera à Berlin une ville à sa mesure.",
+ "date": "2026-11-29T07:23:28Z",
+ "modele": "claude-haiku-5-5"
+}

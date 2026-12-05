@@ -1,0 +1,42 @@
+{
+ "accroche": "Rome se découvre comme une superposition de couches : sur ses sept collines, le Colisée, les basiliques et les musées racontent plus de vingt-huit siècles d'histoire. La ville abrite aussi un État à part entière, la cité-État du Vatican, seul exemple existant d'un État à l'intérieur d'une ville.",
+ "pourquoi": [
+  "Une histoire qui se lit sur le terrain, de la fondation légendaire par Romulus en 753 av. J.-C. jusqu'à la capitale actuelle de la république italienne, en passant par la royauté, la République et l'Empire.",
+  "Un centre historique inscrit au patrimoine mondial de l'UNESCO, auquel s'ajoute la voie Appienne, également classée.",
+  "Une capitale du christianisme où les basiliques Saint-Pierre, Saint-Paul-hors-les-Murs, Saint-Jean-de-Latran et Sainte-Marie-Majeure structurent le pèlerinage de Rome, l'un des trois grands pèlerinages chrétiens avec Jérusalem et Compostelle.",
+  "Une offre muséale très variée, des collections antiques du Musée national romain au Musée national étrusque de la villa Giulia, en passant par la Galerie Borghèse et des musées plus inattendus consacrés à l'astronomie, aux instruments de musique ou au jeu vidéo.",
+  "Une table ancrée dans les traditions locales, avec des adresses comme Felice a Testaccio, Augusto ou Dar Poeta."
+ ],
+ "conseils": [
+  "Le Vatican est une enclave située dans la ville : prévoyez-le comme une étape à part entière dans votre programme plutôt que comme une simple parenthèse.",
+  "Le centre est divisé en vingt-deux rioni. Raisonner par quartier aide à se repérer davantage que par adresse.",
+  "Si vous marchez volontiers, la ville sainte s'atteint aussi par la via Francigena, et le pèlerinage inclut généralement les quatre basiliques majeures.",
+  "Les catacombes de Saint-Sébastien et la voie Appienne, toutes deux à l'écart du tourisme de masse, complètent bien la visite du centre pour qui s'intéresse à l'Antiquité chrétienne.",
+  "Pour une pause sucrée, la Gelateria Fassi est citée parmi les adresses de glaces, et le Sant'Eustachio pour un café.",
+  "Selon l'indicateur fourni, le niveau des prix est d'environ 10 % inférieur à celui de la France : un avantage à garder en tête pour le budget restauration et hébergement.",
+  "Les musées les plus spécialisés, comme le Museo delle illusioni ou la Mostra di Mattoncini LEGO, conviennent bien à une visite en famille ou à une pause dans un programme chargé.",
+  "Pour un déjeuner rapide, le Trapizzino figure parmi les adresses de restauration sur le pouce, pratique entre deux visites."
+ ],
+ "a_eviter": [
+  "Traiter le centre comme un bloc homogène : les vingt-deux rioni ont chacun leur physionomie, et c'est en les parcourant qu'on comprend la ville.",
+  "Réduire Rome à ses monuments antiques en oubliant ses basiliques : ce sont des lieux de culte et de pèlerinage, et leur visite demande le respect qui leur est dû.",
+  "Venir en plein été sans anticipation de la chaleur : en juillet, les normales atteignent 34,0 °C en moyenne maximale.",
+  "Partir en novembre sans prévoir la pluie : c'est le mois le plus arrosé, avec 150 mm réparties sur 12 jours.",
+  "Négliger la cité-État du Vatican en la croyant incluse dans les règles de la ville : les biens du Saint-Siège bénéficient de droits d'extraterritorialité."
+ ],
+ "quand_partir": "Le printemps et le début de l'automne offrent les températures les plus agréables : avril (19,4 °C, 64 mm) et octobre (23,5 °C, 80 mm) sont des mois doux. Mai, avec 23,9 °C en moyenne maximale, reste également confortable. Juillet, le mois le plus chaud (34,0 °C) et le plus sec (18 mm sur 3 jours de pluie), convient à qui supporte la chaleur, tandis que novembre est le plus pluvieux.",
+ "un_jour": [
+  "Matin : visite du Colisée, site emblématique de l'Antiquité romaine.",
+  "Midi : pause rapide au Trapizzino, pour un déjeuner simple entre deux monuments.",
+  "Après-midi : Galerie Borghèse, puis Musée national étrusque de la villa Giulia pour compléter le regard sur l'histoire ancienne.",
+  "Soir : dîner à Felice a Testaccio, puis une glace à la Gelateria Fassi pour finir la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : Antiquité et histoire. Colisée, Museo Nazionale Romano, puis Gladiator Museum pour replacer les jeux du cirque dans leur contexte, et dîner chez Augusto.",
+  "Jour 2 : Rome chrétienne. Basilique Saint-Pierre, au Vatican, puis Saint-Jean-de-Latran et Sainte-Marie-Majeure, avant de finir par Saint-Paul-hors-les-Murs si le temps le permet.",
+  "Jour 3 : voie Appienne et sites archéologiques. Catacombes de Saint-Sébastien, Palazzo Doria Pamphilj, et dîner à Dar Poeta pour une soirée en pizzeria romaine."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de religion, prêt à marcher beaucoup pour découvrir une ville qui se révèle quartier par quartier.",
+ "date": "2026-11-29T07:26:31Z",
+ "modele": "claude-haiku-5-5"
+}

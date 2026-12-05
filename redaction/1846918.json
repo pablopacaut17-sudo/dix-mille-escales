@@ -1,0 +1,43 @@
+{
+ "accroche": "Ansan, ville fondée en 1986 au bord de la mer Jaune, se découvre à l'écart des circuits habituels, entre parcs, sommets et tables de barbecue coréen. Reliée à Séoul par la ligne 4 du métro, elle offre un rythme plus paisible que la capitale.",
+ "pourquoi": [
+  "Les parcs y occupent une place importante, comme le parc du lac, 안산호수공원, où l'on peut se promener loin de l'agitation urbaine.",
+  "Plusieurs sommets se trouvent à proximité de la ville, dont 노적봉, 광덕산 et 성태산, pour une marche tranquille avec vue sur l'agglomération.",
+  "La ville garde des traces de son histoire, avec la forteresse de Byolmangsung et plusieurs musées consacrés notamment au peintre Danwon, originaire d'Ansan.",
+  "La cuisine coréenne y est très présente, des grillades au charbon aux plats de poulpe et aux nouilles de blé, avec aussi quelques adresses chinoises et internationales.",
+  "Ansan est accessible depuis Séoul par la ligne 4, ce qui permet d'en faire une escapade d'une journée sans quitter le réseau de transport de la capitale."
+ ],
+ "conseils": [
+  "Prenez la ligne 4 du métro de Séoul pour rejoindre Ansan : c'est la liaison directe à retenir pour organiser votre trajet.",
+  "Le niveau de prix est d'environ 75 % de celui de la France, ce qui rend les repas et les sorties relativement abordables.",
+  "Pour les restaurants, la plupart des adresses relevées sont coréennes : les grillades (숯불갈비), les plats de poulpe (낙지) et les kalguksu (칼국수) sont bien représentés.",
+  "Les noms des lieux sont souvent donnés en coréen seulement : emportez leur écriture en hangul ou conservez-la sur votre téléphone pour les montrer à un chauffeur ou à un serveur.",
+  "Le festival culturel de Seong Ho, en hommage au savant Seongho Yi-Ik, et le festival des arts Danwon, en l'honneur du peintre Danwon, sont des rendez-vous à vérifier avant de partir, car leurs dates ne figurent pas dans nos relevés.",
+  "Ansan se trouve au bord de la mer Jaune : profitez de la proximité du littoral pour compléter une journée de visite en ville.",
+  "Les horaires et tarifs des musées, parcs et restaurants ne figurent pas dans nos relevés : vérifiez-les sur place ou auprès de chaque établissement.",
+  "Les parcs de quartier, comme le parc Jungang (중앙공원) ou le parc Wongojan (원고잔공원), sont des lieux agréables pour une pause entre deux visites."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie : juillet et août concentrent des précipitations élevées, avec 343 mm en juillet.",
+  "Réduire Ansan à une étape de transit depuis Séoul : la ville mérite au moins une journée pleine pour ses parcs, ses sommets et ses musées.",
+  "Supposer que tout sera aussi cher qu'en France : le niveau de prix est nettement inférieur, mais il faut comparer au cas par cas.",
+  "Chercher les lieux avec leur seul nom français : la plupart des adresses sont données en coréen et sont plus faciles à trouver avec leur écriture en hangul.",
+  "Partir sans vérifier les horaires : ils ne figurent pas dans nos relevés et peuvent varier selon les lieux."
+ ],
+ "quand_partir": "Les mois les plus agréables correspondent au printemps, d'avril à mai, avec des températures maximales de 15 à 21 °C et des pluies modérées. L'automne, en octobre, offre aussi un climat doux, autour de 18,6 °C, avec 51 mm de pluie. Les mois de juillet et août sont les plus chauds et les plus arrosés, avec des maximales de 27 à 28 °C et des précipitations très fortes.",
+ "un_jour": [
+  "Matin : promenade au parc du lac, 안산호수공원, pour commencer la visite au calme.",
+  "Mi-journée : visite du musée Danwon, 단원전시관, consacré à la ville et au peintre Danwon qui en est originaire.",
+  "Début d'après-midi : visite de la forteresse de Byolmangsung, pour découvrir un site lié à l'histoire locale.",
+  "Fin d'après-midi : montée vers le sommet 노적봉 ou 광덕산 pour une vue sur la ville.",
+  "Soirée : dîner au restaurant 고잔숯불갈비 ou au village du poulpe 화정동낙지마을."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des parcs de la ville, dont le parc du lac 안산호수공원 et le parc Jungang 중앙공원, puis dîner dans un restaurant de grillades coréen.",
+  "jour 2 : randonnée vers les sommets 노적봉, 광덕산 ou 성태산, suivie de la visite de la forteresse de Byolmangsung.",
+  "jour 3 : visites des musées, dont le musée Danwon 단원전시관 et le musée Olympique d'Ansan 안산올림픽기념관, puis retour à Séoul par la ligne 4 du métro."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux qui souhaite découvrir une ville coréenne du quotidien, en alliant nature urbaine, marche en altitude modérée et cuisine locale.",
+ "date": "2026-12-05T04:43:11Z",
+ "modele": "claude-haiku-5-5"
+}
