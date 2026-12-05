@@ -906,6 +906,59 @@ def meteo_passee_html(jours):
             f'({source_meteo_passee(jours)}). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p></section>')
 
 
+def archives_change():
+    """Archives du change (robot_archives_change.py, branche « archives », copiées dans DONNEES/archives/change par la
+    publication) : résumé par devise et nombre de taux archivés."""
+    base = os.path.join(DONNEES, "archives", "change")
+    try:
+        res = json.load(open(os.path.join(base, "resume.json"), encoding="utf-8")).get("devises") or {}
+    except (OSError, ValueError, AttributeError):
+        res = {}
+    try:
+        n = int(json.load(open(os.path.join(base, "compte.json"), encoding="utf-8")).get("taux") or 0)
+    except (OSError, ValueError, TypeError, AttributeError):
+        n = 0
+    return res, n
+
+
+LIGNES_CHANGE = (("dernier", "Dernier taux connu"), ("mois_1", "Il y a un mois"), ("an_1", "Il y a un an"), ("ans_5", "Il y a 5 ans"),
+                 ("ans_10", "Il y a 10 ans"), ("haut_12m", "Plus haut sur 12 mois"), ("bas_12m", "Plus bas sur 12 mois"), ("premier", "Premier taux archivé"))
+
+
+def fmt_taux(t):
+    return (f"{t:,.4f}" if t < 10 else f"{t:,.2f}").replace(",", "\u202f").replace(".", ",")
+
+
+def change_html(r, devise, monnaie):
+    """Section « Le change dans le temps » (même rendu que static/fiche.js)."""
+    lignes = "".join(f'<tr><td>{n}</td><td class="num">1 € = {fmt_taux(r[k][1])} {E(devise)}</td><td>{date_fr(r[k][0])}</td></tr>'
+                     for k, n in LIGNES_CHANGE if r.get(k))
+    return (f'<section class="block" id="change-histoire"><h2>Le change dans le temps</h2><p class="lead">Valeur de l’euro en {E(monnaie or devise)} '
+            f'({E(devise)}) selon les taux de référence de la Banque centrale européenne.</p><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
+            '<p class="note">Archives du guide : chaque taux publié par la BCE depuis le 4 janvier 1999 est gardé. Demandez par exemple '
+            '« combien valait l’euro le 15 août 2015 ? » dans la boîte à questions.</p></section>')
+
+
+def securite_hist(cc, ctx):
+    """Archives des niveaux de sécurité du pays (robot_archives_conseils.py) : [[jour, source, niveau en français], …],
+    du plus récent au plus ancien."""
+    res = []
+    for e in (ctx.get("conseils_hist") or {}).get(cc) or []:
+        if e.get("src") == "us" and e.get("niveau") in NIVEAU_ALERTE:
+            res.append([e["jour"], "États-Unis", f'niveau {e["niveau"]} sur 4 : {NIVEAU_ALERTE[e["niveau"]][0].lower()}'])
+        elif e.get("src") == "ca" and e.get("texte"):
+            res.append([e["jour"], "Canada", e["texte"]])
+    return sorted(res, key=lambda x: x[0], reverse=True)[:20]
+
+
+def securite_hist_html(l):
+    """Même rendu que static/fiche.js."""
+    return ('<details class="more"><summary>Archives des niveaux de sécurité</summary><ul>'
+            + "".join(f'<li>{date_fr(j)} · {E(src)} : {E(t)}</li>' for j, src, t in l)
+            + '</ul><p class="note">Chaque changement de niveau des conseils officiels des États-Unis (Département d’État) et du Canada '
+            '(voyage.gc.ca) est gardé avec sa date depuis le 5 décembre 2026.</p></details>')
+
+
 def visiteurs_ville(v, ctx):
     """« D'où viennent les visiteurs » (Eurostat, robot_visiteurs.py). RÈGLE DE FIABILITÉ : chaque chiffre est donné au
     niveau où il existe (région NUTS 2 ou pays), jamais comme celui de la ville. None si rien pour cette ville."""
@@ -1238,6 +1291,9 @@ def page_ville(v, ctx):
                      f'<div class="cols"><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
                      f'<div class="table-scroll"><table><thead><tr><th>Par jour, hébergement compris</th><th></th></tr></thead><tbody>{jours}</tbody></table></div></div>'
                      f'<p class="note">Estimation tirée du niveau général des prix du pays (Banque mondiale, {cout["annee"]}). Les grandes villes touristiques sont souvent plus chères que la moyenne nationale.</p></section>')
+    ch_ = ctx.get("change_hist", {}).get(devise) if devise and devise != "EUR" else None
+    if ch_:
+        corps.append(change_html(ch_, devise, pays.get("monnaie_nom", "")))
     if vis_:
         corps.append(visiteurs_html(vis_, v, nom_pays))
     # Formalités et sécurité
@@ -1251,6 +1307,9 @@ def page_ville(v, ctx):
             lib, coul = NIVEAU_ALERTE[alerte["niveau"]]
             h += (f'<h3 style="margin-top:1.4rem">Niveau de sécurité</h3><p class="alerte" style="--a:{coul}"><b>Niveau {alerte["niveau"]} sur 4 : {lib}.</b> '
                   f'Indicateur des autorités américaines, mis à jour en continu.</p>')
+        sh_ = securite_hist(v["pays"], ctx)
+        if sh_:
+            h += securite_hist_html(sh_)
         h += (f'<p class="note">Les règles d’entrée et la situation sécuritaire changent. Avant tout départ, vérifiez sur les '
               f'<a href="{DIPLO}" rel="noopener" target="_blank">Conseils aux voyageurs</a> du ministère français des Affaires étrangères '
               f'et sur le site de l’ambassade du pays.</p>')
@@ -1496,8 +1555,12 @@ def page_ville(v, ctx):
                                     "nuit d’hôtel moyen": round(110 * cout["indice"]), "budget par jour (moyen)": round(150 * cout["indice"])}}
     if vis_:
         donnees["visiteurs"] = vis_
+    if devise and devise != "EUR" and ctx.get("change_hist", {}).get(devise):
+        donnees["change_hist"] = ctx["change_hist"][devise]
     if ctx["formalites"]:
         donnees["formalites"] = {n: formalite_fr(ctx["formalites"].get(pp, {}).get(v["pays"], ""), pp, v["pays"]) for pp, n in PASSEPORTS.items()}
+    if securite_hist(v["pays"], ctx):
+        donnees["securite_hist"] = securite_hist(v["pays"], ctx)
     if alerte:
         donnees["securite"] = {"niveau": alerte["niveau"], "libelle": NIVEAU_ALERTE[alerte["niveau"]][0]}
     if feries:
@@ -2204,6 +2267,16 @@ def main():
     ctx["meteo_passee"], arch = archives_meteo()
     ctx["compteur"]["archives"] = {"meteo_jours": arch["jours"], "meteo_informations": arch["informations"], "meteo_dernier": arch["dernier"]}
     ctx["compteur"]["informations"] += arch["informations"]  # les archives comptent (chantier « Compteur », 05/12/2026)
+    try:  # archives des conseils aux voyageurs (robot_archives_conseils.py), copiées par la publication
+        ctx["conseils_hist"] = json.load(open(os.path.join(DONNEES, "archives", "conseils", "historique.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        ctx["conseils_hist"] = {}
+    ctx["compteur"]["archives"]["conseils_niveaux"] = sum(len(l) for l in ctx["conseils_hist"].values())
+    ctx["compteur"]["informations"] += 4 * ctx["compteur"]["archives"]["conseils_niveaux"]
+    ctx["change_hist"], n_change = archives_change()
+    ctx["compteur"]["archives"]["change_taux"] = n_change
+    ctx["compteur"]["informations"] += n_change
+    print(f"Archives du change : {len(ctx['change_hist'])} devises, {nombre(n_change)} taux archivés.")
     print(f"Archives météo : {arch['jours']} jour(s), {nombre(arch['informations'])} informations ; {nombre(len(ctx['meteo_passee']))} villes avec « Le temps des derniers jours ».")
     ctx["feries"] = {}
     for base in (DATA, DONNEES):
@@ -2420,7 +2493,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():

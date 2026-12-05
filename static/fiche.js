@@ -211,6 +211,15 @@
     }
     if (d.cout) h += sec('budget', 'Budget', '<p class="lead">Pays : ' + E(d.pays) + '. Les prix y sont en moyenne à <b>' + Math.round(d.cout.indice * 100) + ' %</b> de ceux de la France.</p><div class="table-scroll"><table><tbody>'
       + Object.keys(d.cout.prix).map(function (k) { return '<tr><td>' + E(k.charAt(0).toUpperCase() + k.slice(1)) + '</td><td class="num">≈ ' + v(d.cout.prix[k]) + ' €</td></tr>'; }).join('') + '</tbody></table></div><p class="note">Estimation à partir du niveau des prix national (Banque mondiale, ' + E(d.cout.annee) + ').</p>');
+    // Le change dans le temps (archives BCE, 05/12/2026) : même rendu que change_html() de build.py
+    if (d.change_hist && d.devise) {
+      var CHL = [['dernier', 'Dernier taux connu'], ['mois_1', 'Il y a un mois'], ['an_1', 'Il y a un an'], ['ans_5', 'Il y a 5 ans'], ['ans_10', 'Il y a 10 ans'], ['haut_12m', 'Plus haut sur 12 mois'], ['bas_12m', 'Plus bas sur 12 mois'], ['premier', 'Premier taux archivé']];
+      var ftx = function (t) { return new Intl.NumberFormat('fr-FR', { minimumFractionDigits: t < 10 ? 4 : 2, maximumFractionDigits: t < 10 ? 4 : 2 }).format(t); };
+      var dfr = function (j) { return +j.slice(8, 10) + ' ' + MOIS[+j.slice(5, 7) - 1] + ' ' + j.slice(0, 4); };
+      h += sec('change-histoire', 'Le change dans le temps', '<p class="lead">Valeur de l’euro en ' + E(d.monnaie || d.devise) + ' (' + E(d.devise) + ') selon les taux de référence de la Banque centrale européenne.</p><div class="table-scroll"><table><tbody>'
+        + CHL.filter(function (x) { return d.change_hist[x[0]]; }).map(function (x) { var r = d.change_hist[x[0]]; return '<tr><td>' + x[1] + '</td><td class="num">1 € = ' + ftx(r[1]) + ' ' + E(d.devise) + '</td><td>' + dfr(r[0]) + '</td></tr>'; }).join('')
+        + '</tbody></table></div><p class="note">Archives du guide : chaque taux publié par la BCE depuis le 4 janvier 1999 est gardé. Demandez par exemple « combien valait l’euro le 15 août 2015 ? » dans la boîte à questions.</p>');
+    }
     // D'où viennent les visiteurs (Eurostat, 05/12/2026) : même rendu que visiteurs_html() de build.py
     if (d.visiteurs) {
       var vr = d.visiteurs.region, vp = d.visiteurs.pays, vh = '';
@@ -224,6 +233,7 @@
     }
     if (d.formalites) h += sec('formalites', 'Formalités et sécurité', '<div class="table-scroll"><table><tbody>' + Object.keys(d.formalites).map(function (k) { return '<tr><td>' + E(k) + '</td><td>' + E(d.formalites[k]) + '</td></tr>'; }).join('') + '</tbody></table></div>'
       + (d.securite ? '<p class="alerte" style="--a:#2F7D6D"><b>Niveau de sécurité : ' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '.</b></p>' : '')
+      + (d.securite_hist && d.securite_hist.length ? '<details class="more"><summary>Archives des niveaux de sécurité</summary><ul>' + d.securite_hist.map(function (x) { return '<li>' + E(+x[0].slice(8, 10) + ' ' + MOIS[+x[0].slice(5, 7) - 1] + ' ' + x[0].slice(0, 4)) + ' · ' + E(x[1]) + ' : ' + E(x[2]) + '</li>'; }).join('') + '</ul><p class="note">Chaque changement de niveau des conseils officiels des États-Unis (Département d’État) et du Canada (voyage.gc.ca) est gardé avec sa date depuis le 5 décembre 2026.</p></details>' : '')
       + '<p class="note">Vérifiez toujours avant de partir sur les <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/" rel="noopener" target="_blank">Conseils aux voyageurs</a>.</p>');
     if ((d.unesco && d.unesco.length) || txt.patrimoine) h += sec('patrimoine', 'Patrimoine', (d.unesco && d.unesco.length ? '<p class="lead">Patrimoine mondial de l’UNESCO :</p><ul class="unesco">' + (d.unesco_details || d.unesco.map(function (n) { return { nom: n }; })).map(function (u) { var det = [u.annee ? 'inscrit en ' + u.annee : '', u.criteres && u.criteres.length ? 'critères ' + u.criteres.map(function (c) { return '(' + c + ')'; }).join(', ') : ''].filter(Boolean).join(' ; '); return '<li>' + (u.lien ? '<a href="' + E(u.lien) + '" rel="noopener" target="_blank">' + E(u.nom) + '</a>' : E(u.nom)) + (det ? ' <span class="d">(' + E(det) + ')</span>' : '') + '</li>'; }).join('') + '</ul>' : '') + (txt.patrimoine ? prose(txt.patrimoine) : ''));
     if (txt.gastronomie) h += sec('gastronomie', 'Gastronomie', prose(txt.gastronomie));
