@@ -3,10 +3,15 @@ name: Questions-réponses pour Cotes & Routes (clé API)
 # Accord écrit de Pablo du 02/12/2026 : utiliser ses crédits API jusqu'au 11/01/2027.
 # Chaque nuit, rédige de nouvelles questions-réponses pour Cotes & Routes, UNIQUEMENT à partir d'articles de Wikipédia en français,
 # source affichée. Plafonds (vérifiés par le robot lui-même, même s'il est relancé) : 0,20 $ par jour, 6 $ au total (journal data/cotes-et-routes/questions-ia.json).
+# 05/12 : plusieurs déclenchements par jour (GitHub en saute parfois) ; le robot ne dépense jamais plus que le budget du jour.
 # Le dépôt cotes-et-routes récupère ensuite le fichier du jour (son robot questions-ia.yml).
 on:
   schedule:
     - cron: "40 1 * * *"
+    - cron: "10 3 * * *"
+    - cron: "40 4 * * *"
+    - cron: "10 13 * * *"
+    - cron: "10 19 * * *"
   workflow_dispatch:
     inputs:
       nuit: { description: "Budget du jour en dollars (vide = 0,20)", required: false, default: "" }
