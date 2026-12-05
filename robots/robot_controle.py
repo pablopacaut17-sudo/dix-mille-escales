@@ -461,7 +461,9 @@ def controler_questions(R, site, fichier):
                         break
             except Exception as e:
                 R.alerte("questions", t["q"], f"la boîte ne répond pas : {e}"[:200]); continue
-            manque = [x for x in t.get("contient", []) if not any(o in txt for o in x.split("|"))]
+            # comparaison sans espaces (y compris insécables) : « 24,1m » attendu = « 24,1 m » affiché (fausse alerte SuperSplash, 05/12/2026)
+            serre = "".join(txt.split()).replace("\u202f", "").replace("\xa0", "")
+            manque = [x for x in t.get("contient", []) if not any(o in txt or "".join(o.split()) in serre for o in x.split("|"))]
             interdit = [x for x in t.get("interdit", []) if x in txt]
             if manque:
                 R.alerte("questions", t["q"], f"réponse sans « {' / '.join(manque)} » : {txt[:160]}")

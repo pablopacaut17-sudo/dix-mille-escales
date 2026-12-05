@@ -368,6 +368,51 @@
     if (!n) h += '<p>Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon de 2 km »).</p>';
     return h + '<p class="note">Adresses OpenStreetMap de la fiche ; temps à pied estimés (≈ 4,5 km/h). Vérifiez les horaires.</p>';
   }
+  /* Archives météo (05/12/2026, règle de Pablo « toute donnée doit pouvoir être lue ») : « quel temps faisait-il à Chalon
+     le 3 décembre ? », « a-t-il plu hier à Lyon ? ». Le robot Archives garde chaque jour le temps de la veille de chaque
+     ville (branche « archives », un fichier par jour, Open-Meteo CC BY 4.0) ; le navigateur lit le fichier du jour demandé. */
+  var ARCH = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/meteo/', ARCH_DEBUT = '2026-12-04', archCache = {};
+  function iso(dt) { return dt.getFullYear() + '-' + ('0' + (dt.getMonth() + 1)).slice(-2) + '-' + ('0' + dt.getDate()).slice(-2); }
+  function jourPasse(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(meteo|quel temps|temps (faisait|a t il fait|il a fait|avez|du)|il faisait|a t il (plu|neige|fait)|il a (plu|neige|fait)|pleuvait|pluie|temperature|faisait (il )?(chaud|froid)|neigeait|vent )/.test(q)) return null;
+    if (/(lever|coucher|prevision|demain|cette semaine|climat|en moyenne|d habitude| fera | va faire | prevu)/.test(q)) return null;
+    var auj = new Date(), dt = null, m;
+    if (/ avant hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 2);
+    else if (/ hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 1);
+    else if ((m = q.match(/ (?:le )?(1er|\d{1,2}) (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?: (\d{4}))? /))) {
+      var j = m[1] === '1er' ? 1 : +m[1], mo = MOIS.indexOf(m[2]), an = m[3] ? +m[3] : auj.getFullYear();
+      dt = new Date(an, mo, j); if (!m[3] && dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) dt = new Date(an - 1, mo, j);
+    } else if ((m = q.match(/ (\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))? /))) {
+      var a2 = m[3] ? (+m[3] < 100 ? 2000 + +m[3] : +m[3]) : auj.getFullYear();
+      dt = new Date(a2, +m[2] - 1, +m[1]); if (!m[3] && dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) dt = new Date(a2 - 1, +m[2] - 1, +m[1]);
+    }
+    if (!dt || isNaN(dt) || dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) return null;
+    return iso(dt);
+  }
+  function dateFr(j) { var p = j.split('-'); return (+p[2] === 1 ? '1er' : +p[2]) + ' ' + MOIS_AFF[+p[1] - 1] + ' ' + p[0]; }
+  function meteoPassee(jour, d) {
+    var titre = '<p>Le temps ' + aV(d.nom) + ' le <b>' + dateFr(jour) + '</b> :</p>';
+    var repli = function (pourquoi) {
+      return '<p>' + pourquoi + '</p>' + (d.climat ? '<p>Climat habituel en ' + MOIS_AFF[+jour.slice(5, 7) - 1] + ' :</p>' + climatMois(d, +jour.slice(5, 7) - 1) : '');
+    };
+    if (jour < ARCH_DEBUT) return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateFr(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateFr(jour) + '.'));
+    if (d.gid == null) return Promise.resolve(repli('Les archives météo de cette fiche seront lisibles après la prochaine mise à jour du site.'));
+    var url = ARCH + jour.slice(0, 4) + '/' + jour + '.json.gz';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (a) {
+      if (!a) return repli('Le relevé du ' + dateFr(jour) + ' n’est pas encore archivé (il est enregistré le lendemain matin).');
+      var v = a.villes && a.villes[String(d.gid)], c = a.champs || [];
+      if (!v) return repli('Pas de relevé pour ' + E(d.nom) + ' ce jour-là.');
+      var x = {}; c.forEach(function (k, i) { x[k] = v[i]; });
+      var l = [];
+      if (x.tmax_c != null) l.push('Température : <b>' + Math.round(x.tmin_c) + ' à ' + Math.round(x.tmax_c) + ' °C</b>');
+      if (x.pluie_mm != null) l.push(x.pluie_mm >= 0.1 ? 'Pluie (ou neige fondue) : <b>' + virg(x.pluie_mm) + ' mm</b>' : 'Pas de pluie');
+      if (x.vent_max_kmh != null) l.push('Vent maximal : <b>' + Math.round(x.vent_max_kmh) + ' km/h</b>');
+      if (x.soleil_h != null) l.push('Soleil : <b>' + virg(x.soleil_h) + ' h</b>');
+      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateFr(ARCH_DEBUT) + ' (Open-Meteo, CC BY 4.0).</p>';
+    });
+  }
   /* Plage : conditions du moment (Open-Meteo, CC BY 4.0) : eau, vagues, vent, UV. Les drapeaux de baignade
      et les alertes officielles ne sont pas en données ouvertes : on le dit, avec le lien officiel. */
   function plageDirect(f, d) {
@@ -1017,6 +1062,8 @@
             var f = lieuCite(q, L, d.nom);
             var pg = programme(q, d, L);
             if (pg) { rep.innerHTML = tete + pg + boutonIA(q, d, 1) + '</div>'; return; }
+            var jp = jourPasse(q);
+            if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var ov = ouvertQ(q, d, L, f);
             if (ov) { rep.innerHTML = tete + ov + boutonIA(q, d, 1) + '</div>'; return; }
             var rk = rayonQ(q);

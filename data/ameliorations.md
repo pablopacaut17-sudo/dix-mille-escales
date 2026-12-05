@@ -2,6 +2,11 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026 (3e passage)
+- Rapport du matin du 05/12 : « tout fonctionne », 0 échec côté Dix Mille Escales ; taille du site 141 Mo sur 1 024 Mo. Aucune urgence.
+- Erreurs : 0 signalement, 0 réponse à vérifier, aucune issue « Question ». Robot de contrôle : la seule alerte « questions » (SuperSplash, « 24,1 m » affiché alors que le test attendait « 24,1m ») était une fausse alerte : robot_controle compare désormais sans espaces (ni insécables). Question sans réponse SuperSplash classée (corrigée le 05/12).
+- Chantier du jour (RÈGLE PERMANENTE « toute donnée doit pouvoir être lue », audit : archives météo sans affichage) : la boîte à questions lit les archives quotidiennes (« quel temps faisait-il à Chalon le 3 décembre ? », « a-t-il plu hier à Lyon ? », « météo du 04/12 à Paris ») : questions.js jourPasse/meteoPassee lisent le fichier du jour sur la branche « archives » (≈ 56 Ko), avec repli sur le climat du mois avant le 04/12/2026 ; build.py ajoute l'identifiant GeoNames (gid) aux données de chaque ville. Question fixe ajoutée au testeur.
+
 ## 5 décembre 2026 (2e passage)
 - Taille du site : 141 Mo sur 1 024 Mo (rapport du matin du 05/12, « tout va bien », 0 échec). Compteur : 159 775 427 informations.
 - Réparation : robot Visiteurs (Eurostat, ajouté ce matin) collectait sans jamais enregistrer (fichiers absents de « sauver.py --chemins ») → ajoutés. Nouveau contrôle automatique dans robot_surveillance.py : tout robot dont le journal n'est enregistré par aucun workflow est signalé dans le rapport du matin ; Visiteurs ajouté aux robots attendus.

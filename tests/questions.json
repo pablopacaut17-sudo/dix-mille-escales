@@ -276,5 +276,15 @@
   "interdit": [
    "Arrah"
   ]
+ },
+ {
+  "q": "Quel temps faisait-il à Paris le 4 décembre 2026 ?",
+  "contient": [
+   "4 décembre 2026",
+   "Température"
+  ],
+  "interdit": [
+   "Prévisions pour"
+  ]
  }
 ]

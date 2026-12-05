@@ -1352,7 +1352,7 @@ def page_ville(v, ctx):
         return [{"nom": f["nom"], "type": f["type"], **({"cuisine": f["cuisine"]} if f.get("cuisine") else {}),
                  **({"adresse": f["adresse"]} if f.get("adresse") else {})}
                 for f in sorted([f for f in lieux if f["rubrique"] == rub], key=lambda f: (-f["infos"], f["nom"]))[:n]]
-    donnees = {"nom": v["nom"], "slug": v["slug"], "cc": v["pays"], "pays": nom_pays, "population": v["population"], "rang": v["rang"],
+    donnees = {"nom": v["nom"], "slug": v["slug"], "gid": v["id"], "cc": v["pays"], "pays": nom_pays, "population": v["population"], "rang": v["rang"],
                "pop": populations(v, enc),
                "niveau": v["niveau"], "fuseau": v["fuseau"], "lat": v["lat"], "lon": v["lon"], "distance_paris": round(d_paris),
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
