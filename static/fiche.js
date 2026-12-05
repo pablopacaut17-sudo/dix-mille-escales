@@ -96,6 +96,10 @@
       h += sec('histoire', 'Histoire', (fr.length ? '<ol class="timeline">' + fr.map(function (e) { return '<li class="' + (e.big ? 'big' : '') + '"><b>' + E(e.date || 'Date inconnue') + '</b>' + E(e.nom) + '</li>'; }).join('') + '</ol>' : '') + (txt.histoire ? prose(txt.histoire, 4) : ''));
     }
     if (d.meteo) h += sec('meteo', 'Météo des 7 prochains jours', '<div class="weather">' + d.meteo.map(function (j) { return '<div><p class="d" style="margin:0">' + E(j.date.slice(8, 10) + '/' + j.date.slice(5, 7)) + '</p><p class="w">' + E(j.ciel) + '</p><p class="t" style="margin:0">' + Math.round(j.max) + '°</p><p class="d" style="margin:0">' + Math.round(j.min) + '°</p></div>'; }).join('') + '</div>');
+    // Archives (règle de Pablo du 05/12/2026 : toute donnée doit pouvoir être lue) : même rendu que meteo_passee_html() de build.py
+    if (d.meteo_passee && d.meteo_passee.length) h += sec('meteo-passee', 'Le temps des derniers jours', '<div style="overflow-x:auto"><table class="tab-meteo"><thead><tr><th>Jour</th><th>Températures</th><th>Pluie</th><th>Vent max</th><th>Soleil</th></tr></thead><tbody>'
+      + d.meteo_passee.slice().reverse().map(function (j) { return '<tr><td>' + E(j.date.slice(8, 10) + '/' + j.date.slice(5, 7)) + '</td><td>' + Math.round(j.min) + ' à ' + Math.round(j.max) + ' °C</td><td>' + (j.pluie ? String(j.pluie).replace('.', ',') + ' mm' : '–') + '</td><td>' + (j.vent == null ? '' : Math.round(j.vent) + ' km/h') + '</td><td>' + (j.soleil == null ? '' : String(j.soleil).replace('.', ',') + ' h') + '</td></tr>'; }).join('')
+      + '</tbody></table></div><p class="note">Archives du guide : le temps de chaque jour est gardé pour toujours (Open-Meteo, CC BY 4.0). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p>');
     if (d.climat) {
       var tmax = Math.max.apply(null, d.climat.map(function (m) { return m.tmax || 0; })), bas = Math.min(0, Math.min.apply(null, d.climat.map(function (m) { return m.tmin || 0; })));
       var best = d.meilleurs_mois || [];

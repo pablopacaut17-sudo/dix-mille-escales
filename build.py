@@ -846,6 +846,54 @@ def lieux_ville(chemins):
     return res
 
 
+ARCH_JOURS = 7  # « Le temps des derniers jours » : jours d'archives montrés sur chaque fiche
+
+
+def archives_meteo():
+    """Archives météo (branche « archives », copiées dans DONNEES/archives par la publication) :
+    les ARCH_JOURS derniers jours par ville (identifiant GeoNames) et le décompte de toutes les archives (compte.json,
+    tenu par robot_archives_meteo.py, complété par les fichiers présents). Règle de Pablo du 05/12/2026 : toute donnée
+    archivée doit pouvoir être lue sur le site et être comptée."""
+    base = os.path.join(DONNEES, "archives", "meteo")
+    par_ville, compte = {}, {}
+    try:
+        compte = {k: int(x) for k, x in (json.load(open(os.path.join(base, "compte.json"))) or {}).items()}
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    fichiers = []
+    if os.path.isdir(base):
+        for an in sorted(os.listdir(base)):
+            if os.path.isdir(os.path.join(base, an)):
+                fichiers += [os.path.join(base, an, fn) for fn in sorted(os.listdir(os.path.join(base, an))) if fn.endswith(".json.gz")]
+    for chemin in sorted(fichiers, key=os.path.basename)[-ARCH_JOURS:]:
+        try:
+            with gzip.open(chemin, "rt", encoding="utf-8") as fh:
+                j = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        champs, jour = j.get("champs") or [], j.get("jour") or os.path.basename(chemin)[:10]
+        compte.setdefault(jour, len(j.get("villes") or {}) * len(champs))
+        for gid, val in (j.get("villes") or {}).items():
+            x = dict(zip(champs, val))
+            if x.get("tmax_c") is None or x.get("tmin_c") is None:
+                continue
+            par_ville.setdefault(gid, []).append({"date": jour, "max": x["tmax_c"], "min": x["tmin_c"], "pluie": x.get("pluie_mm"),
+                                                   "vent": x.get("vent_max_kmh"), "soleil": x.get("soleil_h")})
+    return par_ville, {"jours": len(compte), "informations": sum(compte.values()), "dernier": max(compte) if compte else ""}
+
+
+def meteo_passee_html(jours):
+    """Tableau « Le temps des derniers jours » (même rendu que static/fiche.js)."""
+    lignes = "".join(f'<tr><td>{date_fr(j["date"])[:-5]}</td><td>{round(j["min"])} à {round(j["max"])} °C</td>'
+                     f'<td>{(str(j["pluie"]).replace(".", ",") + " mm") if j.get("pluie") else "–"}</td>'
+                     f'<td>{"" if j.get("vent") is None else str(round(j["vent"])) + " km/h"}</td>'
+                     f'<td>{"" if j.get("soleil") is None else str(j["soleil"]).replace(".", ",") + " h"}</td></tr>' for j in reversed(jours))
+    return ('<section class="block" id="meteo-passee"><h2>Le temps des derniers jours</h2><div style="overflow-x:auto">'
+            '<table class="tab-meteo"><thead><tr><th>Jour</th><th>Températures</th><th>Pluie</th><th>Vent max</th><th>Soleil</th></tr></thead>'
+            f'<tbody>{lignes}</tbody></table></div><p class="note">Archives du guide : le temps de chaque jour est gardé pour toujours '
+            '(Open-Meteo, CC BY 4.0). Demandez par exemple « quel temps faisait-il le 4 décembre ? » dans la boîte à questions.</p></section>')
+
+
 def page_ville(v, ctx):
     pays = ctx["pays"].get(v["pays"], {})
     nom_pays = pays.get("nom", v["pays"])
@@ -1074,6 +1122,9 @@ def page_ville(v, ctx):
                      + (f'<p class="lead" style="margin-top:1rem">Qualité de l’air : <b>{qualite_air(meteo["air"]["indice"])}</b> '
                         f'(indice européen {meteo["air"]["indice"]}, particules fines PM2,5 : {meteo["air"]["pm25"]} µg/m³).</p>' if meteo.get("air") else "")
                      + f'<p class="note">Prévisions Open-Meteo, mises à jour le {date_fr(meteo["date"])}.</p></section>')
+    passe = ctx.get("meteo_passee", {}).get(str(v["id"]))
+    if passe:
+        corps.append(meteo_passee_html(passe))
     if clim.get("mois"):
         mois = clim["mois"]
         best = meilleurs_mois(mois)
@@ -1373,6 +1424,8 @@ def page_ville(v, ctx):
         donnees["gastronomie"] = couper_txt(wps["gastronomie"]["texte"], 600)
     if enc.get("evenements"):
         donnees["evenements"] = [{"date": e["date"], "nom": e["nom"]} for e in enc["evenements"][:12]]
+    if ctx.get("meteo_passee", {}).get(str(v["id"])):
+        donnees["meteo_passee"] = ctx["meteo_passee"][str(v["id"])]
     if meteo:
         donnees["meteo"] = [{"date": j["date"], "max": j["max"], "min": j["min"], "pluie": j["pluie_mm"], "ciel": meteo_fr(j["code"])} for j in meteo["jours"]]
         if meteo.get("air"):
@@ -2089,6 +2142,10 @@ def main():
     ctx["diplo"] = list(diplo.values())
     ctx["monde"] = []
     ctx["compteur"] = {"informations": 0, "lieux": 0, "textes": 0, "photos": 0, "villes_enrichies": 0}
+    ctx["meteo_passee"], arch = archives_meteo()
+    ctx["compteur"]["archives"] = {"meteo_jours": arch["jours"], "meteo_informations": arch["informations"], "meteo_dernier": arch["dernier"]}
+    ctx["compteur"]["informations"] += arch["informations"]  # les archives comptent (chantier « Compteur », 05/12/2026)
+    print(f"Archives météo : {arch['jours']} jour(s), {nombre(arch['informations'])} informations ; {nombre(len(ctx['meteo_passee']))} villes avec « Le temps des derniers jours ».")
     ctx["feries"] = {}
     for base in (DATA, DONNEES):
         df = os.path.join(base, "feries")

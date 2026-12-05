@@ -301,6 +301,19 @@ jobs:
         if: github.event_name != 'push'
         continue-on-error: true
         run: python3 robots/sauver.py --principal
+      - name: Archives à lire sur le site (7 derniers jours de météo + décompte), sans télécharger tout l'historique
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git ls-remote --exit-code --heads "$URL" archives >/dev/null || { echo "Pas encore d'archives"; exit 0; }
+          rm -rf .arch && git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" .arch
+          cd .arch
+          JOURS=$(git ls-tree -r --name-only HEAD meteo/ | grep -E '/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json\.gz$' | sort -t/ -k3 | tail -7)
+          git sparse-checkout set --no-cone /meteo/compte.json $(for f in $JOURS; do echo "/$f"; done)
+          git checkout --quiet archives
+          mkdir -p "$DME_DONNEES/archives" && cp -r meteo "$DME_DONNEES/archives/"
+          cd .. && rm -rf .arch && ls -R "$DME_DONNEES/archives" | head -20
       - name: Générer le site
         run: python3 build.py
         env:

@@ -390,18 +390,18 @@
     if (!dt || isNaN(dt) || dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) return null;
     return iso(dt);
   }
-  function dateFr(j) { var p = j.split('-'); return (+p[2] === 1 ? '1er' : +p[2]) + ' ' + MOIS_AFF[+p[1] - 1] + ' ' + p[0]; }
+  function dateLongue(j) { var p = j.split('-'); return (+p[2] === 1 ? '1er' : +p[2]) + ' ' + MOIS_AFF[+p[1] - 1] + ' ' + p[0]; }
   function meteoPassee(jour, d) {
-    var titre = '<p>Le temps ' + aV(d.nom) + ' le <b>' + dateFr(jour) + '</b> :</p>';
+    var titre = '<p>Le temps ' + aV(d.nom) + ' le <b>' + dateLongue(jour) + '</b> :</p>';
     var repli = function (pourquoi) {
       return '<p>' + pourquoi + '</p>' + (d.climat ? '<p>Climat habituel en ' + MOIS_AFF[+jour.slice(5, 7) - 1] + ' :</p>' + climatMois(d, +jour.slice(5, 7) - 1) : '');
     };
-    if (jour < ARCH_DEBUT) return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateFr(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateFr(jour) + '.'));
+    if (jour < ARCH_DEBUT) return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateLongue(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateLongue(jour) + '.'));
     if (d.gid == null) return Promise.resolve(repli('Les archives météo de cette fiche seront lisibles après la prochaine mise à jour du site.'));
     var url = ARCH + jour.slice(0, 4) + '/' + jour + '.json.gz';
     var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
     return p.then(function (a) {
-      if (!a) return repli('Le relevé du ' + dateFr(jour) + ' n’est pas encore archivé (il est enregistré le lendemain matin).');
+      if (!a) return repli('Le relevé du ' + dateLongue(jour) + ' n’est pas encore archivé (il est enregistré le lendemain matin).');
       var v = a.villes && a.villes[String(d.gid)], c = a.champs || [];
       if (!v) return repli('Pas de relevé pour ' + E(d.nom) + ' ce jour-là.');
       var x = {}; c.forEach(function (k, i) { x[k] = v[i]; });
@@ -410,7 +410,7 @@
       if (x.pluie_mm != null) l.push(x.pluie_mm >= 0.1 ? 'Pluie (ou neige fondue) : <b>' + virg(x.pluie_mm) + ' mm</b>' : 'Pas de pluie');
       if (x.vent_max_kmh != null) l.push('Vent maximal : <b>' + Math.round(x.vent_max_kmh) + ' km/h</b>');
       if (x.soleil_h != null) l.push('Soleil : <b>' + virg(x.soleil_h) + ' h</b>');
-      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateFr(ARCH_DEBUT) + ' (Open-Meteo, CC BY 4.0).</p>';
+      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateLongue(ARCH_DEBUT) + ' (Open-Meteo, CC BY 4.0).</p>';
     });
   }
   /* Plage : conditions du moment (Open-Meteo, CC BY 4.0) : eau, vagues, vent, UV. Les drapeaux de baignade

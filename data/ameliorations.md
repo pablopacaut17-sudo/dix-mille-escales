@@ -2,6 +2,12 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026 (4e passage, séance demandée par Pablo : « toute donnée doit pouvoir être lue »)
+- Fiches : nouvelle section « Le temps des derniers jours » (7 derniers jours archivés : températures, pluie, vent, soleil) sur les pages complètes (build.py, meteo_passee_html) et légères (fiche.js) ; la publication récupère les 7 derniers jours de la branche « archives » par clone partiel. Testé sous Chromium (téléphone) : section et question « quel temps faisait-il à Shanghai le 4 décembre 2026 ? » correctes. Correction au passage : ma fonction dateFr du 3e passage portait le même nom qu'une autre de questions.js (la date sortait en 04/12/2026) → renommée dateLongue.
+- Compteur : les archives sont comptées (meteo/compte.json tenu par le robot, total dans compteur.json et dans le rapport du matin). Chantier « Compteur » coché.
+- Robot Archives : s'arrête après 5 refus de suite (quota Open-Meteo) au lieu de 2 h d'essais ; journal « quota_atteint ».
+- Audit : 31 robots passés en revue ; 2 urgences notées dans la feuille de route : Visiteurs sans affichage, archives météo limitées à ≈ 5 000 villes par le quota gratuit d'Open-Meteo (piste NOAA GHCN-Daily, domaine public).
+
 ## 5 décembre 2026 (3e passage)
 - Rapport du matin du 05/12 : « tout fonctionne », 0 échec côté Dix Mille Escales ; taille du site 141 Mo sur 1 024 Mo. Aucune urgence.
 - Erreurs : 0 signalement, 0 réponse à vérifier, aucune issue « Question ». Robot de contrôle : la seule alerte « questions » (SuperSplash, « 24,1 m » affiché alors que le test attendait « 24,1m ») était une fausse alerte : robot_controle compare désormais sans espaces (ni insécables). Question sans réponse SuperSplash classée (corrigée le 05/12).

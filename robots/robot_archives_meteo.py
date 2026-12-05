@@ -65,7 +65,7 @@ def main():
         print(f"Archives météo : {a.jour} déjà complet ({len(deja)} villes).")
         c.journal("archives_meteo", "ok", jour=a.jour, villes=len(deja), ajoutees=0, echecs=0)
         return
-    t0, echecs, ajout = time.monotonic(), 0, 0
+    t0, echecs, ajout, refus, quota = time.monotonic(), 0, 0, 0, False
     for i in range(0, len(reste), LOT):
         if time.monotonic() - t0 > a.duree_max * 60:
             print("Durée maximale atteinte : le reste sera fait au prochain passage.")
@@ -84,7 +84,13 @@ def main():
                 rep = [rep]
         if not isinstance(rep, list) or len(rep) != len(lot):
             echecs += len(lot)
+            refus += 1
+            if refus >= 5:  # quota gratuit d'Open-Meteo épuisé (erreur 429 en série) : inutile d'insister 2 h (05/12/2026)
+                print("Open-Meteo refuse 5 lots de suite (quota du jour atteint) : arrêt, le passage suivant complétera.")
+                quota = True
+                break
             continue
+        refus = 0
         for v, d in zip(lot, rep):
             l = ligne(d)
             if l:
@@ -100,8 +106,18 @@ def main():
                                           "villes": deja}, separators=(",", ":")).encode(), 9, mtime=0))
     os.replace(chemin + ".tmp", chemin)
     taille = os.path.getsize(chemin)
+    # Décompte de toutes les archives (meteo/compte.json : informations par jour) : lu par build.py pour le compteur du site,
+    # sans télécharger les jours passés (05/12/2026, chantier « Compteur »).
+    cpt_ = os.path.join(a.dossier, "meteo", "compte.json")
+    try:
+        compte = json.load(open(cpt_, encoding="utf-8"))
+    except (OSError, ValueError):
+        compte = {}
+    compte[a.jour] = len(deja) * len(CHAMPS)
+    with open(cpt_, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(compte.items())), f, separators=(",", ":"))
     etat = "ok" if len(deja) >= 0.98 * len(villes) else ("partiel" if deja else "echec")
-    c.journal("archives_meteo", etat, jour=a.jour, villes=len(deja), ajoutees=ajout, echecs=echecs,
+    c.journal("archives_meteo", etat, jour=a.jour, villes=len(deja), ajoutees=ajout, echecs=echecs, quota_atteint=quota,
               taille_ko=round(taille / 1024), informations=len(deja) * len(CHAMPS))
     print(f"Archives météo {a.jour} : {len(deja)} villes ({ajout} ajoutées, {echecs} échecs), {taille / 1024:.0f} Ko.")
 
