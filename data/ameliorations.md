@@ -2,6 +2,13 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 5 décembre 2026
+- Taille du site : 133 Mo sur 1 024 Mo (rapport du matin du 04/12 ; celui du 05/12 pas encore publié à 8 h UTC). Robots : 0 échec.
+- Urgence (rapport du 04/12, issue 20) : « Données de Saint-Pétersbourg, Balikpapan, Rancho San Diego : 404 » = fausse alerte : ces fichiers ont déménagé vers les espaces 2 et 3 (vérifié : tous présents). robot_surveillance.py suit désormais le même chemin que le navigateur (adresse_reelle(), même répartition que ESPACE2_JS).
+- Robot testeur (issue 21) : « hauteur de SuperSplash à La Panne » répondait sur Arrah (Inde) : GeoNames donne à Arrah le nom alternatif « a la », qui captait toute question contenant « à la ». Correction générale : questions.js ignore les noms faits uniquement de petits mots, build.py les retire de l'index (21 alias parasites : « a la », « da de », « la en »…). Question fixe ajoutée au testeur.
+- Questions : aucune issue « Question », 0 réponse à vérifier, 0 signalement ; 1 question sans réponse classée (Verbolten à Williamsburg, corrigée le 03/12).
+- Chantier du jour (PRIORITÉ de Pablo, « D'où viennent les visiteurs ») : étape 1, nouveau robot robots/robot_visiteurs.py (Eurostat : part des nuitées étrangères par région NUTS 2, 10 premiers pays d'origine par pays ; villes rattachées à leur région par les contours GISCO). Collecte seulement : l'affichage attend la vérification des premiers chiffres. Idée nouvelle (Regard du voyageur) : voyager avec son chien.
+
 ## 3 décembre 2026
 - Compteur : 159 268 607 informations ; taille du site 132 Mo (deuxième espace à part), d'après le rapport du matin du 02/12 (celui du 03/12 n'était pas encore publié à 7 h UTC). Robots : 17 passages, 0 échec. Aucune urgence.
 - Robot testeur (02/12) : bornes et coworkings « absents » à Paris = données arrivées après le test (vérifié : 40 bornes et 40 coworkings dans la fiche publiée de Paris) ; « Verbolten à Williamsburg » sans réponse : le filtre anti-homonymes du 01/12 écartait un lieu d'un seul mot dès que la ville citée avait un autre identifiant (plusieurs Williamsburg) → gardé si la ville citée porte le même nom (questions.js) ; question fixe ajoutée au testeur.

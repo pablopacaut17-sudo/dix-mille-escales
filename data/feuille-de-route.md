@@ -34,6 +34,7 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
 - [ ] Petit budget, suite (idée du 01/12/2026) : auberges de jeunesse et campings les moins chers ne sont pas chiffrés dans OpenStreetMap ; à la place, « dormir pas cher à X » (auberges de jeunesse, campings, maisons d’hôtes de la fiche, triés par distance) et « manger pas cher à X » (restauration rapide, marchés, boulangeries).
 - [ ] Sécurité au quotidien : pharmacies de garde non disponibles en données ouvertes partout ; à vérifier pays par pays.
 - [ ] Événements datés (concerts, marchés de Noël) : chercher une source ouverte fiable.
+- [ ] Voyager avec son chien (idée du 05/12/2026) : OpenStreetMap renseigne les parcs à chiens (leisure=dog_park) et les lieux qui acceptent les animaux (dog=yes / pets=yes, surtout hôtels et restaurants en Europe) ; à collecter dans robot_osm.py et robot_lieux.py (champ court) puis « hôtel acceptant les chiens à X », « parc à chiens à X ».
 
 ## Fait
 - [x] 27/11 : comparaison de deux villes (distance, durée de vol, décalage, climat), soleil pour un mois donné, question à voix haute, bouton « Signaler une erreur », sauvegarde hebdomadaire des données (Release GitHub), robots Noms et Chiffres, testeur de questions.
@@ -52,6 +53,7 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
   - OCDE, statistiques du tourisme (arrivées par pays de résidence) → pays hors UE ;
   - chiffres officiels de quelques grandes villes quand l'office de tourisme les publie (Paris, Londres…), avec lien.
   Bloc sur la fiche : « D'où viennent les visiteurs » + petite barre par pays, et une question dans « Poser une question » (« d'où viennent les touristes à Chalon ? »).
+  *05/12/2026, étape 1 faite : robots/robot_visiteurs.py (passage « Change… coût de la vie ») collecte la part des nuitées étrangères par région NUTS 2 (Eurostat tour_occ_nin2), les 10 premiers pays d'origine par pays (premier jeu Eurostat qui répond parmi tour_occ_ninraw / ninat / nin_r / ninrmw, noté dans le journal « visiteurs ») et rattache chaque ville européenne à sa région (contours GISCO) → visiteurs.json (branche donnees-base). Eurostat n'est pas joignable depuis la tâche : à la prochaine tâche, lire journal/visiteurs.json, vérifier 2 ou 3 chiffres (Île-de-France, Bourgogne-Franche-Comté) puis faire l'étape 2 : bloc sur la fiche (build.py + fiche.js, niveau écrit clairement) et question « d'où viennent les touristes à X ». Restent ensuite : INSEE (affaires/loisirs en France), tour_dem_ttpur, OCDE.*
 
 - [x] **Budget de la clé API, mise à jour du 04/12/2026 (accord écrit de Pablo)** : Pablo a ajouté des crédits (solde 53,75 $). Jusqu'au 11/01/2027 : rédaction des villes 500 par nuit (au lieu de 160), questions-réponses de Cotes & Routes 100 par nuit (au plus 0,45 $ par jour, 20 $ au total). Dépense prévue ≈ 1,3 $ par jour. Règle inchangée : si le solde passe sous 3 $ avant le 11/01, revenir à 80 villes et 30 questions-réponses par nuit et le dire dans le bilan.
 
