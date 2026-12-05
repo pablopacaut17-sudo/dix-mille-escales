@@ -2341,14 +2341,18 @@ def main():
     ecrire("404.html", page("/", "Page introuvable – Dix Mille Escales", "Page introuvable.",
            '<section class="hero"><h1 class="city" style="font-size:clamp(2.4rem,7vw,4.5rem)">Cette page n’existe pas</h1>'
            '<p class="tagline">Cherchez une ville avec le champ en haut de page, ou revenez à la <a href="/">carte du monde</a>.</p></section>'))
-    base = os.environ.get("SITE_URL", "").rstrip("/")
-    if base:
-        urls = [f"{base}/"] + [f"{base}/villes/{v['slug']}/" for v in lot]
-        ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-               + "".join(f"<url><loc>{E(u)}</loc></url>" for u in urls) + "</urlset>")
-        ecrire("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
-    else:
-        ecrire("robots.txt", "User-agent: *\nAllow: /\n")
+    # 05/12/2026 : plan du site toujours publié (Google n'accepte que 50 000 adresses par fichier : un index + des morceaux)
+    base = (os.environ.get("SITE_URL") or "https://pablopacaut17-sudo.github.io/dix-mille-escales").rstrip("/")
+    urls = [f"{base}/"] + [f"{base}/villes/{v['slug']}/" for v in lot]
+    jour = date.today().isoformat()
+    morceaux = [urls[i:i + 40000] for i in range(0, len(urls), 40000)]
+    for n, m in enumerate(morceaux, 1):
+        ecrire(f"sitemap-{n}.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+               + "".join(f"<url><loc>{E(u)}</loc><lastmod>{jour}</lastmod></url>" for u in m) + "</urlset>")
+    ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+           + "".join(f"<sitemap><loc>{base}/sitemap-{n}.xml</loc><lastmod>{jour}</lastmod></sitemap>" for n in range(1, len(morceaux) + 1))
+           + "</sitemapindex>")
+    ecrire("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
 
     rattacher_celebres_proches(ctx, villes)
     index_celebres(ctx)
