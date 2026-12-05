@@ -41,12 +41,22 @@ def km(a, b, c_, d):
     return 12742 * math.asin(min(1, math.sqrt(x)))
 
 
+# Alertes déjà réglées sur le site, sans intervention (05/12/2026, chantier « Fiabilité ») : build.py écarte ou répare
+# exactement la même chose (mêmes bornes). Le bilan ne compte plus que ce qui reste à trancher (« totaux ») et donne
+# à part ce qui est masqué automatiquement (« masques_auto »).
+MASQUES_AUTO = {"encyclopedie", "histoires_chiffres", "histoires_dates", "histoires_biographies", "liens_casses",
+                "liens_mal_formes", "lieux_trop_loin"}
+MASQUE_DETAIL = re.compile(r"écarté|masqué|rétabli|réparé")
+
+
 class Rapport:
     def __init__(self):
-        self.alertes, self.totaux, self.verifies = {}, {}, {}
+        self.alertes, self.totaux, self.verifies, self.masques = {}, {}, {}, {}
 
     def alerte(self, controle, objet, detail):
         self.totaux[controle] = self.totaux.get(controle, 0) + 1
+        if controle in MASQUES_AUTO or MASQUE_DETAIL.search(detail or ""):
+            self.masques[controle] = self.masques.get(controle, 0) + 1
         l = self.alertes.setdefault(controle, [])
         if len(l) < ALERTES_MAX:
             l.append({"objet": objet, "detail": detail})
@@ -579,7 +589,11 @@ def main():
             return 1
         print("\nDÉMO : chaque contrôle a trouvé son erreur.")
         return 0
-    c.journal("controle", "ok" if "controle_en_panne" not in R.totaux else "partiel", alertes_total=total, totaux=R.totaux,
+    a_trancher = {k: n - R.masques.get(k, 0) for k, n in R.totaux.items() if n - R.masques.get(k, 0) > 0}
+    print(f"Dont masquées automatiquement sur le site : {sum(R.masques.values())} ; à trancher : {sum(a_trancher.values())}")
+    c.journal("controle", "ok" if "controle_en_panne" not in R.totaux else "partiel", alertes_total=sum(a_trancher.values()),
+              totaux=dict(sorted(a_trancher.items(), key=lambda x: -x[1])), masques_auto=R.masques,
+              alertes_masquees_total=sum(R.masques.values()), alertes_brutes=R.totaux,
               verifies=R.verifies, alertes=R.alertes, taux_change=(change or {}).get("taux", {}))
     return 0
 

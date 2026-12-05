@@ -910,6 +910,8 @@ def page_ville(v, ctx):
         enc = {k: x for k, x in enc.items() if k != "altitude_m"}
     if "superficie_km2" in enc and not (isinstance(enc["superficie_km2"], (int, float)) and 0 < enc["superficie_km2"] <= 3e5):
         enc = {k: x for k, x in enc.items() if k != "superficie_km2"}
+    if re.match(r"^\d{1,4}$", str(enc.get("fondation") or "")) and int(enc["fondation"]) > date.today().year:
+        enc = {k: x for k, x in enc.items() if k != "fondation"}  # « fondée en 3000 » (même règle que robot_controle)
     guide = lire_gz(f"guides/{v['id']}.json.gz") or {}
     gs = guide.get("sections", {})
     aeros = ctx["aeroports"].get(str(v["id"]), [])
