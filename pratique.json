@@ -1,0 +1,2297 @@
+{
+ "date": "2026-11-30T19:04:03Z",
+ "source": "Wikidata, IEC (types de prises)",
+ "version": 3,
+ "pays": {
+  "IE": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "FI": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AQ": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "KE": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GH": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "IS": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "EE": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "UA": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MD": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MK": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GL": {
+   "prises": [
+    "E",
+    "K"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "HR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AZ": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CY": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MC": {
+   "prises": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "UZ": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KH": {
+   "prises": [
+    "A",
+    "C",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "WS": {
+   "prises": [
+    "I"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "FJ": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PY": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GY": {
+   "prises": [
+    "A",
+    "B",
+    "D",
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "JM": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 116,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GT": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "HT": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "IL": {
+   "prises": [
+    "C",
+    "H"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "YE": {
+   "prises": [
+    "A",
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "JO": {
+   "prises": [
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "J"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LA": {
+   "prises": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MV": {
+   "prises": [
+    "C",
+    "D",
+    "G",
+    "J",
+    "K",
+    "L"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MY": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MM": {
+   "prises": [
+    "C",
+    "D",
+    "F",
+    "G",
+    "I"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "OM": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "QA": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LK": {
+   "prises": [
+    "D",
+    "G",
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TH": {
+   "prises": [
+    "A",
+    "B",
+    "C",
+    "O"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TM": {
+   "prises": [
+    "B",
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "VN": {
+   "prises": [
+    "A",
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TZ": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "CF": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CA": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "JP": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 100,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "ES": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "US": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BE": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SE": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "IT": {
+   "prises": [
+    "C",
+    "F",
+    "L"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CH": {
+   "prises": [
+    "C",
+    "J"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AT": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PT": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "EG": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MX": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ET": {
+   "prises": [
+    "E",
+    "L"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "FR": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GB": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "CN": {
+   "prises": [
+    "A",
+    "C",
+    "I"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BR": {
+   "prises": [
+    "C",
+    "N"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LV": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CZ": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SI": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BG": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AL": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AD": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KZ": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ME": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "VA": {
+   "prises": [
+    "C",
+    "F",
+    "L"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BB": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 115,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "ID": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "ZA": {
+   "prises": [
+    "C",
+    "D",
+    "M",
+    "N"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "CL": {
+   "prises": [
+    "C",
+    "L"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SG": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "LI": {
+   "prises": [
+    "C",
+    "J"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BH": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AM": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "RS": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AU": {
+   "prises": [
+    "I"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AR": {
+   "prises": [
+    "C",
+    "I"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TL": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "IN": {
+   "prises": [
+    "C",
+    "D",
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "VU": {
+   "prises": [
+    "I"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "FM": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KI": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "NO": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "HU": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LU": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DK": {
+   "prises": [
+    "C",
+    "E",
+    "F",
+    "K"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PL": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LT": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "UY": {
+   "prises": [
+    "C",
+    "F",
+    "I",
+    "L"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "RU": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DE": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BY": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SK": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "RO": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BA": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GE": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MT": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "SM": {
+   "prises": [
+    "L"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CU": {
+   "prises": [
+    "A",
+    "B",
+    "C",
+    "L"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BZ": {
+   "prises": [
+    "A",
+    "B",
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DZ": {
+   "prises": [
+    "C",
+    "E",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PE": {
+   "prises": [
+    "A",
+    "B",
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KP": {
+   "prises": [
+    "A",
+    "C",
+    "F"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TD": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NZ": {
+   "prises": [
+    "I"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TV": {
+   "prises": [
+    "I"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TO": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "SB": {
+   "prises": [
+    "G",
+    "I"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PG": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PW": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NR": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MH": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "CO": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "VC": {
+   "prises": [
+    "E",
+    "K"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "LC": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "KN": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BS": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "DO": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SV": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 115,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "IQ": {
+   "prises": [
+    "C",
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NI": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LB": {
+   "prises": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SA": {
+   "prises": [
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SY": {
+   "prises": [
+    "E",
+    "L"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TJ": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TW": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AF": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BD": {
+   "prises": [
+    "A",
+    "C",
+    "D",
+    "G",
+    "K"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BT": {
+   "prises": [
+    "C",
+    "D",
+    "F",
+    "G",
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BN": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PH": {
+   "prises": [
+    "A",
+    "B",
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ZM": {
+   "prises": [
+    "C",
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BJ": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BW": {
+   "prises": [
+    "D",
+    "G",
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BI": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CD": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GA": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GM": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GN": {
+   "prises": [
+    "K"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CI": {
+   "prises": [
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CM": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LR": {
+   "prises": [
+    "E"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LY": {
+   "prises": [
+    "L"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MG": {
+   "prises": [
+    "E",
+    "K"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MW": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MR": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MU": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MZ": {
+   "prises": [
+    "C",
+    "F",
+    "M"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "NE": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NG": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "UG": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "ST": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SC": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "SL": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TT": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 115,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GD": {
+   "prises": [
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AG": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "HN": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DM": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "JE": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "IR": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CR": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PA": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KG": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KW": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PK": {
+   "prises": [
+    "C",
+    "D"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AE": {
+   "prises": [
+    "C",
+    "D",
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ML": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AO": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TN": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SS": {
+   "prises": [
+    "C",
+    "D"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KM": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CG": {
+   "prises": [
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DJ": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ER": {
+   "prises": [
+    "L"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GW": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CV": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "LS": {
+   "prises": [
+    "M"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MA": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NA": {
+   "prises": [
+    "D",
+    "M"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "RW": {
+   "prises": [
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SN": {
+   "prises": [
+    "C",
+    "D",
+    "E",
+    "K"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SO": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SD": {
+   "prises": [
+    "C",
+    "D"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PR": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "KY": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "EH": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "VI": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MS": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "SU": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "AS": {
+   "prises": [
+    "A",
+    "B",
+    "F",
+    "I"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GP": {
+   "prises": [
+    "E"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "YT": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BM": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AI": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "CW": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BL": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CK": {
+   "prises": [
+    "I"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "NL": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NU": {
+   "prises": [
+    "I"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PM": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CC": {
+   "prises": [
+    "I"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "YU": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "TK": {
+   "prises": [
+    "I"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TF": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PC": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "PS": {
+   "prises": [
+    "H"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NP": {
+   "prises": [
+    "C",
+    "D",
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "VE": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "EC": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BO": {
+   "prises": [
+    "A",
+    "C"
+   ],
+   "tension": 115,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SZ": {
+   "prises": [
+    "M"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GI": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "HK": {
+   "prises": [
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "IM": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MO": {
+   "prises": [
+    "D",
+    "G",
+    "M"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MP": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "UM": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "DD": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "RE": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "TC": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BV": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "TG": {
+   "prises": [
+    "C"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "ZW": {
+   "prises": [
+    "D",
+    "G"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "BF": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GQ": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "XK": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "GF": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "FO": {
+   "prises": [
+    "E",
+    "K"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AX": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "FK": {
+   "prises": [
+    "G"
+   ],
+   "tension": 240,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GU": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MQ": {
+   "prises": [
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "AW": {
+   "prises": [
+    "A",
+    "B",
+    "F"
+   ],
+   "tension": 127,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "VG": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": 110,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "PF": {
+   "prises": [
+    "A",
+    "B",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CX": {
+   "prises": [
+    "I"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "NC": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "MF": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 120,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "HM": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "DG": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "SJ": {
+   "prises": [
+    "C",
+    "F"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CQ": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AN": {
+   "prises": [],
+   "tension": 127,
+   "frequence": null,
+   "conduite": null
+  },
+  "GG": {
+   "prises": [
+    "C",
+    "G"
+   ],
+   "tension": 230,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "SX": {
+   "prises": [
+    "A",
+    "B"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "BQ": {
+   "prises": [
+    "A",
+    "B",
+    "C",
+    "F"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "NF": {
+   "prises": [
+    "I"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "GS": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "WF": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "PN": {
+   "prises": [
+    "I"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "IO": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "droite"
+  },
+  "CP": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": null
+  },
+  "SH": {
+   "prises": [
+    "G"
+   ],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "AC": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "TA": {
+   "prises": [],
+   "tension": null,
+   "frequence": null,
+   "conduite": "gauche"
+  },
+  "MN": {
+   "prises": [
+    "C",
+    "E"
+   ],
+   "tension": 220,
+   "frequence": null,
+   "conduite": "droite"
+  }
+ }
+}
