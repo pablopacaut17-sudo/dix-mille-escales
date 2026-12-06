@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 1.7217,
+ "depense_cumulee": 2.1792,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -146,15 +146,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-06",
+   "reponses": 96,
+   "dont_visiteurs": 1,
+   "jetons_entree": 35325,
+   "jetons_sortie": 84441,
+   "cout_estime": 0.4575,
+   "detail": {
+    "questions_proposees": 96,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 1,
+    "sans_article": 3,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 0,
+ "rubrique_suivante": 5,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-05",
- "total_reponses": 211,
- "dernier_fichier": "qr-2026-12-05.json",
+ "maj": "2026-12-06",
+ "total_reponses": 307,
+ "dernier_fichier": "qr-2026-12-06.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -231,6 +249,42 @@
   "Barotraumatisme",
   "Tube auditif",
   "Cinétose",
-  "Pression atmosphérique"
+  "Pression atmosphérique",
+  "Aérodynamique",
+  "Portance",
+  "Profil (aérodynamique)",
+  "Décrochage (aérodynamique)",
+  "Dispositif hypersustentateur",
+  "Équation de Bernoulli",
+  "Théorème de Kutta-Jukowski",
+  "Nombre de Mach",
+  "Atmosphère normalisée",
+  "Winglet",
+  "Commandes de vol électriques",
+  "Pilote automatique",
+  "Turboréacteur à double flux",
+  "Inversion de poussée",
+  "Aérofrein",
+  "Train d'atterrissage",
+  "Fibre de carbone",
+  "Boeing 777",
+  "Airbus A350",
+  "Aileron",
+  "Turbopropulseur",
+  "Moteur à réaction",
+  "Statoréacteur",
+  "CFM International CFM56",
+  "General Electric CF6",
+  "Pratt & Whitney",
+  "Compresseur axial",
+  "Kérosène",
+  "Bureau d'enquêtes et d'analyses pour la sécurité de l'aviation civile",
+  "Enregistreur de vol",
+  "Accident aérien",
+  "Vol Air France 447",
+  "Vol TWA 800",
+  "Collision de l'aéroport de Tenerife",
+  "Crash de l'A320 de Germanwings",
+  "Vol Malaysia Airlines 370"
  ]
 }
