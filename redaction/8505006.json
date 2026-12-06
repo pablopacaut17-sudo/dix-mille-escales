@@ -1,0 +1,42 @@
+{
+ "accroche": "Wenshan, chef-lieu de la préfecture autonome zhuang et miao du Yunnan, est traversée par la Rivière Claire, qui coule ensuite vers le Viêt Nam. Entre parcs, mémoriaux et sommets, c'est une étape tranquille où la culture zhuang et l'artisanat de gravure restent vivants.",
+ "pourquoi": [
+  "Wenshan est le centre administratif d'une préfecture autonome zhuang et miao, ce qui donne à la ville un caractère culturel bien distinct de celui des grandes villes chinoises.",
+  "La Rivière Claire traverse la ville avant de rejoindre le Viêt Nam, un cours d'eau qui relie directement Wenshan à la frontière.",
+  "Le village zhuang de A'e est réputé dans toute la Chine et au Japon pour la qualité de ses gravures, et la tradition s'y perpétue.",
+  "La ville compte treize lieux à voir cités dans les faits, entre parcs, anciens sites mémoriaux, monuments et un sommet, ce qui permet de la découvrir à pied.",
+  "La mine de zinc de Wenshan produit une hémimorphite très recherchée, une curiosité pour les amateurs de minéraux."
+ ],
+ "conseils": [
+  "Le niveau des prix est d'environ 62 % de celui de la France selon les données disponibles, ce qui permet de voyager à un budget modéré.",
+  "Plusieurs lieux portent leur nom uniquement en caractères chinois ; notez-les ou montrez-les en caractères pour vous faire comprendre des chauffeurs et des passants.",
+  "Les parcs sont nombreux (Longnong, Qihua, Pipa, Shuangqiao, Xiuxian, Panlong, Panlong forestier, Xihua) : groupez-les par quartier pour gagner du temps.",
+  "Le village de A'e est l'occasion de découvrir les gravures zhuang ; si vous souhaitez en acheter, prenez le temps de regarder la qualité du travail avant de décider.",
+  "Les mémoriaux anciens (Grande Porte, Rue en croix, Arc de triomphe) se visitent aisément entre deux parcs du centre.",
+  "Pour le Sommet de Waitou, prévoyez une montée et du temps pour redescendre avant la nuit, sans en connaître ici la difficulté exacte.",
+  "Le restaurant Shan Xiao est le seul adresse de restauration signalée dans les faits ; pensez à le noter avant de partir pour ne pas vous retrouver sans repère au moment du repas.",
+  "Les informations disponibles ne détaillent pas l'hébergement ni les horaires des sites : vérifiez-les sur place ou auprès de votre hébergement avant de partir."
+ ],
+ "a_eviter": [
+  "Visiter Wenshan en plein été sans prévoir de pauses : juin à août cumulent les températures les plus élevées de l'année et les pluies les plus fortes.",
+  "Partir sans noter les noms des lieux en caractères chinois, car la signalétique et les échanges se font principalement dans cette langue.",
+  "Compter sur les pluies d'été pour vos sorties en plein air : entre juin et août, les précipitations mensuelles dépassent 175 mm.",
+  "Attendre le dernier moment pour organiser la visite d'A'e, village plus éloigné du centre et dont les faits ne précisent pas les modalités d'accès."
+ ],
+ "quand_partir": "La saison la plus sèche va de décembre à février, avec environ 15 à 28 mm de pluie par mois et des températures maximales autour de 15 à 18 °C. Le printemps (mars à mai) et l'automne (octobre-novembre) offrent un compromis entre douceur et précipitations modérées, avec des maximales de 21 à 26 °C. De juin à août, la pluie est très abondante (178 à 200 mm par mois) pour des maximales proches de 25 à 26 °C.",
+ "un_jour": [
+  "Matin : promenade dans le parc Longnong (弄弄公园), puis visite du mémorial de la Rue en croix (十字街旧址).",
+  "Midi : déjeuner au restaurant Shan Xiao.",
+  "Début d'après-midi : visite du monument Chu Tunan, l'ancienne demeure de Chu Tunan (楚图南故居).",
+  "Fin d'après-midi : détente au parc Pipa (琵琶岛), au bord de l'eau.",
+  "Soirée : retour vers le parc Xihua (西华公园) pour une dernière balade tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville, avec le mémorial de la Grande Porte (大西门旧址), le mémorial de l'Arc de triomphe (凯旋门旧址), le parc Qihua (七花广场) et le parc Xiuxian (休闲广场). Déjeuner au restaurant Shan Xiao.",
+  "Jour 2 : journée nature avec le sommet de Waitou (歪头山) le matin, puis le parc forestier de Panlong (盘龙森林公园) et le parc Panlong (盘龙公园) l'après-midi.",
+  "Jour 3 : excursion au village zhuang de A'e pour découvrir les gravures et la tradition qui s'y perpétue, puis retour par les parcs Shuangqiao (双桥花园) et Xihua (西华公园) en fin de journée."
+ ],
+ "pour_qui": "Ce séjour convient à un voyageur curieux de culture minoritaire et d'artisanat, qui aime les balades tranquilles, les parcs et les découvertes hors des circuits habituels.",
+ "date": "2026-12-06T02:43:56Z",
+ "modele": "claude-haiku-5-5"
+}

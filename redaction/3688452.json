@@ -1,0 +1,42 @@
+{
+ "accroche": "Buenaventura est une ville colombienne d'environ 432 000 habitants, où la chaleur reste stable toute l'année autour de 26 °C. Les faits disponibles sur elle sont peu nombreux, et ce guide s'en tient donc à ce qu'ils permettent d'affirmer.",
+ "pourquoi": [
+  "Avec environ 432 000 habitants, c'est une ville assez importante pour qu'on y ressente une vie urbaine quotidienne, loin des circuits touristiques standard.",
+  "Les températures maximales mensuelles varient très peu, de 25,0 °C en novembre à 26,8 °C en août, ce qui permet de prévoir une tenue légère pour toute la période.",
+  "Le niveau des prix est d'environ 0,49 fois celui de la France, ce qui rend le budget quotidien nettement plus léger qu'en Europe.",
+  "Le pays, la Colombie, est une destination que l'on peut combiner avec d'autres villes du pays, ce qui ouvre des itinéraires plus larges."
+ ],
+ "conseils": [
+  "Les faits disponibles ne citent aucun lieu, quartier ni adresse précis : avant de partir, consultez une source locale récente pour choisir où loger et où vous déplacer.",
+  "Prévoyez des vêtements légers et respirants, car les maximales restent autour de 26 °C toute l'année.",
+  "Gardez un imperméable ou un parapluie compact, surtout si vous voyagez en avril, octobre ou novembre, quand les cumuls de pluie sont les plus élevés.",
+  "Comme les prix sont environ moitié moins élevés qu'en France, un budget journalier modeste suffit en général, mais vérifiez les tarifs sur place avant de payer.",
+  "Pour vous déplacer, renseignez-vous sur place auprès de votre hébergement, car les faits fournis ne décrivent pas les transports.",
+  "Ne vous fiez pas à un seul itinéraire : gardez une marge de temps pour les déplacements, notamment en cas de pluie intense.",
+  "Emportez de l'argent liquide en quantité raisonnable et renseignez-vous sur les moyens de paiement acceptés dans les commerces avant votre arrivée.",
+  "Si vous comptez séjourner plusieurs jours, adaptez vos horaires de sorties : la chaleur constante peut vite fatiguer en milieu de journée."
+ ],
+ "a_eviter": [
+  "Planifier toutes vos sorties extérieures pendant les mois les plus pluvieux, comme avril (163 mm) ou novembre (165 mm).",
+  "Vous attendre à de fortes variations de température d'un mois à l'autre : l'écart entre le mois le plus frais et le plus chaud n'est que d'environ 1,8 °C.",
+  "Partir sans prévoir de quoi vous protéger de la pluie, même en saison sèche, car les moins pluvieux restent juillet (61 mm) et août (55 mm).",
+  "Présumer que les prix locaux sont identiques à ceux de France : ils sont en moyenne environ moitié moins élevés, mais cela ne dit rien de chaque achat en particulier.",
+  "Improviser sans information fiable sur l'hébergement et les déplacements, faute de données précises dans les faits disponibles."
+ ],
+ "quand_partir": "Les mois les plus secs sont août (55 mm) et juillet (61 mm), lorsque les températures maximales sont aussi les plus élevées, autour de 26,6 à 26,8 °C. À l'inverse, avril, mai, octobre et novembre concentrent les plus fortes précipitations, avec plus de 140 mm par mois. Les températures ne changent guère selon la saison, donc le choix de la période repose surtout sur la pluie.",
+ "un_jour": [
+  "Matin : commencer par une marche à pied dans la ville pour vous repérer, en gardant une pièce d'identité et un peu d'argent sur vous.",
+  "Milieu de matinée : chercher un lieu d'achat ou de restauration fréquenté par les habitants, où les prix seront probablement bien plus bas qu'en France.",
+  "Midi : déjeuner à l'ombre pour éviter les heures les plus chaudes, les maximales dépassant souvent 25 °C.",
+  "Après-midi : se déplacer dans une autre partie de la ville, en prévoyant une marge en cas de pluie soudaine.",
+  "Fin de journée : rentrer avant la nuit et confirmer le programme du lendemain avec votre hébergement. Les faits disponibles ne citent aucun lieu précis : ces étapes sont donc génériques."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre-ville pour vous orienter, sans programme chargé.",
+  "Jour 2 : journée consacrée à la vie locale, avec achats, repas et déplacements dans d'autres quartiers, en tenant compte des averses possibles.",
+  "Jour 3 : matinée libre pour revenir sur ce qui vous a plu, puis préparation du départ en vérifiant les transports vers votre prochaine destination."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs autonomes et curieux, prêts à se renseigner sur place et à s'adapter à la pluie et à une vie urbaine peu documentée.",
+ "date": "2026-12-06T02:58:23Z",
+ "modele": "claude-haiku-5-5"
+}

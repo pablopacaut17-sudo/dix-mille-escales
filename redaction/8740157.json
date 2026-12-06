@@ -1,0 +1,40 @@
+{
+ "accroche": "Hlaingthaya, ville fondée en 1985 et peuplée de plus de 687 000 habitants, se découvre au rythme de ses parcs et de ses tables. On y mange très correctement pour une fraction du budget français.",
+ "pourquoi": [
+  "Des parcs variés pour flâner, comme EIC Plantation, EIC,S&S Property, le parc Hlaing Tharyar ou BaYintNaung Park.",
+  "Une cuisine très diversifiée, avec des adresses birmanes, shan, chinoises, japonaises, indiennes, grecques ou thaïes.",
+  "Des prix bien plus bas qu'en France, le niveau général étant d'environ la moitié de celui pratiqué en France.",
+  "Un monument, le Department of Insein Jail Administrator, à intégrer à votre parcours dans la ville."
+ ],
+ "conseils": [
+  "Certaines fiches n'indiquent les noms qu'en birman : montrez le nom écrit à un passant ou à un chauffeur pour vous orienter.",
+  "Pour une pause sucrée ou un café, la liste comprend Ambrosia Coffee House, AH Cake et Forever Food Center.",
+  "Le Nan Cherry Shan Traditional Food propose des spécialités shan : c'est l'adresse à privilégier pour goûter une cuisine régionale.",
+  "Le KFC figure deux fois dans la liste : pratique en dépannage, mais peu utile si vous cherchez à découvrir la cuisine locale.",
+  "Pour un repas à plusieurs, Shwe Kaung Kywe combine plusieurs cuisines, dont les fruits de mer et le Hot Pot.",
+  "Pour un repas simple, les adresses chinoises Tabin Shwe Htee et Zayyar Thiri Teashop sont des options à tester.",
+  "Les températures maximales dépassent 30 °C toute l'année : prévoyez de sortir tôt le matin ou en fin de journée pour les parcs.",
+  "Emportez de l'eau et un parapluie, car les pluies sont abondantes de mai à octobre."
+ ],
+ "a_eviter": [
+  "Planifier vos sorties en pleine saison des pluies, notamment en juillet (280 mm), sans prévoir des solutions de repli en intérieur.",
+  "Vous attendre à une offre de sites touristiques très dense : les lieux recensés sont surtout des parcs et un monument.",
+  "Vous limiter aux enseignes de restauration rapide, alors que la ville offre des tables plus variées.",
+  "Sortir en milieu de journée en mars-avril, période la plus chaude, avec des maximales pouvant atteindre 39,4 °C en avril."
+ ],
+ "quand_partir": "De novembre à février, les pluies restent faibles, avec 20 mm en novembre puis moins de 10 mm par mois ensuite, pour des maximales d'environ 31 à 36 °C. Mars et avril sont les mois les plus chauds, avec jusqu'à 39,4 °C, tandis que la saison des pluies de mai à octobre apporte jusqu'à 280 mm en juillet.",
+ "un_jour": [
+  "Matin : promenade dans le parc Hlaing Tharyar, puis au BaYintNaung Park.",
+  "Midi : déjeuner au Nan Cherry Shan Traditional Food pour goûter les spécialités shan.",
+  "Après-midi : visite du monument Department of Insein Jail Administrator, puis détente au parc EIC Plantation.",
+  "Fin de journée : pause café à Ambrosia Coffee House ou dîner au Shwe Kaung Kywe."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs. Matinée au parc Hlaing Tharyar, après-midi au BaYintNaung Park, fin de journée au parc EIC,S&S Property.",
+  "jour 2 : cuisine locale. Déjeuner au Nan Cherry Shan Traditional Food, dîner chinois au Tabin Shwe Htee ou au Zayyar Thiri Teashop, puis repas en groupe au Shwe Kaung Kywe si vous êtes plusieurs.",
+  "jour 3 : détente et découverte. Visite du monument Department of Insein Jail Administrator, pause à Kunitlwhlar Pauksi Cafe ou Sake Tine Kya Cafe, et dernière promenade au parc EIC Plantation."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien birman, qui aime flâner dans les parcs, goûter une cuisine locale variée et voyager à petit budget.",
+ "date": "2026-12-05T04:14:44Z",
+ "modele": "claude-haiku-5-5"
+}

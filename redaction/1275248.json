@@ -1,0 +1,40 @@
+{
+ "accroche": "Borivali est une banlieue de Bombay, peuplée d'environ 610 000 habitants, où la vie se déroule en grande partie dans ses nombreux espaces verts. Loin des circuits touristiques classiques, elle permet de voir le quotidien d'une grande ville indienne à un rythme plus calme.",
+ "pourquoi": [
+  "Une quarantaine d'espaces verts sont recensés, du Western Park au Butterfly Garden, ce qui en fait un bon point de départ pour des promenades sans programme chargé.",
+  "La cuisine est variée : cuisine indienne chez Rasodu - The Ethnic Kitchen ou Peetuk, mais aussi chinoise, japonaise, italienne ou américaine dans plusieurs établissements.",
+  "Les prix sont bas : selon l'indice fourni, le niveau des prix représente environ 0,3 fois celui de la France.",
+  "Le lieu se prête à une immersion hors des sentiers battus, dans une banlieue où les visiteurs étrangers sont sans doute moins nombreux que dans le centre de Bombay."
+ ],
+ "conseils": [
+  "Sortez tôt le matin pour les parcs : pendant les mois secs, les températures maximales dépassent souvent 30 °C et l'après-midi devient vite éprouvant.",
+  "Prévoyez un imperméable si vous venez entre juin et septembre : la mousson apporte entre 414 et 856 mm de pluie par mois, sur 26 à 31 jours.",
+  "Pour une grande variété de plats en un seul endroit, fernades & co. propose pizzas, burgers, cuisine indienne, fruits de mer et pâtes.",
+  "Pour un café simple et une cuisine indienne, Madrasi Kaapi House et GUPTA TEA COFFEE STALL sont deux adresses de la liste à essayer.",
+  "Plusieurs noms de parcs apparaissent deux fois dans les données, avec des graphies différentes (pradhnya ground, bmc garden) : vérifiez l'emplacement exact sur une carte avant de vous déplacer.",
+  "Les horaires d'ouverture des parcs et des restaurants ne figurent pas dans nos informations : renseignez-vous sur place avant de vous y rendre.",
+  "Starbucks et Cafe Coffee Day sont des repères connus si vous cherchez un lieu familier pour vous reposer ou vous orienter.",
+  "Les tarifs étant nettement inférieurs au niveau français, n'hésitez pas à goûter plusieurs établissements différents sans crainte pour votre budget."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein milieu de la journée de mars à avril, quand les maximales atteignent environ 33,7 °C.",
+  "Arriver en juillet ou en août sans plan de repli : ce sont les mois les plus arrosés, avec jusqu'à 856 mm de pluie en juillet.",
+  "Vous fier à un nom de parc sans vérification, car plusieurs appellations se répètent dans la liste.",
+  "Supposer que tous les lieux sont ouverts à toute heure, les horaires n'étant pas indiqués dans nos données."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus agréables selon les normales : les pluies sont quasi absentes, entre 0 et 20 mm par mois, et les maximales restent autour de 30 à 32 °C. Janvier est le mois le plus doux, avec une moyenne de 29,7 °C. Mars et avril sont nettement plus chauds, autour de 33,7 °C, tandis que la mousson de juin à septembre concentre l'essentiel des pluies.",
+ "un_jour": [
+  "Matin : marche au Western Park ou au Sai Garden, avant la chaleur.",
+  "Midi : déjeuner à Madrasi Kaapi House pour de la cuisine indienne et un café.",
+  "Après-midi : promenade au Butterfly Garden, puis au Fish Park.",
+  "Soir : dîner à Rasodu - The Ethnic Kitchen ou chez Peetuk."
+ ],
+ "trois_jours": [
+  "Jour 1 : matin au Poisar Gymkhana, déjeuner chez Peetuk, après-midi au Vijay Park, dîner chez fernades & co. pour la variété des plats.",
+  "Jour 2 : parcours entre le Veer Savarkar Udyan, le Joggers Park et le Civic Park, pause café chez Cafe Mocha, dîner chez Shivali Garden (cuisine chinoise et north indian).",
+  "Jour 3 : visite du Nancy Park, du Chintamani Park et du Kelkar Ground, pause au Blue Tokai, dîner au KGN pour son biryani."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien d'une grande ville indienne, qui préfère les promenades dans les parcs et les tables locales aux monuments et aux circuits organisés.",
+ "date": "2026-12-06T00:44:07Z",
+ "modele": "claude-haiku-5-5"
+}

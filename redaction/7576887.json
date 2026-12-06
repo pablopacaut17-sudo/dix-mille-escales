@@ -1,0 +1,42 @@
+{
+ "accroche": "Hezhou est une ville-préfecture de l'est du Guangxi, dans le sud de la Chine, où parcs, sommets et plans d'eau composent un cadre paisible. C'est une étape pour qui veut découvrir une Chine provinciale, loin des grandes métropoles.",
+ "pourquoi": [
+  "Une ville d'un peu plus d'un million d'habitants, où la vie urbaine se mêle à une succession de parcs et de plans d'eau.",
+  "Deux sommets à gravir, 大钟山 et 灵峰山, pour sortir de la ville et profiter du paysage.",
+  "Trois parcs lacustres ou humides, 爱莲湖公园, 永丰湖湿地公园 et 金泰湖公园, pour des promenades tranquilles.",
+  "Un musée, le 贺州博物馆, et un lieu de mémoire, le 芳林三烈士纪念园, pour une halte plus contemplative.",
+  "Des prix nettement plus bas qu'en France : l'indice fourni situe le niveau général à environ 62 % de celui de la France."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en caractères chinois : montrez-les écrits (汉字) à votre hôtel ou à votre chauffeur plutôt que de compter sur la prononciation.",
+  "Avec un niveau de prix d'environ 62 % de celui de la France, votre budget quotidien sera généralement plus léger, ce qui permet de multiplier les visites.",
+  "Mai et juin sont les mois les plus arrosés, avec près de 300 mm de pluie chacun : emportez un imperméable ou un parapluie si vous voyagez à ce moment-là.",
+  "En janvier et en décembre, les températures maximales tournent autour de 13 à 14 °C : prévoyez une couche chaude pour les sommets et les parcs.",
+  "En juillet et août, les maximales atteignent environ 29 °C : planifiez les marches en montagne tôt le matin ou en fin de journée.",
+  "Les parcs se prêtent bien à une demi-journée de flânerie : combinez-les avec une montée sur un sommet pour une journée équilibrée.",
+  "Nos informations ne précisent ni les horaires ni les tarifs des musées, des parcs ou des sommets : vérifiez-les sur place avant de vous déplacer.",
+  "Pour les déplacements entre les sites, demandez l'adresse en caractères chinois à votre hôtel afin de la montrer au chauffeur ou à la personne que vous interrogerez."
+ ],
+ "a_eviter": [
+  "Voyager en mai ou juin sans équipement adapté, alors que ce sont les mois les plus pluvieux.",
+  "Ignorer les noms en caractères chinois et compter uniquement sur l'anglais pour vous orienter.",
+  "Partir sans vêtements chauds en hiver : les maximales de janvier et décembre restent fraîches.",
+  "Vouloir tout voir en une seule journée : les sommets et les parcs méritent chacun du temps.",
+  "Sous-estimer la chaleur de juillet et août et programmer les montées en milieu de journée."
+ ],
+ "quand_partir": "Les mois d'octobre et de novembre offrent un bon compromis, avec des maximales autour de 24 °C en octobre et environ 20 °C en novembre, et des pluies modérées. Janvier et février sont plus secs mais plus frais, tandis que mai et juin, les plus arrosés, sont à éviter si vous voulez profiter des sommets.",
+ "un_jour": [
+  "Matin : montée au sommet 大钟山 (Sommet).",
+  "Midi : pause dans le parc 大钟山公园 (Parc).",
+  "Après-midi : visite du 贺州博物馆 (Musée).",
+  "Fin de journée : promenade au bord du lac, au 爱莲湖公园 (Parc)."
+ ],
+ "trois_jours": [
+  "Jour 1 : 大钟山 (Sommet), 大钟山公园 (Parc) et 城东公园 (Parc).",
+  "Jour 2 : 灵峰山 (Sommet), 贺州博物馆 (Musée) et 贺州市政公园 (Parc).",
+  "Jour 3 : 芳林三烈士纪念园 (Monument), 永丰湖湿地公园 (Parc), 金泰湖公园 (Parc) et 爱莲湖公园 (Parc)."
+ ],
+ "pour_qui": "Un voyageur curieux qui aime flâner dans les parcs et au bord des lacs, et qui souhaite découvrir une ville chinoise hors des itinéraires habituels.",
+ "date": "2026-12-05T02:51:30Z",
+ "modele": "claude-haiku-5-5"
+}

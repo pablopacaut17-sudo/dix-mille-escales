@@ -1,0 +1,43 @@
+{
+ "accroche": "Qionghai est une ville-district de l'île de Hainan, administrée directement par la province, qui compte 528 238 habitants. Entre parcs urbains, tables locales et climat chaud presque toute l'année, elle se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Vous découvrez le quotidien d'une ville chinoise de plus d'un demi-million d'habitants, loin des décors pensés pour les visiteurs.",
+  "Le parc 市政广场 offre une pause en plein centre, idéale pour commencer la visite à pied.",
+  "Le parc 门山园多河文化谷 propose un espace consacré à la culture locale, à explorer à votre rythme.",
+  "La cuisine de quartier y est accessible : le niveau de prix atteint environ 0,62 fois celui de la France, selon les données disponibles.",
+  "Les restaurants locaux signalés, dont une adresse réputée pour ses glaces, permettent de manger comme les habitants."
+ ],
+ "conseils": [
+  "Notez en caractères chinois les noms des lieux, comme 市政广场 et 门山园多河文化谷, pour les montrer aux chauffeurs et aux passants, car les indications en alphabet latin peuvent manquer.",
+  "Prévoyez un parapluie de mai à octobre : chaque mois de cette période reçoit plus de 160 mm de pluie, avec un pic à 339 mm en octobre.",
+  "Janvier, février et décembre sont les mois les plus agréables pour marcher, avec moins de 70 mm de pluie et des maxima autour de 22 à 23 °C.",
+  "En juin, juillet et août, les températures maximales avoisinent 30 °C : sortez tôt le matin ou en fin de journée pour les visites en plein air.",
+  "Pour une pause sucrée, le restaurant 冰均總店 est signalé pour ses glaces.",
+  "Pour un repas local, choisissez parmi 指留香美味館, 每日鮮辣湯飯 ou le restaurant 食堂, tous identifiés comme cuisine locale.",
+  "Des vêtements légers suffisent presque toute l'année, les températures maximales restant au-dessus de 22 °C, mais un vêtement de pluie est utile une bonne partie de l'année.",
+  "Gardez de la souplesse dans votre programme : en saison humide, il est sage de prévoir une alternative couverte pour les journées de forte pluie."
+ ],
+ "a_eviter": [
+  "Organiser des sorties en plein air en août, septembre ou octobre sans plan B, car ce sont les mois les plus arrosés, avec jusqu'à 339 mm de pluie.",
+  "Marcher en milieu de journée pendant l'été, quand les maxima dépassent 29 °C.",
+  "Compter sur l'anglais ou l'alphabet latin pour les enseignes et les indications : préparez les noms en caractères chinois.",
+  "Partir sans vérifier sur place les horaires des parcs et des restaurants : ce guide ne les précise pas.",
+  "Passer à côté des adresses locales en se contentant des grandes chaînes : les restaurants cités sont la meilleure manière de découvrir la cuisine du coin."
+ ],
+ "quand_partir": "Les mois de janvier, février, mars, novembre et décembre sont les plus secs et les plus doux, avec des maxima entre 22 et 26 °C et des précipitations modérées. De mai à octobre, les températures dépassent 27 °C et les pluies deviennent abondantes, avec un maximum en octobre. Le printemps et la fin de l'automne offrent un compromis entre chaleur et pluie.",
+ "un_jour": [
+  "Matin : promenade au parc 市政广场, premier repérage à pied du centre-ville.",
+  "Midi : déjeuner au restaurant local 指留香美味館 ou 每日鮮辣湯飯.",
+  "Après-midi : visite du parc 门山园多河文化谷, en privilégiant les heures les moins chaudes.",
+  "Fin d'après-midi : pause glace au restaurant 冰均總店.",
+  "Soir : dîner au restaurant 食堂."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le parc 市政广场, puis déjeuner au restaurant 指留香美味館 et premier repérage des rues autour du parc.",
+  "Jour 2 : visite du parc 门山园多河文化谷 en matinée ou en fin de journée, puis dîner au restaurant 每日鮮辣湯飯 ; prévoir une solution de repli en cas de pluie.",
+  "Jour 3 : temps libre pour flâner dans la ville, avec une pause au restaurant 冰均總店 pour ses glaces et un dernier repas au restaurant 食堂."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien chinois, qui aime manger dans des restaurants locaux, flâner dans des parcs urbains et découvrir une ville sans programme trop serré.",
+ "date": "2026-12-06T01:35:21Z",
+ "modele": "claude-haiku-5-5"
+}

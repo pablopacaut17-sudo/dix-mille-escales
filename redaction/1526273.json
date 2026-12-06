@@ -1,0 +1,42 @@
+{
+ "accroche": "Astana, capitale posée au cœur de la steppe kazakhe sur les rives de l'Ichim, est une ville née de la décision de transférer le pouvoir à plus de 1 000 km au nord. Ses gratte-ciel, ses monuments modernistes et ses espaces verts en font un terrain d'observation singulier.",
+ "pourquoi": [
+  "Une architecture contemporaine signée par plusieurs architectes, dont Kishō Kurokawa et Norman Foster, qui fait de la ville un laboratoire urbain à ciel ouvert.",
+  "Une histoire en couches, de la forteresse cosaque fondée en 1894 à la ville de Tselinograd, que l'on retrouve dans les monuments et les musées.",
+  "Des monuments très différents les uns des autres, du palais Ak Orda à la tour Bayterek, en passant par des mémoriaux consacrés à la période soviétique et à la Seconde Guerre mondiale.",
+  "Une ville qui se prête bien à la découverte pour le voyageur curieux, avec un niveau de prix indiqué à 0,433 fois le niveau français."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements très chauds de novembre à mars : les températures maximales moyennes sont négatives sur cette période, et la ville gèle environ six mois par an.",
+  "La ville a changé de nom à plusieurs reprises (Akmola, Tselinograd, Nour-Soultan) avant de redevenir Astana en 2022. Les inscriptions sur place sont en kazakh et en russe, ce qui peut dérouter.",
+  "Pour les monuments, organisez votre parcours quartier par quartier plutôt que de les enchaîner au hasard.",
+  "Les horaires des musées et des monuments ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de vous déplacer.",
+  "Pour une cuisine régionale, Turfan est une adresse à retenir ; pour la cuisine orientale, essayez Центр Лагмана и Плова.",
+  "Les cafés ne manquent pas, des Starbucks aux Coffee Like, et Gasteria propose petit-déjeuner et brunch.",
+  "Le parc Ақжайық сквері offre une pause verte au cœur de la ville, appréciable entre deux visites.",
+  "Si l'histoire soviétique vous intéresse, le mémorial des victimes de la famine et le monument aux victimes du Tchernobyl permettent d'aborder des pans plus sombres du passé de la région."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : de novembre à mars, les maxima moyens restent sous zéro.",
+  "Réduire Astana à ses gratte-ciel : la forteresse de 1894, Tselinograd et les camps du Goulag autour d'Akmolinsk éclairent la ville d'aujourd'hui.",
+  "Confondre les noms de la ville et des lieux, qui ont changé au fil de l'histoire et s'affichent en plusieurs langues.",
+  "Aborder sans précaution les sujets sensibles, comme le Goulag ou les déportations sous Staline, dont la ville porte la trace.",
+  "Partir sans vérifier les horaires d'ouverture des musées et monuments, qui ne sont pas renseignés ici."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus chauds, avec des maxima moyens de 25,7 à 26,7 °C, mais juillet est aussi le mois le plus pluvieux (55 mm). Mai et septembre offrent des températures plus douces, avec des maxima moyens de 20,8 °C en mai et de 18,4 °C en septembre. De novembre à mars, les maxima restent négatifs, avec un minimum moyen de -13,1 °C en janvier.",
+ "un_jour": [
+  "Commencez par la tour Bayterek, symbole de la ville, puis le monument Otan Korgaushylar.",
+  "Visitez le palais Ak Orda, c'est-à-dire la « Maison blanche », puis le musée national de la République du Kazakhstan (Қазақстан Республикасының Ұлттық Мұражайы).",
+  "Déjeunez au Turfan, restaurant de cuisine régionale et locale.",
+  "Après-midi au parc Ақжайық сквері, puis le monument Бауыржан Момышұлы pour prolonger la découverte de la mémoire de la ville.",
+  "Dînez au Metis (cuisine méditerranéenne) ou au Brewery (grillades, bar)."
+ ],
+ "trois_jours": [
+  "jour 1 : Centre moderne. Tour Bayterek, palais Ak Orda, mosquée nationale, monument Otan Korgaushylar et parc Ақжайық сквері. Dîner au Metis.",
+  "jour 2 : Histoire et mémoire. Musée national de la République du Kazakhstan, Мемлекеттік әскери-тарихи музей, puis le Мемориал Великой Отечественной войны et le Памятник жертвам голодомора. Déjeuner au Turfan.",
+  "jour 3 : Architecture et table. Brunch à Gasteria, puis Т34-85, les Олимпиада сақиналары et le Дракон. Déjeuner au Центр Лагмана и Плова et dîner au Restobar D51."
+ ],
+ "pour_qui": "Le voyageur curieux d'architecture contemporaine et d'histoire soviétique, qui accepte un climat rigoureux et apprécie les villes nouvelles au caractère affirmé.",
+ "date": "2026-12-04T00:40:31Z",
+ "modele": "claude-haiku-5-5"
+}

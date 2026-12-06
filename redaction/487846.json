@@ -1,0 +1,42 @@
+{
+ "accroche": "Stavropol, forteresse fondée en 1777 pour tenir la frontière de l'empire russe, a gardé de cette histoire militaire, cosaque et commerçante une ville de monuments, de musées et de parcs. Elle se visite sans foule, avec le temps de regarder les détails.",
+ "pourquoi": [
+  "Son histoire est lisible dans la ville : forteresse créée à l'époque de Potemkine, installation des cosaques du Don, familles arméniennes invitées en 1809, centre de commerce de la Ciscaucasie au XIXe siècle.",
+  "Plusieurs musées éclairent cette histoire, du musée régional d'histoire locale au musée de l'histoire des cosaques, en passant par le musée-domaine V. I. Smirnov et le musée des beaux-arts du kraï.",
+  "La ville porte la mémoire de nombreux visiteurs et résidents célèbres, dont Pouchkine, Lermontov, Léon Tolstoï et le chirurgien Pirogov, rappelés par des monuments et des stèles.",
+  "Les monuments de la Seconde Guerre mondiale, comme la Flamme de l'éternelle gloire ou le monument à Zoïa Kosmodemianskaïa, donnent une image précise de la période d'occupation allemande de 1942-1943.",
+  "Le niveau des prix, selon l'indice fourni, est d'environ 46 % de celui de la France, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Ne confondez pas Stavropol avec Stavropol-sur-Volga, rebaptisée Togliatti en 1964 : les deux noms apparaissent dans les recherches et mènent à deux villes différentes.",
+  "Le nom de la ville vient du grec Stauropolis, « ville de la croix », selon une légende qui raconte qu'une immense croix de pierre fut découverte sur le chantier : c'est un bon fil conducteur pour lire les lieux.",
+  "Plusieurs sites de mémoire sont regroupés dans le centre, notamment autour du parc central (Парк Центральный) : prévoyez une promenade à pied pour les voir sans vous presser.",
+  "Beaucoup de noms de lieux et de restaurants sont en cyrillique : une application de traduction avec mode photo vous fera gagner beaucoup de temps.",
+  "Les Tiflisskie Vorota (la porte de Tiflis) et le pont allemand, surnommé ainsi, sont des repères simples à relier à l'histoire de la ville.",
+  "Pour un déjeuner local, le café Ядрёна Матрёна et le Театральное proposent de la cuisine régionale ; pour une pause plus légère, le Coppa Caffe et le Мойчай.ру (thé) sont cités parmi les adresses de café.",
+  "Si vous aimez la fin de journée à la terrasse, Веранда propose une cuisine italienne et Патио Карлеоне une cuisine italienne aussi, dans un registre de restaurant.",
+  "Les musées ferment à des heures que je ne peux pas garantir ici : vérifiez les horaires sur place avant de planifier votre journée."
+ ],
+ "a_eviter": [
+  "Confondre la ville avec Stavropol-sur-Volga (Togliatti) et réserver un trajet vers la mauvaise destination.",
+  "Arriver en hiver sans équipement chaud : les températures maximales moyennes de décembre à février restent autour de 1 à 4 °C.",
+  "Vouloir tout voir en une seule journée : entre les musées et la multitude de monuments, deux à trois jours sont plus confortables.",
+  "Partir sans préparer de traduction pour les panneaux et les menus, très majoritairement en russe."
+ ],
+ "quand_partir": "Les températures maximales moyennes sont les plus élevées de juin à août, autour de 26 à 30 °C, avec des soirées agréables pour se promener. Mai est le mois le plus pluvieux (74 mm en moyenne), et l'hiver est froid, avec des maximales proches de 2 °C en janvier. Les intersaisons de mai-juin et de septembre-octobre offrent un compromis entre douceur et températures modérées.",
+ "un_jour": [
+  "Matin : visite du musée régional d'histoire locale (краеведческий музей) pour comprendre la fondation de la forteresse et le rôle de Potemkine.",
+  "Fin de matinée : découverte de la galerie Parshin (Паршин) et du musée des beaux-arts du kraï.",
+  "Déjeuner au Ядрёна Матрёна ou au Театральное, pour goûter à la cuisine régionale.",
+  "Après-midi : promenade au parc central (Парк Центральный), puis passage devant les monuments à Pouchkine, Lermontov et Ermolov.",
+  "Fin de journée : détour par la Flamme de l'éternelle gloire et le pont allemand, avant un café au Coppa Caffe."
+ ],
+ "trois_jours": [
+  "Jour 1 : Centre historique. Musée régional d'histoire locale, galerie Parshin, Tiflisskie Vorota (porte de Tiflis) et bains Tretiakov de 1893 ; soirée au Театральное.",
+  "Jour 2 : Mémoire et histoire. Musée de l'histoire des cosaques, musée-domaine V. I. Smirnov, parc central et monuments de la Seconde Guerre mondiale (Flamme de l'éternelle gloire, Zoïa Kosmodemianskaïa, monument aux Afghans) ; déjeuner au Ядрёна Матрёна.",
+  "Jour 3 : Détours et curiosités. Musée des beaux-arts du kraï, zooexotarium du kraï, pont allemand et vestiges du pont de la ligne de Tuapse ; pause au Мойчай.ру avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire impériale et soviétique, qui aime les musées, les monuments et les villes hors des circuits habituels, et qui accepte de se débrouiller avec le russe et le cyrillique.",
+ "date": "2026-12-06T02:57:08Z",
+ "modele": "claude-haiku-5-5"
+}
