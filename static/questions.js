@@ -472,6 +472,30 @@
       }).join('') + '</ul>' + src;
     });
   }
+  /* Archives de la population (robot_archives_population.py, Wikidata CC0, 07/12/2026) : population/<CC>.json.gz */
+  function popQ(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(population|habitants|peuplee?)/.test(q)) return null;
+    var an = q.match(/ (?:en|de|annee|vers) (1[5-9]\d\d|20\d\d) /);
+    if (an) return { an: +an[1] };
+    if (/(evolution|au fil|historique|a augmente|a baisse|croissance)/.test(q)) return { an: 0 };
+    return null;
+  }
+  function popPassee(x, d) {
+    var src = '<p class="note">Archives du guide : recensements et estimations datés de Wikidata (CC0), gardés même quand une valeur plus récente arrive.</p>';
+    var url = ARCH.replace('/meteo/', '/population/') + d.cc + '.json.gz';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (a) {
+      var l = (a && a.villes && a.villes[String(d.gid)]) || d.population_hist || [];
+      var N = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f'); };
+      if (!l.length) return '<p>Pas encore de série de population archivée pour ' + E(d.nom) + ' (Wikidata n’a pas de chiffres datés, ou la ville n’a pas encore été relue).</p>' + src;
+      if (!x.an) return '<p>La population ' + (/^[aeiouyéèêh]/i.test(d.nom) ? 'd’' : 'de ') + E(d.nom) + ' au fil du temps :</p><ul>' + l.slice(-15).map(function (y) { return '<li>' + y[0] + ' : <b>' + N(y[1]) + '</b> habitants</li>'; }).join('') + '</ul>' + src;
+      var ex = l.filter(function (y) { return y[0] === x.an; })[0];
+      if (ex) return '<p>En <b>' + x.an + '</b>, ' + E(d.nom) + ' comptait <b>' + N(ex[1]) + ' habitants</b>.</p><p>Dernier chiffre connu : ' + N(l[l.length - 1][1]) + ' (' + l[l.length - 1][0] + ').</p>' + src;
+      var av = null, ap = null; l.forEach(function (y) { if (y[0] < x.an) av = y; else if (!ap) ap = y; });
+      return '<p>Pas de chiffre archivé pour ' + x.an + '. Les plus proches : ' + [av, ap].filter(Boolean).map(function (y) { return '<b>' + N(y[1]) + '</b> habitants en ' + y[0]; }).join(', ') + '.</p>' + src;
+    });
+  }
   function airPasseQ(q0) {
     var q = ' ' + norm(q0) + ' ';
     if (!/(qualite de l air|pollution|pollue| pm2| particules)/.test(q)) return null;
@@ -1186,6 +1210,8 @@
             if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jf = feriesQ(q);  // « jours fériés en France en 2015 » (archives des jours fériés, 07/12/2026)
             if (jf) { rep.innerHTML = tete + '<p>Lecture des archives des jours fériés…</p></div>'; feriesPasses(jf, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var jpop = popQ(q);  // « population de Lyon en 1990 » (archives de la population, 07/12/2026)
+            if (jpop) { rep.innerHTML = tete + '<p>Lecture des archives de la population…</p></div>'; popPassee(jpop, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var ja = airPasseQ(q);  // « qualité de l'air à X le 3 décembre » (archives de l'air, 07/12/2026)
             if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);

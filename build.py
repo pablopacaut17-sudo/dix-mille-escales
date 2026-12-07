@@ -926,6 +926,34 @@ def air_passe_html(l):
             '(Open-Meteo Air Quality, CC BY 4.0). Demandez par exemple « qualité de l’air le 3 décembre » dans la boîte à questions.</p>')
 
 
+def archives_population():
+    """Séries de population (robot_archives_population.py, Wikidata CC0), copiées dans DONNEES/archives/population :
+    {id GeoNames: [[année, habitants], …]} et nombre de valeurs gardées."""
+    base = os.path.join(DONNEES, "archives", "population")
+    res = {}
+    if os.path.isdir(base):
+        for fn in sorted(os.listdir(base)):
+            if fn.endswith(".json.gz"):
+                try:
+                    with gzip.open(os.path.join(base, fn), "rt", encoding="utf-8") as fh:
+                        res.update(json.load(fh).get("villes") or {})
+                except (OSError, ValueError):
+                    continue
+    return res, sum(len(x) for x in res.values())
+
+
+def population_hist_html(serie):
+    """« La population au fil du temps » (même rendu que static/fiche.js) : les 15 dernières valeurs datées."""
+    l = serie[-15:]
+    lignes = "".join(f'<tr><td>{an}</td><td class="num">{nombre(n)}</td><td class="num">'
+                     + ("" if k == 0 else f'{"+" if n >= l[k - 1][1] else "−"}{str(round(abs(n / l[k - 1][1] - 1) * 100, 1)).replace(".", ",")} %')
+                     + '</td></tr>' for k, (an, n) in enumerate(l) if n)
+    return ('<section class="block" id="population-histoire"><h2>La population au fil du temps</h2><div class="table-scroll"><table>'
+            f'<thead><tr><th>Année</th><th>Habitants</th><th>Évolution</th></tr></thead><tbody>{lignes}</tbody></table></div>'
+            '<p class="note">Archives du guide : recensements et estimations datés de Wikidata (CC0), gardés même quand une valeur plus récente '
+            'arrive. Demandez par exemple « population en 1990 » dans la boîte à questions.</p></section>')
+
+
 def source_meteo_passee(jours):
     """Même texte que srcMeteo() de static/fiche.js."""
     st = sorted({j["station"] for j in jours if j.get("station")})
@@ -1093,6 +1121,11 @@ def page_ville(v, ctx):
     if corr_v:
         enc = dict(enc, **{k: x for k, x in corr_v.items() if not k.startswith("_")})
         enc = {k: x for k, x in enc.items() if x is not None}
+    if not corr_v and v.get("population", 0) >= 5000 and re.match(r"(place|rue|avenue|boulevard|square|gare|butte|parc|pont)\b", enc.get("description") or "", re.I):
+        # Élément Wikidata d'une gare, d'une place, d'un parc… et non de la ville (même règle que robot_controle,
+        # « encyclopedie_mauvais_element ») : rien de cet élément n'est montré tant que robot_encyclopedie ne l'a pas
+        # rattachée au bon (chantier Fiabilité, masquage automatique des données signalées, 07/12/2026)
+        enc = {}
     if re.match(r"^\d{1,2} \S+ (18[5-9]\d|19\d\d|20\d\d)$", str(enc.get("fondation") or "")) and v["pays"] in PAYS_MUNICIPAUX:
         # Wikidata date souvent la commune moderne (Kyoto « 1 avril 1889 », Taipei 1967, Hong Kong 1997) : « Statut actuel depuis »
         enc = dict(enc, fondation_libelle="Statut actuel depuis")
@@ -1274,6 +1307,9 @@ def page_ville(v, ctx):
     passe = ctx.get("meteo_passee", {}).get(str(v["id"]))
     if passe:
         corps.append(meteo_passee_html(passe))
+    ph = ctx.get("pop_hist", {}).get(str(v["id"]))
+    if ph and len(ph) >= 2:
+        corps.append(population_hist_html(ph))
     if clim.get("mois"):
         mois = clim["mois"]
         best = meilleurs_mois(mois)
@@ -1583,6 +1619,8 @@ def page_ville(v, ctx):
         donnees["evenements"] = [{"date": e["date"], "nom": e["nom"]} for e in enc["evenements"][:12]]
     if ctx.get("meteo_passee", {}).get(str(v["id"])):
         donnees["meteo_passee"] = ctx["meteo_passee"][str(v["id"])]
+    if len(ctx.get("pop_hist", {}).get(str(v["id"])) or []) >= 2:
+        donnees["population_hist"] = ctx["pop_hist"][str(v["id"])][-15:]
     if meteo:
         donnees["meteo"] = [{"date": j["date"], "max": j["max"], "min": j["min"], "pluie": j["pluie_mm"], "ciel": meteo_fr(j["code"])} for j in meteo["jours"]]
         if meteo.get("air"):
@@ -2321,6 +2359,9 @@ def main():
         ctx["compteur"]["informations"] += 2 * ctx["compteur"]["archives"]["feries_jours"]
     except (OSError, ValueError, TypeError, AttributeError):
         pass
+    ctx["pop_hist"], n_pop = archives_population()  # séries de population (robot_archives_population.py), 07/12/2026
+    ctx["compteur"]["archives"]["population_valeurs"] = n_pop
+    ctx["compteur"]["informations"] += 2 * n_pop
     ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
     ctx["compteur"]["archives"]["air_releves"] = n_air
     ctx["compteur"]["informations"] += 2 * n_air
@@ -2544,7 +2585,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -2567,6 +2608,8 @@ def main():
         larch += f'<tr><td>Qualité de l’air des grandes villes (Open-Meteo)</td><td>chaque relevé, avec son heure, depuis le 7 décembre 2026</td><td>{nombre(2 * ar["air_releves"])}</td><td>fiche des grandes villes, section Météo</td></tr>'
     if ar.get("feries_jours"):
         larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
+    if ar.get("population_valeurs"):
+        larch += f'<tr><td>Population de chaque ville au fil des recensements (Wikidata)</td><td>toutes les valeurs datées, gardées</td><td>{nombre(2 * ar["population_valeurs"])}</td><td>« population de Lyon en 1990 »</td></tr>'
     if ar.get("change_taux"):
         larch += f'<tr><td>Taux de change (BCE)</td><td>chaque jour ouvré depuis le 4 janvier 1999</td><td>{nombre(ar["change_taux"])}</td><td>« combien valait le yen le 15 août 2015 ? »</td></tr>'
     if ar.get("conseils_niveaux"):

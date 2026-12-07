@@ -45,7 +45,8 @@ def km(a, b, c_, d):
 # exactement la même chose (mêmes bornes). Le bilan ne compte plus que ce qui reste à trancher (« totaux ») et donne
 # à part ce qui est masqué automatiquement (« masques_auto »).
 MASQUES_AUTO = {"encyclopedie", "histoires_chiffres", "histoires_dates", "histoires_biographies", "liens_casses",
-                "liens_mal_formes", "lieux_trop_loin"}
+                "liens_mal_formes", "lieux_trop_loin",
+                "encyclopedie_mauvais_element"}  # 07/12/2026 : build.py n'affiche plus rien d'un élément gare / place / parc
 MASQUE_DETAIL = re.compile(r"écarté|masqué|rétabli|réparé")
 
 
