@@ -657,6 +657,9 @@ def est_biographie(h):
 _AGGLO = {}
 
 
+_POP_HIST = {}
+
+
 def populations(v, enc):
     """Habitants de la ville et de l'agglomération (demande de Pablo, 30/11/2026).
     Ville : Wikidata (datée) quand elle est cohérente avec GeoNames, sinon GeoNames (qui donne tantôt la commune,
@@ -668,6 +671,9 @@ def populations(v, enc):
         d = lire("agglomerations.json") or {}
         _AGGLO.update(villes=d.get("villes") or {}, annee=d.get("annee"))
     pg, pv = v["population"], (enc or {}).get("population_ville") or {}
+    serie = _POP_HIST.get(str(v["id"])) or []  # séries archivées (robot_archives_population.py), 07/12/2026
+    if serie and (not isinstance(pv.get("n"), (int, float)) or (pv.get("an") or 0) < serie[-1][0]) and 0.15 * pg <= serie[-1][1] <= 1.2 * pg:
+        pv = {"n": serie[-1][1], "an": serie[-1][0]}  # chiffre plus récent que celui de la fiche encyclopédique
     n = pv.get("n") if isinstance(pv.get("n"), (int, float)) else None
     if n and 0.15 * pg <= n <= 1.2 * pg and n >= 100:
         po = {"ville": int(n), "an": pv.get("an"), "agglo": None, "agglo_src": None}
@@ -952,6 +958,45 @@ def population_hist_html(serie):
             f'<thead><tr><th>Année</th><th>Habitants</th><th>Évolution</th></tr></thead><tbody>{lignes}</tbody></table></div>'
             '<p class="note">Archives du guide : recensements et estimations datés de Wikidata (CC0), gardés même quand une valeur plus récente '
             'arrive. Demandez par exemple « population en 1990 » dans la boîte à questions.</p></section>')
+
+
+def journal_lieux_tous():
+    """Journal des lieux (robot_osm.py, lieux/journal-<n°>/AAAA-MM.json.gz) : {id ville: [[date, quoi, lieu, champ,
+    avant, après], …]} des deux derniers mois, les plus récents d'abord (07/12/2026, archives pour tout)."""
+    res = {}
+    for base in (DONNEES, DATA):
+        dl = os.path.join(base, "lieux")
+        if not os.path.isdir(dl):
+            continue
+        for d in sorted(os.listdir(dl)):
+            if not d.startswith("journal-") or not os.path.isdir(os.path.join(dl, d)):
+                continue
+            for fn in sorted(os.listdir(os.path.join(dl, d)))[-2:]:
+                try:
+                    with gzip.open(os.path.join(dl, d, fn), "rt", encoding="utf-8") as fh:
+                        for g, l in (json.load(fh).get("villes") or {}).items():
+                            res.setdefault(g, []).extend(l)
+                except (OSError, ValueError):
+                    continue
+        if res:
+            break
+    return {g: sorted(l, key=lambda x: x[0], reverse=True) for g, l in res.items()}
+
+
+CHAMP_LIEU = {"nom": "nom", "horaires": "horaires", "adresse": "adresse", "type": "catégorie", "payant": "entrée payante",
+              "site": "site web", "telephone": "téléphone", "fauteuil": "accès en fauteuil"}
+
+
+def changements_html(l):
+    """« Ce qui a changé récemment » (même rendu que static/fiche.js) : les 12 derniers changements relevés."""
+    def ligne(x):
+        if x[1] == "nouveau":
+            return f'<li><b>{date_fr(x[0])[:-5]}</b> : nouveau lieu, <b>{E(x[2])}</b>{" (" + E(x[3]) + ")" if x[3] else ""}</li>'
+        return (f'<li><b>{date_fr(x[0])[:-5]}</b> : {E(x[2])}, {E(CHAMP_LIEU.get(x[3], x[3]))} : '
+                f'{E(str(x[4])) if x[4] not in (None, "") else "non renseigné"} → {E(str(x[5])) if x[5] not in (None, "") else "retiré"}</li>')
+    return ('<section class="block" id="changements"><h2>Ce qui a changé récemment</h2><ul>' + "".join(ligne(x) for x in l[:12]) + '</ul>'
+            '<p class="note">Archives du guide : à chaque nouvelle lecture d’OpenStreetMap (contributeurs, ODbL), les nouveaux lieux et les '
+            'changements d’horaires, de nom ou d’adresse sont gardés avec leur date.</p></section>')
 
 
 def source_meteo_passee(jours):
@@ -1349,6 +1394,8 @@ def page_ville(v, ctx):
             items = [f for f in lieux if f["rubrique"] == rub]
             if items:
                 corps.append(f'<section class="block" id="{rub}"><h2>{titre}</h2><p class="lead">{desc} {nombre(len(items))} adresse{"s" if len(items) > 1 else ""}.</p>{liste_lieux(rub, items, v["niveau"])}</section>')
+    if ctx.get("journal_lieux", {}).get(str(v["id"])):
+        corps.append(changements_html(ctx["journal_lieux"][str(v["id"])]))
     if autour or v["proches"]:
         corps.append(section_alentours(v, autour, rubs))
     if not lieux:
@@ -1619,6 +1666,8 @@ def page_ville(v, ctx):
         donnees["evenements"] = [{"date": e["date"], "nom": e["nom"]} for e in enc["evenements"][:12]]
     if ctx.get("meteo_passee", {}).get(str(v["id"])):
         donnees["meteo_passee"] = ctx["meteo_passee"][str(v["id"])]
+    if ctx.get("journal_lieux", {}).get(str(v["id"])):
+        donnees["changements"] = ctx["journal_lieux"][str(v["id"])][:12]
     if len(ctx.get("pop_hist", {}).get(str(v["id"])) or []) >= 2:
         donnees["population_hist"] = ctx["pop_hist"][str(v["id"])][-15:]
     if meteo:
@@ -2359,8 +2408,12 @@ def main():
         ctx["compteur"]["informations"] += 2 * ctx["compteur"]["archives"]["feries_jours"]
     except (OSError, ValueError, TypeError, AttributeError):
         pass
+    ctx["journal_lieux"] = journal_lieux_tous()  # journal des lieux (robot_osm.py), 07/12/2026
+    ctx["compteur"]["archives"]["lieux_changements"] = sum(len(l) for l in ctx["journal_lieux"].values())
+    ctx["compteur"]["informations"] += 2 * ctx["compteur"]["archives"]["lieux_changements"]
     ctx["pop_hist"], n_pop = archives_population()  # séries de population (robot_archives_population.py), 07/12/2026
     ctx["compteur"]["archives"]["population_valeurs"] = n_pop
+    _POP_HIST.update(ctx["pop_hist"])
     ctx["compteur"]["informations"] += 2 * n_pop
     ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
     ctx["compteur"]["archives"]["air_releves"] = n_air
@@ -2610,6 +2663,8 @@ def main():
         larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
     if ar.get("population_valeurs"):
         larch += f'<tr><td>Population de chaque ville au fil des recensements (Wikidata)</td><td>toutes les valeurs datées, gardées</td><td>{nombre(2 * ar["population_valeurs"])}</td><td>« population de Lyon en 1990 »</td></tr>'
+    if ar.get("lieux_changements"):
+        larch += f'<tr><td>Changements des lieux (OpenStreetMap)</td><td>nouveaux lieux, horaires, noms, adresses, avec leur date (2 derniers mois sur les fiches)</td><td>{nombre(2 * ar["lieux_changements"])}</td><td>fiche de chaque ville, « Ce qui a changé récemment »</td></tr>'
     if ar.get("change_taux"):
         larch += f'<tr><td>Taux de change (BCE)</td><td>chaque jour ouvré depuis le 4 janvier 1999</td><td>{nombre(ar["change_taux"])}</td><td>« combien valait le yen le 15 août 2015 ? »</td></tr>'
     if ar.get("conseils_niveaux"):

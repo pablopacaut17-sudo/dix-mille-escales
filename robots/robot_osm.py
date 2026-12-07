@@ -248,11 +248,58 @@ def repartir(points, grille, date, accu):
 
 MAX_AUTRES = 400
 niveaux, rayons = {}, {}
+# Journal des lieux (07/12/2026, PRIORITÉ N°1 de Pablo, point 5 : « archives pour tout ») : à chaque rafraîchissement
+# d'une région, ce qui a changé (nouveau lieu, nom, horaires, adresse…) est gardé avec sa date au lieu d'être écrasé.
+# Rangement : lieux/journal-<part>/AAAA-MM.json.gz = {id ville: [[date, quoi, lieu, champ, avant, après], …]}
+JOURNAL_CHAMPS = ("nom", "horaires", "adresse", "type", "payant", "site", "telephone", "fauteuil")
+JOURNAL_MAX = 30  # changements gardés par ville et par passage (les plus utiles d'abord : nouveaux lieux, horaires)
+journal_lieux = {}
+
+
+def journaliser(vid, anc_lieux, nouveaux, date):
+    if not anc_lieux:
+        return  # premier passage de la ville : rien à comparer
+    a = {f["id"]: f for f in anc_lieux}
+    ch = []
+    for i, f in nouveaux.items():
+        if f.get("rubrique") in ("alentours", "pratique") or not f.get("nom"):
+            continue
+        if i not in a:
+            ch.append([date[:10], "nouveau", f["nom"], f.get("type", ""), None, None])
+            continue
+        for k in JOURNAL_CHAMPS:
+            if a[i].get(k) != f.get(k) and (a[i].get(k) or f.get(k)):
+                ch.append([date[:10], "modifié", f["nom"], k, a[i].get(k), f.get(k)])
+    if ch:
+        ordre = {"nouveau": 0, "horaires": 1, "nom": 2, "adresse": 3}
+        ch.sort(key=lambda x: ordre.get(x[1] if x[1] == "nouveau" else x[3], 9))
+        journal_lieux.setdefault(str(vid), []).extend(ch[:JOURNAL_MAX])
+
+
+def enregistrer_journal(part):
+    if not journal_lieux:
+        return 0
+    mois = c.horodatage()[:7]
+    nom = f"lieux/journal-{part}/{mois}.json.gz"
+    doc = c.lire_gz_brut(nom) or {"source": "OpenStreetMap (ODbL), changements relevés par le guide", "villes": {}}
+    n = 0
+    for vid, l in journal_lieux.items():
+        anc = doc["villes"].setdefault(vid, [])
+        for x in l:
+            if x not in anc:
+                anc.append(x); n += 1
+    c.ecrire_gz(nom, doc)
+    journal_lieux.clear()
+    return n
 
 
 def ecrire(accu, part, date):
     for vid, lieux in accu.items():
         anc = c.lire_gz_brut(f"lieux/osm-{part}/{vid}.json.gz") or {}
+        try:
+            journaliser(vid, anc.get("lieux") or [], lieux, date)
+        except Exception as e:  # le journal ne doit jamais empêcher d'enregistrer les lieux
+            print(f"    journal des lieux : {e}")
         fusion = {f["id"]: f for f in anc.get("lieux", [])}
         fusion.update(lieux)
         liste = list(fusion.values())
@@ -303,7 +350,7 @@ def main():
     print(f"{len(a_faire)} région(s) à traiter.")
     diplo = {x["id"]: x for x in (c.lire(f"diplomatie/osm-{a.part}.json", []) or [])}
     accu_t = {}
-    faites = ech = nb_lieux = 0
+    faites = ech = nb_lieux = nb_changements = 0
     villes_touchees = set()
     for r in a_faire:
         if time.monotonic() - debut > a.duree_max * 60:
@@ -338,6 +385,7 @@ def main():
                 if not a.fichier and os.path.exists(os.path.join(TRAVAIL, f)):
                     os.remove(os.path.join(TRAVAIL, f))
         c.ecrire(suivi_f, suivi, compact=True)
+        nb_changements += enregistrer_journal(a.part)
         c.ecrire(f"diplomatie/osm-{a.part}.json", list(diplo.values()), compact=True)
         if accu_t:
             anc_t = c.lire(f"transports/osm-{a.part}.json", {}) or {}
@@ -346,7 +394,7 @@ def main():
                                    "reseaux": [n for n, _ in sorted(x["reseaux"].items(), key=lambda y: -y[1])[:5]]}
             c.ecrire(f"transports/osm-{a.part}.json", anc_t, compact=True)
     c.journal(f"lieux_{a.part}", "ok" if ech == 0 else "partiel", regions_traitees=faites, echecs=ech,
-              villes_servies=len(villes_touchees), lieux=nb_lieux, regions_restantes=max(0, len(a_faire) - faites - ech),
+              villes_servies=len(villes_touchees), lieux=nb_lieux, changements_archives=nb_changements, regions_restantes=max(0, len(a_faire) - faites - ech),
               mode="test" if a.fichier else "réel")
     print(f"Terminé : {faites} régions, {ech} échecs, {len(villes_touchees)} villes servies, {nb_lieux} lieux.")
 
