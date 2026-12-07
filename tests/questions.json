@@ -306,5 +306,25 @@
    "15 août 2015",
    "USD"
   ]
+ },
+ {
+  "q": "jours fériés à Lyon en 2027",
+  "contient": [
+   "14 juillet 2027",
+   "Nager.Date"
+  ]
+ },
+ {
+  "q": "le 14 juillet 2027 est-il férié à Paris ?",
+  "contient": [
+   "Oui"
+  ]
+ },
+ {
+  "q": "quel temps faisait-il à New York le 1er décembre 2026 ?",
+  "contient": [
+   "1er décembre 2026",
+   "°C"
+  ]
  }
 ]

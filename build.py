@@ -12,7 +12,7 @@ Lit les données (data/) produites par les robots et fabrique le site complet da
 Variable facultative : SITE_URL (ex. https://dixmilleescales.fr) pour le plan du site.
 """
 import argparse, gzip, html, json, math, os, re, shutil, sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 DATA, SITE = os.path.join(RACINE, "data"), os.path.join(RACINE, "site")
@@ -888,6 +888,44 @@ def archives_meteo():
                        "premier": min(compte) if compte else ""}
 
 
+def archives_air(jours=7):
+    """Archives de la qualité de l'air (robot_archives_air.py, branche « archives », copiées dans DONNEES/archives/air) :
+    {id: [[horodatage, indice, pm25], …]} des `jours` derniers jours, et nombre total de relevés gardés."""
+    base = os.path.join(DONNEES, "archives", "air")
+    res, n = {}, 0
+    try:
+        n = int(json.load(open(os.path.join(base, "compte.json"), encoding="utf-8")).get("releves") or 0)
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    limite = (date.today() - timedelta(days=jours)).isoformat()
+    fichiers = sorted(f for f in os.listdir(base) if f.endswith(".json.gz")) if os.path.isdir(base) else []
+    for fn in fichiers[-2:]:
+        try:
+            with gzip.open(os.path.join(base, fn), "rt", encoding="utf-8") as fh:
+                vil = json.load(fh).get("villes") or {}
+        except (OSError, ValueError):
+            continue
+        for gid, l in vil.items():
+            res.setdefault(gid, []).extend(x for x in l if x[0][:10] >= limite)
+    return {g: sorted(l) for g, l in res.items() if l}, n
+
+
+def air_passe_html(l):
+    """« La qualité de l'air relevée ces derniers jours » : par jour, le meilleur et le pire relevé."""
+    par_jour = {}
+    for t, i, pm in l:
+        par_jour.setdefault(t[:10], []).append((i, pm))
+    lignes = "".join(f'<tr><td>{date_fr(j)[:-5]}</td><td>{qualite_air(min(x[0] for x in r))}'
+                     + (f' à {qualite_air(max(x[0] for x in r))}' if qualite_air(max(x[0] for x in r)) != qualite_air(min(x[0] for x in r)) else '')
+                     + f'</td><td>{min(x[0] for x in r)}{"" if len(r) == 1 else "–" + str(max(x[0] for x in r))}</td>'
+                     f'<td>{min(x[1] for x in r)}{"" if len(r) == 1 else "–" + str(max(x[1] for x in r))} µg/m³</td></tr>'
+                     for j, r in sorted(par_jour.items(), reverse=True))
+    return ('<h3 style="margin-top:1.2rem">La qualité de l’air relevée ces derniers jours</h3><div class="table-scroll"><table>'
+            '<thead><tr><th>Jour</th><th>Qualité</th><th>Indice européen</th><th>PM2,5</th></tr></thead>'
+            f'<tbody>{lignes}</tbody></table></div><p class="note">Archives du guide : chaque relevé de qualité de l’air est gardé avec son heure '
+            '(Open-Meteo Air Quality, CC BY 4.0). Demandez par exemple « qualité de l’air le 3 décembre » dans la boîte à questions.</p>')
+
+
 def source_meteo_passee(jours):
     """Même texte que srcMeteo() de static/fiche.js."""
     st = sorted({j["station"] for j in jours if j.get("station")})
@@ -1231,7 +1269,8 @@ def page_ville(v, ctx):
         corps.append(f'<section class="block" id="meteo"><h2>Météo des 7 prochains jours</h2><div class="weather">{jours}</div>'
                      + (f'<p class="lead" style="margin-top:1rem">Qualité de l’air : <b>{qualite_air(meteo["air"]["indice"])}</b> '
                         f'(indice européen {meteo["air"]["indice"]}, particules fines PM2,5 : {meteo["air"]["pm25"]} µg/m³).</p>' if meteo.get("air") else "")
-                     + f'<p class="note">Prévisions Open-Meteo, mises à jour le {date_fr(meteo["date"])}.</p></section>')
+                     + f'<p class="note">Prévisions Open-Meteo, mises à jour le {date_fr(meteo["date"])}.</p>'
+                     + (air_passe_html(ctx["air_hist"][str(v["id"])]) if ctx.get("air_hist", {}).get(str(v["id"])) else "") + '</section>')
     passe = ctx.get("meteo_passee", {}).get(str(v["id"]))
     if passe:
         corps.append(meteo_passee_html(passe))
@@ -2276,6 +2315,15 @@ def main():
         ctx["conseils_hist"] = {}
     ctx["compteur"]["archives"]["conseils_niveaux"] = sum(len(l) for l in ctx["conseils_hist"].values())
     ctx["compteur"]["informations"] += 4 * ctx["compteur"]["archives"]["conseils_niveaux"]
+    try:  # archives des jours fériés (robot_archives_feries.py), 07/12/2026
+        fe = json.load(open(os.path.join(DONNEES, "archives", "feries", "compte.json"), encoding="utf-8"))
+        ctx["compteur"]["archives"]["feries_jours"], ctx["compteur"]["archives"]["feries_depuis"] = int(fe.get("jours") or 0), fe.get("depuis")
+        ctx["compteur"]["informations"] += 2 * ctx["compteur"]["archives"]["feries_jours"]
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
+    ctx["compteur"]["archives"]["air_releves"] = n_air
+    ctx["compteur"]["informations"] += 2 * n_air
     ctx["change_hist"], n_change = archives_change()
     ctx["compteur"]["archives"]["change_taux"] = n_change
     ctx["compteur"]["informations"] += n_change
@@ -2496,7 +2544,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -2515,6 +2563,10 @@ def main():
     if ar.get("meteo_jours"):
         larch += (f'<tr><td>Météo de chaque ville (Open-Meteo, stations NOAA)</td><td>{nombre(ar["meteo_jours"])} jours, du {date_fr(ar["meteo_premier"])} '
                   f'au {date_fr(ar["meteo_dernier"])}</td><td>{nombre(ar.get("meteo_informations", 0))}</td><td>« quel temps faisait-il à Lyon le 3 décembre ? »</td></tr>')
+    if ar.get("air_releves"):
+        larch += f'<tr><td>Qualité de l’air des grandes villes (Open-Meteo)</td><td>chaque relevé, avec son heure, depuis le 7 décembre 2026</td><td>{nombre(2 * ar["air_releves"])}</td><td>fiche des grandes villes, section Météo</td></tr>'
+    if ar.get("feries_jours"):
+        larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
     if ar.get("change_taux"):
         larch += f'<tr><td>Taux de change (BCE)</td><td>chaque jour ouvré depuis le 4 janvier 1999</td><td>{nombre(ar["change_taux"])}</td><td>« combien valait le yen le 15 août 2015 ? »</td></tr>'
     if ar.get("conseils_niveaux"):

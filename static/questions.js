@@ -379,7 +379,7 @@
     if (/(lever|coucher|prevision|demain|cette semaine|climat|en moyenne|d habitude| fera | va faire | prevu)/.test(q)) return null;
     return dateCitee(q);
   }
-  function dateCitee(q) {  // date passée citée dans la question normalisée (« le 3 décembre », « 04/12/2026 », « hier ») ou null
+  function dateCitee(q, libre) {  // date passée citée dans la question normalisée (« le 3 décembre », « 04/12/2026 », « hier ») ou null ; libre : aujourd'hui et l'avenir acceptés si l'année est écrite
     var auj = new Date(), dt = null, m;
     if (/ avant hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 2);
     else if (/ hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 1);
@@ -390,7 +390,8 @@
       var a2 = m[3] ? (+m[3] < 100 ? 2000 + +m[3] : +m[3]) : auj.getFullYear();
       dt = new Date(a2, +m[2] - 1, +m[1]); if (!m[3] && dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) dt = new Date(a2 - 1, +m[2] - 1, +m[1]);
     }
-    if (!dt || isNaN(dt) || dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) return null;
+    if (!dt || isNaN(dt)) return null;
+    if (dt >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate()) && !(libre && (m && m[3] || dt < new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() + 1)))) return null;
     return iso(dt);
   }
   /* Archives du change (robot_archives_change.py, BCE depuis le 4 janvier 1999), 05/12/2026 :
@@ -440,6 +441,54 @@
       var der = t[t.length - 1];
       return '<p>Le <b>' + dateLongue(x.jour) + '</b>, 1 € valait <b>' + f(r[1]) + ' ' + E(dev) + '</b>' + (r[0] !== x.jour ? ' (taux du ' + dateLongue(r[0]) + ', dernier jour de cotation avant cette date)' : '') + '.</p>'
         + '<p>Dernier taux connu : ' + f(der[1]) + ' ' + E(dev) + ' (' + dateLongue(der[0]) + '), soit ' + (der[1] >= r[1] ? '+' : '') + virg(Math.round((der[1] / r[1] - 1) * 1000) / 10) + ' % pour l’euro depuis.</p>' + src;
+    });
+  }
+  /* Archives de la qualité de l'air (robot_archives_air.py, 07/12/2026) : chaque relevé du robot Météo gardé avec son
+     heure, villes phares, air/AAAA-MM.json.gz sur la branche « archives ». */
+  /* Archives des jours fériés (robot_archives_feries.py, 07/12/2026) : feries/<CC>.json, années passées et à venir. */
+  function feriesQ(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(ferie|jours? off|pont )/.test(q)) return null;
+    var an = q.match(/ (?:en|annee|de) (19\d\d|20\d\d) /), j = dateCitee(q, 1);
+    if (j && / (19|20)\d\d /.test(q)) return { jour: j, an: j.slice(0, 4) };
+    if (an && +an[1] !== new Date().getFullYear()) return { an: an[1] };
+    return null;
+  }
+  function feriesPasses(x, d) {
+    var src = '<p class="note">Archives du guide : jours fériés nationaux de chaque pays, années passées et à venir (Nager.Date, licence MIT).</p>';
+    var url = ARCH.replace('/meteo/', '/feries/') + d.cc + '.json';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (a) {
+      var ans = (a && a.annees) || {}, l = ans[x.an];
+      if (!l) { var k = Object.keys(ans).sort(); return '<p>Pas encore de jours fériés archivés en ' + E(x.an) + ' (' + E(d.pays) + ')' + (k.length ? ' (archives de ' + k[0] + ' à ' + k[k.length - 1] + ', elles remontent un peu plus loin chaque jour).' : '.') + '</p>' + src; }
+      if (x.jour) {
+        var f = l.filter(function (y) { return y.date === x.jour; });
+        var fut = x.jour >= iso(new Date()), et = fut ? 'est' : 'était';
+        return (f.length ? '<p>Oui : le <b>' + dateLongue(x.jour) + '</b> ' + et + ' un jour férié national (' + E(d.pays) + ' : ' + E(f[0].nom_local || f[0].nom) + ').</p>'
+          : '<p>Non : le ' + dateLongue(x.jour) + ' n’' + et + ' pas un jour férié national (' + E(d.pays) + ' ; des fêtes régionales peuvent exister).</p>') + src;
+      }
+      return '<p>Jours fériés nationaux en <b>' + E(x.an) + '</b> (' + E(d.pays) + ', ' + l.length + ' jours) :</p><ul>' + l.map(function (y) {
+        return '<li>' + dateLongue(y.date) + ' : ' + E(y.nom_local || y.nom) + (y.nom && y.nom_local && y.nom !== y.nom_local ? ' (' + E(y.nom) + ')' : '') + '</li>';
+      }).join('') + '</ul>' + src;
+    });
+  }
+  function airPasseQ(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(qualite de l air|pollution|pollue| pm2| particules)/.test(q)) return null;
+    return dateCitee(q, 1);
+  }
+  function airPasse(jour, d) {
+    var src = '<p class="note">Archives du guide : chaque relevé de qualité de l’air est gardé avec son heure depuis le 7 décembre 2026 (Open-Meteo Air Quality, CC BY 4.0 ; grandes villes seulement).</p>';
+    if (d.gid == null) return Promise.resolve('<p>Les archives de cette fiche seront lisibles après la prochaine mise à jour du site.</p>');
+    var url = ARCH.replace('/meteo/', '/air/') + jour.slice(0, 7) + '.json.gz';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (a) {
+      var l = ((a && a.villes && a.villes[String(d.gid)]) || []).filter(function (x) { return x[0].slice(0, 10) === jour; });
+      if (!l.length) return '<p>Pas de relevé de la qualité de l’air ' + aV(d.nom) + ' le ' + dateLongue(jour) + ' dans les archives du guide (elles ne couvrent que les grandes villes, depuis le 7 décembre 2026).</p>' + src;
+      var Q = function (i) { return i <= 20 ? 'bonne' : i <= 40 ? 'correcte' : i <= 60 ? 'moyenne' : i <= 80 ? 'médiocre' : i <= 100 ? 'mauvaise' : 'très mauvaise'; };
+      return '<p>Qualité de l’air ' + aV(d.nom) + ' le <b>' + dateLongue(jour) + '</b> :</p><ul>' + l.map(function (x) {
+        return '<li>' + x[0].slice(11, 16).replace(':', ' h ') + ' (UTC) : <b>' + Q(x[1]) + '</b> (indice européen ' + x[1] + ', particules fines PM2,5 : ' + x[2] + ' µg/m³)</li>';
+      }).join('') + '</ul>' + src;
     });
   }
   function dateLongue(j) { var p = j.split('-'); return (+p[2] === 1 ? '1er' : +p[2]) + ' ' + MOIS_AFF[+p[1] - 1] + ' ' + p[0]; }
@@ -1135,6 +1184,10 @@
             if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
             var cp = changeQ(q);
             if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var jf = feriesQ(q);  // « jours fériés en France en 2015 » (archives des jours fériés, 07/12/2026)
+            if (jf) { rep.innerHTML = tete + '<p>Lecture des archives des jours fériés…</p></div>'; feriesPasses(jf, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var ja = airPasseQ(q);  // « qualité de l'air à X le 3 décembre » (archives de l'air, 07/12/2026)
+            if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var ov = ouvertQ(q, d, L, f);
