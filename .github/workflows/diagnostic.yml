@@ -1,0 +1,36 @@
+name: Diagnostic réseau
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: NOAA GHCN-Daily 2026
+        run: |
+          mkdir -p d && cd d
+          for U in https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_year/2026.csv.gz https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2026.csv.gz; do
+            echo "== $U" >> res.txt
+            curl -sSI -m 60 "$U" | head -12 >> res.txt 2>&1
+            curl -sS -m 600 "$U" -o f.csv.gz; ls -la f.csv.gz >> res.txt
+            zcat f.csv.gz | head -3 >> res.txt
+            zcat f.csv.gz | python3 -c "
+          import sys, collections
+          c = collections.Counter(); q = collections.Counter(); ex = {}
+          for l in sys.stdin:
+              p = l.split(',')
+              if len(p) < 6 or p[1] < '20261120': continue
+              c[(p[1], p[2])] += 1
+              if p[5].strip(): q[(p[1], p[2])] += 1
+              if p[0] == 'USW00094728' or p[0] == 'FR000007150': ex.setdefault(p[0], []).append(l.strip())
+          for k in sorted(c):
+              if k[1] in ('TMAX','TMIN','PRCP','WSF2','TSUN'): print(k, c[k], 'Q:', q[k])
+          for k, v in ex.items(): print(k, v[-12:])
+          " >> res.txt 2>&1
+            rm -f f.csv.gz
+          done
+          cat res.txt
+          git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add res.txt && git -c user.name=r -c user.email=r@r commit -qm diag
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic
