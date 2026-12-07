@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 2.1792,
+ "depense_cumulee": 2.6348,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -164,15 +164,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-07",
+   "reponses": 80,
+   "dont_visiteurs": 0,
+   "jetons_entree": 41328,
+   "jetons_sortie": 82847,
+   "cout_estime": 0.4556,
+   "detail": {
+    "questions_proposees": 81,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 1,
+    "sans_article": 4,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 5,
+ "rubrique_suivante": 16,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-06",
- "total_reponses": 307,
- "dernier_fichier": "qr-2026-12-06.json",
+ "maj": "2026-12-07",
+ "total_reponses": 387,
+ "dernier_fichier": "qr-2026-12-07.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -285,6 +303,43 @@
   "Vol TWA 800",
   "Collision de l'aéroport de Tenerife",
   "Crash de l'A320 de Germanwings",
-  "Vol Malaysia Airlines 370"
+  "Vol Malaysia Airlines 370",
+  "Contrôle d'aérodrome",
+  "Espace aérien",
+  "Plan de vol",
+  "Radar secondaire",
+  "Transpondeur",
+  "Collision aérienne d'Überlingen",
+  "Phraséologie de l'aviation",
+  "Turbulence",
+  "Givre",
+  "Foudre",
+  "Cumulonimbus",
+  "Brouillard",
+  "Cisaillement (météorologie)",
+  "Courant-jet",
+  "Foehn",
+  "Verglas",
+  "Règles de vol aux instruments",
+  "Carburant durable d'aviation",
+  "Avion électrique",
+  "Avion solaire",
+  "Compensation carbone",
+  "Système d'échange de quotas d'émission de l'Union européenne",
+  "Traînée de condensation",
+  "Pollution sonore",
+  "Oxyde d'azote",
+  "Effet de serre",
+  "Bilan carbone",
+  "Federal Aviation Administration",
+  "Fédération aéronautique internationale",
+  "Transports Canada",
+  "Groupe ADP",
+  "Direction des services de la Navigation aérienne",
+  "Conférence européenne de l'aviation civile",
+  "Aéroport international de Hong Kong",
+  "Aéroport international de Gibraltar",
+  "Altiport de Courchevel",
+  "Aéroport Tenzing-Hillary"
  ]
 }
