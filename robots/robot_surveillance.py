@@ -262,7 +262,7 @@ def main():
         precedent = historique[-1]["informations"] if historique else None
         ar_ = cpt.get("archives") or {}
         if ar_.get("meteo_jours"):
-            infos.append(f"Archives : météo de {nombre(ar_['meteo_jours'])} jour(s), {nombre(ar_.get('meteo_informations', 0))} informations (dernier jour {ar_.get('meteo_dernier', '')}).")
+            infos.append(f"Archives : météo de {nombre(ar_['meteo_jours'])} jour(s), {nombre(ar_.get('meteo_informations', 0))} informations (du {ar_.get('meteo_premier', '')} au {ar_.get('meteo_dernier', '')}).")
         infos.append(f"Compteur : {nombre(inf)} informations" + (f" ({'+' if inf >= precedent else ''}{nombre(inf - precedent)} depuis le dernier rapport)." if precedent else "."))
         if precedent and inf < precedent * 0.9:
             problemes.append(f"Le compteur a baissé de plus de 10 % ({nombre(precedent)} → {nombre(inf)}) : des données ont peut-être été perdues. Intervention humaine conseillée.")

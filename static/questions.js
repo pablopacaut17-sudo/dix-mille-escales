@@ -448,8 +448,11 @@
     var repli = function (pourquoi) {
       return '<p>' + pourquoi + '</p>' + (d.climat ? '<p>Climat habituel en ' + MOIS_AFF[+jour.slice(5, 7) - 1] + ' :</p>' + climatMois(d, +jour.slice(5, 7) - 1) : '');
     };
-    if (jour < '2026-01-01') return Promise.resolve(repli('Les archives quotidiennes du guide commencent le ' + dateLongue(ARCH_DEBUT) + ' : pas de relevé pour le ' + dateLongue(jour) + '.'));
     if (d.gid == null) return Promise.resolve(repli('Les archives météo de cette fiche seront lisibles après la prochaine mise à jour du site.'));
+    /* Rattrapage du passé (07/12/2026) : meteo/rattrapage.json dit jusqu'où remontent les archives (robot_archives_noaa.py) */
+    var pd = archCache.debut || (archCache.debut = lireJson(ARCH + 'rattrapage.json').then(function (r) { if (r && r.debut && r.debut < ARCH_DEBUT) ARCH_DEBUT = r.debut; return ARCH_DEBUT; }).catch(function () { return ARCH_DEBUT; }));
+    return pd.then(function () {
+    if (jour < ARCH_DEBUT) return repli('Les archives quotidiennes du guide remontent pour l’instant au ' + dateLongue(ARCH_DEBUT) + ' (elles s’allongent chaque jour vers le passé) : pas encore de relevé pour le ' + dateLongue(jour) + '.');
     var url = ARCH + jour.slice(0, 4) + '/' + jour + '.json.gz';
     var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
     return p.then(function (a) {
@@ -463,8 +466,10 @@
       if (x.vent_max_kmh != null) l.push('Vent maximal : <b>' + Math.round(x.vent_max_kmh) + ' km/h</b>');
       if (x.soleil_h != null) l.push('Soleil : <b>' + virg(x.soleil_h) + ' h</b>');
       var st = a.stations && a.stations[String(d.gid)];  // relevé d'une station NOAA (robot_archives_noaa.py)
-      var src = st && st.length >= 3 ? 'relevé de la station météo ' + E(st[2]) + ', à ' + virg(st[1]) + ' km ; NOAA GHCN-Daily, domaine public' : 'Open-Meteo, CC BY 4.0';
-      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevé enregistré chaque jour depuis le ' + dateLongue(ARCH_DEBUT) + ' (' + src + ').</p>';
+      var nomSt = st && (st[2] || (a.noms && a.noms[st[0]]) || st[0]);  // format compact des jours rattrapés : noms[station]
+      var src = st && st.length >= 2 ? 'relevé de la station météo ' + E(nomSt) + ', à ' + virg(st[1]) + ' km ; NOAA GHCN-Daily, domaine public' : 'Open-Meteo, CC BY 4.0';
+      return titre + '<ul><li>' + l.join('</li><li>') + '</li></ul><p class="note">Archives du guide, relevés gardés depuis le ' + dateLongue(ARCH_DEBUT) + ' (' + src + ').</p>';
+    });
     });
   }
   /* Plage : conditions du moment (Open-Meteo, CC BY 4.0) : eau, vagues, vent, UV. Les drapeaux de baignade

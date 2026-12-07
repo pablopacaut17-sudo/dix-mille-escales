@@ -873,6 +873,8 @@ def archives_meteo():
             continue
         champs, jour = j.get("champs") or [], j.get("jour") or os.path.basename(chemin)[:10]
         stations = j.get("stations") or {}  # villes complétées par une station NOAA (robot_archives_noaa.py)
+        noms = j.get("noms") or {}  # format compact du rattrapage : stations[ville] = [station, km], noms[station] = nom
+        stations = {g: (st + [noms.get(st[0], st[0])] if len(st) == 2 else st) for g, st in stations.items()}
         compte.setdefault(jour, len(j.get("villes") or {}) * len(champs))
         for gid, val in (j.get("villes") or {}).items():
             x = dict(zip(champs, val))
@@ -882,7 +884,8 @@ def archives_meteo():
                                                    "vent": x.get("vent_max_kmh"), "soleil": x.get("soleil_h"),
                                                    **({"station": f"{stations[gid][2]} ({str(stations[gid][1]).replace('.', ',')} km)"}
                                                       if len(stations.get(gid) or []) >= 3 else {})})
-    return par_ville, {"jours": len(compte), "informations": sum(compte.values()), "dernier": max(compte) if compte else ""}
+    return par_ville, {"jours": len(compte), "informations": sum(compte.values()), "dernier": max(compte) if compte else "",
+                       "premier": min(compte) if compte else ""}
 
 
 def source_meteo_passee(jours):
@@ -2265,7 +2268,7 @@ def main():
     ctx["monde"] = []
     ctx["compteur"] = {"informations": 0, "lieux": 0, "textes": 0, "photos": 0, "villes_enrichies": 0}
     ctx["meteo_passee"], arch = archives_meteo()
-    ctx["compteur"]["archives"] = {"meteo_jours": arch["jours"], "meteo_informations": arch["informations"], "meteo_dernier": arch["dernier"]}
+    ctx["compteur"]["archives"] = {"meteo_jours": arch["jours"], "meteo_informations": arch["informations"], "meteo_dernier": arch["dernier"], "meteo_premier": arch["premier"]}
     ctx["compteur"]["informations"] += arch["informations"]  # les archives comptent (chantier « Compteur », 05/12/2026)
     try:  # archives des conseils aux voyageurs (robot_archives_conseils.py), copiées par la publication
         ctx["conseils_hist"] = json.load(open(os.path.join(DONNEES, "archives", "conseils", "historique.json"), encoding="utf-8"))
@@ -2493,7 +2496,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -2507,10 +2510,22 @@ def main():
     tot = {niv: sum(1 for v in villes if v["niveau"] == niv) for niv in NIVEAUX}
     infos = sum(s.get("infos", 0) for s in suivi.values())
     couverture = "".join(f'<tr><td>{NIVEAUX[n]}</td><td>{nombre(couv[n])} / {nombre(tot[n])}</td><td>{FREQ[n]}</td></tr>' for n in NIVEAUX)
+    ar = ctx["compteur"].get("archives") or {}  # compteur des archives (07/12/2026) : lisible, pas seulement compté
+    larch = ""
+    if ar.get("meteo_jours"):
+        larch += (f'<tr><td>Météo de chaque ville (Open-Meteo, stations NOAA)</td><td>{nombre(ar["meteo_jours"])} jours, du {date_fr(ar["meteo_premier"])} '
+                  f'au {date_fr(ar["meteo_dernier"])}</td><td>{nombre(ar.get("meteo_informations", 0))}</td><td>« quel temps faisait-il à Lyon le 3 décembre ? »</td></tr>')
+    if ar.get("change_taux"):
+        larch += f'<tr><td>Taux de change (BCE)</td><td>chaque jour ouvré depuis le 4 janvier 1999</td><td>{nombre(ar["change_taux"])}</td><td>« combien valait le yen le 15 août 2015 ? »</td></tr>'
+    if ar.get("conseils_niveaux"):
+        larch += f'<tr><td>Niveaux des conseils aux voyageurs (États-Unis, Canada)</td><td>chaque changement, avec sa date</td><td>{nombre(4 * ar["conseils_niveaux"])}</td><td>fiche de chaque ville, section Formalités et sécurité</td></tr>'
+    bloc_arch = ('<section class="block" id="archives"><h2>Les archives du guide</h2><p class="lead">Ce qui change est gardé jour après jour, jamais remplacé.</p>'
+                 '<div class="table-scroll"><table><thead><tr><th>Archive</th><th>Période</th><th>Informations</th><th>Pour la lire</th></tr></thead>'
+                 f'<tbody>{larch}</tbody></table></div></section>') if larch else ""
     ecrire("etat/index.html", page("../", "État des robots – Dix Mille Escales", "Fraîcheur des données du guide.",
            f'<section class="hero"><h1 class="city" style="font-size:clamp(2.4rem,7vw,4.5rem)">État des robots</h1>'
            f'<p class="tagline">{nombre(infos)} informations de lieux collectées à ce jour. Page régénérée le {ctx["date_txt"]}.</p></section>'
-           f'<section class="block"><h2>Derniers passages</h2><div class="table-scroll"><table><thead><tr><th>Robot</th><th>État</th><th>Dernier passage</th><th>Détails</th></tr></thead><tbody>{lignes}</tbody></table></div></section>'
+           f'{bloc_arch}<section class="block"><h2>Derniers passages</h2><div class="table-scroll"><table><thead><tr><th>Robot</th><th>État</th><th>Dernier passage</th><th>Détails</th></tr></thead><tbody>{lignes}</tbody></table></div></section>'
            f'<section class="block"><h2>Couverture des villes</h2><div class="table-scroll"><table><thead><tr><th>Niveau</th><th>Villes explorées</th><th>Rythme de passage</th></tr></thead><tbody>{couverture}</tbody></table></div></section>'))
 
     # Mentions légales
