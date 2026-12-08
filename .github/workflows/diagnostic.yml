@@ -19,19 +19,22 @@ jobs:
       - name: OCDE tourisme (visiteurs par pays d'origine, hors Europe)
         run: |
           mkdir -p diag && cd diag
-          echo "== dataflows TOUR" >> res.txt
-          curl -sS -m 120 -H "Accept: application/vnd.sdmx.structure+json" "https://sdmx.oecd.org/public/rest/dataflow/all" -o df.json || true
-          python3 - >> res.txt 2>&1 <<'PY'
-          import json
-          try:
-              d = json.load(open("df.json"))
-              for f in d["data"]["dataflows"]:
-                  n = (f.get("name") or "") + " " + json.dumps(f.get("names") or {})
-                  if "ouris" in n or "TOUR" in f["id"]:
-                      print(f["agencyID"], f["id"], f["version"], (f.get("name") or "")[:120])
-          except Exception as e:
-              print("illisible", e, open("df.json").read()[:500])
+          B=https://sdmx.oecd.org/public/rest/data
+          for F in "OECD.CFE.TOU,DSD_TOURISM_INTER@DF_INBOUND,1.1" "OECD.CFE.EDS,DSD_REG_TOUR@DF_TOUR_NIGHT,1.1"; do
+            echo "== $F" >> res.txt
+            curl -sS -m 240 "$B/$F/all?startPeriod=2023&format=csvfilewithlabels" -o d.csv || true
+            ls -la d.csv >> res.txt
+            head -c 1500 d.csv >> res.txt; echo >> res.txt
+            python3 - >> res.txt 2>&1 <<'PY'
+          import csv, collections
+          r = list(csv.DictReader(open("d.csv", encoding="utf-8-sig")))
+          print(len(r), "lignes ; colonnes :", list(r[0].keys()) if r else None)
+          for k in (r[0].keys() if r else []):
+              v = collections.Counter(x[k] for x in r)
+              if len(v) < 400: print(" ", k, len(v), list(v)[:25])
+              else: print(" ", k, len(v), "valeurs")
           PY
+          done
           cat res.txt
           git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic
