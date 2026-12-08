@@ -7,7 +7,8 @@ changement est gardé avec sa date au lieu d'être écrasé par le relevé suiva
 Sources (déjà collectées, branche donnees-base, aucun appel réseau ici) :
   - formalites.json (robot_formalites.py, Passport Index Data, licence MIT, avec les corrections vérifiées à la main) :
     exigence pour les passeports français, belge, suisse et canadien vers chaque pays ;
-  - cout.json (robot_cout.py, Banque mondiale, CC BY 4.0) : indice du coût de la vie et son année.
+  - cout_series.json (robot_cout.py, Banque mondiale, CC BY 4.0) : niveau des prix de chaque pays année par année depuis
+    1990, comparé à la France la même année (à défaut, cout.json : dernier indice et son année).
 Rangement (branche « archives ») :
   - formalites/historique.json = {DEST: [{"jour", "p": passeport, "v": exigence}, …]} ; une ligne n'est ajoutée que si
     l'exigence change (la première ligne = relevé initial du 08/12/2026) ;
@@ -47,10 +48,13 @@ def main():
     jour = date.today().isoformat()
     if a.demo:
         form = {"FR": {"JP": "90", "TH": "30", "US": "eta"}, "CA": {"JP": "90", "TH": "30", "US": "visa free"}}
-        cout = {"JP": {"indice": 0.71, "annee": "2025"}, "TH": {"indice": 0.42, "annee": "2025"}}
+        cout = {"JP": [{"indice": 0.74, "annee": "2015"}, {"indice": 0.71, "annee": "2025"}], "TH": {"indice": 0.42, "annee": "2025"}}
     else:
         form = (c.lire("formalites.json", {}) or {}).get("passeports") or {}
         cout = (c.lire("cout.json", {}) or {}).get("pays") or {}
+        series = (c.lire("cout_series.json", {}) or {}).get("pays") or {}
+        if series:  # séries année par année depuis 1990 (robot_cout.py, 08/12/2026) : elles priment sur le seul dernier relevé
+            cout = {cc: [{"indice": x, "annee": an} for an, x in ans.items()] for cc, ans in series.items()}
     if not form and not cout:
         c.journal("archives_formalites", "echec", raison="formalites.json et cout.json absents")
         raise SystemExit("Archives des formalités : aucune donnée source, archives conservées.")
@@ -79,17 +83,18 @@ def main():
     ch_c = os.path.join(a.dossier, "cout", "historique.json")
     hc = charger(ch_c, {})
     aj_c = 0
-    for cc, x in sorted(cout.items()):
-        if not isinstance(x, dict) or not isinstance(x.get("indice"), (int, float)) or not str(x.get("annee") or "").isdigit():
-            continue
-        e = hc.setdefault(cc, {})
-        an = str(x["annee"])
-        if e.get(an) == x["indice"]:
-            continue
-        if an in e:  # révision de la Banque mondiale : l'ancienne valeur reste lisible
-            e.setdefault("revisions", []).append([jour, an, e[an]])
-        e[an] = x["indice"]
-        aj_c += 1
+    for cc, xs in sorted(cout.items()):
+        for x in (xs if isinstance(xs, list) else [xs]):
+            if not isinstance(x, dict) or not isinstance(x.get("indice"), (int, float)) or not str(x.get("annee") or "").isdigit():
+                continue
+            e = hc.setdefault(cc, {})
+            an = str(x["annee"])
+            if e.get(an) == x["indice"]:
+                continue
+            if an in e:  # révision de la Banque mondiale : l'ancienne valeur reste lisible
+                e.setdefault("revisions", []).append([jour, an, e[an]])
+            e[an] = x["indice"]
+            aj_c += 1
     if cout:
         ecrire(ch_c, hc)
     n_c = sum(sum(1 for k in e if k.isdigit()) for e in hc.values())

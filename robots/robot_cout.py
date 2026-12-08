@@ -49,6 +49,29 @@ def telecharger():
     return (res, None) if res else (None, "aucun pays avec les deux indicateurs")
 
 
+def series_completes():
+    """08/12/2026 (archives pour tout) : niveau des prix de chaque pays année par année depuis 1990, comparé à la France
+    la même année. {code ISO3: {"AAAA": ratio}} ou None. Deux appels de plus à la Banque mondiale."""
+    tables = []
+    for code in INDICATEURS:
+        brut = c.http(f"https://api.worldbank.org/v2/country/all/indicator/{code}?format=json&per_page=20000&date=1990:2026",
+                      timeout=180, delai=20)
+        try:
+            rep = json.loads(brut) if brut else None
+        except ValueError:
+            rep = None
+        if not (isinstance(rep, list) and len(rep) > 1 and rep[1]):
+            return None
+        t = {}
+        for l in rep[1]:
+            cc3, v, an = l.get("countryiso3code"), l.get("value"), str(l.get("date", ""))
+            if cc3 and v and an.isdigit():
+                t.setdefault(cc3, {})[an] = v
+        tables.append(t)
+    ppp, change = tables
+    return {cc3: {an: p_ / change[cc3][an] for an, p_ in ans.items() if change.get(cc3, {}).get(an)} for cc3, ans in ppp.items()}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--demo", action="store_true")
@@ -72,6 +95,20 @@ def main():
     fr = brut["FR"][0]
     res = {cc: {"indice": round(v / fr, 3), "annee": an} for cc, (v, an) in brut.items()}
     c.ecrire("cout.json", {"date": c.horodatage(), "source": "Banque mondiale, PA.NUS.PPP / PA.NUS.FCRF", "pays": res})
+    # Séries année par année (archives, 08/12/2026) : indice = niveau des prix du pays / celui de la France la même année
+    series = {"FRA": {"2023": 0.83, "2024": 0.83}, "PRT": {"2023": 0.6, "2024": 0.62}} if a.demo else series_completes()
+    if series and series.get("FRA"):
+        frs = series["FRA"]
+        hist = {}
+        for cc3, ans in series.items():
+            cc = iso3.get(cc3)
+            if cc:
+                e = {an: round(v / frs[an], 3) for an, v in sorted(ans.items()) if frs.get(an)}
+                if e:
+                    hist[cc] = e
+        c.ecrire("cout_series.json", {"date": c.horodatage(), "source": "Banque mondiale, PA.NUS.PPP / PA.NUS.FCRF, depuis 1990",
+                                      "pays": hist}, compact=True)
+        print(f"Coût de la vie, séries : {len(hist)} pays, {sum(len(x) for x in hist.values())} valeurs annuelles.")
     c.journal("cout", "ok", pays=len(res), mode="démo" if a.demo else "réel")
     print(f"Coût de la vie : {len(res)} pays.")
 

@@ -37,7 +37,7 @@ jobs:
         run: |
           URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch donnees-base "$URL" "$DME_DONNEES"
-          cd "$DME_DONNEES" && git sparse-checkout set --no-cone /securite.json /conseils/ /meteo/ /feries/ /formalites.json /cout.json && git checkout --quiet donnees-base
+          cd "$DME_DONNEES" && git sparse-checkout set --no-cone /securite.json /conseils/ /meteo/ /feries/ /formalites.json /cout.json /cout_series.json && git checkout --quiet donnees-base
           rm -rf .git
       - name: Fêtes et festivals relevés (branche donnees-decouvertes, pour leurs archives)
         continue-on-error: true

@@ -1249,7 +1249,10 @@ def form_hist_html(l):
 def cout_hist(cc, ctx):
     """Indice du coût de la vie par année (robot_archives_formalites.py, Banque mondiale) : [[année, indice], …] croissant."""
     e = (ctx.get("cout_hist") or {}).get(cc) or {}
-    return sorted([[k, x] for k, x in e.items() if k.isdigit() and isinstance(x, (int, float))])
+    l = sorted([[k, x] for k, x in e.items() if k.isdigit() and isinstance(x, (int, float))])
+    # séries depuis 1990 : une année sur cinq et la dernière, pour rester lisible
+    choix = [x for x in l if int(x[0]) % 5 == 0 or x is l[-1]] if len(l) > 8 else l
+    return choix[-9:]
 
 
 def visiteurs_ville(v, ctx):
@@ -1638,8 +1641,8 @@ def page_ville(v, ctx):
         jours = "".join(f'<tr><td>{n}</td><td class="num">≈ {fmt_prix(p * k)}</td></tr>'
                         for n, p in (("Petit budget", 70), ("Budget moyen", 150), ("Confort", 300)))
         chc_ = cout_hist(v["pays"], ctx)  # archives du coût de la vie (08/12/2026) : montrées dès qu'il y a deux années
-        evol_ = ('<p>Au fil des relevés de la Banque mondiale : ' + " ; ".join(f'{a} : {round(x * 100)} %' for a, x in chc_[-8:])
-                 + ' des prix français.</p>') if len(chc_) >= 2 else ""
+        evol_ = ('<p>Au fil des années (niveau des prix du pays comparé à celui de la France la même année, Banque mondiale) : '
+                 + " ; ".join(f'{a} : {round(x * 100)} %' for a, x in chc_) + '.</p>') if len(chc_) >= 2 else ""
         corps.append(f'<section class="block" id="budget"><h2>Budget</h2><p class="lead">Pays : {E(nom_pays)}. Les prix y sont en moyenne à <b>{round(k * 100)} %</b> '
                      f'de ceux de la France. Estimations par personne :</p>'
                      f'<div class="cols"><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
@@ -1931,7 +1934,7 @@ def page_ville(v, ctx):
     if ctx["formalites"] and form_hist(v["pays"], ctx):
         donnees["formalites_hist"] = form_hist(v["pays"], ctx)
     if cout and len(cout_hist(v["pays"], ctx)) >= 2:
-        donnees["cout"]["hist"] = cout_hist(v["pays"], ctx)[-8:]
+        donnees["cout"]["hist"] = cout_hist(v["pays"], ctx)
     if alerte:
         donnees["securite"] = {"niveau": alerte["niveau"], "libelle": NIVEAU_ALERTE[alerte["niveau"]][0]}
     if feries:
