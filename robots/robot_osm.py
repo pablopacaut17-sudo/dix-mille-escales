@@ -18,7 +18,7 @@ Données : © contributeurs OpenStreetMap, licence ODbL ; fichiers fournis par G
   python3 robots/robot_osm.py --fichier test.osm.pbf     # test sur un fichier local
 """
 import argparse, gzip, json, math, os, shutil, subprocess, sys, time, urllib.request, zlib
-from datetime import datetime
+from datetime import datetime, timedelta
 import commun as c
 import robot_lieux as L
 
@@ -276,6 +276,29 @@ def journaliser(vid, anc_lieux, nouveaux, date):
         journal_lieux.setdefault(str(vid), []).extend(ch[:JOURNAL_MAX])
 
 
+# Fermetures (08/12/2026, suite du point 5) : un lieu que la lecture d'OpenStreetMap ne voit plus depuis
+# DISPARU_JOURS (fermé, démoli ou retiré par les contributeurs) est retiré de la fiche, mais gardé dans le journal :
+# [date, "disparu", nom, catégorie, « vu pour la dernière fois » (AAAA-MM-JJ), None]. Délai large, car une ville à
+# cheval sur deux régions Geofabrik reçoit ses lieux en deux passages ; garde-fou : si plus de 30 % des lieux d'une
+# ville disparaissaient d'un coup (lecture incomplète ?), rien n'est retiré.
+DISPARU_JOURS = 45
+
+
+def disparus(vid, fusion, nouveaux, date):
+    if not nouveaux:
+        return []
+    seuil = (datetime.fromisoformat(date[:10]) - timedelta(days=DISPARU_JOURS)).date().isoformat()
+    urb = [f for f in fusion.values() if f.get("rubrique") not in ("alentours", "pratique")]
+    l = [f for i, f in fusion.items() if i not in nouveaux and f.get("rubrique") not in ("alentours", "pratique")
+         and str(f.get("verifie_le") or date)[:10] < seuil]
+    if not l or len(l) > 0.3 * max(1, len(urb)):
+        return []
+    if any(f.get("nom") for f in l):
+        journal_lieux.setdefault(str(vid), []).extend(
+            [[date[:10], "disparu", f["nom"], f.get("type", ""), str(f.get("verifie_le"))[:10], None] for f in l if f.get("nom")][:JOURNAL_MAX])
+    return [f["id"] for f in l]
+
+
 def enregistrer_journal(part):
     if not journal_lieux:
         return 0
@@ -301,6 +324,11 @@ def ecrire(accu, part, date):
         except Exception as e:  # le journal ne doit jamais empêcher d'enregistrer les lieux
             print(f"    journal des lieux : {e}")
         fusion = {f["id"]: f for f in anc.get("lieux", [])}
+        try:
+            for i in disparus(vid, fusion, lieux, date):
+                fusion.pop(i, None)
+        except Exception as e:  # jamais bloquant
+            print(f"    lieux disparus : {e}")
         fusion.update(lieux)
         liste = list(fusion.values())
         autour = sorted([f for f in liste if f["rubrique"] == "alentours"], key=lambda f: f.get("distance_km", 99))[:300]

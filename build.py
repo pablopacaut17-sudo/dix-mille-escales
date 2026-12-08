@@ -1038,11 +1038,14 @@ def changements_html(l):
     def ligne(x):
         if x[1] == "nouveau":
             return f'<li><b>{date_fr(x[0])[:-5]}</b> : nouveau lieu, <b>{E(x[2])}</b>{" (" + E(x[3]) + ")" if x[3] else ""}</li>'
+        if x[1] == "disparu":  # fermetures (08/12/2026)
+            return (f'<li><b>{date_fr(x[0])[:-5]}</b> : <b>{E(x[2])}</b>{" (" + E(x[3]) + ")" if x[3] else ""} n’apparaît plus dans OpenStreetMap '
+                    f'(fermé ou retiré ?), vu pour la dernière fois le {date_fr(x[4]) if x[4] else "?"} ; retiré de la fiche</li>')
         return (f'<li><b>{date_fr(x[0])[:-5]}</b> : {E(x[2])}, {E(CHAMP_LIEU.get(x[3], x[3]))} : '
                 f'{E(str(x[4])) if x[4] not in (None, "") else "non renseigné"} → {E(str(x[5])) if x[5] not in (None, "") else "retiré"}</li>')
     return ('<section class="block" id="changements"><h2>Ce qui a changé récemment</h2><ul>' + "".join(ligne(x) for x in l[:12]) + '</ul>'
-            '<p class="note">Archives du guide : à chaque nouvelle lecture d’OpenStreetMap (contributeurs, ODbL), les nouveaux lieux et les '
-            'changements d’horaires, de nom ou d’adresse sont gardés avec leur date.</p></section>')
+            '<p class="note">Archives du guide : à chaque nouvelle lecture d’OpenStreetMap (contributeurs, ODbL), les nouveaux lieux, les '
+            'changements d’horaires, de nom ou d’adresse et les lieux qui ont disparu sont gardés avec leur date.</p></section>')
 
 
 def source_meteo_passee(jours):
