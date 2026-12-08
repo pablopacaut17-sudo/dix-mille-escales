@@ -878,6 +878,45 @@
       if (!d.securite) return manque(d, 'le niveau de sécurité');
       return 'Niveau de sécurité du pays (' + E(d.pays) + ') : <b>' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '</b>, selon l’indicateur des autorités américaines. Consultez aussi les Conseils aux voyageurs du ministère français, qui font foi.' + lien(d, 'formalites', 'Détails');
     }
+    // Catastrophes naturelles (GDACS, Commission européenne, CC BY 4.0), 08/12/2026
+    if (a(/(catastrophe|cyclone|ouragan|typhon|inondation|crue|secheresse|incendie de foret|feu de foret|feux de foret|alerte)/)) {
+      var GDq = d.catastrophes, GTq = { EQ: 'séisme', TC: 'cyclone tropical', FL: 'inondation', VO: 'éruption volcanique', DR: 'sécheresse', WF: 'feu de forêt' }, GNq = { Red: 'rouge', Orange: 'orange', Green: 'verte' };
+      var gq = function (e) { return '<b>' + (GTq[e[0]] || E(e[0])) + '</b>, alerte ' + (GNq[e[1]] || E(e[1])) + ', ' + (e[2] ? e[2].split('-').reverse().join('/') : '') + (e[4] ? ' – ' + E(e[4]) : ''); };
+      if (!GDq) return 'Aucune alerte de catastrophe naturelle n’est enregistrée pour le pays (' + E(d.pays) + ') dans les archives GDACS du guide.';
+      return (GDq.en_cours.length ? 'Alertes en cours ou récentes (' + E(d.pays) + ') :' + liste(GDq.en_cours, gq) : 'Aucune alerte en cours pour le pays (' + E(d.pays) + '). ')
+        + (GDq.recentes.length ? 'Alertes orange et rouges des 12 derniers mois :' + liste(GDq.recentes, gq) : '')
+        + (GDq.graves ? 'Depuis 2000 : <b>' + nb(GDq.graves) + '</b> alerte' + (GDq.graves > 1 ? 's' : '') + ' orange ou rouge. ' : '')
+        + 'Source : GDACS, Commission européenne (CC BY 4.0). Suivez toujours les consignes des autorités locales.' + lien(d, 'catastrophes', 'Voir la fiche');
+    }
+    // Température de la mer (NOAA OISST v2.1, libre), 08/12/2026
+    if (a(/(temperature de (la mer|l eau)|eau (est|sera)? ?(chaude|froide|bonne)|mer (est|sera)? ?(chaude|froide|bonne)|temperature de l ocean)/) && !a(/(piscine|plage de|plage du)/)) {
+      var MEq = d.mer;
+      if (!MEq || !MEq.jours || !MEq.jours.length) return 'Le guide ne relève pas de température de mer ' + aV(d.nom) + ' : aucune case de mer à moins de 30 km du centre (NOAA OISST).';
+      var dq2 = MEq.jours[MEq.jours.length - 1];
+      return 'La mer ' + aV(d.nom) + ' est à <b>' + String(dq2[1]).replace('.', ',') + ' °C</b> au large (relevé du ' + dq2[0].split('-').reverse().join('/') + ')'
+        + (MEq.il_y_a_un_an ? ', contre ' + String(MEq.il_y_a_un_an[1]).replace('.', ',') + ' °C il y a un an' : '') + '. ' + (dq2[1] >= 24 ? 'Baignade très agréable.' : dq2[1] >= 20 ? 'Baignade agréable.' : dq2[1] >= 17 ? 'Fraîche, pour les courageux.' : 'Trop froide pour la plupart des baigneurs.')
+        + ' Source : NOAA OISST v2.1 (réutilisation libre).' + lien(d, 'mer', 'Voir la fiche');
+    }
+    // Popularité (lectures de l'article Wikipédia, Wikimedia CC0), 08/12/2026
+    if (a(/(populari|celebre ville|ville connue|consulte|frequente sur internet|tendance|a la mode)/) && !a(/(lieu|monument|musee|restaurant)/)) {
+      var POq = d.popularite, MQ = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+      if (!POq) return manque(d, 'la popularité');
+      var anq = (POq.annuel || []).filter(function (x) { var m = q.match(/(20[12][0-9])/); return m && String(x[0]) === m[1]; })[0];
+      return (anq ? 'En ' + anq[0] + ', l’article Wikipédia sur ' + E(d.nom) + ' a été lu <b>' + nb(anq[1]) + ' fois</b>. ' : '')
+        + 'Ces 12 derniers mois : <b>' + nb(POq.douze) + ' lectures</b> de l’article Wikipédia sur ' + E(d.nom) + (POq.evol != null ? ' (' + (POq.evol >= 0 ? '+' : '−') + Math.abs(POq.evol) + ' % sur un an)' : '')
+        + (POq.rang && POq.rang[1] > 1 ? ', ' + POq.rang[0] + '<sup>e</sup> ville la plus consultée du pays sur ' + nb(POq.rang[1]) : '') + '.'
+        + (POq.pic && POq.pic.length ? ' On s’y intéresse surtout en ' + POq.pic.map(function (i) { return MQ[i]; }).join(', ') + '.' : '')
+        + ' Source : statistiques Wikimedia (CC0).' + lien(d, 'popularite', 'Voir l’évolution depuis 2015');
+    }
+    // Prix des carburants (villes françaises, flux officiel, Licence Ouverte 2.0), 08/12/2026
+    if (a(/(carburant|essence|gazole|diesel|gasoil|sp ?95|sp ?98|e10|e85|gpl|station service|faire le plein)/)) {
+      var CBq = d.carburants, eurq = function (p) { return p == null ? '–' : p.toFixed(3).replace('.', ',') + ' €'; }, CBNq = { Gazole: 'Gazole', E10: 'SP95-E10', SP98: 'SP98', SP95: 'SP95', E85: 'E85', GPLc: 'GPL' };
+      if (!CBq) return 'Le guide relève les prix des carburants des villes françaises uniquement (flux officiel prix-carburants.gouv.fr)' + (d.cc === 'FR' ? ' : aucune station n’est recensée à moins de 5 km du centre ' + deV(d.nom) + '.' : '.');
+      return 'Prix des carburants ' + aV(d.nom) + ' (' + nb(CBq.n) + ' station' + (CBq.n > 1 ? 's' : '') + ' à moins de 5 km, relevé du ' + CBq.maj.split('-').reverse().join('/') + ') :'
+        + liste(Object.keys(CBq.prix), function (k) { return (CBNq[k] || E(k)) + ' : <b>' + eurq(CBq.prix[k][0]) + '</b> le litre en moyenne, ' + eurq(CBq.prix[k][1]) + ' au moins cher'; })
+        + (CBq.moins_cheres && CBq.moins_cheres.length ? 'Le moins cher : ' + E(CBq.moins_cheres[0][2]) + ', ' + E(CBq.moins_cheres[0][3]) + ' (' + (CBNq[CBq.moins_cheres[0][0]] || '') + ' à ' + eurq(CBq.moins_cheres[0][1]) + '). ' : '')
+        + 'Source : prix-carburants.gouv.fr (Licence Ouverte 2.0).' + lien(d, 'carburants', 'Voir la fiche');
+    }
     if (a(/(combien|prix|cout|coute|cher|budget|argent)/) && !a(/(habitant|km|kilometre|temps de vol|heure)/)) {
       if (!d.cout) return manque(d, 'les prix');
       var pr = d.cout.prix;

@@ -126,6 +126,40 @@
       if (RQ.volcans) hq += '<p>Volcans actifs depuis la dernière glaciation à moins de 150 km :</p><ul>' + RQ.volcans.map(function (x) { return '<li><a href="https://volcano.si.edu/volcano.cfm?vn=' + E(x[4]) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : '') + '</li>'; }).join('') + '</ul>';
       h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
     }
+    // Catastrophes naturelles (GDACS, Commission européenne, CC BY 4.0), 08/12/2026 : même rendu que gdacs_html() de build.py
+    if (d.catastrophes) {
+      var GD = d.catastrophes, GT = { EQ: 'séisme', TC: 'cyclone tropical', FL: 'inondation', VO: 'éruption volcanique', DR: 'sécheresse', WF: 'feu de forêt' }, GN = { Red: 'rouge', Orange: 'orange', Green: 'verte' };
+      var gli = function (e) { var t = GT[e[0]] || e[0]; return '<li><b>' + t.charAt(0).toUpperCase() + t.slice(1) + '</b>, alerte ' + (GN[e[1]] || E(e[1]).toLowerCase()) + ', ' + (e[2] ? e[2].split('-').reverse().join('/') : '') + (e[4] ? ' – ' + E(e[4]) : '') + (/^https?:/.test(e[5]) ? ' (<a href="' + E(e[5]) + '" target="_blank" rel="noopener">rapport</a>)' : '') + '</li>'; };
+      var hg = GD.en_cours.length ? '<p class="lead">Alertes en cours ou de ces 10 derniers jours (' + E(d.pays) + ') :</p><ul>' + GD.en_cours.map(gli).join('') + '</ul>' : '<p class="lead">Aucune alerte en cours pour le pays (' + E(d.pays) + ').</p>';
+      if (GD.recentes.length) hg += '<p>Alertes orange et rouges des 12 derniers mois :</p><ul>' + GD.recentes.map(gli).join('') + '</ul>';
+      if (GD.graves) hg += '<p>Depuis 2000 : ' + nb(GD.graves) + ' alerte' + (GD.graves > 1 ? 's' : '') + ' orange ou rouge (' + Object.keys(GD.par_type).sort(function (a, b) { return GD.par_type[b] - GD.par_type[a]; }).map(function (t) { var n = GD.par_type[t], w = GT[t] || t; return n + ' ' + w + (n > 1 && !/s$/.test(w) ? 's' : ''); }).join(', ') + ').</p>';
+      h += sec('catastrophes', 'Catastrophes naturelles', hg + '<p class="note">Source : GDACS (système mondial d’alerte et de coordination en cas de catastrophe, Commission européenne et Nations unies), CC BY 4.0. Alertes calculées automatiquement : suivez toujours les consignes des autorités locales. Demandez par exemple « catastrophes naturelles » dans la boîte à questions.</p>');
+    }
+    // Température de la mer (NOAA OISST v2.1, libre), 08/12/2026 : même rendu que mer_html() de build.py
+    if (d.mer && d.mer.jours && d.mer.jours.length) {
+      var ME = d.mer, dg = function (t) { return String(t).replace('.', ',') + ' °C'; }, dm = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7); }, dn = ME.jours[ME.jours.length - 1];
+      h += sec('mer', 'Température de la mer', '<p class="lead">La mer est à <b>' + dg(dn[1]) + '</b> au large (relevé du ' + dm(dn[0]) + '/' + dn[0].slice(0, 4) + ')' + (ME.il_y_a_un_an ? ', contre ' + dg(ME.il_y_a_un_an[1]) + ' il y a un an' : '') + '.</p>'
+        + (ME.jours.length >= 2 ? '<p>Derniers jours : ' + ME.jours.slice().reverse().map(function (x) { return dm(x[0]) + ' : ' + dg(x[1]); }).join(' ; ') + '.</p>' : '')
+        + '<p class="note">Température de surface de la mer, case de 0,25° la plus proche (moins de 30 km) : NOAA OISST v2.1 (serveur ERDDAP de NOAA CoastWatch, réutilisation libre), gardée chaque jour dans les archives du guide. Près du rivage, l’eau peut être plus chaude ou plus froide. Demandez par exemple « température de la mer » dans la boîte à questions.</p>');
+    }
+    // Popularité (lectures de l'article Wikipédia, Wikimedia CC0), 08/12/2026 : même rendu que popularite_html() de build.py
+    if (d.popularite) {
+      var PO = d.popularite, hp = '<p class="lead">L’article Wikipédia sur ' + E(d.nom) + ' a été lu <b>' + nb(PO.douze) + ' fois</b> ces 12 derniers mois'
+        + (PO.evol != null ? ' (' + (PO.evol >= 0 ? '+' : '−') + Math.abs(PO.evol) + ' % sur un an)' : '')
+        + (PO.rang && PO.rang[1] > 1 ? ', ' + PO.rang[0] + '<sup>e</sup> ville la plus consultée du pays sur ' + nb(PO.rang[1]) + ' suivies' : '') + '.'
+        + (PO.pic && PO.pic.length ? ' Mois de plus forte curiosité : ' + PO.pic.map(function (i) { return MOIS[i]; }).join(', ') + '.' : '') + '</p>';
+      if (PO.annuel && PO.annuel.length) hp += '<div class="table-scroll"><table><thead><tr><th>Année</th><th>Lectures</th></tr></thead><tbody>' + PO.annuel.slice().reverse().map(function (x) { return '<tr><td>' + x[0] + '</td><td>' + nb(x[1]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      h += sec('popularite', 'Popularité', hp + '<p class="note">Lectures humaines de l’article Wikipédia en ' + (PO.wiki === 'fr' ? 'français' : 'anglais') + ' « ' + E(PO.titre || '') + ' », mois par mois depuis juillet 2015 (statistiques Wikimedia, CC0), gardées dans les archives du guide. Demandez par exemple « popularité de ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+    }
+    // Prix des carburants (villes françaises, flux officiel, Licence Ouverte 2.0), 08/12/2026 : même rendu que carburants_html() de build.py
+    if (d.carburants) {
+      var CB = d.carburants, CBN = { Gazole: 'Gazole', E10: 'SP95-E10', SP98: 'SP98', SP95: 'SP95', E85: 'E85 (superéthanol)', GPLc: 'GPL' }, eur = function (p) { return p == null ? '–' : p.toFixed(3).replace('.', ',') + ' €'; }, dj = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7); };
+      var hc = '<p class="lead">' + nb(CB.n) + ' station' + (CB.n > 1 ? 's' : '') + ' à moins de 5 km du centre, relevé du ' + dj(CB.maj) + '/' + CB.maj.slice(0, 4) + '.</p><div class="table-scroll"><table><thead><tr><th>Carburant</th><th>Prix médian le litre</th><th>Le moins cher</th></tr></thead><tbody>'
+        + Object.keys(CB.prix).map(function (k) { return '<tr><td>' + (CBN[k] || E(k)) + '</td><td><b>' + eur(CB.prix[k][0]) + '</b></td><td>' + eur(CB.prix[k][1]) + '</td></tr>'; }).join('') + '</tbody></table></div>';
+      if (CB.moins_cheres && CB.moins_cheres.length) hc += '<p>Les stations les moins chères :</p><ul>' + CB.moins_cheres.map(function (m) { return '<li>' + (CBN[m[0]] || E(m[0])) + ' à <b>' + eur(m[1]) + '</b> : ' + E(m[2]) + ', ' + E(m[3]) + ' (' + String(m[4]).replace('.', ',') + ' km)</li>'; }).join('') + '</ul>';
+      if (CB.hist && CB.hist.length >= 2) hc += '<p>Évolution du prix médian (archives du guide) : ' + CB.hist.slice(-6).map(function (j) { return dj(j[0]) + ' : gazole ' + eur(j[1]) + (j[2] != null ? ', E10 ' + eur(j[2]) : ''); }).join(' ; ') + '.</p>';
+      h += sec('carburants', 'Prix des carburants', hc + '<p class="note">Source : prix des carburants en France, flux instantané du ministère de l’Économie (prix-carburants.gouv.fr, Licence Ouverte 2.0). Les prix changent plusieurs fois par jour : vérifiez à la pompe. Demandez par exemple « prix du gazole » dans la boîte à questions.</p>');
+    }
     if (d.climat) {
       var tmax = Math.max.apply(null, d.climat.map(function (m) { return m.tmax || 0; })), bas = Math.min(0, Math.min.apply(null, d.climat.map(function (m) { return m.tmin || 0; })));
       var best = d.meilleurs_mois || [];

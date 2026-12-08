@@ -54,7 +54,7 @@ jobs:
           if git ls-remote --exit-code --heads "$URL" archives >/dev/null; then
             git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
             cd arch && DIX=$(for k in $(seq 1 31); do d=$(date -u -d "-$k day" +%F); echo "/meteo/${d:0:4}/${d}.json.gz"; done)
-            git sparse-checkout set --no-cone "/LISEZMOI.md" "/meteo/compte.json" "/meteo/rattrapage.json" "/change/" "/conseils/" "/air/" "/feries/" "/population/" "/fetes/" "/formalites/" "/cout/" "/seismes/" "/volcans/" "/meteo/${JOUR:0:4}/${JOUR}.json.gz" $DIX && git checkout --quiet archives
+            git sparse-checkout set --no-cone "/LISEZMOI.md" "/meteo/compte.json" "/meteo/rattrapage.json" "/change/" "/conseils/" "/air/" "/feries/" "/population/" "/fetes/" "/formalites/" "/cout/" "/seismes/" "/volcans/" "/carburants/" "/mer/" "/gdacs/" "/meteo/${JOUR:0:4}/${JOUR}.json.gz" $DIX && git checkout --quiet archives
           else
             git init --quiet -b archives arch && cd arch && git remote add origin "$URL"
             printf '# Archives de Dix Mille Escales\n\nUn fichier par jour, jamais remplacé.\n\n- meteo/AAAA/AAAA-MM-JJ.json.gz : temps de la veille dans chaque ville (Open-Meteo, CC BY 4.0) ; clé = identifiant GeoNames (data/villes.json), champs dans le fichier.\n' > LISEZMOI.md
@@ -104,12 +104,24 @@ jobs:
         continue-on-error: true
         timeout-minutes: 15
         run: python3 robots/robot_volcans.py --dossier arch
+      - name: Prix des carburants des villes françaises (flux officiel, Licence Ouverte 2.0 ; un point par jour gardé)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python3 robots/robot_carburants.py --dossier arch
+      - name: Température de la mer des villes côtières (NOAA OISST, un téléchargement par jour, un point par jour gardé)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python3 robots/robot_mer.py --dossier arch
+      - name: Alertes de catastrophes naturelles (GDACS, CC BY 4.0 ; alertes orange et rouges depuis 2000 au premier passage, puis 60 derniers jours)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python3 robots/robot_gdacs.py --dossier arch
       - name: Enregistrer le jour (ajout, sans réécrire le passé)
         run: |
           cd arch
           git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
-          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archives météo du $JOUR (+ stations NOAA, rattrapage du passé, change BCE, conseils aux voyageurs, qualité de l'air, jours fériés, population, fêtes, formalités, séismes, volcans)")
+          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archives météo du $JOUR (+ stations NOAA, rattrapage du passé, change BCE, conseils aux voyageurs, qualité de l'air, jours fériés, population, fêtes, formalités, séismes, volcans, carburants, mer, catastrophes naturelles)")
           for i in 1 2 3; do git push --quiet origin archives && break; git pull --quiet --rebase origin archives; done
       - name: Journal (page « État des robots » et surveillance)
         if: always()
-        run: python3 robots/sauver.py --branche donnees-archives --chemins journal/archives_meteo.json journal/archives_noaa.json journal/archives_rattrapage.json journal/archives_change.json journal/archives_conseils.json journal/archives_air.json journal/archives_feries.json journal/archives_population.json journal/archives_fetes.json journal/archives_formalites.json journal/seismes.json journal/volcans.json
+        run: python3 robots/sauver.py --branche donnees-archives --chemins journal/archives_meteo.json journal/archives_noaa.json journal/archives_rattrapage.json journal/archives_change.json journal/archives_conseils.json journal/archives_air.json journal/archives_feries.json journal/archives_population.json journal/archives_fetes.json journal/archives_formalites.json journal/seismes.json journal/volcans.json journal/carburants.json journal/mer.json journal/gdacs.json

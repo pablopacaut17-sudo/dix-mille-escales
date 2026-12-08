@@ -340,5 +340,32 @@
    "Smithsonian",
    "Naples"
   ]
+ },
+ {
+  "q": "prix du gazole à Lyon",
+  "contient": [
+   "Gazole",
+   "Lyon"
+  ]
+ },
+ {
+  "q": "popularité de Rome",
+  "contient": [
+   "lectures",
+   "Rome"
+  ]
+ },
+ {
+  "q": "température de la mer à Nice",
+  "contient": [
+   "Nice",
+   "°C|mer"
+  ]
+ },
+ {
+  "q": "catastrophes naturelles à Manille",
+  "contient": [
+   "GDACS"
+  ]
  }
 ]

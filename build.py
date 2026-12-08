@@ -1126,6 +1126,195 @@ def risques_html(nom, rq):
             'Demandez par exemple « séismes à ' + E(nom) + ' » dans la boîte à questions.</p></section>')
 
 
+def archives_carburants():
+    """Prix des carburants des villes françaises (robot_carburants.py, flux instantané officiel, Licence Ouverte 2.0),
+    copiés dans DONNEES/archives/carburants : {id: {"n", "prix", "moins_cheres", "hist": [[jour, gazole, e10, sp98], …]
+    (30 derniers jours)}}, date du relevé et nombre de points d'historique gardés."""
+    base, res, maj, pts = os.path.join(DONNEES, "archives", "carburants"), {}, "", 0
+    try:
+        with gzip.open(os.path.join(base, "actuel.json.gz"), "rt", encoding="utf-8") as f:
+            a = json.load(f)
+        res, maj = a.get("villes") or {}, a.get("maj", "")
+        with gzip.open(os.path.join(base, "historique.json.gz"), "rt", encoding="utf-8") as f:
+            for gid, l in (json.load(f).get("villes") or {}).items():
+                pts += len(l)
+                if gid in res and len(l) >= 2:
+                    res[gid]["hist"] = [x[:4] for x in l[-30:]]
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    return res, maj, pts
+
+
+CARB_FR = {"Gazole": "Gazole", "E10": "SP95-E10", "SP98": "SP98", "SP95": "SP95", "E85": "E85 (superéthanol)", "GPLc": "GPL"}
+
+
+def carburants_html(x, maj):
+    """Section « Prix des carburants » (villes françaises ; même rendu que fiche.js)."""
+    eur = lambda p: f"{p:.3f}".replace(".", ",") + " €" if p is not None else "–"
+    lignes = "".join(f'<tr><td>{CARB_FR.get(cb, cb)}</td><td><b>{eur(m)}</b></td><td>{eur(mn)}</td></tr>' for cb, (m, mn) in x["prix"].items())
+    h = (f'<section class="block" id="carburants"><h2>Prix des carburants</h2><p class="lead">{nombre(x["n"])} station{"s" if x["n"] > 1 else ""} '
+         f'à moins de 5 km du centre, relevé du {date_fr(maj[:10])}.</p><div class="table-scroll"><table><thead><tr><th>Carburant</th>'
+         f'<th>Prix médian le litre</th><th>Le moins cher</th></tr></thead><tbody>{lignes}</tbody></table></div>')
+    if x.get("moins_cheres"):
+        h += ('<p>Les stations les moins chères :</p><ul>' + "".join(
+            f'<li>{CARB_FR.get(cb, cb)} à <b>{eur(p)}</b> : {E(ad)}, {E(vi)} ({str(km).replace(".", ",")} km)</li>' for cb, p, ad, vi, km in x["moins_cheres"]) + '</ul>')
+    if len(x.get("hist") or []) >= 2:
+        h += ('<p>Évolution du prix médian (archives du guide) : ' + " ; ".join(
+            f'{date_fr(j[0])[:-5]} : gazole {eur(j[1])}' + (f', E10 {eur(j[2])}' if j[2] is not None else "") for j in x["hist"][-6:]) + '.</p>')
+    return (h + '<p class="note">Source : prix des carburants en France, flux instantané du ministère de l’Économie '
+            '(prix-carburants.gouv.fr, Licence Ouverte 2.0). Les prix changent plusieurs fois par jour : vérifiez à la pompe. '
+            'Demandez par exemple « prix du gazole » dans la boîte à questions.</p></section>')
+
+
+def archives_popularite(villes):
+    """Popularité (robot_popularite.py, lectures de l'article Wikipédia, Wikimedia CC0), copiée dans
+    DONNEES/archives/popularite : {id: {"annuel": [[année, lectures], …] (années complètes), "douze": lectures des 12
+    derniers mois, "evol": % par rapport aux 12 mois d'avant, "pic": [mois les plus lus], "rang": [rang, villes du pays],
+    "wiki": "fr"|"en"}}, nombre de mois gardés."""
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "popularite", "vues.json.gz"), "rt", encoding="utf-8") as f:
+            doc = json.load(f)
+    except (OSError, ValueError):
+        return {}, 0
+    a0, m0 = int(doc.get("debut", "2015-07")[:4]), int(doc.get("debut", "2015-07")[5:7])
+    res, n, pays_ = {}, 0, {str(v["id"]): v["pays"] for v in villes}
+    for gid, (projet, titre, serie) in (doc.get("villes") or {}).items():
+        n += len(serie)
+        if len(serie) < 13 or gid not in pays_:
+            continue
+        annuel, par_mois = {}, [[] for _ in range(12)]
+        for k, x in enumerate(serie):
+            an, mo = a0 + (m0 - 1 + k) // 12, (m0 - 1 + k) % 12
+            annuel.setdefault(an, []).append(x)
+            if x:
+                par_mois[mo].append(x)
+        douze, avant = sum(serie[-12:]), sum(serie[-24:-12]) if len(serie) >= 24 else 0
+        moy = [sum(l) / len(l) if l else 0 for l in par_mois]
+        top = max(moy) or 1
+        res[gid] = {"annuel": [[an, sum(l)] for an, l in sorted(annuel.items()) if len(l) == 12], "douze": douze,
+                    "evol": round((douze / avant - 1) * 100) if avant else None,
+                    "pic": [i for i in sorted(range(12), key=lambda i: -moy[i]) if moy[i] >= 0.9 * top][:3],
+                    "wiki": projet[:2], "titre": titre}
+    par_pays = {}
+    for gid, x in res.items():
+        par_pays.setdefault(pays_[gid], []).append((x["douze"], gid))
+    for l in par_pays.values():
+        l.sort(reverse=True)
+        for k, (_, gid) in enumerate(l):
+            res[gid]["rang"] = [k + 1, len(l)]
+    return res, n
+
+
+def popularite_html(nom, x):
+    """Section « Popularité » (même rendu que fiche.js)."""
+    h = (f'<section class="block" id="popularite"><h2>Popularité</h2><p class="lead">L’article Wikipédia sur {E(nom)} a été lu '
+         f'<b>{nombre(x["douze"])} fois</b> ces 12 derniers mois'
+         + (f' ({"+" if x["evol"] >= 0 else "−"}{abs(x["evol"])} % sur un an)' if x.get("evol") is not None else "")
+         + (f', {x["rang"][0]}<sup>e</sup> ville la plus consultée du pays sur {nombre(x["rang"][1])} suivies' if x.get("rang") and x["rang"][1] > 1 else "")
+         + '.' + (f' Mois de plus forte curiosité : {", ".join(MOIS_LONG[i] for i in x["pic"])}.' if x.get("pic") else "") + '</p>')
+    if x.get("annuel"):
+        h += ('<div class="table-scroll"><table><thead><tr><th>Année</th><th>Lectures</th></tr></thead><tbody>'
+              + "".join(f'<tr><td>{an}</td><td>{nombre(n)}</td></tr>' for an, n in reversed(x["annuel"])) + '</tbody></table></div>')
+    return (h + f'<p class="note">Lectures humaines de l’article Wikipédia en {"français" if x.get("wiki") == "fr" else "anglais"} « {E(x.get("titre", ""))} », '
+            'mois par mois depuis juillet 2015 (statistiques Wikimedia, CC0), gardées dans les archives du guide. '
+            'Demandez par exemple « popularité de ' + E(nom) + ' » dans la boîte à questions.</p></section>')
+
+
+def archives_mer():
+    """Température de la mer des villes côtières (robot_mer.py, NOAA OISST v2.1, libre), copiée dans
+    DONNEES/archives/mer : {id: {"jours": [[jour, °C], …] (7 derniers), "il_y_a_un_an": [jour, °C] ou absent}}, relevés gardés."""
+    base, res, n = os.path.join(DONNEES, "archives", "mer"), {}, 0
+    try:
+        n = int(json.load(open(os.path.join(base, "compte.json"), encoding="utf-8")).get("releves") or 0)
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+    fichiers = sorted(f for f in os.listdir(base) if f.endswith(".json.gz")) if os.path.isdir(base) else []
+    tout = {}
+    for fn in fichiers[-2:]:
+        try:
+            with gzip.open(os.path.join(base, fn), "rt", encoding="utf-8") as fh:
+                for gid, l in (json.load(fh).get("villes") or {}).items():
+                    tout.setdefault(gid, []).extend(l)
+        except (OSError, ValueError):
+            continue
+    for gid, l in tout.items():
+        l.sort()
+        x = {"jours": l[-7:]}
+        an = (date.fromisoformat(l[-1][0]) - timedelta(days=365)).isoformat()
+        vieux = [y for y in l if abs((date.fromisoformat(y[0]) - date.fromisoformat(an)).days) <= 3]
+        if vieux:
+            x["il_y_a_un_an"] = vieux[0]
+        res[gid] = x
+    return res, n
+
+
+def mer_html(x):
+    """« Température de la mer » (même rendu que fiche.js)."""
+    deg = lambda t: str(t).replace(".", ",") + " °C"
+    j, t = x["jours"][-1]
+    h = (f'<section class="block" id="mer"><h2>Température de la mer</h2><p class="lead">La mer est à <b>{deg(t)}</b> au large '
+         f'(relevé du {date_fr(j)})' + (f', contre {deg(x["il_y_a_un_an"][1])} il y a un an' if x.get("il_y_a_un_an") else "") + '.</p>')
+    if len(x["jours"]) >= 2:
+        h += '<p>Derniers jours : ' + " ; ".join(f'{date_fr(a)[:-5]} : {deg(b)}' for a, b in reversed(x["jours"])) + '.</p>'
+    return (h + '<p class="note">Température de surface de la mer, case de 0,25° la plus proche (moins de 30 km) : NOAA OISST v2.1 '
+            '(serveur ERDDAP de NOAA CoastWatch, réutilisation libre), gardée chaque jour dans les archives du guide. '
+            'Près du rivage, l’eau peut être plus chaude ou plus froide. Demandez par exemple « température de la mer » dans la boîte à questions.</p></section>')
+
+
+GDACS_TYPES = {"EQ": "séisme", "TC": "cyclone tropical", "FL": "inondation", "VO": "éruption volcanique", "DR": "sécheresse", "WF": "feu de forêt"}
+GDACS_NIV = {"Red": "rouge", "Orange": "orange", "Green": "verte"}
+
+
+def archives_gdacs():
+    """Alertes GDACS (robot_gdacs.py, Commission européenne, CC BY 4.0), copiées dans DONNEES/archives/gdacs :
+    {iso3: {"en_cours": […], "recentes": […] (12 derniers mois, orange et rouges), "graves": nombre d'alertes orange
+    et rouges depuis 2000, "par_type": {type: nombre}}}, nombre d'événements gardés."""
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "gdacs", "evenements.json.gz"), "rt", encoding="utf-8") as f:
+            ev = json.load(f).get("evenements") or {}
+    except (OSError, ValueError):
+        return {}, 0
+    auj = date.today()
+    lim_cours, lim_an = (auj - timedelta(days=10)).isoformat(), (auj - timedelta(days=365)).isoformat()
+    res = {}
+    for t, niv, isos, deb, fin, nom, lat, lon, lien in ev.values():
+        for iso in isos or []:
+            x = res.setdefault(iso, {"en_cours": [], "recentes": [], "graves": 0, "par_type": {}})
+            e = [t, niv, deb, fin, nom, lien]
+            if (fin or deb) >= lim_cours:
+                x["en_cours"].append(e)
+            if niv in ("Orange", "Red"):
+                x["graves"] += 1
+                x["par_type"][t] = x["par_type"].get(t, 0) + 1
+                if deb >= lim_an:
+                    x["recentes"].append(e)
+    for x in res.values():
+        x["en_cours"] = sorted(x["en_cours"], key=lambda e: e[2], reverse=True)[:6]
+        x["recentes"] = sorted(x["recentes"], key=lambda e: e[2], reverse=True)[:6]
+    return res, len(ev)
+
+
+def gdacs_html(nom_pays, x):
+    """Section « Catastrophes naturelles » (même rendu que fiche.js)."""
+    li = lambda e: (f'<li><b>{GDACS_TYPES.get(e[0], e[0]).capitalize()}</b>, alerte {GDACS_NIV.get(e[1], e[1].lower())}, '
+                    f'{date_fr(e[2]) if e[2] else ""}' + (f' – {E(e[4])}' if e[4] else "")
+                    + (f' (<a href="{E(e[5])}" target="_blank" rel="noopener">rapport</a>)' if e[5].startswith("http") else "") + '</li>')
+    h = f'<section class="block" id="catastrophes"><h2>Catastrophes naturelles</h2>'
+    if x["en_cours"]:
+        h += f'<p class="lead">Alertes en cours ou de ces 10 derniers jours ({E(nom_pays)}) :</p><ul>' + "".join(li(e) for e in x["en_cours"]) + '</ul>'
+    else:
+        h += f'<p class="lead">Aucune alerte en cours pour le pays ({E(nom_pays)}).</p>'
+    if x["recentes"]:
+        h += '<p>Alertes orange et rouges des 12 derniers mois :</p><ul>' + "".join(li(e) for e in x["recentes"]) + '</ul>'
+    if x["graves"]:
+        h += (f'<p>Depuis 2000 : {nombre(x["graves"])} alerte{"s" if x["graves"] > 1 else ""} orange ou rouge'
+              + ' (' + ", ".join(f'{n} {GDACS_TYPES.get(t, t)}{"s" if n > 1 and not GDACS_TYPES.get(t, t).endswith("s") else ""}'
+                                 for t, n in sorted(x["par_type"].items(), key=lambda y: -y[1])) + ').</p>')
+    return (h + '<p class="note">Source : GDACS (système mondial d’alerte et de coordination en cas de catastrophe, Commission européenne et '
+            'Nations unies), CC BY 4.0. Alertes calculées automatiquement : suivez toujours les consignes des autorités locales. '
+            'Demandez par exemple « catastrophes naturelles » dans la boîte à questions.</p></section>')
+
+
 def air_passe_html(l):
     """« La qualité de l'air relevée ces derniers jours » : par jour, le meilleur et le pire relevé."""
     par_jour = {}
@@ -1675,6 +1864,15 @@ def page_ville(v, ctx):
     rq_ = risques_ville(v, ctx)  # séismes (USGS) et volcans (Wikidata), 08/12/2026
     if rq_:
         corps.append(risques_html(v["nom"], rq_))
+    gd_ = ctx.get("gdacs", {}).get(pays.get("iso3", ""))  # alertes GDACS du pays, 08/12/2026
+    if gd_:
+        corps.append(gdacs_html(nom_pays, gd_))
+    if ctx.get("mer", {}).get(str(v["id"])):  # température de la mer (NOAA OISST), 08/12/2026
+        corps.append(mer_html(ctx["mer"][str(v["id"])]))
+    if ctx.get("popularite", {}).get(str(v["id"])):  # popularité (lectures Wikipédia, Wikimedia CC0), 08/12/2026
+        corps.append(popularite_html(v["nom"], ctx["popularite"][str(v["id"])]))
+    if ctx.get("carburants", {}).get(str(v["id"])):  # prix des carburants (villes françaises), 08/12/2026
+        corps.append(carburants_html(ctx["carburants"][str(v["id"])], ctx.get("carburants_maj", "")))
     if clim.get("mois"):
         mois = clim["mois"]
         best = meilleurs_mois(mois)
@@ -2003,6 +2201,14 @@ def page_ville(v, ctx):
     rq_ = risques_ville(v, ctx)
     if rq_:
         donnees["risques"] = rq_  # séismes et volcans proches (fiche.js, boîte à questions), 08/12/2026
+    if ctx.get("gdacs", {}).get(pays.get("iso3", "")):
+        donnees["catastrophes"] = ctx["gdacs"][pays["iso3"]]
+    if ctx.get("mer", {}).get(str(v["id"])):
+        donnees["mer"] = ctx["mer"][str(v["id"])]
+    if ctx.get("popularite", {}).get(str(v["id"])):
+        donnees["popularite"] = ctx["popularite"][str(v["id"])]
+    if ctx.get("carburants", {}).get(str(v["id"])):
+        donnees["carburants"] = dict(ctx["carburants"][str(v["id"])], maj=ctx.get("carburants_maj", "")[:10])
     if len(ctx.get("pop_hist", {}).get(str(v["id"])) or []) >= 2:
         donnees["population_hist"] = ctx["pop_hist"][str(v["id"])][-15:]
     if meteo:
@@ -2789,6 +2995,18 @@ def main():
     ctx["risques"] = archives_risques()  # séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
     ctx["compteur"]["archives"]["seismes"], ctx["compteur"]["archives"]["volcans"] = ctx["risques"]["n_s"], ctx["risques"]["n_v"]
     ctx["compteur"]["informations"] += 5 * ctx["risques"]["n_s"] + 4 * ctx["risques"]["n_v"]
+    ctx["gdacs"], n_gd = archives_gdacs()  # alertes de catastrophes naturelles (GDACS, CC BY 4.0), 08/12/2026
+    ctx["compteur"]["archives"]["gdacs"] = n_gd
+    ctx["compteur"]["informations"] += 6 * n_gd
+    ctx["mer"], n_mer = archives_mer()  # température de la mer (NOAA OISST, libre), 08/12/2026
+    ctx["compteur"]["archives"]["mer_releves"] = n_mer
+    ctx["compteur"]["informations"] += n_mer
+    ctx["popularite"], n_pop_w = archives_popularite(villes)  # popularité (Wikimedia pageviews, CC0), 08/12/2026
+    ctx["compteur"]["archives"]["popularite_mois"] = n_pop_w
+    ctx["compteur"]["informations"] += n_pop_w
+    ctx["carburants"], ctx["carburants_maj"], n_carb = archives_carburants()  # prix des carburants (France), 08/12/2026
+    ctx["compteur"]["archives"]["carburants_points"] = n_carb
+    ctx["compteur"]["informations"] += 3 * n_carb
     ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
     ctx["compteur"]["archives"]["air_releves"] = n_air
     ctx["compteur"]["informations"] += 2 * n_air
@@ -2979,6 +3197,10 @@ def main():
                ("Open-Meteo", "https://open-meteo.com/", "Prévisions météo et archives quotidiennes", "CC BY 4.0"),
                ("NOAA GHCN-Daily", "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily", "Archives météo quotidiennes (relevés des stations)", "Domaine public"),
                ("Nager.Date", "https://date.nager.at/", "Jours fériés", "Données publiques"),
+               ("Prix des carburants en France (flux instantané)", "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree", "Prix des carburants des villes françaises", "Licence Ouverte 2.0"),
+               ("Wikimedia (statistiques de consultation)", "https://wikimedia.org/api/rest_v1/", "Popularité des villes (lectures de Wikipédia depuis 2015)", "CC0"),
+               ("NOAA OISST v2.1 (CoastWatch ERDDAP)", "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21NrtAgg.html", "Température de la mer des villes côtières", "Réutilisation libre (gouvernement des États-Unis)"),
+               ("GDACS (Commission européenne, Nations unies)", "https://www.gdacs.org/", "Alertes de catastrophes naturelles en cours et passées", "CC BY 4.0"),
                ("USGS Earthquake Catalog", "https://earthquake.usgs.gov/earthquakes/search/", "Séismes près de chaque ville depuis 1900", "Domaine public"),
                ("Wikidata (volcans du Global Volcanism Program)", "https://www.wikidata.org/wiki/Property:P1886", "Volcans actifs proches de chaque ville", "CC0"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
@@ -3018,7 +3240,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "volcans": "Volcans (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -3041,6 +3263,14 @@ def main():
         larch += f'<tr><td>Qualité de l’air des grandes villes (Open-Meteo)</td><td>chaque relevé, avec son heure, depuis le 7 décembre 2026</td><td>{nombre(2 * ar["air_releves"])}</td><td>fiche des grandes villes, section Météo</td></tr>'
     if ar.get("seismes"):
         larch += f'<tr><td>Séismes (catalogue de l’USGS)</td><td>magnitude 6 ou plus depuis 1900, 4,5 ou plus depuis décembre 2026, jamais retirés</td><td>{nombre(5 * ar["seismes"])}</td><td>fiche, section Séismes et volcans ; « séismes à Tokyo »</td></tr>'
+    if ar.get("gdacs"):
+        larch += f'<tr><td>Alertes de catastrophes naturelles (GDACS)</td><td>alertes orange et rouges depuis 2000, toutes les alertes depuis décembre 2026</td><td>{nombre(6 * ar["gdacs"])}</td><td>fiche, section Catastrophes naturelles ; « catastrophes naturelles au Japon »</td></tr>'
+    if ar.get("mer_releves"):
+        larch += f'<tr><td>Température de la mer des villes côtières (NOAA OISST)</td><td>un relevé par jour depuis décembre 2026</td><td>{nombre(ar["mer_releves"])}</td><td>fiche des villes côtières ; « température de la mer à Nice »</td></tr>'
+    if ar.get("popularite_mois"):
+        larch += f'<tr><td>Popularité de chaque ville (lectures de son article Wikipédia, Wikimedia)</td><td>mois par mois depuis juillet 2015</td><td>{nombre(ar["popularite_mois"])}</td><td>fiche, section Popularité ; « popularité de Rome »</td></tr>'
+    if ar.get("carburants_points"):
+        larch += f'<tr><td>Prix des carburants des villes françaises (flux officiel)</td><td>prix médians de chaque jour depuis le 8 décembre 2026</td><td>{nombre(3 * ar["carburants_points"])}</td><td>fiche des villes françaises ; « prix du gazole à Lyon »</td></tr>'
     if ar.get("volcans"):
         larch += f'<tr><td>Volcans actifs (Wikidata)</td><td>{nombre(ar["volcans"])} volcans, jamais retirés</td><td>{nombre(4 * ar["volcans"])}</td><td>fiche, section Séismes et volcans ; « volcans près de Naples »</td></tr>'
     if ar.get("feries_jours"):

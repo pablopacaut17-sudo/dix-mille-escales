@@ -1,0 +1,55 @@
+# Popularité des villes (08/12/2026, nouvelles sources gratuites) : lectures mensuelles de l'article Wikipédia de chaque
+# ville depuis juillet 2015 (Wikimedia pageviews, CC0, sans clé), ajoutées à la branche « archives » (popularite/).
+# 15 000 villes par passage : les villes jamais relevées d'abord, puis le nouveau mois complet de chacune.
+name: Popularité
+
+on:
+  schedule:
+    - cron: "41 1 * * *"
+  workflow_dispatch:
+    inputs:
+      villes:
+        description: "Nombre de villes à relever (défaut 15000)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: { group: archives, cancel-in-progress: false }
+
+env:
+  DME_DONNEES: ${{ github.workspace }}/donnees
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  popularite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Table GeoNames → Wikidata (branche donnees-encyclopedie, un seul fichier)
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch donnees-encyclopedie "$URL" .enc
+          cd .enc && git sparse-checkout set --no-cone /encyclo/_qid.json && git checkout --quiet donnees-encyclopedie
+          mkdir -p "$DME_DONNEES/encyclo" && cp encyclo/_qid.json "$DME_DONNEES/encyclo/" && cd .. && rm -rf .enc
+      - name: Branche des archives (seulement popularite/)
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
+          cd arch && git sparse-checkout set --no-cone /popularite/ && git checkout --quiet archives
+      - name: Lectures Wikipédia (Wikimedia pageviews, CC0)
+        timeout-minutes: 200
+        run: python3 robots/robot_popularite.py --dossier arch --villes "${{ inputs.villes || 15000 }}"
+      - name: Enregistrer (ajout, sans réécrire le passé)
+        run: |
+          cd arch
+          git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
+          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Popularité des villes (lectures Wikipédia, Wikimedia CC0) du $(date -u +%F)")
+          for i in 1 2 3; do git push --quiet origin archives && break; git pull --quiet --rebase origin archives; done
+      - name: Journal (page « État des robots » et surveillance)
+        if: always()
+        run: python3 robots/sauver.py --branche donnees-popularite --chemins journal/popularite.json
