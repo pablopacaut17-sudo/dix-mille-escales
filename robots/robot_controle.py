@@ -276,7 +276,7 @@ def controler_encyclo(R, V, dossier):
             elif pv.get("an") and pv["an"] < 2000:
                 R.alerte("populations", nom, f"population de la ville datée de {pv['an']}".replace(",", " "))
         if v and v.get("population", 0) >= 100000 and not d.get("wikipedia") and d.get("qid"):
-            sans_article.append((v["population"], nom, d["qid"]))
+            sans_article.append((v["population"], nom, d["qid"], (d.get("wikipedia_autre") or {}).get("langue")))
         # Ville rattachée à une place, un quartier ou une butte qui partage son identifiant GeoNames (« Paris 09 Opéra »
         # → place de l'Opéra) : robot_noms version 2 les fait passer après (chasseur d'erreurs, 01/12/2026)
         if v and v.get("population", 0) >= 5000 and re.match(r"(place|rue|avenue|boulevard|square|gare|butte|parc|pont)\b", d.get("description") or "", re.I):
@@ -298,8 +298,11 @@ def controler_encyclo(R, V, dossier):
         for k, t in (wp.get("sections") or {}).items():
             if isinstance(t, str) and not t.strip():
                 R.alerte("textes", nom, f"section « {k} » vide (rien n'est affiché : masqué)")
-    for pop, nom, q in sorted(sans_article, reverse=True):
-        R.alerte("encyclopedie_sans_article", nom, f"{pop:,} habitants, élément Wikidata {q} sans article Wikipédia".replace(",", " "))
+    for pop, nom, q, autre in sorted(sans_article, key=lambda x: -x[0]):
+        # build.py : sans aucun article, rien de l'élément n'est montré ; avec un article dans une autre langue, il est
+        # affiché comme tel (08/12/2026)
+        suite = f" (article Wikipédia en « {autre} » affiché à la place)" if autre else " (rien de cet élément n'est affiché : masqué par build.py)"
+        R.alerte("encyclopedie_sans_article", nom, f"{pop:,} habitants, élément Wikidata {q} sans article Wikipédia en français".replace(",", " ") + suite)
 
 
 # ---------------------------------------------------------------- lieux

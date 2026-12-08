@@ -781,7 +781,9 @@ def populations(v, enc):
 
 
 def texte_population(po):
-    t = f'{nombre(po["ville"])} habitants' + (f' ({po["an"]})' if po.get("an") else "")
+    # Chiffre d'avant 2000 (Ouzbékistan, Azerbaïdjan : recensement soviétique de 1989) : dit comme tel (08/12/2026)
+    an_ = po.get("an")
+    t = f'{nombre(po["ville"])} habitants' + ((f' ({an_}, dernier chiffre connu)' if isinstance(an_, int) and an_ < 2000 else f' ({an_})') if an_ else "")
     return t + (f', ≈ {nombre(po["agglo"])} avec l’agglomération' if po.get("agglo") else "")
 
 
@@ -1314,7 +1316,12 @@ def page_ville(v, ctx):
     if corr_v:
         enc = dict(enc, **{k: x for k, x in corr_v.items() if not k.startswith("_")})
         enc = {k: x for k, x in enc.items() if x is not None}
-    if not corr_v and v.get("population", 0) >= 5000 and re.match(r"(place|rue|avenue|boulevard|square|gare|butte|parc|pont)\b", enc.get("description") or "", re.I):
+    if not corr_v and v.get("population", 0) >= 100000 and enc.get("qid") and not enc.get("wikipedia") and not enc.get("wikipedia_autre"):
+        # Grande ville rattachée à un élément Wikidata sans aucun article Wikipédia (Puyang, 3,6 millions d'habitants →
+        # « sous-district chinois ») : élément secondaire presque à coup sûr ; rien n'en est montré (même règle que
+        # robot_controle « encyclopedie_sans_article », chantier Fiabilité, 08/12/2026)
+        enc = {}
+    elif not corr_v and v.get("population", 0) >= 5000 and re.match(r"(place|rue|avenue|boulevard|square|gare|butte|parc|pont)\b", enc.get("description") or "", re.I):
         # Élément Wikidata d'une gare, d'une place, d'un parc… et non de la ville (même règle que robot_controle,
         # « encyclopedie_mauvais_element ») : rien de cet élément n'est montré tant que robot_encyclopedie ne l'a pas
         # rattachée au bon (chantier Fiabilité, masquage automatique des données signalées, 07/12/2026)
