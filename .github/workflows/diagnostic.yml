@@ -16,25 +16,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Photos aux alentours
+        timeout-minutes: 8
         run: |
           mkdir -p diag
-          cd robots && python3 - > ../diag/res.txt 2>&1 <<'PYEOF' || true
+          curl -sS -m 30 -A "DixMilleEscales/1.0 (https://pablopacaut17-sudo.github.io/dix-mille-escales/)" "https://commons.wikimedia.org/w/api.php?action=query&generator=geosearch&ggscoord=46.78|4.85&ggsradius=10000&ggsnamespace=6&ggslimit=50&prop=imageinfo|coordinates&iiprop=url|size|mime|extmetadata&iiurlwidth=800&iiextmetadatafilter=Artist|LicenseShortName|ImageDescription&format=json&formatversion=2" -w "\nHTTP %{http_code} %{time_total}s\n" | tail -c 1500 > diag/curl.txt 2>&1 || true
+          cd robots && timeout 300 python3 -u - > ../diag/res.txt 2>&1 <<'PYEOF' || true
           import json, random, time, sys
           sys.argv = ["x"]
           import robot_photos as r
           V = json.load(open("../data/villes.json"))
           petites = [v for v in V if v["population"] < 8000]
           random.seed(8)
-          lot = random.sample(petites, 60)
+          lot = random.sample(petites, 25)
           avec = 0; t0 = time.time()
           for v in lot:
+              t1 = time.time()
               ph = r.photos_proches(v)
               avec += bool(ph)
-              print(v["slug"], v["population"], len(ph), [(x["km"], x["t"][:50], x["l"]) for x in ph[:3]])
-              time.sleep(0.4)
+              print(v["slug"], v["population"], len(ph), round(time.time() - t1, 1), "s", [(x["km"], x["t"][:50], x["l"]) for x in ph[:3]], flush=True)
           print("villes avec photos", avec, "sur", len(lot), "en", round(time.time() - t0), "s")
           PYEOF
-          echo "code $?"
-          cat ../diag/res.txt | tail -70
-          cd ../diag && git init -q && git checkout -q -b diag-photos-res && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
+          cd ../diag && cat curl.txt res.txt | tail -60
+          git init -q && git checkout -q -b diag-photos-res && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diag-photos-res:diag-photos-res
