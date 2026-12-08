@@ -116,6 +116,16 @@
     if (d.population_hist && d.population_hist.length >= 2) { var PH = d.population_hist; h += sec('population-histoire', 'La population au fil du temps', '<div class="table-scroll"><table><thead><tr><th>Année</th><th>Habitants</th><th>Évolution</th></tr></thead><tbody>'
       + PH.map(function (x, k) { var e = k ? (x[1] >= PH[k - 1][1] ? '+' : '−') + String(Math.round(Math.abs(x[1] / PH[k - 1][1] - 1) * 1000) / 10).replace('.', ',') + ' %' : ''; return '<tr><td>' + x[0] + '</td><td class="num">' + String(x[1]).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') + '</td><td class="num">' + e + '</td></tr>'; }).join('')
       + '</tbody></table></div><p class="note">Archives du guide : recensements et estimations datés de Wikidata (CC0), gardés même quand une valeur plus récente arrive. Demandez par exemple « population en 1990 » dans la boîte à questions.</p>'); }
+    // Séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026 : même rendu que risques_html() de build.py
+    if (d.risques) {
+      var RQ = d.risques, mg = function (m) { return String(m).replace('.', ','); }, df = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4); }, hq = '';
+      if (RQ.seismes) hq += '<p class="lead">' + nb(RQ.seismes_n) + ' séisme' + (RQ.seismes_n > 1 ? 's' : '') + ' de magnitude 6 ou plus depuis 1900 à moins de 300 km de la ville' + (RQ.seismes_n > 1 ? '. Les plus forts :' : ' :') + '</p><div class="table-scroll"><table><thead><tr><th>Date</th><th>Magnitude</th><th>Distance</th><th>Profondeur</th></tr></thead><tbody>'
+        + RQ.seismes.map(function (s) { return '<tr><td>' + df(s[0]) + '</td><td><b>' + mg(s[1]) + '</b></td><td>' + s[2] + ' km</td><td>' + s[3] + ' km</td></tr>'; }).join('') + '</tbody></table></div>';
+      else hq += '<p class="lead">Aucun séisme de magnitude 6 ou plus recensé depuis 1900 à moins de 300 km.</p>';
+      if (RQ.recents) hq += '<p>Séismes ressentis possibles ces 12 derniers mois (magnitude 4,5 ou plus, à moins de 250 km) : ' + RQ.recents.map(function (s) { return df(s[0]) + ', magnitude ' + mg(s[1]) + ' à ' + s[2] + ' km'; }).join(' ; ') + '.</p>';
+      if (RQ.volcans) hq += '<p>Volcans actifs depuis la dernière glaciation à moins de 150 km :</p><ul>' + RQ.volcans.map(function (x) { return '<li><a href="https://volcano.si.edu/volcano.cfm?vn=' + E(x[4]) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : '') + '</li>'; }).join('') + '</ul>';
+      h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+    }
     if (d.climat) {
       var tmax = Math.max.apply(null, d.climat.map(function (m) { return m.tmax || 0; })), bas = Math.min(0, Math.min.apply(null, d.climat.map(function (m) { return m.tmin || 0; })));
       var best = d.meilleurs_mois || [];

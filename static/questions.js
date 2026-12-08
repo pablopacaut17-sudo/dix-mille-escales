@@ -893,6 +893,15 @@
     if (a(/(indicatif|telephone)/)) return 'L’indicatif téléphonique est le <b>' + E(d.indicatif) + '</b> (' + E(d.pays) + ').';
     if (a(/capitale/)) return d.capitale === d.nom ? E(d.nom) + ' est la capitale du pays (' + E(d.pays) + ').' : 'La capitale du pays (' + E(d.pays) + ') est <b>' + E(d.capitale) + '</b>.';
     if (a(/ (maire|dirige)/)) return d.maire ? 'Le maire ' + deV(d.nom) + ' est <b>' + E(d.maire) + '</b> (source Wikidata).' : manque(d, 'le nom du maire');
+    // Séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
+    if (a(/(seisme|tremblement|sismi|volcan|eruption)/)) {
+      var RQ = d.risques || {}, mgq = function (m) { return String(m).replace('.', ','); }, dq = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4); };
+      if (a(/(volcan|eruption)/)) return RQ.volcans ? 'Volcans actifs depuis la dernière glaciation à moins de 150 km ' + deV(d.nom) + ' :' + liste(RQ.volcans, function (x) { return '<b>' + E(x[0]) + '</b> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : ''); }) + 'Source : Wikidata (CC0), d’après le Global Volcanism Program du Smithsonian.' + lien(d, 'seismes-volcans', 'Voir la fiche')
+        : 'Aucun volcan actif recensé à moins de 150 km ' + deV(d.nom) + ' (Wikidata, d’après le Global Volcanism Program du Smithsonian).';
+      return RQ.seismes ? '<b>' + nb(RQ.seismes_n) + ' séisme' + (RQ.seismes_n > 1 ? 's' : '') + '</b> de magnitude 6 ou plus depuis 1900 à moins de 300 km ' + deV(d.nom) + (RQ.seismes_n > 1 ? '. Les plus forts :' : ' :') + liste(RQ.seismes, function (s) { return dq(s[0]) + ' : magnitude <b>' + mgq(s[1]) + '</b>, à ' + s[2] + ' km'; })
+          + (RQ.recents ? 'Ces 12 derniers mois (magnitude 4,5 ou plus, moins de 250 km) : ' + RQ.recents.map(function (s) { return dq(s[0]) + ', ' + mgq(s[1]); }).join(' ; ') + '. ' : '') + 'Source : catalogue de l’USGS (domaine public).' + lien(d, 'seismes-volcans', 'Voir la fiche')
+        : 'Aucun séisme de magnitude 6 ou plus recensé depuis 1900 à moins de 300 km ' + deV(d.nom) + (RQ.recents ? '. Ces 12 derniers mois : ' + RQ.recents.map(function (s) { return dq(s[0]) + ', magnitude ' + mgq(s[1]) + ' à ' + s[2] + ' km'; }).join(' ; ') : '') + ' (catalogue de l’USGS, domaine public).';
+    }
     if (a(/(altitude|hauteur)/)) return d.altitude_m != null ? E(d.nom) + ' est à environ <b>' + nb(d.altitude_m) + ' m</b> d’altitude.' : manque(d, 'l’altitude');
     if (a(/(superficie|surface|km2)/)) return d.superficie_km2 ? E(d.nom) + ' s’étend sur <b>' + virg(d.superficie_km2) + ' km²</b>.' : manque(d, 'la superficie');
     if (a(/jumel/)) return d.jumelages ? E(d.nom) + ' est jumelée avec : ' + E(d.jumelages.join(', ')) + '.' : manque(d, 'les jumelages');

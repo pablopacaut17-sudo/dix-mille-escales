@@ -1038,6 +1038,94 @@ def archives_air(jours=7):
     return {g: sorted(l) for g, l in res.items() if l}, n
 
 
+SEISME_KM, SEISME_RECENT_KM, VOLCAN_KM = 300, 250, 150  # rayons de recherche autour de chaque ville
+
+
+def archives_risques():
+    """Séismes (robot_seismes.py, USGS, domaine public) et volcans (robot_volcans.py, Wikidata CC0), branche « archives »
+    copiée dans DONNEES/archives/{seismes,volcans} : index par case de 1° × 1° pour la recherche autour des villes."""
+    grille_s, grille_v, n_s, n_v = {}, {}, 0, 0
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "seismes", "catalogue.json.gz"), "rt", encoding="utf-8") as f:
+            for sid, s in (json.load(f).get("seismes") or {}).items():
+                grille_s.setdefault((math.floor(s[1]), math.floor(s[2])), []).append(s)
+                n_s += 1
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "volcans", "volcans.json.gz"), "rt", encoding="utf-8") as f:
+            for q, x in (json.load(f).get("volcans") or {}).items():
+                grille_v.setdefault((math.floor(x["lat"]), math.floor(x["lon"])), []).append(x)
+                n_v += 1
+    except (OSError, ValueError, TypeError, KeyError):
+        pass
+    return {"s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v}
+
+
+def _autour(grille, lat, lon, km):
+    dl = int(km / 111) + 1
+    dlon = min(180, int(km / (111 * max(0.05, math.cos(math.radians(lat))))) + 1)
+    la0, lo0 = math.floor(lat), math.floor(lon)
+    for i in range(la0 - dl, la0 + dl + 1):
+        for j in range(lo0 - dlon, lo0 + dlon + 1):
+            yield from grille.get((i, ((j + 180) % 360) - 180), ())
+
+
+def risques_ville(v, ctx):
+    """{"seismes": [[date, magnitude, km, profondeur], …] (les plus forts, M6+ à moins de SEISME_KM km depuis 1900),
+    "seismes_n": nombre, "recents": […] (M4,5+ à moins de SEISME_RECENT_KM km, 12 derniers mois), "volcans": [[nom, km,
+    altitude, type, n° GVP], …]} ou {} quand il n'y a rien."""
+    r = ctx.get("risques")
+    if not r or not (r["n_s"] or r["n_v"]):
+        return {}
+    p, res = (v["lat"], v["lon"]), {}
+    forts, recents, lim = [], [], (date.today() - timedelta(days=365)).isoformat()
+    for s in _autour(r["s"], v["lat"], v["lon"], SEISME_KM):
+        d = dist(p, (s[1], s[2]))
+        if s[3] >= 6 and d <= SEISME_KM:
+            forts.append([s[0][:10], s[3], round(d), s[4]])
+        if s[0][:10] >= lim and d <= SEISME_RECENT_KM:
+            recents.append([s[0][:10], s[3], round(d), s[4]])
+    if forts:
+        res["seismes_n"] = len(forts)
+        res["seismes"] = sorted(forts, key=lambda x: (-x[1], x[2]))[:6]
+    if recents:
+        res["recents"] = sorted(recents, reverse=True)[:5]
+    vol = []
+    for x in _autour(r["v"], v["lat"], v["lon"], VOLCAN_KM):
+        d = dist(p, (x["lat"], x["lon"]))
+        if d <= VOLCAN_KM:
+            vol.append([x["nom"], round(d), x.get("alt"), (x.get("types") or [""])[0], x.get("gvp", "")])
+    if vol:
+        res["volcans"] = sorted(vol, key=lambda x: x[1])[:5]
+    return res
+
+
+def risques_html(nom, rq):
+    """Section « Séismes et volcans » (même rendu que fiche.js)."""
+    h = '<section class="block" id="seismes-volcans"><h2>Séismes et volcans</h2>'
+    mag = lambda m: str(m).replace(".", ",")
+    if rq.get("seismes"):
+        h += (f'<p class="lead">{nombre(rq["seismes_n"])} séisme{"s" if rq["seismes_n"] > 1 else ""} de magnitude 6 ou plus '
+              f'depuis 1900 à moins de {SEISME_KM} km de la ville{". Les plus forts :" if rq["seismes_n"] > 1 else " :"}</p><div class="table-scroll"><table><thead><tr>'
+              '<th>Date</th><th>Magnitude</th><th>Distance</th><th>Profondeur</th></tr></thead><tbody>'
+              + "".join(f'<tr><td>{date_fr(s[0])}</td><td><b>{mag(s[1])}</b></td><td>{s[2]} km</td><td>{s[3]} km</td></tr>' for s in rq["seismes"])
+              + '</tbody></table></div>')
+    elif rq.get("volcans") or rq.get("recents"):
+        h += f'<p class="lead">Aucun séisme de magnitude 6 ou plus recensé depuis 1900 à moins de {SEISME_KM} km.</p>'
+    if rq.get("recents"):
+        h += (f'<p>Séismes ressentis possibles ces 12 derniers mois (magnitude 4,5 ou plus, à moins de {SEISME_RECENT_KM} km) : '
+              + " ; ".join(f'{date_fr(s[0])}, magnitude {mag(s[1])} à {s[2]} km' for s in rq["recents"]) + '.</p>')
+    if rq.get("volcans"):
+        h += (f'<p>Volcans actifs depuis la dernière glaciation à moins de {VOLCAN_KM} km :</p><ul>'
+              + "".join(f'<li><a href="https://volcano.si.edu/volcano.cfm?vn={E(x[4])}" target="_blank" rel="noopener">{E(x[0])}</a>'
+                        f' : {x[1]} km' + (f', {nombre(x[2])} m' if x[2] is not None else "") + (f', {E(x[3])}' if x[3] else "") + '</li>'
+                        for x in rq["volcans"]) + '</ul>')
+    return (h + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. '
+            'Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). '
+            'Demandez par exemple « séismes à ' + E(nom) + ' » dans la boîte à questions.</p></section>')
+
+
 def air_passe_html(l):
     """« La qualité de l'air relevée ces derniers jours » : par jour, le meilleur et le pire relevé."""
     par_jour = {}
@@ -1584,6 +1672,9 @@ def page_ville(v, ctx):
     ph = ctx.get("pop_hist", {}).get(str(v["id"]))
     if ph and len(ph) >= 2:
         corps.append(population_hist_html(ph))
+    rq_ = risques_ville(v, ctx)  # séismes (USGS) et volcans (Wikidata), 08/12/2026
+    if rq_:
+        corps.append(risques_html(v["nom"], rq_))
     if clim.get("mois"):
         mois = clim["mois"]
         best = meilleurs_mois(mois)
@@ -1909,6 +2000,9 @@ def page_ville(v, ctx):
            for x in ((lire(f"fetes/{v['id']}.json") or {}).get("fetes") or []) if x.get("qid") in ctx.get("fetes_ed", {})]
     if fh_:
         donnees["fetes_hist"] = fh_[:10]  # éditions passées des festivals (boîte à questions), 08/12/2026
+    rq_ = risques_ville(v, ctx)
+    if rq_:
+        donnees["risques"] = rq_  # séismes et volcans proches (fiche.js, boîte à questions), 08/12/2026
     if len(ctx.get("pop_hist", {}).get(str(v["id"])) or []) >= 2:
         donnees["population_hist"] = ctx["pop_hist"][str(v["id"])][-15:]
     if meteo:
@@ -2692,6 +2786,9 @@ def main():
     ctx["compteur"]["archives"]["fetes_editions"] = sum(len(x) for x in ctx["fetes_ed"].values())
     ctx["compteur"]["archives"]["fetes_suivis"] = len(fetes_vus)
     ctx["compteur"]["informations"] += 3 * ctx["compteur"]["archives"]["fetes_editions"] + 3 * len(fetes_vus)
+    ctx["risques"] = archives_risques()  # séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
+    ctx["compteur"]["archives"]["seismes"], ctx["compteur"]["archives"]["volcans"] = ctx["risques"]["n_s"], ctx["risques"]["n_v"]
+    ctx["compteur"]["informations"] += 5 * ctx["risques"]["n_s"] + 4 * ctx["risques"]["n_v"]
     ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
     ctx["compteur"]["archives"]["air_releves"] = n_air
     ctx["compteur"]["informations"] += 2 * n_air
@@ -2882,6 +2979,8 @@ def main():
                ("Open-Meteo", "https://open-meteo.com/", "Prévisions météo et archives quotidiennes", "CC BY 4.0"),
                ("NOAA GHCN-Daily", "https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily", "Archives météo quotidiennes (relevés des stations)", "Domaine public"),
                ("Nager.Date", "https://date.nager.at/", "Jours fériés", "Données publiques"),
+               ("USGS Earthquake Catalog", "https://earthquake.usgs.gov/earthquakes/search/", "Séismes près de chaque ville depuis 1900", "Domaine public"),
+               ("Wikidata (volcans du Global Volcanism Program)", "https://www.wikidata.org/wiki/Property:P1886", "Volcans actifs proches de chaque ville", "CC0"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
                ("Wikidata", "https://www.wikidata.org/", "Fondation, événements, maires, jumelages, patrimoine, personnalités", "CC0"),
@@ -2919,7 +3018,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "volcans": "Volcans (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -2940,6 +3039,10 @@ def main():
                   f'au {date_fr(ar["meteo_dernier"])}</td><td>{nombre(ar.get("meteo_informations", 0))}</td><td>« quel temps faisait-il à Lyon le 3 décembre ? »</td></tr>')
     if ar.get("air_releves"):
         larch += f'<tr><td>Qualité de l’air des grandes villes (Open-Meteo)</td><td>chaque relevé, avec son heure, depuis le 7 décembre 2026</td><td>{nombre(2 * ar["air_releves"])}</td><td>fiche des grandes villes, section Météo</td></tr>'
+    if ar.get("seismes"):
+        larch += f'<tr><td>Séismes (catalogue de l’USGS)</td><td>magnitude 6 ou plus depuis 1900, 4,5 ou plus depuis décembre 2026, jamais retirés</td><td>{nombre(5 * ar["seismes"])}</td><td>fiche, section Séismes et volcans ; « séismes à Tokyo »</td></tr>'
+    if ar.get("volcans"):
+        larch += f'<tr><td>Volcans actifs (Wikidata)</td><td>{nombre(ar["volcans"])} volcans, jamais retirés</td><td>{nombre(4 * ar["volcans"])}</td><td>fiche, section Séismes et volcans ; « volcans près de Naples »</td></tr>'
     if ar.get("feries_jours"):
         larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
     if ar.get("fetes_suivis"):
