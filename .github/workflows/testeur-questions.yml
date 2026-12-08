@@ -3,7 +3,7 @@ name: Robot testeur (questions au site en ligne)
 # comme un visiteur sur téléphone. Réponse fausse ou à côté → signalement GitHub « robot-testeur ».
 on:
   schedule:
-    - cron: "4 8 * * *"
+    - cron: "4 1-23/3 * * *" # 08/12/2026 : toutes les 3 h (contrôle en continu)
   workflow_dispatch:
     inputs:
       hasard: { description: "Nombre de questions tirées au hasard", required: false, default: "40" }

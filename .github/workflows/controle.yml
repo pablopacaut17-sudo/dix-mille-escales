@@ -7,7 +7,7 @@ name: Robot de contrôle (données et boîte à questions)
 
 on:
   schedule:
-    - cron: "20 6 * * *"
+    - cron: "20 */3 * * *" # 08/12/2026 : toutes les 3 h (contrôle en continu)
   workflow_dispatch:
 
 permissions:
