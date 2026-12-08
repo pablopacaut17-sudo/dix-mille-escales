@@ -30,10 +30,23 @@ def lire(chemin, defaut):
         return defaut
 
 
-def annee_nager(cc, y, demo):
+def pays_nager(demo):
+    """Pays couverts par Nager.Date (les autres répondent 404 : on ne les demande pas). None si la liste ne vient pas."""
+    if demo:
+        return {"FR", "JP"}
+    brut = c.http("https://date.nager.at/api/v3/AvailableCountries", essais=3, delai=10)
+    try:
+        return {p["countryCode"] for p in json.loads(brut)}
+    except (TypeError, ValueError, KeyError):
+        return None
+
+
+def annee_nager(cc, y, demo, couverts=None):
     """Jours fériés nationaux de l'année y, ou None si la source ne répond pas ; [] si le pays n'est pas couvert."""
     if cc in OUTRE_MER:
         return feries_france(y, OUTRE_MER[cc])
+    if couverts is not None and cc not in couverts:
+        return []
     if demo:
         return [{"date": f"{y}-01-01", "nom": "New Year's Day", "nom_local": "Jour de l'an"}]
     brut = c.http(f"https://date.nager.at/api/v3/PublicHolidays/{y}/{cc}", essais=2, delai=10)
@@ -71,29 +84,51 @@ def main():
         for y, l in par_an.items():
             if y not in archives[cc]["annees"]:
                 archives[cc]["annees"][y] = sorted(l, key=lambda x: x["date"]); ajouts += len(l)
-    # 2. Rattrapage du passé
+    # 2. Rattrapage du passé. Correction du 08/12/2026 : Nager.Date répond 404 pour les pays qu'il ne couvre pas,
+    # ce qui comptait comme un refus et bloquait tout le rattrapage (« années rattrapées : aucune »). Les pays non
+    # couverts sont maintenant écartés d'avance, et un pays qui ne répond pas est noté « à reprendre » au lieu de
+    # bloquer l'année : il est redemandé au passage suivant.
     etat_ = os.path.join(base, "etat.json")
     etat = lire(etat_, {})
     prochaine = int(etat.get("prochaine") or date.today().year - 1)
+    couverts = pays_nager(a.demo)
     fait, refus = [], 0
-    for y in range(prochaine, max(PLANCHER, prochaine - a.annees + 1) - 1, -1):
-        complet = True
-        for cc in pays:
-            if str(y) in archives[cc]["annees"]:
+    a_reprendre = {k: v for k, v in (etat.get("a_reprendre") or {}).items()}
+    # D'abord les trous laissés par les passages précédents
+    for y, liste in list(a_reprendre.items()):
+        reste = []
+        for cc in liste:
+            if cc not in archives or y in archives[cc]["annees"]:
                 continue
-            l = annee_nager(cc, y, a.demo)
+            l = annee_nager(cc, int(y), a.demo, couverts)
             if l is None:
-                complet = False; refus += 1
-                if refus >= 10:
-                    break
-                continue
-            archives[cc]["annees"][str(y)] = sorted(l, key=lambda x: x["date"]); ajouts += len(l)
-            if not a.demo:
-                time.sleep(0.3)
-        if not complet:
-            break
-        fait.append(y)
-        prochaine = y - 1
+                reste.append(cc); continue
+            archives[cc]["annees"][y] = sorted(l, key=lambda x: x["date"]); ajouts += len(l)
+        if reste:
+            a_reprendre[y] = reste
+        else:
+            a_reprendre.pop(y, None)
+    if couverts is not None:
+        for y in range(prochaine, max(PLANCHER, prochaine - a.annees + 1) - 1, -1):
+            manque = []
+            for cc in pays:
+                if str(y) in archives[cc]["annees"]:
+                    continue
+                l = annee_nager(cc, y, a.demo, couverts)
+                if l is None:
+                    manque.append(cc); refus += 1
+                    continue
+                if l:
+                    archives[cc]["annees"][str(y)] = sorted(l, key=lambda x: x["date"]); ajouts += len(l)
+                if not a.demo and cc in couverts:
+                    time.sleep(0.3)
+            if len(manque) > 30:  # la source ne répond plus : on reprendra cette année au prochain passage
+                break
+            if manque:
+                a_reprendre[str(y)] = manque
+            fait.append(y)
+            prochaine = y - 1
+    etat["a_reprendre"] = a_reprendre
     for cc, d in archives.items():
         if d["annees"]:
             d["annees"] = dict(sorted(d["annees"].items()))

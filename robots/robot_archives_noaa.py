@@ -30,7 +30,7 @@ from datetime import date, timedelta
 import commun as c
 
 RAYON_KM = 25          # au-delà, le temps de la station ne dit plus grand-chose de celui de la ville
-JOURS = 10             # fenêtre repassée chaque jour (retards de transmission des stations)
+JOURS = 30             # fenêtre repassée chaque jour (retards de transmission des stations : certaines envoient avec plus d’une semaine de retard ; 08/12/2026 : 10 → 30, les jours du 02 au 05/12 restaient à moitié vides)
 CHAMPS = ["tmax_c", "tmin_c", "pluie_mm", "vent_max_kmh", "soleil_h"]  # mêmes champs que robot_archives_meteo.py
 MIROIRS = ["https://noaa-ghcn-pds.s3.amazonaws.com/{chemin}",                      # NOAA Open Data (AWS)
            "https://www.ncei.noaa.gov/pub/data/ghcn/daily/{chemin}"]              # NCEI
