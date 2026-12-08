@@ -1341,6 +1341,15 @@ def page_ville(v, ctx):
         enc = {k: x for k, x in enc.items() if k != "fondation"}  # « fondée en 3000 » (même règle que robot_controle)
     guide = lire_gz(f"guides/{v['id']}.json.gz") or {}
     gs = guide.get("sections", {})
+    # Introduction de l'article Wikivoyage : collectée par robot_guides mais jamais affichée (audit « toute donnée
+    # lisible », 08/12/2026) : placée en tête de « Comprendre », ou seule sous ce titre, sauf si le texte la reprend déjà
+    intro_g = " ".join((guide.get("intro") or "").split())
+    if intro_g and len(intro_g) >= 40:
+        comp = gs.get("comprendre") if isinstance(gs.get("comprendre"), dict) else None
+        if not comp:
+            gs = dict(gs, comprendre={"texte": intro_g})
+        elif intro_g[:60] not in " ".join((comp.get("texte") or "").split()):
+            gs = dict(gs, comprendre=dict(comp, texte=intro_g + "\n\n" + (comp.get("texte") or "")))
     aeros = ctx["aeroports"].get(str(v["id"]), [])
     clim = (lire(f"climat/{v['id']}.json") or {})
     if clim.get("source") == "NASA POWER" and clim.get("methode") != "T2M±T2M_RANGE/2":
