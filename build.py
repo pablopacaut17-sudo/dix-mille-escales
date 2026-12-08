@@ -1847,6 +1847,8 @@ def page_ville(v, ctx):
     cpt["textes"] += len(wps) + (1 if wp.get("resume") else 0)
     cpt["photos"] += (1 if enc.get("photo") else 0) + dec_html.count("<figure>")
     cpt["villes_enrichies"] += 1 if (tous or enc) else 0
+    cpt["villes_pauvres"] = cpt.get("villes_pauvres", 0) + (1 if total_infos < 10000 else 0)  # petites villes (08/12/2026)
+    cpt["wikipedia_autre"] = cpt.get("wikipedia_autre", 0) + (1 if 'id="wikipedia-autre"' in dec_html else 0)
 
     desc = f"Guide de voyage de {v['nom']} ({nom_pays}) : lieux à voir, où manger, où dormir, météo, jours fériés et infos pratiques."
     if v["niveau"] == "phare" and (wps or gs or wp):
