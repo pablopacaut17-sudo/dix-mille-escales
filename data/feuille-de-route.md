@@ -1,5 +1,16 @@
 # Feuille de route de Dix Mille Escales
 
+
+## [ ] **NOUVELLES SOURCES GRATUITES (demande de Pablo du 08/12/2026 au soir : « trouve toutes les sources et inclus-les »)**
+Pour chacune : robot (schedule + workflow_dispatch, battement), historique gardé, affichage lisible sur les fiches, crédit et licence affichés. Vérifier la licence avant d'intégrer ; si une source n'est pas libre ou exige une clé/inscription, la noter « écartée » avec la raison. Ne pas dépasser le quota gratuit d'Open-Meteo (déjà plein).
+- [ ] Séismes notables près de chaque ville depuis 1900 (USGS, domaine public).
+- [ ] Volcans proches et éruptions historiques (NOAA NCEI / Smithsonian via Wikidata, domaine public / CC0).
+- [ ] Alertes de catastrophes naturelles en cours et passées par pays (GDACS, Commission européenne, réutilisation libre).
+- [ ] Popularité de chaque ville (pages vues Wikipédia, Wikimedia, CC0), historique mensuel depuis 2015.
+- [ ] Villes jumelées et personnalités nées dans la ville (Wikidata, CC0).
+- [ ] Température de la mer pour les villes côtières (NOAA OISST, domaine public), sans toucher au quota Open-Meteo.
+- [ ] Prix des carburants pour les villes françaises (data.gouv.fr, Licence Ouverte), avec historique.
+
 Chantiers demandés par Pablo le 27 novembre 2026 (« fais tout »). La tâche « Amélioration » du matin en réalise **un par
 jour** (point 3, avant toute autre idée), le teste, puis le coche ici avec la date et une ligne de bilan. Ordre conseillé.
 
