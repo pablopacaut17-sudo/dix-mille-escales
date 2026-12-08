@@ -7,6 +7,7 @@
   var root = document.body.getAttribute('data-root') || '';
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   var index = null, noms = null, paysNoms = null, cache = {};
@@ -866,6 +867,11 @@
       var p = a(/belge/) ? 'Passeport belge' : a(/suisse/) ? 'Passeport suisse' : a(/canad|quebec/) ? 'Passeport canadien' : 'Passeport français';
       return '<b>' + p + '</b> pour aller ' + aV(d.nom) + ' (' + E(d.pays) + ') : ' + E(d.formalites[p]) + '. '
         + liste(Object.keys(d.formalites).filter(function (k) { return k !== p; }), function (k) { return E(k) + ' : ' + E(d.formalites[k]); })
+        + (function () { // archives des formalités (08/12/2026) : changements gardés avec leur date
+          var h_ = (d.formalites_hist || []).filter(function (x) { return x[1] === p; });
+          if (h_.length < 2) return '';
+          return 'Changements relevés pour le ' + E(p.toLowerCase()) + ' : ' + h_.slice(0, -1).map(function (x) { return 'le ' + E(+x[0].slice(8, 10) + ' ' + MOIS_Q[+x[0].slice(5, 7) - 1] + ' ' + x[0].slice(0, 4)) + ', « ' + E(x[2]) + ' »'; }).join(' ; ') + ' (avant : « ' + E(h_[h_.length - 1][2]) + ' »). ';
+        })()
         + 'Vérifiez toujours avant de partir sur les Conseils aux voyageurs du ministère des Affaires étrangères.' + lien(d, 'formalites', 'Voir les formalités');
     }
     if (a(/(dangereu|danger|securi|risque|vigilance|attentat|est ce sur|est il sur|sans risque)/)) {
