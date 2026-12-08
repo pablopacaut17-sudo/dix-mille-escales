@@ -7,6 +7,11 @@ Sécurité, Santé, Aux environs… Repris par sections, avec lien vers l'articl
 Les villes sont retrouvées grâce à leur élément Wikidata (fichier encyclo/_qid.json du robot Encyclopédie).
 Rythme : villes phares tous les 30 jours, intermédiaires tous les 90 jours, autres tous les 180 jours.
 
+Petites villes (08/12/2026, chantier de Pablo) : sans article dans Wikivoyage en français, le robot garde l'introduction
+et quatre rubriques (voir, faire, manger, se loger) de l'article de Wikivoyage en anglais, présentés sur la fiche comme
+un texte non traduit, avec source et licence (champ « langue »: "en"). Les villes déjà vues sans article sont relues
+une fois (VERSION 2) pour cela.
+
   python3 robots/robot_guides.py --max-villes 5000
   python3 robots/robot_guides.py --demo
 """
@@ -16,6 +21,11 @@ import commun as c
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 WIKIVOYAGE = "https://fr.wikivoyage.org/w/api.php"
+WIKIVOYAGE_EN = "https://en.wikivoyage.org/w/api.php"
+VERSION = 2
+SECTIONS_EN = {"comprendre": ("understand",), "voir": ("see",), "faire": ("do",), "manger": ("eat",), "loger": ("sleep",)}
+GARDEES_EN = ("voir", "faire", "manger", "loger")
+LONGUEUR_EN = 700
 FREQUENCE = {"phare": 30, "intermediaire": 90, "autre": 180}
 LONGUEUR = {"phare": 9000, "intermediaire": 4500, "autre": 2500}
 SECTIONS = {  # clé -> titres possibles dans Wikivoyage (début du titre, sans accents)
@@ -47,7 +57,7 @@ def couper(t, n):
     return (x[:fin + 1] if fin > n * 0.6 else x) + " […]"
 
 
-def decouper(texte, maxi):
+def decouper(texte, maxi, rubriques=None):
     blocs = re.split(r"\n(==+)\s*(.*?)\s*==+\n", "\n" + texte)
     out = {}
     i = 1
@@ -59,7 +69,7 @@ def decouper(texte, maxi):
                 corps += "\n\n" + blocs[j + 1] + "\n" + blocs[j + 2]
                 j += 3
             t = sans_accents(titre)
-            for cle, mots in SECTIONS.items():
+            for cle, mots in (rubriques or SECTIONS).items():
                 if cle not in out and any(t.startswith(m) for m in mots):
                     propre = couper(corps.strip(), maxi)
                     if len(propre) > 80:
@@ -69,6 +79,27 @@ def decouper(texte, maxi):
             i += 3
     intro = couper(blocs[0].strip(), 1200)
     return intro, out
+
+
+def guide_anglais(v, titre):
+    """Introduction et quatre rubriques de l'article de Wikivoyage en anglais (petites villes, 08/12/2026)."""
+    if globals().get("_DEMO_EN"):
+        texte = _DEMO_EN
+    else:
+        rep = api(WIKIVOYAGE_EN, action="query", prop="extracts", explaintext=1, titles=titre, redirects=1)
+        pages = (rep or {}).get("query", {}).get("pages", [])
+        texte = pages[0].get("extract") if pages else None
+        time.sleep(0.3)
+    if not texte:
+        return False
+    intro, secs = decouper(texte, LONGUEUR_EN, SECTIONS_EN)
+    intro = couper(intro, LONGUEUR_EN)
+    secs = {k: x for k, x in secs.items() if k in GARDEES_EN}
+    if not secs and len(intro) < 120:
+        return False
+    c.ecrire_gz(f"guides/{v['id']}.json.gz", {"date": c.horodatage(), "langue": "en", "titre": titre, "intro": intro,
+                "url": "https://en.wikivoyage.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_")), "sections": secs})
+    return True
 
 
 def main():
@@ -82,41 +113,61 @@ def main():
     qids = c.lire("encyclo/_qid.json", {}) or {}
     t0 = c.maintenant()
     if a.demo:
-        lot = [v for v in V if v["slug"] in ("porto-pt", "tokyo-jp")]
+        lot = [v for v in V if v["slug"] in ("porto-pt", "tokyo-jp")] + [next(v for v in V if v["niveau"] == "autre")]
     else:
         dues = []
         for v in V:
             q = qids.get(str(v["id"]))
             if not q:
                 continue
-            d = suivi.get(str(v["id"]), {}).get("date")
+            sv = suivi.get(str(v["id"]), {})
+            d = sv.get("date")
             retard = (t0 - datetime.fromisoformat(d)).days - FREQUENCE[v["niveau"]] if d else 10**6
+            if d and sv.get("article") is False and sv.get("v", 1) < VERSION:
+                retard = max(retard, 0)  # déjà vue sans article en français : à relire une fois pour l'anglais
             if retard >= 0:
                 dues.append(({"phare": 0, "intermediaire": 1, "autre": 2}[v["niveau"]], -retard, -v["population"], v))
         dues.sort(key=lambda x: x[:3])
         lot = [x[3] for x in dues[:a.max_villes]]
     print(f"{len(lot)} ville(s) à traiter.")
-    debut, ok, sans, ech = time.monotonic(), 0, 0, 0
+    debut, ok, sans, ech, en = time.monotonic(), 0, 0, 0, 0
+    if a.demo:  # démo : une petite ville sans article en français, guide anglais d'exemple
+        texte_en = ("Exampleville is a small town (demo mode). It is known for its old bridge and its market.\n\n"
+                    "== Understand ==\nSome text.\n\n== See ==\nThe old bridge, built in 1820, crosses the river near the market square; "
+                    "it is the main sight of the town.\n\n== Eat ==\nSeveral small restaurants around the market square serve local dishes at modest prices.\n")
+        globals()["_DEMO_EN"] = texte_en
+    else:
+        globals()["_DEMO_EN"] = None
     for k in range(0, len(lot), 50):
         if time.monotonic() - debut > a.duree_max * 60:
             print("Durée maximale atteinte : la suite passera la nuit prochaine.")
             break
         paquet = lot[k:k + 50]
         if a.demo:
-            titres = {v["id"]: v["nom"] for v in paquet}
+            titres = {v["id"]: v["nom"] for v in paquet if v["niveau"] != "autre"}
+            titres_en = {v["id"]: "Exampleville" for v in paquet if v["niveau"] == "autre"}
         else:
-            rep = api(WIKIDATA, action="wbgetentities", ids="|".join(qids[str(v["id"])] for v in paquet), props="sitelinks", sitefilter="frwikivoyage")
+            rep = api(WIKIDATA, action="wbgetentities", ids="|".join(qids[str(v["id"])] for v in paquet), props="sitelinks", sitefilter="frwikivoyage|enwikivoyage")
             ents = (rep or {}).get("entities", {})
-            titres = {}
+            titres, titres_en = {}, {}
             for v in paquet:
-                sl = ents.get(qids[str(v["id"])], {}).get("sitelinks", {}).get("frwikivoyage")
-                if sl:
-                    titres[v["id"]] = sl["title"]
+                sls = ents.get(qids[str(v["id"])], {}).get("sitelinks", {})
+                if sls.get("frwikivoyage"):
+                    titres[v["id"]] = sls["frwikivoyage"]["title"]
+                elif sls.get("enwikivoyage"):
+                    titres_en[v["id"]] = sls["enwikivoyage"]["title"]
         for v in paquet:
             titre = titres.get(v["id"])
+            if not titre and titres_en.get(v["id"]):
+                if guide_anglais(v, titres_en[v["id"]]):
+                    en += 1
+                else:
+                    sans += 1
+                suivi[str(v["id"])] = {"date": t0.isoformat(), "article": False, "v": VERSION, "en": True}
+                continue
             if not titre:
                 sans += 1
-                suivi[str(v["id"])] = {"date": t0.isoformat(), "article": False}
+                suivi[str(v["id"])] = {"date": t0.isoformat(), "article": False, "v": VERSION}
                 continue
             if a.demo:
                 texte = ("Porto est une ville d’exemple (mode démo).\n\n== Comprendre ==\nTexte d’exemple pour comprendre la ville, assez long pour être gardé. " * 3
@@ -140,9 +191,9 @@ def main():
             if not a.demo:
                 time.sleep(0.3)
         c.ecrire("guides/_suivi.json", suivi, compact=True)
-    c.journal("guides", "ok" if ech == 0 else "partiel", villes_avec_guide=ok, sans_article=sans, echecs=ech,
+    c.journal("guides", "ok" if ech == 0 else "partiel", villes_avec_guide=ok, villes_guide_anglais=en, sans_article=sans, echecs=ech,
               villes_suivies=len(suivi), mode="démo" if a.demo else "réel")
-    print(f"Guides : {ok} villes avec un guide, {sans} sans article Wikivoyage, {ech} échecs.")
+    print(f"Guides : {ok} villes avec un guide, {en} avec le guide en anglais, {sans} sans article Wikivoyage, {ech} échecs.")
 
 
 if __name__ == "__main__":

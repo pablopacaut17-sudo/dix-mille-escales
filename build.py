@@ -537,6 +537,26 @@ def wikipedia_autre_html(v, wa):
             'sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener" target="_blank">CC BY-SA 4.0</a> (texte non traduit).</p></section>')
 
 
+TITRES_WV_AUTRE = (("voir", "À voir"), ("faire", "À faire"), ("manger", "Où manger"), ("loger", "Où dormir"))
+
+
+def wikivoyage_autre_html(v, g):
+    """Petites villes (08/12/2026) : introduction et rubriques de l'article Wikivoyage d'une autre langue (robot_guides,
+    champ « langue ») quand il n'existe pas d'article en français, présentées comme un texte non traduit."""
+    lg = LANGUE_WP.get(g.get("langue"), g.get("langue", ""))
+    secs = g.get("sections") or {}
+    h = (f'<section class="block" id="wikivoyage-autre"><h2>{E(v["nom"])} sur Wikivoyage en {E(lg)}</h2>'
+         f'<p class="lead">Wikivoyage en français n’a pas encore d’article sur {E(v["nom"])} ; voici des extraits du guide en {E(lg)}, écrit par des voyageurs.</p>')
+    if g.get("intro"):
+        h += f'<blockquote lang="{E(g.get("langue", ""))}"><p>{E(g["intro"])}</p></blockquote>'
+    for k, t in TITRES_WV_AUTRE:
+        x = secs.get(k)
+        if isinstance(x, dict) and x.get("texte"):
+            h += f'<h3>{t}</h3><blockquote lang="{E(g.get("langue", ""))}"><p>{E(x["texte"])}</p></blockquote>'
+    return h + (f'<p class="note">Source : article « <a href="{E(g["url"])}" rel="noopener" target="_blank">{E(g.get("titre", ""))}</a> » de Wikivoyage en {E(lg)}, '
+                'sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener" target="_blank">CC BY-SA 4.0</a> (texte non traduit).</p></section>')
+
+
 def decouvertes(v, ctx):
     """Sections apportées par les nouveaux robots : photos de la ville (Wikimedia Commons), fêtes et festivals (Wikidata),
     réseaux de transport et libre-service (Mobility Database), sites et événements officiels (DATAtourisme, France).
@@ -1340,6 +1360,9 @@ def page_ville(v, ctx):
     if re.match(r"^\d{1,4}$", str(enc.get("fondation") or "")) and int(enc["fondation"]) > date.today().year:
         enc = {k: x for k, x in enc.items() if k != "fondation"}  # « fondée en 3000 » (même règle que robot_controle)
     guide = lire_gz(f"guides/{v['id']}.json.gz") or {}
+    guide_en = {}
+    if guide.get("langue") and guide["langue"] != "fr":  # petites villes : guide Wikivoyage en anglais (08/12/2026)
+        guide_en, guide = guide, {}
     gs = guide.get("sections", {})
     # Introduction de l'article Wikivoyage : collectée par robot_guides mais jamais affichée (audit « toute donnée
     # lisible », 08/12/2026) : placée en tête de « Comprendre », ou seule sous ce titre, sauf si le texte la reprend déjà
@@ -1401,6 +1424,9 @@ def page_ville(v, ctx):
     if not wp.get("resume") and wa.get("resume") and wa.get("url"):  # petites villes sans article en français (08/12/2026)
         dec_html = wikipedia_autre_html(v, wa) + dec_html
         dec_infos += 1
+    if guide_en.get("url") and (guide_en.get("intro") or guide_en.get("sections")):
+        dec_html = wikivoyage_autre_html(v, guide_en) + dec_html
+        dec_infos += 1 + len(guide_en.get("sections") or {})
     total_infos += dec_infos + infos_pratique
     coords = (f'{abs(v["lat"]):.2f}° {"N" if v["lat"] >= 0 else "S"} / {abs(v["lon"]):.2f}° {"E" if v["lon"] >= 0 else "O"}').replace(".", ",")
     badge = f'<span class="badge">{NIVEAUX[v["niveau"]]}</span>' if v["niveau"] == "phare" else ""
@@ -1955,6 +1981,7 @@ def page_ville(v, ctx):
     cpt["villes_enrichies"] += 1 if (tous or enc) else 0
     cpt["villes_pauvres"] = cpt.get("villes_pauvres", 0) + (1 if total_infos < 10000 else 0)  # petites villes (08/12/2026)
     cpt["wikipedia_autre"] = cpt.get("wikipedia_autre", 0) + (1 if 'id="wikipedia-autre"' in dec_html else 0)
+    cpt["wikivoyage_autre"] = cpt.get("wikivoyage_autre", 0) + (1 if 'id="wikivoyage-autre"' in dec_html else 0)
 
     desc = f"Guide de voyage de {v['nom']} ({nom_pays}) : lieux à voir, où manger, où dormir, météo, jours fériés et infos pratiques."
     if v["niveau"] == "phare" and (wps or gs or wp):
