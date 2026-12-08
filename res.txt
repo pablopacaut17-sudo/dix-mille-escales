@@ -1,0 +1,31 @@
+== OCDE dataflows CFE.TOU
+DSD_TOURISM_DOM@DF_DOMESTIC 1.3 Domestic tourism
+DSD_TOURISM_ENT_EMP@DF_ENT_EMP 1.1 Enterprises and employment in tourism
+DSD_TOURISM_EXP@DF_EXPENDITURE 1.0 Internal tourism consumption
+DSD_TOURISM_INTER@DF_INBOUND 1.1 Inbound tourism
+DSD_TOURISM_INTER@DF_OUTBOUND 1.1 Outbound tourism
+DSD_TOURISM_KEY@DF_KEY_IND_PC 1.0 Key tourism economic indicators
+DSD_TOURISM_RECEIPTS@DF_RECEIPTS 1.0 Receipts and expenditure
+== OCDE DF_INBOUND codes
+CL_ACTIVITY_ISIC4 971
+CL_PRODUCT_CPC_2_1 4667
+CL_PRODUCT_EBOPS2010 166
+CL_REGIONAL 4508
+CL_UNIT_MEASURE 941
+CL_ACCOMMODATION_TYPE [('_T', 'All means of accommodation'), ('HOTELS', 'Hotels and similar establishments'), ('PRIVATE', 'Private accommodation'), ('_O', 'Other collective accommodation'), ('_Z', 'Not applicable')]
+CL_MEASURE [('GDP_SH', 'Tourism share of GDP (direct)'), ('EMP_SH', 'Tourism share of employment (direct)'), ('GVA_SH', 'Tourism share of GVA (direct)'), ('ARRIVALS', 'Arrivals'), ('TOP_MKT', 'Arrivals from top markets'), ('DEPARTURES', 'Departures'), ('TOP_DES', 'Departures to top destinations'), ('TRIPS', 'Trips'), ('NIGHTS_ACCOM', 'Nights spent in tourism accommodation establishments'), ('ENT', 'Tourism enterprises'), ('EMP', 'Tourism employment'), ('EXP_DOM', 'Domestic tourism expenditure'), ('EXP_INB', 'Inbound tourism expenditure'), ('EXP', 'Internal tourism expenditure'), ('CONS_O', 'Other components of tourism consumption'), ('CONS', 'Internal tourism consumption'), ('REC_INT', 'International tourism receipts'), ('EXP_INT', 'International tourism expenditure'), ('REC_DOM', 'Domestic tourism receipts')]
+CL_SOURCE [('TSS', 'Tourism supply surveys'), ('TDS', 'Tourism demand surveys'), ('_Z', 'Not applicable')]
+CL_VISITOR_TYPE [('_T', 'All visitors (overnight and same-day)'), ('OVERNIGHT', 'Overnight visitors (tourists)'), ('SAME_DAY', 'Same-day visitors (excursionists)'), ('_Z', 'Not applicable')]
+CL_OBS_STATUS [('A', 'Normal value'), ('B', 'Time series break'), ('D', 'Definition differs'), ('E', 'Estimated value'), ('F', 'Forecast value'), ('G', 'Experimental value'), ('I', 'Value imputed by a receiving agency'), ('K', 'Data included in another category'), ('W', 'Includes data from another category'), ('O', 'Missing value'), ('M', 'Missing value; data cannot exist'), ('P', 'Provisional value'), ('S', 'Strike and other special events'), ('L', 'Missing value; data exist but were not collected'), ('H', 'Missing value; holiday or weekend'), ('Q', 'Missing value; suppressed'), ('J', 'Derogation'), ('N', 'Not significant'), ('U', 'Low reliability'), ('V', 'Unvalidated value')]
+CL_UNIT_MULT [('0', 'Units'), ('1', 'Tens'), ('2', 'Hundreds'), ('3', 'Thousands'), ('4', 'Tens of thousands'), ('5', 'Hundreds of thousands'), ('6', 'Millions'), ('7', 'Tens of millions'), ('8', 'Hundreds of millions'), ('9', 'Billions'), ('10', 'Tens of billions'), ('11', 'Hundreds of billions'), ('12', 'Trillions'), ('13', 'Tens of trillions'), ('14', 'Hundreds of trillions'), ('15', 'Quadrillions'), ('-1', 'Tenths'), ('-2', 'Hundredths'), ('-3', 'Thousandths'), ('-4', 'Ten-thousandths'), ('-5', 'Hundred-thousandths'), ('-6', 'Millionths'), ('-7', 'Ten-millionths'), ('-8', 'Hundred-millionths'), ('-9', 'Billionths'), ('-10', 'Ten-billionths'), ('-11', 'Hundred-billionths'), ('-12', 'Trillionths'), ('-13', 'Ten-trillionths'), ('-14', 'Hundred-trillionths'), ('-15', 'Quadrillionths')]
+== INSEE BDM dataflows tourisme
+-rw-r--r-- 1 runner runner 215055 Dec  8 02:35 idf.xml
+SUIVI-DEMANDE-TOURISTIQUE Suivi de la demande touristique
+TCRED-CONDITIONSDEVIE-TXP-CDE TCRED - Taux de participation au 1er tour des différentes élections
+TCRED-SERVICES-TOURISME-TRANSPORTS-IMM-VN TCRED - Immatriculations de véhicules neufs
+TCRED-SERVICES-TOURISME-TRANSPORTS-RR TCRED - Réseau routier
+TOURISME-FRANCE-METHODE-REDRESSEMENT-2019 Fréquentation touristique (nuitées, arrivées)
+== INSEE TOURISME-HOTELS
+
+== INSEE TOURISME-FREQUENTATION-HOTELS
+
