@@ -8,6 +8,10 @@ Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en h
 - **À vérifier** : le passage d'Archives de 3 h 23 UTC n'a pas été lancé par GitHub ; relancé à la main à 6 h 47 (heure de Paris) pour contrôler les réparations des jours fériés, des fêtes et le premier relevé des formalités. Robots : rien en échec.
 - **Pourquoi l'arrêt** : 6 h 30 passées et plus rien d'utile faisable depuis une tâche planifiée ; marathon désactivé, aucune autre tâche réactivée.
 
+## 8 décembre 2026 au soir (séance « Nouvelles sources », vérification des passages)
+- Popularité n'avait jamais tourné : son workflow partageait le groupe de concurrence « archives » avec le workflow Archives, et GitHub ne garde qu'un passage en attente par groupe ; chaque passage Archives mis en file annulait donc le passage Popularité en attente (run 48153595472 annulé à 22 h 28). Groupe à part (« popularite ») ; les deux écrivent des dossiers différents de la branche archives avec 3 essais de poussée. Popularité relancé à la main.
+- Archives : le passage lancé à 21 h 25 était toujours sur « Météo de la veille » à 23 h 25 ; les journaux seismes, volcans, gdacs, mer, carburants ne sont pas encore écrits (premier passage pas terminé). À vérifier à la séance suivante (déjà relancée).
+
 ## 8 décembre 2026 au soir (séance « Nouvelles sources », 2e passage)
 - 3 sources restantes de la liste traitées, plus une ajoutée en cours de séance, toutes du gouvernement des États-Unis (domaine public), sans clé ni inscription : éruptions volcaniques significatives (NOAA NCEI), tsunamis historiques (NOAA NCEI, événements et vagues observées), cyclones tropicaux depuis 1980 (NOAA IBTrACS v04r01), séismes meurtriers depuis l'Antiquité (NOAA NCEI, base des séismes significatifs).
 - 4 robots nouveaux dans le workflow Archives (robot_eruptions, robot_seismes_meurtriers, robot_tsunamis, robot_cyclones), avec --demo, historique gardé sur la branche « archives » (rien n'est jamais retiré ; base complète au premier passage, puis années récentes) ; journaux dans donnees-archives.

@@ -15,7 +15,8 @@ on:
 permissions:
   contents: write
 
-concurrency: { group: archives, cancel-in-progress: false }
+# Groupe à part (08/12/2026) : avec le groupe « archives » partagé, chaque passage Archives en attente annulait le passage Popularité en attente (GitHub ne garde qu'un passage en attente par groupe). Les deux écrivent des dossiers différents de la branche archives, avec 3 essais de poussée.
+concurrency: { group: popularite, cancel-in-progress: false }
 
 env:
   DME_DONNEES: ${{ github.workspace }}/donnees
