@@ -23,7 +23,7 @@ jobs:
           sys.argv = ["x"]
           import robot_photos as r
           V = json.load(open("../data/villes.json"))
-          petites = [v for v in V if v["population"] < 5000]
+          petites = [v for v in V if v["population"] < 8000]
           random.seed(8)
           lot = random.sample(petites, 60)
           avec = 0; t0 = time.time()
