@@ -1,8 +1,7 @@
 name: Diagnostic réseau
 
-# Sonde ponctuelle d'une source de données depuis GitHub Actions (la tâche Amélioration n'a pas accès à tous les sites).
-# Résultat poussé sur la branche « diagnostic » (res.txt). Contenu remplacé selon le besoin du jour.
-# 30/11/2026 : qualité des eaux de baignade (Agence européenne pour l'environnement, service ArcGIS).
+# Sonde ponctuelle d'une source de données depuis GitHub Actions (branche diag-photos, 08/12/2026) :
+# photos Commons géolocalisées autour de petites villes (robot_photos.photos_proches).
 
 on:
   workflow_dispatch:
@@ -13,27 +12,28 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Eaux de baignade (EEA)
+      - name: Photos aux alentours
         run: |
-          mkdir -p diag && cd diag
-          B=https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater/BathingWater_Dyna_WM/MapServer
-          echo "== service" >> res.txt
-          curl -sS -m 60 "$B?f=json" | head -c 4000 >> res.txt 2>&1; echo >> res.txt
-          for L in 0 1 2 3 4; do
-            echo "== couche $L" >> res.txt
-            curl -sS -m 60 "$B/$L?f=json" | python3 -c "
-          import json,sys
-          try:
-              d=json.load(sys.stdin); print(d.get('name'), d.get('type'), d.get('maxRecordCount')); print([(f['name'],f.get('type')) for f in d.get('fields') or []])
-          except Exception as e: print('illisible', e)" >> res.txt 2>&1
-            curl -sS -m 60 "$B/$L/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=true&outSR=4326&f=json" | head -c 2500 >> res.txt 2>&1; echo >> res.txt
-            curl -sS -m 60 "$B/$L/query?where=1%3D1&returnCountOnly=true&f=json" >> res.txt 2>&1; echo >> res.txt
-          done
-          echo "== services du dossier" >> res.txt
-          curl -sS -m 60 "https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater?f=json" | head -c 3000 >> res.txt 2>&1; echo >> res.txt
-          cat res.txt
-          git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic
+          mkdir -p diag
+          cd robots && python3 - <<'PYEOF' > ../diag/res.txt 2>&1
+          import json, random, time, sys
+          sys.argv = ["x"]
+          import robot_photos as r
+          V = json.load(open("../data/villes.json"))
+          petites = [v for v in V if v["population"] < 5000]
+          random.seed(8)
+          lot = random.sample(petites, 60)
+          avec = 0; t0 = time.time()
+          for v in lot:
+              ph = r.photos_proches(v)
+              avec += bool(ph)
+              print(v["slug"], v["population"], len(ph), [(x["km"], x["t"][:50], x["l"]) for x in ph[:3]])
+              time.sleep(0.4)
+          print("villes avec photos", avec, "sur", len(lot), "en", round(time.time() - t0), "s")
+          PYEOF
+          cat ../diag/res.txt | tail -70
+          cd ../diag && git init -q && git checkout -q -b diag-photos-res && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
+          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diag-photos-res:diag-photos-res
