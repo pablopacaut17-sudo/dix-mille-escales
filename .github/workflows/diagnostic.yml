@@ -18,7 +18,7 @@ jobs:
       - name: Photos aux alentours
         run: |
           mkdir -p diag
-          cd robots && python3 - <<'PYEOF' > ../diag/res.txt 2>&1
+          cd robots && python3 - > ../diag/res.txt 2>&1 <<'PYEOF' || true
           import json, random, time, sys
           sys.argv = ["x"]
           import robot_photos as r
@@ -34,6 +34,7 @@ jobs:
               time.sleep(0.4)
           print("villes avec photos", avec, "sur", len(lot), "en", round(time.time() - t0), "s")
           PYEOF
+          echo "code $?"
           cat ../diag/res.txt | tail -70
           cd ../diag && git init -q && git checkout -q -b diag-photos-res && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diag-photos-res:diag-photos-res
