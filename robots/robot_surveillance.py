@@ -266,7 +266,8 @@ def main():
         if cpt.get("villes_pauvres") is not None:  # chantier « Petites villes » (08/12/2026) : à suivre de rapport en rapport
             infos.append(f"Petites villes : {nombre(cpt['villes_pauvres'])} villes sous 10 000 informations ; "
                          f"{nombre(cpt.get('wikipedia_autre', 0))} reçoivent le début de l’article Wikipédia d’une autre langue, "
-                         f"{nombre(cpt.get('wikivoyage_autre', 0))} des extraits de Wikivoyage en anglais.")
+                         f"{nombre(cpt.get('wikivoyage_autre', 0))} des extraits de Wikivoyage en anglais, "
+                         f"{nombre(cpt.get('photos_alentours', 0))} des photos des alentours (moins de 10 km).")
         infos.append(f"Compteur : {nombre(inf)} informations" + (f" ({'+' if inf >= precedent else ''}{nombre(inf - precedent)} depuis le dernier rapport)." if precedent else "."))
         if precedent and inf < precedent * 0.9:
             problemes.append(f"Le compteur a baissé de plus de 10 % ({nombre(precedent)} → {nombre(inf)}) : des données ont peut-être été perdues. Intervention humaine conseillée.")

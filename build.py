@@ -565,11 +565,18 @@ def decouvertes(v, ctx):
     ph = (lire(f"photos/{v['id']}.json") or {}).get("photos", [])
     if ph:
         infos += len(ph) * 3
-        h.append(f'<section class="block" id="photos-ville"><h2>Photos de {nom}</h2><div class="galerie">'
+        # 08/12/2026 : petites villes sans photo dans leur catégorie Commons : photos géolocalisées prises à moins de 10 km,
+        # présentées comme « aux alentours » avec leur distance (jamais comme des photos de la ville elle-même).
+        alent = any("km" in x for x in ph)
+        dist = lambda x: (f'<br><span class="d">Prise à {str(x["km"]).replace(".", ",")} km du centre de {nom}</span>' if x.get("km", 0) >= 0.5
+                          else f'<br><span class="d">Prise à {nom}</span>' if "km" in x else "")
+        h.append(f'<section class="block" id="photos-ville"><h2>{"Photos aux alentours de " if alent else "Photos de "}{nom}</h2><div class="galerie">'
                  + "".join(f'<figure><img src="{E(x["u"])}" alt="{E(x.get("t") or v["nom"])}" loading="lazy" decoding="async">'
-                           f'<figcaption>{E(x.get("t", ""))}<br><a href="{E(x["page"])}" rel="noopener" target="_blank">{E(x.get("a", ""))}'
+                           f'<figcaption>{E(x.get("t", ""))}{dist(x)}<br><a href="{E(x["page"])}" rel="noopener" target="_blank">{E(x.get("a", ""))}'
                            f'{(" · " + E(x["l"])) if x.get("l") else ""}</a></figcaption></figure>' for x in ph)
-                 + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres (auteurs et licences indiqués sous chaque photo).</p></section>')
+                 + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres (auteurs et licences indiqués sous chaque photo).'
+                 + (' Aucune photo de la ville elle-même n’est classée sur Commons : ce sont des photos géolocalisées prises à moins de 10 km, '
+                    'les plus proches d’abord.' if alent else '') + '</p></section>')
     dt = ctx["datatourisme"].get(str(v["id"])) or {}
     evts = dt.get("evenements", [])
     if evts:
@@ -1982,6 +1989,7 @@ def page_ville(v, ctx):
     cpt["villes_pauvres"] = cpt.get("villes_pauvres", 0) + (1 if total_infos < 10000 else 0)  # petites villes (08/12/2026)
     cpt["wikipedia_autre"] = cpt.get("wikipedia_autre", 0) + (1 if 'id="wikipedia-autre"' in dec_html else 0)
     cpt["wikivoyage_autre"] = cpt.get("wikivoyage_autre", 0) + (1 if 'id="wikivoyage-autre"' in dec_html else 0)
+    cpt["photos_alentours"] = cpt.get("photos_alentours", 0) + (1 if ">Photos aux alentours de " in dec_html else 0)
 
     desc = f"Guide de voyage de {v['nom']} ({nom_pays}) : lieux à voir, où manger, où dormir, météo, jours fériés et infos pratiques."
     if v["niveau"] == "phare" and (wps or gs or wp):
