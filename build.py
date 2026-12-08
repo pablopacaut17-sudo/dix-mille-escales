@@ -1151,7 +1151,21 @@ def visiteurs_ville(v, ctx):
         noms = ctx["pays"]
         res["pays"] = {"annee": o.get("annee", ""), "origines": [[cc, (noms.get(cc) or {}).get("nom", cc), pct]
                                                                 for cc, pct in o["origines"] if isinstance(pct, (int, float)) and 0 < pct <= 100]}
+        if o.get("source") == "OCDE":
+            res["pays"].update(source="OCDE", type=o.get("type", "visiteurs"))
+    elif o and o.get("arrivees") and o.get("source") == "OCDE":  # hors Europe, total non publié : les nombres seuls (08/12/2026)
+        noms = ctx["pays"]
+        res["pays"] = {"annee": o.get("annee", ""), "source": "OCDE", "type": o.get("type", "visiteurs"), "origines": [],
+                       "arrivees": [[cc, (noms.get(cc) or {}).get("nom", cc), n] for cc, n in o["arrivees"] if isinstance(n, (int, float)) and n > 0]}
     return res or None
+
+
+def visiteurs_note(x):
+    """Source de la section « D'où viennent les visiteurs » (même texte que static/fiche.js)."""
+    src = ("OCDE, statistiques du tourisme international (CC BY 4.0)" if (x.get("pays") or {}).get("source") == "OCDE"
+           else "Eurostat (statistiques du tourisme, réutilisation libre)")
+    return (f'<p class="note">{src}. Aucun chiffre officiel n’existe à l’échelle de chaque ville : ces parts valent pour la région ou le pays, '
+            'comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p>')
 
 
 def visiteurs_html(x, v, nom_pays):
@@ -1163,17 +1177,23 @@ def visiteurs_html(x, v, nom_pays):
         h.append(f'<p class="lead">Dans {reg}, où se trouve {E(v["nom"])}, <b>{str(r["etrangers_pct"]).replace(".", ",")} %</b> des nuitées '
                  f'en hébergement touristique (hôtels, campings, locations) sont le fait de visiteurs venus de l’étranger ({E(r["annee"])}).</p>')
     p = x.get("pays")
+    quoi = ("part des arrivées de " + ("touristes" if p.get("type") == "touristes" else "visiteurs")) if p and p.get("source") == "OCDE" else "part des nuitées"
+    if p and not p["origines"] and p.get("arrivees"):
+        mx = max(o[2] for o in p["arrivees"]) or 1
+        h.append(f'<p class="lead">Pour l’ensemble du pays ({E(nom_pays)}), d’où viennent les voyageurs (arrivées de {"touristes" if p.get("type") == "touristes" else "visiteurs"} '
+                 f'selon le pays de résidence, principaux pays, {E(p["annee"])}) :</p><div class="table-scroll"><table class="tab-visiteurs"><tbody>'
+                 + "".join(f'<tr><td>{E(nom)}</td><td class="num">{nombre(n)}</td><td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;'
+                           f'background:var(--sea);width:{max(2, round(n / mx * 100))}%"></span></td></tr>' for cc, nom, n in p["arrivees"])
+                 + '</tbody></table></div>')
     if p and p["origines"]:
         mx = max(o[2] for o in p["origines"]) or 1
-        h.append(f'<p class="lead">D’où viennent les voyageurs en {E(nom_pays)} (part des nuitées selon le pays de résidence, {E(p["annee"])}) :</p>'
+        h.append(f'<p class="lead">Pour l’ensemble du pays ({E(nom_pays)}), d’où viennent les voyageurs ({quoi} selon le pays de résidence, {E(p["annee"])}) :</p>'
                  '<div class="table-scroll"><table class="tab-visiteurs"><tbody>'
                  + "".join(f'<tr><td>{E(nom)}{" <small>(habitants du pays)</small>" if cc == v["pays"] else ""}</td><td class="num">{str(pct).replace(".", ",")} %</td>'
                            f'<td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;background:var(--sea);width:{max(2, round(pct / mx * 100))}%"></span></td></tr>'
                            for cc, nom, pct in p["origines"])
                  + '</tbody></table></div>')
-    return ('<section class="block" id="visiteurs"><h2>D’où viennent les visiteurs</h2>' + "".join(h)
-            + '<p class="note">Eurostat (statistiques du tourisme, réutilisation libre). Aucun chiffre officiel n’existe à l’échelle de chaque ville : '
-            'ces parts valent pour la région ou le pays, comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p></section>')
+    return ('<section class="block" id="visiteurs"><h2>D’où viennent les visiteurs</h2>' + "".join(h) + visiteurs_note(x) + '</section>')
 
 
 def page_ville(v, ctx):
@@ -2686,6 +2706,8 @@ def main():
                ("Wikidata", "https://www.wikidata.org/", "Fondation, événements, maires, jumelages, patrimoine, personnalités", "CC0"),
                ("Wikipédia en français", "https://fr.wikipedia.org/", "Résumés et sections Histoire, Culture, Gastronomie…", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
                ("Wikipédia en anglais, espagnol, allemand, italien, portugais, néerlandais", "https://www.wikipedia.org/", "Début de l’article des petites villes sans article en français (non traduit)", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
+               ("Eurostat", "https://ec.europa.eu/eurostat/", "D’où viennent les visiteurs, en Europe (nuitées par région et par pays de résidence)", "réutilisation libre, mention de la source"),
+               ("OCDE, statistiques du tourisme", "https://data-explorer.oecd.org/", "D’où viennent les visiteurs, hors Europe (arrivées par pays de résidence)", "CC BY 4.0"),
                ("Wikimedia Commons", "https://commons.wikimedia.org/", "Photos, blasons et drapeaux", "Licence propre à chaque image, créditée sous la photo"),
                ("DATAtourisme", "https://www.datatourisme.fr/", "Sites, musées, patrimoine et agenda des villes françaises (offices de tourisme)", "Licence Ouverte 2.0"),
                ("Mobility Database", "https://mobilitydatabase.org/", "Réseaux de transport en commun et services de vélos ou trottinettes en libre-service", "Catalogue ouvert de MobilityData"),
@@ -2716,7 +2738,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():

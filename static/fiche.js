@@ -235,12 +235,18 @@
     if (d.visiteurs) {
       var vr = d.visiteurs.region, vp = d.visiteurs.pays, vh = '';
       if (vr) vh += '<p class="lead">Dans ' + (vr.nom ? 'la région ' + E(vr.nom) : 'sa région (code européen ' + E(vr.code) + ')') + ', où se trouve ' + E(d.nom) + ', <b>' + v(vr.etrangers_pct) + ' %</b> des nuitées en hébergement touristique (hôtels, campings, locations) sont le fait de visiteurs venus de l’étranger (' + E(vr.annee) + ').</p>';
+      var vOC = vp && vp.source === 'OCDE', vTy = vp && vp.type === 'touristes' ? 'touristes' : 'visiteurs';
+      if (vp && !vp.origines.length && vp.arrivees && vp.arrivees.length) {  // hors Europe, total non publié (OCDE, 08/12/2026)
+        var amx = Math.max.apply(null, vp.arrivees.map(function (o) { return o[2]; })) || 1;
+        vh += '<p class="lead">Pour l’ensemble du pays (' + E(d.pays) + '), d’où viennent les voyageurs (arrivées de ' + vTy + ' selon le pays de résidence, principaux pays, ' + E(vp.annee) + ') :</p><div class="table-scroll"><table class="tab-visiteurs"><tbody>'
+          + vp.arrivees.map(function (o) { return '<tr><td>' + E(o[1]) + '</td><td class="num">' + nb(o[2]) + '</td><td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;background:var(--sea);width:' + Math.max(2, Math.round(o[2] / amx * 100)) + '%"></span></td></tr>'; }).join('') + '</tbody></table></div>';
+      }
       if (vp && vp.origines.length) {
         var vmx = Math.max.apply(null, vp.origines.map(function (o) { return o[2]; })) || 1;
-        vh += '<p class="lead">D’où viennent les voyageurs en ' + E(d.pays) + ' (part des nuitées selon le pays de résidence, ' + E(vp.annee) + ') :</p><div class="table-scroll"><table class="tab-visiteurs"><tbody>'
+        vh += '<p class="lead">Pour l’ensemble du pays (' + E(d.pays) + '), d’où viennent les voyageurs (' + (vOC ? 'part des arrivées de ' + vTy : 'part des nuitées') + ' selon le pays de résidence, ' + E(vp.annee) + ') :</p><div class="table-scroll"><table class="tab-visiteurs"><tbody>'
           + vp.origines.map(function (o) { return '<tr><td>' + E(o[1]) + (o[0] === d.cc ? ' <small>(habitants du pays)</small>' : '') + '</td><td class="num">' + v(o[2]) + ' %</td><td style="width:45%"><span style="display:block;height:.6rem;border-radius:3px;background:var(--sea);width:' + Math.max(2, Math.round(o[2] / vmx * 100)) + '%"></span></td></tr>'; }).join('') + '</tbody></table></div>';
       }
-      h += sec('visiteurs', 'D’où viennent les visiteurs', vh + '<p class="note">Eurostat (statistiques du tourisme, réutilisation libre). Aucun chiffre officiel n’existe à l’échelle de chaque ville : ces parts valent pour la région ou le pays, comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p>');
+      h += sec('visiteurs', 'D’où viennent les visiteurs', vh + '<p class="note">' + (vOC ? 'OCDE, statistiques du tourisme international (CC BY 4.0)' : 'Eurostat (statistiques du tourisme, réutilisation libre)') + '. Aucun chiffre officiel n’existe à l’échelle de chaque ville : ces parts valent pour la région ou le pays, comme indiqué. Demandez « d’où viennent les touristes ? » dans la boîte à questions.</p>');
     }
     if (d.formalites) h += sec('formalites', 'Formalités et sécurité', '<div class="table-scroll"><table><tbody>' + Object.keys(d.formalites).map(function (k) { return '<tr><td>' + E(k) + '</td><td>' + E(d.formalites[k]) + '</td></tr>'; }).join('') + '</tbody></table></div>'
       + (d.securite ? '<p class="alerte" style="--a:#2F7D6D"><b>Niveau de sécurité : ' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '.</b></p>' : '')

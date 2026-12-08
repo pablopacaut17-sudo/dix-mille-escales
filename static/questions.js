@@ -850,12 +850,15 @@
     // D'où viennent les visiteurs (Eurostat, 05/12/2026) : chiffres de la région ou du pays, jamais présentés comme ceux de la ville
     if (a(/(d ou viennent|d ou vient|origine des (touristes|visiteurs|voyageurs)|nationalite des (touristes|visiteurs)|(touristes|visiteurs|voyageurs) etrangers|clientele etrangere|part des etrangers|combien d etrangers|beaucoup d etrangers|beaucoup de touristes (francais|etrangers|allemands|anglais|britanniques|belges))/)) {
       var vis = d.visiteurs;
-      if (!vis) return 'Aucune statistique officielle sur l’origine des visiteurs n’est disponible pour ' + E(d.nom) + ' ni pour sa région (les chiffres d’Eurostat ne couvrent que l’Europe).' + lien(d);
+      if (!vis) return 'Aucune statistique officielle sur l’origine des visiteurs n’est disponible pour ' + E(d.nom) + ' ni pour sa région (Eurostat couvre l’Europe, l’OCDE une soixantaine d’autres pays).' + lien(d);
+      var vOC = vis.pays && vis.pays.source === 'OCDE', vTy = vis.pays && vis.pays.type === 'touristes' ? 'touristes' : 'visiteurs';
       var rv = '';
       if (vis.region) rv += 'Dans ' + (vis.region.nom ? 'la région ' + E(vis.region.nom) + ', où se trouve ' + E(d.nom) : 'la région où se trouve ' + E(d.nom)) + ', <b>' + virg(vis.region.etrangers_pct) + ' %</b> des nuitées en hébergement touristique sont le fait de visiteurs venus de l’étranger (' + E(vis.region.annee) + '). ';
-      if (vis.pays && vis.pays.origines.length) rv += 'Pour l’ensemble du pays (' + E(d.pays) + ', ' + E(vis.pays.annee) + '), part des nuitées selon le pays de résidence :'
+      if (vis.pays && vis.pays.origines.length) rv += 'Pour l’ensemble du pays (' + E(d.pays) + ', ' + E(vis.pays.annee) + '), ' + (vOC ? 'part des arrivées de ' + vTy : 'part des nuitées') + ' selon le pays de résidence :'
         + liste(vis.pays.origines, function (o) { return E(o[1]) + (o[0] === d.cc ? ' (habitants du pays)' : '') + ' : ' + virg(o[2]) + ' %'; });
-      return rv + 'Source : Eurostat. Aucun chiffre officiel n’existe pour la ville elle-même.' + lien(d, 'visiteurs', 'Voir sur la fiche');
+      else if (vis.pays && vis.pays.arrivees && vis.pays.arrivees.length) rv += 'Pour l’ensemble du pays (' + E(d.pays) + ', ' + E(vis.pays.annee) + '), principaux pays de résidence des ' + vTy + ' arrivés :'
+        + liste(vis.pays.arrivees, function (o) { return E(o[1]) + ' : ' + String(o[2]).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') + ' arrivées'; });
+      return rv + 'Source : ' + (vOC ? 'OCDE (CC BY 4.0)' : 'Eurostat') + '. Aucun chiffre officiel n’existe pour la ville elle-même.' + lien(d, 'visiteurs', 'Voir sur la fiche');
     }
     if (a(/ (quelle heure|l heure|heure locale|decalage|fuseau)/)) return heure(d);
     if (a(/(visa|passeport|formalit| entrer | entree |frontiere|esta |autorisation)/)) {
