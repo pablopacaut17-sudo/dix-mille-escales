@@ -1262,6 +1262,7 @@ def mer_html(x):
 
 
 GDACS_TYPES = {"EQ": "séisme", "TC": "cyclone tropical", "FL": "inondation", "VO": "éruption volcanique", "DR": "sécheresse", "WF": "feu de forêt"}
+GDACS_PLURIEL = {"EQ": "séismes", "TC": "cyclones tropicaux", "FL": "inondations", "VO": "éruptions volcaniques", "DR": "sécheresses", "WF": "feux de forêt"}
 GDACS_NIV = {"Red": "rouge", "Orange": "orange", "Green": "verte"}
 
 
@@ -1291,7 +1292,7 @@ def archives_gdacs():
     for x in res.values():
         x["en_cours"] = sorted(x["en_cours"], key=lambda e: e[2], reverse=True)[:6]
         x["recentes"] = sorted(x["recentes"], key=lambda e: e[2], reverse=True)[:6]
-    return res, len(ev)
+    return {k: x for k, x in res.items() if x["en_cours"] or x["graves"]}, len(ev)
 
 
 def gdacs_html(nom_pays, x):
@@ -1308,7 +1309,7 @@ def gdacs_html(nom_pays, x):
         h += '<p>Alertes orange et rouges des 12 derniers mois :</p><ul>' + "".join(li(e) for e in x["recentes"]) + '</ul>'
     if x["graves"]:
         h += (f'<p>Depuis 2000 : {nombre(x["graves"])} alerte{"s" if x["graves"] > 1 else ""} orange ou rouge'
-              + ' (' + ", ".join(f'{n} {GDACS_TYPES.get(t, t)}{"s" if n > 1 and not GDACS_TYPES.get(t, t).endswith("s") else ""}'
+              + ' (' + ", ".join(f'{n} {GDACS_PLURIEL.get(t, t) if n > 1 else GDACS_TYPES.get(t, t)}'
                                  for t, n in sorted(x["par_type"].items(), key=lambda y: -y[1])) + ').</p>')
     return (h + '<p class="note">Source : GDACS (système mondial d’alerte et de coordination en cas de catastrophe, Commission européenne et '
             'Nations unies), CC BY 4.0. Alertes calculées automatiquement : suivez toujours les consignes des autorités locales. '

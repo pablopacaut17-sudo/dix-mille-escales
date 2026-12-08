@@ -6,13 +6,16 @@
 
 ## [ ] **NOUVELLES SOURCES GRATUITES (demande de Pablo du 08/12/2026 au soir : « trouve toutes les sources et inclus-les »)**
 Pour chacune : robot (schedule + workflow_dispatch, battement), historique gardé, affichage lisible sur les fiches, crédit et licence affichés. Vérifier la licence avant d'intégrer ; si une source n'est pas libre ou exige une clé/inscription, la noter « écartée » avec la raison. Ne pas dépasser le quota gratuit d'Open-Meteo (déjà plein).
-- [ ] Séismes notables près de chaque ville depuis 1900 (USGS, domaine public).
-- [ ] Volcans proches et éruptions historiques (NOAA NCEI / Smithsonian via Wikidata, domaine public / CC0).
-- [ ] Alertes de catastrophes naturelles en cours et passées par pays (GDACS, Commission européenne, réutilisation libre).
-- [ ] Popularité de chaque ville (pages vues Wikipédia, Wikimedia, CC0), historique mensuel depuis 2015.
-- [ ] Villes jumelées et personnalités nées dans la ville (Wikidata, CC0).
-- [ ] Température de la mer pour les villes côtières (NOAA OISST, domaine public), sans toucher au quota Open-Meteo.
-- [ ] Prix des carburants pour les villes françaises (data.gouv.fr, Licence Ouverte), avec historique.
+- [x] Séismes notables près de chaque ville depuis 1900 (USGS, domaine public). *Fait le 08/12/2026 : robot_seismes.py (workflow Archives), M6+ depuis 1900 puis M4,5+ des 45 derniers jours, catalogue gardé sur la branche archives (seismes/) ; section « Séismes et volcans » des fiches (300 km) ; « séismes à X ».*
+- [x] Volcans proches (Wikidata CC0, volcans portant un identifiant du Global Volcanism Program). *Fait le 08/12/2026 : robot_volcans.py (workflow Archives), volcans/ sur la branche archives ; volcans à moins de 150 km sur les fiches, lien vers la fiche Smithsonian ; « volcans près de X ». Les données du Smithsonian elles-mêmes ne sont pas reprises (conditions non libres). Éruptions datées : reste à faire (base NOAA NCEI des éruptions significatives, domaine public).*
+- [x] Alertes de catastrophes naturelles en cours et passées par pays (GDACS, Commission européenne, CC BY 4.0 d'après l'avis juridique de la Commission). *Fait le 08/12/2026 : robot_gdacs.py (workflow Archives), alertes orange et rouges depuis 2000 puis toutes les alertes des 60 derniers jours (repli RSS) ; section « Catastrophes naturelles » des fiches ; « catastrophes naturelles à X ».*
+- [x] Popularité de chaque ville (pages vues Wikipédia, Wikimedia, CC0), historique mensuel depuis 2015. *Fait le 08/12/2026 : robot_popularite.py, workflow Popularité (chaque nuit, 15 000 villes par passage), popularite/ sur la branche archives ; section « Popularité » des fiches (lectures sur 12 mois, rang dans le pays, mois de plus forte curiosité, total par année) ; « popularité de X ».*
+- [x] Villes jumelées et personnalités nées dans la ville (Wikidata, CC0). *Déjà en place avant cette demande (robot_encyclopedie.py : sections « Villes jumelées » et « Ils sont nés à X », questions « jumelée avec » et « qui est né à X »).*
+- [x] Température de la mer pour les villes côtières (NOAA OISST v2.1, réutilisation libre), sans Open-Meteo. *Fait le 08/12/2026 : robot_mer.py (workflow Archives, un téléchargement ERDDAP par jour), mer/AAAA.json.gz sur la branche archives ; section « Température de la mer » des fiches côtières ; « température de la mer à X ».*
+- [x] Prix des carburants pour les villes françaises (flux instantané officiel, Licence Ouverte 2.0), avec historique. *Fait le 08/12/2026 : robot_carburants.py (workflow Archives), carburants/ sur la branche archives (prix médian de chaque jour gardé) ; section « Prix des carburants » des fiches françaises ; « prix du gazole à X ».*
+- [ ] (ajoutée le 08/12) Éruptions volcaniques datées (NOAA NCEI, base des éruptions significatives, domaine public) : dernière éruption de chaque volcan proche.
+- [ ] (ajoutée le 08/12) Tsunamis historiques (NOAA NCEI, base des tsunamis, domaine public) pour les villes côtières.
+- [ ] (ajoutée le 08/12) Cyclones passés près de chaque ville (NOAA IBTrACS, domaine public), saison des cyclones.
 
 Chantiers demandés par Pablo le 27 novembre 2026 (« fais tout »). La tâche « Amélioration » du matin en réalise **un par
 jour** (point 3, avant toute autre idée), le teste, puis le coche ici avec la date et une ligne de bilan. Ordre conseillé.
