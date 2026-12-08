@@ -422,7 +422,34 @@ def traiter(v, qid):
         wp = sections_wikipedia(titre, LONGUEUR[v["niveau"]])
         if wp:
             fiche["wikipedia"] = dict(wp, titre=titre, url="https://fr.wikipedia.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_")))
+    else:
+        try:
+            wa = wikipedia_autre(e.get("sitelinks") or {})
+        except Exception as ex:  # jamais bloquant
+            print(f"    Wikipédia d'une autre langue : {ex}"); wa = None
+        if wa:
+            fiche["wikipedia_autre"] = wa
     return fiche
+
+
+LANGUES_AUTRES = ("en", "es", "de", "it", "pt", "nl")  # langues lisibles par la plupart des lecteurs, dans cet ordre
+
+
+def wikipedia_autre(sitelinks):
+    """Petites villes (08/12/2026, chantier de Pablo) : pas d'article en français → début de l'article d'une autre
+    langue (anglais d'abord), présenté comme tel sur la fiche, avec sa source et sa licence (CC BY-SA 4.0)."""
+    for lg in LANGUES_AUTRES:
+        titre = (sitelinks.get(lg + "wiki") or {}).get("title")
+        if not titre:
+            continue
+        rep = api(f"https://{lg}.wikipedia.org/w/api.php", action="query", prop="extracts", exintro=1, explaintext=1,
+                  titles=titre, redirects=1)
+        pages = (rep or {}).get("query", {}).get("pages", [])
+        intro = nettoyer_wp((pages[0].get("extract") or "").strip()) if pages else ""
+        if intro and len(intro) >= 80:
+            return {"langue": lg, "titre": titre, "resume": couper(intro, 900),
+                    "url": f"https://{lg}.wikipedia.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_"))}
+    return None
 
 
 def demo(v):

@@ -458,6 +458,20 @@ def editions_html(eds):
             + (f" (et {len(eds) - 5} plus anciennes)" if len(eds) > 5 else "") + "</span>")
 
 
+LANGUE_WP = {"en": "anglais", "es": "espagnol", "de": "allemand", "it": "italien", "pt": "portugais", "nl": "néerlandais"}
+
+
+def wikipedia_autre_html(v, wa):
+    """Petites villes (08/12/2026) : résumé de l'article Wikipédia d'une autre langue quand il n'en existe pas en
+    français (robot_encyclopedie.py, champ wikipedia_autre), présenté comme tel, avec sa source et sa licence."""
+    lg = LANGUE_WP.get(wa.get("langue"), wa.get("langue", ""))
+    return (f'<section class="block" id="wikipedia-autre"><h2>{E(v["nom"])} sur Wikipédia en {E(lg)}</h2>'
+            f'<p class="lead">Il n’existe pas encore d’article sur {E(v["nom"])} dans Wikipédia en français ; voici le début de l’article en {E(lg)}.</p>'
+            f'<blockquote lang="{E(wa.get("langue", ""))}"><p>{E(wa["resume"])}</p></blockquote>'
+            f'<p class="note">Source : article « <a href="{E(wa["url"])}" rel="noopener" target="_blank">{E(wa.get("titre", ""))}</a> » de Wikipédia en {E(lg)}, '
+            'sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="noopener" target="_blank">CC BY-SA 4.0</a> (texte non traduit).</p></section>')
+
+
 def decouvertes(v, ctx):
     """Sections apportées par les nouveaux robots : photos de la ville (Wikimedia Commons), fêtes et festivals (Wikidata),
     réseaux de transport et libre-service (Mobility Database), sites et événements officiels (DATAtourisme, France).
@@ -1282,6 +1296,10 @@ def page_ville(v, ctx):
         + (((1 if vis_.get("region") else 0) + len((vis_.get("pays") or {}).get("origines", []))) if vis_ else 0)
     total_infos = infos_base + sum(f["infos"] + (2 if f.get("distance_km") else 0) for f in tous) + (len(meteo["jours"]) * 4 if meteo else 0) + (len(feries["jours"]) * 2 if feries else 0)
     dec_html, dec_infos = decouvertes(v, ctx)
+    wa = enc.get("wikipedia_autre") or {}
+    if not wp.get("resume") and wa.get("resume") and wa.get("url"):  # petites villes sans article en français (08/12/2026)
+        dec_html = wikipedia_autre_html(v, wa) + dec_html
+        dec_infos += 1
     total_infos += dec_infos + infos_pratique
     coords = (f'{abs(v["lat"]):.2f}° {"N" if v["lat"] >= 0 else "S"} / {abs(v["lon"]):.2f}° {"E" if v["lon"] >= 0 else "O"}').replace(".", ",")
     badge = f'<span class="badge">{NIVEAUX[v["niveau"]]}</span>' if v["niveau"] == "phare" else ""
@@ -2665,6 +2683,7 @@ def main():
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
                ("Wikidata", "https://www.wikidata.org/", "Fondation, événements, maires, jumelages, patrimoine, personnalités", "CC0"),
                ("Wikipédia en français", "https://fr.wikipedia.org/", "Résumés et sections Histoire, Culture, Gastronomie…", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
+               ("Wikipédia en anglais, espagnol, allemand, italien, portugais, néerlandais", "https://www.wikipedia.org/", "Début de l’article des petites villes sans article en français (non traduit)", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
                ("Wikimedia Commons", "https://commons.wikimedia.org/", "Photos, blasons et drapeaux", "Licence propre à chaque image, créditée sous la photo"),
                ("DATAtourisme", "https://www.datatourisme.fr/", "Sites, musées, patrimoine et agenda des villes françaises (offices de tourisme)", "Licence Ouverte 2.0"),
                ("Mobility Database", "https://mobilitydatabase.org/", "Réseaux de transport en commun et services de vélos ou trottinettes en libre-service", "Catalogue ouvert de MobilityData"),
