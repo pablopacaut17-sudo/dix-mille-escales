@@ -13,27 +13,28 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Eaux de baignade (EEA)
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Sonde archives des fêtes (Wikidata, 300 festivals réels)
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
-          mkdir -p diag && cd diag
-          B=https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater/BathingWater_Dyna_WM/MapServer
-          echo "== service" >> res.txt
-          curl -sS -m 60 "$B?f=json" | head -c 4000 >> res.txt 2>&1; echo >> res.txt
-          for L in 0 1 2 3 4; do
-            echo "== couche $L" >> res.txt
-            curl -sS -m 60 "$B/$L?f=json" | python3 -c "
-          import json,sys
-          try:
-              d=json.load(sys.stdin); print(d.get('name'), d.get('type'), d.get('maxRecordCount')); print([(f['name'],f.get('type')) for f in d.get('fields') or []])
-          except Exception as e: print('illisible', e)" >> res.txt 2>&1
-            curl -sS -m 60 "$B/$L/query?where=1%3D1&outFields=*&resultRecordCount=2&returnGeometry=true&outSR=4326&f=json" | head -c 2500 >> res.txt 2>&1; echo >> res.txt
-            curl -sS -m 60 "$B/$L/query?where=1%3D1&returnCountOnly=true&f=json" >> res.txt 2>&1; echo >> res.txt
-          done
-          echo "== services du dossier" >> res.txt
-          curl -sS -m 60 "https://water.discomap.eea.europa.eu/arcgis/rest/services/BathingWater?f=json" | head -c 3000 >> res.txt 2>&1; echo >> res.txt
-          cat res.txt
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch donnees-decouvertes "$URL" .dec
+          (cd .dec && git sparse-checkout set --no-cone /fetes/ && git checkout --quiet donnees-decouvertes)
+          mkdir -p dd && cp -r .dec/fetes dd/ && ls dd/fetes | wc -l
+          mkdir -p diag
+          DME_DONNEES=$PWD/dd python3 robots/robot_archives_fetes.py --dossier arch --festivals 300 > diag/res.txt 2>&1 || true
+          python3 - >> diag/res.txt 2>&1 <<'PY'
+          import gzip, json
+          e = json.load(gzip.open("arch/fetes/editions.json.gz"))
+          v = json.load(open("arch/fetes/vus.json"))
+          print(len(v), "festivals suivis ;", len(e), "avec éditions")
+          for q, l in sorted(e.items(), key=lambda kv: -len(kv[1]))[:12]:
+              print(q, v.get(q, ["?"])[0], len(l), json.dumps(l[-3:], ensure_ascii=False))
+          PY
+          cd diag && cat res.txt
           git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
           git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic

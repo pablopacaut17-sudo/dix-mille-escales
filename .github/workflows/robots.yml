@@ -70,7 +70,7 @@ jobs:
           python3 robots/robot_securite.py || true
           python3 robots/robot_formalites.py || true
           python3 robots/robot_cout.py || true
-          python3 robots/robot_visiteurs.py || true  # 05/12/2026 : d'où viennent les visiteurs (Eurostat), collecte seulement
+          python3 robots/robot_visiteurs.py || true  # d'où viennent les visiteurs (Eurostat en Europe, OCDE ailleurs depuis le 08/12/2026)
           python3 robots/robot_aeroports.py || true
           python3 robots/robot_urgences.py || true
           python3 robots/robot_conseils.py || true
