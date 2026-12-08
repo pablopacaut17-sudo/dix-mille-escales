@@ -5,8 +5,8 @@ les années passées et à venir »). Le robot Fêtes ne garde que la liste actu
 remplace tous les 60 jours. Ce robot garde l'historique :
   1. sans réseau : chaque festival relevé est noté avec la date où il a été vu pour la première et la dernière fois
      (un festival qui disparaît de la liste reste dans les archives) ;
-  2. Wikidata (CC0) : les éditions passées de chaque festival (élément « édition » rattaché à la série par P179 ou
-     P361), avec leurs dates (P580/P582 ou P585), leur numéro (P1545) et leur fréquentation (P1110) quand elles sont
+  2. Wikidata (CC0) : les éditions passées de chaque festival (élément « édition » rattaché à la série par P179 ;
+     sonde du 08/12/2026 sur GitHub : P361 « fait partie de » ramenait les épreuves et cérémonies, il n'est plus lu), avec leurs dates (P580/P582 ou P585), leur numéro (P1545) et leur fréquentation (P1110) quand elles sont
      connues. Une édition déjà archivée n'est jamais supprimée ; les festivals sont relus par tranches, chaque passage
      reprend où le précédent s'est arrêté.
 
@@ -27,8 +27,7 @@ SPARQL = "https://query.wikidata.org/sparql"
 PAQUET = 120
 REQUETE = """SELECT ?f ?e ?eLabel ?debut ?fin ?date ?num ?vis WHERE {
   VALUES ?f { %s }
-  { ?e p:P179 ?st . ?st ps:P179 ?f . OPTIONAL { ?st pq:P1545 ?num } }
-  UNION { ?e wdt:P361 ?f . }
+  ?e p:P179 ?st . ?st ps:P179 ?f . OPTIONAL { ?st pq:P1545 ?num }
   OPTIONAL { ?e wdt:P580 ?debut } OPTIONAL { ?e wdt:P582 ?fin } OPTIONAL { ?e wdt:P585 ?date }
   OPTIONAL { ?e wdt:P1110 ?vis }
   FILTER(BOUND(?debut) || BOUND(?date))
