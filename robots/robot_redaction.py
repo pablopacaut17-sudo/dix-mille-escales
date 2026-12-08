@@ -10,13 +10,19 @@ Consigne donnée au modèle : n'utiliser que les faits fournis, n'inventer ni ad
   python3 robots/robot_redaction.py --niveau intermediaire --max-villes 50
   python3 robots/robot_redaction.py --demo
 """
-import argparse, json, os, re, time
+import argparse, json, os, re, time, threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 import commun as c
 
 API = "https://api.anthropic.com/v1/messages"
 MODELE = os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5"  # Haiku 5.5 : environ 10 fois moins cher que Sonnet, pour rédiger bien plus de villes
-RENOUVELER = {"phare": 30, "intermediaire": 180, "autre": 365}  # jours avant de réécrire les conseils d'une ville
+RENOUVELER = {"phare": 30, "intermediaire": 180, "autre": 365}
+# 08/12/2026 : accord écrit de Pablo : 5 000 villes par nuit, et seulement les 35 000 villes prioritaires (phares, puis
+# intermédiaires, puis les autres, les plus peuplées d'abord). Les autres gardent leur fiche avec les données des robots.
+CIBLE = int(os.environ.get("REDACTION_CIBLE") or 35000)
+EN_PARALLELE = int(os.environ.get("REDACTION_PARALLELE") or 6)   # appels simultanés à l'API (5 000 villes en une nuit)
+DUREE_MAX = int(os.environ.get("REDACTION_DUREE_MAX") or 270) * 60  # secondes : on s'arrête proprement avant la limite du job  # jours avant de réécrire les conseils d'une ville
 CONSIGNE = """Tu es rédacteur d'un guide de voyage francophone exigeant, dans l'esprit des meilleurs guides papier.
 À partir UNIQUEMENT des faits fournis, rédige des conseils utiles, concrets et chaleureux sur la ville.
 Règles absolues : n'invente aucun nom de lieu, d'adresse, de prix, d'horaire ou de date qui ne figure pas dans les faits.
@@ -55,7 +61,30 @@ def faits(v, pays):
     return {k: x for k, x in f.items() if x}
 
 
+class CreditsEpuises(Exception):
+    pass
+
+
 def appeler(cle, donnees):
+    import urllib.error
+    for essai in range(5):
+        try:
+            return _appeler(cle, donnees)
+        except urllib.error.HTTPError as e:
+            corps = ""
+            try:
+                corps = e.read().decode("utf-8", "replace")
+            except Exception:
+                pass
+            if e.code == 400 and "credit" in corps.lower():
+                raise CreditsEpuises(corps[:200])
+            if e.code in (429, 500, 502, 503, 529) and essai < 4:
+                time.sleep(15 * (essai + 1))
+                continue
+            raise
+
+
+def _appeler(cle, donnees):
     corps = json.dumps({"model": MODELE, "max_tokens": 8000, "system": CONSIGNE,
                         "messages": [{"role": "user", "content": "Faits vérifiés sur la ville :\n" + json.dumps(donnees, ensure_ascii=False)}]}).encode()
     import urllib.request
@@ -86,7 +115,7 @@ def main():
     else:
         lot = []
         ordre = {"phare": 0, "intermediaire": 1, "autre": 2}
-        for v in sorted(V, key=lambda v: (ordre[v["niveau"]], -v["population"])):  # villes phares, puis intermédiaires, puis les autres, les plus peuplées d'abord
+        for v in sorted(V, key=lambda v: (ordre[v["niveau"]], -v["population"]))[:CIBLE]:  # villes phares, puis intermédiaires, puis les autres, les plus peuplées d'abord ; seulement les CIBLE premières
             if a.niveau != "tous" and v["niveau"] != a.niveau:
                 continue
             anc = c.lire(f"redaction/{v['id']}.json")
@@ -96,29 +125,57 @@ def main():
             if len(lot) >= a.max_villes:
                 break
     ok = ech = 0
-    for v in lot:
+    t0 = time.time()
+    arret = threading.Event()
+    verrou = threading.Lock()
+    etat = {"credits": False, "cle": False}
+
+    def une(v):
+        if arret.is_set() or time.time() - t0 > DUREE_MAX:
+            return None
         donnees = faits(v, pays)
-        try:
-            if a.demo:
-                texte = {"accroche": f"Texte d’exemple pour {v['nom']} (mode démo).", "pourquoi": ["Raison d’exemple."] * 3,
-                         "conseils": ["Conseil d’exemple."] * 6, "a_eviter": ["Erreur d’exemple."] * 3,
-                         "quand_partir": "Phrase d’exemple sur la meilleure période.", "un_jour": ["Étape d’exemple."] * 4,
-                         "trois_jours": ["jour 1 : exemple", "jour 2 : exemple", "jour 3 : exemple"], "pour_qui": "Voyageur d’exemple."}
-            else:
-                texte = appeler(cle, donnees)
-        except Exception as e:
-            print(f"{v['nom']} : échec ({e})")
-            if getattr(e, "code", None) in (401, 403):  # clé refusée : inutile d'essayer les 79 autres villes
-                c.journal("redaction", "clé refusée", erreur=f"HTTP {e.code} : la clé ANTHROPIC_API_KEY est invalide, révoquée ou mal copiée")
-                print("Clé refusée par l'API : arrêt du robot Rédaction (vérifier le secret ANTHROPIC_API_KEY).")
-                return
-            ech += 1
-            continue
-        c.ecrire(f"redaction/{v['id']}.json", dict(texte, date=c.horodatage(), modele=MODELE))
-        ok += 1
-        print(f"{v['nom']} : conseils rédigés")
-        if not a.demo:
-            time.sleep(2)
+        if a.demo:
+            texte = {"accroche": f"Texte d’exemple pour {v['nom']} (mode démo).", "pourquoi": ["Raison d’exemple."] * 3,
+                     "conseils": ["Conseil d’exemple."] * 6, "a_eviter": ["Erreur d’exemple."] * 3,
+                     "quand_partir": "Phrase d’exemple sur la meilleure période.", "un_jour": ["Étape d’exemple."] * 4,
+                     "trois_jours": ["jour 1 : exemple", "jour 2 : exemple", "jour 3 : exemple"], "pour_qui": "Voyageur d’exemple."}
+        else:
+            texte = appeler(cle, donnees)
+        with verrou:
+            c.ecrire(f"redaction/{v['id']}.json", dict(texte, date=c.horodatage(), modele=MODELE))
+        return True
+
+    with ThreadPoolExecutor(max_workers=1 if a.demo else EN_PARALLELE) as ex:
+        futs = {ex.submit(une, v): v for v in lot}
+        for f in as_completed(futs):
+            v = futs[f]
+            try:
+                r = f.result()
+            except CreditsEpuises as e:
+                etat["credits"] = True
+                arret.set()
+                print(f"{v['nom']} : crédits API épuisés ({e})")
+                continue
+            except Exception as e:
+                if getattr(e, "code", None) in (401, 403):  # clé refusée : inutile d'essayer les autres villes
+                    etat["cle"] = True
+                    arret.set()
+                    continue
+                print(f"{v['nom']} : échec ({e})")
+                ech += 1
+                continue
+            if r:
+                ok += 1
+                print(f"{v['nom']} : conseils rédigés")
+    if etat["cle"]:
+        c.journal("redaction", "clé refusée", villes_redigees=ok, erreur="HTTP 401/403 : la clé ANTHROPIC_API_KEY est invalide, révoquée ou mal copiée")
+        print("Clé refusée par l'API : arrêt du robot Rédaction (vérifier le secret ANTHROPIC_API_KEY).")
+        return
+    if etat["credits"]:
+        c.journal("redaction", "crédits épuisés", villes_redigees=ok, echecs=ech, modele=MODELE,
+                  erreur="Crédits API épuisés : Pablo doit en ajouter (platform.claude.com → Billing) ; la rédaction reprendra seule la nuit suivante.")
+        print("Crédits API épuisés : arrêt propre, reprise automatique dès que des crédits sont ajoutés.")
+        return
     c.journal("redaction", "ok" if ech == 0 else "partiel", villes_redigees=ok, echecs=ech, modele=MODELE, mode="démo" if a.demo else "réel")
 
 
