@@ -1230,6 +1230,28 @@ def securite_hist_html(l):
             '(voyage.gc.ca) est gardé avec sa date depuis le 5 décembre 2026.</p></details>')
 
 
+def form_hist(cc, ctx):
+    """Archives des formalités (robot_archives_formalites.py, 08/12/2026) : [[jour, passeport, exigence en français], …],
+    du plus récent au plus ancien (relevé initial puis chaque changement de visa ou de durée de séjour)."""
+    res = [[e["jour"], PASSEPORTS[e["p"]], formalite_fr(e["v"], e["p"], cc)]
+           for e in (ctx.get("form_hist") or {}).get(cc) or [] if e.get("p") in PASSEPORTS and e.get("jour") and e.get("v")]
+    return sorted(res, key=lambda x: x[0], reverse=True)[:16]
+
+
+def form_hist_html(l):
+    """Même rendu que static/fiche.js."""
+    return ('<details class="more"><summary>Archives des formalités</summary><ul>'
+            + "".join(f'<li>{date_fr(j)} · {E(pp)} : {E(t)}</li>' for j, pp, t in l)
+            + '</ul><p class="note">Exigences d’entrée relevées chaque jour (Passport Index Data, licence MIT) et gardées depuis le '
+            '8 décembre 2026 : la première date est le relevé initial, chaque ligne suivante un changement de visa ou de durée de séjour.</p></details>')
+
+
+def cout_hist(cc, ctx):
+    """Indice du coût de la vie par année (robot_archives_formalites.py, Banque mondiale) : [[année, indice], …] croissant."""
+    e = (ctx.get("cout_hist") or {}).get(cc) or {}
+    return sorted([[k, x] for k, x in e.items() if k.isdigit() and isinstance(x, (int, float))])
+
+
 def visiteurs_ville(v, ctx):
     """« D'où viennent les visiteurs » (Eurostat, robot_visiteurs.py). RÈGLE DE FIABILITÉ : chaque chiffre est donné au
     niveau où il existe (région NUTS 2 ou pays), jamais comme celui de la ville. None si rien pour cette ville."""
@@ -1615,11 +1637,14 @@ def page_ville(v, ctx):
         lignes = "".join(f'<tr><td>{n}</td><td class="num">≈ {fmt_prix(p * k)}</td></tr>' for n, p in prix)
         jours = "".join(f'<tr><td>{n}</td><td class="num">≈ {fmt_prix(p * k)}</td></tr>'
                         for n, p in (("Petit budget", 70), ("Budget moyen", 150), ("Confort", 300)))
+        chc_ = cout_hist(v["pays"], ctx)  # archives du coût de la vie (08/12/2026) : montrées dès qu'il y a deux années
+        evol_ = ('<p>Au fil des relevés de la Banque mondiale : ' + " ; ".join(f'{a} : {round(x * 100)} %' for a, x in chc_[-8:])
+                 + ' des prix français.</p>') if len(chc_) >= 2 else ""
         corps.append(f'<section class="block" id="budget"><h2>Budget</h2><p class="lead">Pays : {E(nom_pays)}. Les prix y sont en moyenne à <b>{round(k * 100)} %</b> '
                      f'de ceux de la France. Estimations par personne :</p>'
                      f'<div class="cols"><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
                      f'<div class="table-scroll"><table><thead><tr><th>Par jour, hébergement compris</th><th></th></tr></thead><tbody>{jours}</tbody></table></div></div>'
-                     f'<p class="note">Estimation tirée du niveau général des prix du pays (Banque mondiale, {cout["annee"]}). Les grandes villes touristiques sont souvent plus chères que la moyenne nationale.</p></section>')
+                     f'{evol_}<p class="note">Estimation tirée du niveau général des prix du pays (Banque mondiale, {cout["annee"]}). Les grandes villes touristiques sont souvent plus chères que la moyenne nationale.</p></section>')
     ch_ = ctx.get("change_hist", {}).get(devise) if devise and devise != "EUR" else None
     if ch_:
         corps.append(change_html(ch_, devise, pays.get("monnaie_nom", "")))
@@ -1636,6 +1661,9 @@ def page_ville(v, ctx):
             lib, coul = NIVEAU_ALERTE[alerte["niveau"]]
             h += (f'<h3 style="margin-top:1.4rem">Niveau de sécurité</h3><p class="alerte" style="--a:{coul}"><b>Niveau {alerte["niveau"]} sur 4 : {lib}.</b> '
                   f'Indicateur des autorités américaines, mis à jour en continu.</p>')
+        fh_ = form_hist(v["pays"], ctx) if ctx["formalites"] else []
+        if fh_:
+            h += form_hist_html(fh_)
         sh_ = securite_hist(v["pays"], ctx)
         if sh_:
             h += securite_hist_html(sh_)
@@ -1900,6 +1928,10 @@ def page_ville(v, ctx):
         donnees["formalites"] = {n: formalite_fr(ctx["formalites"].get(pp, {}).get(v["pays"], ""), pp, v["pays"]) for pp, n in PASSEPORTS.items()}
     if securite_hist(v["pays"], ctx):
         donnees["securite_hist"] = securite_hist(v["pays"], ctx)
+    if ctx["formalites"] and form_hist(v["pays"], ctx):
+        donnees["formalites_hist"] = form_hist(v["pays"], ctx)
+    if cout and len(cout_hist(v["pays"], ctx)) >= 2:
+        donnees["cout"]["hist"] = cout_hist(v["pays"], ctx)[-8:]
     if alerte:
         donnees["securite"] = {"niveau": alerte["niveau"], "libelle": NIVEAU_ALERTE[alerte["niveau"]][0]}
     if feries:
@@ -2638,6 +2670,17 @@ def main():
     ctx["journal_lieux"] = journal_lieux_tous()  # journal des lieux (robot_osm.py), 07/12/2026
     ctx["compteur"]["archives"]["lieux_changements"] = sum(len(l) for l in ctx["journal_lieux"].values())
     ctx["compteur"]["informations"] += 2 * ctx["compteur"]["archives"]["lieux_changements"]
+    try:  # archives des formalités et du coût de la vie (robot_archives_formalites.py), 08/12/2026
+        ctx["form_hist"] = json.load(open(os.path.join(DONNEES, "archives", "formalites", "historique.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        ctx["form_hist"] = {}
+    try:
+        ctx["cout_hist"] = json.load(open(os.path.join(DONNEES, "archives", "cout", "historique.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        ctx["cout_hist"] = {}
+    ctx["compteur"]["archives"]["formalites_lignes"] = sum(len(l) for l in ctx["form_hist"].values())
+    ctx["compteur"]["archives"]["cout_valeurs"] = sum(sum(1 for k in e if k.isdigit()) for e in ctx["cout_hist"].values())
+    ctx["compteur"]["informations"] += 3 * ctx["compteur"]["archives"]["formalites_lignes"] + 2 * ctx["compteur"]["archives"]["cout_valeurs"]
     ctx["pop_hist"], n_pop = archives_population()  # séries de population (robot_archives_population.py), 07/12/2026
     ctx["compteur"]["archives"]["population_valeurs"] = n_pop
     _POP_HIST.update(ctx["pop_hist"])
@@ -2905,6 +2948,10 @@ def main():
         larch += f'<tr><td>Changements des lieux (OpenStreetMap)</td><td>nouveaux lieux, horaires, noms, adresses, avec leur date (2 derniers mois sur les fiches)</td><td>{nombre(2 * ar["lieux_changements"])}</td><td>fiche de chaque ville, « Ce qui a changé récemment »</td></tr>'
     if ar.get("change_taux"):
         larch += f'<tr><td>Taux de change (BCE)</td><td>chaque jour ouvré depuis le 4 janvier 1999</td><td>{nombre(ar["change_taux"])}</td><td>« combien valait le yen le 15 août 2015 ? »</td></tr>'
+    if ar.get("formalites_lignes"):
+        larch += (f'<tr><td>Formalités d’entrée (Passport Index Data) et coût de la vie (Banque mondiale)</td><td>chaque changement de visa '
+                  f'ou de durée de séjour, avec sa date ; {nombre(ar.get("cout_valeurs", 0))} indices annuels</td>'
+                  f'<td>{nombre(3 * ar["formalites_lignes"] + 2 * ar.get("cout_valeurs", 0))}</td><td>fiche de chaque ville, sections Formalités et Budget</td></tr>')
     if ar.get("conseils_niveaux"):
         larch += f'<tr><td>Niveaux des conseils aux voyageurs (États-Unis, Canada)</td><td>chaque changement, avec sa date</td><td>{nombre(4 * ar["conseils_niveaux"])}</td><td>fiche de chaque ville, section Formalités et sécurité</td></tr>'
     bloc_arch = ('<section class="block" id="archives"><h2>Les archives du guide</h2><p class="lead">Ce qui change est gardé jour après jour, jamais remplacé.</p>'
