@@ -17,7 +17,7 @@ import commun as c
 
 API = "https://api.anthropic.com/v1/messages"
 MODELE = os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5"  # Haiku 5.5 : environ 10 fois moins cher que Sonnet, pour rédiger bien plus de villes
-RENOUVELER = {"phare": 30, "intermediaire": 180, "autre": 365}
+RENOUVELER = {"phare": 100000, "intermediaire": 100000, "autre": 100000}  # 08/12/2026 : plus de réécriture (Pablo ne veut plus de dépense API après le 11/01/2027) ; avant : 30 / 180 / 365 jours
 # 08/12/2026 (20h46) : accord écrit de Pablo : rédiger le plus vite possible (dès la nuit du 8 au 9/12), avec ses crédits
 # (≈ 44 $ + 30 $ ajoutés), seulement les villes prioritaires (phares, puis intermédiaires, puis les autres, les plus peuplées
 # d'abord) : 26 000 villes au total, pour garder de quoi payer les questions-réponses de Cotes & Routes jusqu'au 11/01/2027.
