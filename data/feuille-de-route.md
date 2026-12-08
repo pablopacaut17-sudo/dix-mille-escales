@@ -1,6 +1,9 @@
 # Feuille de route de Dix Mille Escales
 
 
+> **RÈGLE PERMANENTE (Pablo, 08/12/2026) : toute donnée du site doit être LISIBLE ET TROUVABLE** : affichée sur la fiche de la ville (ou une page dédiée) et accessible par la recherche ou la boîte à questions (ex. « séismes près de Lisbonne », « quel temps faisait-il à Lyon le 3 mai 2010 »). Chaque séance vérifie que ce qu'elle ajoute se trouve ainsi, sinon elle ajoute la question ou le lien.
+
+
 ## [ ] **NOUVELLES SOURCES GRATUITES (demande de Pablo du 08/12/2026 au soir : « trouve toutes les sources et inclus-les »)**
 Pour chacune : robot (schedule + workflow_dispatch, battement), historique gardé, affichage lisible sur les fiches, crédit et licence affichés. Vérifier la licence avant d'intégrer ; si une source n'est pas libre ou exige une clé/inscription, la noter « écartée » avec la raison. Ne pas dépasser le quota gratuit d'Open-Meteo (déjà plein).
 - [ ] Séismes notables près de chaque ville depuis 1900 (USGS, domaine public).
