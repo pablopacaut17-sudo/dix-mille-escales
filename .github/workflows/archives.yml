@@ -39,6 +39,13 @@ jobs:
           git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch donnees-base "$URL" "$DME_DONNEES"
           cd "$DME_DONNEES" && git sparse-checkout set --no-cone /securite.json /conseils/ /meteo/ /feries/ && git checkout --quiet donnees-base
           rm -rf .git
+      - name: Fêtes et festivals relevés (branche donnees-decouvertes, pour leurs archives)
+        continue-on-error: true
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          rm -rf .dec && git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch donnees-decouvertes "$URL" .dec
+          cd .dec && git sparse-checkout set --no-cone /fetes/ && git checkout --quiet donnees-decouvertes
+          mkdir -p "$DME_DONNEES" && cp -r fetes "$DME_DONNEES/" && cd .. && rm -rf .dec && ls "$DME_DONNEES/fetes" | wc -l
       - name: Branche des archives (sans les fichiers des jours passés)
         run: |
           JOUR="${{ inputs.jour }}"; [ -n "$JOUR" ] || JOUR=$(date -u -d yesterday +%F)
@@ -46,8 +53,8 @@ jobs:
           URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           if git ls-remote --exit-code --heads "$URL" archives >/dev/null; then
             git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
-            cd arch && DIX=$(for k in $(seq 1 11); do d=$(date -u -d "-$k day" +%F); echo "/meteo/${d:0:4}/${d}.json.gz"; done)
-            git sparse-checkout set --no-cone "/LISEZMOI.md" "/meteo/compte.json" "/meteo/rattrapage.json" "/change/" "/conseils/" "/air/" "/feries/" "/population/" "/meteo/${JOUR:0:4}/${JOUR}.json.gz" $DIX && git checkout --quiet archives
+            cd arch && DIX=$(for k in $(seq 1 31); do d=$(date -u -d "-$k day" +%F); echo "/meteo/${d:0:4}/${d}.json.gz"; done)
+            git sparse-checkout set --no-cone "/LISEZMOI.md" "/meteo/compte.json" "/meteo/rattrapage.json" "/change/" "/conseils/" "/air/" "/feries/" "/population/" "/fetes/" "/meteo/${JOUR:0:4}/${JOUR}.json.gz" $DIX && git checkout --quiet archives
           else
             git init --quiet -b archives arch && cd arch && git remote add origin "$URL"
             printf '# Archives de Dix Mille Escales\n\nUn fichier par jour, jamais remplacé.\n\n- meteo/AAAA/AAAA-MM-JJ.json.gz : temps de la veille dans chaque ville (Open-Meteo, CC BY 4.0) ; clé = identifiant GeoNames (data/villes.json), champs dans le fichier.\n' > LISEZMOI.md
@@ -81,12 +88,16 @@ jobs:
         continue-on-error: true
         timeout-minutes: 40
         run: python3 robots/robot_archives_population.py --dossier arch --villes 25000
+      - name: Fêtes et festivals (festivals vus gardés avec leurs dates, éditions passées de Wikidata, 8 000 festivals par passage)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python3 robots/robot_archives_fetes.py --dossier arch --festivals 8000
       - name: Enregistrer le jour (ajout, sans réécrire le passé)
         run: |
           cd arch
           git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
-          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archives météo du $JOUR (+ stations NOAA, rattrapage du passé, change BCE, conseils aux voyageurs, qualité de l'air, jours fériés, population)")
+          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archives météo du $JOUR (+ stations NOAA, rattrapage du passé, change BCE, conseils aux voyageurs, qualité de l'air, jours fériés, population, fêtes)")
           for i in 1 2 3; do git push --quiet origin archives && break; git pull --quiet --rebase origin archives; done
       - name: Journal (page « État des robots » et surveillance)
         if: always()
-        run: python3 robots/sauver.py --branche donnees-archives --chemins journal/archives_meteo.json journal/archives_noaa.json journal/archives_rattrapage.json journal/archives_change.json journal/archives_conseils.json journal/archives_air.json journal/archives_feries.json journal/archives_population.json
+        run: python3 robots/sauver.py --branche donnees-archives --chemins journal/archives_meteo.json journal/archives_noaa.json journal/archives_rattrapage.json journal/archives_change.json journal/archives_conseils.json journal/archives_air.json journal/archives_feries.json journal/archives_population.json journal/archives_fetes.json

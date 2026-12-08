@@ -310,7 +310,7 @@ jobs:
           rm -rf .arch && git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" .arch
           cd .arch
           JOURS=$(git ls-tree -r --name-only HEAD meteo/ | grep -E '/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json\.gz$' | sort -t/ -k3 | tail -7)
-          git sparse-checkout set --no-cone /meteo/compte.json /meteo/rattrapage.json /change/resume.json /change/compte.json /conseils/historique.json /air/ /feries/compte.json /population/ $(for f in $JOURS; do echo "/$f"; done)
+          git sparse-checkout set --no-cone /meteo/compte.json /meteo/rattrapage.json /change/resume.json /change/compte.json /conseils/historique.json /air/ /feries/compte.json /population/ /fetes/editions.json.gz /fetes/compte.json /fetes/vus.json $(for f in $JOURS; do echo "/$f"; done)
           git checkout --quiet archives
           mkdir -p "$DME_DONNEES/archives" && cp -r meteo "$DME_DONNEES/archives/"
           [ -d change ] && cp -r change "$DME_DONNEES/archives/" || true
@@ -318,6 +318,7 @@ jobs:
           [ -d air ] && cp -r air "$DME_DONNEES/archives/" || true
           [ -d feries ] && cp -r feries "$DME_DONNEES/archives/" || true
           [ -d population ] && cp -r population "$DME_DONNEES/archives/" || true
+          [ -d fetes ] && cp -r fetes "$DME_DONNEES/archives/" || true
           cd .. && rm -rf .arch && ls -R "$DME_DONNEES/archives" | head -20
       - name: Générer le site
         run: python3 build.py

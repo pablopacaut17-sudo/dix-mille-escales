@@ -449,6 +449,15 @@ def infos_histoires(tous, ctx):
 MOIS_NUM = {m: i for i, m in enumerate(MOIS_LONG)}
 
 
+def editions_html(eds):
+    """« Éditions passées » d'un festival (les 5 dernières, la plus récente d'abord), archives du 08/12/2026."""
+    if not eds:
+        return ""
+    l = sorted(eds, key=lambda x: (x[0], x[1] or ""))[-5:][::-1]
+    return ('<span class="d">Éditions passées : ' + " ; ".join(E(edition_txt(x)) for x in l)
+            + (f" (et {len(eds) - 5} plus anciennes)" if len(eds) > 5 else "") + "</span>")
+
+
 def decouvertes(v, ctx):
     """Sections apportées par les nouveaux robots : photos de la ville (Wikimedia Commons), fêtes et festivals (Wikidata),
     réseaux de transport et libre-service (Mobility Database), sites et événements officiels (DATAtourisme, France).
@@ -482,9 +491,14 @@ def decouvertes(v, ctx):
                          + " · ".join(y for y in ((E(maj(x["mois"])) if x.get("mois") else ""), (E(x["desc"]) if x.get("desc") else ""),
                                                   (f'depuis {E(x["depuis"])}' if x.get("depuis") else "")) if y)
                          + "</span>" + (f'<span class="d"><a href="{E(x["site"])}" rel="noopener nofollow" target="_blank">Site officiel</a></span>' if x.get("site") else "")
+                         + editions_html(ctx.get("fetes_ed", {}).get(x.get("qid") or ""))
                          + "</li>" for x in fetes)
+        n_ed = sum(len(ctx.get("fetes_ed", {}).get(x.get("qid") or "") or []) for x in fetes)
+        infos += 3 * n_ed
         h.append(f'<section class="block" id="fetes"><h2>Fêtes et festivals de {nom}</h2><p class="lead">Les rendez-vous qui reviennent chaque année.</p>'
-                 f'<ul class="excursions">{lignes}</ul><p class="note">Source : Wikidata (CC0).</p></section>')
+                 f'<ul class="excursions">{lignes}</ul><p class="note">Source : Wikidata (CC0).'
+                 + (' Éditions passées : archives du guide (dates, numéro et fréquentation datés de Wikidata, gardés même quand la liste change). '
+                    'Demandez par exemple « dates du festival en 2019 » dans la boîte à questions.' if n_ed else '') + '</p></section>')
     sites = dt.get("sites", [])
     if sites:
         infos += sum(2 + (1 if x.get("d") else 0) + (1 if x.get("w") else 0) + (1 if x.get("a") else 0) for x in sites)
@@ -930,6 +944,38 @@ def air_passe_html(l):
             '<thead><tr><th>Jour</th><th>Qualité</th><th>Indice européen</th><th>PM2,5</th></tr></thead>'
             f'<tbody>{lignes}</tbody></table></div><p class="note">Archives du guide : chaque relevé de qualité de l’air est gardé avec son heure '
             '(Open-Meteo Air Quality, CC BY 4.0). Demandez par exemple « qualité de l’air le 3 décembre » dans la boîte à questions.</p>')
+
+
+def archives_fetes():
+    """Archives des fêtes (robot_archives_fetes.py, 08/12/2026), copiées dans DONNEES/archives/fetes :
+    {qid: [[année, début, fin, nom, fréquentation, numéro], …]}, nombre d'éditions et de festivals suivis."""
+    base = os.path.join(DONNEES, "archives", "fetes")
+    ed, vus = {}, {}
+    try:
+        with gzip.open(os.path.join(base, "editions.json.gz"), "rt", encoding="utf-8") as fh:
+            ed = json.load(fh)
+    except (OSError, ValueError):
+        pass
+    try:
+        vus = json.load(open(os.path.join(base, "vus.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    return ed, vus
+
+
+def edition_txt(x):
+    """« 2019 : du 4 au 23 juillet · 54e édition · 120 000 visiteurs » (même rendu que static/questions.js)."""
+    an, deb, fin, _nom, vis, num = (list(x) + [None] * 6)[:6]
+    t = str(an)
+    if deb and fin and fin != deb:
+        t += f" : du {date_fr(deb)} au {date_fr(fin)}"
+    elif deb:
+        t += f" : le {date_fr(deb)}"
+    if num:
+        t += f" · {num}{'re' if str(num) == '1' else 'e'} édition"
+    if vis:
+        t += f" · {nombre(vis)} visiteurs"
+    return t
 
 
 def archives_population():
@@ -1668,6 +1714,10 @@ def page_ville(v, ctx):
         donnees["meteo_passee"] = ctx["meteo_passee"][str(v["id"])]
     if ctx.get("journal_lieux", {}).get(str(v["id"])):
         donnees["changements"] = ctx["journal_lieux"][str(v["id"])][:12]
+    fh_ = [[x["nom"], sorted(ctx["fetes_ed"][x["qid"]], key=lambda y: (y[0], y[1] or ""))[-12:]]
+           for x in ((lire(f"fetes/{v['id']}.json") or {}).get("fetes") or []) if x.get("qid") in ctx.get("fetes_ed", {})]
+    if fh_:
+        donnees["fetes_hist"] = fh_[:10]  # éditions passées des festivals (boîte à questions), 08/12/2026
     if len(ctx.get("pop_hist", {}).get(str(v["id"])) or []) >= 2:
         donnees["population_hist"] = ctx["pop_hist"][str(v["id"])][-15:]
     if meteo:
@@ -2415,6 +2465,10 @@ def main():
     ctx["compteur"]["archives"]["population_valeurs"] = n_pop
     _POP_HIST.update(ctx["pop_hist"])
     ctx["compteur"]["informations"] += 2 * n_pop
+    ctx["fetes_ed"], fetes_vus = archives_fetes()  # archives des fêtes et festivals (robot_archives_fetes.py), 08/12/2026
+    ctx["compteur"]["archives"]["fetes_editions"] = sum(len(x) for x in ctx["fetes_ed"].values())
+    ctx["compteur"]["archives"]["fetes_suivis"] = len(fetes_vus)
+    ctx["compteur"]["informations"] += 3 * ctx["compteur"]["archives"]["fetes_editions"] + 3 * len(fetes_vus)
     ctx["air_hist"], n_air = archives_air()  # archives de la qualité de l'air (robot_archives_air.py), 07/12/2026
     ctx["compteur"]["archives"]["air_releves"] = n_air
     ctx["compteur"]["informations"] += 2 * n_air
@@ -2638,7 +2692,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "visiteurs": "Visiteurs (Eurostat)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -2661,6 +2715,9 @@ def main():
         larch += f'<tr><td>Qualité de l’air des grandes villes (Open-Meteo)</td><td>chaque relevé, avec son heure, depuis le 7 décembre 2026</td><td>{nombre(2 * ar["air_releves"])}</td><td>fiche des grandes villes, section Météo</td></tr>'
     if ar.get("feries_jours"):
         larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
+    if ar.get("fetes_suivis"):
+        larch += (f'<tr><td>Fêtes et festivals (Wikidata)</td><td>{nombre(ar["fetes_suivis"])} festivals suivis, {nombre(ar.get("fetes_editions", 0))} éditions passées datées</td>'
+                  f'<td>{nombre(3 * (ar["fetes_suivis"] + ar.get("fetes_editions", 0)))}</td><td>fiche, section Fêtes et festivals ; « dates du festival en 2019 »</td></tr>')
     if ar.get("population_valeurs"):
         larch += f'<tr><td>Population de chaque ville au fil des recensements (Wikidata)</td><td>toutes les valeurs datées, gardées</td><td>{nombre(2 * ar["population_valeurs"])}</td><td>« population de Lyon en 1990 »</td></tr>'
     if ar.get("lieux_changements"):

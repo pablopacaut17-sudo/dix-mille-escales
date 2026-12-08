@@ -472,6 +472,45 @@
       }).join('') + '</ul>' + src;
     });
   }
+  /* Archives des fêtes et festivals (robot_archives_fetes.py, Wikidata CC0, 08/12/2026) : « dates du festival
+     d'Avignon en 2019 », « éditions passées du carnaval de Nice ». Données de la fiche (fetes_hist). */
+  function fetesQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d.fetes_hist || !d.fetes_hist.length) return null;
+    if (!/(festival|fete|fetes|carnaval|foire|salon|feria|biennale|semaine|rencontres|nuit|parade|marche de noel)/.test(q)) return null;
+    if (/ (jours? )?feries? /.test(q)) return null;
+    var an = q.match(/ (?:en|de|annee|edition) (1[5-9]\d\d|20\d\d) /) || q.match(/ (1[5-9]\d\d|20\d\d) /);
+    if (!an && !/(edition|historique|quand a eu lieu|derniere fois|annees passees|dates passees|frequentation|combien de (visiteurs|festivaliers|spectateurs))/.test(q)) return null;
+    var mots = q.split(' ').filter(function (m) { return m.length > 3 && !/^(festival|fete|fetes|dates|quand|edition|editions|annee|lieu|combien|visiteurs|internationale?|pendant|entre)$/.test(m); });
+    var best = null, bs = 0;
+    d.fetes_hist.forEach(function (f) {
+      var n = ' ' + norm(f[0]) + ' ', sc = 0;
+      mots.forEach(function (m) { if (n.indexOf(' ' + m + ' ') >= 0) sc += m.length; });
+      if (sc > bs) { bs = sc; best = f; }
+    });
+    if (!best && d.fetes_hist.length === 1) best = d.fetes_hist[0];
+    if (!best) return null;
+    return { f: best, an: an ? +an[1] : 0 };
+  }
+  function editionTxt(x) {
+    var N = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f'); };
+    var t = '<b>' + x[0] + '</b>';
+    if (x[1] && x[2] && x[2] !== x[1]) t += ' : du ' + dateLongue(x[1]) + ' au ' + dateLongue(x[2]);
+    else if (x[1]) t += ' : le ' + dateLongue(x[1]);
+    if (x[5]) t += ' · ' + E(x[5]) + (String(x[5]) === '1' ? 're' : 'e') + ' édition';
+    if (x[4]) t += ' · ' + N(x[4]) + ' visiteurs';
+    return t;
+  }
+  function fetesPassees(x) {
+    var src = '<p class="note">Archives du guide : éditions datées de Wikidata (CC0), gardées même quand la liste des festivals change. Dates à confirmer auprès des organisateurs.</p>';
+    var l = x.f[1] || [], nom = E(x.f[0]);
+    if (x.an) {
+      var ex = l.filter(function (y) { return y[0] === x.an; });
+      if (ex.length) return '<p>' + nom + ' en ' + x.an + ' :</p><ul>' + ex.map(function (y) { return '<li>' + editionTxt(y) + (y[3] ? ' (' + E(y[3]) + ')' : '') + '</li>'; }).join('') + '</ul>' + src;
+      return '<p>Pas d’édition archivée de ' + nom + ' pour ' + x.an + '. Éditions connues : ' + l.map(function (y) { return y[0]; }).join(', ') + '.</p>' + src;
+    }
+    return '<p>Les dernières éditions de ' + nom + ' :</p><ul>' + l.slice(-8).reverse().map(function (y) { return '<li>' + editionTxt(y) + '</li>'; }).join('') + '</ul>' + src;
+  }
   /* Archives de la population (robot_archives_population.py, Wikidata CC0, 07/12/2026) : population/<CC>.json.gz */
   function popQ(q0) {
     var q = ' ' + norm(q0) + ' ';
@@ -1208,6 +1247,8 @@
             if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
             var cp = changeQ(q);
             if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var jfe = fetesQ(q, d);  // « dates du festival d'Avignon en 2019 » (archives des fêtes, 08/12/2026)
+            if (jfe) { rep.innerHTML = tete + fetesPassees(jfe) + boutonIA(q, d, 1) + '</div>'; return; }
             var jf = feriesQ(q);  // « jours fériés en France en 2015 » (archives des jours fériés, 07/12/2026)
             if (jf) { rep.innerHTML = tete + '<p>Lecture des archives des jours fériés…</p></div>'; feriesPasses(jf, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jpop = popQ(q);  // « population de Lyon en 1990 » (archives de la population, 07/12/2026)
