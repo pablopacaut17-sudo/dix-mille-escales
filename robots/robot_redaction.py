@@ -18,10 +18,11 @@ import commun as c
 API = "https://api.anthropic.com/v1/messages"
 MODELE = os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5"  # Haiku 5.5 : environ 10 fois moins cher que Sonnet, pour rédiger bien plus de villes
 RENOUVELER = {"phare": 30, "intermediaire": 180, "autre": 365}
-# 08/12/2026 : accord écrit de Pablo : 5 000 villes par nuit, et seulement les 35 000 villes prioritaires (phares, puis
-# intermédiaires, puis les autres, les plus peuplées d'abord). Les autres gardent leur fiche avec les données des robots.
-CIBLE = int(os.environ.get("REDACTION_CIBLE") or 35000)
-EN_PARALLELE = int(os.environ.get("REDACTION_PARALLELE") or 6)   # appels simultanés à l'API (5 000 villes en une nuit)
+# 08/12/2026 (20h46) : accord écrit de Pablo : rédiger le plus vite possible (dès la nuit du 8 au 9/12), avec ses crédits
+# (≈ 44 $ + 30 $ ajoutés), seulement les villes prioritaires (phares, puis intermédiaires, puis les autres, les plus peuplées
+# d'abord) : 26 000 villes au total, pour garder de quoi payer les questions-réponses de Cotes & Routes jusqu'au 11/01/2027.
+CIBLE = int(os.environ.get("REDACTION_CIBLE") or 26000)
+EN_PARALLELE = int(os.environ.get("REDACTION_PARALLELE") or 10)   # appels simultanés à l'API (5 000 villes en une nuit)
 DUREE_MAX = int(os.environ.get("REDACTION_DUREE_MAX") or 270) * 60  # secondes : on s'arrête proprement avant la limite du job  # jours avant de réécrire les conseils d'une ville
 CONSIGNE = """Tu es rédacteur d'un guide de voyage francophone exigeant, dans l'esprit des meilleurs guides papier.
 À partir UNIQUEMENT des faits fournis, rédige des conseils utiles, concrets et chaleureux sur la ville.

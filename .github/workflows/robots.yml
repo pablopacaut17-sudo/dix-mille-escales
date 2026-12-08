@@ -265,7 +265,7 @@ jobs:
         run: python3 robots/preparer.py
       - name: Rédaction (si une clé API Claude est fournie)
         continue-on-error: true
-        # 08/12/2026 : accord écrit de Pablo : 5 000 villes par nuit, seulement les 35 000 villes prioritaires (robot_redaction.py, CIBLE).
+        # 08/12/2026 (20h46) : accord écrit de Pablo : rédiger au plus vite, 26 000 villes prioritaires au total (robot_redaction.py, CIBLE).
         # 04/12/2026 : Pablo a ajouté des crédits (53,75 $) et accepté par écrit 500 villes par nuit jusqu'au 11/01/2027.
         # 02/12/2026 : Pablo autorise à utiliser ses crédits API jusqu'au 11/01/2027 (24 $ restants) : 160 villes par nuit
         # au lieu de 80 (≈ 0,4 $ par nuit). Une seule fois par nuit : un lancement manuel ou par le battement de cœur
@@ -273,8 +273,9 @@ jobs:
         run: |
           # 03/12 : les passages s'enchaînent sans arrêt ; la rédaction (payante) ne se fait qu'une fois par nuit, entre 0 h et 9 h UTC
           if [ "$(date -u +%H)" -ge 9 ]; then echo "Rédaction réservée à la nuit"; exit 0; fi
-          if python3 -c "import json,sys,datetime;j=json.load(open('$DME_DONNEES/journal/redaction.json'));sys.exit(0 if str(j.get('dernier_passage','')).startswith(datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d')) and j.get('villes_redigees') else 1)" 2>/dev/null; then echo "Déjà rédigé cette nuit"; exit 0; fi
-          python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 5000 }}
+          # 08/12/2026 : Pablo veut tout rédiger au plus vite : chaque passage de la nuit continue là où le précédent s'est arrêté,
+          # jusqu'à la CIBLE de robot_redaction.py (26 000 villes) ; la vitesse réelle dépend des limites de l'API.
+          python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 30000 }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
