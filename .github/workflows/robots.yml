@@ -265,7 +265,7 @@ jobs:
         run: python3 robots/preparer.py
       - name: Rédaction (si une clé API Claude est fournie)
         continue-on-error: true
-        # 08/12/2026 (20h46) : accord écrit de Pablo : rédiger au plus vite, 26 000 villes prioritaires au total (robot_redaction.py, CIBLE).
+        # 08/12/2026 (20h46) : accord écrit de Pablo : rédiger au plus vite, 26 000 villes prioritaires au total (robot_redaction.py, CIBLE : 29 000 depuis le solde de 78,50 $).
         # 04/12/2026 : Pablo a ajouté des crédits (53,75 $) et accepté par écrit 500 villes par nuit jusqu'au 11/01/2027.
         # 02/12/2026 : Pablo autorise à utiliser ses crédits API jusqu'au 11/01/2027 (24 $ restants) : 160 villes par nuit
         # au lieu de 80 (≈ 0,4 $ par nuit). Une seule fois par nuit : un lancement manuel ou par le battement de cœur
