@@ -367,5 +367,39 @@
   "contient": [
    "GDACS"
   ]
+ },
+ {
+  "q": "y a-t-il des cyclones à Manille ?",
+  "contient": [
+   "IBTrACS",
+   "Manille"
+  ]
+ },
+ {
+  "q": "tsunamis à Lisbonne",
+  "contient": [
+   "NOAA",
+   "Lisbonne"
+  ]
+ },
+ {
+  "q": "dernières éruptions près de Naples",
+  "contient": [
+   "Naples"
+  ]
+ },
+ {
+  "q": "quand a lieu le changement d'heure à Londres ?",
+  "contient": [
+   "IANA",
+   "Londres"
+  ]
+ },
+ {
+  "q": "séismes meurtriers à Lisbonne",
+  "contient": [
+   "NOAA",
+   "Lisbonne"
+  ]
  }
 ]

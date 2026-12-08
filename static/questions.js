@@ -879,7 +879,8 @@
       return 'Niveau de sécurité du pays (' + E(d.pays) + ') : <b>' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '</b>, selon l’indicateur des autorités américaines. Consultez aussi les Conseils aux voyageurs du ministère français, qui font foi.' + lien(d, 'formalites', 'Détails');
     }
     // Catastrophes naturelles (GDACS, Commission européenne, CC BY 4.0), 08/12/2026
-    if (a(/(catastrophe|cyclone|ouragan|typhon|inondation|crue|secheresse|incendie de foret|feu de foret|feux de foret|alerte)/)) {
+    // « cyclones à X » sans « alerte » ni « catastrophe » : trajectoires passées (IBTrACS, plus bas), pas les alertes GDACS
+    if (a(/(catastrophe|cyclone|ouragan|typhon|inondation|crue|secheresse|incendie de foret|feu de foret|feux de foret|alerte)/) && !(a(/(cyclone|ouragan|typhon)/) && !a(/(alerte|en cours|catastrophe|actuel)/))) {
       var GDq = d.catastrophes, GTq = { EQ: 'séisme', TC: 'cyclone tropical', FL: 'inondation', VO: 'éruption volcanique', DR: 'sécheresse', WF: 'feu de forêt' }, GNq = { Red: 'rouge', Orange: 'orange', Green: 'verte' };
       var gq = function (e) { return '<b>' + (GTq[e[0]] || E(e[0])) + '</b>, alerte ' + (GNq[e[1]] || E(e[1])) + ', ' + (e[2] ? e[2].split('-').reverse().join('/') : '') + (e[4] ? ' – ' + E(e[4]) : ''); };
       if (!GDq) return 'Aucune alerte de catastrophe naturelle n’est enregistrée pour le pays (' + E(d.pays) + ') dans les archives GDACS du guide.';
@@ -929,12 +930,43 @@
         + (d.taux ? ' Aujourd’hui, 1 € vaut environ <b>' + virg(Math.round(d.taux * 100) / 100) + ' ' + E(d.devise) + '</b> (Banque centrale européenne).' : (d.devise === 'EUR' ? ' C’est l’euro, comme en France.' : ''));
     }
     if (a(/(langue|parle|parler)/)) return d.langues && d.langues.length ? 'Langue(s) officielle(s) ou principale(s) du pays (' + E(d.pays) + ') : <b>' + E(d.langues.join(', ')) + '</b>. Selon la région, on n’y parle pas forcément toutes ces langues ' + aV(d.nom) + '.' : manque(d, 'les langues');
+    // Changement d'heure (base des fuseaux horaires IANA intégrée au navigateur, domaine public), 08/12/2026
+    if (a(/(changement d.heure|change.t.on d.heure|heure d.ete|heure d.hiver)/) && d.fuseau) {
+      try {
+        var zq = d.fuseau, gq = function (t) { var o = {}; new Intl.DateTimeFormat('en-US', { timeZone: zq, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(t).forEach(function (x) { o[x.type] = x.value; }); return Math.round((Date.UTC(+o.year, +o.month - 1, +o.day, +o.hour % 24, +o.minute) - t.getTime()) / 60000); };
+        var n0 = new Date(), t0 = Date.UTC(n0.getUTCFullYear(), n0.getUTCMonth(), n0.getUTCDate(), 12), o0 = gq(new Date(t0)), chg = [];
+        for (var k = 1; k <= 400 && chg.length < 2; k++) { var ok = gq(new Date(t0 + k * 864e5)); if (ok !== o0) { var th = t0 + (k - 1) * 864e5; while (gq(new Date(th)) === o0 && th < t0 + k * 864e5) th += 36e5; chg.push([new Date(th), ok - o0]); o0 = ok; } }
+        var fq = function (c) { return '<b>' + new Intl.DateTimeFormat('fr-FR', { timeZone: zq, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(c[0]) + '</b> : on ' + (c[1] > 0 ? 'avance' : 'recule') + ' les montres de ' + (Math.abs(c[1]) % 60 ? Math.abs(c[1]) + ' min' : Math.abs(c[1]) / 60 + ' h'); };
+        return chg.length ? 'Prochains changements d’heure ' + aV(d.nom) + ' (fuseau ' + E(zq) + ') :' + liste(chg, fq) + 'Source : base des fuseaux horaires IANA (domaine public), calcul fait par votre navigateur.'
+          : 'Pas de changement d’heure ' + aV(d.nom) + ' : la même heure toute l’année (fuseau ' + E(zq) + ', base des fuseaux horaires IANA, domaine public).';
+      } catch (e) { /* navigateur trop ancien : question suivante */ }
+    }
     if (a(/(indicatif|telephone)/)) return 'L’indicatif téléphonique est le <b>' + E(d.indicatif) + '</b> (' + E(d.pays) + ').';
     if (a(/capitale/)) return d.capitale === d.nom ? E(d.nom) + ' est la capitale du pays (' + E(d.pays) + ').' : 'La capitale du pays (' + E(d.pays) + ') est <b>' + E(d.capitale) + '</b>.';
     if (a(/ (maire|dirige)/)) return d.maire ? 'Le maire ' + deV(d.nom) + ' est <b>' + E(d.maire) + '</b> (source Wikidata).' : manque(d, 'le nom du maire');
+    // Tsunamis (NOAA NCEI) et cyclones (NOAA IBTrACS), domaine public, 08/12/2026 au soir
+    var dNq = function (x) { var ML = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], ng = x.charAt(0) === '-', p = (ng ? x.slice(1) : x).split('-'), an = parseInt(p[0], 10) + (ng ? ' av. J.-C.' : ''), m = parseInt(p[1], 10) || 0, j = parseInt(p[2], 10) || 0; return m && j ? j + ' ' + ML[m - 1] + ' ' + an : m ? ML[m - 1] + ' ' + an : String(an); };
+    if (a(/(tsunami|raz.de.maree)/)) {
+      var TQ = d.risques || {};
+      return TQ.tsunamis ? '<b>' + nb(TQ.tsunamis_n) + ' tsunami' + (TQ.tsunamis_n > 1 ? 's' : '') + '</b> observé' + (TQ.tsunamis_n > 1 ? 's' : '') + ' sur les côtes à moins de 50 km ' + deV(d.nom) + (TQ.tsunami_max ? ' ; la plus haute vague : <b>' + String(TQ.tsunami_max[0]).replace('.', ',') + ' m</b> (' + dNq(TQ.tsunami_max[1]) + ')' : '') + (TQ.tsunamis_n > 1 ? '. Les plus récents :' : ' :')
+          + liste(TQ.tsunamis, function (x) { return dNq(x[0]) + ' : ' + E(x[1]) + (x[3] ? ', vague de ' + String(x[3]).replace('.', ',') + ' m' : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : ''); }) + 'Source : base mondiale des tsunamis historiques de la NOAA NCEI (domaine public).' + lien(d, 'tsunamis-cyclones', 'Voir la fiche')
+        : 'Aucun tsunami recensé sur les côtes à moins de 50 km ' + deV(d.nom) + ' dans la base mondiale des tsunamis historiques de la NOAA NCEI (domaine public).';
+    }
+    if (a(/(cyclone|ouragan|typhon|tempete tropicale|saison des pluies cycl)/)) {
+      var CQ = d.risques || {}, MLq = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+      if (!CQ.cyclones) return 'Aucune tempête tropicale (63 km/h ou plus) n’est passée à moins de 150 km ' + deV(d.nom) + ' depuis 1980, d’après les trajectoires IBTrACS de la NOAA (domaine public).';
+      var mo = CQ.cyclones_mois, tot = mo.reduce(function (x, y) { return x + y; }, 0) || 1, ix = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+      var top = ix.slice().sort(function (x, y) { return mo[y] - mo[x] || x - y; }).slice(0, 4).sort(function (x, y) { return x - y; }).filter(function (i) { return mo[i] && mo[i] / tot >= 0.15; });
+      if (!top.length) top = [ix.reduce(function (x, y) { return mo[y] > mo[x] ? y : x; }, 0)];
+      return '<b>' + nb(CQ.cyclones_n) + ' tempête' + (CQ.cyclones_n > 1 ? 's' : '') + ' tropicale' + (CQ.cyclones_n > 1 ? 's' : '') + '</b> ' + (CQ.cyclones_n > 1 ? 'sont passées' : 'est passée') + ' à moins de 150 km ' + deV(d.nom) + ' depuis 1980' + (CQ.ouragans_n ? ', dont ' + nb(CQ.ouragans_n) + ' à la force d’un ouragan, typhon ou cyclone' : '') + '. Saison des cyclones : <b>' + top.map(function (i) { return MLq[i]; }).join(', ') + '</b>. Les plus violentes :'
+        + liste(CQ.cyclones, function (x) { return '<b>' + E(x[1] || 'sans nom') + '</b> (' + x[0].slice(8, 10) + '/' + x[0].slice(5, 7) + '/' + x[0].slice(0, 4) + ') : ' + x[2] + ' km/h, à ' + x[3] + ' km'; }) + 'Source : trajectoires IBTrACS de la NOAA (domaine public).' + lien(d, 'tsunamis-cyclones', 'Voir la fiche');
+    }
     // Séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
     if (a(/(seisme|tremblement|sismi|volcan|eruption)/)) {
       var RQ = d.risques || {}, mgq = function (m) { return String(m).replace('.', ','); }, dq = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4); };
+      if (a(/(meurtri|victime|morts?\b|deadl)/)) return RQ.meurtriers ? '<b>' + nb(RQ.meurtriers_n) + ' séisme' + (RQ.meurtriers_n > 1 ? 's' : '') + ' meurtrier' + (RQ.meurtriers_n > 1 ? 's' : '') + '</b> recensé' + (RQ.meurtriers_n > 1 ? 's' : '') + ' depuis l’Antiquité à moins de 300 km ' + deV(d.nom) + ' (' + nb(RQ.meurtriers_morts) + ' victimes au total)' + (RQ.meurtriers_n > 1 ? '. Les plus meurtriers :' : ' :') + liste(RQ.meurtriers, function (x) { return dNq(x[0]) + ' : ' + E(x[1]) + (x[3] ? ', magnitude ' + mgq(x[3]) : '') + ', <b>' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') + '</b>'; }) + 'Source : base des séismes significatifs de la NOAA NCEI (domaine public).' + lien(d, 'seismes-volcans', 'Voir la fiche')
+        : 'Aucun séisme meurtrier recensé à moins de 300 km ' + deV(d.nom) + ' dans la base des séismes significatifs de la NOAA NCEI (domaine public).';
+      if (a(/eruption/) && RQ.eruptions) return '<b>' + nb(RQ.eruptions_n) + ' éruption' + (RQ.eruptions_n > 1 ? 's' : '') + ' significative' + (RQ.eruptions_n > 1 ? 's' : '') + '</b> (victimes, dégâts ou forte explosivité) à moins de 150 km ' + deV(d.nom) + (RQ.eruptions_n > 1 ? ', les plus récentes' : '') + ' :' + liste(RQ.eruptions, function (x) { return dNq(x[0]) + ' : <b>' + E(x[1]) + '</b> (' + x[2] + ' km)' + (x[3] != null ? ', indice d’explosivité ' + x[3] : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : ''); }) + 'Source : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public).' + lien(d, 'seismes-volcans', 'Voir la fiche');
       if (a(/(volcan|eruption)/)) return RQ.volcans ? 'Volcans actifs depuis la dernière glaciation à moins de 150 km ' + deV(d.nom) + ' :' + liste(RQ.volcans, function (x) { return '<b>' + E(x[0]) + '</b> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : ''); }) + 'Source : Wikidata (CC0), d’après le Global Volcanism Program du Smithsonian.' + lien(d, 'seismes-volcans', 'Voir la fiche')
         : 'Aucun volcan actif recensé à moins de 150 km ' + deV(d.nom) + ' (Wikidata, d’après le Global Volcanism Program du Smithsonian).';
       return RQ.seismes ? '<b>' + nb(RQ.seismes_n) + ' séisme' + (RQ.seismes_n > 1 ? 's' : '') + '</b> de magnitude 6 ou plus depuis 1900 à moins de 300 km ' + deV(d.nom) + (RQ.seismes_n > 1 ? '. Les plus forts :' : ' :') + liste(RQ.seismes, function (s) { return dq(s[0]) + ' : magnitude <b>' + mgq(s[1]) + '</b>, à ' + s[2] + ' km'; })

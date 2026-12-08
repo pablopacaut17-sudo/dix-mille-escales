@@ -60,6 +60,12 @@
     if (!st.length) return 'Open-Meteo, CC BY 4.0';
     return (l.some(function (j) { return !j.station; }) ? 'Open-Meteo, CC BY 4.0 ; ' : '') + 'relevés de la station météo ' + E(st.join(', ')) + ', NOAA GHCN-Daily, domaine public';
   }
+  // Dates de la NOAA NCEI (« 1883-08-00 », années négatives) et mois les plus exposés aux cyclones : comme date_ncei_fr() et _cle_mois() de build.py
+  function dNcei(d) { var ML = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], neg = d.charAt(0) === '-', p = (neg ? d.slice(1) : d).split('-'), an = parseInt(p[0], 10) + (neg ? ' av. J.-C.' : ''), m = parseInt(p[1], 10) || 0, j = parseInt(p[2], 10) || 0;
+    return m && j ? j + ' ' + ML[m - 1] + ' ' + an : m ? ML[m - 1] + ' ' + an : String(an); }
+  function moisCyclones(mo) { var tot = mo.reduce(function (a, b) { return a + b; }, 0) || 1, ix = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+    var top = ix.slice().sort(function (a, b) { return mo[b] - mo[a] || a - b; }).slice(0, 4).sort(function (a, b) { return a - b; }).filter(function (i) { return mo[i] && mo[i] / tot >= 0.15; });
+    return top.length ? top : [ix.reduce(function (a, b) { return mo[b] > mo[a] ? b : a; }, 0)]; }
   function sec(id, titre, corps) { return '<section class="block" id="' + id + '"><h2>' + titre + '</h2>' + corps + '</section>'; }
   function prose(t, ouvert) {
     var b = [], p = 0;
@@ -117,14 +123,34 @@
       + PH.map(function (x, k) { var e = k ? (x[1] >= PH[k - 1][1] ? '+' : '−') + String(Math.round(Math.abs(x[1] / PH[k - 1][1] - 1) * 1000) / 10).replace('.', ',') + ' %' : ''; return '<tr><td>' + x[0] + '</td><td class="num">' + String(x[1]).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') + '</td><td class="num">' + e + '</td></tr>'; }).join('')
       + '</tbody></table></div><p class="note">Archives du guide : recensements et estimations datés de Wikidata (CC0), gardés même quand une valeur plus récente arrive. Demandez par exemple « population en 1990 » dans la boîte à questions.</p>'); }
     // Séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026 : même rendu que risques_html() de build.py
-    if (d.risques) {
+    if (d.risques && (d.risques.seismes || d.risques.recents || d.risques.volcans || d.risques.eruptions || d.risques.meurtriers)) {
       var RQ = d.risques, mg = function (m) { return String(m).replace('.', ','); }, df = function (s) { return s.slice(8, 10) + '/' + s.slice(5, 7) + '/' + s.slice(0, 4); }, hq = '';
       if (RQ.seismes) hq += '<p class="lead">' + nb(RQ.seismes_n) + ' séisme' + (RQ.seismes_n > 1 ? 's' : '') + ' de magnitude 6 ou plus depuis 1900 à moins de 300 km de la ville' + (RQ.seismes_n > 1 ? '. Les plus forts :' : ' :') + '</p><div class="table-scroll"><table><thead><tr><th>Date</th><th>Magnitude</th><th>Distance</th><th>Profondeur</th></tr></thead><tbody>'
         + RQ.seismes.map(function (s) { return '<tr><td>' + df(s[0]) + '</td><td><b>' + mg(s[1]) + '</b></td><td>' + s[2] + ' km</td><td>' + s[3] + ' km</td></tr>'; }).join('') + '</tbody></table></div>';
       else hq += '<p class="lead">Aucun séisme de magnitude 6 ou plus recensé depuis 1900 à moins de 300 km.</p>';
       if (RQ.recents) hq += '<p>Séismes ressentis possibles ces 12 derniers mois (magnitude 4,5 ou plus, à moins de 250 km) : ' + RQ.recents.map(function (s) { return df(s[0]) + ', magnitude ' + mg(s[1]) + ' à ' + s[2] + ' km'; }).join(' ; ') + '.</p>';
+      if (RQ.meurtriers) hq += '<p>' + nb(RQ.meurtriers_n) + ' séisme' + (RQ.meurtriers_n > 1 ? 's' : '') + ' meurtrier' + (RQ.meurtriers_n > 1 ? 's' : '') + ' recensé' + (RQ.meurtriers_n > 1 ? 's' : '') + ' depuis l’Antiquité à moins de 300 km (' + nb(RQ.meurtriers_morts) + ' victime' + (RQ.meurtriers_morts > 1 ? 's' : '') + ' au total)' + (RQ.meurtriers_n > 1 ? ', les plus meurtriers' : '') + ' :</p><ul>' + RQ.meurtriers.map(function (x) { return '<li>' + dNcei(x[0]) + ' : ' + E(x[1]) + ' (' + x[2] + ' km)' + (x[3] ? ', magnitude ' + mg(x[3]) : '') + ', <b>' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') + '</b></li>'; }).join('') + '</ul>';
       if (RQ.volcans) hq += '<p>Volcans actifs depuis la dernière glaciation à moins de 150 km :</p><ul>' + RQ.volcans.map(function (x) { return '<li><a href="https://volcano.si.edu/volcano.cfm?vn=' + E(x[4]) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : '') + '</li>'; }).join('') + '</ul>';
-      h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+      if (RQ.eruptions) hq += '<p>' + nb(RQ.eruptions_n) + ' éruption' + (RQ.eruptions_n > 1 ? 's' : '') + ' significative' + (RQ.eruptions_n > 1 ? 's' : '') + ' (victimes, dégâts ou forte explosivité) à moins de 150 km' + (RQ.eruptions_n > 1 ? ', les plus récentes' : '') + ' :</p><ul>' + RQ.eruptions.map(function (x) { return '<li>' + dNcei(x[0]) + ' : ' + E(x[1]) + ' (' + x[2] + ' km)' + (x[3] != null ? ', indice d’explosivité ' + x[3] : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : '') + '</li>'; }).join('') + '</ul>';
+      h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). ' + (RQ.meurtriers ? 'Séismes meurtriers : base des séismes significatifs de la NOAA NCEI (domaine public). ' : '') + (RQ.eruptions ? 'Éruptions : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public). ' : '') + 'Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+    }
+    // Tsunamis (NOAA NCEI) et cyclones (NOAA IBTrACS), domaine public, 08/12/2026 au soir : même rendu que tsunamis_cyclones_html() de build.py
+    if (d.risques && (d.risques.tsunamis || d.risques.cyclones)) {
+      var TC = d.risques, ht = '', ML = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+      var dC = function (s) { var M = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.']; return parseInt(s.slice(8, 10), 10) + ' ' + M[parseInt(s.slice(5, 7), 10) - 1] + ' ' + s.slice(0, 4); };
+      if (TC.cyclones) {
+        var cn = TC.cyclones_n, co = TC.ouragans_n || 0;
+        ht += '<p class="lead">' + nb(cn) + ' tempête' + (cn > 1 ? 's' : '') + ' tropicale' + (cn > 1 ? 's' : '') + (cn > 1 ? ' sont passées' : ' est passée') + ' à moins de 150 km depuis 1980' + (co ? ', dont ' + nb(co) + ' à la force d’un ouragan, typhon ou cyclone (119 km/h ou plus)' : '') + '.</p>'
+          + '<p>Saison la plus exposée : <b>' + moisCyclones(TC.cyclones_mois).map(function (i) { return ML[i]; }).join(', ') + '</b>. Dernière en date : ' + E(TC.cyclone_dernier[1] || 'tempête sans nom') + ', ' + dC(TC.cyclone_dernier[0]) + '.</p>'
+          + '<div class="table-scroll"><table><thead><tr><th>Tempête</th><th>Date</th><th>Vent max. dans les parages</th><th>Distance</th></tr></thead><tbody>'
+          + TC.cyclones.map(function (x) { return '<tr><td>' + E(x[1] || 'sans nom') + '</td><td>' + dC(x[0]) + '</td><td><b>' + x[2] + ' km/h</b></td><td>' + x[3] + ' km</td></tr>'; }).join('') + '</tbody></table></div>';
+      }
+      if (TC.tsunamis) {
+        var tn = TC.tsunamis_n;
+        ht += '<p' + (TC.cyclones ? '' : ' class="lead"') + '>' + nb(tn) + ' tsunami' + (tn > 1 ? 's' : '') + ' observé' + (tn > 1 ? 's' : '') + ' sur les côtes à moins de 50 km' + (TC.tsunami_max ? ' ; la plus haute vague : <b>' + String(TC.tsunami_max[0]).replace('.', ',') + ' m</b> (' + dNcei(TC.tsunami_max[1]) + ', ' + E(TC.tsunami_max[2]) + ')' : '') + (tn > 1 ? '. Les plus récents :' : ' :') + '</p><ul>'
+          + TC.tsunamis.map(function (x) { return '<li>' + dNcei(x[0]) + ' : ' + E(x[1]) + ' (' + x[2] + ' km)' + (x[3] ? ', vague de ' + String(x[3]).replace('.', ',') + ' m' : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : '') + (x[5] ? ', cause : ' + E(x[5]) : '') + '</li>'; }).join('') + '</ul>';
+      }
+      h += sec('tsunamis-cyclones', 'Tsunamis et cyclones', ht + '<p class="note">Cyclones : trajectoires IBTrACS de la NOAA (domaine public), tempêtes d’au moins 63 km/h depuis 1980. Tsunamis : base mondiale des tsunamis historiques de la NOAA NCEI (domaine public), tsunamis jugés probables ou certains. Demandez par exemple « cyclones à ' + E(d.nom) + ' » ou « tsunamis à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
     }
     // Catastrophes naturelles (GDACS, Commission européenne, CC BY 4.0), 08/12/2026 : même rendu que gdacs_html() de build.py
     if (d.catastrophes) {

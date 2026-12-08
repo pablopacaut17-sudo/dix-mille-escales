@@ -1059,7 +1059,65 @@ def archives_risques():
                 n_v += 1
     except (OSError, ValueError, TypeError, KeyError):
         pass
-    return {"s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v}
+    # Éruptions datées (robot_eruptions.py), tsunamis (robot_tsunamis.py) et cyclones (robot_cyclones.py) : NOAA NCEI,
+    # domaine public, séance « Nouvelles sources » du 08/12/2026 au soir.
+    grille_e, grille_t, grille_c, tempetes, n_e, n_t, n_c = {}, {}, {}, {}, 0, 0, 0
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "eruptions", "eruptions.json.gz"), "rt", encoding="utf-8") as f:
+            for x in (json.load(f).get("eruptions") or {}).values():
+                grille_e.setdefault((math.floor(x[4]), math.floor(x[5])), []).append(x)
+                n_e += 1
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "tsunamis", "tsunamis.json.gz"), "rt", encoding="utf-8") as f:
+            ts = json.load(f)
+        evs, causes = ts.get("evenements") or {}, ts.get("causes") or {}
+        for x in (ts.get("observations") or {}).values():
+            e = evs.get(x[1])
+            if e and e[1] is not None and e[1] < 3:
+                continue  # tsunami douteux ou erroné selon la NOAA
+            cause = causes.get(str(e[2])) if e and e[2] is not None else None
+            grille_t.setdefault((math.floor(x[4]), math.floor(x[5])), []).append(x + [cause])
+            n_t += 1
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "cyclones", "cyclones.json.gz"), "rt", encoding="utf-8") as f:
+            for sid, t in (json.load(f).get("tempetes") or {}).items():
+                tempetes[sid] = (t.get("n") or "", t.get("s") or "")
+                for pt in t.get("p") or ():
+                    grille_c.setdefault((math.floor(pt[1]), math.floor(pt[2])), []).append((sid, pt))
+                n_c += 1
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    grille_m, n_m = {}, 0  # séismes significatifs de la NOAA NCEI (robot_seismes_meurtriers.py) : seuls ceux qui ont fait des victimes
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "seismes_ncei", "seismes.json.gz"), "rt", encoding="utf-8") as f:
+            for x in (json.load(f).get("seismes") or {}).values():
+                n_m += 1
+                if x[6]:
+                    grille_m.setdefault((math.floor(x[3]), math.floor(x[4])), []).append(x)
+    except (OSError, ValueError, TypeError, IndexError):
+        pass
+    return {"s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v, "e": grille_e, "t": grille_t, "c": grille_c,
+            "tempetes": tempetes, "n_e": n_e, "n_t": n_t, "n_c": n_c, "m": grille_m, "n_m": n_m}
+
+
+TSUNAMI_KM, CYCLONE_KM = 50, 150
+
+
+def date_ncei_fr(d):
+    """« 1883-08-27 » → « 27 août 1883 » ; « 1883-08-00 » → « août 1883 » ; « 1600-00-00 » → « 1600 » ; années négatives
+    → « 4360 av. J.-C. »."""
+    neg = d.startswith("-")
+    a, m, j = (d[1:] if neg else d).split("-")[:3]
+    an = f"{int(a)} av. J.-C." if neg else str(int(a))
+    if int(m or 0) and int(j or 0):
+        return f"{int(j)} {MOIS_LONG[int(m) - 1]} {an}"
+    if int(m or 0):
+        return f"{MOIS_LONG[int(m) - 1]} {an}"
+    return an
 
 
 def _autour(grille, lat, lon, km):
@@ -1076,7 +1134,7 @@ def risques_ville(v, ctx):
     "seismes_n": nombre, "recents": […] (M4,5+ à moins de SEISME_RECENT_KM km, 12 derniers mois), "volcans": [[nom, km,
     altitude, type, n° GVP], …]} ou {} quand il n'y a rien."""
     r = ctx.get("risques")
-    if not r or not (r["n_s"] or r["n_v"]):
+    if not r or not (r["n_s"] or r["n_v"] or r.get("n_e") or r.get("n_t") or r.get("n_c") or r.get("n_m")):
         return {}
     p, res = (v["lat"], v["lon"]), {}
     forts, recents, lim = [], [], (date.today() - timedelta(days=365)).isoformat()
@@ -1098,11 +1156,97 @@ def risques_ville(v, ctx):
             vol.append([x["nom"], round(d), x.get("alt"), (x.get("types") or [""])[0], x.get("gvp", "")])
     if vol:
         res["volcans"] = sorted(vol, key=lambda x: x[1])[:5]
+    # Séismes meurtriers à moins de SEISME_KM (NOAA NCEI) : [date, lieu, km, magnitude, morts], les plus meurtriers d'abord
+    mt = [[x[0], x[1], round(dist(p, (x[3], x[4]))), x[5], x[6]] for x in _autour(r.get("m", {}), v["lat"], v["lon"], SEISME_KM)]
+    mt = [x for x in mt if x[2] <= SEISME_KM]
+    if mt:
+        res["meurtriers_n"], res["meurtriers_morts"] = len(mt), sum(x[4] for x in mt)
+        res["meurtriers"] = sorted(mt, key=lambda x: -x[4])[:5]
+    # Éruptions datées à moins de VOLCAN_KM : [date, volcan, km, VEI, morts], les plus récentes d'abord
+    eru = [[x[0], x[1], round(dist(p, (x[4], x[5]))), x[6], x[7]] for x in _autour(r.get("e", {}), v["lat"], v["lon"], VOLCAN_KM)]
+    eru = [x for x in eru if x[2] <= VOLCAN_KM]
+    if eru:
+        cle = lambda x: (-int(x[0][1:5]) if x[0].startswith("-") else int(x[0][:4]), x[0][-5:])
+        eru.sort(key=cle, reverse=True)
+        res["eruptions_n"], res["eruptions"] = len(eru), eru[:5]
+    # Tsunamis observés à moins de TSUNAMI_KM : un par événement (plus haute vague), [date, lieu, km, hauteur, morts, cause]
+    ev = {}
+    for x in _autour(r.get("t", {}), v["lat"], v["lon"], TSUNAMI_KM):
+        d = dist(p, (x[4], x[5]))
+        if d > TSUNAMI_KM:
+            continue
+        cle = x[1] or x[0]
+        o = [x[0], x[2], round(d), x[6], x[7], x[8]]
+        if cle not in ev or (o[3] or 0) > (ev[cle][3] or 0):
+            ev[cle] = o
+    if ev:
+        l = sorted(ev.values(), key=lambda x: (-int(x[0][1:5]) if x[0].startswith("-") else int(x[0][:4]), x[0][-5:]), reverse=True)
+        res["tsunamis_n"], res["tsunamis"] = len(l), l[:5]
+        hm = max(l, key=lambda x: x[3] or 0)
+        if hm[3]:
+            res["tsunami_max"] = [hm[3], hm[0], hm[1]]
+    # Cyclones passés à moins de CYCLONE_KM depuis 1980 : par tempête, vent le plus fort dans le rayon et distance minimale
+    tp = {}
+    for sid, pt in _autour(r.get("c", {}), v["lat"], v["lon"], CYCLONE_KM):
+        d = dist(p, (pt[1], pt[2]))
+        if d > CYCLONE_KM:
+            continue
+        e = tp.setdefault(sid, [pt[0][:10], pt[3], round(d)])
+        if pt[3] > e[1]:
+            e[0], e[1] = pt[0][:10], pt[3]
+        e[2] = min(e[2], round(d))
+    if tp:
+        noms = r.get("tempetes", {})
+        l = [[e[0], noms.get(sid, ("", ""))[0], round(e[1] * 1.852), e[2]] for sid, e in tp.items()]
+        mois = [0] * 12
+        for x in l:
+            mois[int(x[0][5:7]) - 1] += 1
+        res["cyclones_n"] = len(l)
+        res["ouragans_n"] = sum(1 for x in l if x[2] >= 119)  # 64 nœuds : ouragan / typhon / cyclone tropical
+        res["cyclones_mois"] = mois
+        res["cyclones"] = sorted(l, key=lambda x: (-x[2], x[3]))[:5]
+        res["cyclone_dernier"] = max(l)
     return res
+
+
+def _cle_mois(mois):
+    """Mois les plus exposés aux cyclones (au moins 15 % des tempêtes, 4 au plus), dans l'ordre de l'année."""
+    tot = sum(mois) or 1
+    top = sorted(range(12), key=lambda i: -mois[i])[:4]
+    return [i for i in sorted(top) if mois[i] and mois[i] / tot >= 0.15] or [max(range(12), key=lambda i: mois[i])]
+
+
+def tsunamis_cyclones_html(nom, rq):
+    """Section « Tsunamis et cyclones » (même rendu que fiche.js) ou "" s'il n'y a rien."""
+    if not (rq.get("tsunamis") or rq.get("cyclones")):
+        return ""
+    h = '<section class="block" id="tsunamis-cyclones"><h2>Tsunamis et cyclones</h2>'
+    if rq.get("cyclones"):
+        n, o = rq["cyclones_n"], rq.get("ouragans_n", 0)
+        h += (f'<p class="lead">{nombre(n)} tempête{"s" if n > 1 else ""} tropicale{"s" if n > 1 else ""} {"sont passées" if n > 1 else "est passée"} à moins de {CYCLONE_KM} km depuis 1980'
+              + (f', dont {nombre(o)} à la force d’un ouragan, typhon ou cyclone (119 km/h ou plus)' if o else '') + '.</p>'
+              f'<p>Saison la plus exposée : <b>{", ".join(MOIS_LONG[i] for i in _cle_mois(rq["cyclones_mois"]))}</b>.'
+              f' Dernière en date : {E(rq["cyclone_dernier"][1] or "tempête sans nom")}, {date_fr(rq["cyclone_dernier"][0])}.</p>'
+              '<div class="table-scroll"><table><thead><tr><th>Tempête</th><th>Date</th><th>Vent max. dans les parages</th><th>Distance</th></tr></thead><tbody>'
+              + "".join(f'<tr><td>{E(x[1] or "sans nom")}</td><td>{date_fr(x[0])}</td><td><b>{x[2]} km/h</b></td><td>{x[3]} km</td></tr>' for x in rq["cyclones"])
+              + '</tbody></table></div>')
+    if rq.get("tsunamis"):
+        n = rq["tsunamis_n"]
+        cl = "" if rq.get("cyclones") else ' class="lead"'
+        h += (f'<p{cl}>{nombre(n)} tsunami{"s" if n > 1 else ""} observé{"s" if n > 1 else ""} sur les côtes à moins de {TSUNAMI_KM} km'
+              + (f' ; la plus haute vague : <b>{str(rq["tsunami_max"][0]).replace(".", ",")} m</b> ({date_ncei_fr(rq["tsunami_max"][1])}, {E(rq["tsunami_max"][2])})' if rq.get("tsunami_max") else '')
+              + ('. Les plus récents :' if n > 1 else ' :') + '</p><ul>'
+              + "".join(f'<li>{date_ncei_fr(x[0])} : {E(x[1])} ({x[2]} km)' + (f', vague de {str(x[3]).replace(".", ",")} m' if x[3] else '')
+                        + (f', {nombre(x[4])} mort{"s" if x[4] > 1 else ""}' if x[4] else '') + (f', cause : {E(x[5])}' if x[5] else '') + '</li>' for x in rq["tsunamis"]) + '</ul>')
+    return (h + '<p class="note">Cyclones : trajectoires IBTrACS de la NOAA (domaine public), tempêtes d’au moins 63 km/h depuis 1980. '
+            'Tsunamis : base mondiale des tsunamis historiques de la NOAA NCEI (domaine public), tsunamis jugés probables ou certains. '
+            'Demandez par exemple « cyclones à ' + E(nom) + ' » ou « tsunamis à ' + E(nom) + ' » dans la boîte à questions.</p></section>')
 
 
 def risques_html(nom, rq):
     """Section « Séismes et volcans » (même rendu que fiche.js)."""
+    if not (rq.get("seismes") or rq.get("recents") or rq.get("volcans") or rq.get("eruptions") or rq.get("meurtriers")):
+        return tsunamis_cyclones_html(nom, rq)
     h = '<section class="block" id="seismes-volcans"><h2>Séismes et volcans</h2>'
     mag = lambda m: str(m).replace(".", ",")
     if rq.get("seismes"):
@@ -1111,19 +1255,33 @@ def risques_html(nom, rq):
               '<th>Date</th><th>Magnitude</th><th>Distance</th><th>Profondeur</th></tr></thead><tbody>'
               + "".join(f'<tr><td>{date_fr(s[0])}</td><td><b>{mag(s[1])}</b></td><td>{s[2]} km</td><td>{s[3]} km</td></tr>' for s in rq["seismes"])
               + '</tbody></table></div>')
-    elif rq.get("volcans") or rq.get("recents"):
+    elif rq.get("volcans") or rq.get("recents") or rq.get("eruptions") or rq.get("meurtriers"):
         h += f'<p class="lead">Aucun séisme de magnitude 6 ou plus recensé depuis 1900 à moins de {SEISME_KM} km.</p>'
     if rq.get("recents"):
         h += (f'<p>Séismes ressentis possibles ces 12 derniers mois (magnitude 4,5 ou plus, à moins de {SEISME_RECENT_KM} km) : '
               + " ; ".join(f'{date_fr(s[0])}, magnitude {mag(s[1])} à {s[2]} km' for s in rq["recents"]) + '.</p>')
+    if rq.get("meurtriers"):
+        n = rq["meurtriers_n"]
+        h += (f'<p>{nombre(n)} séisme{"s" if n > 1 else ""} meurtrier{"s" if n > 1 else ""} recensé{"s" if n > 1 else ""} depuis l’Antiquité à moins de {SEISME_KM} km'
+              f' ({nombre(rq["meurtriers_morts"])} victime{"s" if rq["meurtriers_morts"] > 1 else ""} au total){", les plus meurtriers" if n > 1 else ""} :</p><ul>'
+              + "".join(f'<li>{date_ncei_fr(x[0])} : {E(x[1])} ({x[2]} km)' + (f', magnitude {mag(x[3])}' if x[3] else '') + f', <b>{nombre(x[4])} mort{"s" if x[4] > 1 else ""}</b></li>'
+                        for x in rq["meurtriers"]) + '</ul>')
     if rq.get("volcans"):
         h += (f'<p>Volcans actifs depuis la dernière glaciation à moins de {VOLCAN_KM} km :</p><ul>'
               + "".join(f'<li><a href="https://volcano.si.edu/volcano.cfm?vn={E(x[4])}" target="_blank" rel="noopener">{E(x[0])}</a>'
                         f' : {x[1]} km' + (f', {nombre(x[2])} m' if x[2] is not None else "") + (f', {E(x[3])}' if x[3] else "") + '</li>'
                         for x in rq["volcans"]) + '</ul>')
+    if rq.get("eruptions"):
+        n = rq["eruptions_n"]
+        h += (f'<p>{nombre(n)} éruption{"s" if n > 1 else ""} significative{"s" if n > 1 else ""} (victimes, dégâts ou forte explosivité) à moins de {VOLCAN_KM} km'
+              + (', les plus récentes' if n > 1 else '') + ' :</p><ul>'
+              + "".join(f'<li>{date_ncei_fr(x[0])} : {E(x[1])} ({x[2]} km)' + (f', indice d’explosivité {x[3]}' if x[3] is not None else '')
+                        + (f', {nombre(x[4])} mort{"s" if x[4] > 1 else ""}' if x[4] else '') + '</li>' for x in rq["eruptions"]) + '</ul>')
     return (h + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. '
             'Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). '
-            'Demandez par exemple « séismes à ' + E(nom) + ' » dans la boîte à questions.</p></section>')
+            + ('Séismes meurtriers : base des séismes significatifs de la NOAA NCEI (domaine public). ' if rq.get("meurtriers") else '')
+            + ('Éruptions : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public). ' if rq.get("eruptions") else '')
+            + 'Demandez par exemple « séismes à ' + E(nom) + ' » dans la boîte à questions.</p></section>' + tsunamis_cyclones_html(nom, rq))
 
 
 def archives_carburants():
@@ -2996,6 +3154,11 @@ def main():
     ctx["risques"] = archives_risques()  # séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
     ctx["compteur"]["archives"]["seismes"], ctx["compteur"]["archives"]["volcans"] = ctx["risques"]["n_s"], ctx["risques"]["n_v"]
     ctx["compteur"]["informations"] += 5 * ctx["risques"]["n_s"] + 4 * ctx["risques"]["n_v"]
+    # éruptions, tsunamis et cyclones (NOAA NCEI, domaine public), 08/12/2026 au soir
+    ctx["compteur"]["archives"]["eruptions"], ctx["compteur"]["archives"]["tsunamis"], ctx["compteur"]["archives"]["cyclones"] = ctx["risques"]["n_e"], ctx["risques"]["n_t"], ctx["risques"]["n_c"]
+    ctx["compteur"]["informations"] += 6 * ctx["risques"]["n_e"] + 6 * ctx["risques"]["n_t"] + 20 * ctx["risques"]["n_c"]
+    ctx["compteur"]["archives"]["seismes_ncei"] = ctx["risques"]["n_m"]
+    ctx["compteur"]["informations"] += 7 * ctx["risques"]["n_m"]
     ctx["gdacs"], n_gd = archives_gdacs()  # alertes de catastrophes naturelles (GDACS, CC BY 4.0), 08/12/2026
     ctx["compteur"]["archives"]["gdacs"] = n_gd
     ctx["compteur"]["informations"] += 6 * n_gd
@@ -3203,6 +3366,11 @@ def main():
                ("NOAA OISST v2.1 (CoastWatch ERDDAP)", "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21NrtAgg.html", "Température de la mer des villes côtières", "Réutilisation libre (gouvernement des États-Unis)"),
                ("GDACS (Commission européenne, Nations unies)", "https://www.gdacs.org/", "Alertes de catastrophes naturelles en cours et passées", "CC BY 4.0"),
                ("USGS Earthquake Catalog", "https://earthquake.usgs.gov/earthquakes/search/", "Séismes près de chaque ville depuis 1900", "Domaine public"),
+               ("Base des fuseaux horaires IANA (tz)", "https://www.iana.org/time-zones", "Heure locale, décalage et prochain changement d’heure (calculés par le navigateur)", "Domaine public"),
+               ("NOAA NCEI, séismes significatifs", "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/search", "Séismes meurtriers près de chaque ville depuis l’Antiquité", "Domaine public"),
+               ("NOAA NCEI, éruptions volcaniques significatives", "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search", "Éruptions datées près de chaque ville", "Domaine public"),
+               ("NOAA NCEI, base mondiale des tsunamis historiques", "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-search", "Tsunamis observés sur les côtes proches", "Domaine public"),
+               ("NOAA IBTrACS (trajectoires des cyclones tropicaux)", "https://www.ncei.noaa.gov/products/international-best-track-archive", "Cyclones passés près de chaque ville depuis 1980, saison des cyclones", "Domaine public"),
                ("Wikidata (volcans du Global Volcanism Program)", "https://www.wikidata.org/wiki/Property:P1886", "Volcans actifs proches de chaque ville", "CC0"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
@@ -3241,7 +3409,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -3272,6 +3440,14 @@ def main():
         larch += f'<tr><td>Popularité de chaque ville (lectures de son article Wikipédia, Wikimedia)</td><td>mois par mois depuis juillet 2015</td><td>{nombre(ar["popularite_mois"])}</td><td>fiche, section Popularité ; « popularité de Rome »</td></tr>'
     if ar.get("carburants_points"):
         larch += f'<tr><td>Prix des carburants des villes françaises (flux officiel)</td><td>prix médians de chaque jour depuis le 8 décembre 2026</td><td>{nombre(3 * ar["carburants_points"])}</td><td>fiche des villes françaises ; « prix du gazole à Lyon »</td></tr>'
+    if ar.get("seismes_ncei"):
+        larch += f'<tr><td>Séismes significatifs (NOAA NCEI : victimes et dégâts)</td><td>depuis l’Antiquité, jamais retirés</td><td>{nombre(7 * ar["seismes_ncei"])}</td><td>fiche, section Séismes et volcans ; « séismes meurtriers à Lisbonne »</td></tr>'
+    if ar.get("eruptions"):
+        larch += f'<tr><td>Éruptions volcaniques significatives (NOAA NCEI)</td><td>depuis l’Antiquité, jamais retirées</td><td>{nombre(6 * ar["eruptions"])}</td><td>fiche, section Séismes et volcans ; « éruptions près de Naples »</td></tr>'
+    if ar.get("tsunamis"):
+        larch += f'<tr><td>Tsunamis observés sur les côtes (NOAA NCEI)</td><td>{nombre(ar["tsunamis"])} observations, jamais retirées</td><td>{nombre(6 * ar["tsunamis"])}</td><td>fiche, section Tsunamis et cyclones ; « tsunamis à Lisbonne »</td></tr>'
+    if ar.get("cyclones"):
+        larch += f'<tr><td>Cyclones tropicaux (NOAA IBTrACS)</td><td>{nombre(ar["cyclones"])} tempêtes depuis 1980, jamais retirées</td><td>{nombre(20 * ar["cyclones"])}</td><td>fiche, section Tsunamis et cyclones ; « cyclones à La Réunion »</td></tr>'
     if ar.get("volcans"):
         larch += f'<tr><td>Volcans actifs (Wikidata)</td><td>{nombre(ar["volcans"])} volcans, jamais retirés</td><td>{nombre(4 * ar["volcans"])}</td><td>fiche, section Séismes et volcans ; « volcans près de Naples »</td></tr>'
     if ar.get("feries_jours"):

@@ -18,7 +18,12 @@
   scope.querySelectorAll('[data-offset]').forEach(function(el){
     try{var now=new Date();function f(z){var o={};new Intl.DateTimeFormat('en-US',{timeZone:z,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(now).forEach(function(x){o[x.type]=x.value;});return Date.UTC(+o.year,+o.month-1,+o.day,+o.hour%24,+o.minute);}
       var d=(f(el.getAttribute('data-offset'))-f('Europe/Paris'))/3600000;
-      if(d===0)el.textContent='Même heure qu’à Paris';else{var h=Math.abs(d);el.textContent='Paris '+(d>0?'+ ':'− ')+Math.floor(h)+' h'+(h%1?' '+Math.round(h%1*60):'');}}catch(e){el.textContent='–';}
+      if(d===0)el.textContent='Même heure qu’à Paris';else{var h=Math.abs(d);el.textContent='Paris '+(d>0?'+ ':'− ')+Math.floor(h)+' h'+(h%1?' '+Math.round(h%1*60):'');}
+      /* Prochain changement d'heure de la ville (base des fuseaux horaires IANA intégrée au navigateur, domaine public), 08/12/2026 */
+      var z=el.getAttribute('data-offset');function g(t){var o={};new Intl.DateTimeFormat('en-US',{timeZone:z,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(t).forEach(function(x){o[x.type]=x.value;});return (Date.UTC(+o.year,+o.month-1,+o.day,+o.hour%24,+o.minute)-t.getTime())/60000;}
+      var t0=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate(),12),o0=Math.round(g(new Date(t0))),ch=null;
+      for(var k=1;k<=366&&!ch;k++){var ok=Math.round(g(new Date(t0+k*864e5)));if(ok!==o0){var th=t0+(k-1)*864e5;while(Math.round(g(new Date(th)))===o0&&th<t0+k*864e5)th+=36e5;ch=[new Date(th),ok-o0];}}
+      el.textContent+=ch?' · changement d’heure le '+new Intl.DateTimeFormat('fr-FR',{timeZone:z,day:'numeric',month:'long'}).format(ch[0])+' ('+(ch[1]>0?'on avance':'on recule')+' de '+(Math.abs(ch[1])%60?Math.abs(ch[1])+' min':Math.abs(ch[1])/60+' h')+')':' · pas de changement d’heure';}catch(e){el.textContent='–';}
   });
   scope.querySelectorAll('[data-season]').forEach(function(el){
     var lat=+el.getAttribute('data-season'),m=new Date().getMonth();
