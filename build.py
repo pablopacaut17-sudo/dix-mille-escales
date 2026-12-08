@@ -100,6 +100,39 @@ def dist(a, b):
     return 2 * 6371 * math.asin(math.sqrt(x))
 
 
+def doublons_villes(villes):
+    """Deux fiches pour la même ville (chantier « Fiabilité », 08/12/2026 ; mêmes règles que robot_controle) :
+    même arrondissement sous deux noms à moins de 4 km (« Paris 13 Gobelins » / « Paris 13e Arrondissement »), ou même
+    nom dans le même pays à moins de 3 km (deux entrées GeoNames). La moins peuplée devient secondaire : retirée de la
+    recherche et marquée sur sa fiche d'un renvoi vers la fiche principale. Renvoie le nombre de fiches secondaires."""
+    import unicodedata
+
+    def nrm(t):
+        t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", t).strip()
+    groupes = {}
+    for v in villes:
+        groupes.setdefault(("n", v["pays"], nrm(v["nom"])), []).append(v)
+        m = re.match(r"^(\D+?)\s+0*(\d{1,2})(?:e|er|ème|ᵉ)?\b", v.get("nom") or "")
+        if m and "/" not in v["nom"]:
+            groupes.setdefault(("a", v["pays"], nrm(m.group(1)), int(m.group(2))), []).append(v)
+    n = 0
+    for cle_, l in groupes.items():
+        if len(l) < 2:
+            continue
+        seuil = 4 if cle_[0] == "a" else 3
+        l = sorted(l, key=lambda w: (-(w.get("population") or 0), w.get("rang", 0)))
+        for i, w in enumerate(l):
+            if w.get("doublon_de"):
+                continue
+            for p_ in l[:i]:
+                if not p_.get("doublon_de") and dist((w["lat"], w["lon"]), (p_["lat"], p_["lon"])) < seuil:
+                    w["doublon_de"] = (p_["slug"], p_["nom"])
+                    n += 1
+                    break
+    return n
+
+
 def date_fr(iso):
     try:
         d = date.fromisoformat(iso[:10])
@@ -134,7 +167,39 @@ def texte_html(t, ouvert=3):
 FRANCE_OM = {"GF", "GP", "MQ", "RE", "YT", "BL", "MF", "PM", "NC", "PF", "WF", "TF"}
 
 
+# Territoires absents de la source des formalités (Passport Index) (chantier « Fiabilité », 08/12/2026 : 23 alertes
+# « aucune formalité ») : ceux qui appliquent les règles d'entrée de leur pays (Porto Rico, Guam, îles Vierges et
+# Mariannes du Nord : États-Unis ; Åland : Finlande) reprennent sa valeur ; les autres ont leurs propres règles,
+# dites comme telles avec un renvoi vers les Conseils aux voyageurs, au lieu de « Information non disponible ».
+MEMES_REGLES = {"PR": "US", "GU": "US", "VI": "US", "MP": "US", "AX": "FI"}
+REGLES_PROPRES = {"AS": "aux États-Unis", "AW": "aux Pays-Bas", "CW": "aux Pays-Bas", "SX": "aux Pays-Bas", "BQ": "aux Pays-Bas",
+                  "BM": "au Royaume-Uni", "GI": "au Royaume-Uni", "KY": "au Royaume-Uni", "TC": "au Royaume-Uni", "VG": "au Royaume-Uni",
+                  "SH": "au Royaume-Uni", "GG": "à la Couronne britannique", "JE": "à la Couronne britannique", "IM": "à la Couronne britannique",
+                  "CK": "à la Nouvelle-Zélande", "FO": "au Danemark", "GL": "au Danemark", "AI": "au Royaume-Uni", "MS": "au Royaume-Uni",
+                  "FK": "au Royaume-Uni", "PN": "au Royaume-Uni", "NU": "à la Nouvelle-Zélande", "TK": "à la Nouvelle-Zélande",
+                  "NF": "à l’Australie", "CX": "à l’Australie", "CC": "à l’Australie", "SJ": "à la Norvège"}
+
+
+def completer_formalites(f):
+    """Ajoute aux formalités de chaque passeport les territoires qui appliquent les règles de leur pays (MEMES_REGLES)."""
+    n = 0
+    for pp, dests in (f or {}).items():
+        for t, s_ in MEMES_REGLES.items():
+            if t not in dests and dests.get(s_) and t != pp:
+                dests[t] = dests[s_]; n += 1
+    return n
+
+
 def formalite_fr(val, passeport, dest):
+    if MEMES_REGLES.get(dest) == passeport:
+        return "Ressortissants du pays"
+    if dest == "AX" and passeport != "AX":
+        dest = "FI"  # Åland : Finlande, espace Schengen
+    if not val and dest in REGLES_PROPRES and dest != passeport:
+        return (f"Territoire rattaché {REGLES_PROPRES[dest]}, avec ses propres règles d’entrée : "
+                "à vérifier avant le départ dans les Conseils aux voyageurs")
+    if dest == "EH" and not val:
+        return "Sahara occidental (territoire au statut non réglé, accès par le Maroc) : à vérifier dans les Conseils aux voyageurs"
     if dest == passeport or val == "-1":
         return "Ressortissants du pays"
     if passeport == "FR" and dest in FRANCE_OM:
@@ -1378,6 +1443,9 @@ def page_ville(v, ctx):
 <h1 class="city">{blason}{E(v["nom"])}{badge}</h1><p class="coords">{coords}{(" · " + E(v["nom_local"])) if v["nom_local"] != v["nom"] else ""}</p>
 <p class="tagline">{E(v["nom"])}, {texte_population(po)}, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche, collectées et vérifiées automatiquement.</p></section>
 <section class="facts" aria-label="Fiche d’identité"><dl>{dl}</dl></section>''']
+    if v.get("doublon_de"):
+        corps.append(f'<p class="note" id="doublon">Cette fiche fait double emploi avec la fiche principale de <a href="../{E(v["doublon_de"][0])}/">{E(v["doublon_de"][1])}</a> '
+                     '(même ville, enregistrée deux fois dans GeoNames) : elle n’apparaît plus dans la recherche, et ses informations peuvent être moins complètes.</p>')
     if alerte and alerte["niveau"] >= 2:
         lib, coul = NIVEAU_ALERTE[alerte["niveau"]]
         corps.append(f'<p class="alerte" style="--a:{coul}"><b>Sécurité : niveau {alerte["niveau"]} sur 4, {lib.lower()}.</b> '
@@ -1736,6 +1804,8 @@ def page_ville(v, ctx):
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
                "infos": total_infos, "maj": ctx["date_txt"]}
+    if v.get("doublon_de"):
+        donnees["doublon_de"] = v["doublon_de"][0]
     for k in ("fondation", "fondation_libelle", "altitude_m", "superficie_km2", "maire", "surnoms", "eaux", "anciens_noms", "unesco", "unesco_details", "site_officiel", "description"):
         if enc.get(k):
             donnees[k] = enc[k]
@@ -1888,7 +1958,9 @@ def page_ville(v, ctx):
         leger = (f'<section class="hero"><p class="crumbs"><a href="../../">Accueil</a> › <a href="../../pays/#{pays.get("continent", "")}">{E(cont)}</a> › <a href="../../pays/{v["pays"].lower()}/">{E(nom_pays)}</a></p>'
                  f'<h1 class="city">{E(v["nom"])}</h1><p class="coords">{coords}</p>'
                  f'<p class="tagline">{E(v["nom"])}, {texte_population(populations(v, enc))}, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche.</p></section>'
-                 f'<div id="fiche-dyn" data-slug="{v["slug"]}" data-niveau="{v["niveau"]}"><p class="note">Chargement de la fiche…</p></div>')
+                 + (f'<p class="note" id="doublon">Cette fiche fait double emploi avec la fiche principale de <a href="../{E(v["doublon_de"][0])}/">{E(v["doublon_de"][1])}</a> '
+                    '(même ville, enregistrée deux fois dans GeoNames) : elle n’apparaît plus dans la recherche, et ses informations peuvent être moins complètes.</p>' if v.get("doublon_de") else "")
+                 + f'<div id="fiche-dyn" data-slug="{v["slug"]}" data-niveau="{v["niveau"]}"><p class="note">Chargement de la fiche…</p></div>')
         return page_legere("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, leger, image=(enc.get("photo") or {}).get("url"))
     return page("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, "\n".join(corps), image=(enc.get("photo") or {}).get("url"))
 
@@ -2413,6 +2485,7 @@ def main():
     ctx["cout"] = lire("cout.json", {}) or {}
     ctx["visiteurs"] = lire("visiteurs.json", {}) or {}  # robot_visiteurs.py (Eurostat), affiché depuis le 05/12/2026
     ctx["formalites"] = (lire("formalites.json", {}) or {}).get("passeports", {})
+    print(f"Formalités des territoires reprises de leur pays (Porto Rico, Guam, Åland…) : {completer_formalites(ctx['formalites'])}")
     ctx["aeroports"] = {}
     for base in (DONNEES, DATA):
         p_ = os.path.join(base, "aeroports.json.gz")
@@ -2438,6 +2511,16 @@ def main():
         for k in bios:
             del ctx["histoires"][k]
         print(f"Biographies de personnes écartées des histoires de lieux : {len(bios)}")
+        # Histoires coupées ou terminées par les portails Wikipédia (« … Portail de Budapest   Portail du judaïsme ») :
+        # même nettoyage que les résumés des villes (chantier « Fiabilité », 08/12/2026 : 538 textes signalés)
+        n_coupees = 0
+        for x in ctx["histoires"].values():
+            r_ = x.get("r")
+            if isinstance(r_, str) and r_.strip():
+                r2 = finir_phrase(nettoyer_wp(r_))
+                if r2 != r_:
+                    x["r"] = r2; n_coupees += 1
+        print(f"Histoires de lieux nettoyées (portails Wikipédia, phrase coupée) : {n_coupees}")
         # Corrections locales vérifiées à la main quand Wikidata lui-même se trompe (data/corrections.json)
         for k, corr in (lire_json_config("corrections.json").get("histoires") or {}).items():
             if k in ctx["histoires"]:
@@ -2553,9 +2636,10 @@ def main():
     _petits = {"a", "au", "aux", "de", "des", "du", "en", "et", "la", "le", "les", "l", "d", "un", "une", "y", "o", "e", "el", "al", "il", "lo", "da", "do", "di"}
     for v in villes:
         v["alts"] = [a for a in v.get("alts", []) if not set(re.split(r"[\s'’\-]+", a.lower().strip())) <= _petits]
+    print(f"Fiches en double (même ville, deux entrées) : {doublons_villes(villes)} fiches secondaires retirées de la recherche.")
     index = [[v["nom"], v["slug"], pays.get(v["pays"], {}).get("nom", v["pays"]), v["population"],
               "|".join(v["alts"]) if (v["population"] >= 30000 or v["niveau"] != "autre") else "|".join(v["alts"][:1]),
-              1 if v["niveau"] == "phare" else 0] for v in villes]
+              1 if v["niveau"] == "phare" else 0] for v in villes if not v.get("doublon_de")]
     ecrire("static/index.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     # Lien vers l'autre site : pour chaque aéroport, la ville la plus proche (Cotes & Routes l'affiche sur la fiche de l'aéroport)
     par_code = {}

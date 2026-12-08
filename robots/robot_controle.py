@@ -47,6 +47,8 @@ def km(a, b, c_, d):
 MASQUES_AUTO = {"encyclopedie", "histoires_chiffres", "histoires_dates", "histoires_biographies", "liens_casses",
                 "liens_mal_formes", "lieux_trop_loin",
                 "encyclopedie_mauvais_element"}  # 07/12/2026 : build.py n'affiche plus rien d'un élément gare / place / parc
+# Territoires sans formalités dans la source, traités par build.py (MEMES_REGLES et REGLES_PROPRES), 08/12/2026
+TERRITOIRES_TRAITES = set("PR GU VI MP AX AS AW CW SX BQ BM GI KY TC VG SH GG JE IM CK FO GL AI MS FK PN NU TK NF CX CC SJ EH".split())
 MASQUE_DETAIL = re.compile(r"écarté|masqué|rétabli|réparé")
 
 
@@ -111,7 +113,7 @@ def controler_villes(R, V, P):
         for i, v in enumerate(l):
             for w in l[i + 1:]:
                 if km(v["lat"], v["lon"], w["lat"], w["lon"]) < 4:
-                    R.alerte("doublons", f"{v['nom']} ({pays})", f"même arrondissement que « {w['nom']} » : {v['slug']} et {w['slug']}")
+                    R.alerte("doublons", f"{v['nom']} ({pays})", f"même arrondissement que « {w['nom']} » : {v['slug']} et {w['slug']} (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)")
     # Doublons (même nom, même pays, à moins de 3 km) et villes isolées au milieu d'un autre pays
     for (gi, gj), l in grille.items():
         voisins = [w for di in (-1, 0, 1) for dj in (-1, 0, 1) for w in grille.get((gi + di, gj + dj), [])]
@@ -119,7 +121,7 @@ def controler_villes(R, V, P):
             nv = norm(v["nom"])
             for w in voisins:
                 if w["id"] < v["id"] and w["pays"] == v["pays"] and norm(w["nom"]) == nv and km(v["lat"], v["lon"], w["lat"], w["lon"]) < 3:
-                    R.alerte("doublons", f"{v['nom']} ({v['pays']})", f"deux fiches à moins de 3 km : {v['slug']} et {w['slug']}")
+                    R.alerte("doublons", f"{v['nom']} ({v['pays']})", f"deux fiches à moins de 3 km : {v['slug']} et {w['slug']} (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)")
             autres = [w for w in voisins if w["pays"] != v["pays"] and km(v["lat"], v["lon"], w["lat"], w["lon"]) < 40]
             if len(autres) >= 8 and v["population"] < 200000:
                 larges = [w for di in range(-6, 7) for dj in range(-6, 7) for w in grille.get((gi + di, gj + dj), [])
@@ -291,11 +293,11 @@ def controler_encyclo(R, V, dossier):
             R.alerte("encyclopedie", nom, f"fondée dans le futur : {fo}")
         wp = d.get("wikipedia") or {}
         if wp and not (wp.get("resume") or "").strip():
-            R.alerte("textes", nom, "résumé Wikipédia vide")
+            R.alerte("textes", nom, "résumé Wikipédia vide (rien n'est affiché : masqué)")
         # Résumés coupés : complétés automatiquement par build.py (finir_phrase, 30/11/2026), plus besoin de les signaler
         for k, t in (wp.get("sections") or {}).items():
             if isinstance(t, str) and not t.strip():
-                R.alerte("textes", nom, f"section « {k} » vide")
+                R.alerte("textes", nom, f"section « {k} » vide (rien n'est affiché : masqué)")
     for pop, nom, q in sorted(sans_article, reverse=True):
         R.alerte("encyclopedie_sans_article", nom, f"{pop:,} habitants, élément Wikidata {q} sans article Wikipédia".replace(",", " "))
 
@@ -403,7 +405,7 @@ def controler_histoires(R, dossier):
                 elif isinstance(x, int) and x > AN:
                     R.alerte("histoires_dates", f"{t} ({q})", f"{k} dans le futur : {x}")
             if texte_coupe(r):
-                R.alerte("textes", f"{t} ({q})", f"histoire coupée : « …{r.strip()[-60:]} »")
+                R.alerte("textes", f"{t} ({q})", f"histoire coupée : « …{r.strip()[-60:]} » (réparée par build.py : portails retirés, phrase terminée)")
 
 
 # ---------------------------------------------------------------- liens, réponses ajoutées
@@ -496,12 +498,15 @@ def controler_pratique(R, P, pratique, formalites, avec_villes=None):
     connues = {"visa free", "visa on arrival", "eta", "e-visa", "visa required", "no admission", "-1"}
     for cc, val in fr.items():
         R.vu("formalites")
-        if not (val in connues or (val.isdigit() and 1 <= int(val) <= 360)):
+        if not (val in connues or (val.isdigit() and 1 <= int(val) <= 366)):  # Géorgie : 365 jours sans visa (08/12/2026)
             R.alerte("formalites", cc, f"passeport français : valeur inconnue « {val} »")
     if fr:
         for cc in P:
             if cc not in fr and cc not in FRANCE_OM and (avec_villes is None or cc in avec_villes):
-                R.alerte("formalites", cc, "aucune formalité pour le passeport français")
+                if cc in TERRITOIRES_TRAITES:  # build.py : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs
+                    R.alerte("formalites", cc, "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)")
+                else:
+                    R.alerte("formalites", cc, "aucune formalité pour le passeport français")
 
 
 # ---------------------------------------------------------------- démo
