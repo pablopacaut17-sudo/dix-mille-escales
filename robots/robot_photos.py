@@ -35,7 +35,9 @@ EXCLUS_PROCHES = re.compile(r"(\bISS\b|expedition \d|view of earth|from space|as
                             r"\bmoth|\bfung|mushroom|bacteri|microscop|macro photo|\bflower\b|\bfleur\b|close-up|closeup|"
                             r"\bssd\b|computer|laptop|smartphone|screenshot|hardware|electronic|product|\bcar\b|automobile|"
                             r"portrait|selfie|people of|\bperson\b|wedding|\bbaby\b|camera trap|"
-                            r"red light camera|traffic camera|document|\bbook\b|manuscript|aircraft|airliner|locomotive)", re.I)
+                            r"red light camera|traffic camera|document|\bbook\b|manuscript|aircraft|airliner|locomotive|"
+                            r"eclipse|\bmoon\b|mating|\bwings?\b|larva|caterpillar|lepidoptera|odonata|dragonfl|species|"
+                            r"[™®]|\([A-Z][a-z]+,? \d{4}\))", re.I)
 RAYON_M = 10000          # rayon de la recherche « aux alentours » (maximum de l'API Commons)
 NOMBRE_PROCHES = 6
 DEBUT = time.monotonic()
