@@ -491,7 +491,8 @@ def controler_pratique(R, P, pratique, formalites, avec_villes=None):
         if cc not in P:
             continue
         if not x.get("prises"):
-            R.alerte("pratique", cc, "aucun type de prise électrique connu")
+            # rien n'est affiché sur la fiche et la boîte répond « pas encore renseignés » (Antarctique, île Bouvet…)
+            R.alerte("pratique", cc, "aucun type de prise électrique connu (rien n'est affiché : masqué)")
         elif not set(x["prises"]) <= set("ABCDEFGHIJKLMNO"):
             R.alerte("pratique", cc, f"type de prise inconnu : {x['prises']}")
         t = x.get("tension")
