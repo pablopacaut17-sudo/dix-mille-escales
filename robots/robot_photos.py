@@ -27,6 +27,15 @@ FREQUENCE = {"phare": 60, "intermediaire": 120, "autre": 240}
 NOMBRE = {"phare": 16, "intermediaire": 10, "autre": 6}
 EXCLUS = re.compile(r"(map|karte|carte|plan|logo|coat|wappen|blason|escudo|flag|drapeau|bandera|seal|sceau|locator|"
                     r"diagram|chart|graph|icon|signature|stamp|timbre|svg|panorama_ch|satellite|sentinel|landsat)", re.I)
+# Photos géolocalisées qui ne montrent pas le lieu (sonde sur GitHub, 08/12/2026 : vues de la Terre depuis l'ISS,
+# plats, objets, animaux, microscopie…) : écartées d'après le titre, la légende et les catégories Commons.
+EXCLUS_PROCHES = re.compile(r"(\bISS\b|expedition \d|view of earth|from space|astronaut|nasa|satellite|"
+                            r"\bfood|\bdish|cuisine|recipe|served|\bmeal|breakfast|fries|\begg|dessert|\bcake|\bdrink|beer|wine bottle|"
+                            r"\bcats?\b|\bdogs?\b|kitten|puppy|\bgato|\bchien|\bkatze|\bhund\b|insect|butterfl|spider|beetle|\bbird|"
+                            r"\bmoth|\bfung|mushroom|bacteri|microscop|macro photo|\bflower\b|\bfleur\b|close-up|closeup|"
+                            r"\bssd\b|computer|laptop|smartphone|screenshot|hardware|electronic|product|\bcar\b|automobile|"
+                            r"portrait|selfie|people of|\bperson\b|wedding|\bbaby\b|camera trap|"
+                            r"red light camera|traffic camera|document|\bbook\b|manuscript|aircraft|airliner|locomotive)", re.I)
 RAYON_M = 10000          # rayon de la recherche « aux alentours » (maximum de l'API Commons)
 NOMBRE_PROCHES = 6
 DEBUT = time.monotonic()
@@ -91,8 +100,8 @@ def km(lat1, lon1, lat2, lon2):
 def photos_proches(v, n=NOMBRE_PROCHES):
     """Photos géolocalisées de Commons à moins de RAYON_M du centre de la ville, les plus proches d'abord, avec leur distance."""
     rep = api(action="query", generator="geosearch", ggscoord=f"{v['lat']}|{v['lon']}", ggsradius=RAYON_M, ggsnamespace=6,
-              ggslimit=50, prop="imageinfo|coordinates", iiprop="url|size|mime|extmetadata", iiurlwidth=800,
-              iiextmetadatafilter="Artist|LicenseShortName|ImageDescription")
+              ggslimit=50, prop="imageinfo|coordinates|categories", iiprop="url|size|mime|extmetadata", iiurlwidth=800,
+              iiextmetadatafilter="Artist|LicenseShortName|ImageDescription", clshow="!hidden", cllimit="max")
     choix = []
     for p in (rep or {}).get("query", {}).get("pages", []):
         ii = (p.get("imageinfo") or [{}])[0]
@@ -104,6 +113,10 @@ def photos_proches(v, n=NOMBRE_PROCHES):
         meta = ii.get("extmetadata", {})
         licence = meta.get("LicenseShortName", {}).get("value", "")
         if not licence:  # licence inconnue : on ne montre pas
+            continue
+        cats_ = " ".join(x.get("title", "") for x in p.get("categories") or [])
+        desc_ = texte(meta.get("ImageDescription", {}).get("value", ""))
+        if EXCLUS_PROCHES.search(titre) or EXCLUS_PROCHES.search(desc_[:300]) or EXCLUS_PROCHES.search(cats_):
             continue
         d = km(v["lat"], v["lon"], co["lat"], co["lon"])
         if d > RAYON_M / 1000 + 0.5:
