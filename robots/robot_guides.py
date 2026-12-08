@@ -11,6 +11,9 @@ Petites villes (08/12/2026, chantier de Pablo) : sans article dans Wikivoyage en
 et quatre rubriques (voir, faire, manger, se loger) de l'article de Wikivoyage en anglais, présentés sur la fiche comme
 un texte non traduit, avec source et licence (champ « langue »: "en"). Les villes déjà vues sans article sont relues
 une fois (VERSION 2) pour cela.
+Suite (08/12/2026, marathon) : sans article en français ni en anglais, l'article de Wikivoyage en allemand, espagnol,
+italien, néerlandais, portugais, polonais ou suédois (dans cet ordre) est repris de la même façon (champ « langue »). Les villes
+déjà vues sans article en français ni en anglais sont relues une fois (VERSION 3).
 
   python3 robots/robot_guides.py --max-villes 5000
   python3 robots/robot_guides.py --demo
@@ -21,9 +24,20 @@ import commun as c
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 WIKIVOYAGE = "https://fr.wikivoyage.org/w/api.php"
-WIKIVOYAGE_EN = "https://en.wikivoyage.org/w/api.php"
-VERSION = 2
+VERSION = 3
 SECTIONS_EN = {"comprendre": ("understand",), "voir": ("see",), "faire": ("do",), "manger": ("eat",), "loger": ("sleep",)}
+# Titres des rubriques dans les autres éditions de Wikivoyage (minuscules, sans accents ; un mot de 4 lettres ou moins
+# doit être le titre entier ou son premier mot, pour éviter « se » → « security », « ver » → « verano »…)
+SECTIONS_AUTRES = {
+    "de": {"comprendre": ("hintergrund",), "voir": ("sehenswurdigkeiten",), "faire": ("aktivitaten",), "manger": ("kuche", "essen"), "loger": ("unterkunft",)},
+    "es": {"comprendre": ("entender", "comprender"), "voir": ("ver", "que ver"), "faire": ("hacer", "que hacer"), "manger": ("comer",), "loger": ("dormir",)},
+    "it": {"comprendre": ("da sapere",), "voir": ("cosa vedere",), "faire": ("cosa fare",), "manger": ("dove mangiare",), "loger": ("dove alloggiare",)},
+    "nl": {"comprendre": ("achtergrond",), "voir": ("bezienswaardigheden", "zien"), "faire": ("activiteiten", "doen"), "manger": ("eten",), "loger": ("slapen", "overnachten")},
+    "pt": {"comprendre": ("compreender", "entenda"), "voir": ("veja", "ver", "atracoes"), "faire": ("faca", "fazer"), "manger": ("coma", "comer"), "loger": ("durma", "dormir")},
+    "pl": {"comprendre": ("charakterystyka",), "voir": ("warto zobaczyc", "atrakcje"), "faire": ("warto zrobic",), "manger": ("gastronomia", "jedzenie"), "loger": ("noclegi", "nocleg")},
+    "sv": {"comprendre": ("forsta",), "voir": ("se",), "faire": ("gora",), "manger": ("ata",), "loger": ("sova",)},
+}
+LANGUES_AUTRES = ("en",) + tuple(SECTIONS_AUTRES)  # ordre de préférence
 GARDEES_EN = ("voir", "faire", "manger", "loger")
 LONGUEUR_EN = 700
 FREQUENCE = {"phare": 30, "intermediaire": 90, "autre": 180}
@@ -70,7 +84,7 @@ def decouper(texte, maxi, rubriques=None):
                 j += 3
             t = sans_accents(titre)
             for cle, mots in (rubriques or SECTIONS).items():
-                if cle not in out and any(t.startswith(m) for m in mots):
+                if cle not in out and any((t == m or t.startswith(m + " ")) if len(m) <= 4 else t.startswith(m) for m in mots):
                     propre = couper(corps.strip(), maxi)
                     if len(propre) > 80:
                         out[cle] = {"titre": titre, "texte": propre}
@@ -81,24 +95,25 @@ def decouper(texte, maxi, rubriques=None):
     return intro, out
 
 
-def guide_anglais(v, titre):
-    """Introduction et quatre rubriques de l'article de Wikivoyage en anglais (petites villes, 08/12/2026)."""
+def guide_anglais(v, titre, lg="en"):
+    """Introduction et quatre rubriques de l'article de Wikivoyage en anglais (petites villes, 08/12/2026), ou d'une
+    autre langue (lg) quand il n'y en a pas en anglais."""
     if globals().get("_DEMO_EN"):
-        texte = _DEMO_EN
+        texte = _DEMO_EN if lg == "en" else _DEMO_AUTRE
     else:
-        rep = api(WIKIVOYAGE_EN, action="query", prop="extracts", explaintext=1, titles=titre, redirects=1)
+        rep = api(f"https://{lg}.wikivoyage.org/w/api.php", action="query", prop="extracts", explaintext=1, titles=titre, redirects=1)
         pages = (rep or {}).get("query", {}).get("pages", [])
         texte = pages[0].get("extract") if pages else None
         time.sleep(0.3)
     if not texte:
         return False
-    intro, secs = decouper(texte, LONGUEUR_EN, SECTIONS_EN)
+    intro, secs = decouper(texte, LONGUEUR_EN, SECTIONS_EN if lg == "en" else SECTIONS_AUTRES[lg])
     intro = couper(intro, LONGUEUR_EN)
     secs = {k: x for k, x in secs.items() if k in GARDEES_EN}
     if not secs and len(intro) < 120:
         return False
-    c.ecrire_gz(f"guides/{v['id']}.json.gz", {"date": c.horodatage(), "langue": "en", "titre": titre, "intro": intro,
-                "url": "https://en.wikivoyage.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_")), "sections": secs})
+    c.ecrire_gz(f"guides/{v['id']}.json.gz", {"date": c.horodatage(), "langue": lg, "titre": titre, "intro": intro,
+                "url": f"https://{lg}.wikivoyage.org/wiki/" + urllib.parse.quote(titre.replace(" ", "_")), "sections": secs})
     return True
 
 
@@ -113,7 +128,7 @@ def main():
     qids = c.lire("encyclo/_qid.json", {}) or {}
     t0 = c.maintenant()
     if a.demo:
-        lot = [v for v in V if v["slug"] in ("porto-pt", "tokyo-jp")] + [next(v for v in V if v["niveau"] == "autre")]
+        lot = [v for v in V if v["slug"] in ("porto-pt", "tokyo-jp")] + [v for v in V if v["niveau"] == "autre"][:2]
     else:
         dues = []
         for v in V:
@@ -123,19 +138,22 @@ def main():
             sv = suivi.get(str(v["id"]), {})
             d = sv.get("date")
             retard = (t0 - datetime.fromisoformat(d)).days - FREQUENCE[v["niveau"]] if d else 10**6
-            if d and sv.get("article") is False and sv.get("v", 1) < VERSION:
-                retard = max(retard, 0)  # déjà vue sans article en français : à relire une fois pour l'anglais
+            if d and sv.get("article") is False and sv.get("v", 1) < VERSION and not sv.get("en"):
+                retard = max(retard, 0)  # déjà vue sans article en français (ni anglais) : à relire une fois pour les autres langues
             if retard >= 0:
                 dues.append(({"phare": 0, "intermediaire": 1, "autre": 2}[v["niveau"]], -retard, -v["population"], v))
         dues.sort(key=lambda x: x[:3])
         lot = [x[3] for x in dues[:a.max_villes]]
     print(f"{len(lot)} ville(s) à traiter.")
     debut, ok, sans, ech, en = time.monotonic(), 0, 0, 0, 0
+    autres = {}
     if a.demo:  # démo : une petite ville sans article en français, guide anglais d'exemple
         texte_en = ("Exampleville is a small town (demo mode). It is known for its old bridge and its market.\n\n"
                     "== Understand ==\nSome text.\n\n== See ==\nThe old bridge, built in 1820, crosses the river near the market square; "
                     "it is the main sight of the town.\n\n== Eat ==\nSeveral small restaurants around the market square serve local dishes at modest prices.\n")
         globals()["_DEMO_EN"] = texte_en
+        globals()["_DEMO_AUTRE"] = ("Beispielstadt ist eine kleine Stadt (Demo).\n\n== Sehenswürdigkeiten ==\nDie alte Kirche aus dem 15. Jahrhundert "
+                                    "steht am Marktplatz und ist die wichtigste Sehenswürdigkeit der Stadt.\n\n== Sicherheit ==\nKein Problem.\n")
     else:
         globals()["_DEMO_EN"] = None
     for k in range(0, len(lot), 50):
@@ -145,25 +163,34 @@ def main():
         paquet = lot[k:k + 50]
         if a.demo:
             titres = {v["id"]: v["nom"] for v in paquet if v["niveau"] != "autre"}
-            titres_en = {v["id"]: "Exampleville" for v in paquet if v["niveau"] == "autre"}
+            autres_v = [v for v in paquet if v["niveau"] == "autre"]
+            titres_en = {v["id"]: (("Exampleville", "en") if i == 0 else ("Beispielstadt", "de")) for i, v in enumerate(autres_v)}
         else:
-            rep = api(WIKIDATA, action="wbgetentities", ids="|".join(qids[str(v["id"])] for v in paquet), props="sitelinks", sitefilter="frwikivoyage|enwikivoyage")
+            rep = api(WIKIDATA, action="wbgetentities", ids="|".join(qids[str(v["id"])] for v in paquet), props="sitelinks",
+                      sitefilter="|".join(l + "wikivoyage" for l in ("fr",) + LANGUES_AUTRES))
             ents = (rep or {}).get("entities", {})
             titres, titres_en = {}, {}
             for v in paquet:
                 sls = ents.get(qids[str(v["id"])], {}).get("sitelinks", {})
                 if sls.get("frwikivoyage"):
                     titres[v["id"]] = sls["frwikivoyage"]["title"]
-                elif sls.get("enwikivoyage"):
-                    titres_en[v["id"]] = sls["enwikivoyage"]["title"]
+                else:
+                    for lg in LANGUES_AUTRES:
+                        if sls.get(lg + "wikivoyage"):
+                            titres_en[v["id"]] = (sls[lg + "wikivoyage"]["title"], lg)
+                            break
         for v in paquet:
             titre = titres.get(v["id"])
             if not titre and titres_en.get(v["id"]):
-                if guide_anglais(v, titres_en[v["id"]]):
-                    en += 1
+                t_autre, lg = titres_en[v["id"]]
+                if guide_anglais(v, t_autre, lg):
+                    if lg == "en":
+                        en += 1
+                    else:
+                        autres[lg] = autres.get(lg, 0) + 1
                 else:
                     sans += 1
-                suivi[str(v["id"])] = {"date": t0.isoformat(), "article": False, "v": VERSION, "en": True}
+                suivi[str(v["id"])] = {"date": t0.isoformat(), "article": False, "v": VERSION, "en": True, "lg": lg}
                 continue
             if not titre:
                 sans += 1
@@ -191,9 +218,10 @@ def main():
             if not a.demo:
                 time.sleep(0.3)
         c.ecrire("guides/_suivi.json", suivi, compact=True)
-    c.journal("guides", "ok" if ech == 0 else "partiel", villes_avec_guide=ok, villes_guide_anglais=en, sans_article=sans, echecs=ech,
+    c.journal("guides", "ok" if ech == 0 else "partiel", villes_avec_guide=ok, villes_guide_anglais=en, villes_guide_autres_langues=sum(autres.values()),
+              guide_autres_langues=autres, sans_article=sans, echecs=ech,
               villes_suivies=len(suivi), mode="démo" if a.demo else "réel")
-    print(f"Guides : {ok} villes avec un guide, {en} avec le guide en anglais, {sans} sans article Wikivoyage, {ech} échecs.")
+    print(f"Guides : {ok} villes avec un guide, {en} avec le guide en anglais, {sum(autres.values())} dans une autre langue {autres}, {sans} sans article Wikivoyage, {ech} échecs.")
 
 
 if __name__ == "__main__":
