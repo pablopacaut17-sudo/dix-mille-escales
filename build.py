@@ -53,7 +53,8 @@ LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="
         'stroke="currentColor" stroke-width="1.4"/><circle cx="15.5" cy="8" r="2.6" fill="#F2B705"/></svg>')
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800'
-         '&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">')
+         '&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'">')
+# 09/12/2026 : polices chargées sans bloquer l'affichage (le texte paraît aussitôt avec la police du téléphone, puis bascule)
 
 
 def lire(nom, defaut=None):
@@ -3301,7 +3302,12 @@ def main():
     # La page d'accueil a sa propre tête (pas tetes()) : sans ce relais, sa boîte à questions cherchait les données des
     # villes à l'ancienne adresse, vide depuis le déménagement vers le deuxième espace (chasseur d'erreurs, 28/11/2026).
     accueil = accueil.replace("<head>", "<head>" + ESPACE2_JS, 1)
-    ecrire("index.html", accueil.replace("__DATA__", donnees).replace("__DATE__", ctx["maj_txt"])
+    # 09/12/2026 (confort de lecture) : la liste des villes de la carte et de la recherche part dans static/accueil.json au lieu
+    # d'être écrite dans la page (1,5 Mo de moins à lire avant d'afficher l'accueil sur téléphone) ; aucune donnée en moins.
+    import hashlib
+    ecrire("static/accueil.json", donnees)
+    accueil = accueil.replace("__DATAV__", hashlib.sha1(donnees.encode("utf-8")).hexdigest()[:10])
+    ecrire("index.html", accueil.replace("__DATE__", ctx["maj_txt"])
            .replace("__INFOS__", str(cpt["informations"])).replace("__LIEUX__", nombre(cpt["lieux"]))
            .replace("__TEXTES__", nombre(cpt["textes"])).replace("__ENRICHIES__", nombre(cpt["villes_enrichies"])))
 

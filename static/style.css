@@ -355,3 +355,24 @@ body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 .sk{height:14px;margin:10px 0}.sk.l{width:60%}.sk.c{width:85%}.sk.b{height:90px}
 @media (prefers-reduced-motion:reduce){.sk,#fiche-dyn>p.note:only-child{animation:none}}
 .tab-meteo{width:100%;border-collapse:collapse;font-size:.86rem}.tab-meteo th,.tab-meteo td{padding:.4rem .3rem;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}.tab-meteo th{color:var(--muted);font-weight:600}
+
+/* ===== Confort de lecture sur téléphone (09/12/2026) =====
+   Textes secondaires à 14 px au moins, cibles tactiles de 44 px (boutons, pastilles, sommaires, liens de liste),
+   interlignage plus aéré. « html body » passe devant les styles ajoutés ensuite par les scripts (onglets.js). */
+@media (max-width:700px){
+  html body{line-height:1.7}
+  html body :is(.facts dt,.places .m,.places a,.places .i a,.legend,.badge,.crumbs,.near span,.search li span,.weather .d,.weather .r,.weather .w,thead th,.og-tab .og-n,.foot-note,.q-infos,.carac,.histoire summary,.avis-l,.excursions .d,.persons span,.o-champ label,.unesco-tag,.vignette figcaption,.galerie figcaption,.galerie figcaption a,.hero-photo figcaption,.climat .m,.climat .v,.hint,.o-sugg span,.o-liste small,.o-liste a span){font-size:max(.875rem,14px)}
+  html body :is(.places .i,.histoire p,.q-sugg button,.chip,.sommaire a,.og-sous a,table,.tab-meteo,.note,.o-cases li,.o-prog > li,.persons b){font-size:max(.95rem,15px)}
+  html body :is(.chip,.sommaire a,.q-sugg button,.og-sous a,.carnet-btns button,.carnet-btns a,.tout-voir,.o-petit,.o-bouton,.o-ajout,.o-actions button,.q-btn,.me-liste button,#phlist button,#conts button,.views button){min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  html body .theme-btn{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  html body :is(.near a,.foot-cols a,.foot a,.o-liste a){min-height:44px;display:flex;align-items:center}
+  html body .near a{justify-content:space-between}
+  html body .foot .in a{display:inline-flex;min-height:44px;align-items:center}
+  html body details > summary{padding:.65rem 0;min-height:44px;box-sizing:border-box}
+  html body .crumbs a{display:inline-block;padding:.55rem 0}
+  html body :is(.search input,.recherche-lieux,.og-chercher input,input[type=search],input[type=text]){min-height:44px;font-size:16px}
+  html body .brand{min-height:44px}
+  html body .og-tab{min-height:44px;box-sizing:border-box}
+  html body .prose,html body .lead,html body .q-texte{max-width:none}
+  html body :is(td,th){padding-top:.6rem;padding-bottom:.6rem}
+}
