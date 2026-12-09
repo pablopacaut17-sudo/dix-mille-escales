@@ -1752,6 +1752,32 @@ def visiteurs_html(x, v, nom_pays):
     return ('<section class="block" id="visiteurs"><h2>D’où viennent les visiteurs</h2>' + "".join(h) + visiteurs_note(x) + '</section>')
 
 
+def normaliser_redaction(red):
+    """09/12/2026 : l'IA renvoie parfois une liste au lieu d'une phrase (ou l'inverse) ; la publication plantait.
+    On remet chaque champ dans la forme attendue au lieu d'arrêter tout le site."""
+    if not isinstance(red, dict):
+        return {}
+    def texte(x):
+        if isinstance(x, list):
+            return " ".join(texte(e) for e in x if e)
+        if isinstance(x, dict):
+            return " ".join(texte(e) for e in x.values() if e)
+        return "" if x is None else str(x)
+    r = dict(red)
+    for k in ("accroche", "pour_qui", "quand_partir"):
+        if k in r:
+            r[k] = texte(r[k]).strip()
+    for k in ("pourquoi", "conseils", "a_eviter", "un_jour", "trois_jours"):
+        if k in r:
+            x = r[k]
+            if isinstance(x, dict):
+                x = list(x.values())
+            if not isinstance(x, list):
+                x = [x] if x else []
+            r[k] = [t for t in (texte(e).strip() for e in x) if t]
+    return r
+
+
 def page_ville(v, ctx):
     pays = ctx["pays"].get(v["pays"], {})
     nom_pays = pays.get("nom", v["pays"])
@@ -1853,7 +1879,7 @@ def page_ville(v, ctx):
         # ≈ 2 880 h par an au lieu de ≈ 1 660, Dublin 10 h par jour en juillet au lieu de 5 à 6). Masquées tant
         # qu'aucune source fiable n'est branchée (chasseur d'erreurs, 30/11/2026).
         clim = dict(clim, mois=[dict(m, soleil_h=None) for m in clim["mois"]])
-    red = lire(f"redaction/{v['id']}.json") or {}
+    red = normaliser_redaction(lire(f"redaction/{v['id']}.json") or {})
     alerte = ctx["securite"].get("pays", {}).get(v["pays"])
     cout = ctx["cout"].get("pays", {}).get(v["pays"])
     vis_ = visiteurs_ville(v, ctx)
