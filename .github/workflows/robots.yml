@@ -254,6 +254,8 @@ jobs:
   redaction:
     needs: [base, encyclopedie, lieux, guides, climat, histoires]
     if: always() && !cancelled() && github.event_name != 'push' && (inputs.groupes == null || inputs.groupes == '' || contains(inputs.groupes, 'redaction'))
+    # 09/12/2026 : une seule rédaction à la fois (trois passages tournaient en même temps et rédigeaient les mêmes villes : crédits payés en double)
+    concurrency: { group: robots-redaction, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
