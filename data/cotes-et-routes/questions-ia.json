@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 3.096,
+ "depense_cumulee": 3.5569,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -200,15 +200,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-09",
+   "reponses": 93,
+   "dont_visiteurs": 0,
+   "jetons_entree": 34471,
+   "jetons_sortie": 85278,
+   "cout_estime": 0.4609,
+   "detail": {
+    "questions_proposees": 93,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 6,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 22,
+ "rubrique_suivante": 28,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-08",
- "total_reponses": 489,
- "dernier_fichier": "qr-2026-12-08.json",
+ "maj": "2026-12-09",
+ "total_reponses": 582,
+ "dernier_fichier": "qr-2026-12-09.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -394,6 +412,41 @@
   "Emirates",
   "Qantas",
   "Pan American World Airways",
-  "Aeroflot"
+  "Aeroflot",
+  "Niveau de vol",
+  "Piste (aérodrome)",
+  "Radiophare",
+  "Météorologie",
+  "Organisation météorologique mondiale",
+  "Visibilité",
+  "Point de rosée",
+  "Altimètre",
+  "Célomètre",
+  "Radiosondage",
+  "Anémomètre",
+  "Station météorologique",
+  "Navigation aérienne",
+  "Radar",
+  "Navigation à l'estime",
+  "Orthodromie",
+  "Radiogoniométrie",
+  "Orville et Wilbur Wright",
+  "Louis Blériot",
+  "Clément Ader",
+  "Alberto Santos-Dumont",
+  "14-bis",
+  "Amelia Earhart",
+  "Charles Lindbergh",
+  "Jean Mermoz",
+  "Compagnie générale aéropostale",
+  "Otto Lilienthal",
+  "Boeing 737",
+  "De Havilland Comet",
+  "Planeur",
+  "Aéronef ultraléger motorisé",
+  "Aviation légère",
+  "Autogire",
+  "Paramoteur",
+  "Cessna 172"
  ]
 }
