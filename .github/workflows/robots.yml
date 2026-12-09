@@ -274,7 +274,7 @@ jobs:
         # ne rédige qu'entre 0 h et 7 h UTC.
         run: |
           # 03/12 : les passages s'enchaînent sans arrêt ; la rédaction (payante) ne se fait qu'une fois par nuit, entre 0 h et 9 h UTC
-          if [ "$(date -u +%H)" -ge 9 ]; then echo "Rédaction réservée à la nuit"; exit 0; fi
+          # 09/12/2026 (Pablo : « accélère le rattrapage ») : la rédaction tourne à chaque passage, jour et nuit ; une seule à la fois (concurrency) ; même coût par ville, budget inchangé (CIBLE).
           # 08/12/2026 : Pablo veut tout rédiger au plus vite : chaque passage de la nuit continue là où le précédent s'est arrêté,
           # jusqu'à la CIBLE de robot_redaction.py (26 000 villes) ; la vitesse réelle dépend des limites de l'API.
           python3 robots/robot_redaction.py --max-villes ${{ vars.MAX_REDACTION || 30000 }}
