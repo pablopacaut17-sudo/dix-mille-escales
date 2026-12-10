@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 3.5569,
+ "depense_cumulee": 4.0088,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -218,15 +218,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-10",
+   "reponses": 71,
+   "dont_visiteurs": 0,
+   "jetons_entree": 38856,
+   "jetons_sortie": 82604,
+   "cout_estime": 0.4519,
+   "detail": {
+    "questions_proposees": 72,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 1,
+    "sans_article": 14,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 28,
+ "rubrique_suivante": 44,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-09",
- "total_reponses": 582,
- "dernier_fichier": "qr-2026-12-09.json",
+ "maj": "2026-12-10",
+ "total_reponses": 653,
+ "dernier_fichier": "qr-2026-12-10.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -447,6 +465,34 @@
   "Aviation légère",
   "Autogire",
   "Paramoteur",
-  "Cessna 172"
+  "Cessna 172",
+  "Ballon dirigeable",
+  "Aérostat",
+  "Aérostation",
+  "Ferdinand von Zeppelin",
+  "LZ 127 Graf Zeppelin",
+  "Frères Montgolfier",
+  "Ballon captif",
+  "Ballon stratosphérique",
+  "Jacques Charles",
+  "Histoire de l'aviation",
+  "Junkers Ju 52",
+  "Imperial Airways",
+  "Dornier Do X",
+  "Hélène Boucher",
+  "Maryse Bastié",
+  "Atterrissage",
+  "ATR 72",
+  "Photographie aérienne",
+  "Aéroport de Paris-Charles-de-Gaulle",
+  "Immatriculation des aéronefs",
+  "Aéroport de Londres-Heathrow",
+  "KLM Royal Dutch Airlines",
+  "Japan Airlines",
+  "Air Canada",
+  "Delta Air Lines",
+  "Grande Semaine d'aviation de la Champagne",
+  "Mondial Air Ballons",
+  "Surréservation"
  ]
 }
