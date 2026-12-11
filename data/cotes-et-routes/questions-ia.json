@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 4.0088,
+ "depense_cumulee": 4.4654,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -236,15 +236,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-11",
+   "reponses": 77,
+   "dont_visiteurs": 0,
+   "jetons_entree": 44122,
+   "jetons_sortie": 82497,
+   "cout_estime": 0.4566,
+   "detail": {
+    "questions_proposees": 78,
+    "trop_courtes": 0,
+    "militaire": 1,
+    "doublons": 0,
+    "sans_article": 20,
+    "impossibles": 1,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 44,
+ "rubrique_suivante": 13,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-10",
- "total_reponses": 653,
- "dernier_fichier": "qr-2026-12-10.json",
+ "maj": "2026-12-11",
+ "total_reponses": 730,
+ "dernier_fichier": "qr-2026-12-11.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -493,6 +511,40 @@
   "Delta Air Lines",
   "Grande Semaine d'aviation de la Champagne",
   "Mondial Air Ballons",
-  "Surréservation"
+  "Surréservation",
+  "Hypoxie",
+  "Rythme circadien",
+  "Thrombose veineuse profonde",
+  "Mélatonine",
+  "Oreille moyenne",
+  "Traînée",
+  "Aile (aéronautique)",
+  "Effet Coandă",
+  "Théorème de Bernoulli",
+  "Couche limite",
+  "Moteur en étoile",
+  "Moteur Wankel",
+  "Rolls-Royce Merlin",
+  "Hélice (aéronautique)",
+  "Attentat de Lockerbie",
+  "Vol Swissair 111",
+  "Vol US Airways 1549",
+  "Vol American Airlines 191",
+  "Vol Japan Airlines 123",
+  "Vol Alaska Airlines 261",
+  "Accident du Concorde",
+  "Crash de Habsheim",
+  "Vol Aloha Airlines 243",
+  "Vol TAM 3054",
+  "Vol Helios Airways 522",
+  "Système d'atterrissage aux instruments",
+  "Tornade",
+  "Anticyclone",
+  "Baromètre",
+  "Carburant aviation",
+  "Pollution de l'air",
+  "Héliport",
+  "Vol stationnaire",
+  "Autorotation"
  ]
 }
