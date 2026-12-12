@@ -1,0 +1,42 @@
+{
+ "accroche": "Mertule Maryam est une petite ville d'Éthiopie d'environ 27 600 habitants. Les faits disponibles ne décrivent ni ses monuments ni ses adresses, mais ils dessinent un cadre clair : un climat doux, une saison sèche bien marquée et des prix nettement inférieurs à ceux de la France.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 27 600 habitants, qui permet de se repérer sans effort et de sentir le rythme local.",
+  "Des prix qui atteignent environ la moitié de ceux pratiqués en France, ce qui allège nettement le budget quotidien.",
+  "Des températures maximales qui restent entre 19,8 °C et 26,9 °C selon les mois, sans extrêmes marqués.",
+  "Une saison sèche bien délimitée de novembre à février, avec des précipitations mensuelles très faibles.",
+  "Un séjour possible toute l'année, à condition de tenir compte de la saison des pluies, plus intense de juillet à septembre."
+ ],
+ "conseils": [
+  "Prévoyez votre budget en tenant compte du niveau de prix, environ moitié moindre qu'en France : c'est un avantage réel pour les repas et les déplacements courts.",
+  "Privilégiez la saison sèche, de novembre à février, pour marcher dans la ville et organiser vos journées en extérieur.",
+  "Emportez des vêtements légers pour la journée et une couche plus chaude pour le soir, les écarts entre le jour et la nuit n'étant pas indiqués dans les faits mais les températures restant douces toute l'année.",
+  "Gardez une pièce d'identité et de l'argent liquide sur vous, les paiements par carte n'étant pas documentés ici.",
+  "Renseignez-vous sur place, auprès de l'hébergement ou des habitants, sur les lieux à visiter, les faits disponibles n'en citant aucun.",
+  "Évitez de planifier vos sorties à la mi-journée, quand la chaleur est la plus forte dans la saison sèche.",
+  "Vérifiez l'état de la route et les conditions d'accès avant de partir, cette information ne figurant pas dans les faits.",
+  "Gardez de la souplesse dans votre planning : une petite ville se découvre souvent au hasard des rencontres."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août, mois où les précipitations sont les plus fortes, avec environ 270 à 280 mm de pluie chacun.",
+  "Compter sur des services touristiques structurés : les faits ne mentionnent aucune infrastructure de ce type.",
+  "Planifier une visite trop chargée en pleine chaleur de mi-journée pendant la saison sèche.",
+  "Comparer les prix uniquement à ceux de France sans tenir compte du coefficient d'environ 0,49, qui fausse l'estimation du budget.",
+  "Partir sans prévoir un plan de secours en cas de pluies soutenues pendant la saison humide, de juin à septembre."
+ ],
+ "quand_partir": "La saison sèche, de novembre à février, est la plus agréable : les précipitations y sont faibles, entre 6 et 18 mm par mois, pour des maximales de 23 à 26,5 °C. La période de juillet à septembre concentre l'essentiel des pluies, avec plus de 270 mm en juillet et août.",
+ "un_jour": [
+  "Matin, de bonne heure : marcher dans la ville avant la chaleur de la mi-journée, les températures maximales dépassant souvent 25 °C.",
+  "Mi-journée : faire une pause à l'ombre et déjeuner, les prix étant environ la moitié de ceux de France.",
+  "Début d'après-midi : demander sur place les lieux à découvrir, les faits disponibles n'en citant aucun.",
+  "Fin d'après-midi : flâner dans les rues avant le coucher du soleil, en gardant une couche chaude pour la soirée."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier tour à pied du centre pour se repérer, en gardant de l'énergie pour la fin de journée.",
+  "jour 2 : matinée consacrée à la découverte de la ville à pied, pause à l'ombre à midi, puis échanges avec les habitants ou l'hébergement pour choisir les lieux à visiter l'après-midi.",
+  "jour 3 : dernière matinée pour revenir sur les endroits appréciés, puis préparation du départ en tenant compte des conditions d'accès, non documentées ici."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, qui apprécie les petites villes, accepte de se renseigner sur place faute de guide détaillé et profite d'un budget modeste.",
+ "date": "2026-12-09T18:02:20Z",
+ "modele": "claude-haiku-5-5"
+}

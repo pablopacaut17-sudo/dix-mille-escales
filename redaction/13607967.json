@@ -1,0 +1,43 @@
+{
+ "accroche": "Dans la Circoscrizione III, les musées se succèdent entre art contemporain, histoire militaire et mémoire de la Résistance, avec une vraie variété de lieux pour une même journée. Les tables vont de la pizzeria de quartier au café-bistro, et les prix restent légèrement inférieurs à ceux de la France.",
+ "pourquoi": [
+  "La densité de musées est remarquable : on y trouve de l'art moderne et contemporain (Galleria civica d'Arte Moderna e Contemporanea, Fondazione Merz, PAV Parco Arte Vivente) comme des lieux d'histoire (Museo Pietro Micca, Museo del carcere Le Nuove).",
+  "Le Museo del Grande Torino e della Leggenda Granata offre un regard sur l'histoire sportive locale, peu fréquent dans les itinéraires classiques.",
+  "Le Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà permet d'aborder l'histoire du XXe siècle à travers un parcours inscrit dans la ville elle-même.",
+  "Les prix de la restauration sont en moyenne environ 10 % inférieurs à ceux pratiqués en France, ce qui rend les repas et les cafés agréables à multiplier.",
+  "La carte gourmande est variée : pizzerias, cuisine régionale, restaurants de poisson et de fruits de mer, bars à pasta et cafés aux saveurs japonaises côtoient les adresses plus simples."
+ ],
+ "conseils": [
+  "Commencez par la Galleria civica d'Arte Moderna e Contemporanea ou par la Fondazione Merz pour prendre le pouls de la scène artistique avant de vous disperser dans les autres musées.",
+  "Regroupez les musées par thème : le Museo Pietro Micca et le Museo del carcere Le Nuove se visitent bien dans la même demi-journée, tandis que le Museo Diffuso de la Résistance se prête à une déambulation.",
+  "Pour un déjeuner rapide sans rien sacrifier à la qualité de la pizza, Augusto - Ristorante Pizzeria et Pizzeria Porcaloca sont deux adresses citées pour leur pizza.",
+  "Si vous aimez les fruits de mer, Il Picchio propose à la fois poisson, pizza et fruits de mer, ce qui en fait une bonne option pour un dîner à deux cuisines.",
+  "Pour un café de l'après-midi, Luna'sTorta propose une cuisine régionale et italienne dans une ambiance de café, tandis que Tiratisù offre un cadre plus teahouse.",
+  "Pour un repas italien plus traditionnel le soir, Lo Sbarco (pasta, cuisine locale) et Duca Centodue (cuisine italienne) répondent bien à cette envie.",
+  "Le Sant'Agostino Maison de Vente, en tant que galerie, peut être couplé avec une visite des musées voisins pour varier les découvertes.",
+  "Prévoyez un vêtement imperméable : les précipitations sont relativement abondantes toute l'année, avec des pics au printemps et à l'automne."
+ ],
+ "a_eviter": [
+  "Enchaîner les repas en restauration rapide : plusieurs adresses de burgers et de kebab figurent dans la sélection, mais les cafés et pizzerias offrent une expérience plus riche.",
+  "Visiter les musées sans prévoir de pause : les lieux sont nombreux et de types très différents, et une saturation arrive vite.",
+  "Venir en novembre sans préparation : c'est le mois le plus pluvieux des normales (105 mm), avec des températures maximales autour de 10 °C.",
+  "Sous-estimer le froid de l'hiver : en janvier, les maximales moyennes ne dépassent pas 5,2 °C.",
+  "Compter sur des horaires fixes sans vérification : les faits disponibles ne précisent pas les heures d'ouverture, il faut donc les confirmer sur place avant de partir."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et le début de l'automne, quand les maximales tournent autour de 20 à 24 °C en juin et de 16 à 20 °C en mai et en octobre, même si les pluies restent présentes. Juillet et août sont les mois les plus chauds (environ 27 °C), tandis que janvier et février sont les plus froids, avec des maximales proches de 5 à 7 °C.",
+ "un_jour": [
+  "Matin : visite de la Galleria civica d'Arte Moderna e Contemporanea, puis de la Fondazione Merz.",
+  "Midi : déjeuner à Augusto - Ristorante Pizzeria ou à la Pizzeria Porcaloca.",
+  "Début d'après-midi : Museo Pietro Micca, puis Museo del carcere Le Nuove.",
+  "Fin d'après-midi : pause café à Luna'sTorta.",
+  "Soirée : dîner à Il Picchio, pour la cuisine de poisson et de fruits de mer."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà, déjeuner à Lo Sbarco, après-midi au Museo Faà Di Bruno, puis dîner à Duca Centodue.",
+  "jour 2 : journée consacrée à l'art contemporain avec le PAV Parco Arte Vivente, la Fondazione Merz et la Galleria civica d'Arte Moderna e Contemporanea, avec une pause à Tiratisù et un dîner à Scannabue.",
+  "jour 3 : visite du Museo del Grande Torino e della Leggenda Granata, du Il museo Impossibile et du Sant'Agostino Maison de Vente, avec un dernier repas à Il Convivio del Queendici."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'art contemporain et d'histoire, qui apprécient de passer d'un musée à une table de quartier sans se presser.",
+ "date": "2026-12-09T09:00:03Z",
+ "modele": "claude-haiku-5-5"
+}

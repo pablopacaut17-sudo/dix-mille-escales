@@ -1,0 +1,44 @@
+{
+ "accroche": "Sari, capitale de la province du Mazandéran, s'étend entre les contreforts de l'Elbourz et la côte sud de la mer Caspienne. Ville qui a porté les noms de Zadrakarta, Syrinx puis Sari, elle garde la trace de sa longue histoire dans ses musées, ses parcs et ses bâtiments de l'époque Reza Shah.",
+ "pourquoi": [
+  "La proximité de la mer Caspienne et de la chaîne de l'Elbourz donne à la ville un cadre naturel varié.",
+  "L'histoire de Sari est dense, des légendes de Kaveh le forgeron jusqu'à la proclamation de la ville comme capitale par Agha Mohammad Shah le 21 mars 1782.",
+  "La plupart des bâtiments datent du XXe siècle, quand Reza Shah Pahlavi fit de Sari une gare importante du chemin de fer iranien, ce qui donne à la ville une architecture distincte de celle des vieilles cités.",
+  "Les parcs et jardins sont nombreux, et ils offrent des lieux de détente où l'on peut passer une journée entière.",
+  "Les musées sont variés, avec des thèmes allant de la monnaie et du sceau à la musique, en passant par la culture locale et les manuscrits."
+ ],
+ "conseils": [
+  "Les musées, galeries et parcs se répartissent sur toute la ville : groupez vos visites par secteur une fois sur place pour limiter les déplacements.",
+  "Les parcs sont le meilleur refuge contre la chaleur estivale ; visitez-les tôt le matin ou en fin de journée.",
+  "Les noms des lieux sont donnés en écriture persane dans nos données : notez-les en persan pour pouvoir les montrer à vos interlocuteurs.",
+  "Les horaires d'ouverture des musées et des sites ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Pour une pause sucrée, la glacerie et jus de fruits Dalik (آبمیوه بستنی دلیک) et Mohammad Shir Moz (محمدشیرموز) proposent glaces et jus frais.",
+  "Doping combine café, sandwichs, glaces et thé : c'est une adresse commode pour une pause sans planifier de repas.",
+  "Pour un repas plus complet, Gilakoo propose kebab, fruits de mer et poulet, et Karma une carte variée allant de la cuisine italienne aux grillades.",
+  "L'adresse Oupe Barbecue (اوپه باربیکیو) sert également le petit-déjeuner, ce qui en fait une option pratique pour commencer la journée.",
+  "La citerne Mirza Mehdi (آب انبار میرزا مهدی) et le mausolée des Sept (آرامگاه هفت تن) sont deux sites historiques à inscrire dans un programme de visite."
+ ],
+ "a_eviter": [
+  "Visiter Sari en plein été, en juillet et août, quand les températures moyennes maximales dépassent 33 °C, surtout aux heures les plus chaudes.",
+  "Venir en automne sans prévoir de la pluie : novembre (85 mm) et octobre (74 mm) sont parmi les mois les plus arrosés.",
+  "Partir sans avoir vérifié les horaires des musées et des sites, qui ne figurent pas dans nos données.",
+  "Chercher uniquement des monuments anciens : la plupart des bâtiments de la ville datent du XXe siècle.",
+  "Compter sur des noms traduits : la plupart des lieux sont désignés par leur nom persan et leur type, et il est plus sûr de les noter ainsi."
+ ],
+ "quand_partir": "Les normales indiquent une moyenne maximale de 12,7 °C en janvier et de 34,2 °C en août, avec des pluies plus abondantes en automne. Mai et juin sont les mois les plus secs de la saison chaude, avec 16 mm de pluie chacun et des maximales de 28 à 32 °C. Le printemps et la fin de l'été offrent donc un compromis raisonnable entre douceur et faible pluviométrie.",
+ "un_jour": [
+  "Matin : promenade au Parc Ghaem (پارک قائم) tôt, avant la chaleur.",
+  "Fin de matinée : visite du Musée d'histoire de Sari (موزه تاریخ ساری).",
+  "Déjeuner : Karma ou Gilakoo, selon votre envie de pizza ou de kebab.",
+  "Après-midi : citerne Mirza Mehdi (آب انبار میرزا مهدی) puis mausolée des Sept (آرامگاه هفت تن).",
+  "Fin de journée : pause glace ou jus chez Dalik (آبمیوه بستنی دلیک) avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Visite du Musée d'histoire de Sari (موزه تاریخ ساری), du Musée de la monnaie et du sceau (موزه مهر وسکه) et de la Maison de la musique (خانه موسیقی). Déjeuner à Doping pour une pause simple.",
+  "Jour 2 : parcs et jardins. Matinée au Parc Roshan (پارک روشن), puis Jardin Sina avec sa serre (گلخانه سینا). Après-midi au Parc Shahrdari (پارک شهرداری) et dîner chez Gilakoo.",
+  "Jour 3 : patrimoine et galeries. Visite de la Maison de Kalbadi (خانه کلبادی), de la citerne Mirza Mehdi et du mausolée des Sept. Terminez par les galeries Haftn Host et Haft Ayene Art Gallery, puis dîner à Oupe Barbecue."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de vie locale, qui aime flâner dans les parcs et les musées et qui sait adapter son séjour aux saisons.",
+ "date": "2026-12-08T02:35:08Z",
+ "modele": "claude-haiku-5-5"
+}

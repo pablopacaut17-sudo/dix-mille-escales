@@ -1,0 +1,42 @@
+{
+ "accroche": "La Virginia est une municipalité de 25 900 habitants, fondée en 1888, située dans le département de Risaralda, en Colombie. Ses parcs et son belvédère se parcourent à pied, à un rythme tranquille.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 25 900 habitants, où l'on se déplace facilement à pied entre ses espaces verts.",
+  "Une histoire qui remonte à 1888, date de sa fondation, à découvrir à travers ses parcs et ses places.",
+  "Une vue d'ensemble depuis le Parque Mirador Las Cometas, qui sert de belvédère.",
+  "Des prix nettement plus bas qu'en France : l'indicateur disponible situe le niveau des prix à environ la moitié du niveau français.",
+  "Des températures stables toute l'année, autour de 19 °C en moyenne maximale, ce qui simplifie la préparation du voyage."
+ ],
+ "conseils": [
+  "Prévoyez un imperméable ou un parapluie : avril, octobre et novembre sont les mois les plus arrosés, avec près de 190 mm de pluie chacun.",
+  "Juillet et août comptent parmi les mois les moins pluvieux, avec environ 90 mm, ce qui facilite les journées de marche dans les parcs.",
+  "Les écarts de température d'un mois à l'autre étant faibles, une garde-robe simple suffit pour toute la durée du séjour.",
+  "Commencez par le Parque Mirador Las Cometas pour repérer la ville et organiser le reste de vos visites.",
+  "Groupez vos visites des parcs Los Libertadores, Los Fundadores et de la Familia pour limiter les trajets.",
+  "Si vous aimez les jeux de stratégie, le Parque del Ajedrez, consacré aux échecs, mérite une halte.",
+  "Pour goûter la cuisine locale, le Restaurante y Hospedaje Matejal propose une cuisine régionale.",
+  "Pour une pause sucrée, le glacier Macfamily est une adresse à retenir."
+ ],
+ "a_eviter": [
+  "Organiser de longues sorties en plein air en avril, octobre ou novembre sans prévoir un plan B en cas de pluie.",
+  "Chercher de fortes variations de température : les moyennes restent très proches tout au long de l'année.",
+  "Partir sans avoir repéré les adresses des restaurants : les sources disponibles ne donnent pas d'adresses, il faudra vous renseigner sur place.",
+  "Supposer que la liste des lieux est exhaustive : les informations disponibles sont limitées, et il est utile de demander sur place ce qui est ouvert et à quelle heure."
+ ],
+ "quand_partir": "Les températures maximales moyennes restent quasiment constantes toute l'année, entre 18,6 et 19,6 °C. Les mois de janvier, juillet et août sont les moins pluvieux, avec 87 à 91 mm de pluie, tandis qu'avril, octobre et novembre dépassent 190 mm. Les mois de janvier, juillet et août sont donc les plus favorables à des journées de promenade.",
+ "un_jour": [
+  "Matin : promenade au Parque Los Libertadores, puis au Parque Los Fundadores.",
+  "Midi : déjeuner au Restaurante y Hospedaje Matejal, pour la cuisine régionale.",
+  "Après-midi : visite du Parque del Ajedrez et du Parque de la Familia.",
+  "Fin de journée : montée au Parque Mirador Las Cometas, le belvédère, pour la vue sur la ville.",
+  "Pour finir : une glace au glacier Macfamily."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs Los Libertadores et Los Fundadores, puis visite du Coliseo La Milagrosa.",
+  "Jour 2 : journée au Parque del Ajedrez et au Parque de la Familia, déjeuner au Restaurante y Hospedaje Matejal.",
+  "Jour 3 : montée au Parque Mirador Las Cometas, dîner au Restaurante el buen apetito, et glace au Macfamily pour conclure."
+ ],
+ "pour_qui": "Le voyageur qui aime les promenades tranquilles dans les parcs, les petites villes à taille humaine et les budgets modérés.",
+ "date": "2026-12-09T18:33:14Z",
+ "modele": "claude-haiku-5-5"
+}

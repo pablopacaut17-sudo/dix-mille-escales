@@ -1,0 +1,43 @@
+{
+ "accroche": "Umluj est une ville saoudienne d'environ 46 000 habitants, à taille humaine, où l'on vient pour flâner et découvrir la vie locale plutôt que pour une liste de monuments. Un parc, quelques adresses de restauration simples et un climat qui impose de bien choisir sa saison en font une étape calme et concrète.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 46 000 habitants, où l'on se déplace sans la pression d'une grande métropole.",
+  "Le parc Prince (حديقة الامير), un lieu où marcher et se poser au fil de la journée.",
+  "Une vie de restauration simple et locale, avec des adresses comme بروست الديك (poulet en style broast) et مطعم البخاري.",
+  "Des prix relativement modérés : le niveau général y est d'environ 60 % de celui de la France, selon l'indicateur disponible.",
+  "Un café, مقهى غروب الشمس (le café du coucher de soleil), pour une pause en fin de journée."
+ ],
+ "conseils": [
+  "Visitez le parc tôt le matin ou en fin de journée : de mai à septembre, les températures maximales moyennes dépassent 36 °C.",
+  "Emportez de l'eau en quantité et une protection solaire, surtout si vous sortez en milieu de journée.",
+  "Les noms des restaurants et du café s'écrivent en arabe : notez-les ou montrez-les à l'écran pour les retrouver facilement.",
+  "Vérifiez sur place les horaires d'ouverture des restaurants et du café, car ils ne sont pas connus ici avec certitude.",
+  "Pour les petites adresses, prévoyez de l'argent liquide par précaution.",
+  "Adoptez une tenue couvrante et sobre, qui convient à la fois aux usages locaux et à la chaleur.",
+  "Renseignez-vous sur les heures de prière, qui rythment la vie quotidienne et l'ouverture de certains lieux.",
+  "Il pleut très peu : un parapluie n'est utile qu'en fin d'automne et en hiver, et même alors les précipitations restent faibles.",
+  "La liste de lieux disponible est courte : ce séjour se prête à une découverte lente, sans programme chargé."
+ ],
+ "a_eviter": [
+  "Visiter la ville en plein après-midi entre juin et septembre, quand les maximales moyennes atteignent 38 à 39 °C.",
+  "Partir sans eau ni protection solaire, même pour une courte promenade.",
+  "Arriver sans avoir vérifié les horaires des restaurants et du café.",
+  "S'attendre à une offre de sites touristiques étoffée : le séjour repose surtout sur le parc et la table.",
+  "Oublier de noter les noms en arabe, ce qui complique la recherche des adresses sur place."
+ ],
+ "quand_partir": "Les mois de novembre à mars sont les plus agréables : les maximales moyennes restent entre 24 et 29 °C, et les pluies, les plus marquées de l'année, ne dépassent pas 4 à 6 mm par mois. Avril reste supportable, avec environ 32 °C en moyenne, alors que de juin à septembre les maximales moyennes dépassent 38 °C et il ne tombe pratiquement pas de pluie.",
+ "un_jour": [
+  "En matinée, avant la chaleur, promenade dans le parc Prince (حديقة الامير).",
+  "Déjeuner au restaurant مطعم بروست, puis temps libre pour flâner dans les rues à l'ombre.",
+  "En fin d'après-midi, pause au café مقهى غروب الشمس, en attendant le coucher du soleil.",
+  "Dîner au restaurant مطعم البخاري, dont le nom figure dans les adresses retenues."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au parc Prince (حديقة الامير) avant la chaleur, déjeuner au restaurant بروست الديك, après-midi calme à l'intérieur, dîner au restaurant مطعم البخاري.",
+  "jour 2 : journée plus libre, consacrée à la marche dans la ville et à la découverte des quartiers à pied ; déjeuner au restaurant مطعم بروست, dîner au restaurant بروست الديك si vous souhaitez y revenir.",
+  "jour 3 : retour au parc Prince tôt le matin pour une dernière promenade, puis pause au café مقهى غروب الشمس en fin d'après-midi avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, qui accepte un rythme calme, n'attend pas de grands monuments et apprécie les tables simples.",
+ "date": "2026-12-09T14:30:37Z",
+ "modele": "claude-haiku-5-5"
+}

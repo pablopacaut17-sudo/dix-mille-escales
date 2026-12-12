@@ -1,0 +1,41 @@
+{
+ "accroche": "Republica rassemble musées, galeries, parcs et une cuisine d'une grande variété, à des prix nettement inférieurs à ceux de la France. Les visites culturelles et les tables du monde entier s'y succèdent sans pression, ce qui permet de rester plusieurs jours.",
+ "pourquoi": [
+  "La liste des musées est dense et variée, du Museu do Futebol à la Pinacoteca do Estado, en passant par le Museu de Arte de São Paulo et le Museu das Favelas.",
+  "La cuisine est très diversifiée : restaurants thaïs, japonais, hawaïens, filipins, arabes, mais aussi cafés brésiliens comme le Café Crio, réputé pour son pão de queijo.",
+  "Les espaces verts offrent une respiration entre deux visites, avec le Parque da Água Branca et le Centro Cultural São Paulo.",
+  "Le niveau de prix est d'environ 60 % de celui de la France, ce qui rend les repas et les sorties faciles à budgéter.",
+  "Le Memorial da Resistência et le Memorial da América Latina donnent à voir l'histoire politique et sociale du pays, au-delà des seuls monuments."
+ ],
+ "conseils": [
+  "Le Museu de Arte de São Paulo se visite sur deux sites : le bâtiment principal et l'Edifício Pietro Maria Bardi. Si le temps le permet, prévoyez les deux, car ils se complètent.",
+  "Consacrez une demi-journée à la Pinacoteca do Estado, puis enchaînez sur un café pour reprendre des forces avant la visite suivante.",
+  "Les adresses de poke bowl sont nombreuses (Poke Me Up Jardins, Let's Poke, Poke Garden) : c'est une option légère et rapide pour le déjeuner entre deux musées.",
+  "Pour un café posé, Santo Grão Oscar Freire et Ofner sont de bonnes options ; Paradis Macarons convient pour un dessert.",
+  "Pour goûter la cuisine régionale, Taverna e Kaffee et Villa Imperial proposent une carte brésilienne et régionale.",
+  "Le Karaokê Box Kampai est une adresse à retenir pour une soirée plus festive après une journée de visites.",
+  "Prévoyez de la marge pour les musées d'histoire comme le Museu das Favelas ou le Memorial da Resistência : ce sont des visites qui demandent du temps et de l'attention.",
+  "Gardez de la souplesse dans l'emploi du temps, car la pluie peut arriver vite pendant la saison humide."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue, mieux vaut la répartir sur plusieurs jours.",
+  "Venir en janvier sans équipement pluie : c'est le mois le plus arrosé, avec 243 mm de pluie réparties sur 25 jours.",
+  "Négliger la cuisine au profit des seuls musées : les restaurants et cafés font partie de l'expérience locale.",
+  "Passer à côté de l'Edifício Pietro Maria Bardi en ne visitant que le bâtiment principal du MASP."
+ ],
+ "quand_partir": "De mai à septembre, les précipitations sont les plus faibles, avec seulement 19 mm en juillet pour 3 jours de pluie. Juin à août sont aussi les mois les plus frais, avec des températures maximales autour de 22 à 24 °C. De décembre à mars, il fait plus chaud (environ 27 °C) mais il pleut davantage.",
+ "un_jour": [
+  "Matin : visite de la Pinacoteca do Estado.",
+  "Midi : pause déjeuner au Café Crio, pour goûter le pão de queijo, ou à Taverna e Kaffee pour la cuisine brésilienne.",
+  "Après-midi : détente au Parque da Água Branca, puis visite du Museu do Futebol.",
+  "Soir : dîner au Thai E-San Restaurante Tailandês ou au Filipinas Restaurante Oriental pour changer de registre."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Museu de Arte de São Paulo, puis de son annexe, l'Edifício Pietro Maria Bardi. Déjeuner au Santo Grão Oscar Freire et soirée au Karaokê Box Kampai.",
+  "Jour 2 : Pinacoteca do Estado et Museu de Arte Sacra de São Paulo, puis Centro Cultural São Paulo. Dîner à Villa Imperial.",
+  "Jour 3 : Memorial da Resistência de São Paulo, Museu das Favelas et Memorial da América Latina, avec un temps de pause au Parque da Água Branca. Terminer par un dessert chez Paradis Macarons."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de cuisines du monde, qui aime alterner visites culturelles et pauses café, et qui souhaite un séjour au budget mesuré.",
+ "date": "2026-12-09T11:33:12Z",
+ "modele": "claude-haiku-5-5"
+}

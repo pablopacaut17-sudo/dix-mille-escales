@@ -1,0 +1,44 @@
+{
+ "accroche": "Blansko, chef-lieu du district du même nom en Moravie-du-Sud, doit son visage à l'industrie qui s'est développée autour de ses aciéries. Entre château, belvédères et nombreux mémoriaux, la ville se découvre à pied, à son rythme.",
+ "pourquoi": [
+  "Son histoire se lit par dates : fondée en 1136 par l'évêque d'Olomouc Jindřich Zdík, elle reçoit ses privilèges de ville en 1580.",
+  "Le caractère industriel, né des aciéries établies en 1698 par la famille Gellhorn, n'a pas disparu et donne à la ville son identité.",
+  "Les belvédères, comme la Výrovka ou les Čtyři douglasky, offrent des points de vue faciles d'accès pour une pause.",
+  "Les mémoriaux sont nombreux dans la ville, comme le Památník 1914-1918 ou le Památník selství, et invitent à une visite attentive.",
+  "Les prix y sont plus bas qu'en France, à environ 78 % du niveau français, ce qui allège le budget restauration."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en tchèque : repérez les traductions indiquées entre parenthèses (château, mémorial, belvédère, ruines, falaise) pour vous orienter.",
+  "Beaucoup de lieux à voir sont des mémoriaux : intégrez-les à un parcours à pied plutôt que de les chercher séparément.",
+  "Pour une halte café, Kavárna Archa, Kavárna Na Kině, Cafisco et Štrůdlkafe figurent parmi les adresses signalées, cette dernière proposant aussi une cuisine régionale.",
+  "Pour un dîner régional, Restaurace Na Pražci, U Golema, Punkva et restaurace Myslivna sont à privilégier.",
+  "Pour changer de registre, U Strakatého koně propose une cuisine mexicaine et Pizzerie Piccolo des burgers et des pizzas.",
+  "Le bar Pivní a rumový bar Sklípek est une adresse pour la bière et le rhum en fin de journée.",
+  "Le Bowling Blansko figure parmi les adresses de restauration, utile si vous cherchez une option hors itinéraire culturel.",
+  "Le pont Ježkův et l'ancien pont Ježkův sont des repères faciles à retrouver dans le centre.",
+  "Pour une pause plus légère, Stop Cafe propose des hot-dogs, et Čajovna a klub Ulita un cadre de salon de thé."
+ ],
+ "a_eviter": [
+  "Ne réduire Blansko à une étape de transit : une demi-journée suffit pour voir l'essentiel.",
+  "Ne pas supposer des horaires d'ouverture sans vérification : ces informations ne sont pas disponibles ici, consultez-les avant de vous déplacer.",
+  "Éviter les balades en plein air en janvier, mois où la température maximale moyenne est négative (-0,7 °C).",
+  "Ne pas sous-estimer la pluie de mai à juillet, les mois les plus arrosés, avec entre 76 et 80 mm par mois.",
+  "Ne pas aborder les mémoriaux et les ruines comme de simples curiosités : ce sont des lieux de souvenir, à visiter avec respect."
+ ],
+ "quand_partir": "Les températures maximales moyennes dépassent 18 °C de mai à septembre, avec un pic de 25,3 °C en juillet. Mai et juin sont les mois les plus pluvieux (76 à 78 mm), alors que février est le plus sec avec 36 mm. Septembre, à 19,2 °C et 64 mm de pluie, offre un bon compromis.",
+ "un_jour": [
+  "Matin : visite du Zámek Blansko (Château), point de départ naturel de la découverte de la ville.",
+  "Fin de matinée : parcours à pied vers les mémoriaux Jindřich Zdík et Adolph Kopling.",
+  "Midi : déjeuner à restaurace Myslivna ou à Restaurace Na Pražci, deux adresses de cuisine régionale.",
+  "Après-midi : montée au belvédère de la Výrovka, puis découverte des Čtyři douglasky.",
+  "Soirée : verre au Pivní a rumový bar Sklípek."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville avec le Zámek Blansko (Château), le pont Ježkův et l'ancien pont Ježkův, le mémorial Jindřich Zdík, puis dîner à U Golema.",
+  "jour 2 : extérieur de la ville avec le Lom (falaise), les Čertův hrádek (ruines), le Žabák vodoměrný et la Lavička pod 100 letou jabloní, avec déjeuner à Punkva.",
+  "jour 3 : mémoire et belvédères avec le Památník 1914-1918, le mémorial Hrdinům od Zborova, le Památník selství et le Komunitní centrum Martin (Jardin), pause à Kavárna Archa, puis les Čtyři douglasky avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle et de mémoire locale, qui aime marcher dans une petite ville d'Europe centrale loin des circuits habituels.",
+ "date": "2026-12-10T00:04:17Z",
+ "modele": "claude-haiku-5-5"
+}

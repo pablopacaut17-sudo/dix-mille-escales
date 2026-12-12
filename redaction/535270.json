@@ -1,0 +1,42 @@
+{
+ "accroche": "Likhobory compte environ 50 000 habitants et se découvre à rythme calme, à travers des musées très variés et des espaces verts aménagés. C'est une escapade pour qui aime les collections spécialisées plus que les grandes artères touristiques.",
+ "pourquoi": [
+  "Les musées couvrent des thèmes rares, de la cryptographie à l'histoire agronomique, en passant par le costume russe, le cinéma et l'élevage.",
+  "Le Jardin botanique principal offre une serre de collection, et la ville compte aussi un jardin japonais et un parc.",
+  "La restauration est variée, des cafés aux cuisines régionale, japonaise et géorgienne, en passant par la pizza et les burgers.",
+  "Les prix sont nettement plus bas qu'en France : l'indice fourni situe le niveau à environ 46 % du niveau français.",
+  "Les visites se prêtent bien aux journées tranquilles, sans file d'attente à anticiper d'après les faits disponibles, ce qui laisse du temps pour flâner."
+ ],
+ "conseils": [
+  "Vérifiez les horaires de chaque musée et de la serre avant de partir, car les faits ne les précisent pas et ils peuvent varier d'un établissement à l'autre.",
+  "Ne cherchez pas à tout voir en une seule journée : deux ou trois établissements suffisent pour rester attentif et profiter de chaque visite.",
+  "Le jardin japonais et le parc se prêtent aux longues promenades de mai à septembre, quand les températures maximales dépassent nettement zéro.",
+  "Prévoyez une tenue chaude de décembre à mars, car les températures maximales moyennes restent négatives en janvier et en février.",
+  "Emportez un parapluie ou un imperméable en juillet et en octobre, les deux mois où les cumuls de pluie sont les plus élevés.",
+  "Les fiches de restaurants indiquent le type de cuisine, ce qui facilite le choix entre cafés, cuisine régionale et restauration japonaise.",
+  "Plusieurs enseignes Burger King apparaissent dans les données sans adresse précise : consultez une carte ou demandez sur place avant de vous déplacer.",
+  "Les noms des lieux sont en cyrillique : notez-les dans cet alphabet sur votre téléphone pour les montrer aux chauffeurs ou aux passants.",
+  "Avec des prix bas, un café ou un déjeuner sur le pouce permet de faire une pause entre deux visites sans peser sur le budget."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les dix lieux recensés demandent plusieurs jours pour être visités sans précipitation.",
+  "Partir en hiver sans équipement chaud, alors que janvier et février ont des températures maximales moyennes sous zéro.",
+  "Sous-estimer la pluie : juillet, octobre, novembre et décembre dépassent chacun 65 mm de précipitations en moyenne.",
+  "Vous fier à des informations anciennes sur les établissements : horaires et offres peuvent changer, vérifiez avant de vous déplacer."
+ ],
+ "quand_partir": "Les normales climatiques désignent la fin du printemps et le début de l'automne comme les périodes les plus agréables : en juin, la température maximale moyenne atteint 23,2 °C, et en septembre, la pluie tombe sur 8 jours pour 40 mm. Juillet est le mois le plus chaud (25,7 °C), mais aussi le plus arrosé, avec 74 mm. Pour un séjour hivernal, les températures maximales restent négatives de janvier à février.",
+ "un_jour": [
+  "Matin : visite du Музей криптографии (musée de la cryptographie), pour commencer par un lieu original.",
+  "Midi : déjeuner au Зелёное яблоко (restaurant, cuisine russe) ou au Лиза (café, cuisine régionale).",
+  "Après-midi : découverte de la Фондовая оранжерея Главного ботанического сада (serre de fonds du Jardin botanique principal).",
+  "Fin de journée : promenade dans le Японский сад (jardin japonais), puis dans le Парк (parc)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée de la cryptographie, Musée du costume russe et Musée du cinéma, avec une pause déjeuner dans un café de la liste.",
+  "Jour 2 : Musée d'histoire de l'académie agricole Timiriazev, Musée de la pédologie et de l'agronomie Williams et Musée d'État de l'élevage Liskun, en alternant avec des pauses dans les cafés.",
+  "Jour 3 : Musée scientifique et artistique de l'élevage équin, Serre de fonds du Jardin botanique principal, Jardin japonais et Parc, avec un dîner japonais au Тануки (restaurant, cuisine japonaise)."
+ ],
+ "pour_qui": "Le voyageur curieux de musées spécialisés et d'espaces verts aménagés, qui apprécie les visites calmes et un budget modéré.",
+ "date": "2026-12-09T12:30:29Z",
+ "modele": "claude-haiku-5-5"
+}

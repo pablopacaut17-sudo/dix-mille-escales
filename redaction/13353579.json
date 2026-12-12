@@ -1,0 +1,42 @@
+{
+ "accroche": "Pallikal est un village indien d'environ 47 000 habitants, où la vie se lit surtout dans les tea shops et les petites tables de quartier. Peu de sites y sont répertoriés, ce qui invite à flâner plutôt qu'à cocher une liste.",
+ "pourquoi": [
+  "Une vie de village à taille humaine, dans une localité qui compte près de 47 000 habitants.",
+  "Une dizaine d'adresses où prendre un thé, un café ou un repas simple, des tea shops aux restaurants.",
+  "La porte de l'université de Calicut, un point de repère facile à identifier pour commencer la visite.",
+  "Des prix nettement inférieurs à ceux de la France, le niveau général étant d'environ 30 % du niveau français.",
+  "Une saison sèche de janvier à mars, plus favorable à la marche et à la découverte à pied."
+ ],
+ "conseils": [
+  "Organisez vos journées autour des cafés : les tea shops sont les meilleures haltes pour observer le quotidien local.",
+  "Le Karimka tea shop et le Chaathankutty tea shop sont deux cafés voisins dans l'esprit, idéals pour une pause thé entre deux visites.",
+  "Pour un repas rapide, l'Hotel Respect propose de la restauration rapide ; le Thattukada est listé comme restaurant.",
+  "Si vous cherchez un endroit plus posé pour déjeuner, le Seiko Cool and Coffee Bar et l'Hotel City Palace figurent parmi les restaurants recensés.",
+  "Gardez une place pour une glace au Salamat Nagar, listé comme glacier, en fin de journée.",
+  "Visitez le parc et la porte tôt le matin ou en fin d'après-midi : les températures maximales dépassent souvent 27 °C.",
+  "Prévoyez un imperméable si vous voyagez en juin ou juillet, mois où les pluies sont les plus abondantes.",
+  "Vérifiez les horaires d'ouverture sur place, les données disponibles n'en mentionnent aucun."
+ ],
+ "a_eviter": [
+  "Planifier une journée de marche en pleine mousson : juin et juillet cumulent plus de 450 mm de pluie chacun.",
+  "Espérer une longue liste de monuments : seuls deux lieux à voir sont recensés, il vaut mieux y consacrer une demi-journée.",
+  "Sous-estimer la chaleur, car les maximales restent entre 27 et 31 °C toute l'année.",
+  "Compter sur des horaires précis sans les vérifier, les adresses citées n'étant accompagnées d'aucune information d'ouverture.",
+  "Confondre les adresses : plusieurs cafés portent le nom de tea shop, il est utile de noter le nom exact de celui que vous visez."
+ ],
+ "quand_partir": "Les mois les plus secs vont de janvier à mars, avec moins de 35 mm de pluie chacun, et de tmax autour de 30 à 31 °C. Décembre reste également peu arrosé, avec 28 mm. Juin et juillet sont les mois les plus pluvieux, avec plus de 460 mm, et novembre et octobre en reçoivent aussi beaucoup.",
+ "un_jour": [
+  "Matin : rendez-vous à la Calicut University Gate, la porte de ville qui sert de point de départ.",
+  "Fin de matinée : promenade dans le parc listé sous le nom « constructing are or park ».",
+  "Midi : déjeuner au Thattukada ou à l'Hotel City Palace, selon votre envie.",
+  "Après-midi : pause thé au Karimka tea shop ou au Chaathankutty tea shop, puis glace au Salamat Nagar."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre, avec la Calicut University Gate et le parc, puis un thé dans l'un des tea shops du quartier.",
+  "Jour 2 : journée consacrée aux cafés et aux tea shops (Karimka, Chaathankutty, tea shop), avec une pause déjeuner à l'Hotel Respect pour un repas simple.",
+  "Jour 3 : restaurants et douceurs, entre le Seiko Cool and Coffee Bar, l'Hotel City Palace, le Thattukada et une glace au Salamat Nagar, avant un dernier passage au Airport cafe."
+ ],
+ "pour_qui": "Ce village conviendra surtout au voyageur curieux du quotidien indien, qui aime flâner, s'attabler dans les cafés locaux et n'attend pas de grands monuments.",
+ "date": "2026-12-09T14:26:13Z",
+ "modele": "claude-haiku-5-5"
+}

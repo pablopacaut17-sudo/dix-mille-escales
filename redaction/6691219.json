@@ -1,0 +1,42 @@
+{
+ "accroche": "Failsworth n'est pas une destination de carte postale, mais une localité tranquille du Grand Manchester, située à six kilomètres du centre de Manchester. Pour qui aime les parcs, les jardins et les balades sans programme serré, elle offre un contrepoint agréable à la ville.",
+ "pourquoi": [
+  "La localité compte une vingtaine de parcs et d'espaces verts répertoriés, de Philips Park à Clayton Vale, ce qui en fait une base commode pour marcher au calme.",
+  "La réserve naturelle de Moston Fairway et le parc de Boggart Hole Clough permettent des promenades plus sauvages que les parcs urbains.",
+  "Clayton Hall, répertorié comme musée, permet de compléter une journée de promenade par une étape culturelle.",
+  "Les mémoriaux, comme celui des Rangers Hugh Thompson And Charles McLaughlin ou celui de PC Alison Armitage, se prêtent à une visite posée.",
+  "La cuisine de quartier est variée : fish and chips chez Tang's Chippy, barbecue américain à l'Old School Barbecue Bus, cuisine indienne au Desi Lounge ou au Kurry Hut."
+ ],
+ "conseils": [
+  "Les espaces verts étant nombreux et répartis sur la localité, mieux vaut choisir deux ou trois lieux par demi-journée plutôt que de tout viser.",
+  "Selon l'indice fourni, les prix sont environ 1,16 fois plus élevés qu'en France : prévoyez votre budget en conséquence.",
+  "Pour un repas rapide, Greggs ou Subway font partie des adresses recensées ; pour un repas plus posé, le Whitegate Inn ou le Boat and Horses Pub sont des options listées.",
+  "Emportez un vêtement de pluie : les précipitations sont présentes toute l'année, avec des hauteurs mensuelles qui dépassent 80 mm presque chaque mois.",
+  "Le Phillips Park Cemetery Chapel est répertorié comme ruines : prévoyez un détour sans en attendre un bâtiment en bon état.",
+  "Pour un café avant de partir marcher, le Caffè Nero, le Cafe 11 ou le Costa Drive Thru figurent parmi les options recensées.",
+  "Le Clayton Hall peut servir de point de départ à la journée, avant de rejoindre les espaces verts alentour.",
+  "Les mémoriaux et jardins commémoratifs, comme le Littlemoss War Memorial Garden, se visitent plus agréablement à allure lente."
+ ],
+ "a_eviter": [
+  "Partir sans plan : la liste des parcs est longue et il est facile de passer la journée à se déplacer sans vraiment profiter des lieux.",
+  "Attendre un programme culturel dense : les lieux recensés sont surtout des parcs, des espaces verts et des mémoriaux.",
+  "Sous-estimer le budget : selon l'indice fourni, les prix sont plus élevés qu'en France.",
+  "Venir en tenue légère en hiver : la température maximale moyenne descend à 5,2 °C en janvier.",
+  "Oublier le parapluie : les mois d'août, octobre, novembre et décembre dépassent 90 mm de pluie en moyenne."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 5,2 °C en janvier à 19,5 °C en juillet, et la période la plus douce s'étend de mai à septembre, avec des maximums compris entre 14,9 °C et 19,5 °C. Avril est le mois le plus sec avec 56 mm de pluie, et août le plus arrosé avec 96 mm. Le printemps et le début de l'été offrent donc le meilleur compromis pour les balades en plein air.",
+ "un_jour": [
+  "Matin : commencer par Philips Park, puis passer au Phillips Park Cemetery Chapel, répertorié comme ruines.",
+  "Midi : pause au Tang's Chippy pour des fish and chips.",
+  "Après-midi : promenade à la Moston Fairway Nature Reserve, réserve naturelle.",
+  "Fin de journée : visite de Clayton Hall, puis dîner au Whitegate Inn ou au Desi Lounge."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs du centre et du sud, avec Philips Park, Clayton Park, Lily Lane park et Limeside Park, puis un café au Caffè Nero.",
+  "Jour 2 : nature et mémoire, avec Moston Fairway Nature Reserve, Boggart Hole Clough et Clayton Vale, puis les mémoriaux Rangers Hugh Thompson And Charles McLaughlin et PC Alison Armitage.",
+  "Jour 3 : culture et gastronomie, avec Clayton Hall, le Littlemoss War Memorial Garden et le NEPHRA Community Garden, un déjeuner à l'Old School Barbecue Bus et un dîner au Kurry Hut."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux promeneurs, aux familles et aux voyageurs qui aiment les parcs et les balades sans programme serré, plus qu'aux amateurs de monuments.",
+ "date": "2026-12-09T23:43:03Z",
+ "modele": "claude-haiku-5-5"
+}

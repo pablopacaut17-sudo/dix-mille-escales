@@ -1,0 +1,43 @@
+{
+ "accroche": "Lubliniec, ville de Haute-Silésie fondée en 1272, est un grand nœud de communications, traversé par des routes de transit et des voies ferrées importantes. Entre château, église Sainte-Anne, collines et nombreux mémoriaux, elle se prête à une halte plus longue qu'une simple correspondance.",
+ "pourquoi": [
+  "Une ville fondée en 1272, dont l'histoire se lit dans ses monuments : le château, l'église Sainte-Anne et une série de mémoriaux.",
+  "Un site paléontologique, le gisement de reptiles ssakokształtnych du Trias supérieur, pour les curieux de géologie.",
+  "Des promenades agréables entre le Park Klasztorny, le Bulwar Europejski et le Skwer Rodziny Stein.",
+  "Deux sommets, Lipska Górka et Kochcicka Górka, à rejoindre pour une vue sur la ville et ses environs.",
+  "Une ville de vie réelle, à l'économie tournée vers l'industrie légère et chimique, avec des prix nettement inférieurs à ceux de la France."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture du château, du musée et de l'église avant de partir : ils ne figurent pas dans les informations dont je dispose, et ils conditionnent l'organisation de votre journée.",
+  "Plusieurs lieux portent le nom d'Edyta Stein, notamment le Muzeum Edyty Stein, un monument, un square et une pierre commémorative : regroupez-les dans le même parcours.",
+  "Si vous voulez monter sur les collines, choisissez de préférence un jour sec : mai, juin et juillet sont les mois où il pleut le plus.",
+  "En hiver, prévoyez des vêtements chauds et superposables : les maxima moyens sont négatifs en janvier et proches de zéro en février.",
+  "Le niveau des prix est, selon l'indice fourni, d'environ 0,68 fois celui de la France : un repas reste abordable.",
+  "Pour un déjeuner polonais, le restaurant Uroczysko est la référence la plus directe de la liste ; pour une pause sucrée, le café Monte Negro propose desserts et glaces.",
+  "Le nom de la ville a changé au fil du temps : Lublinitz en allemand, et Loben de 1941 à 1945. Gardez ces variantes en tête si vous consultez des archives ou des cartes anciennes.",
+  "Lisez les plaques des mémoriaux : ils jalonnent toute la ville et racontent une bonne part de son histoire."
+ ],
+ "a_eviter": [
+  "Traverser la ville sans s'arrêter sous prétexte qu'elle est un nœud de transit : elle mérite au moins une demi-journée.",
+  "Venir en hiver sans prévoir de vêtements chauds, alors que les températures moyennes restent négatives en janvier.",
+  "Planifier une randonnée sur les collines en mai, juin ou juillet sans tenir compte de la pluie : ce sont les mois les plus arrosés.",
+  "Chercher une offre gastronomique haut de gamme : la liste de restauration est surtout composée de pizzerias, de kebabs et de restauration rapide.",
+  "Oublier de vérifier les horaires des lieux ouverts au public, qui ne sont pas indiqués dans les informations disponibles."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juillet et août, avec des maxima moyens d'environ 25,6 et 25,7 °C, mais ce sont aussi les plus arrosés, avec 85 et 69 mm de pluie en moyenne. Entre avril et octobre, les températures moyennes maximales vont d'environ 13 à 20 °C, pour une météo plus douce qu'en été. Janvier et février sont les mois les plus froids, avec des maxima moyens de -0,3 °C et 1,9 °C.",
+ "un_jour": [
+  "Matin : visite du château (Zamek Lubliniec), puis de l'église Sainte-Anne (Kościół pw. Świętej Anny).",
+  "Fin de matinée : promenade au Park Klasztorny, puis le long du Bulwar Europejski.",
+  "Déjeuner au restaurant Uroczysko, spécialités polonaises.",
+  "Après-midi : monument à Edyta Stein et Skwer Rodziny Stein, puis visite du Muzeum Edyty Stein.",
+  "Fin de journée : pause glaces et desserts au café Monte Negro."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville. Château (Zamek Lubliniec), église Sainte-Anne (Kościół pw. Świętej Anny), Muzeum Edyty Stein, puis Skwer Rodziny Stein et Park Klasztorny. Dîner à Uroczysko.",
+  "Jour 2 : nature et paysages. Montée au sommet de Lipska Górka, puis à Kochcicka Górka. Visite du site paléontologique (Stanowisko gadów ssakokształtnych z górnego Triasu). Retour par le Bulwar Ludwika Okwieki, pause au Monte Negro.",
+  "Jour 3 : mémoire et promenade. Pomnik Żołnierzy Wojska Polskiego i Powstańców Śląskich, Pomnik Powstańców Śląskich, Mogiła żołnierzy radzieckich, Kamień Solidarności et Obelisk 700-lecia miasta. Promenade sur le Bulwar Europejski et le Skwer Generała Władysława Sikorskiego. Déjeuner au Koku Sushi ou au Duc Thanh selon l'envie."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, de mémoire et de géologie, qui aime marcher dans une petite ville et cherche une étape calme sur un trajet.",
+ "date": "2026-12-09T22:21:05Z",
+ "modele": "claude-haiku-5-5"
+}

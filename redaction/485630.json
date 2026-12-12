@@ -1,0 +1,41 @@
+{
+ "accroche": "Sviblovo est un quartier de Moscou dont le nom remonte à un chef de guerre du XIVe siècle, et dont l'histoire se lit dans ses villages, ses vergers de l'ancien domaine et ses institutions scientifiques. Ici, on vient surtout pour le temps long : une serre botanique, un aquarium, des musées, et une vie de quartier loin du centre touristique.",
+ "pourquoi": [
+  "Le quartier garde la trace de plusieurs siècles d'histoire, depuis la première mention du village de Timofeïevskoïe sur la Iaouza en 1406 jusqu'à son intégration à Moscou en 1960.",
+  "L'ancien domaine seigneurial de Sviblovo, aujourd'hui rattaché au patriarcat de Moscou, se trouve sur son territoire.",
+  "Les musées y sont nombreux et variés, du musée de la cryptographie au musée du costume russe en passant par la maquette de Moscou.",
+  "La Fondation botanique offre une promenade au milieu des plantes, avec la serre de fonds du Jardin botanique principal.",
+  "Le quartier est accessible à un prix modéré : selon les données disponibles, le niveau des prix atteint environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Pour les serres, les musées et les expositions, privilégiez les journées de printemps et d'été, lorsque les températures moyennes maximales dépassent 12 °C.",
+  "Prévoyez un parapluie en juillet, le mois le plus pluvieux avec 74 mm de précipitations, mais aussi le plus chaud, avec une moyenne de 25,7 °C.",
+  "En hiver, les maximales moyennes restent négatives de décembre à février : limitez les promenades extérieures et réservez les visites intérieures pour ces mois.",
+  "Le quartier compte beaucoup de cafés et de restaurants de cuisines variées : Джонджоли pour la cuisine géorgienne, Alshami pour le Moyen-Orient, Vasilchuki Chaihona №1 pour l'Ouzbékistan.",
+  "Pour un repas russe plus traditionnel, Зелёное яблоко est cité parmi les adresses de restaurants russes.",
+  "Le quartier étant peu touristique, préparez quelques mots de russe ou une application de traduction pour les menus et les étiquettes des expositions.",
+  "Renseignez-vous sur les horaires des sites avant de partir, car les données disponibles ne les précisent pas.",
+  "Les expositions sont réparties sur un grand espace de l'ancien VDNKh : prévoyez une journée entière pour les visiter sans vous presser."
+ ],
+ "a_eviter": [
+  "Ne venez pas en hiver pour les visites extérieures : les températures moyennes maximales sont négatives entre décembre et février.",
+  "Ne prévoyez pas un simple passage d'une heure : entre les musées, les serres et l'aquarium, il faut plusieurs demi-journées.",
+  "Ne vous attendez pas à une offre d'hébergement ou de restauration pensée pour les touristes étrangers ; les adresses citées sont de petites enseignes locales ou des chaînes.",
+  "Ne supposez pas que le quartier se visite à pied sans repérage : vérifiez l'itinéraire avant de partir."
+ ],
+ "quand_partir": "Les mois les plus agréables sont mai, juin, août et septembre, avec des maximales moyennes entre 17 et 24 °C. Juillet est le mois le plus chaud (25,7 °C) mais aussi le plus arrosé, tandis que mars reste frais avec 3 °C de maximale moyenne. De décembre à février, les moyennes sont négatives, ce qui rend les visites extérieures peu agréables.",
+ "un_jour": [
+  "Matin : visite de la Фондовая оранжерея Главного ботанического сада, pour découvrir la serre.",
+  "Midi : déjeuner au Зелёное яблоко ou au Джонджоли.",
+  "Après-midi : visite du Политехнический музей на ВДНХ puis du Музей русского костюма.",
+  "Fin de journée : passage au Москвариум (aquarium) ou au Monument des Conquérants de l'Espace."
+ ],
+ "trois_jours": [
+  "Jour 1 : le matin à la Фондовая оранжерея Главного ботанического сада, l'après-midi au Макет Москвы, puis dîner à Vasilchuki Chaihona №1.",
+  "Jour 2 : visite de l'Выставочный центр «Рабочий и колхозница» et du Павильон № 57 « Россия - моя история », avec déjeuner au Остерия Итальяна, puis le Монумент des Conquérants de l'Espace l'après-midi.",
+  "Jour 3 : matinée au Музей криптографии et à la Городская Ферма (Zoo), déjeuner au Alshami, puis après-midi au Москвариум (aquarium) et au Солнце Москвы avant de partir."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire locale, de musées et de jardins, qui aiment découvrir un Moscou résidentiel et hors des circuits habituels.",
+ "date": "2026-12-09T11:37:01Z",
+ "modele": "claude-haiku-5-5"
+}

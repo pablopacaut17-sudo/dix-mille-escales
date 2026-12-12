@@ -1,0 +1,43 @@
+{
+ "accroche": "Jacobo Hunter est une ville à taille humaine, où les parcs, les miradors et les petites tables locales rythment les journées. Les prix y sont nettement plus doux qu'en France, ce qui permet de flâner sans compter.",
+ "pourquoi": [
+  "Les miradors offrent des points de vue sur la ville, comme le Mirador de Cerro Salaverry et le Mirador de Sachaca.",
+  "Le nombre de parcs est remarquable pour une ville de cette taille, du grand Parque ecológico El Bosque au petit Parque al Maestro.",
+  "Le patrimoine est présent avec le Palacio Goyeneche et La Mansión del Fundador, un musée à découvrir au fil d'une visite.",
+  "La cuisine locale est variée, entre cevicherías, grillades, plats régionaux et spécialités de porc.",
+  "Le coût de la vie est environ deux tiers de celui de la France, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Prévoyez de commencer vos journées tôt : les parcs sont agréables le matin, avant la chaleur de midi.",
+  "Gardez une marge de temps entre les lieux, car la ville est étendue et les parcs sont nombreux.",
+  "Pour le déjeuner, privilégiez les restaurants de type régional, qui proposent la cuisine la plus représentative de la région.",
+  "Si vous aimez le poisson cru, les cevicherías de la liste sont l'adresse à suivre, comme Cevichería Perla Negra ou Orillas.",
+  "Pour les grillades, Parrillas Mai-Sumac est une option simple et adaptée à un repas à deux ou en groupe.",
+  "Les chicharronerías, comme La Quequita ou Yndrid, sont idéales pour goûter le porc frit, un plat très populaire au Pérou.",
+  "Les belvédères se visitent plus facilement en fin de journée, quand la lumière adoucit le paysage.",
+  "Un budget modéré suffit ici : pensez tout de même à vérifier les tarifs sur place, car les prix varient selon les établissements."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville se découvre mieux en étalant les visites sur plusieurs jours.",
+  "Partir en pleine saison des pluies sans prévoir de plan B pour les sorties en plein air, notamment de janvier à mars.",
+  "Ne pas s'informer sur les horaires des musées et sites avant de partir, ceux-ci pouvant changer.",
+  "Se limiter aux parcs et oublier les lieux patrimoniaux, qui apportent un éclairage précieux sur la ville.",
+  "Choisir uniquement des restaurants proches du centre sans goûter aux adresses régionales, qui sont souvent les plus intéressantes."
+ ],
+ "quand_partir": "Les mois les plus secs vont de juin à août, avec presque aucune pluie et des températures maximales autour de 17 °C. La période de janvier à mars est la plus pluvieuse, avec jusqu'à 47 mm en février, tandis qu'en octobre et novembre les maximales atteignent environ 19,5 °C.",
+ "un_jour": [
+  "Matin : visite de La Mansión del Fundador, puis du Palacio Goyeneche.",
+  "Midi : déjeuner dans un restaurant régional, par exemple La Lucila ou Koricancha.",
+  "Après-midi : promenade au Parque ecológico El Bosque, puis détente à Villa el Golf.",
+  "Fin de journée : montée au Mirador de Cerro Salaverry pour admirer la ville au coucher du soleil.",
+  "Soirée : dîner de ceviche à Cevichería Perla Negra ou à Orillas."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du patrimoine avec La Mansión del Fundador et le Palacio Goyeneche, suivie d'un déjeuner régional à La Chelita, puis d'une promenade au Parque Lara.",
+  "Jour 2 : journée nature et panoramas, avec le Parque ecológico El Bosque, le Mirador de Sachaca et le Mirador de Cerro Salaverry, avec un dîner aux Parrillas Mai-Sumac.",
+  "Jour 3 : détente dans les parcs urbains, comme le Parque César Vallejo et le Parque de la Madre, avec un passage par le Monumento a los bomberos, et un dernier repas à Chicharroneria La Quequita."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie locale, qui aiment flâner dans les parcs, goûter la cuisine régionale et découvrir une ville sans foule touristique.",
+ "date": "2026-12-09T14:31:13Z",
+ "modele": "claude-haiku-5-5"
+}

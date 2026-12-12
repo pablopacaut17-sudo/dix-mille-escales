@@ -1,0 +1,41 @@
+{
+ "accroche": "Novo-Peredelkino est un district de Moscou qui a gardé l'allure d'un village de maisons de campagne, né autour d'une halte ferroviaire. Entre maisons-musées d'écrivains, grands parcs et monuments, on y prend le temps de marcher.",
+ "pourquoi": [
+  "Le district a une histoire longue : un village de Peredeltsy au XVIIe siècle, puis un village de maisons de campagne formé autour de la halte ferroviaire, avant son rattachement à Moscou en 1984.",
+  "Plusieurs maisons-musées consacrées à des écrivains et artistes, dont celles de Boris Pasternak, Kornei Tchoukovski, Vladimir Kataïev et Zourab Tsereteli, offrent une approche culturelle peu fréquente dans les quartiers de Moscou.",
+  "Les parcs sont nombreux et variés : le parc Bouratino, le parc Borovski, le parc Rasskazovka, le square Tchobotovski, la forêt de Tchobotovski ou encore la zone de parc de Loukino.",
+  "Les monuments et mémoriaux, notamment le Soldat inconnu et les Héros de la Grande Guerre patriotique, rappellent l'histoire du XXe siècle à travers des lieux de recueillement en plein air.",
+  "Le niveau des prix est sensiblement plus bas qu'en France : l'indice fourni le situe à environ 0,46 fois le niveau français."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou en taxi entre les sites, car les lieux sont dispersés dans le district et les fiches ne décrivent pas de liaison particulière.",
+  "Vérifiez les horaires et les jours d'ouverture des maisons-musées avant de vous y rendre : ces informations ne figurent pas dans les données dont nous disposons.",
+  "Les parcs se prêtent bien à une promenade libre, en particulier le parc Bouratino et le parc Rasskazovka, où l'on peut alterner entre sites de mémoire et espaces verts.",
+  "Pour une pause, les cafés sont plus nombreux que les restaurants : LocalKids, Surf Coffee X Sunday, Ulitka ou encore le Dom tvorchestva offrent des options simples entre deux visites.",
+  "Si vous cherchez une cuisine régionale, Ёрш, Argo et Food Place proposent des plats russes, et Food Place a aussi une carte plus variée avec pizzas et burgers.",
+  "Pour un repas plus soigné, La Basilico (cuisine italienne) et Tanuki (cuisine japonaise) figurent parmi les options de restaurant recensées.",
+  "Pour une ambiance plus détendue le soir, la Pivnushka est un bar de la liste, et Robes propose des kebabs.",
+  "Le climat est froid une bonne partie de l'année : habillez-vous en couches, surtout de novembre à mars, quand les températures maximales restent proches de zéro ou négatives."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : en janvier la température maximale moyenne est d'environ -4 °C, et les mois de novembre à février sont également très froids.",
+  "Ne pas prévoir de parapluie ou de vêtements imperméables pour les mois de pluie : décembre compte en moyenne 15 jours de pluie, et octobre 14.",
+  "Supposer que tous les musées et parcs sont ouverts à toute heure : les horaires n'étant pas indiqués dans nos données, il faut les vérifier sur place ou avant le départ.",
+  "Attendre une offre gastronomique très dense : la liste des restaurants est dominée par la restauration rapide, avec de nombreux burgers et pizzas."
+ ],
+ "quand_partir": "Les mois les plus doux sont mai à septembre, avec des maximales moyennes allant de 17 °C en mai à 25,7 °C en juillet, qui est aussi le mois le plus arrosé avec 74 mm de pluie. Les mois les plus froids, de décembre à février, affichent des maximales moyennes négatives, mais ils sont souvent moins pluvieux, notamment février et mars. Les mois de transition, comme avril, mai ou septembre, offrent un bon compromis pour les promenades dans les parcs.",
+ "un_jour": [
+  "Commencez par la maison-musée de Boris Pasternak, puis la maison-musée de Kornei Tchoukovski, deux lieux liés à la vie culturelle du district.",
+  "Poursuivez vers la maison-musée de Vladimir Kataïev et la maison-musée de l'architecte Fiodor Chekhtel, qui complètent le parcours des demeures d'artistes.",
+  "Faites une pause au parc Bouratino, puis déjeunez à Ёрш, Argo ou Food Place selon votre envie de cuisine russe ou plus variée.",
+  "Terminez l'après-midi au parc Rasskazovka ou au square Tchobotovski, en passant éventuellement devant les mémoriaux du district."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours des maisons-musées, avec Pasternak, Tchoukovski, Kataïev et Chekhtel, et déjeuner à Ёрш ou Argo.",
+  "jour 2 : journée dans les parcs, avec le parc Bouratino, le parc Borovski, le parc Rasskazovka et la forêt de Tchobotovski, en prenant un café à LocalKids ou Surf Coffee X Sunday.",
+  "jour 3 : visite des mémoriaux et monuments (Soldat inconnu, Héros de la Grande Guerre patriotique, Avion TU-144), suivie d'un dîner à La Basilico ou Tanuki, selon vos préférences."
+ ],
+ "pour_qui": "Ce district conviendra surtout à un voyageur curieux d'histoire et de littérature, qui aime les maisons-musées, les promenades dans les parcs et les lieux de mémoire, et qui se déplace volontiers à pied.",
+ "date": "2026-12-09T09:18:45Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Bahār est une petite ville iranienne d'environ 28 600 habitants, où les parcs et le jardin agricole structurent la vie locale. Elle se prête à une découverte calme, à pied, entre espaces verts et tables locales.",
+ "pourquoi": [
+  "La ville compte plusieurs parcs aux usages variés, dont le parc Lale (پارک لاله) et le parc Azadegan (پارک آزادگان), qui offrent des espaces de promenade.",
+  "Le complexe jardin et entrepôt agricole Alighali (مجتمع باغی و سردخانه کشاورزی علیگلی) donne un aperçu de l'activité agricole qui fait vivre la région.",
+  "Le parc réservé aux femmes (پارک بانوان) témoigne de la vie sociale locale et de la façon dont les habitantes s'approprient l'espace public.",
+  "Avec une population d'environ 28 600 habitants, la ville permet de se déplacer facilement et de sortir des itinéraires habituels.",
+  "Le choix de six restaurants différents, du simple restaurant aux grandes salles de réception, permet de varier les repas au fil du séjour."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en persan : notez-les en écriture persane avant de partir, pour pouvoir les montrer aux habitants ou aux chauffeurs.",
+  "Les parcs sont les lieux à privilégier, surtout en fin de journée, quand la chaleur baisse.",
+  "Le jardin Alighali est un lieu de travail agricole autant que de promenade : renseignez-vous sur place avant de vous y rendre.",
+  "Le parc des femmes (پارک بانوان) est un espace réservé : respectez les règles d'accès qui y sont en vigueur.",
+  "Pour les repas, les restaurants et « tālār » (salles de réception) sont les adresses les plus typiques de la ville ; demandez sur place les horaires d'ouverture, qui ne sont pas précisés ici.",
+  "Les restaurants cités sont à noter en persan (رستوران باران, تالار ستاره غرب, etc.) pour faciliter une recherche sur un plan ou auprès d'un taxi.",
+  "Les prix ne peuvent pas être estimés à partir des données disponibles : l'indicateur fourni (4,6 par rapport à la France) n'est pas assez précis pour un budget, vérifiez les tarifs sur place.",
+  "Prévoyez de la monnaie et renseignez-vous sur les moyens de paiement avant d'arriver, la ville n'étant pas décrite comme une destination très touristique."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans précaution : en juillet, les températures maximales moyennes atteignent 35 °C.",
+  "Visiter les parcs à midi en été, lorsque la chaleur est la plus forte.",
+  "Entrer dans le parc réservé aux femmes sans en connaître les règles, ou y photographier les gens sans leur accord.",
+  "Supposer que les restaurants fonctionnent aux mêmes horaires que dans les villes européennes : vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Le printemps (mai) et l'automne (octobre) offrent des températures maximales moyennes agréables, autour de 24 °C en mai et 21 °C en octobre, avec des pluies modérées. Les étés sont très chauds et secs, avec des maximales dépassant 30 °C de juin à septembre. Les mois d'hiver, de décembre à février, sont frais, avec des maximales autour de 4 à 6 °C et des pluies régulières.",
+ "un_jour": [
+  "Matin : commencez par le parc Lale (پارک لاله), puis rejoignez le parc Azadegan (پارک آزادگان) à pied.",
+  "Midi : déjeunez au restaurant Bārān (رستوران باران) ou à la salle Sitāra Gharb (تالار ستاره غرب).",
+  "Après-midi : visitez le complexe jardin et entrepôt agricole Alighali (مجتمع باغی و سردخانه کشاورزی علیگلی).",
+  "Fin d'après-midi : terminez au parc de la circulation (پارک ترافیک), puis dînez à la salle Bahārān (تلار بهاران) ou au restaurant Sīmīnerūd (رستوران سیمینه رود)."
+ ],
+ "trois_jours": [
+  "jour 1 : Parc Lale (پارک لاله) le matin, déjeuner au restaurant Bārān (رستوران باران), puis promenade au parc Azadegan (پارک آزادگان) en fin de journée.",
+  "jour 2 : Visite du complexe jardin et entrepôt agricole Alighali (مجتمع باغی و سردخانه کشاورزی علیگلی) à la fraîcheur du matin, déjeuner à la salle Bāgh-e Fānūs (تالار باغ فانوس), après-midi au parc de la circulation (پارک ترافیک).",
+  "jour 3 : Matinée au parc réservé aux femmes (پارک بانوان), déjeuner à la salle Qasr-e Talāyi (تالار قصر طلایی), puis dîner au restaurant Sīmīnerūd (رستوران سیمینه رود) pour terminer le séjour."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de la vie quotidienne d'une petite ville iranienne, qui aime les promenades dans les parcs et les repas dans des restaurants locaux.",
+ "date": "2026-12-09T17:44:36Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Richmond Hill, quartier fondé en 1868 au cœur du Queens, offre une autre facette de New York, loin de Manhattan. Ses restaurants, de la cuisine indienne et chinoise aux grillades, en font une étape gourmande pour qui veut découvrir la ville autrement.",
+ "pourquoi": [
+  "Le quartier, fondé en 1868, compte près de 99 000 habitants et permet de voir une vie de quartier new-yorkaise loin des grands axes touristiques.",
+  "La carte des restaurants est variée : cuisine chinoise, indienne, bangladaise, italienne, grillades, pizzas et burgers se côtoient.",
+  "Le King Manor Museum offre une visite culturelle ancrée dans l'histoire locale.",
+  "Les enseignes de cafés et de bubble tea permettent de faire des pauses agréables entre deux visites.",
+  "Le quartier se situe au cœur de l'arrondissement du Queens, ce qui en fait une base pratique pour explorer la municipalité de New York."
+ ],
+ "conseils": [
+  "Prévoyez un budget supérieur à celui de la France : le niveau des prix est environ 30 % plus élevé.",
+  "Faites du King Manor Museum le point d'ancrage de votre visite, puis organisez le reste de la journée autour.",
+  "Alternez restauration rapide et restaurants : les enseignes de burgers et de sandwichs sont nombreuses pour un repas vite pris.",
+  "Pour un repas plus posé, tournez-vous vers DhanShiri pour la cuisine chinoise et indienne, ou vers Sagar pour la cuisine bangladaise.",
+  "Hangar 11 Burgers & Brews associe burgers et bières, idéal pour un dîner simple.",
+  "Pour une pause sucrée, Carvel propose des glaces et Bubble Tea Garden des bubble teas.",
+  "Vérifiez les horaires des établissements avant de vous déplacer, car ils ne figurent pas dans nos données.",
+  "Prenez un imperméable : il pleut au moins 8 jours par mois toute l'année."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : en janvier, la température maximale moyenne n'atteint que 4,4 °C.",
+  "Sous-estimer la pluie en juillet, mois le plus pluvieux en nombre de jours (14), ou en octobre, avec 142 mm de précipitations.",
+  "Penser que le budget sera le même qu'en France : les prix sont environ 30 % plus élevés.",
+  "Limiter votre séjour à la restauration rapide, alors que le quartier propose des cuisines plus variées.",
+  "Prévoir une journée de visites très chargée : la liste des lieux à voir est courte, mieux vaut la prendre au rythme du quartier."
+ ],
+ "quand_partir": "Mai, avec une température maximale moyenne de 21,5 °C, et septembre, avec 25 °C, offrent des conditions douces. Juillet et août sont les mois les plus chauds, avec des maximales de 30,4 °C et 28,7 °C, mais juillet compte 14 jours de pluie. Janvier et février restent les mois les plus froids.",
+ "un_jour": [
+  "Matin : visite du King Manor Museum.",
+  "Déjeuner : DhanShiri pour la cuisine chinoise et indienne, ou Sagar pour la cuisine bangladaise.",
+  "Après-midi : pause bubble tea à Bubble Tea Garden ou café chez Starbucks ou Dunkin'.",
+  "Dîner : grillades chez (aged.) ou cuisine italienne chez C.",
+  "Dessert : une glace chez Carvel."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du King Manor Museum le matin, puis déjeuner à DhanShiri et pause café chez Starbucks l'après-midi.",
+  "jour 2 : découverte culinaire avec un dîner chez C, une pizza chez Dani's House of Pizza et des burgers et bières chez Hangar 11 Burgers & Brews, en alternant les quartiers de la journée selon votre envie.",
+  "jour 3 : repas à Sagar, pause bubble tea à Bubble Tea Garden, puis une dernière glace chez Carvel avant de partir."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie d'un quartier résidentiel du Queens, amateur de cuisines variées, qui accepte de sortir des itinéraires touristiques classiques.",
+ "date": "2026-12-09T09:44:49Z",
+ "modele": "claude-haiku-5-5"
+}

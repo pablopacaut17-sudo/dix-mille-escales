@@ -1,0 +1,40 @@
+{
+ "accroche": "Xinzhai est une ville chinoise d'environ 100 000 habitants, où le voyage se joue surtout dans le rythme du quotidien et dans le choix de la bonne saison. Un climat très contrasté d'un mois à l'autre rend la préparation de la valise aussi importante que celle de l'itinéraire.",
+ "pourquoi": [
+  "Une ville d'environ 100 000 habitants, à taille humaine, pour qui préfère observer la vie quotidienne plutôt que de enchaîner les visites express.",
+  "Un budget contenu : selon l'indice disponible, le niveau des prix atteint environ 62 % de celui de la France.",
+  "Des intersaisons douces, avec des maximales moyennes d'environ 21 °C en avril et 21 °C en octobre, qui se prêtent bien à la marche.",
+  "Un climat très contrasté d'une saison à l'autre, qui donne un sens concret au choix des mois de visite."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements chauds pour l'hiver : en janvier, la température maximale moyenne n'atteint que 2,4 °C.",
+  "Emportez un imperméable pour l'été, car juillet et août enregistrent chacun environ 170 mm de pluie.",
+  "Organisez vos sorties matinales et en fin de journée en juin, juillet et août, quand les maximales moyennes dépassent 30 °C.",
+  "Gardez en tête que le budget est environ 40 % inférieur au niveau français selon l'indice, ce qui permet de consacrer davantage de temps aux visites.",
+  "Les faits disponibles ne détaillent pas les lieux à visiter : renseignez-vous sur place, auprès de l'office de tourisme ou de votre hébergement, pour construire vos journées.",
+  "Faites noter en chinois le nom et l'adresse de votre hébergement sur une carte, pour pouvoir les montrer à un chauffeur de taxi.",
+  "Janvier et décembre sont les mois les moins arrosés, avec environ 7 à 11 mm de pluie, mais aussi les plus frais de l'année.",
+  "Pour les déplacements en fin de journée, prévoyez un peu de marge : la nuit tombe plus tôt en hiver, et les températures baissent vite."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie : juillet et août cumulent près de 340 mm de précipitations à eux deux.",
+  "Sous-estimer le froid de janvier et février, avec des maximales moyennes de 2,4 °C et 6,1 °C.",
+  "Programmer des visites en plein après-midi d'été, lorsque les températures maximales moyennes avoisinent 32 °C.",
+  "Supposer des horaires d'ouverture sans les vérifier sur place, les faits disponibles ne les mentionnant pas."
+ ],
+ "quand_partir": "Avril-mai et septembre-octobre offrent les conditions les plus agréables, avec des maximales moyennes comprises entre 20 et 28 °C et des pluies modérées, notamment en avril (34 mm) et en octobre (22 mm). Juillet et août sont les mois les plus chauds (environ 32 °C de maximale moyenne) et les plus arrosés, tandis que janvier et février restent très frais.",
+ "un_jour": [
+  "Matin : marcher tôt dans le centre-ville pour observer la vie locale avant que la chaleur ne s'installe, surtout de juin à août.",
+  "Midi : déjeuner dans un établissement de quartier, où le budget reste modéré selon l'indice de prix disponible.",
+  "Après-midi : faire une pause à l'ombre ou à l'intérieur pendant les heures les plus chaudes, ou profiter d'une visite couverte en cas de pluie.",
+  "Fin de journée : flâner dans les rues commerçantes et animées du quartier, en tenant compte des horaires locaux."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à pied le matin, puis pause au déjeuner dans un établissement de quartier et temps libre l'après-midi pour s'orienter.",
+  "jour 2 : journée consacrée à un quartier différent, avec une matinée de marche et une après-midi à l'intérieur si la pluie ou la chaleur sont fortes.",
+  "jour 3 : sorties libres selon la météo du jour, en privilégiant les heures fraîches, puis retour à l'hébergement en début de soirée avant la nuit."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne, qui accepte d'organiser lui-même ses visites et qui voyage de préférence au printemps ou à l'automne.",
+ "date": "2026-12-09T09:41:50Z",
+ "modele": "claude-haiku-5-5"
+}

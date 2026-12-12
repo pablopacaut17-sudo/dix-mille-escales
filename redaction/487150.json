@@ -1,0 +1,42 @@
+{
+ "accroche": "Stroguino est une station de la ligne 3 bleue du métro de Moscou, ouverte depuis le 7 janvier 2008, dans le district nord-ouest de la capitale. Le quartier offre surtout une halte pratique, avec un aquarium, un centre d'exposition et une belle variété de tables.",
+ "pourquoi": [
+  "Le quartier est desservi par la ligne 3 bleue, qui permet de rejoindre facilement le reste de Moscou depuis la station.",
+  "Le Crocus City Oceanarium (Крокус Сити Океанариум) est un aquarium à visiter, utile pour une sortie en famille ou par mauvais temps.",
+  "Le Musée-centre d'exposition « Tushino » (Музейно-выставочный центр « Тушино ») propose une galerie d'art à découvrir.",
+  "La carte de restauration est variée : cuisine japonaise, ouzbèke, géorgienne, russe, kebabs, burgers, pizzas et cafés.",
+  "Le niveau des prix est nettement inférieur à celui de la France, avec un indice d'environ 0,46 par rapport à la France."
+ ],
+ "conseils": [
+  "Pour gagner du temps, prenez la ligne 3 bleue : la station se trouve sur la ligne Arbatsko-Pokrovskaïa, qui relie plusieurs quartiers de la ville.",
+  "Pour un repas japonais, plusieurs adresses sont citées : Якитория, Kai, Вкус и лосось, Суши Wok et Sushi Master.",
+  "Si vous cherchez une cuisine plus locale, Чайхона №1 propose une cuisine ouzbèke, et У Михалыча une cuisine géorgienne.",
+  "Pour un repas rapide, les chaînes Вкусно — и точка, Бургер Кинг, Додо Пицца, Папа Джонс et Rostic's sont bien représentées dans le quartier.",
+  "Le restaurant The Buffet (Café) propose une cuisine russe et internationale, pratique pour goûter des plats locaux sans se poser de question.",
+  "Pour une pause café, One Price Coffee ou Кофемания font partie des adresses citées.",
+  "Le Musée-centre « Tushino » et l'aquarium se combinent bien dans une même demi-journée, car ils se trouvent dans le même secteur de la ville.",
+  "Prévoyez des vêtements chauds et imperméables selon la saison, en tenant compte des températures et des pluies indiquées ci-dessous."
+ ],
+ "a_eviter": [
+  "Ne pas venir en plein hiver sans équipement adapté : en janvier, la température maximale moyenne est de -4,1 °C.",
+  "Ne pas oublier un parapluie en juillet, mois le plus pluvieux avec 74 mm de pluie en moyenne.",
+  "Ne pas planifier un programme trop chargé : les lieux culturels cités sont peu nombreux, il vaut mieux prévoir des pauses dans les restaurants.",
+  "Ne pas sous-estimer la pluie en automne et en hiver, avec 14 jours de pluie en octobre et 15 en décembre."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes entre 17 °C et 25,7 °C. Juin, juillet et août sont les mois les plus chauds, mais juillet est aussi le plus arrosé. Hors de cette période, les températures restent fraîches, voire très froides de décembre à février.",
+ "un_jour": [
+  "Commencer par la station Stroguino, sur la ligne 3 bleue, pour découvrir le quartier.",
+  "Visiter le Musée-centre d'exposition « Tushino » (Музейно-выставочный центр « Тушино »).",
+  "Déjeuner à Чайхона №1 pour goûter une cuisine ouzbèke, ou à У Михалыча pour une cuisine géorgienne.",
+  "Passer l'après-midi au Crocus City Oceanarium (Крокус Сити Океанариум).",
+  "Terminer par un café à One Price Coffee ou à Кофемания."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du quartier autour de la station Stroguino, puis visite du Musée-centre d'exposition « Tushino ». Dîner dans un restaurant japonais, par exemple Якитория ou Kai.",
+  "jour 2 : Visite du Crocus City Oceanarium (Крокус Сити Океанариум) en matinée ou en fin de journée. Déjeuner à The Buffet pour goûter une cuisine russe et internationale.",
+  "jour 3 : Journée plus libre pour tester les autres adresses de la carte : Чайхона №1, У Михалыча, Мир Шашлыков pour un kebab, ou Вкус и лосось pour les sushis, avant de finir au café Кофемания."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de la vie locale et des transports moscovites, ainsi qu'aux familles et amateurs de cuisine variée qui apprécient des adresses à petits prix.",
+ "date": "2026-12-09T08:41:19Z",
+ "modele": "claude-haiku-5-5"
+}

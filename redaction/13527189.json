@@ -1,0 +1,38 @@
+{
+ "accroche": "Mafemani est une petite ville sud-africaine d'environ 20 000 habitants, où l'hiver austral, sec et doux, rend les visites agréables. Les informations disponibles sont modestes : ce guide se limite donc à ce qu'elles permettent de dire, sans rien ajouter.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, qui se découvre à pied et à allure tranquille.",
+  "Des prix nettement inférieurs à ceux de la France : selon l'indice disponible, le niveau général atteint environ 54 % de celui de la France.",
+  "Un hiver sec : en juin et juillet, les pluies ne dépassent pas une dizaine de millimètres par mois.",
+  "Des températures maximales douces en saison fraîche, autour de 24 °C en juin et juillet."
+ ],
+ "conseils": [
+  "Visez la saison sèche, de mai à septembre : juin, juillet et août sont les mois les moins arrosés, avec moins de 10 mm de pluie chacun pour les deux premiers.",
+  "Avec un niveau de prix d'environ 54 % de celui de la France, votre budget ira plus loin qu'à domicile, mais comparez tout de même les tarifs avant de payer.",
+  "Pour une pause rapide à midi, Galito's propose de la restauration rapide au poulet, une option simple entre deux visites.",
+  "En saison des pluies, de novembre à mars, les averses sont abondantes : janvier cumule environ 144 mm et décembre 132 mm. Prévoyez un imperméable et des chaussures qui sèchent vite.",
+  "De novembre à février, les températures maximales dépassent 30 °C. Sortez tôt le matin et en fin de journée, et emportez de l'eau et une protection solaire.",
+  "Les informations disponibles ne donnent ni adresses précises, ni horaires, ni tarifs d'hébergement, ni détails sur les transports : vérifiez-les sur place ou auprès de sources récentes avant de partir."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans préparation, surtout en janvier, le mois le plus arrosé avec environ 144 mm.",
+  "Prévoir des sorties longues en milieu de journée pendant l'été austral, quand les maximales avoisinent ou dépassent 30 °C.",
+  "Compter sur une offre touristique étoffée : les données disponibles ne recensent qu'une seule adresse, un restaurant de restauration rapide.",
+  "Se fier à des horaires ou à des tarifs non vérifiés, qui peuvent avoir changé depuis la collecte des informations."
+ ],
+ "quand_partir": "Les mois de mai à septembre sont les plus agréables : les précipitations restent faibles, entre 8 et 23 mm par mois, et les températures maximales se situent entre 23,7 et 26,6 °C. Juin et juillet sont les mois les plus frais, avec des maximales autour de 24 °C. Septembre, plus chaud (29,3 °C en moyenne), reste peu arrosé pour ceux qui préfèrent la chaleur.",
+ "un_jour": [
+  "Matin : repérage à pied du centre, aux heures où la chaleur reste supportable.",
+  "Midi : pause déjeuner chez Galito's, une option rapide et simple.",
+  "Après-midi : promenade tranquille dans la ville, en profitant de sa taille modeste et de son rythme calme.",
+  "Fin de journée : retour à l'hébergement avant la nuit, en gardant en tête que les horaires sont à vérifier sur place."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier repérage à pied, puis déjeuner chez Galito's pour se familiariser avec la ville.",
+  "Jour 2 : sorties tôt le matin pour explorer la ville à pied, puis après-midi au calme pour éviter les heures les plus chaudes.",
+  "Jour 3 : matinée libre pour revenir sur les endroits appréciés, puis départ, en ayant vérifié à l'avance les moyens de transport disponibles."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et patient, qui aime découvrir une petite ville sans attendre une offre touristique développée, et qui apprécie un budget modéré.",
+ "date": "2026-12-09T23:47:51Z",
+ "modele": "claude-haiku-5-5"
+}

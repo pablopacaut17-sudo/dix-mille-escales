@@ -1,0 +1,41 @@
+{
+ "accroche": "Maocun est une ville chinoise d'environ 57 600 habitants, repérable surtout par sa gare ferroviaire. Les informations disponibles restent sommaires, mais elles dessinent un climat très contrasté et un coût de la vie nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville de taille moyenne, dont la gare ferroviaire constitue un point d'arrivée naturel pour qui voyage en train en Chine.",
+  "Un niveau de prix estimé à environ 62 % du niveau français, ce qui permet de voyager avec un budget modéré.",
+  "Un climat qui se lit clairement d'une saison à l'autre : hivers frais, printemps et automne doux, étés chauds et très pluvieux.",
+  "Une ville peu documentée dans les faits disponibles, qui convient à qui aime préparer lui-même sa découverte sur place."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les correspondances de train directement auprès de la gare ou des plateformes officielles avant le départ, car ces détails ne figurent pas dans les données dont nous disposons.",
+  "Avec des prix environ 38 % inférieurs à ceux de la France, un budget quotidien modéré suffit largement pour se nourrir et se déplacer.",
+  "Le chinois étant la langue usuelle, téléchargez une application de traduction hors ligne avant le voyage.",
+  "Pour vos trajets en taxi, faites écrire votre adresse de destination en caractères chinois, ce qui évite bien des malentendus.",
+  "Si vous venez en juillet ou en août, emportez un parapluie ou un imperméable léger : ce sont les mois les plus arrosés.",
+  "En hiver, prévoyez des vêtements chauds : la température maximale moyenne de janvier ne dépasse pas 5 °C.",
+  "Conservez une copie numérique de votre passeport, de votre réservation de train et de votre hébergement.",
+  "Préparez votre valise selon la saison : l'écart entre les températures d'hiver et d'été est très important."
+ ],
+ "a_eviter": [
+  "Arriver en plein été sans protection contre la pluie, juillet étant le mois le plus arrosé avec 228 mm de précipitations moyennes.",
+  "Partir sans avoir vérifié vos horaires de train, faute de données précises dans les informations disponibles.",
+  "Sous-estimer le froid de janvier et février, lorsque les maxima moyens restent autour de 5 à 8 °C.",
+  "Se déplacer sans l'adresse écrite en chinois, ce qui complique la communication avec les chauffeurs et les habitants.",
+  "Programmer un séjour trop chargé sans marge de temps, en particulier en saison des pluies où les déplacements peuvent être ralentis."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et l'automne. En avril et mai, les maxima passent de 22,8 à 28,8 °C avec des pluies modérées (38 et 65 mm), et en octobre et novembre ils redescendent entre 21,8 et 14 °C avec 33 et 36 mm de pluie. Juin à août sont les mois les plus chauds et les plus humides, juillet atteignant 228 mm.",
+ "un_jour": [
+  "Matin : arrivée à la gare ferroviaire, point de repère de la ville, pour vous orienter et repérer les moyens de transport vers le centre.",
+  "Matinée : promenade à pied ou en taxi dans les quartiers proches de la gare, pour observer le quotidien local.",
+  "Midi : pause dans un restaurant de quartier, où les prix sont sensiblement plus bas qu'en France.",
+  "Après-midi : retour vers la gare pour confirmer vos horaires et correspondances de train."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée à la gare ferroviaire, installation et premier repérage des environs à pied, avec un trajet de test en taxi pour vérifier la façon de présenter votre adresse.",
+  "jour 2 : journée consacrée à la découverte à pied des quartiers accessibles depuis la gare, en privilégiant la matinée si la saison est chaude, puis temps libre pour la pluie éventuelle.",
+  "jour 3 : matinée de flânerie et achats sur place, puis retour à la gare en prenant une marge confortable pour vos correspondances."
+ ],
+ "pour_qui": "Un voyageur curieux et autonome, à l'aise avec la barrière de la langue, qui souhaite découvrir une ville chinoise peu documentée et profiter d'un budget maîtrisé.",
+ "date": "2026-12-09T11:47:25Z",
+ "modele": "claude-haiku-5-5"
+}

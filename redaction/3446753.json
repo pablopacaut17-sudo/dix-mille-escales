@@ -1,0 +1,44 @@
+{
+ "accroche": "Taquaritinga est une ville de l'État de São Paulo, comptant 57 364 habitants, où la vie se déroule volontiers sur ses nombreuses places. Le voyageur y trouvera un rythme local, une restauration variée et des prix sensiblement plus doux qu'en France.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on se déplace facilement et où le quotidien d'une cité de l'intérieur paulista se découvre de près.",
+  "Un réseau dense de places et de petits parcs, à parcourir à pied au fil de la journée.",
+  "Une offre de restauration étonnamment variée pour une ville de cette taille, avec pizzeria italienne, sushis, temakis, burgers et pâtisserie de quartier.",
+  "Des prix qui se situent, selon les indicateurs disponibles, à environ 60 % du niveau français.",
+  "Une étape simple et sans prétention, facile à intégrer dans un itinéraire à travers l'État de São Paulo."
+ ],
+ "conseils": [
+  "Beaucoup de places portent le titre de « Doutor » suivi d'un nom, comme la Praça Doutor José Furiati, la Praça Dr. Fued Simão ou la Praça Doutor Horácio Ramalho : ces noms servent de repères pour s'orienter.",
+  "La Praça Rotary apparaît sous deux graphies dans les données locales ; vérifiez le nom exact sur place avant de demander votre chemin.",
+  "Pour une pause café, la Panificadora Pão de Ouro est classée comme café ; la Padaria Bom Gosto est répertoriée comme bar, à considérer pour un arrêt plus informel.",
+  "Pour la cuisine japonaise, Kimura Sushi et le Trailler Temaki Yaki offrent deux façons différentes de goûter, l'une en restaurant, l'autre en format plus léger.",
+  "Pour un repas rapide, Galatti Sucos e Lanches propose burgers et jus, une option pratique entre deux balades.",
+  "Avec des prix proches de 60 % du niveau français, un budget repas modéré suffit largement, à condition de comparer les adresses avant de choisir.",
+  "Les horaires, les moyens de transport et l'hébergement ne figurent pas dans les informations disponibles : renseignez-vous sur place ou auprès de votre logement avant de partir.",
+  "Pour marcher entre les places, privilégiez les matinées et la fin de journée, lorsque la chaleur est moins forte.",
+  "Gardez deux ou trois adresses de restaurants en tête plutôt qu'une seule, la sélection étant variée."
+ ],
+ "a_eviter": [
+  "Prévoir une visite d'un seul après-midi : les places sont nombreuses et le temps passe vite à chercher la bonne adresse.",
+  "Venir en octobre sans précaution : c'est le mois le plus chaud de l'année, avec des maximales moyennes de 33 °C.",
+  "Partir en janvier sans parapluie : c'est le mois le plus pluvieux, avec environ 233 mm de précipitations en moyenne.",
+  "Supposer que les horaires des restaurants sont ceux de France : vérifiez-les avant de vous déplacer, surtout pour les établissements moins connus.",
+  "Miser sur une seule adresse pour chaque repas : la liste est assez variée pour alterner entre pizzeria, cuisine japonaise et snacks."
+ ],
+ "quand_partir": "Les températures maximales moyennes oscillent entre 26 et 33 °C tout au long de l'année, la chaleur est donc présente en toutes saisons. Juin et juillet sont les mois les plus doux (26 à 27 °C) et les plus secs (22 à 26 mm), à privilégier pour marcher entre les places. Octobre est le mois le plus chaud et janvier le plus arrosé.",
+ "un_jour": [
+  "Matin : promenade sur la Praça Santos Dumont, puis sur la Prefeito ERNESTO SALVAGNI, deux parcs du centre à parcourir à pied.",
+  "Fin de matinée : arrêt sur la Praça da Bíblia, puis sur la Praça do Tomate.",
+  "Déjeuner : une pizza à la Mamma D'oro Cantina e Pizzaria, ou des sushis chez Kimura Sushi.",
+  "Après-midi : balade sur la Praça Tokyo, puis sur la Praça de São Cristóvão, pour finir la découverte des places.",
+  "Fin de journée : pause à la Panificadora Pão de Ouro ou à la Padaria Bom Gosto."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des places du centre, en commençant par la Praça Santos Dumont et la Prefeito ERNESTO SALVAGNI, puis la Praça Doutor José Furiati et la Praça Doutor Horácio Ramalho. Dîner à la Mamma D'oro Cantina e Pizzaria.",
+  "Jour 2 : parcours des places Dr. Fued Simão, Doutor Aimone Salerno, Eldorado et Cubatão, avec une pause à la Panificadora Pão de Ouro. Déjeuner chez Galatti Sucos e Lanches, dîner à Kimura Sushi ou au Trailler Temaki Yaki.",
+  "Jour 3 : matinée sur la Praça Almirante Tamandaré, la Praça da Bíblia et la Praça Tokyo, puis déjeuner au Farol Lanchonete e Restaurante avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne de l'intérieur de l'État de São Paulo, qui apprécie les balades tranquilles et les budgets modérés.",
+ "date": "2026-12-09T11:48:50Z",
+ "modele": "claude-haiku-5-5"
+}

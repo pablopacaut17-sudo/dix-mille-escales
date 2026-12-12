@@ -1,0 +1,40 @@
+{
+ "accroche": "Ahmed Bel Hadj est une petite ville algérienne d'environ 30 000 habitants, où la vie se partage surtout autour des cafés. Ses prix sont nettement plus bas qu'en France, ce qui permet de s'y attarder sans compter.",
+ "pourquoi": [
+  "Les cafés forment l'essentiel de l'offre recensée, avec sept adresses, dont le Café Badri, le Café NOUN et la Cafétéria Boucheour.",
+  "Le niveau des prix atteint environ 0,425 fois celui de la France, un atout pour un voyage au budget modéré.",
+  "Avec une population d'environ 29 600 habitants, la ville reste à taille humaine et facile à découvrir à votre rythme.",
+  "Le climat est doux du printemps à l'automne, avec des températures maximales moyennes comprises entre 20 et 31 °C d'avril à juin et en octobre."
+ ],
+ "conseils": [
+  "Commencez votre découverte par les cafés, qui sont les adresses les plus nombreuses dans les données disponibles.",
+  "Le Café Badri et le Café NOUN figurent parmi les adresses à essayer en premier.",
+  "La Cafétéria Toufik El Gouba et la Cafétéria Dominos complètent la liste si vous voulez comparer plusieurs lieux.",
+  "Le nom Fruits et légumes Rafik Ennahla évoque un commerce de produits frais plutôt qu'un café : vérifiez sur place ce qui y est proposé.",
+  "Le budget journalier reste léger, sachant que les prix sont environ 0,425 fois ceux de la France.",
+  "Évitez les heures les plus chaudes de l'été pour vos déplacements à pied, les maximales moyennes dépassant 34 °C en juillet et août.",
+  "Prévoyez des vêtements de pluie pour l'hiver, janvier étant le mois le plus arrosé avec 113 mm.",
+  "Vérifiez les horaires d'ouverture des lieux avant de vous déplacer, car ils ne figurent pas dans les informations dont je dispose."
+ ],
+ "a_eviter": [
+  "Venir en plein été, en juillet ou en août, quand les températures maximales moyennes dépassent 34 °C.",
+  "Voyager en janvier sans prévoir de pluie, le mois le plus humide de l'année avec 113 mm en moyenne.",
+  "Prendre le nom Fruits et légumes Rafik Ennahla pour un café.",
+  "Se déplacer sans avoir vérifié à l'avance les horaires des adresses que vous voulez visiter."
+ ],
+ "quand_partir": "Les mois les plus agréables se situent au printemps et au début de l'automne, quand les maximales moyennes restent entre 17 et 25 °C environ. Avril, mai et octobre concilient des températures douces et des pluies modérées. Juillet et août sont les mois les plus chauds, avec des maximales moyennes proches de 35 °C.",
+ "un_jour": [
+  "Le matin, prenez un café au Café Badri pour commencer la journée.",
+  "À midi, faites une pause à la Cafétéria Boucheour.",
+  "L'après-midi, passez au Fruits et légumes Rafik Ennahla pour découvrir ce qu'il propose.",
+  "En soirée, terminez au Café NOUN."
+ ],
+ "trois_jours": [
+  "jour 1 : Installez-vous au Café Badri le matin, puis explorez les autres adresses classées comme cafés en fin de journée.",
+  "jour 2 : Faites une pause à la Cafétéria Toufik El Gouba et à la Cafétéria Dominos, puis visitez le Fruits et légumes Rafik Ennahla.",
+  "jour 3 : Revenez au café qui vous a le plus plu, puis terminez votre séjour au Café NOUN."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux, attentif aux petits budgets et à la vie locale, qui aime passer du temps dans les cafés et découvrir une ville à taille humaine.",
+ "date": "2026-12-09T17:28:24Z",
+ "modele": "claude-haiku-5-5"
+}

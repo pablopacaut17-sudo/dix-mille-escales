@@ -1,0 +1,40 @@
+{
+ "accroche": "Yunshan est une ville chinoise d'environ 52 000 habitants, à une échelle plus modeste que celle des grandes métropoles. Ses hivers sont frais, ses étés chauds et pluvieux, et son coût de la vie reste nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 52 000 habitants, qui laisse davantage de place à la flânerie qu'une grande métropole.",
+  "Un budget allégé : l'indice de prix est d'environ 62 % du niveau français.",
+  "Des saisons contrastées, qui permettent de choisir son moment selon le confort recherché, entre fraîcheur hivernale et chaleur estivale.",
+  "Des mois de printemps et d'automne plus modérés en précipitations, notamment avril et octobre."
+ ],
+ "conseils": [
+  "Habillez-vous en couches : l'écart entre les saisons est marqué, avec environ 3 °C de maximale en janvier et plus de 32 °C en juillet.",
+  "Décembre, janvier et février sont les mois les plus frais : prévoyez un manteau chaud et des chaussures adaptées au froid.",
+  "Juillet et août concentrent les plus fortes pluies, avec environ 170 mm chacun : gardez un vêtement imperméable et un plan B pour les journées couvertes.",
+  "Pour vos sorties estivales, privilégiez le matin ou la fin de journée, lorsque la chaleur est moins écrasante.",
+  "Les intersaisons, avril-mai puis septembre-octobre, offrent les conditions les plus confortables pour marcher longuement en ville.",
+  "Ce guide ne peut pas vous proposer de liste de sites vérifiés : laissez-vous guider par les quartiers que vous traversez, c'est souvent la meilleure façon de découvrir une ville de cette taille.",
+  "Avant de partir, téléchargez une carte hors ligne et notez l'adresse de votre hébergement en caractères chinois, pour pouvoir la montrer à un chauffeur de taxi.",
+  "Vérifiez à l'avance les moyens de paiement acceptés, car ils peuvent différer de ceux auxquels vous êtes habitué."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août sans protection contre la chaleur et la pluie, qui sont les mois les plus exigeants de l'année.",
+  "Sous-estimer le froid de janvier, où les maximales tournent autour de 3 °C.",
+  "Partir sans confirmer les informations pratiques (horaires, adresses, moyens de paiement) : les données dont nous disposons ne les couvrent pas, il faut les vérifier sur place ou auprès de sources récentes.",
+  "Vouloir enchaîner des visites à tout prix : une ville de cette taille se découvre mieux en prenant son temps."
+ ],
+ "quand_partir": "Les meilleures périodes sont avril-mai et septembre-octobre, lorsque les précipitations restent modérées (entre 23 et 67 mm selon les mois) et que les températures sont plus supportables qu'en plein été. L'hiver, de décembre à février, est nettement plus frais, avec des maximales comprises entre 3 et 6 °C environ. De juin à août, les moyennes dépassent 30 °C et coïncident avec les plus fortes pluies de l'année.",
+ "un_jour": [
+  "Matin : commencez à pied, sans itinéraire fixe, dans les rues du centre, en profitant de la fraîcheur relative de la matinée.",
+  "Midi : pause déjeuner dans une adresse repérée sur place, de préférence à l'écart des axes les plus fréquentés.",
+  "Après-midi : marche dans un quartier différent, en notant ce qui vous semble le plus vivant.",
+  "Fin de journée : retour au calme à l'hôtel, ou balade au frais du soir si la saison le permet."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et découverte du centre à pied, sans programme strict.",
+  "jour 2 : exploration d'un autre quartier, en vous arrêtant là où la vie locale vous semble la plus dense, en prenant soin de vous hydrater si la chaleur est forte.",
+  "jour 3 : temps libre, éventuellement un détour hors du centre, puis préparation du départ en tenant compte des conditions climatiques du moment."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec l'imprévu et les villes de taille modeste, qui préfère flâner et s'adapter plutôt qu'enchaîner des sites reconnus.",
+ "date": "2026-12-09T12:16:26Z",
+ "modele": "claude-haiku-5-5"
+}

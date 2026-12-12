@@ -1,0 +1,41 @@
+{
+ "accroche": "San Pedro Totoltepec est une localité mexicaine d'environ 21 000 habitants, où le quotidien se vit beaucoup dans ses nombreux parcs. On y vient pour flâner à son rythme, faire une pause dans un café et goûter une cuisine locale à petits prix.",
+ "pourquoi": [
+  "Une localité à taille humaine, d'environ 21 000 habitants, qui permet de sortir des circuits habituels.",
+  "Un grand nombre de parcs urbains, dont beaucoup portent le nom de quartiers, pour flâner et se poser entre deux visites.",
+  "Un climat relativement doux, avec des températures maximales moyennes entre 18 °C et 25 °C selon les mois.",
+  "Un niveau de prix environ 30 % inférieur à celui de la France, qui rend les repas et les cafés abordables."
+ ],
+ "conseils": [
+  "La liste des parcs contient des variantes de noms et quelques doublons, comme Héroes II ou Parque Municipal la Crespa : repérez le lieu exact sur une carte avant de partir.",
+  "Notez les noms exacts des parcs et des restaurants avant de sortir, car ils vous serviront à demander votre chemin en espagnol.",
+  "Pour un repas rapide, Tortas, Burger King et McDonald's sont cités ; pour une cuisine mexicaine, Toks, Potzollcalli et Pasteko figurent parmi les adresses à considérer.",
+  "Pour une pause entre deux parcs, les cafés Pueblito Café et Starbucks sont dans la liste, tandis que Fisher's propose des fruits de mer.",
+  "Les prix sont en moyenne environ 30 % en dessous des prix français : un budget modéré suffit pour se restaurer plusieurs fois par jour.",
+  "Prévoyez une veste légère, car les températures maximales hivernales restent autour de 18 à 20 °C et les matins peuvent être plus frais.",
+  "En saison des pluies, de juin à septembre, emportez un imperméable : les cumuls mensuels dépassent 135 mm.",
+  "Les données dont nous disposons ne donnent aucun horaire d'ouverture : vérifiez-les auprès de chaque établissement avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Se fier à un nom de parc sans vérification, puisque plusieurs entrées portent des appellations identiques ou très proches.",
+  "Venir en pleine saison des pluies sans équipement adapté, de juin à septembre, quand les pluies mensuelles dépassent 135 mm.",
+  "Supposer que tous les lieux sont ouverts à toute heure, alors qu'aucun horaire n'est connu et qu'il faut vérifier avant de se déplacer.",
+  "Planifier une journée entière de visites sans prévoir de pause : les cafés et restaurants de la liste sont pratiques pour se reposer."
+ ],
+ "quand_partir": "Les mois les plus secs vont de novembre à avril, avec moins de 25 mm de pluie par mois, ce qui convient bien aux promenades dans les parcs. Les températures maximales moyennes restent douces, de 18 °C en janvier à 25 °C en avril et en mai. De juin à septembre, les pluies sont abondantes, entre 135 et 154 mm par mois : mieux vaut éviter cette période pour les balades en plein air.",
+ "un_jour": [
+  "Matin : commencez par le Jardín principal (Parc) pour prendre le rythme du quartier.",
+  "Poursuivez par le Parque Olimpo (Parc), puis découvrez El Olimpo I (Parc) et El Olimpo II (Parc).",
+  "Déjeunez à Toks ou au Pasteko, deux restaurants mexicains de la liste.",
+  "Après-midi : promenez-vous à Las fuentes (Parc), puis à Las fuentes II (Parc).",
+  "Terminez par une pause café à Pueblito Café avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs Jardín principal (Parc), Parque Olimpo (Parc) et Del Mercado (Parc), puis dîner au Potzollcalli.",
+  "jour 2 : parcs Héroes II (Parc), Héroes III (Parc) et Héroes III (1) (Parc), puis déjeuner à Bambinos Pizza ou chez Fisher's.",
+  "jour 3 : parc Armando Neyra Chaves (Parc) et Parque Municipal la Crespa (Parc), suivis d'un café chez Starbucks, puis un dernier repas à María Argentina."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime flâner dans les parcs et découvrir une localité loin des itinéraires touristiques, avec un budget modéré.",
+ "date": "2026-12-09T23:28:33Z",
+ "modele": "claude-haiku-5-5"
+}

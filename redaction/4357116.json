@@ -1,0 +1,42 @@
+{
+ "accroche": "Gwynn Oak, ville d'environ 47 000 habitants aux États-Unis, se découvre au fil de ses nombreux parcs, de ses jardins et de quelques vestiges. C'est une étape tranquille et loin des circuits habituels, pour qui aime les espaces verts et les lieux à l'écart.",
+ "pourquoi": [
+  "Les parcs sont très nombreux, du petit square de quartier à la réserve naturelle de Burnside Park, ce qui permet de passer de nombreuses heures en plein air.",
+  "Les vestiges, comme le Spring House ou la West Arlington Water Tower, offrent des points de repère inattendus au fil de la promenade.",
+  "Le Carrie Murray Nature Center et Leakin Park City Farm permettent de rester au contact de la nature sans quitter la ville.",
+  "Le Dickeyville Historic District et le Old Streetcar Bridge Abutment rappellent le passé de la localité.",
+  "Les jardins communautaires et mémoriaux, comme le Victorine Q. Adams Memorial Garden, offrent des pauses calmes entre deux visites."
+ ],
+ "conseils": [
+  "Les lieux sont répartis sur un territoire étendu : prévoyez de vous déplacer en voiture ou de planifier vos étapes par quartier plutôt que de tout voir à pied.",
+  "Les prix sont environ 30 % plus élevés qu'en France selon l'indice disponible, donc prévoyez votre budget en conséquence.",
+  "Pour un repas plus varié qu'en restauration rapide, Giorgio's Restaurant propose pizza, cuisine italienne, sandwichs, cuisine indienne et grecque.",
+  "Pour un repas assis à l'américaine, Applebee's est une option simple.",
+  "Pour une option halal, Halal Foods figure parmi les adresses de la ville.",
+  "Pour un café ou un dessert, Dunkin' et Baskin-Robbins sont présents, et Wingstop, Panda Express, China Star et Peking Court vous offrent des alternatives rapides.",
+  "Vérifiez les horaires d'ouverture des parcs et des sites avant de partir, car ces informations ne sont pas connues ici.",
+  "Emportez un vêtement de pluie : les précipitations sont importantes toute l'année, avec un pic en juin."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans vêtements chauds, les maximales de janvier ne dépassant guère 3 °C en moyenne.",
+  "Sous-estimer les pluies de juin, le mois le plus arrosé avec 117 mm en moyenne.",
+  "Tout vouloir voir en une seule journée à pied : les sites sont dispersés dans la ville.",
+  "Supposer que tous les parcs et vestiges sont accessibles à toute heure, sans vérifier les horaires.",
+  "Se limiter à la restauration rapide, alors que quelques adresses offrent davantage de choix."
+ ],
+ "quand_partir": "Avril, mai et octobre offrent des maximales d'environ 17 à 22 °C, un bon compromis pour marcher entre parcs et ruines. Juillet est le mois le plus chaud, avec une moyenne de 30,2 °C, tandis que de décembre à février les températures moyennes restent entre 3 et 5 °C environ.",
+ "un_jour": [
+  "Matin : commencez au Carrie Murray Nature Center, puis rejoignez le Water Wheel.",
+  "Midi : déjeunez à Giorgio's Restaurant, qui propose un choix plus varié que la restauration rapide.",
+  "Après-midi : visitez le Dickeyville Historic District, puis le Old Streetcar Bridge Abutment.",
+  "Fin de journée : terminez à Burnside Park, la réserve naturelle, pour une promenade au calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et nature, avec Burnside Park, Queensbury Park et Hanlon Park, puis une pause à Leakin Park City Farm.",
+  "Jour 2 : patrimoine et vestiges, avec le Dickeyville Historic District, le Old Streetcar Bridge Abutment, le Crimea Mansion, le Spring House et la West Arlington Water Tower.",
+  "Jour 3 : jardins et nature, avec le Victorine Q. Adams Memorial Garden, l'Arlington INSPIRE Community Garden, le Carrie Murray Nature Center et le Water Wheel."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine discret et de nature urbaine, qui aime marcher, prendre son temps et sortir des sentiers touristiques.",
+ "date": "2026-12-09T14:25:06Z",
+ "modele": "claude-haiku-5-5"
+}

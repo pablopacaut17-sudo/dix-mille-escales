@@ -1,0 +1,42 @@
+{
+ "accroche": "Magong, chef-lieu du comté de Penghu, est la ville principale de l'archipel des Pescadores, à l'ouest de Taïwan. Entre musées, parcs, belvédères et cuisine de rue, elle se découvre à son propre rythme.",
+ "pourquoi": [
+  "Ville principale de l'archipel des Pescadores, elle permet de découvrir une partie de Taïwan qui se distingue nettement de l'île principale.",
+  "Les musées y sont variés, de la culture locale à la police, en passant par les fossiles, la vie quotidienne et les ressources marines, comme le 澎湖化石館 ou le 澎湖海洋資源館.",
+  "Le centre historique réunit le 媽宮城遺址 (順承門), le 施公祠 et la 中央街, qui se parcourent facilement à pied.",
+  "Les parcs urbains, comme le 光榮公園, le 千禧公園 ou le 案山濕地示範公園, offrent des pauses agréables entre deux visites.",
+  "La cuisine locale est accessible, des petits-déjeuners au 益豐豆漿店 aux fruits de mer du 阿華海鮮, en passant par les desserts glacés à base de gelée de herbe chinoise."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en chinois traditionnel. Notez les caractères ou gardez-les en photo pour les montrer aux habitants ou aux chauffeurs.",
+  "Les faits disponibles ne donnent ni horaires ni jours de fermeture : vérifiez-les sur place avant de vous déplacer vers un musée ou un parc.",
+  "Avec une quinzaine de musées et une trentaine de parcs et sites, mieux vaut choisir quelques lieux par jour que de tout viser.",
+  "Pour un petit-déjeuner rapide, le 鐘記燒餅, le 益豐豆漿店 et le 八方雲集 sont de bonnes options.",
+  "Les belvédères et sommets, comme le 大城北, le 四眼井 ou le View From Fort, méritent de bonnes chaussures et un peu d'eau.",
+  "En juillet et août, les températures maximales atteignent environ 28,5 °C : sortez tôt le matin ou en fin d'après-midi pour les visites en extérieur.",
+  "Le 澎湖大姐自助碳烤廣場 propose un format de barbecue en libre-service, pratique pour un repas convivial entre amis.",
+  "Les musées sont une bonne alternative lorsque la pluie s'invite, ce qui arrive fréquemment de mai à septembre."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, au risque de tout survoler.",
+  "Partir sans vérifier les horaires des musées et des sites, car ces informations ne figurent pas dans les données disponibles.",
+  "Négliger la saison des pluies : juin (243 mm) et août (263 mm) sont les mois les plus arrosés.",
+  "Programmer les visites en extérieur à midi en plein été, quand la chaleur est la plus forte.",
+  "Ne pas noter les noms en chinois, ce qui complique les demandes de direction ou de commande."
+ ],
+ "quand_partir": "Octobre et novembre sont des mois agréables, avec des maximales de 25,8 °C puis 23,6 °C et des pluies modérées (47 mm puis 52 mm). Février est également doux, avec 19,2 °C et 49 mm de pluie. Juin à août sont les mois les plus chauds et les plus humides, avec des maximales de 27,5 à 28,5 °C et jusqu'à 263 mm de pluie en août.",
+ "un_jour": [
+  "Matin : visite du 澎湖開拓館, puis du 篤行十村.",
+  "Midi : déjeuner au 阿華海鮮, restaurant de fruits de mer.",
+  "Après-midi : parcours du 媽宮城遺址 (順承門), du 施公祠 et de la 中央街.",
+  "Fin de journée : détente au 光榮公園, puis dîner au 馬路益燒肉飯 et dessert au 紫玉仙草."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique avec le 媽宮城遺址 (順承門), le 順承門, le 施公祠, la 中央街, le 摸乳巷 et le 尖山腳.",
+  "Jour 2 : journée des musées avec le 澎湖海洋資源館, le 澎湖化石館, le 澎湖生活博物館, le 澎湖警察文物館, le 洪根深美術館 et le 二呆藝館.",
+  "Jour 3 : belvédères et parcs avec le 大城北, le 四眼井, le 西瀛虹橋, le View From Fort, puis le 千禧公園 et le 案山濕地示範公園."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de musées, qui aime flâner dans les parcs, goûter la cuisine de rue et s'adapter au climat chaud et humide.",
+ "date": "2026-12-09T11:19:38Z",
+ "modele": "claude-haiku-5-5"
+}

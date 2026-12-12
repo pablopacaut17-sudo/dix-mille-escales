@@ -1,0 +1,40 @@
+{
+ "accroche": "Cooper's Camp est un établissement humain indien d'environ 23 000 habitants, où l'échelle reste modeste. Ses parcs (Ram Mohan, Binodini, Durga Das et Panthapara Charak Math) offrent un point de départ simple pour découvrir la ville à pied.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 23 000 habitants, où l'on peut circuler sans se sentir perdu dans l'agglomération.",
+  "Plusieurs parcs à découvrir, dont Ram Mohan Park, Binodini Park, Durga Das Park et Panthapara Charak Math, qui donnent un fil conducteur à la visite.",
+  "Un niveau de prix nettement inférieur à celui de la France, de l'ordre de 30 % selon l'indicateur disponible.",
+  "Une saison sèche de novembre à février, avec des températures maximales modérées, plus confortable pour marcher dans les parcs."
+ ],
+ "conseils": [
+  "Visez la période de novembre à février : les pluies y restent faibles, entre 11 et 23 mm par mois, et les maxima se situent entre 24,6 et 30,2 °C.",
+  "De mars à mai, la chaleur monte vite, avec des maxima qui dépassent 35 °C dès mars et atteignent 38,7 °C en avril. Sortez tôt le matin ou en fin de journée, et emportez de l'eau.",
+  "De juin à septembre, la saison des pluies concentre l'essentiel des précipitations, avec un pic de 342 mm en juillet. Prévoyez un imperméable et des chaussures qui sèchent vite.",
+  "Organisez vos journées autour des parcs plutôt qu'autour de monuments, puisque ce sont les seuls lieux recensés dans les données disponibles.",
+  "Les horaires d'ouverture des parcs ne figurent pas dans les données : renseignez-vous sur place avant de vous déplacer.",
+  "Certains noms de parcs apparaissent plusieurs fois dans les sources. Vérifiez sur place les appellations exactes pour ne pas confondre deux lieux.",
+  "Les informations sur les transports ne sont pas fournies ici : demandez localement les options disponibles pour vous rendre d'un parc à l'autre.",
+  "Le budget sur place peut être sensiblement plus bas qu'en France : évaluez vos dépenses en fonction des prix locaux plutôt qu'en les comparant aux tarifs français."
+ ],
+ "a_eviter": [
+  "Venir en pleine mousson, de juin à septembre, surtout en juillet, quand il tombe jusqu'à 342 mm de pluie.",
+  "Visiter en avril sans précaution, mois le plus chaud avec une température maximale moyenne de 38,7 °C.",
+  "Attendre de Cooper's Camp une offre de sites majeurs : les données disponibles ne citent que des parcs.",
+  "Construire un planning à la minute près : les horaires d'ouverture ne sont pas connus d'après ces faits."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus favorables, avec peu de pluie et des maxima entre 24,6 et 30,2 °C. La chaleur s'installe ensuite de mars à mai, avant une saison des pluies qui culmine en juillet, à 342 mm.",
+ "un_jour": [
+  "Matin : commencer par Ram Mohan Park, avant que la chaleur ne devienne forte, surtout en saison chaude.",
+  "Fin de matinée : rejoindre Binodini Park pour une seconde étape dans la ville.",
+  "Après-midi : poursuivre vers Durga Das Park.",
+  "Fin de journée : terminer à Panthapara Charak Math pour clore la visite."
+ ],
+ "trois_jours": [
+  "jour 1 : Ram Mohan Park le matin, puis Binodini Park dans l'après-midi, en gardant une marge en cas de chaleur ou de pluie selon la saison.",
+  "jour 2 : Durga Das Park, puis Panthapara Charak Math, en prenant le temps de comparer les deux lieux.",
+  "jour 3 : revenir au parc qui vous a le plus plu à un autre moment de la journée, et garder une demi-journée libre pour les imprévus, les données ne recensant pas d'autres lieux."
+ ],
+ "pour_qui": "Le voyageur patient, qui aime flâner dans les parcs, s'organise volontiers sur place et souhaite découvrir une ville peu documentée plutôt que de suivre un parcours de sites majeurs.",
+ "date": "2026-12-09T22:37:23Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,39 @@
+{
+ "accroche": "Chmistâr est une ville libanaise d'environ 30 000 habitants, dont les données disponibles portent surtout sur le climat et le coût de la vie. Les informations vérifiées sur ses lieux précis sont encore limitées, ce qui invite à préparer son séjour avec soin et à se renseigner sur place.",
+ "pourquoi": [
+  "Le coût de la vie y est nettement plus bas qu'en France : le niveau des prix est d'environ la moitié de celui de la France selon l'indice disponible.",
+  "Avec 30 000 habitants, la ville offre un rythme plus calme qu'une grande agglomération, et se découvre facilement à pied.",
+  "Le climat reste doux une grande partie de l'année : les températures maximales sont autour de 14 à 17 °C de décembre à mars, et autour de 20 à 25 °C en avril, mai, octobre et novembre.",
+  "Pour qui souhaite découvrir le Liban en dehors des grands axes touristiques, une ville de taille moyenne offre une approche plus proche du quotidien local."
+ ],
+ "conseils": [
+  "Vérifiez avant le départ les lieux à visiter, leurs horaires et les moyens de transport, car les données dont nous disposons ne les détaillent pas et ces informations évoluent.",
+  "Renseignez-vous auprès de votre hébergement ou de sources locales : les habitants et les professionnels de l'accueil sont les meilleurs guides pour organiser vos journées.",
+  "En été, emportez des vêtements légers et une protection solaire : en juillet et août, les maximales dépassent 29 °C et les précipitations sont presque nulles.",
+  "En hiver, prévoyez des vêtements chauds et imperméables : janvier est le mois le plus arrosé, avec environ 115 mm de pluie en moyenne.",
+  "Pour les activités en extérieur par temps chaud, privilégiez le matin ou la fin de journée, quand la température est plus supportable.",
+  "Gardez toujours un moyen de paiement de secours et vérifiez à l'avance les modes de paiement acceptés, les données disponibles ne les précisant pas.",
+  "Consultez les conseils aux voyageurs publiés par les autorités de votre pays avant de partir au Liban."
+ ],
+ "a_eviter": [
+  "Partir sans itinéraire préparé : les informations disponibles ne permettent pas d'organiser toute la visite à distance, mieux vaut s'informer sur place.",
+  "Venir en plein été sans adapter son emploi du temps à la chaleur, les maximales atteignant près de 30 °C en juillet et août.",
+  "Sous-estimer la saison des pluies : de novembre à février, les précipitations sont régulières, avec entre 56 et 115 mm par mois.",
+  "Se fier uniquement à ce guide pour les adresses et horaires : ces détails n'ont pas été vérifiés et doivent être confirmés avant la visite."
+ ],
+ "quand_partir": "Les normales placent la saison la plus sèche de mai à octobre, avec des pluies faibles en mai et en juillet-août. Juillet et août sont les mois les plus chauds, autour de 30 °C, tandis que avril-mai et octobre offrent des températures plus confortables pour marcher, entre 20 et 25 °C environ.",
+ "un_jour": [
+  "Matin : marchez dans la ville pour en saisir le rythme, de préférence tôt, lorsque la chaleur est encore douce en été.",
+  "Midi : déjeunez dans une adresse que vous aurez choisie avec l'aide de votre hébergement ; les prix, environ deux fois moins élevés qu'en France, rendent le repas facile à budgéter.",
+  "Après-midi : consacrez-le à un lieu que vous aurez repéré à l'avance, en vérifiant ses horaires d'ouverture et l'accès avant de partir.",
+  "Fin de journée : rentrez vous reposer, puis profitez de la fraîcheur du soir pour une promenade à pied, en restant attentif aux conseils locaux."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première découverte à pied du quartier où vous logez, pour prendre vos repères et vous renseigner auprès de votre hébergement.",
+  "jour 2 : journée d'exploration de la ville et de ses environs proches, avec des lieux choisis après vérification des horaires et des moyens de transport.",
+  "jour 3 : rythme libre, consacré aux lieux qui vous auront le plus intéressé, puis préparation du départ en tenant compte des conditions climatiques du moment."
+ ],
+ "pour_qui": "Le voyageur curieux et autonome, qui aime découvrir une ville de taille moyenne à un coût modéré, s'informer sur place et construire son propre itinéraire.",
+ "date": "2026-12-09T17:21:36Z",
+ "modele": "claude-haiku-5-5"
+}

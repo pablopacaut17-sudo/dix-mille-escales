@@ -1,0 +1,42 @@
+{
+ "accroche": "Assis Chateaubriand est une municipalité de l'État du Paraná, au Brésil, fondée en 1966 et comptant environ 33 000 habitants. C'est une ville de taille modeste, qui se découvre à pied, de place en place et de parc en parc.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se parcourt sans grande distance entre ses places et ses parcs.",
+  "Une succession de places (Praça Tiradentes, Praça Paris, Praça do Panorama, Praça da Bíblia) où faire des pauses calmes.",
+  "Une Trilha et un Horto florestal, pour s'éloigner des rues et marcher un peu.",
+  "Une restauration variée, du sushi japonais aux burgers, en passant par les espetinhos et les cafés.",
+  "Des prix qui, selon l'indice disponible, s'établissent en moyenne à environ 60 % du niveau français."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture et les adresses précises ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "La Praça Paris apparaît deux fois dans les sources : il s'agit probablement du même lieu, à confirmer sur place.",
+  "La Paróquia Nossa Senhora Do Carmo est répertoriée comme musée : renseignez-vous directement sur ses heures de visite.",
+  "Chez Akoki Sushi, la livraison est possible, ce qui permet de dîner sans se déplacer après une longue journée de marche.",
+  "Les prix étant nettement plus bas qu'en France, les repas et les courses se budgétisent facilement.",
+  "Prévoyez de l'eau pour les longues marches entre les places, les températures maximales avoisinant 30 °C une bonne partie de l'année.",
+  "Pour la chaleur, sortez tôt le matin ou en fin de journée, et profitez des parcs ombragés pour alterner visites et pauses.",
+  "Surveillez les prévisions avant de partir : les pluies sont abondantes d'octobre à janvier."
+ ],
+ "a_eviter": [
+  "Venir en octobre sans prévoir la pluie, puisque c'est le mois le plus arrosé (185 mm).",
+  "Planifier de longues sorties en plein après-midi, quand les températures restent proches de 30 °C.",
+  "Compter sur des horaires précis : ils ne figurent pas dans nos données et peuvent changer.",
+  "Considérer la liste des lieux comme exhaustive : elle est indicative et contient au moins un doublon.",
+  "Partir sans prévoir de quoi s'orienter, faute de plan détaillé dans nos données."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus frais, avec des maximales autour de 21 à 22 °C, et figurent parmi les moins pluvieux (74 mm en juillet et en août). De décembre à mars, les températures dépassent souvent 30 °C et les précipitations restent élevées, jusqu'à 175 mm en décembre. Pour marcher confortablement entre les places et les parcs, le milieu de l'année est le plus agréable.",
+ "un_jour": [
+  "Matinée : commencer par la Praça Tiradentes, puis rejoindre la Praça Paris.",
+  "Fin de matinée : visiter la Paróquia Nossa Senhora Do Carmo, répertoriée comme musée (vérifier les horaires).",
+  "Après-midi : marcher jusqu'au Horto florestal, puis suivre la Trilha pour sortir des rues.",
+  "Fin de journée : monter à la Praça do Panorama, puis dîner au Restaurante Maravilha ou au Sul Minas."
+ ],
+ "trois_jours": [
+  "jour 1 : Praça Tiradentes et Praça Paris le matin, pause au Café, puis dîner à Calarrary Lanches pour une option simple et rapide.",
+  "jour 2 : Paróquia Nossa Senhora Do Carmo, puis Praça da Bíblia et Praça dos Trabalhadores, avec un déjeuner au Restaurante Maravilha.",
+  "jour 3 : Horto florestal et Trilha en matinée, Praça das Américas et Praça São Francisco l'après-midi, avant de finir par la Praça do Panorama et un dîner à l'Insane burguer."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime découvrir une ville brésilienne de taille modeste à pied, se poser dans les parcs et goûter une cuisine simple à petit budget.",
+ "date": "2026-12-09T16:34:28Z",
+ "modele": "claude-haiku-5-5"
+}

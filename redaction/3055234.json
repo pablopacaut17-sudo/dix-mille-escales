@@ -1,0 +1,42 @@
+{
+ "accroche": "Quartier du 3e arrondissement de Budapest, Békásmegyer déroule ses sommets, ses grottes et ses jardins loin des itinéraires habituels. Pour qui aime marcher, grimper aux sommets et prendre le temps d'un repas local, le quartier vaut le détour.",
+ "pourquoi": [
+  "Les sommets du Kő-hegy, du Péter-hegy et du Monalovac offrent des balades en hauteur qui sortent du quotidien urbain.",
+  "Le réseau de grottes, du Róka-hegyi Kristály-barlang à l'Amfiteátrum-barlang en passant par le Papp Ferenc-barlang, fait de l'exploration souterraine l'une des grandes activités du quartier.",
+  "Les mémoriaux et sites historiques, comme la Kálvária, le Kissing temploma ou le site archéologique du kút, donnent une profondeur particulière à la promenade.",
+  "Le niveau des prix est inférieur à celui de la France, à environ 68 % de celui de l'Hexagone, ce qui rend les repas et les pauses plus accessibles.",
+  "La cuisine régionale est bien représentée parmi les adresses citées, de l'E-mese Büfé au Schieszl Vendéglő és Borház 1896."
+ ],
+ "conseils": [
+  "Prévoyez des chaussures de marche : les sommets et les accès aux grottes supposent du terrain en pente.",
+  "Combinez sommets et grottes dans une même demi-journée, en gardant de l'énergie pour les descentes.",
+  "Vérifiez les horaires et les conditions d'accès des grottes et des sites avant de partir, car ces informations ne figurent pas dans notre liste.",
+  "Notez le nom exact des lieux en hongrois avant le départ, ce qui facilitera les recherches et les demandes sur place.",
+  "Pour une pause en famille, le Csodák Palotája et le Napkör figurent parmi les sites à voir.",
+  "Les jardins, comme le Szent István kertje ou le Klisovác Kert, se prêtent bien à une halte entre deux balades.",
+  "Les maisons de quartier, comme le Békásmegyeri Közösségi Ház (Galerie), offrent un aperçu de la vie locale.",
+  "Si vous n'avez pas envie de cuisine régionale, les burgers et pizzas du Don Pepe ou du Duna Cafe Grill and Drink Bar constituent une alternative.",
+  "Pour une pause sucrée, le Sík cukrászda est cité parmi les cafés du quartier."
+ ],
+ "a_eviter": [
+  "Partir sans itinéraire ni vérification des horaires des grottes et des sites.",
+  "Sous-estimer la pente des sommets, surtout en mai, mois le plus arrosé avec 84 mm de pluie en moyenne.",
+  "Ne manger que dans les enseignes de restauration rapide alors que plusieurs adresses régionales sont citées.",
+  "Enchaîner les lieux sans prévoir le temps de déplacement entre sommets, grottes et jardins."
+ ],
+ "quand_partir": "Juin et septembre offrent un bon compromis : juin affiche une température maximale moyenne de 27,5 °C pour 49 mm de pluie sur 6 jours, et septembre 23,2 °C pour 66 mm sur 9 jours. Juillet est le mois le plus chaud, avec 29,5 °C en moyenne, tandis que janvier, avec 5,6 °C, est le plus frais. Mai est le mois le plus pluvieux, avec 84 mm sur 12 jours.",
+ "un_jour": [
+  "Matin : montée au Kő-hegy ou au Péter-hegy pour profiter des sommets.",
+  "Midi : repas régional au Schieszl Vendéglő és Borház 1896.",
+  "Après-midi : visite de la Róka-hegyi Kristály-barlang ou de la Róka-hegyi-barlang.",
+  "Fin de journée : pause sucrée au Sík cukrászda."
+ ],
+ "trois_jours": [
+  "jour 1 : Kálvária, puis Kálvária kezdete et Kálvária vége, suivis du Kő-hegy, avant un dîner au Schieszl Vendéglő és Borház 1896.",
+  "jour 2 : exploration des grottes Róka-hegyi Poros-barlang, Szophoklész-barlang et Papp Ferenc-barlang, puis temps libre au Csodák Palotája l'après-midi.",
+  "jour 3 : jardins et culture avec le Szent István kertje, le Klisovác Kert et le Jós utcai közösségi kert, la visite du Német Nemzetiségi Tájház (Musée), et une dernière étape à l'Aquincum forrásszentély."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime marcher, explorer les grottes et les sites historiques, et qui apprécie les quartiers hors des circuits classiques ainsi que la cuisine régionale.",
+ "date": "2026-12-09T16:54:23Z",
+ "modele": "claude-haiku-5-5"
+}

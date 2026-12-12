@@ -1,0 +1,42 @@
+{
+ "accroche": "Ginowan est une ville de près de 100 000 habitants au centre de l'île d'Okinawa, où les vestiges préhistoriques côtoient les traces de la Seconde Guerre mondiale et des installations militaires américaines qui occupent encore près d'un tiers de son territoire. Elle se découvre à pied, au fil de grottes, de musées et de mémoriaux.",
+ "pourquoi": [
+  "Le territoire de la ville garde des traces très anciennes : des ossements humains datés d'environ 18 000 ans ont été découverts dans la grotte d'Ōyama en 1964.",
+  "Plus de soixante-dix sites archéologiques de la période Kaizuka y ont été recensés, dont l'amas coquillier d'Ōyama, classé site historique national.",
+  "Ginowan est aussi une ville de mémoire, avec plusieurs mémoriaux et ruines de la bataille d'Okinawa, dont le site de Maeda, connu sous le nom de Hacksaw Ridge.",
+  "La ville est liée à Satto, roi de Chūzan à la fin du XIVe siècle, originaire de Mashiki (à l'époque Jana), et de nombreux sites rappellent sa famille.",
+  "Les prix y sont un peu plus bas qu'en France, avec un indice de 0,847 par rapport à la France."
+ ],
+ "conseils": [
+  "Prévoyez une journée pour les sites d'archéologie et de mémoire, car ils sont dispersés dans la ville et se visitent plus facilement en voiture ou en taxi.",
+  "Visitez la grotte de Ōyama et le site de Ōyama Mayā-gama, qui sont deux lieux distincts, pour ne pas confondre les découvertes préhistoriques de 1964 avec les fouilles plus récentes.",
+  "Commencez par le Musée de la ville de Ginowan et le Musée du centre de documentation de la culture enfouie avant de partir sur le terrain : les explications vous aideront à lire les sites.",
+  "Renseignez-vous avant de partir sur les horaires d'ouverture de chaque musée et site, qui ne figurent pas dans ces informations.",
+  "Le Musée Sakima ou la Fondation Sakima, appelé ici Sakima Art Museum, réunit des collections d'art à deux pas des autres sites culturels de la ville.",
+  "Les parcs de la ville, comme le parc Kisaragi, le parc Yamanouchibaru ou le parc Ikoi, offrent des pauses agréables entre deux visites.",
+  "Pour manger à petit prix, les chaînes comme Matsuya, Hottomotto, CoCo Ichibanya ou Gusto sont nombreuses ; pour une ambiance plus locale, essayez un izakaya comme Pippi ou Kuchi Park.",
+  "Les amateurs de ramen trouveront plusieurs adresses dans la ville, dont Ramen Sapporo-ya et Ramen Oikaze Maru, et les amateurs de cuisine coréenne pourront goûter à Ryukyu Heat."
+ ],
+ "a_eviter": [
+  "Ne venez pas sans vérifier les horaires des musées et des sites, car ces informations ne sont pas disponibles ici.",
+  "Ne comptez pas découvrir la ville en un seul après-midi : les sites sont éparpillés sur un territoire qui compte encore de nombreuses grottes non fouillées.",
+  "Évitez de traiter les mémoriaux de la bataille comme de simples curiosités : plusieurs d'entre eux sont des lieux de recueillement, comme la stèle de la paix du site de Maeda.",
+  "Ne partez pas en plein été sans protection, car les températures moyennes maximales dépassent 29 °C de juillet à septembre."
+ ],
+ "quand_partir": "Les mois les moins arrosés sont janvier (69 mm), décembre (72 mm) et février (59 mm), avec des maximales autour de 19 à 21 °C, ce qui permet de marcher entre les sites sans trop de chaleur. Juin est le mois le plus pluvieux, avec 311 mm, et juillet à septembre sont les plus chauds, avec des maximales de 29 à 30 °C. L'automne, en octobre et novembre, offre un bon compromis avec des températures encore douces.",
+ "un_jour": [
+  "Matin : visite de la grotte de Ōyama, où ont été trouvés les ossements humains datés d'environ 18 000 ans.",
+  "Midi : déjeuner dans un restaurant de ramen ou une chaîne rapide du centre de la ville.",
+  "Début d'après-midi : visite du Musée de la ville de Ginowan (宜野湾市立博物館) et du Musée du centre de documentation de la culture enfouie.",
+  "Fin d'après-midi : promenade au parc Ikoi (いこいの市民パーク) puis découverte du mémorial de la paix de Maeda (前田高地平和之碑).",
+  "Soirée : dîner dans un izakaya comme Pippi (ピッピ) ou Kuchi Park (クチパーク)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte de l'histoire ancienne avec la grotte de Ōyama (大山洞穴), le site d'Ōyama Mayā-gama (大山マヤーガマ洞穴遺跡), le Centre de documentation de la culture enfouie et le Musée de la ville de Ginowan, puis dîner au restaurant de ramen Ramen Sapporo-ya (ラーメン札幌や).",
+  "Jour 2 : Journée consacrée à la mémoire de la guerre avec le site de Maeda (前田高地), la stèle de la paix (前田高地平和之碑), la chapelle Kyōto no tō (京都の塔), les ruines du blockhaus japonais (日本軍トーチカ跡) et les marques de balles sur le mur (弾痕塀), puis visite du Musée Sakima (佐喜真美術館).",
+  "Jour 3 : Détente et lien avec Satto, avec le parc Yamanouchibaru (山内原公園), le parc Kisaragi (きさらぎ児童公園) et le parc Urasoe (浦添大公園), puis visite du Musée du château de Urasoe et de Yōdore (浦添グスク・ようどれ館) pour approfondir l'histoire du roi Satto."
+ ],
+ "pour_qui": "Ginowan plaira surtout aux voyageurs curieux d'archéologie et d'histoire, qui acceptent de se déplacer d'un site à l'autre pour comprendre la préhistoire et la mémoire de la bataille d'Okinawa.",
+ "date": "2026-12-09T09:41:56Z",
+ "modele": "claude-haiku-5-5"
+}

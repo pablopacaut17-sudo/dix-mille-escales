@@ -1,0 +1,41 @@
+{
+ "accroche": "Qīdar est une ville iranienne d'environ 35 000 habitants, où les parcs urbains et un monument dédié au prophète Qidar rythment la visite. Les étés y sont chauds et les hivers frais, ce qui fait du printemps et de l'automne les saisons les plus agréables pour flâner.",
+ "pourquoi": [
+  "Qīdar compte une dizaine de parcs urbains, dont le Parc Shahr (پارک شهر) et le Parc Mohammadiyeh (پارک محمدیه), qui offrent des pauses agréables au cœur de la ville.",
+  "Le sanctuaire Bagheh-ye Qeydar Nabi (بقعه قیدار نبی), classé comme monument dans les données, est le principal point d'intérêt architectural et historique de la ville.",
+  "La ville permet une découverte à taille humaine, avec des parcs, un monument et une offre de restaurants variée sur un espace restreint.",
+  "La cuisine locale se goûte dans des établissements aux spécialités variées, du kebab (Hasan Kababi, حسن کبابی) aux glaces du Bastani Gilas (بستنی گیلاس).",
+  "Qīdar sort des itinéraires les plus fréquentés et offre un contact direct avec le quotidien d'une ville iranienne de taille moyenne."
+ ],
+ "conseils": [
+  "Notez les noms de lieux en écriture persane, car les données ne fournissent que ces formes ; les montrer à un habitant ou à un chauffeur évite bien des malentendus.",
+  "Le sanctuaire est mentionné sous le nom بقعه قیدار نبی ; c'est sa désignation à retenir pour le retrouver ou le demander.",
+  "Le nom Khorramshahr (خرمشهر) apparaît deux fois dans les données pour des parcs : vérifiez sur place lequel correspond à votre recherche avant de vous déplacer.",
+  "Pour le déjeuner, plusieurs restaurants proposent des salles (تالار) en plus du service de table ; la mention « Ghaem » figure sous deux formes (رستوران و تالار قائم et رستوران قائم), à distinguer.",
+  "Pour une pause rapide, Khorshid Khanum (فست فود و کافی شاپ خورشید خانوم) combine restauration rapide et café.",
+  "Les parcs se visitent facilement entre deux étapes : prévoyez-les pour les heures fraîches, les journées chaudes de l'été y étant moins agréables.",
+  "En été, les températures maximales dépassent souvent 29 °C de juin à septembre : planifiez les visites extérieures tôt le matin ou en fin de journée.",
+  "Les mois d'avril et de novembre sont les plus pluvieux, avec des précipitations supérieures à 40 mm : prévoyez un plan B couvert si vous venez à ces périodes."
+ ],
+ "a_eviter": [
+  "Éviter de programmer les visites des parcs en plein après-midi estival, quand les maximales atteignent 31 à 32 °C en juillet et août.",
+  "Ne pas se fier au seul nom Khorramshahr pour identifier un parc, puisque deux entrées portent ce nom dans les données.",
+  "Ne pas venir en plein hiver sans préparation : les maximales descendent autour de 2 à 5 °C en janvier et février.",
+  "Ne pas oublier de noter les noms en persan avant de partir, les données ne donnant pas de version en alphabet latin pour les lieux."
+ ],
+ "quand_partir": "Les mois les plus doux sont mai et septembre-octobre, avec des maximales entre 19 et 26 °C et des pluies modérées. L'été (juin à août) dépasse régulièrement 29 °C, tandis que l'hiver reste frais, avec des maximales autour de 3 °C en janvier et février. Le mois d'avril est le plus arrosé de l'année, avec 47 mm de pluie en moyenne.",
+ "un_jour": [
+  "Commencer par le Parc Shahr (پارک شهر), puis rejoindre le Parc Shohada (پارک شهدا) pour une pause au calme.",
+  "Visiter le sanctuaire Bagheh-ye Qeydar Nabi (بقعه قیدار نبی), le monument le plus important de la ville.",
+  "Déjeuner au restaurant Sina (رستوران سینا) ou au restaurant Ghaem (رستوران قائم), selon l'ambiance recherchée.",
+  "Terminer l'après-midi au Parc Mohammadiyeh (پارک محمدیه), avant une glace au Bastani Gilas (بستنی گیلاس)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte des parcs du centre, Parc Shahr (پارک شهر), Parc Laleh (پارک لاله) et Bustan-e Laleh (بوستان لاله), avec un déjeuner au restaurant Mehr Yaran (رستوران و تالار مهر یاران).",
+  "Jour 2 : Visite du sanctuaire Bagheh-ye Qeydar Nabi (بقعه قیدار نبی), puis du Parc Nahzat-e Melli Maskan (نهضت ملی مسکن), et dîner au restaurant Sadaf (رستوران و تالار صدف).",
+  "Jour 3 : Parcs Shohada (پارک شهدا) et Mohammadiyeh (پارک محمدیه), suivis d'une pause au Khorshid Khanum (فست فود و کافی شاپ خورشید خانوم) et d'un dernier kebab chez Hasan Kababi (حسن کبابی)."
+ ],
+ "pour_qui": "Qīdar conviendra surtout au voyageur curieux de la vie urbaine iranienne hors des grands axes, qui aime les parcs, les rencontres simples et les petites tables locales.",
+ "date": "2026-12-09T16:13:27Z",
+ "modele": "claude-haiku-5-5"
+}

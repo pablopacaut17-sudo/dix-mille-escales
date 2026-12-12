@@ -1,0 +1,42 @@
+{
+ "accroche": "Severnyy est une ville russe d'environ 200 000 habitants, où parcs, musées et mémoriaux se succèdent à un rythme qui se prête à la flânerie. Les prix y sont nettement plus bas qu'en France, puisque le niveau général se situe à environ 46 % de celui de l'Hexagone.",
+ "pourquoi": [
+  "La ville compte plusieurs parcs à parcourir sans hâte, dont le parc Лианозовский ПКиО, le parc Чермянка et le square П. И. Долгова.",
+  "Les mémoriaux sont nombreux et variés, du monument à Циолковский à la sculpture « Скорбящая мать », en passant par les hommages aux équipages du dirigeable В-6.",
+  "Les musées offrent une porte d'entrée sur l'histoire locale et scientifique, avec le musée de la culture slave Константин Васильев, le musée du MFTI et le musée historico-artistique de Dolgoprudny.",
+  "Le coût de la vie est nettement inférieur à celui de la France, ce qui rend les repas et les cafés très abordables.",
+  "La restauration est variée, des fruits de mer de Моремания à la cuisine japonaise de Якитория, en passant par les cafés et les pizzerias."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en russe : notez-les en cyrillique sur votre téléphone pour pouvoir les montrer aux passants ou aux chauffeurs.",
+  "Les parcs et les mémoriaux sont dispersés dans la ville : regroupez vos visites par secteur plutôt que de revenir sans cesse au même point.",
+  "Le parc Лианозовский associe un espace aménagé et une réserve paysagère, « Лианозовский » : prévoyez de quoi marcher, car les deux se visitent facilement dans la même demi-journée.",
+  "Pour une pause, les cafés ne manquent pas : Cofix, Шоколадница, Do.Bro Coffee et Кофе 18+ proposent aussi du café à emporter.",
+  "Les enseignes de restauration rapide sont très présentes, notamment Бургер Кинг, qui apparaît à plusieurs reprises dans les adresses recensées ; c'est une solution simple pour un repas rapide entre deux visites.",
+  "Les enfants apprécieront probablement le Сказочный поезд, l'un des sites les plus directement tournés vers eux dans la liste.",
+  "Les horaires d'ouverture des musées, parcs et restaurants ne figurent pas dans nos informations : vérifiez-les sur place avant de vous déplacer.",
+  "Pour se repérer, le Дом Германа, le Дом Банзы et les Остатки ворот хозяйственного двора sont des sites faciles à associer à une même promenade."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les lieux sont répartis dans la ville et les trajets prennent du temps.",
+  "Venir en plein hiver sans équipement adapté, car les températures maximales de janvier et de février restent négatives (environ -4 °C).",
+  "Sous-estimer la pluie en automne : octobre compte 14 jours de pluie et décembre 15, ce qui peut écourter les visites en extérieur.",
+  "Compter sur la lecture des enseignes en alphabet latin : l'essentiel des noms est en cyrillique.",
+  "Se fier à des horaires supposés : ils ne figurent pas dans nos informations et doivent être confirmés localement."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus chauds, avec des maximales de 23 à 26 °C, mais ce sont aussi les plus arrosés, juillet étant le mois le plus pluvieux (74 mm sur 12 jours). Mai et septembre offrent un compromis agréable, avec des maximales autour de 17 °C ; septembre ne reçoit que 40 mm de pluie sur 8 jours. L'hiver, de novembre à mars, est froid, avec des maximales négatives de décembre à février.",
+ "un_jour": [
+  "Matin : promenade au parc Лианозовский ПКиО, puis à la réserve paysagère « Лианозовский ».",
+  "Midi : visite du musée du MFTI (Музей МФТИ), ou du musée historico-artistique de Dolgoprudny (Долгопрудненский историко-художественный музей).",
+  "Après-midi : découverte de la pivoine... pardon, de la brasserie du domaine d'Altoufievo (Пивоварня усадьбы Алтуфьево), puis de la Maison de Herman (Дом Германа).",
+  "Soir : dîner chez Моремания pour les fruits de mer, ou chez Якитория pour la cuisine japonaise."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et nature. Matinée au parc Лианозовский ПКиО et à la réserve « Лианозовский », puis le parc Чермянка et le square П. И. Долгова dans l'après-midi.",
+  "Jour 2 : musées et mémoriaux. Visite du musée de la culture slave Константин Васильев, du musée du MFTI et du musée de Dolgoprudny, complétée par les mémoriaux à Циолковский, aux créateurs de la technique des fusées, à la « Скорбящая мать » et aux « Павшим в боях за Родину ».",
+  "Jour 3 : sites et tables. Découverte du Сказочный поезд, de la Maison de Banza (Дом Банзы), de la Maison de Herman et des vestiges des portes de la cour économique, puis dîner au Маэстро, qui propose une cuisine internationale, ou chez Фьюжн Экспресс, avant un café chez Кофе 18+."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de sciences et de mémoire, qui aime flâner dans les parcs, prendre son temps dans les musées et goûter une cuisine variée à petit budget.",
+ "date": "2026-12-09T08:15:29Z",
+ "modele": "claude-haiku-5-5"
+}

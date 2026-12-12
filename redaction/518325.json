@@ -1,0 +1,43 @@
+{
+ "accroche": "Novopokrovskaya est une stanitsa de près de 19 000 habitants, fondée en 1827, qui se parcourt à pied en une journée. Ses lieux de mémoire, ses musées et ses cafés offrent une façon simple de découvrir la vie d'une petite ville du sud de la Russie.",
+ "pourquoi": [
+  "Le village a été fondé en 1827, et son histoire se lit dans ses musées et ses monuments.",
+  "Le Musée littéraire et historique A. A. Pervencev donne un aperçu de la vie locale et de ses écrivains.",
+  "Les mémoriaux aux soldats d'Afghanistan et à Lénine, ainsi que la Flamme éternelle, rassemblent les lieux de commémoration de la ville en un même parcours.",
+  "Les cafés proposent une cuisine régionale, dont la cuisine du Kouban, ainsi que des pizzas.",
+  "Les prix y sont nettement plus bas qu'en France : selon l'indice fourni, ils atteignent environ 46 % du niveau français."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en alphabet cyrillique (par exemple « Вечный огонь » pour la Flamme éternelle) : c'est plus simple pour demander son chemin, montrer une adresse à un chauffeur ou chercher sur une carte.",
+  "Les faits disponibles ne donnent pas les horaires d'ouverture des musées ni des cafés : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Pour manger local, commencez par la cuisine du Kouban au café Kubanskaya kukhnya, puis essayez le café Rus ou le café Umka selon votre humeur.",
+  "Si vous aimez les pizzas, le café S.A.V.A est la référence signalée dans les faits, à côté de ses autres propositions.",
+  "Prévoyez une tenue adaptée à la saison : l'écart de température entre l'hiver et l'été est très important.",
+  "Prenez le temps de flâner entre les monuments : la ville est assez petite pour que l'on passe d'un lieu à l'autre à pied.",
+  "Un budget modéré suffit pour se restaurer et visiter, puisque les prix sont en moyenne bien inférieurs à ceux de France.",
+  "Les lieux de mémoire demandent du respect : c'est un bon réflexe de les visiter calmement, en prenant le temps de lire les inscriptions."
+ ],
+ "a_eviter": [
+  "Venir sans avoir vérifié les horaires d'ouverture des musées et des cafés, qui ne figurent pas dans nos données.",
+  "Partir en plein été sans prévoir la chaleur : les températures maximales moyennes dépassent 32 °C en juillet et août.",
+  "Sous-estimer l'hiver : en janvier, la température maximale moyenne n'atteint que 1,6 °C.",
+  "Choisir mai ou juin sans parapluie : ce sont les mois les plus arrosés, avec environ 63 mm et 62 mm de pluie.",
+  "Chercher une offre urbaine dense comme dans une grande ville : Novopokrovskaya compte environ 19 000 habitants."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux de la fin du printemps et de l'automne, quand les températures maximales restent douces, entre 17 °C et 23 °C environ en avril-mai et en octobre. Juillet et août sont les plus chauds, avec des maxima moyens autour de 32 °C, et décembre à février les plus froids, avec des maxima proches de 2 à 4 °C. Mai et juin sont les mois les plus pluvieux, alors que septembre et avril le sont moins.",
+ "un_jour": [
+  "Matin : visite du Musée littéraire et historique A. A. Pervencev, qui présente l'histoire locale et la figure de cet écrivain.",
+  "Midi : déjeuner au café Kubanskaya kukhnya pour goûter la cuisine du Kouban.",
+  "Début d'après-midi : recueillement au Mémorial aux soldats d'Afghanistan, puis au Mémorial de Lénine.",
+  "Fin d'après-midi : passage par le Musée municipal, simplement désigné « Musée » dans nos données, puis par la Flamme éternelle.",
+  "Soir : dîner au café Oasis ou au café Rus."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Musée littéraire et historique A. A. Pervencev, puis déjeuner au café Kubanskaya kukhnya, et l'après-midi promenade vers le Mémorial aux soldats d'Afghanistan et le Mémorial de Lénine.",
+  "Jour 2 : visite du Musée, puis de la Flamme éternelle, avec une pause dans le café Emelya ou le café Umka pour un moment plus calme entre deux visites.",
+  "Jour 3 : temps libre pour revenir sur les lieux préférés, dîner au café S.A.V.A ou au café Oasis, et flâner dans la stanitsa à votre rythme."
+ ],
+ "pour_qui": "Ce village conviendra surtout aux voyageurs curieux d'histoire et de vie locale, qui aiment les petites villes calmes, les lieux de mémoire et les tables simples loin des circuits touristiques.",
+ "date": "2026-12-10T00:20:40Z",
+ "modele": "claude-haiku-5-5"
+}

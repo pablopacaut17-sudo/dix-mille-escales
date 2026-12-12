@@ -1,0 +1,44 @@
+{
+ "accroche": "Tallinn-Nord, ou Põhja-Tallinn, s'étend de la gare de Tallinn-Baltique jusqu'à la péninsule de Kopli, et concentre une grande densité de musées et de galeries. C'est un quartier à parcourir à pied, entre expositions, cafés et restaurants.",
+ "pourquoi": [
+  "Le quartier compte un grand nombre de musées, de la Musée de l'histoire estonienne aux musées consacrés à l'occupation et au KGB, ce qui permet de prendre la mesure de l'histoire du pays en quelques jours.",
+  "Les amateurs d'art trouveront une offre variée de galeries, de Alla gallery à Kai kunstikeskus en passant par Vene Ikooni Galerii, dont les parcours restent faciles à enchaîner.",
+  "La Fotografiska et le Fotomuuseum offrent une belle entrée dans la photographie pour qui s'intéresse à l'image.",
+  "Le quartier se découvre à pied depuis la gare de Tallinn-Baltique, ce qui en fait une base pratique pour explorer la ville sans transport.",
+  "Les prix y sont un peu plus bas qu'en France (indice de 0,863 par rapport à la France), ce qui laisse de la marge pour les repas et les entrées."
+ ],
+ "conseils": [
+  "Commencez votre visite à la gare de Tallinn-Baltique (Balti Jaam), point de départ naturel de l'arrondissement, avant de remonter vers la péninsule de Kopli.",
+  "Groupez vos visites par thème : les musées d'histoire (Okupatsioonide muuseum, KGB Museum, KGB vangikongid) forment un ensemble cohérent et chargé émotionnellement, à faire à la suite.",
+  "Les horaires et tarifs ne figurent pas dans nos données : vérifiez-les avant de partir, notamment pour les petites galeries.",
+  "Prévoyez un passage à la Tallinna Linnagalerii ou au Tallinna Linnamuuseum pour compléter la vision de la ville.",
+  "Pour déjeuner, le Reval Cafe (café, salades, pancakes) et le Caffeine (sandwichs, pâtisseries) offrent une pause simple entre deux visites.",
+  "Pour un repas plus consistant, le Restoran Moon (cuisine slave et régionale) ou le Lido (cuisine régionale et lettone) sont de bonnes options.",
+  "Pour une ambiance plus particulière, l'Olde Hansa propose une cuisine d'inspiration médiévale.",
+  "Les noms de certains établissements apparaissent plusieurs fois dans nos données (Reval Cafe, Hesburger) : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Sur la péninsule de Kopli, ménagez du temps pour les musées les plus éloignés du centre, comme l'Energia Avastuskeskus ou le PROTO Avastustehas."
+ ],
+ "a_eviter": [
+  "Entasser trop de musées dans une même journée : la liste est longue, et les parcours d'histoire demandent du temps.",
+  "Compter sur des horaires d'ouverture sans les vérifier, car ils ne figurent pas dans nos données.",
+  "Vous contenter des enseignes de restauration rapide comme McDonald's ou Hesburger alors que le quartier propose des cafés et restaurants régionaux.",
+  "Négliger la saison des pluies : juin, juillet et août sont les mois où les précipitations sont les plus importantes, avec 72 mm en juin et en août.",
+  "Visiter les galeries sans vérifier leur ouverture, en particulier les petites structures comme la Koopa Galerii ou la Lühikese Jala Galerii."
+ ],
+ "quand_partir": "Les mois les plus doux sont juillet et août, avec des températures maximales moyennes d'environ 20 à 21 °C, mais ce sont aussi des mois pluvieux (65 à 72 mm). Le printemps (avril-mai) reste agréable pour la visite, avec des maximales de 6 à 13 °C et des précipitations modérées. L'hiver, de décembre à février, présente des maximales proches ou inférieures à 0 °C.",
+ "un_jour": [
+  "Matin : débutez à la gare de Tallinn-Baltique (Balti Jaam) et rejoignez le Musée de l'histoire estonienne pour une première approche de l'histoire du pays.",
+  "Midi : déjeunez au Reval Cafe ou au Caffeine, deux adresses simples pour une pause entre deux musées.",
+  "Après-midi : visitez l'Okupatsioonide muuseum puis le KGB Museum, qui se succèdent logiquement dans le même parcours historique.",
+  "Fin d'après-midi : passez par la Fotografiska pour une exposition photographique, avant de rejoindre la péninsule de Kopli.",
+  "Soir : dînez au Restoran Moon (cuisine slave et régionale) ou au Lido (cuisine régionale et lettone)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Parcours historique. Musée de l'histoire estonienne, Okupatsioonide muuseum, KGB Museum et KGB vangikongid, avec déjeuner au Reval Cafe et dîner à l'Olde Hansa.",
+  "Jour 2 : Art et image. Fotografiska, Fotomuuseum, Tarbekunsti- ja Disainimuuseum, Kai kunstikeskus, Alla gallery et Eesti Arhitektuurimuuseum, avec une pause au Caffeine et un dîner au Restoran Moon.",
+  "Jour 3 : Sciences, enfants et galeries. Energia Avastuskeskus, PROTO Avastustehas, Eesti Loodusmuuseum, Kullo Lastegalerii et Kalevi Martsipanituba, avec un dîner au Lido avant de quitter le quartier."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et d'art contemporain, prêts à passer plusieurs heures dans les musées et les galeries, et aux familles qui voyagent avec des enfants.",
+ "date": "2026-12-09T11:21:45Z",
+ "modele": "claude-haiku-5-5"
+}

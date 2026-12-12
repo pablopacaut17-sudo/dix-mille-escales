@@ -1,0 +1,43 @@
+{
+ "accroche": "Oxford Circle est un quartier de Philadelphie, en Pennsylvanie, où l'on passe surtout de parc en parc, entre terrains de jeux, centres de loisirs et mémoriaux. Il se visite à l'échelle de la vie locale, avec des prix environ 30 % plus élevés qu'en France.",
+ "pourquoi": [
+  "Le réseau de parcs est dense, avec Pennypack Park, Tookany Creek Park, Burholme Park ou encore Fox Chase Recreation Center.",
+  "Plusieurs mémoriaux, dont le Burholme Memorial for Peace, le Veterans Memorial et le Burholme WWI Memorial, offrent des haltes recueillies.",
+  "Le Ryerss Museum & Library permet une visite culturelle au milieu d'un quartier surtout tourné vers le loisir de plein air.",
+  "La cuisine n'est pas qu'à la chaîne : El Balconcito II propose une cuisine péruvienne, dans une liste dominée par la restauration rapide.",
+  "Avec 48 856 habitants, le quartier se découvre au rythme de ses habitants, loin d'un parcours touristique balisé."
+ ],
+ "conseils": [
+  "Combinez les parcs par secteurs plutôt que de les enchaîner au hasard : la liste en compte une vingtaine, de tailles et d'usages variés.",
+  "Prévoyez un budget supérieur à celui de la France, l'indice de prix local étant d'environ 1,3 fois le niveau français.",
+  "Pour un café ou un petit-déjeuner rapide, Dunkin' fait office de repère pratique ; pour un pretzel, Philly Pretzel Factory.",
+  "Si vous voulez vous asseoir à table, El Balconcito II est le restaurant non rapide le plus identifiable de la liste.",
+  "Mr. Wish, un café de bubble tea, convient à une pause entre deux visites de parcs.",
+  "Vérifiez les horaires du musée, des centres de loisirs et de la piscine avant de partir : les faits disponibles ne les précisent pas.",
+  "Les piscines et centres de loisirs, comme le Conklin Pool and Recreation Center, deviennent un atout en été, quand les températures dépassent 29 °C.",
+  "Emportez un parapluie et un vêtement imperméable : chaque mois enregistre au moins 78 mm de pluie."
+ ],
+ "a_eviter": [
+  "Partir en hiver sans tenue adaptée : en janvier et février, les températures maximales moyennes ne dépassent pas 5 °C.",
+  "Raisonner en prix français : l'écart avec la France est sensible sur l'ensemble de vos dépenses.",
+  "Chercher une offre de restaurants traditionnels : la liste est presque entièrement composée d'enseignes de restauration rapide.",
+  "Sous-estimer les pluies d'été : juin, juillet et août dépassent chacun 120 mm.",
+  "Visiter les parcs en plein après-midi de juillet ou d'août, quand les températures maximales moyennes frôlent 30 °C."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et le début de l'automne : en mai (22,1 °C en moyenne maximale) et en septembre (26,1 °C) ou octobre (19 °C), les températures restent agréables pour marcher entre les parcs. Juillet est le mois le plus chaud (29,8 °C) et aussi l'un des plus arrosés, tandis que de décembre à février les maximales restent sous 7 °C.",
+ "un_jour": [
+  "Commencez par Pennypack Park, l'un des parcs les plus identifiés de la liste, pour une marche le matin.",
+  "Déjeunez d'un pretzel chez Philly Pretzel Factory ou prenez un repas plus posé chez El Balconcito II.",
+  "L'après-midi, enchaînez Tookany Creek Park puis Burholme Park.",
+  "Faites une halte au Burholme Memorial for Peace, puis au Veterans Memorial.",
+  "Terminez par un bubble tea chez Mr. Wish."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Ryerss Museum & Library, puis Frankford Stadium et Mayfair Park ; déjeuner chez Popeyes ou Chick-fil-A.",
+  "Jour 2 : journée nature avec Pennypack Park, Fox Chase Recreation Center et Tookany Creek Park ; dîner à El Balconcito II.",
+  "Jour 3 : parcours des mémoriaux (Burholme Memorial for Peace, Veterans Memorial, Burholme WWI Memorial), complété par Veterans Park et Roosevelt Playground, avec une pause au Dunkin'."
+ ],
+ "pour_qui": "Le voyageur qui aime les parcs, la vie de quartier et les lieux de mémoire, et qui préfère prendre son temps plutôt que de cocher des monuments.",
+ "date": "2026-12-09T12:37:25Z",
+ "modele": "claude-haiku-5-5"
+}

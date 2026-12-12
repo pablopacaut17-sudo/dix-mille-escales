@@ -1,0 +1,39 @@
+{
+ "accroche": "Kébémer est une ville d'environ 20 000 habitants au nord-ouest du Sénégal, à taille humaine et facile à parcourir à pied. Elle convient à qui aime découvrir un quotidien sénégalais loin des grandes agglomérations, avec un budget plus modeste qu'en France.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, qui se découvre tranquillement à pied.",
+  "Un coût de la vie nettement plus bas qu'en France : l'indice du niveau des prix s'établit à 0,467, soit un peu moins de la moitié du niveau français.",
+  "Une saison sèche bien marquée, de novembre à mai, avec très peu de pluie, ce qui facilite les séjours et les déplacements.",
+  "Une table locale à découvrir, avec deux adresses recensées : L'Endroit idéal et le Restaurant le Cayor."
+ ],
+ "conseils": [
+  "Les informations pratiques sur la ville sont rares : prévoyez de vous renseigner sur place, auprès de votre hébergement ou des commerçants, plutôt que de vous fier uniquement aux sources en ligne.",
+  "Entre mars et juin, les températures maximales moyennes dépassent 35 °C, avec un pic à 37,1 °C en mai : organisez vos sorties tôt le matin et en fin de journée.",
+  "Emportez de l'eau, un chapeau et une protection solaire, surtout si vous marchez en milieu de journée.",
+  "Avec un niveau de prix inférieur à la moitié de celui de la France, comparez vos dépenses à votre budget habituel plutôt qu'à vos repères français.",
+  "Commencez vos repas par les deux adresses recensées, puis demandez autour de vous pour élargir votre choix.",
+  "Entre juillet et septembre, les pluies sont abondantes (de 106 mm à 160 mm par mois) : tenez-en compte pour vos déplacements et vos plannings.",
+  "Dans une ville de cette taille, présentez-vous et demandez l'accord avant de photographier des personnes."
+ ],
+ "a_eviter": [
+  "Arriver en août ou septembre, mois les plus arrosés, sans prévoir de souplesse dans votre programme.",
+  "Sortir en milieu de journée en mai ou juin, quand la chaleur est la plus forte.",
+  "Partir du principe que vos repères de prix français s'appliquent sur place.",
+  "Compter uniquement sur des informations en ligne, peu nombreuses pour cette ville."
+ ],
+ "quand_partir": "Novembre à février est la période la plus agréable, avec des précipitations quasi nulles (de 0 à 9 mm par mois) et des températures maximales moyennes d'environ 31 à 33 °C. Mars à juin est nettement plus chaud, avec des maximales entre 35 et 37 °C. Juillet à septembre concentre l'essentiel des pluies, jusqu'à 160 mm en août.",
+ "un_jour": [
+  "Matin : commencez tôt, avant la chaleur, par une promenade à pied dans la ville, dont la taille permet de la parcourir sans difficulté.",
+  "Midi : déjeunez au Restaurant le Cayor, à l'heure où la chaleur est la plus forte, pour vous reposer à l'intérieur.",
+  "Après-midi : reprenez votre découverte à pied en fin de journée, quand la température baisse, et renseignez-vous sur place sur les lieux à visiter.",
+  "Soir : dînez à L'Endroit idéal pour terminer la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte à pied de la ville le matin, déjeuner au Restaurant le Cayor, puis repos pendant les heures les plus chaudes.",
+  "jour 2 : Sorties tôt le matin et en fin de journée, en demandant sur place les lieux à voir, avec un dîner à L'Endroit idéal.",
+  "jour 3 : Journée plus libre : revenez vers les adresses qui vous ont plu, et utilisez ce temps pour vous renseigner sur les activités proposées localement, les faits disponibles n'en recensant pas d'autres."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime la vie de quartier, la découverte à pied et les petites villes peu touristiques, et qui apprécie un budget modéré.",
+ "date": "2026-12-10T00:04:06Z",
+ "modele": "claude-haiku-5-5"
+}

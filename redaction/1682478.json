@@ -1,0 +1,40 @@
+{
+ "accroche": "Teresa est une municipalité de la province de Rizal, aux Philippines, fondée en 1853 et peuplée d'environ 34 700 habitants. C'est une ville à taille humaine, où le voyage se vit surtout autour des tables, des cafés et des adresses de quartier.",
+ "pourquoi": [
+  "Une municipalité à taille humaine, fondée en 1853, qui se découvre à pied et sans itinéraire trop chargé.",
+  "Une offre de restauration variée, entre cuisine filipino et coréenne, cuisine asiatique, pizzas, milk-tea, donuts et poulet frit.",
+  "Des cafés pour une pause prolongée, comme Cafe Seah, Beanleaf ou Happy Haus Donuts.",
+  "Des prix nettement inférieurs à ceux de la France : selon les données disponibles, le niveau de prix est d'environ 0,43 fois celui de l'Hexagone."
+ ],
+ "conseils": [
+  "Pour un repas filipino et coréen à la même table, Janju Diner figure parmi les adresses les plus polyvalentes de la liste.",
+  "Pour une cuisine asiatique, Yadu est une option à considérer, tandis que Bulakena Bulalo représente un restaurant local de plus grande envergure.",
+  "Les cafés comme Cafe Seah ou Beanleaf sont tout indiqués pour une pause de milieu de journée, surtout pendant la saison des pluies.",
+  "Le milk-tea se commande chez Nazeers Pizza Hub & TEAtopia, qui associe pizzas et boissons.",
+  "Bahay ni Makoy est référencé comme bar, une étape possible pour une soirée.",
+  "Plusieurs enseignes apparaissent deux fois dans la liste, comme McDonald's ou Tita El's : précisez la succursale avant de vous y rendre.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : vérifiez-les sur place ou auprès de l'établissement avant de vous déplacer.",
+  "Avec un niveau de prix bas, un budget repas modeste suffit, mais n'hésitez pas à goûter aux restaurants en plus des chaînes de restauration rapide."
+ ],
+ "a_eviter": [
+  "Planifier des sorties en plein air en juillet ou septembre, mois où les cumuls de pluie atteignent respectivement 447 mm et 382 mm, avec environ 28 jours de pluie.",
+  "Compter sur la fraîcheur en saison chaude : en avril et en mai, les températures maximales avoisinent 34 °C.",
+  "Se rendre dans une adresse sans vérifier qu'elle est ouverte, faute d'horaires dans les données disponibles.",
+  "Se limiter à la restauration rapide, alors que la liste propose aussi des restaurants et des cafés."
+ ],
+ "quand_partir": "Mars et février sont les mois les plus secs, avec respectivement environ 39 mm et 60 mm de pluie, et des maximales autour de 31 à 32 °C. Avril et mai sont les plus chauds, avec des maximales proches de 34 °C, tandis que juillet et septembre concentrent les plus fortes pluies. Entre décembre et février, les températures restent autour de 30 °C avec moins de pluie que pendant la saison humide.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou pause café au Cafe Seah ou à Beanleaf.",
+  "Midi : déjeuner au Janju Diner, pour une cuisine filipino et coréenne.",
+  "Après-midi : marche à travers la municipalité, fondée en 1853, avec une pause milk-tea chez Nazeers Pizza Hub & TEAtopia.",
+  "Soir : dîner au Bulakena Bulalo, puis verre au Bahay ni Makoy si l'envie vous en dit."
+ ],
+ "trois_jours": [
+  "jour 1 : Cafe Seah le matin, déjeuner chez Yadu, promenade à pied l'après-midi, dîner chez Tita El's.",
+  "jour 2 : petit-déjeuner à Happy Haus Donuts, déjeuner chez Jollibee, dîner au Bulakena Bulalo, verre au Bahay ni Makoy.",
+  "jour 3 : pause à Beanleaf, déjeuner au Janju Diner, milk-tea chez Nazeers Pizza Hub & TEAtopia, dîner chez Sr. Pedro ou Hardin Ni Esmie, selon les horaires vérifiés sur place."
+ ],
+ "pour_qui": "Ce voyageur qui apprécie les cafés, les tables locales variées et les budgets modérés, et qui accepte de vérifier les horaires sur place.",
+ "date": "2026-12-09T16:16:07Z",
+ "modele": "claude-haiku-5-5"
+}

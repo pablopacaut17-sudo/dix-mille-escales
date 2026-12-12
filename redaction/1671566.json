@@ -1,0 +1,43 @@
+{
+ "accroche": "Chef-lieu du comté de Nantou, la ville s'étire au nord-ouest du comté, entre la chaîne montagneuse de Bagua et le fleuve Maoluo. Ses parcs, ses belvédères et ses cafés se découvrent à un rythme tranquille, loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Nantou est le siège du comté, ce qui en fait un point de départ pratique pour explorer la région entre montagnes et cours d'eau.",
+  "Le cadre naturel est présent partout, avec la chaîne de Bagua en toile de fond et le fleuve Maoluo, que l'on peut admirer depuis des belvédères comme le 橫山賞鷹平台.",
+  "La ville compte une quinzaine de parcs listés, de 中山公園 à 同源公園, qui permettent de flâner entre deux visites.",
+  "Le 微熱山丘南投三合院 et la 台灣麻糬主題館觀光工廠 offrent des visites plus originales que les circuits classiques.",
+  "La cuisine est variée, des raviolis de 南投水餃柏專賣店 aux bubble teas de 50嵐."
+ ],
+ "conseils": [
+  "De nombreux noms ne figurent qu'en chinois dans les sources. Notez les caractères des lieux que vous voulez voir pour les montrer à un chauffeur ou à un passant.",
+  "Le 猴探井遊憩區 et les sommets listés (簡寮, 半山, 牛牯嶺, 樟普寮) demandent une journée à part. Vérifiez sur place les horaires et les accès, qui ne sont pas précisés ici.",
+  "Le 銅梁火龍表演地점 est un lieu de spectacle, mais aucune date n'est connue ici : renseignez-vous localement avant de prévoir votre passage.",
+  "Les parcs, nombreux et répartis dans la ville, sont des pauses idéales pour se reposer à l'ombre entre deux visites.",
+  "Le 八方雲集 figure dans la liste de restauration rapide pour des raviolis, pratique pour un repas sans longue attente.",
+  "Le 50嵐 et le 85度C sont des cafés commodes pour une pause entre deux lieux, tandis que le 老屋咖啡 offre une halte plus calme.",
+  "Le 貓蘿西家族 réunit restauration, souvenirs et bâtiment historique : un bon arrêt pour mêler repas et découverte.",
+  "Les étiquettes des lieux (parc, belvédère, site à voir, sommet) aident à composer une journée équilibrée entre ville et nature."
+ ],
+ "a_eviter": [
+  "Ne prévoyez pas de randonnées en montagne de mai à septembre, période la plus arrosée de l'année.",
+  "Ne partez pas sans vérifier les horaires des sites, qui ne figurent pas dans ces informations.",
+  "Ne comptez pas sur l'anglais : beaucoup de noms de lieux et de restaurants n'existent qu'en chinois.",
+  "Ne sous-estimez pas la chaleur de juillet, le mois le plus chaud avec une maximale moyenne de 30,1 °C.",
+  "Ne vous fiez pas à une seule adresse : plusieurs établissements de la liste sont répartis dans la ville, prévoyez un itinéraire par quartier."
+ ],
+ "quand_partir": "Les mois les plus pluvieux vont de mai à septembre, avec des cumuls mensuels entre 187 et 329 mm, août étant le plus arrosé. D'octobre à décembre, les maximales vont de 22,9 à 28,5 °C pour des précipitations de 42 à 60 mm, ce qui rend la marche dans les parcs et sur les belvédères plus agréable. De janvier à mars, les températures sont les plus fraîches, autour de 21 à 24 °C.",
+ "un_jour": [
+  "Matinée au 橫山賞鷹平台, belvédère pour profiter du paysage de la région.",
+  "Visite de la 台灣麻糬主題館觀光工廠, site à voir consacré au mochi taïwanais.",
+  "Déjeuner au 南投水餃柏專賣店, restaurant spécialisé dans les raviolis.",
+  "Après-midi au 中山公園 ou au 成功公園, parcs pour une promenade tranquille, avec une pause au 50嵐.",
+  "Fin de journée au 微熱山丘南投三合院, site à voir pour clore la visite."
+ ],
+ "trois_jours": [
+  "Jour 1 : la ville et ses parcs. Promenade dans les 中山公園, 三和公園 et 921地震公園, pause au 老屋咖啡, puis dîner au 八方雲集.",
+  "Jour 2 : la nature. Journée au 猴探井遊憩區 et au 天空之橋, arrêt au 觀景涼亭, puis selon votre énergie une excursion vers l'un des sommets listés (簡寮, 半山, 牛牯嶺, 樟普寮), en vérifiant les accès sur place.",
+  "Jour 3 : culture et gastronomie. Visite du 微熱山丘南投三合院 et de la 台灣麻糬主題館觀光工廠, déjeuner au 貓蘿西家族, puis dernière pause au 85度C avant de quitter la ville."
+ ],
+ "pour_qui": "Le voyageur curieux de nature et de petites villes, qui aime flâner dans les parcs, prendre le temps et goûter une cuisine locale variée.",
+ "date": "2026-12-09T09:32:07Z",
+ "modele": "claude-haiku-5-5"
+}

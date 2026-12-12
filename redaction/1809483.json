@@ -1,0 +1,40 @@
+{
+ "accroche": "Guiren est une ville chinoise d'environ 57 000 habitants, à taille humaine, où le coût de la vie est nettement inférieur à celui de la France. Les informations disponibles sur ses lieux sont limitées : ce guide s'appuie surtout sur son climat et ses prix, à compléter sur place.",
+ "pourquoi": [
+  "Le printemps et l'automne offrent des températures douces, avec des maximales d'environ 22 °C en avril et en octobre.",
+  "Les prix se situent, selon l'indicateur disponible, à environ 62 % du niveau français, ce qui allège nettement le budget.",
+  "Avec environ 57 000 habitants, la ville reste à une échelle maniable, où l'on peut se déplacer et s'orienter facilement.",
+  "Les mois d'hiver sont peu arrosés, avec environ 25 mm de pluie en janvier et en décembre, ce qui permet de sortir malgré le froid."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements chauds pour l'hiver : les maximales tombent à environ 5 °C en janvier et à 7 °C en décembre.",
+  "Emportez un parapluie si vous venez en été : juin, juillet et août concentrent l'essentiel des pluies, avec plus de 178 mm en juillet.",
+  "Comme le niveau des prix est plus bas qu'en France, prévoyez un budget quotidien modéré, mais vérifiez les tarifs sur place avant de payer.",
+  "Notez en chinois le nom et l'adresse de votre hébergement, ainsi que les lieux que vous voulez atteindre, pour les montrer aux personnes que vous croiserez.",
+  "Les horaires et accès ne figurant pas dans les données disponibles, consultez des sources récentes avant de partir.",
+  "Téléchargez une carte hors ligne de la ville pour vous orienter sans connexion.",
+  "Consultez les prévisions quelques jours avant le départ : les normales mensuelles donnent une tendance, pas le temps réel.",
+  "Pour votre séjour, privilégiez les mois de transition, où les températures sont agréables et les pluies modérées."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août sans prévoir de plan B pour les jours de pluie, les mois les plus arrosés de l'année.",
+  "Partir en janvier sans vêtements chauds, alors que les températures maximales restent fraîches.",
+  "Arriver sans adresses écrites en chinois, ce qui complique les trajets et les échanges.",
+  "Supposer que les horaires et les prix sont les mêmes qu'en France ou dans d'autres villes chinoises sans vérification."
+ ],
+ "quand_partir": "Avril et octobre offrent le meilleur compromis, avec des maximales autour de 22 °C et des pluies modérées (environ 45 à 53 mm). Mai et septembre restent agréables, mais plus chauds, avec des maximales proches de 27 °C. Juillet est le mois le plus pluvieux, avec environ 227 mm de pluie.",
+ "un_jour": [
+  "Matin : marche d'exploration à pied pour vous repérer dans le centre-ville et noter les points de repère qui vous serviront le reste du séjour.",
+  "Midi : déjeuner dans un établissement local, en vérifiant les horaires d'ouverture sur place.",
+  "Après-midi : visite d'un lieu d'intérêt repéré à l'avance grâce à une source récente, en gardant de la marge pour les imprévus.",
+  "Fin de journée : retour à l'hébergement et bilan des dépenses de la journée, pour ajuster votre budget."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement et première promenade à pied pour vous orienter dans la ville.",
+  "jour 2 : journée consacrée aux lieux que vous aurez repérés à l'avance, avec un déjeuner dans un établissement local.",
+  "jour 3 : matinée libre pour revenir sur les endroits qui vous ont plu, puis départ en fin de journée, en gardant une marge pour les déplacements."
+ ],
+ "pour_qui": "Le voyageur autonome, à budget mesuré, qui aime découvrir une ville à taille humaine et prépare lui-même son itinéraire.",
+ "date": "2026-12-09T11:48:18Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Sujānpur est un établissement humain de l'Inde qui compte 28 270 habitants, une taille modeste qui laisse place à une découverte simple et sans artifice. Les informations disponibles sur la ville restent peu nombreuses, mais elles suffisent à préparer un séjour calme, peu coûteux et ancré dans la vie quotidienne.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 28 000 habitants, où l'on peut se promener sans itinéraire trop chargé.",
+  "Des prix sensiblement plus bas qu'en France : l'indicateur disponible place le niveau des prix à environ 0,3 fois celui de la France.",
+  "Un climat qui se prête aux visites hors saison chaude, avec des températures maximales modérées de novembre à février.",
+  "Une offre de restauration simple et variée, entre cafés et pizzerias, pour des pauses faciles au cours de la journée.",
+  "Un terrain idéal pour qui préfère l'observation et la flânerie aux listes de sites à cocher."
+ ],
+ "conseils": [
+  "Visez octobre ou novembre : les températures maximales restent autour de 21 à 26 °C et les pluies sont faibles.",
+  "Évitez la période de mousson, de juin à septembre, surtout juillet et août, où les cumuls de pluie dépassent 230 mm par mois.",
+  "Prévoyez des vêtements légers pour la fin du printemps : en juin, la température maximale moyenne atteint 35,7 °C.",
+  "Gardez de la monnaie et des petites coupures, les prix étant nettement inférieurs à ceux pratiqués en France.",
+  "Faites une pause au Barista, un café où l'on peut se poser entre deux déplacements.",
+  "Pour un repas plus rapide, le Chicago Pizza propose de la pizza en restauration rapide.",
+  "Vérifiez les horaires d'ouverture sur place ou auprès de l'établissement avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Renseignez-vous localement sur les moyens de transport et l'hébergement, qui ne sont pas décrits dans les faits dont nous disposons."
+ ],
+ "a_eviter": [
+  "Visiter la ville en plein mois de juin à midi, lorsque la chaleur moyenne est la plus forte de l'année.",
+  "Partir en juillet ou août sans prévoir d'imprévus : c'est le pic de pluie annuel, avec plus de 250 mm en juillet.",
+  "Attendre une longue liste de monuments ou de sites : les sources disponibles n'en mentionnent aucun.",
+  "Compter sur des paiements par carte partout : prévoyez de l'argent liquide pour les petites dépenses."
+ ],
+ "quand_partir": "Octobre et novembre sont les mois les plus agréables, avec des températures maximales moyennes d'environ 26 °C puis 21 °C et des pluies faibles, respectivement 16 et 15 mm. Décembre et janvier sont également doux, avec des maximales autour de 17 °C et 15 °C, mais ils sont plus frais.",
+ "un_jour": [
+  "Matin : commencer la journée par un café au Barista, pour observer le rythme du quartier.",
+  "Fin de matinée : marcher dans la ville à votre rythme, en vous laissant guider par les rues que vous rencontrez.",
+  "Midi : déjeuner au Chicago Pizza, une option simple pour un repas rapide.",
+  "Après-midi : revenir vers le centre et reprendre un café ou une boisson au Barista avant de terminer la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis première découverte à pied avec une pause au Barista.",
+  "Jour 2 : journée libre dans la ville, avec un déjeuner au Chicago Pizza et du temps pour flâner selon vos envies.",
+  "Jour 3 : dernière matinée pour revenir sur les lieux appréciés, puis départ, en ayant vérifié à l'avance les horaires et les transports sur place."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, à l'aise avec l'imprévu, qui souhaite découvrir la vie quotidienne d'une petite ville indienne à petit budget plutôt qu'enchaîner des sites touristiques.",
+ "date": "2026-12-09T17:50:48Z",
+ "modele": "claude-haiku-5-5"
+}

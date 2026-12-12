@@ -1,0 +1,40 @@
+{
+ "accroche": "Xinji est une ville à taille humaine de la province du Hebei, rattachée à la préfecture de Shijiazhuang, où vivent près de 146 000 personnes. Ses neuf parcs offrent un bon point d'entrée pour découvrir le quotidien local, loin des itinéraires habituels.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 146 000 habitants, qui se parcourt à pied ou en prenant son temps.",
+  "Neuf parcs répertoriés, dont plusieurs peuvent structurer une journée de promenade et d'observation.",
+  "Un niveau de prix nettement inférieur à celui de la France, à environ 62 % de son niveau.",
+  "Des saisons très marquées, entre hivers froids et étés chauds et humides, qui donnent un contraste net selon le moment de l'année."
+ ],
+ "conseils": [
+  "Notez le nom de la ville et des parcs en caractères chinois (辛集, 芳华公园, 和平公园, etc.) : c'est le moyen le plus sûr de vous faire comprendre par un chauffeur ou un passant.",
+  "Préparez-vous à un hiver franchement froid : en janvier, la température maximale moyenne n'atteint que 2,4 °C, avec peu de pluie mais une sensation de froid à ne pas sous-estimer.",
+  "En été, emportez de quoi vous protéger de la chaleur : les maximales moyennes de juillet dépassent 34 °C.",
+  "Pour juillet et août, prévoyez un parapluie et un plan B pour les sorties : ce sont les mois les plus arrosés, avec 132 mm et 126 mm de pluie en moyenne.",
+  "Pensez à vous rendre dans les parcs tôt ou en fin de journée, lorsque la chaleur est moins forte.",
+  "Gardez un peu de liquide et une application de paiement en tête, et vérifiez sur place les modes d'acceptation, car les usages locaux ne sont pas détaillés dans les informations disponibles.",
+  "Comptez sur un budget modéré : le niveau des prix étant d'environ 62 % de celui de la France, vos dépenses courantes seront plus légères qu'à domicile.",
+  "Renseignez-vous avant de partir sur les horaires d'ouverture des parcs, qui ne sont pas connus ici et peuvent varier."
+ ],
+ "a_eviter": [
+  "Venir sans avoir vérifié la météo de la saison : entre les 2 °C de janvier et les 34 °C de juillet, l'écart est considérable.",
+  "Partir en plein été sans protection contre la pluie et la chaleur, alors que juillet et août concentrent les plus fortes précipitations.",
+  "Compter sur l'anglais pour vous orienter : les parcs ne sont identifiés que par leur nom chinois dans les informations disponibles.",
+  "Planifier une visite sur la base d'horaires supposés, sans les avoir confirmés sur place."
+ ],
+ "quand_partir": "Avril et octobre sont les mois les plus favorables selon les normales : les maximales moyennes sont d'environ 24 °C en avril et 21 °C en octobre, pour des précipitations modestes de 28 mm et 25 mm. Mai et septembre restent envisageables, mais les pluies y sont plus fréquentes. Les mois d'hiver sont secs mais froids, et juillet-août sont à la fois très chauds et très pluvieux.",
+ "un_jour": [
+  "Commencez par le parc 芳华公园, puis poursuivez vers 芳华公园西园 pour comparer les deux espaces.",
+  "Continuez vers 市府广场, la place proche de l'administration municipale, pour observer la vie du centre-ville.",
+  "Rejoignez 和平公园 ou 辛中公园 pour une pause dans un cadre plus calme.",
+  "Terminez l'après-midi au 润泽湖公园, autour du plan d'eau, avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du centre avec 市府广场, puis 芳华公园 et 芳华公园西园 pour une promenade dans les espaces verts du quartier.",
+  "jour 2 : Journée dans les parcs du nord-est de la ville, en commençant par 辛中公园 et 和平公园, avec une pause au 金鹿公园.",
+  "jour 3 : Excursion autour des plans d'eau avec 清河湾公园 et 润泽湖公园, avant de finir par 浣溪园 si le temps le permet."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de la vie quotidienne chinoise, qui aime marcher dans les parcs, sort des circuits classiques et accepte de se débrouiller sans guide en anglais.",
+ "date": "2026-12-09T08:46:04Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,36 @@
+{
+ "accroche": "Changyŏn est une ville de Corée du Nord d'environ 39 000 habitants, aux hivers froids et aux étés chauds et très pluvieux. Les données disponibles décrivent surtout son climat, et ce guide reste volontairement sobre faute d'informations sur ses lieux.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 39 368 habitants, qui se démarque des grandes agglomérations du pays.",
+  "Un climat très contrasté : les températures maximales moyennes vont de 0,3 °C en janvier à 26,4 °C en août.",
+  "Des intersaisons agréables : en avril, mai, septembre et octobre, les maximales moyennes s'échelonnent entre 12 °C et 23 °C.",
+  "Des étés nettement plus arrosés : juillet (236 mm) et août (216 mm) concentrent une grande part des précipitations de l'année."
+ ],
+ "conseils": [
+  "Les faits dont nous disposons ne mentionnent aucun lieu à visiter, aucune adresse et aucun horaire : ces informations doivent être vérifiées auprès de sources officielles avant tout projet.",
+  "Les modalités d'accès, les formalités et les possibilités de déplacement ne figurent pas dans les données ; renseignez-vous avant de réserver quoi que ce soit.",
+  "Prévoyez des vêtements chauds pour l'hiver, car les maximales moyennes de décembre à février restent autour de 0 à 3 °C.",
+  "En été, emportez de quoi vous protéger de la pluie : juillet et août cumulent plus de 450 mm de précipitations en moyenne.",
+  "Mai, juin et septembre combinent des maximales agréables, de 18 à 23 °C, et des pluies nettement plus modestes que pendant l'été.",
+  "Les normales sont des moyennes : une journée donnée peut s'écarter sensiblement de ces valeurs, il faut donc rester souple.",
+  "Les données sur le nombre de jours de pluie sont absentes ; fiez-vous uniquement aux cumuls mensuels indiqués."
+ ],
+ "a_eviter": [
+  "Partir en juillet ou en août sans protection contre la pluie, puisque ce sont les mois les plus arrosés.",
+  "Sous-estimer le froid de janvier, mois où la maximale moyenne n'atteint que 0,3 °C.",
+  "Construire un itinéraire détaillé à partir de ce seul guide, qui ne contient ni lieux ni horaires.",
+  "Se fier à des informations non vérifiées sur les conditions d'accès au pays ou à la ville."
+ ],
+ "quand_partir": "Les normales indiquent que mai, juin et septembre offrent les températures les plus douces, avec des maximales de 18 à 23 °C et des pluies plus modérées que pendant l'été. Juillet et août sont les mois les plus chauds, avec des maximales de 25 à 26 °C, mais aussi les plus pluvieux. De décembre à février, les maximales moyennes restent proches de 0 à 3 °C.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu précis à Changyŏn : aucun programme d'une journée ne peut être établi sans inventer d'adresses ou de visites. Étape utile : vérifier auprès d'une source officielle quels lieux sont accessibles et à quelles conditions."
+ ],
+ "trois_jours": [
+  "jour 1 : les faits ne mentionnant aucun lieu, il n'est pas possible de proposer un déroulé fondé ; commencez par rassembler les informations pratiques auprès de sources officielles.",
+  "jour 2 : consacrez cette journée à vérifier les conditions d'accès, les formalités et les déplacements possibles dans la ville.",
+  "jour 3 : choisissez une période selon les normales climatiques, par exemple mai, juin ou septembre, pour les températures les plus douces."
+ ],
+ "pour_qui": "Un voyageur curieux, bien préparé et prêt à accepter des informations lacunaires, qui se renseignera en amont auprès de sources officielles.",
+ "date": "2026-12-09T15:27:32Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Hódmezővásárhely est une ville du sud-est de la Hongrie, chef-lieu d'un comitat du même nom qui n'est pas la capitale, mais une étape qui invite à regarder la vie provinciale hongroise de près. Ses musées, sa belle rue de promenade et ses arts traditionnels comme la broderie et la poterie en font une halte pleine de surprises.",
+ "pourquoi": [
+  "Elle compte quatre musées, dont le Tornyai János Múzeum, ce qui permet de comprendre l'histoire et les arts de la région sans se presser.",
+  "La place principale est fleurie et abrite l'hôtel de ville, un cadre agréable pour commencer ou finir une journée de visite.",
+  "La ville possède une magnifique rue de promenade, idéale pour flâner entre deux visites.",
+  "La broderie et la poterie restent des arts traditionnels vivants, avec plusieurs maisons de potiers et un musée d'art populaire à découvrir.",
+  "Les prix y sont nettement plus bas qu'en France, avec un niveau d'environ deux tiers du niveau français selon les données disponibles."
+ ],
+ "conseils": [
+  "Commencez par le centre : la place principale, l'hôtel de ville et la rue de promenade se parcourent à pied sans difficulté.",
+  "Prévoyez de visiter les maisons de potiers, comme la Belvárosi Fazekasház ou la Csúcsi fazekasház, si la poterie vous intéresse : c'est l'un des savoir-faire qui définissent la ville.",
+  "Le Népművészeti Tájház permet de découvrir les traditions populaires locales, un bon complément aux autres musées.",
+  "Les lángosozó, petites adresses de lángos, offrent un repas simple et typique à petit prix ; plusieurs sont répertoriées en ville.",
+  "Pour un repas plus posé, le Kispiac propose une cuisine régionale, et le Halászcsárda est une option de restaurant à considérer.",
+  "Les parcs, comme la Népkert ou le Kossuth tér, sont de bons endroits pour une pause entre deux visites.",
+  "Le niveau de prix étant bas, le budget quotidien peut rester modeste, y compris pour les repas et les visites de musées.",
+  "Pensez à vérifier les horaires des musées sur place avant de partir, car ces informations ne figurent pas dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre les quatre musées et les nombreux mémoriaux, mieux vaut étaler la visite.",
+  "Négliger les ateliers et les maisons de potiers, qui sont la meilleure façon de comprendre les arts traditionnels de la ville.",
+  "Passer à côté de la rue de promenade en ne sortant pas du centre, alors qu'elle est l'un des atouts de la ville.",
+  "Visiter les musées sans vérifier leurs horaires à l'avance, d'autant que les données disponibles ne les précisent pas."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 2,6 °C en janvier à plus de 30 °C en juillet et août, avec des étés chauds. Le printemps (avril-mai) et l'automne (septembre-octobre) offrent des températures douces, autour de 18 à 24 °C en moyenne, pour flâner et visiter à pied. Les précipitations sont assez régulières toute l'année, avec un pic en juin (environ 79 mm).",
+ "un_jour": [
+  "Matin : visite du Tornyai János Múzeum, puis découverte de la place principale fleurie et de l'hôtel de ville.",
+  "Midi : déjeuner au Kispiac, pour une cuisine régionale, ou au Halászcsárda.",
+  "Après-midi : promenade sur la rue de promenade, puis pause dans le Népkert.",
+  "Fin de journée : passage au Kossuth tér et verre au Piros Presszó ou au Hordó Pizzéria és Pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville, avec le Tornyai János Múzeum, la place principale et l'hôtel de ville, puis une promenade sur la rue de promenade et une pause au Népkert.",
+  "Jour 2 : journée consacrée aux traditions artisanales, avec le Népművészeti Tájház, la Belvárosi Fazekasház et la Csúcsi fazekasház, et un repas dans un lángozosó ou au Kispiac.",
+  "Jour 3 : découverte de la mémoire locale et des espaces d'art, avec la Magyar Tragédia 1944 kiállítóhely, l'Alföldi Galéria, le Hősök tere, la Kollektív Művésztelep et le Európa park, avant une dernière soirée au Fekete Sas Kávéház."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de culture populaire, d'artisanat et d'histoire locale, qui apprécient les villes moyennes hongroises loin des circuits touristiques classiques.",
+ "date": "2026-12-09T14:46:33Z",
+ "modele": "claude-haiku-5-5"
+}

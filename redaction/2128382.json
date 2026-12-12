@@ -1,0 +1,44 @@
+{
+ "accroche": "Rumoi est une ville de la préfecture de Hokkaidō, fondée en 1947, qui compte environ 26 000 habitants. On la découvre à pied, de parc en parc, entre un musée consacré à la mer et une locomotive à vapeur exposée.",
+ "pourquoi": [
+  "Plus d'une vingtaine de parcs et espaces verts, de la petite aire de quartier comme 寿公園 au grand parc 見晴公園, permettent de flâner sans itinéraire précis.",
+  "Le belvédère 千望台 offre une vue d'ensemble sur la ville, utile pour en comprendre la forme avant de partir à pied.",
+  "La locomotive à vapeur D61型蒸気機関車 et le monument 姉妹星の碑 sont de bons arrêts pour les amateurs de patrimoine ferroviaire et d'histoire locale.",
+  "Le choix de restaurants est varié : italien, indien, soba, sushi, burgers, et une forte présence de ramen, avec cinq adresses de nouilles recensées.",
+  "Les prix sont en moyenne environ 15 % inférieurs à ceux de la France, selon l'indice disponible, ce qui rend le séjour agréable pour un petit budget."
+ ],
+ "conseils": [
+  "Le musée 留萌市海のふるさと館 est un bon point de départ : il donne des repères sur la ville et sur son lien avec la mer.",
+  "Choisissez quelques parcs par jour plutôt que de tous les viser : beaucoup sont de petits espaces de quartier, et les trajets entre eux se font à pied.",
+  "Pour le soir, comparez plusieurs ramen, comme 麺や雅, らーめん 萌 ou 山岡家, afin de trouver votre style.",
+  "Les enseignes de restauration rapide comme モスバーガー ou すき家 sont une solution pratique pour un repas rapide ou un budget serré.",
+  "Le café 夢cafe peut servir de pause entre deux visites.",
+  "En hiver, prévoyez des vêtements très chauds : les températures maximales moyennes restent négatives de décembre à février.",
+  "Les pluies sont abondantes presque toute l'année, surtout en août, septembre et novembre : un parapluie ou un imperméable léger est indispensable.",
+  "Notez les noms de lieux en japonais (par exemple 黄金岬海浜公園) pour les montrer à un chauffeur ou à un passant, car les informations en français sont rares.",
+  "Pour un moment d'histoire ferroviaire, placez la visite de la locomotive D61 au milieu de votre parcours, à proximité d'autres arrêts."
+ ],
+ "a_eviter": [
+  "Sous-estimer le froid de l'hiver : les maximales sont négatives pendant trois mois, et les vêtements légers ne suffisent pas.",
+  "Vouloir tout voir en une seule journée : la ville compte plus de trente lieux répertoriés, dont beaucoup sont des parcs qui demandent du temps.",
+  "Partir sans parapluie à la fin de l'été ou en automne, périodes où les précipitations sont parmi les plus fortes de l'année.",
+  "Se fier uniquement aux noms en français : la majorité des enseignes et des lieux n'ont que des noms japonais.",
+  "Oublier de vérifier les horaires d'ouverture du musée et des sites avant de partir, car ils ne figurent pas dans les informations disponibles."
+ ],
+ "quand_partir": "Mai et juin sont les mois les plus doux, avec des maximales moyennes de 15,2 °C puis 19,7 °C et des pluies modérées. Août est le mois le plus chaud (24,2 °C), mais aussi le plus arrosé avec 145 mm de pluie. De décembre à février, les températures maximales restent négatives, ce qui fait de cette période la plus froide de l'année.",
+ "un_jour": [
+  "Matin : monter au belvédère 千望台 pour repérer la ville et son plan.",
+  "Midi : déjeuner à そば処 やぶ金 ou au restaurant 寿司の三福.",
+  "Après-midi : visite du 留萌市海のふるさと館, puis le parc 見晴公園.",
+  "Fin d'après-midi : promenade au 黄金岬海浜公園 et à la locomotive D61型蒸気機関車.",
+  "Soir : dîner de ramen à 麺や雅 ou らーめん 萌."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de la ville depuis le belvédère 千望台, puis le musée 留萌市海のふるさと館 et le parc 見晴公園 ; dîner à Osteria Cibo ou à ひめぴっつあ.",
+  "jour 2 : journée consacrée aux parcs, avec 船場公園, 春日公園, 平和台公園 et あかしあ公園, en alternant avec une pause au café 夢cafe ; dîner de ramen à らーめん 萌.",
+  "jour 3 : visite de la locomotive D61型蒸気機関車 et du monument 姉妹星の碑, déjeuner à カレー大将 ou カリー ザイオン, puis le parc 黄金岬海浜公園 avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes japonaises, qui aime marcher dans les parcs, s'intéresser au patrimoine ferroviaire et goûter des ramen loin des circuits touristiques habituels.",
+ "date": "2026-12-09T18:22:40Z",
+ "modele": "claude-haiku-5-5"
+}

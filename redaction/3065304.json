@@ -1,0 +1,41 @@
+{
+ "accroche": "Staré Strašnice est un quartier de Prague, desservi par une station de tramway, où l'on peut flâner entre jardins, petites galeries et tables régionales. C'est une bonne base pour découvrir la capitale autrement, à un rythme plus calme.",
+ "pourquoi": [
+  "Le quartier est accessible en tramway, et sa station porte son nom, ce qui facilite les allers-retours avec le reste de Prague.",
+  "La Botanická zahrada Malešice offre un espace vert à explorer à pied, en dehors des circuits habituels.",
+  "La Galerie PRE et le Slavia museum permettent de compléter la visite par une pause culturelle.",
+  "L'offre de restauration est variée : cuisine tchèque régionale, pizzerias, cuisine vietnamienne, mexicaine, sushis, burgers et pubs.",
+  "Les prix sont nettement plus bas qu'en France : le niveau moyen est d'environ 22 % inférieur selon les données disponibles."
+ ],
+ "conseils": [
+  "Commencez par la station de tramway de Staré Strašnice pour vous repérer avant de partir à pied dans le quartier.",
+  "Pour goûter la cuisine tchèque, Pivstro u Petry, U Švehly, Vidličky a nože et Selský Dvůr proposent des plats régionaux.",
+  "Pour une bière locale, essayez le Malešický mikropivovar ou le pub Na Struze, qui sert une cuisine régionale.",
+  "Ala Coffee est une bonne adresse pour une pause café entre deux visites.",
+  "Allegria réunit pizza, pâtes, barbecue, burgers et glaces : pratique si le groupe a des goûts différents.",
+  "Si vous cherchez autre chose que la cuisine locale, EMOI pour la cuisine vietnamienne et Fuji running sushi & wok pour les sushis sont cités dans le quartier.",
+  "Le niveau de prix étant environ 22 % inférieur à celui de la France, un repas en semaine reste abordable même en goûtant plusieurs adresses.",
+  "Prévoyez un imperméable si vous venez en été : août est le mois le plus arrosé, avec 91 mm de pluie sur 12 jours."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver : en janvier, la température maximale moyenne n'atteint que 4,4 °C.",
+  "Partir en août sans protection contre la pluie, puisque c'est le mois le plus humide de l'année.",
+  "Considérer les écoles maternelles listées (MŠ Buková, Waldorfská mateřská škola) comme des lieux touristiques à visiter.",
+  "Limiter ses repas à la restauration rapide, alors que le quartier offre une large gamme de restaurants régionaux."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et le début de l'automne : en juin, la température maximale moyenne est de 25,4 °C pour 11 jours de pluie, et en septembre de 21,2 °C pour 9 jours. Juillet est le mois le plus chaud (26,0 °C), mais août est le plus arrosé, tandis que décembre et janvier, autour de 4,5 °C, sont les plus froids.",
+ "un_jour": [
+  "Matin : promenade à la Botanická zahrada Malešice.",
+  "Midi : déjeuner à Pivstro u Petry ou U Švehly, pour une cuisine régionale.",
+  "Après-midi : visite de la Galerie PRE ou du Slavia museum.",
+  "Fin de journée : pause café à Ala Coffee, puis verre au Malešický mikropivovar ou au pub Na Struze."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du quartier à pied depuis la station de tramway, avec la Botanická zahrada Malešice comme point d'orgue, puis déjeuner à Vidličky a nože.",
+  "Jour 2 : journée culturelle avec la Galerie PRE et le Slavia museum, déjeuner à Restaurace U sudu et dîner à Pizzerie Bambini ou Allegria.",
+  "Jour 3 : journée gourmande, en alternant EMOI pour la cuisine vietnamienne, Sabroso pour la cuisine mexicaine, Želva beers & burgers pour un repas simple et Strašnická mincovna pour une cuisine régionale."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans un quartier résidentiel de Prague, découvrir la cuisine régionale et profiter de prix plus doux qu'en France.",
+ "date": "2026-12-09T15:43:48Z",
+ "modele": "claude-haiku-5-5"
+}

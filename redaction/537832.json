@@ -1,0 +1,41 @@
+{
+ "accroche": "Kuz’minki réunit en un même quartier une douzaine de musées, des domaines anciens et une cuisine venue de nombreux horizons, à un niveau de prix nettement inférieur à celui de la France. C'est une étape idéale pour qui préfère flâner entre musées et bonnes tables que suivre un parcours de monuments.",
+ "pourquoi": [
+  "Les musées y sont variés : un musée de la littérature consacré à K. G. Paoustovski, un musée du miel, un musée de la culture des domaines russes et un musée automobile et motocycliste, qui couvrent des centres d'intérêt très différents.",
+  "Le domaine de N. A. Dourasov et la maison suisse de la Direction offrent un contraste avec l'architecture plus contemporaine des environs et permettent de découvrir la vie des propriétés russes d'autrefois.",
+  "La restauration est riche et abordable : on trouve à la fois des tables géorgiennes, japonaises, ouzbèkes, italiennes et des cafés de quartier, pour tous les budgets.",
+  "Avec un niveau de prix d'environ 46 % de celui de la France, le séjour se prête bien à un budget modéré, au restaurant comme pour les visites.",
+  "Les lieux sont assez proches les uns des autres pour être enchaînés dans une même journée, sans longs déplacements entre les centres d'intérêt."
+ ],
+ "conseils": [
+  "Les musées d'une même zone peuvent se combiner dans la journée : commencez par le plus éloigné, puis revenez vers le centre pour déjeuner.",
+  "Pour un déjeuner rapide entre deux visites, les cafés comme Coffee Way ou Шоколадница conviennent bien, tandis que Фантоцци, Джонджоли ou Сегрето sont davantage à réserver pour un dîner plus posé.",
+  "Les restaurants géorgiens (Джонджоли, Сегрето) et ouzbek (Фергана) sont de bonnes occasions de goûter à une cuisine moins courante que les enseignes de restauration rapide.",
+  "Le musée du miel et la maison suisse se prêtent bien à une pause dans une journée de visites, car ils offrent un cadre plus calme que les grands axes.",
+  "Prévoyez de l'argent liquide ou une carte acceptée pour les petites adresses : les informations de paiement ne figurent pas dans nos sources et il est prudent de vérifier sur place.",
+  "Plusieurs enseignes apparaissent à plusieurs emplacements (Бургер Кинг, Вкусно — и точка, Тануки) : choisissez l'adresse la plus proche de votre itinéraire plutôt que de vous en tenir à une seule.",
+  "Le domaine de Dourasov et le musée de la culture des domaines se visitent bien ensemble, pour comparer deux approches de l'histoire des propriétés russes.",
+  "Si vous aimez les musées de petite taille, l'exposition « В тишине » et la galerie Выхино se combinent facilement avec un passage au centre de la ville."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas une visite en plein hiver sans prévoir de vêtements chauds : en janvier, la température maximale moyenne tombe à −4,1 °C, avec 13 jours de pluie ou de neige.",
+  "Ne vous contentez pas des enseignes de restauration rapide : elles sont nombreuses, mais la sélection de cafés et de restaurants offre une cuisine plus variée.",
+  "Évitez de sous-estimer les distances entre les musées : certains se trouvent loin des autres, et il vaut mieux regrouper les visites par secteur.",
+  "Ne partez pas sans vérifier les horaires d'ouverture sur place ou auprès des établissements : ces informations ne figurent pas dans nos sources."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes allant de 17 °C en mai à 25,7 °C en juillet. Juillet est aussi le mois le plus pluvieux (74 mm sur 12 jours), tandis que septembre est le plus sec (40 mm sur 8 jours). Hors de cette période, le froid et l'humidité rendent les visites en extérieur moins agréables.",
+ "un_jour": [
+  "Matin : visite du musée de la littérature K. G. Paoustovski, puis du musée du miel, qui se trouvent dans la même zone.",
+  "Midi : pause déjeuner dans un café comme Coffee Way ou Шоколадница.",
+  "Début d'après-midi : découverte du domaine de N. A. Dourasov et du musée de la culture des domaines russes.",
+  "Fin d'après-midi : passage par la maison suisse (Дирекция), puis dîner dans un restaurant géorgien comme Джонджоли ou Сегрето."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des musées littéraires et apicoles (Musée Paustovski et musée du miel), suivie d'un dîner à Фантоцци ou Фергана.",
+  "Jour 2 : découverte des domaines anciens, du musée de la culture des domaines russes et du domaine de N. A. Dourasov, avec une pause à la maison suisse (Дирекция).",
+  "Jour 3 : visite du musée automobile et motocycliste Ломаковский АвтоМотоМузей, de la galerie Выхино et de l'exposition « В тишине », puis dîner à Якитория ou Тануки."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées de taille modeste et de cultures domestiques anciennes, qui apprécient de découvrir la gastronomie locale à petit budget.",
+ "date": "2026-12-09T08:48:25Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Rosedale est un quartier du Queens, à New York, où les parcs, les aires de jeux et une réserve naturelle occupent une large place. Il se découvre mieux à pied et à rythme lent, loin des itinéraires habituels de Manhattan.",
+ "pourquoi": [
+  "Le quartier compte un grand nombre de parcs et d'aires de jeux de tailles variées, de Brookville Park à Springfield Park.",
+  "La Hook Creek Wildlife Sanctuary offre une réserve naturelle à découvrir au cœur de la ville.",
+  "Le Garden of Resilience et le Rosedale Vietnam Monument permettent une pause plus calme et plus recueillie.",
+  "La Thurston Basin, une baie, ajoute une dimension aquatique à la visite.",
+  "Rosedale est une manière concrète de voir un quartier de la municipalité de New York, en dehors des zones les plus fréquentées."
+ ],
+ "conseils": [
+  "La liste des parcs est longue : mieux vaut en choisir deux ou trois par demi-journée que de tenter de tout voir.",
+  "Les horaires d'ouverture des parcs, de la réserve et du jardin ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer.",
+  "Certains lieux apparaissent deux fois dans la liste (Thurston Basin, Doxy Brook et Doxey Brook Park) : ne vous étonnez pas de ces doublons, ils renvoient probablement aux mêmes espaces.",
+  "L'offre de restauration est surtout rapide : poulet, burgers, pizzas, sandwichs et donuts dominent. Prévoyez donc un pique-nique si vous souhaitez profiter des parcs.",
+  "Pour un repas plus posé, Bayhouse est la seule adresse de type restaurant citée, avec des fruits de mer et une ambiance pub.",
+  "Pour un petit-déjeuner plus copieux, IHOP propose des pancakes ; pour une cuisine caribéenne, Golden Krust figure aussi dans la sélection.",
+  "Le niveau de prix est environ 30 % supérieur à celui de la France selon l'indice disponible : prévoyez un budget en conséquence.",
+  "Consultez la partie climat avant de partir pour choisir la saison et adapter vos vêtements."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans vêtements chauds : les températures maximales moyennes descendent à 4,4 °C en janvier.",
+  "Compter sur les parcs en plein été sans prévoir de la pluie : juillet est le mois qui compte le plus de jours de pluie (14).",
+  "S'attendre à une offre de tables gastronomiques : les adresses citées sont majoritairement de la restauration rapide.",
+  "Confondre Rosedale avec un quartier de Manhattan : il se situe dans l'arrondissement du Queens.",
+  "Vouloir enchaîner tous les parcs en une seule journée : leur nombre rend la visite plus agréable à rythme modéré."
+ ],
+ "quand_partir": "Mai et juin, avec des maximales moyennes de 21,5 °C à 27,3 °C et 10 à 11 jours de pluie par mois, sont des périodes confortables pour les parcs. Septembre (25 °C en moyenne) reste agréable, tandis que juillet, le mois le plus chaud (30,4 °C), est aussi celui où il pleut le plus souvent. Les mois de janvier et février, avec des maximales autour de 4 à 6 °C, demandent une tenue très chaude.",
+ "un_jour": [
+  "Matin : commencer par Brookville Park, puis Idlewild Park, deux parcs situés dans le quartier.",
+  "Fin de matinée : se rendre au Garden of Resilience pour une pause calme.",
+  "Après-midi : rejoindre la Thurston Basin, puis la Hook Creek Wildlife Sanctuary pour la réserve naturelle.",
+  "Soir : dîner à Bayhouse, restaurant de fruits de mer et pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourir les parcs Brookville Park, Idlewild Park et Frederick Cabbell Park, en faisant une pause déjeuner dans l'un d'eux si le temps le permet.",
+  "Jour 2 : consacrer la journée à la nature avec la Hook Creek Wildlife Sanctuary, le Hook Creek Ballfield et la Thurston Basin, puis dîner à Bayhouse.",
+  "Jour 3 : visiter le Garden of Resilience, le Rosedale Vietnam Monument et Veterans Square, avant de terminer par Springfield Park et Doxy Brook Fishing Park."
+ ],
+ "pour_qui": "Le voyageur qui aime les parcs, la nature en milieu urbain et les quartiers hors des circuits touristiques classiques de New York.",
+ "date": "2026-12-09T18:35:20Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Ağdaş est une petite ville, centre administratif d'un raion d'Azerbaïdjan, qu'on découvre à pied entre places, parcs et cafés. Ici, le voyage se fait à l'échelle humaine, loin des circuits habituels.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui comptait près de 25 000 habitants en 2010 selon les estimations disponibles, et où l'on se déplace facilement à pied.",
+  "Une histoire administrative singulière : le lieu a été successivement village du khanat de Sheki, district de l'Empire russe, puis centre d'un district d'Arash créé en 1873.",
+  "Des espaces publics pour se promener, comme la place du Drapeau (Bayraq Meydanı) et les parcs Heydar Aliyev et Mirza Ibrahimov.",
+  "Une vie de café bien présente, avec de nombreuses adresses de cafés et de restaurants qui permettent d'observer le quotidien local.",
+  "Des prix nettement inférieurs à ceux de la France : selon l'indicateur disponible, le niveau général des prix atteint environ 37 % du niveau français."
+ ],
+ "conseils": [
+  "Commencez par la place du Drapeau (Bayraq Meydanı), qui sert de point de repère pour vous orienter dans la ville.",
+  "Les parcs Heydar Aliyev et Mirza Ibrahimov se prêtent bien à une pause entre deux visites.",
+  "Les cafés font partie du quotidien : la Çay Evi (maison de thé), le Qədim Kafe ou le Mənzərə Kafe, dont le nom signifie « vue », sont de bons endroits pour s'arrêter.",
+  "Pour un déjeuner, le Çinar Restoran et le Göl Restoranı (göl signifie « lac ») figurent parmi les adresses citées.",
+  "Quelques mots de vocabulaire aident à lire les enseignes : çay (thé), göl (lac) et kafe (café).",
+  "« Kafe » apparaît plusieurs fois dans les listes d'adresses sans nom distinctif : demandez l'adresse exacte et l'emplacement sur place.",
+  "Intégrez à votre parcours la statue de Nizami et les monuments Abidə, qui complètent la visite du centre.",
+  "Votre budget restera modeste : le niveau des prix, environ 37 % du niveau français, laisse de la marge pour les repas et les boissons.",
+  "Vérifiez les horaires d'ouverture des cafés et restaurants sur place, les informations disponibles ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Visiter en plein été sans précaution : les températures maximales moyennes dépassent 35 °C de juin à août.",
+  "Passer à côté des parcs et des places, qui structurent la vie de la ville.",
+  "Compter sur des adresses sans les vérifier, notamment parmi les nombreux établissements nommés simplement « Kafe ».",
+  "Sous-estimer l'hiver : en janvier et en décembre, les maximales moyennes ne dépassent pas 10 °C."
+ ],
+ "quand_partir": "Avril-mai et octobre offrent les conditions les plus douces, avec des maximales moyennes de 22 à 29 °C au printemps et d'environ 23 °C en octobre. Juillet et août, avec des maximales autour de 37 à 38 °C et les pluies les plus faibles de l'année, conviennent surtout à ceux qui supportent bien la chaleur.",
+ "un_jour": [
+  "Matin : place du Drapeau (Bayraq Meydanı) pour prendre ses repères.",
+  "Midi : déjeuner au Çinar Restoran ou au Göl Restoranı.",
+  "Après-midi : promenade dans le parc Heydar Aliyev, puis dans le parc Mirza Ibrahimov.",
+  "Fin de journée : statue de Nizami et monuments Abidə, puis pause au Mənzərə Kafe."
+ ],
+ "trois_jours": [
+  "jour 1 : place du Drapeau (Bayraq Meydanı), parc Heydar Aliyev, dîner au Palma Cay Evi.",
+  "jour 2 : statue de Nizami, monuments Abidə, pause au Qədim Kafe puis à la Çay Evi.",
+  "jour 3 : parc Mirza Ibrahimov, Ay İşığı Kafe, Fəxrəli Kafe, puis retour tranquille vers le centre."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale et d'histoire administrative, qui préfère flâner dans les parcs et les cafés plutôt que suivre un circuit serré.",
+ "date": "2026-12-09T22:27:05Z",
+ "modele": "claude-haiku-5-5"
+}

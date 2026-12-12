@@ -1,0 +1,42 @@
+{
+ "accroche": "Safwa est une ville de la province orientale d'ach-Charqiya, sur le golfe Persique, entre Qatif et al-Jubayl. Entre ruines, sommet et tables de grillades, elle se découvre à l'échelle de la vie quotidienne saoudienne.",
+ "pourquoi": [
+  "Les ruines de عين الصفيراء (Aïn al-Safra) offrent une étape historique au cœur de la ville.",
+  "Le sommet de حزم العيصة (Hazm al-Aisa) permet de prendre de la hauteur sur les environs.",
+  "Sa position sur le golfe Persique, entre Qatif et al-Jubayl, en fait un point de départ pour explorer la province orientale.",
+  "L'offre de restauration est variée, des grillades aux fruits de mer, en passant par les desserts et la cuisine italienne.",
+  "Les prix sont nettement inférieurs à ceux de la France, avec un indice de 0,611 par rapport à la France."
+ ],
+ "conseils": [
+  "Les noms des lieux et des restaurants ne figurent dans nos données qu'en arabe : notez-les dans cette écriture pour les montrer à un chauffeur ou à un passant.",
+  "Aucun horaire d'ouverture n'est disponible dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Pour un repas simple, les grillades sont bien représentées : مشويات ابو مصطفى, مشويات المميز et مشويات خيرزاد sont des restaurants à essayer.",
+  "Pour un café, جي سواف, سالز كافيه et بيك اند تيك sont cités comme cafés dans nos données.",
+  "Pour un dessert, قطوف و حلا est indiqué comme restaurant spécialisé, et كرسبي كريم propose donuts et café.",
+  "Pour des fruits de mer, مطعم بحريات صفوى est le restaurant à retenir ; pour des pizzas ou des tapas, باستا وبيتزا روما.",
+  "En été, prévoyez de l'eau et de l'ombre : les maxima moyens dépassent 40 °C de juin à août.",
+  "Qatif et al-Jubayl sont les repères qui situent Safwa : servez-vous-en pour organiser vos trajets."
+ ],
+ "a_eviter": [
+  "Planifier des sorties en plein après-midi d'été : au-delà de 40 °C en moyenne de juin à août, mieux vaut sortir tôt le matin ou en fin de journée.",
+  "Chercher les lieux sous leur nom français : nos fiches ne donnent que les noms en arabe.",
+  "Supposer des horaires d'ouverture sans les vérifier, puisqu'aucune information n'est disponible à ce sujet.",
+  "Négliger la pluie en hiver : novembre et décembre sont les mois les plus arrosés, avec 12 et 10 mm en moyenne."
+ ],
+ "quand_partir": "Les mois les plus agréables vont de décembre à mars, avec des maxima moyens compris entre 20,7 °C en janvier et 26,6 °C en mars. De mai à septembre, les maxima dépassent 37 °C et les pluies sont quasi nulles, la chaleur étant la principale contrainte. Novembre à janvier sont les mois les plus pluvieux, avec entre 8 et 12 mm.",
+ "un_jour": [
+  "Matin : visite des ruines de عين الصفيراء (Aïn al-Safra), de préférence tôt, avant la chaleur.",
+  "Midi : déjeuner de grillades chez مشويات المميز ou مشويات خيرزاد.",
+  "Après-midi : montée vers le sommet de حزم العيصة (Hazm al-Aisa) pour la vue sur les environs.",
+  "Fin de journée : pause café chez جي سواف ou سالز كافيه.",
+  "Soir : dîner de fruits de mer au مطعم بحريات صفوى."
+ ],
+ "trois_jours": [
+  "Jour 1 : ruines de عين الصفيراء le matin, puis déjeuner chez مطعم السراج (grillades, kebab, sandwichs) et pause café chez بيك اند تيك.",
+  "Jour 2 : sommet de حزم العيصة en matinée ou en fin d'après-midi, puis dîner de grillades chez مشويات ابو مصطفى ou مشويات خيرزاد.",
+  "Jour 3 : journée plus libre, avec un dessert chez قطوف و حلا, une pause donuts et café chez كرسبي كريم, et un dîner italien chez باستا وبيتزا روما."
+ ],
+ "pour_qui": "Ce séjour convient aux voyageurs curieux qui aiment les destinations peu documentées, la cuisine simple et locale, et qui savent composer avec la chaleur de l'été.",
+ "date": "2026-12-09T14:32:56Z",
+ "modele": "claude-haiku-5-5"
+}

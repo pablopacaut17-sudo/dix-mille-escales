@@ -1,0 +1,42 @@
+{
+ "accroche": "Ginan est un bourg tranquille du district de Hashima, dans la préfecture de Gifu, où l'on passe sans effort d'un parc à un petit musée. Son territoire a changé de province au fil de l'histoire, et ce passé se lit encore dans ses ruines et ses lieux de mémoire.",
+ "pourquoi": [
+  "Ginan est un bourg à taille humaine, peuplé d'un peu plus de 25 000 habitants, qui se découvre sans pression et au rythme de ses nombreux parcs.",
+  "Son histoire territoriale est singulière : après le changement de cours de la rivière Kiso en 1586, le territoire passa de la province d'Owari à celle de Mino, puis fut partagé à l'époque d'Edo entre le domaine d'Owari et de nombreux hatamoto.",
+  "Les musées sont variés, du musée d'histoire et de folklore local (岐南町歴史民俗資料館) au musée de la dent (歯の博物館), en passant par un aquarium consacré aux poissons d'eau douce.",
+  "Les vestiges militaires offrent une lecture concrète de l'histoire régionale, avec les ruines du château de Kano (加納城) et le site de la bataille de Yono (米野の戦い跡).",
+  "Le coût de la vie est modéré : le niveau de prix est d'environ 15 % inférieur à celui de la France, et l'offre de restauration va des ramens aux plats régionaux."
+ ],
+ "conseils": [
+  "Commencez par le musée d'histoire locale (岐南町歴史民俗資料館) : il permet de replacer le territoire dans son contexte avant de partir à la découverte des ruines et des monuments.",
+  "Le réseau de parcs est dense. La plupart sont de taille modeste, comme 加納公園, 木ノ下公園 ou 宮公園, ce qui les rend idéaux pour une pause entre deux visites.",
+  "Pour une visite inattendue, le musée de la dent (歯の博物館) sort des sentiers habituels et se prête bien à une matinée courte.",
+  "Pour déjeuner à la japonaise, les chaînes comme CoCo壱番屋, 吉野家 ou 松屋 sont présentes, mais les restaurants de quartier comme 焼豚 ジョニー ou 誠龍 笠松店 offrent davantage de caractère.",
+  "Le restaurant 庭園レストラン・ヒーロ (Hiro) propose une cuisine régionale, à privilégier pour goûter les spécialités locales plutôt que la restauration rapide.",
+  "Pour une pause sucrée ou un café, 'さかい珈琲 本店', 'オアシスカフェ' et 'スイートフルーツバスケット' (glacier) sont sur la liste des adresses à essayer.",
+  "Les informations d'horaires ne figurent pas dans nos sources : vérifiez-les sur place avant de vous déplacer vers un musée, un aquarium ou un restaurant.",
+  "Prévoyez des vêtements en couches, car les écarts saisonniers sont marqués entre l'hiver frais et l'été chaud et humide."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur et la pluie : juillet affiche des maximales de 28,3 °C et le cumul de précipitations le plus élevé de l'année, avec 248 mm.",
+  "Imaginer les ruines du château de Kano comme un édifice restauré : il s'agit de vestiges, à aborder comme tels.",
+  "Partir sans plan précis : les sites sont nombreux et dispersés, et mieux vaut choisir quelques lieux par demi-journée que vouloir tout voir.",
+  "Ne manger que dans les chaînes : les restaurants locaux et le restaurant régional Hiro donnent une meilleure idée de la cuisine du coin.",
+  "Oublier les vêtements chauds en hiver : en janvier, la température maximale moyenne n'atteint que 4,5 °C."
+ ],
+ "quand_partir": "Le printemps (avril-mai) et l'automne (octobre-novembre) offrent des températures douces, avec des maximales comprises entre 16,6 et 25,1 °C au printemps et entre 14,1 et 20,3 °C en automne. Février est le mois le moins arrosé, avec 93 mm de pluie, mais il est aussi le plus frais, la température maximale moyenne n'étant que de 6,3 °C. L'été, très chaud et pluvieux, convient moins à la balade entre les parcs.",
+ "un_jour": [
+  "Matin : visite du musée d'histoire et de folklore local (岐南町歴史民俗資料館) pour découvrir le passé du territoire.",
+  "Midi : déjeuner au restaurant régional 庭園レストラン・ヒーロ (Hiro).",
+  "Après-midi : visite des ruines du château de Kano (加納城), puis du site de la bataille de Yono (米野の戦い跡).",
+  "Fin de journée : promenade dans le 河川環境楽園 ou le 加納公園, avant de terminer par un café à 'さかい珈琲 本店'."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et patrimoine. Musée d'histoire locale (岐南町歴史民俗資料館), ruines du château de Kano (加納城), site de la bataille de Yono (米野の戦い跡), puis dîner au restaurant 漢斗利 (Kantori).",
+  "Jour 2 : nature et famille. Aquarium 岐阜県世界淡水魚園水族館, promenade au 河川環境楽園, puis visite du sanctuaire 手力雄神社 et détente au parc 宮公園.",
+  "Jour 3 : curiosités et gourmandises. Musée de la dent (歯の博物館), musée 大松美術館, belvédère du 岐阜市中央卸売市場, déjeuner chez 友宣美食城 et pause à 'オアシスカフェ' avant de terminer par 'スゥイートテラスパティシエ'."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, qui aime flâner dans les parcs, sortir des circuits habituels et goûter une cuisine simple et abordable.",
+ "date": "2026-12-09T18:33:59Z",
+ "modele": "claude-haiku-5-5"
+}

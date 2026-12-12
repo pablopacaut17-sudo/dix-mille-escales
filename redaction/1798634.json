@@ -1,0 +1,43 @@
+{
+ "accroche": "Pingyi est une ville chinoise de taille modeste, avec ses 78 254 habitants, où l'on croise encore un quotidien loin des circuits touristiques. Ses parcs, son musée d'histoire naturelle et ses monuments offrent une visite calme et facile à organiser à pied.",
+ "pourquoi": [
+  "Vous y trouverez une ville à taille humaine, peu fréquentée par les voyageurs étrangers, où les échanges avec les habitants restent simples et directs.",
+  "Le mémorial 民族英雄左宝贵纪念碑 rend hommage à un héros national et permet de découvrir un pan de la mémoire locale.",
+  "Le parc 明德公园, avec son cadran solaire 明德公园日晷处, est un bon endroit pour une promenade tranquille au cœur de la ville.",
+  "Le parc 莲花山公园 offre un contraste avec le centre urbain et invite à une pause en plein air.",
+  "Le musée 天宇自然博物馆 et l'ancien zoo 废弃动物园 composent une visite originale, éloignée des itinéraires habituels.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 62 % de celui de la France."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en caractères chinois (明德公园, 莲花山公园, 天宇自然博物馆, etc.) : c'est le moyen le plus sûr de les montrer à un chauffeur de taxi ou de les retrouver sur une carte.",
+  "Préparez une application de traduction avec reconnaissance vocale ou photo, car l'anglais est peu parlé en dehors des grands axes.",
+  "Vérifiez les horaires d'ouverture du musée et des parcs sur place, les informations en ligne pouvant être incomplètes pour une ville de cette taille.",
+  "Le cadran solaire du parc Mingde se trouve dans le parc du même nom : commencez votre visite par là pour rejoindre ensuite le reste des sites.",
+  "Prévoyez de l'argent liquide en petites coupures pour les petites dépenses, même si les paiements électroniques sont répandus en Chine.",
+  "Renseignez-vous sur l'état d'accès du 废弃动物园 avant de vous y rendre : c'est un lieu à l'abandon, et les conditions peuvent être dangereuses.",
+  "Pour le mémorial, mieux vaut venir en journée, à un moment où vous pourrez prendre le temps de lire les inscriptions chinoises ou de demander leur sens.",
+  "Adaptez vos vêtements aux saisons : les hivers sont froids et les étés chauds et humides."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies de juillet et août, quand les précipitations sont les plus fortes de l'année (219 mm en juillet, 181 mm en août).",
+  "Compter sur l'anglais pour les indications, les transports ou les réservations.",
+  "Visiter le zoo abandonné sans vérifier au préalable son accès et son état.",
+  "Partir sans préparer les noms des lieux en chinois, ce qui complique les déplacements.",
+  "Planifier une visite en plein hiver sans vêtements chauds : en janvier, la température maximale moyenne n'atteint que 3 °C."
+ ],
+ "quand_partir": "Les meilleures périodes sont le printemps, en avril et mai, avec des températures maximales moyennes de 21,7 °C puis 27,9 °C, et l'automne, en septembre et octobre, avec 25,9 °C puis 20,3 °C. Les précipitations restent faibles à ces époques, alors que juin, juillet et août concentrent les plus fortes pluies. Les hivers, de décembre à février, sont froids, avec des maximales moyennes entre 3 °C et 6,7 °C.",
+ "un_jour": [
+  "Matin : commencez au parc 明德公园 et prenez le temps de voir le cadran solaire 明德公园日晷处.",
+  "Midi : déjeunez à proximité puis rendez-vous au musée 天宇自然博物馆.",
+  "Après-midi : rejoignez le mémorial 民族英雄左宝贵纪念碑 pour découvrir l'hommage rendu au héros national.",
+  "Fin de journée : terminez par une promenade au parc 莲花山公园, à l'écart du centre."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du parc 明德公园 et de son cadran solaire 明德公园日晷处, puis flânerie dans les rues autour du parc pour apprécier le rythme local.",
+  "Jour 2 : découverte du musée 天宇自然博物mu天宇自然博物馆 le matin, suivie de l'après-midi au mémorial 民族英雄左宝贵纪念碑.",
+  "Jour 3 : journée consacrée au parc 莲花山公园, puis, si l'accès est confirmé sur place, visite du 废弃动物园 en fin de séjour."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux et autonome, qui apprécie les villes peu touristiques, les promenades tranquilles et la découverte sans repères trop balisés.",
+ "date": "2026-12-09T10:30:16Z",
+ "modele": "claude-haiku-5-5"
+}

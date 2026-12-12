@@ -1,0 +1,41 @@
+{
+ "accroche": "Nasu est un bourg japonais de la préfecture de Tochigi, où la villa impériale et les espaces verts du parc central offrent un rythme plus lent que celui des grandes villes. On y vient pour une halte calme, des tables locales et des paysages qui changent beaucoup selon la saison.",
+ "pourquoi": [
+  "La villa impériale de Nasu se trouve dans le bourg, ce qui donne une bonne raison de s'y arrêter.",
+  "Le parc central sportif (中央運動公園) offre un espace de promenade en plein air.",
+  "La carte de restaurants et de cafés est variée : cuisine japonaise, cuisine mongole avec le restaurant de jingisukan, cafés et bars de quartier.",
+  "Les prix sont sensiblement plus bas qu'en France, avec un niveau d'environ 15 % inférieur selon les données disponibles.",
+  "Le bourg se parcourt à un rythme tranquille, loin de l'agitation des grandes villes japonaises."
+ ],
+ "conseils": [
+  "Vérifiez les horaires de la villa impériale avant de partir, car ils ne figurent pas dans les informations dont nous disposons.",
+  "Prévoyez une journée assez souple, les lieux à voir étant peu nombreux et concentrés.",
+  "Les restaurants et bars de Nasu sont de petites adresses : réservez ou téléphonez si vous voulez être sûr d'une table, en particulier le soir.",
+  "Le restaurant 松おか propose de la cuisine japonaise, une bonne option pour un premier repas sur place.",
+  "Le café 非電化カフェ (« café sans électricité ») est une halte à intégrer entre deux visites.",
+  "Pour un dîner plus détendu, les petits bars comme とまり木 ou スナック集い conviennent bien à une fin de journée.",
+  "Emportez un vêtement de pluie : plusieurs mois de l'année sont très arrosés.",
+  "Si la curiosité vous porte, le musée du Cannabis est mentionné parmi les attractions du bourg ; renseignez-vous sur ses horaires à l'avance."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en octobre sans parapluie, car ce sont les mois les plus pluvieux.",
+  "Compter sur des transports fréquents ou des horaires garantis sans les vérifier au préalable.",
+  "Arriver sans réserver pour un dîner dans les petits restaurants et bars du bourg.",
+  "Venir en hiver sans vêtements chauds : en janvier, les températures maximales moyennes ne dépassent pas 2 °C."
+ ],
+ "quand_partir": "Les mois de avril à juin offrent des températures maximales moyennes comprises entre 14 et 24 °C, plus agréables pour marcher dans le parc. Juillet et octobre sont les plus arrosés, avec respectivement 199 et 177 mm de pluie en moyenne, tandis que février est le mois le plus sec avec 46 mm.",
+ "un_jour": [
+  "Matin : visite de la villa impériale de Nasu, qui se trouve dans le bourg.",
+  "Midi : déjeuner au restaurant 松おか (cuisine japonaise) ou à 御食事処 和ちゃん.",
+  "Après-midi : promenade au parc central sportif (中央運動公園), puis pause au café 非電化カフェ.",
+  "Soir : dîner au restaurant 上川の里 ou à いげたや, suivi d'un verre dans le bar とまり木 si vous le souhaitez."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée à Nasu, installation, premier repas au restaurant 松おか et soirée tranquille dans le bourg, en prenant le temps de découvrir les petites adresses locales.",
+  "jour 2 : visite de la villa impériale de Nasu le matin, puis déjeuner au restaurant de jingisukan ジンギスカン憩 et promenade au parc central sportif (中央運動公園) l'après-midi.",
+  "jour 3 : pause au café 非電化カフェ, visite du musée du Cannabis si ses horaires vous conviennent, et dernier dîner à いげたや ou 御食事処 和ちゃん avant le départ."
+ ],
+ "pour_qui": "Le voyageur qui cherche un séjour calme, à l'écart des grandes villes, et qui aime découvrir des petites tables locales et des cafés de quartier.",
+ "date": "2026-12-09T22:17:01Z",
+ "modele": "claude-haiku-5-5"
+}

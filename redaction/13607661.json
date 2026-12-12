@@ -1,0 +1,35 @@
+{
+ "accroche": "Je ne peux pas rédiger un guide fiable à partir de ces faits. Le nom « Vilkhivskyi » ne correspond pas aux lieux listés, qui se trouvent à Louhansk (Луганськ), et cette ville se situe dans une zone de conflit armé.",
+ "pourquoi": [
+  "Les lieux cités (« Я люблю Луганськ », « парк Горького », « Луганські мотоциклісти ») désignent Louhansk, et non une localité nommée Vilkhivskyi : il faut d'abord identifier la ville réelle.",
+  "Le chiffre de population (126 340) ne se rapporte à aucune source vérifiable dans les faits fournis, il ne peut donc pas être repris dans un guide.",
+  "Les conditions de sécurité ne figurent pas dans les données, or elles conditionnent tout projet de voyage dans cette région.",
+  "Les tarifs indiqués (environ 40 % du niveau français) et les normales climatiques sont des indicateurs utiles, mais ils ne suffisent pas à décrire la ville."
+ ],
+ "conseils": [
+  "Vérifiez d'abord le nom exact de la localité auprès d'une source cartographique officielle avant toute réservation ou tout projet.",
+  "Consultez les conseils aux voyageurs publiés par le ministère français de l'Europe et des Affaires étrangères, qui donnent l'état de sécurité actuel du pays et de ses régions.",
+  "Ne vous fiez pas à une liste de lieux sans date de mise à jour : certains monuments et espaces peuvent avoir changé de nom, de statut ou d'accès.",
+  "Si vous avez des doutes sur la zone, privilégiez une destination dont les faits sont vérifiés et dont la situation est stable.",
+  "Pour toute donnée de prix, vérifiez les tarifs en vigueur sur place plutôt que de vous appuyer sur un ratio moyen par rapport à la France.",
+  "Les normales climatiques indiquent des températures estivales élevées et des hivers froids : prévoyez des vêtements adaptés selon la saison."
+ ],
+ "a_eviter": [
+  "Se rendre dans la région sans avoir consulté les recommandations officielles de sécurité.",
+  "Réserver un hébergement ou un transport à partir d'un nom de ville non confirmé.",
+  "Confondre les noms de lieux en ukrainien, en russe et en français : les translitérations varient selon les sources.",
+  "Supposer que les lieux de mémoire listés sont ouverts, accessibles ou visitables aujourd'hui."
+ ],
+ "quand_partir": "Les normales fournies indiquent des températures maximales de -2,6 °C en janvier, la plus haute de 30,5 °C en juillet, et des précipitations modérées toute l'année. Ces données ne suffisent cependant pas à recommander une période de départ, tant que la situation sécuritaire n'a pas été vérifiée.",
+ "un_jour": [
+  "Aucun programme ne peut être proposé en l'état : il faut d'abord confirmer la localité, ses accès et sa situation de sécurité."
+ ],
+ "trois_jours": [
+  "jour 1 : non proposé, données insuffisantes et sécurité non vérifiée.",
+  "jour 2 : non proposé, données insuffisantes et sécurité non vérifiée.",
+  "jour 3 : non proposé, données insuffisantes et sécurité non vérifiée."
+ ],
+ "pour_qui": "Aucun profil de voyageur ne peut être recommandé tant que la ville, sa population et sa situation de sécurité n'ont pas été établies à partir de sources vérifiées.",
+ "date": "2026-12-09T09:05:42Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Icheon est une ville de la province du Gyeonggi, en Corée du Sud, connue pour ses céramistes. Elle se visite à un rythme calme, entre musées de céramique et collines boisées.",
+ "pourquoi": [
+  "La ville est connue pour ses céramistes, ce qui donne du sens à une visite des musées consacrés à la céramique.",
+  "Le Hwangtobit Ceramics Museum (황토빛도자기전시관) et le Musée de la céramique traditionnelle (민속도자기종합전시관) permettent de découvrir la céramique sous deux angles différents.",
+  "Le massif de Seolbongsan (설봉산) offre des sentiers et plusieurs points à voir, dont le rocher des trois frères (삼형제바위) et le site de Seolbongsanseong (이천 설봉산성).",
+  "Les nombreuses collines de la ville, dont plusieurs sommets listés, en font un lieu adapté aux promenades à pied hors des grands axes.",
+  "Avec un indice de prix de 0,75 par rapport à la France, la ville reste abordable pour les repas et les visites."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des musées avant de partir, car ces informations ne figurent pas dans nos données.",
+  "Commencez par les musées le matin, puis réservez l'après-midi pour la montagne, qui est plus agréable quand il fait encore clair.",
+  "Le massif de Seolbongsan est le point de départ naturel de votre visite : prévoyez de bonnes chaussures et de l'eau.",
+  "Les restaurants coréens sont nombreux, notamment les spécialités de bouillie de haricots rouges (신둔팥죽, 죽이야기) et de poulet grillé (유별난닭갈비, 닭사부일체), à goûter pour déjeuner sur le pouce.",
+  "Si vous préférez une cuisine plus familière, des restaurants internationaux figurent dans notre liste, comme Golden Spoon (골든스푼) ou Bistro Yoon (Bistro윤).",
+  "Pour un repas japonais, le restaurant Irak (이락) et Dongsin Tuna Icheon (동신참치이천점) sont cités dans nos données.",
+  "Évitez de planifier une visite en plein été sans prévoir d'abri : juillet et août sont les mois les plus arrosés.",
+  "Le mémorial de la ville (이천시현충탑) est un arrêt sobre et rapide, à intégrer entre deux visites."
+ ],
+ "a_eviter": [
+  "Visiter la montagne en plein été, sous les fortes pluies de juillet (369 mm) et d'août (269 mm).",
+  "Compter sur des horaires d'ouverture sans les vérifier, car ces données manquent dans nos informations.",
+  "Enchaîner tous les sommets listés en une seule journée : ils sont nombreux et de nature variée, mieux vaut en choisir quelques-uns.",
+  "Partir en janvier ou février sans équipement chaud, avec des températures maximales proches de 0 °C en janvier."
+ ],
+ "quand_partir": "Le printemps (avril et mai) et l'automne (septembre et octobre) offrent des températures douces, autour de 16 à 22 °C en avril-mai et de 18 à 24 °C en septembre-octobre. Octobre, avec environ 57 mm de pluie, est l'un des mois les plus secs. Les étés sont chauds mais très pluvieux, et les hivers sont froids, avec des maximales proches de 0 °C en janvier.",
+ "un_jour": [
+  "Matin : visite du Hwangtobit Ceramics Museum (황토빛도자기전시관), puis du Musée de la céramique traditionnelle (민속도자기종합전시관).",
+  "Midi : déjeuner au restaurant Oldies Rice House (옛날쌀밥집) ou dans une des adresses de bouillie de haricots rouges (신둔팥죽).",
+  "Après-midi : promenade au massif de Seolbongsan (설봉산), avec un arrêt au rocher des trois frères (삼형제바위).",
+  "Fin de journée : visite du site de Seolbongsanseong (이천 설봉산성) avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des deux musées de céramique, le Hwangtobit Ceramics Museum (황토빛도자기전시관) et le Musée de la céramique traditionnelle (민속도자기종합전시관), puis dîner au restaurant Bistro Yoon (Bistro윤).",
+  "Jour 2 : journée de randonnée au massif de Seolbongsan (설봉산), avec le rocher des trois frères (삼형제바위) et le site de Seolbongsanseong (이천 설봉산성), et déjeuner au restaurant Ttongnari Dakgalbi (유별난닭갈비).",
+  "Jour 3 : visite du mémorial de la ville (이천시현충탑), puis découverte des collines moins fréquentées comme Ari-san (아리산) ou Ansan (안산), et dîner au restaurant Tofu-Chicken (토사랑) ou au restaurant Jjuk Story (죽이야기(이천중앙점))."
+ ],
+ "pour_qui": "Le voyageur curieux d'artisanat, qui aime marcher en montagne et préfère une ville calme, à un rythme lent, à une destination très touristique.",
+ "date": "2026-12-09T08:17:18Z",
+ "modele": "claude-haiku-5-5"
+}

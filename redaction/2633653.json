@@ -1,0 +1,42 @@
+{
+ "accroche": "Wood Green est un quartier du borough londonien de Haringey, peuplé de 28 453 habitants. Loin des itinéraires les plus fréquentés, il se découvre à pied, entre musées, galeries, parcs et tables très variées.",
+ "pourquoi": [
+  "Le Bruce Castle Museum et Alexandra Palace offrent deux visites bien différentes, qui peuvent se succéder dans une même journée.",
+  "Les galeries Jealous Gallery and Print Studio et The N22 Corridor Gallery donnent un aperçu de la vie artistique du quartier.",
+  "Stationers Park et Priory Park offrent des pauses vertes entre deux visites.",
+  "Le Kidz Adventure Playzone s'adresse particulièrement aux familles avec de jeunes enfants.",
+  "La cuisine est remarquablement variée, avec des adresses thaïes, japonaises, géorgiennes, turques, mexicaines et italiennes."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des musées, des galeries et du Playzone avant de partir, car ces informations ne figurent pas dans nos données et peuvent changer.",
+  "Prévoyez un imperméable : octobre est le mois le plus arrosé, avec 88 mm de pluie réparties sur 13 jours.",
+  "Le niveau des prix est environ 16 % supérieur à celui de la France, mieux vaut donc prévoir un budget restauration un peu plus large.",
+  "Pour un petit-déjeuner ou une pause sandwich, la Dusty Knuckle Bakery et le Golden State, qui sert un petit-déjeuner mexicain, sont des options pratiques.",
+  "Pour une pause en fin d'après-midi, The Old Ale Emporium est un pub installé dans le quartier.",
+  "Les fish and chips de Priory Fish Bar et de George's Fish Bar constituent une option simple et rapide pour le déjeuner.",
+  "Pour les dîners, privilégiez les adresses indépendantes comme Gurmani, Diyarbakir ou Akatuki plutôt que les enseignes de restauration rapide.",
+  "Profitez des parcs pour un pique-nique, en gardant un œil sur la météo, surtout entre septembre et novembre."
+ ],
+ "a_eviter": [
+  "Partir sans parapluie à l'automne, saison la plus pluvieuse de l'année.",
+  "Planifier les musées et les galeries sans vérifier leurs horaires.",
+  "Se limiter aux enseignes de restauration rapide : la carte locale est bien plus riche.",
+  "Sous-estimer le budget, les prix étant nettement plus élevés qu'en France.",
+  "Oublier de prévoir du temps pour les parcs, qui se prêtent bien à une pause entre deux visites."
+ ],
+ "quand_partir": "Juillet est le mois le plus chaud, avec une température maximale moyenne de 23,0 °C, mais aussi l'un des plus humides, avec 70 mm de pluie. Août, avec seulement 7 jours de pluie, et avril, le mois le plus sec avec 38 mm, sont les périodes les plus favorables. Janvier reste le mois le plus frais, avec une maximale moyenne de 7,4 °C.",
+ "un_jour": [
+  "Matin : visite du Bruce Castle Museum.",
+  "Midi : pause déjeuner à la Dusty Knuckle Bakery ou au Ciab Organic cafe.",
+  "Après-midi : promenade à Stationers Park ou Priory Park, puis visite de la Jealous Gallery and Print Studio.",
+  "Fin de journée : passage par The N22 Corridor Gallery, puis dîner chez Diyarbakir ou Akatuki."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Bruce Castle Museum, promenade à Priory Park, puis dîner au Mum Likes Thai Food.",
+  "Jour 2 : découverte d'Alexandra Palace, visite de la Jealous Gallery and Print Studio, puis dîner chez Gurmani.",
+  "Jour 3 : temps en famille au Kidz Adventure Playzone, passage par The N22 Corridor Gallery, détente à Stationers Park, puis dîner à la Tomo Pizzeria."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'art contemporain, de parcs et de cuisines variées, ainsi qu'aux familles avec de jeunes enfants.",
+ "date": "2026-12-09T17:47:43Z",
+ "modele": "claude-haiku-5-5"
+}

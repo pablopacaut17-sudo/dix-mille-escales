@@ -1,0 +1,42 @@
+{
+ "accroche": "Dunbar-Southlands est un quartier résidentiel et verdoyant, où les parcs se succèdent entre les rues calmes et les bords du fleuve Fraser. C'est une ville à arpenter à pied, en prenant son temps entre deux cafés.",
+ "pourquoi": [
+  "Le nombre de parcs est remarquable : plus d'une trentaine d'espaces verts sont recensés, du petit square de quartier à la réserve naturelle.",
+  "Le Camosun Bog, dont le nom autochtone xʷməm̓qʷe:m figure à côté du nom anglais, offre une promenade au cœur d'une zone humide.",
+  "Les belvédères et monuments liés à l'exploration du fleuve Fraser rappellent l'histoire géographique de la région.",
+  "La scène café est variée, entre boulangeries, pâtisseries, diners de petit-déjeuner et adresses de cuisine du monde.",
+  "On y trouve une vie de quartier paisible, loin de l'agitation touristique, pour qui cherche à ralentir."
+ ],
+ "conseils": [
+  "Commencez par le Camosun Bog : c'est le site le plus singulier de la liste, et il se prête bien à une promenade en début de journée.",
+  "Les parcs étant nombreux et dispersés, prévoyez un plan ou une carte téléchargée avant de partir, car le réseau n'est pas à considérer comme évident à suivre de tête.",
+  "Pour une pause sucrée, Thomas Haas Chocolates et Wicked Cafe & Bakery sont des adresses à noter dans la liste de cafés.",
+  "Pour un petit-déjeuner copieux, Bynns Cafe and Sandwiches et Sunshine Classic Diner sont cités parmi les adresses de breakfast.",
+  "Si vous cherchez une cuisine différente, Banana Leaf (malaisienne), East is East (indienne) ou Nando's (portugaise) offrent une alternative aux adresses plus familières.",
+  "Les prix sont en moyenne environ 9 % plus élevés qu'en France (indice 1,09) : prévoyez un budget restauration légèrement supérieur à ce que vous connaissez.",
+  "Le Simon Fraser Viewpoint se prête à une halte pour admirer le paysage avant de rejoindre les monuments liés au fleuve.",
+  "Les horaires d'ouverture des cafés et lieux cités ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, surtout en fin de journée ou le dimanche."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement imperméable : décembre et janvier cumulent plus de 200 mm de pluie, avec 18 à 22 jours de pluie par mois.",
+  "Vouloir tout voir en une seule journée : la liste compte plus de trente parcs et sites, dispersés sur le territoire.",
+  "Compter uniquement sur les fast-foods : McDonald's, Subway ou Dairy Queen sont présents, mais la ville offre des adresses plus intéressantes à découvrir.",
+  "Oublier de vérifier les horaires des lieux de restauration et des sites avant de partir, faute d'information fiable dans nos données.",
+  "Sous-estimer le budget : les prix sont légèrement au-dessus de ceux de la France."
+ ],
+ "quand_partir": "Les mois de juillet et août sont les plus agréables : les températures maximales atteignent environ 23 °C en juillet et 22,8 °C en août, avec les précipitations les plus faibles de l'année (22 mm en juillet, 49 mm en août). Juin est également une bonne option, avec 19,2 °C en moyenne et 10 jours de pluie. Les mois d'automne et d'hiver, notamment novembre et décembre, sont nettement plus pluvieux.",
+ "un_jour": [
+  "Matin : promenade au Camosun Bog (xʷməm̓qʷe:m), puis Camosun Park, pour profiter de la nature en début de journée.",
+  "Midi : déjeuner au Breka Bakery & Café, qui propose sandwichs et desserts, ou à la Crêpe & Café pour une cuisine française.",
+  "Après-midi : halte au Simon Fraser Viewpoint, puis visite du monument Exploration of the Fraser River.",
+  "Fin d'après-midi : détente au Malkin Park ou au Memorial West Park, avant un dîner à Banana Leaf ou East is East."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la nature avec le Camosun Bog, le Camosun Park et la Ecological Reserve #74, puis café au Wicked Cafe & Bakery.",
+  "Jour 2 : parcours autour du fleuve Fraser, avec le Simon Fraser Viewpoint, le monument Exploration of the Fraser River, le Musqueam Park et le Memorial West Park, puis dîner à Olympia Pizza ou Folke.",
+  "Jour 3 : balade dans les parcs du quartier (Malkin Park, Deering Island Park, Ravine Park, Kerrisdale Park), avec pause au Thomas Haas Chocolates et petit-déjeuner à Sunshine Classic Diner."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment la marche, les parcs et les paysages naturels, et qui apprécient une vie de quartier calme et les cafés de proximité.",
+ "date": "2026-12-09T23:24:18Z",
+ "modele": "claude-haiku-5-5"
+}

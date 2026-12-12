@@ -1,0 +1,43 @@
+{
+ "accroche": "Gądów-Popowice Południowe est un quartier de Wrocław, en Pologne, où vivent un peu plus de 24 500 habitants. Entre parcs, nombreux mémoriaux et adresses simples où manger à petit prix, il se découvre à pied, sans précipitation.",
+ "pourquoi": [
+  "Le quartier compte un grand nombre de mémoriaux, dont plusieurs rappellent Katyń 1940, le camp de Gross-Rosen ou des épisodes de l'histoire locale, ce qui invite à ralentir le pas au fil des rues.",
+  "Le Park Zachodni et le skwer Andrzeja Jochelsona offrent des espaces verts où souffler entre deux visites.",
+  "La Górka Szczepińska, point culminant du quartier, se prête à une petite promenade de fin de journée.",
+  "Le Muzeum Śląska Wrocław et le Muzeum Współczesne permettent de compléter la visite par l'histoire régionale et l'art contemporain.",
+  "Les prix sont nettement plus bas qu'en France : le niveau général est d'environ 68 % de celui de l'Hexagone, ce qui rend le séjour assez économique."
+ ],
+ "conseils": [
+  "Les mémoriaux sont dispersés et souvent petits : mieux vaut les relier à pied dans un même itinéraire que de vouloir tous les voir d'un seul coup.",
+  "Pour goûter la cuisine polonaise, Rodzinna et Duży Pokój sont répertoriés comme restaurants polonais, Bistro Galimatias et Meet & Eat. comme adresses de restauration rapide polonaise.",
+  "Pour un café, El Gato figure parmi les adresses relevées ; pour une glace ou un petit-déjeuner, Świat Lodów est une option listée.",
+  "Les pizzerias sont très nombreuses dans la liste (Bravo, Lido, PIZZU, Dominium, entre autres) : utile pour un dîner rapide sans contrainte.",
+  "Les horaires des musées, mémoriaux et restaurants ne figurent pas dans nos données : vérifiez-les sur place ou avant le départ.",
+  "Le niveau de prix étant modéré, un repas simple reste abordable, mais il est prudent de vérifier les tarifs actuels avant de réserver.",
+  "Plusieurs mémoriaux sont consacrés à des victimes et à des membres du clergé : adoptez une attitude recueillie lors de vos visites.",
+  "Prévoyez un vêtement imperméable pour la saison estivale, juin et juillet étant les mois les plus pluvieux de l'année."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les mémoriaux sont éparpillés et demandent chacun un arrêt attentif.",
+  "Se limiter aux restaurations rapides : plusieurs adresses, comme Rodzinna ou Sphinx, offrent une cuisine plus travaillée.",
+  "Partir en plein hiver sans équipement chaud, la température maximale moyenne de janvier n'étant que d'environ 0,7 °C.",
+  "Oublier la pluie en juin et juillet, mois où les précipitations moyennes sont les plus élevées.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, ces informations n'étant pas disponibles dans nos données."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 0,7 °C en janvier à 25,8 °C en juillet. Mai, juin, juillet et août sont les mois les plus doux, mais juin et juillet sont aussi les plus arrosés ; avril et septembre offrent un bon compromis. Février, avec 34 mm de pluie en moyenne, est le mois le moins humide.",
+ "un_jour": [
+  "Matin : commencer par la Górka Szczepińska, point culminant du quartier, puis rejoindre le Park Zachodni à pied.",
+  "Fin de matinée : visiter le Muzeum Śląska Wrocław, puis passer devant le Pomnik papieża Jana Pawła II et le Platan papieski.",
+  "Déjeuner : s'arrêter chez Rodzinna, restaurant polonais de la liste, ou chez Duży Pokój pour une cuisine polonaise et internationale.",
+  "Après-midi : découvrir le Muzeum Współczesne, puis le skwer Andrzeja Jochelsona et le mémorial Katyń 1940.",
+  "Soir : terminer par un café à El Gato ou une glace chez Świat Lodów."
+ ],
+ "trois_jours": [
+  "Jour 1 : Muzeum Śląska Wrocław et Muzeum Współczesne le matin, déjeuner chez Duży Pokój, après-midi au Park Zachodni, dîner au Sphinx.",
+  "Jour 2 : parcours des mémoriaux, avec Katyń 1940, Pafawagowcy Więźniom Gross-Rosen, Upamiętnienie lotniska istniejącego na tym terenie et Dzieciom Nienarodzonym, puis pause à la Działka doświadczalna Uniwersytetu Przyrodniczego.",
+  "Jour 3 : Górka Szczepińska au lever de la journée, tender beczkowy et skwer Andrzeja Jochelsona dans la matinée, déjeuner au Bistro Galimatias, dîner chez Migliori."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux d'histoire et de mémoire, qui aime marcher, manger simplement et profiter de prix modérés.",
+ "date": "2026-12-09T22:03:59Z",
+ "modele": "claude-haiku-5-5"
+}

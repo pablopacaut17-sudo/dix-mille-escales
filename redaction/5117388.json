@@ -1,0 +1,42 @@
+{
+ "accroche": "Flatlands est un établissement humain de l'État de New York, avec une douzaine de parcs et d'aires de jeux répartis sur son territoire. On y vient pour flâner entre espaces verts, adresses de quartier et petites haltes gourmandes, loin des circuits habituels.",
+ "pourquoi": [
+  "Les parcs y sont nombreux, de Paul W. Kolbert Park au Monsignor Crawford Field, ce qui permet de passer des heures au grand air.",
+  "Le Newkirk Community Garden offre un espace de jardin à découvrir pour une pause calme.",
+  "Le Wyckoff House Museum donne un aperçu du patrimoine local dans un cadre historique.",
+  "La diversité de l'offre culinaire, qui va des pancakes de l'IHOP aux plats thaïs, malaisiens et ouzbeks, rend chaque repas différent.",
+  "Pour un voyageur français, les prix sont en moyenne environ 30 % plus élevés qu'en France, ce qui est un point à garder en tête dans le budget."
+ ],
+ "conseils": [
+  "Prévoyez un budget plus élevé que chez vous : les données disponibles indiquent un niveau de prix environ 30 % supérieur à celui de la France.",
+  "Pour un petit-déjeuner rapide, les enseignes de restauration rapide comme Dunkin' ou Starbucks sont présentes à plusieurs endroits de la ville.",
+  "Les restaurants de spécialités sont plus intéressants que les chaînes pour un dîner : Corthaiyou pour la cuisine thaïe, Kumo pour les sushis, Makan House pour l'asiatique malaisienne, Shashlik House pour la cuisine ouzbèke.",
+  "Si vous cherchez une pizza, Di Fara Pizza figure parmi les adresses citées, mais les enseignes de pizza à emporter sont également nombreuses.",
+  "Les aires de jeux et petits parcs de quartier sont souvent plus agréables pour une pause qu'un grand parc au centre-ville, car ils sont répartis un peu partout.",
+  "Vérifiez les horaires d'ouverture du Wyckoff House Museum et du jardin avant de partir, car ces informations ne figurent pas dans nos données.",
+  "Pour une journée qui mêle nature et gastronomie, planifiez vos pauses déjeuner près des parcs que vous visitez.",
+  "Le Gong Cha est une bonne halte si vous aimez le bubble tea, et le Baskin-Robbins pour une glace en fin de journée."
+ ],
+ "a_eviter": [
+  "Ne pas planifier de sorties en plein air en hiver : janvier et février affichent des températures maximales autour de 4 à 6 °C et de nombreux jours de pluie.",
+  "Ne pas vous attendre à une offre culturelle dense : la ville est surtout connue pour ses parcs et son offre de restauration, avec peu de lieux culturels cités dans nos données.",
+  "Ne pas sous-estimer le budget repas : même dans les chaînes de restauration rapide, les prix sont plus élevés que ce que l'on connaît en France.",
+  "Ne pas oublier d'emporter un parapluie en juillet, mois le plus chaud mais aussi l'un des plus pluvieux en nombre de jours de pluie (14 jours)."
+ ],
+ "quand_partir": "Les mois de mai et juin sont les plus agréables, avec des maximales d'environ 21 à 27 °C et des précipitations modérées. Juillet est le mois le plus chaud (30,4 °C en moyenne maximale) mais aussi celui qui compte le plus de jours de pluie. Les mois d'hiver, de décembre à février, sont nettement plus froids.",
+ "un_jour": [
+  "Matin : petit-déjeuner à l'IHOP ou au Dunkin' avant de partir explorer les espaces verts.",
+  "Matinée : promenade au Newkirk Community Garden, puis visite du Wyckoff House Museum (vérifier les horaires au préalable).",
+  "Midi : déjeuner au Kumo pour des sushis ou au Corthaiyou pour une cuisine thaïe.",
+  "Après-midi : détente au Paul W. Kolbert Park ou au Monsignor Crawford Field, selon l'envie de jouer ou de marcher.",
+  "Soir : dîner à Makan House ou Shashlik House, puis glace au Baskin-Robbins pour finir la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à l'IHOP, visite du Newkirk Community Garden et du Wyckoff House Museum, déjeuner au Kumo, après-midi au Paul W. Kolbert Park, dîner au Shashlik House.",
+  "Jour 2 : matinée au Monsignor Crawford Field, déjeuner au Popeyes ou au Subway, après-midi dans les aires de jeux Bill Brown Playground et Harry Maze Playground, dîner à Di Fara Pizza.",
+  "Jour 3 : découverte des parcs Yak Playground, Mellett Playground, Herman Dolgon Playground, PFC Norton Playground, Andries Playground et Kelly Park Playground, pauses au Starbucks ou au Gong Cha, dîner à Makan House pour terminer le séjour."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux qui aiment les parcs, les quartiers peu touristiques et la découverte de cuisines variées, et qui apprécient de se déplacer à pied entre des espaces verts.",
+ "date": "2026-12-09T11:20:24Z",
+ "modele": "claude-haiku-5-5"
+}

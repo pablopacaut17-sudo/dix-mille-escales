@@ -1,0 +1,43 @@
+{
+ "accroche": "Le Fylde est une plaine du nord-ouest de l'Angleterre, dans le Lancashire, peuplée d'environ 76 500 habitants. C'est une destination à découvrir au fil des cafés, des pubs et des balades à pied, au rythme de la vie locale.",
+ "pourquoi": [
+  "Un paysage de plaine, ouvert et plat, qui se prête bien à la marche et aux promenades tranquilles.",
+  "Une ville à taille humaine, où la vie locale se lit davantage que dans les grands centres touristiques.",
+  "Une offre de restauration variée : cafés, sandwichs, pubs, cuisine indienne et cuisine italienne.",
+  "Un climat frais mais assez doux, avec des maxima mensuels entre 6,6 °C en janvier et 18,6 °C en juillet.",
+  "Des prix environ 16 % plus élevés qu'en France selon l'indice disponible, ce qui donne une idée claire du budget à prévoir."
+ ],
+ "conseils": [
+  "Les prix sont en moyenne environ 16 % plus élevés qu'en France selon l'indice fourni : prévoyez votre budget en conséquence.",
+  "Pour un café ou un petit-déjeuner, Woodys Coffee Shop et Starbucks figurent parmi les adresses recensées.",
+  "Pour un repas rapide, Greggs et Subway proposent des sandwichs et sont faciles à trouver dans la ville.",
+  "Les pubs Ship Inn, The Eagle at Weeton, Boot and Shoe et Millers Arms sont une bonne façon de déjeuner ou de dîner à l'anglaise.",
+  "Pour changer de cuisine, Ashiana (indienne) et The Villa Italian (italienne) constituent deux options différentes.",
+  "De octobre à janvier, les cumuls de pluie dépassent 85 mm par mois : prévoyez un vêtement imperméable dès l'arrivée.",
+  "Les écarts de température restent modérés, même en été : emportez des couches superposables plutôt qu'un gros manteau.",
+  "Les faits dont nous disposons ne donnent ni horaires ni adresses précises : vérifiez-les avant de vous déplacer.",
+  "Le terrain plat rend la marche simple pour découvrir la plaine à votre rythme."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement imperméable, alors que les pluies sont les plus fortes de l'année en novembre et décembre.",
+  "Organiser le séjour autour de monuments : les informations disponibles ne décrivent aucun site de ce type.",
+  "Sous-estimer le budget en oubliant l'écart de prix d'environ 16 % avec la France.",
+  "Partir sans vérifier les horaires des pubs et cafés, qui ne figurent pas dans les données disponibles.",
+  "Compter sur une offre de transports ou d'excursions sans l'avoir vérifiée au préalable."
+ ],
+ "quand_partir": "Mai et juin sont les mois les plus agréables, avec des maxima de 14 à 17 °C et des cumuls de pluie modérés (64 à 78 mm). Avril est le mois le moins arrosé (56 mm), avec des maxima d'environ 11 °C. Juillet et août sont les plus chauds, mais aussi parmi les plus pluvieux.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou café chez Woodys Coffee Shop ou Starbucks.",
+  "Midi : sandwich à emporter chez Greggs ou Subway, puis marche dans la plaine avec un imperméable.",
+  "Après-midi : pause au Ship Inn ou au Millers Arms.",
+  "Soir : dîner à The Villa Italian ou chez Ashiana."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, café chez Woodys Coffee Shop, puis dîner au pub The Eagle at Weeton.",
+  "jour 2 : marche matinale dans la plaine, déjeuner chez Greggs, dîner chez Ashiana.",
+  "jour 3 : café chez Starbucks, déjeuner au pub Boot and Shoe, dîner à The Villa Italian avant le départ."
+ ],
+ "pour_qui": "Le voyageur qui aime les pubs, les cafés de quartier et les balades tranquilles dans un paysage de plaine, sans attendre de grands monuments.",
+ "date": "2026-12-09T10:35:22Z",
+ "modele": "claude-haiku-5-5"
+}

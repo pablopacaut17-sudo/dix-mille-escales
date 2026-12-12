@@ -1,0 +1,43 @@
+{
+ "accroche": "Heverlee est une section de Louvain, en Région flamande, qui fut une commune à part entière jusqu'à la fusion de 1977. On y trouve un château, une partie du campus de la KU Leuven et une cuisine d'une grande variété.",
+ "pourquoi": [
+  "Le château d'Arenberg se trouve à Heverlee, témoin de son passé de seigneurie.",
+  "Une partie du campus de la KU Leuven y est installée, avec les facultés de sciences exactes, de sciences de l'ingénieur et de sciences du bio-ingénieur, ce qui donne au quartier une atmosphère étudiante.",
+  "Cinq lieux à visiter figurent dans nos relevés, dont des musées consacrés à la zoologie et au scoutisme, ainsi que l'église Sint-Pieterskerk.",
+  "La table est variée : cuisine régionale, belge, japonaise, chinoise, vietnamienne, mexicaine, indienne, grillades, et de nombreux cafés.",
+  "Heverlee fait partie de Louvain et se découvre facilement à pied, entre pierres anciennes, campus et cafés."
+ ],
+ "conseils": [
+  "Heverlee étant une section de Louvain, organisez vos déplacements à partir de la ville et vérifiez les liaisons avant de partir, car nos données ne les détaillent pas.",
+  "Les cafés sont nombreux : Madmum, Koffie Onan, Koffie en Staal, Elisa ou Wereldcafé.COOP vous offrent des pauses agréables entre deux visites.",
+  "Pour un repas régional, Het Seinhuis est la table citée ; pour une cuisine belge, Domus.",
+  "Pour un déjeuner rapide, Pane & Vita et Panos City proposent des sandwichs, Subway également.",
+  "Les restaurants asiatiques sont nombreux : Samourai et You Sushi pour les sushis, Wabi Sabi pour une cuisine japonaise et thaïe, Wok Dynasty, Mama Wong et Asian Bowl.",
+  "Pour les grillades, Resto Ribs ; pour un repas mexicain, El Sombrero.",
+  "Les horaires d'ouverture des musées ne figurent pas dans nos données : consultez-les avant de vous déplacer.",
+  "Le campus de la KU Leuven se parcourt bien à pied, et les abords du château sont à intégrer à votre promenade."
+ ],
+ "a_eviter": [
+  "Venir sans vêtement imperméable : les mois de janvier, juillet et octobre dépassent 90 mm de pluie, et chaque mois compte entre 10 et 14 jours de pluie.",
+  "Planifier les musées sans vérifier leurs horaires, qui ne figurent pas dans nos relevés.",
+  "Supposer que les prix sont identiques à ceux de la France : le niveau y est d'environ 6 % supérieur.",
+  "Ne prévoir que des repas rapides : la diversité des tables mérite au moins deux dîners sur place.",
+  "Traiter Heverlee comme une ville indépendante : c'est une section de Louvain, et les itinéraires se pensent à partir de la ville."
+ ],
+ "quand_partir": "Les températures maximales moyennes les plus douces sont relevées de juin à août, avec 22,6 °C en juin, 22,8 °C en juillet et 23,3 °C en août. Les mois d'avril et d'août sont les moins arrosés, avec 52 mm de pluie chacun. Mai à septembre offre donc le meilleur compromis entre chaleur et pluie, tandis que janvier, avec 5,9 °C et 92 mm, est le mois le plus froid et le plus humide.",
+ "un_jour": [
+  "Commencez au Museum voor Dierkunde, consacré à la zoologie.",
+  "Déjeunez à Het Seinhuis, qui propose une cuisine régionale.",
+  "Dans l'après-midi, visitez le M-Museum, puis le Parcum.",
+  "Faites une pause au café Koffie en Staal.",
+  "Terminez la journée à Sint-Pieterskerk, puis dînez chez Domus, qui sert une cuisine belge."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du château d'Arenberg, situé à Heverlee, puis visite de Sint-Pieterskerk. Déjeuner léger à Pane & Vita, dîner chez Domus.",
+  "jour 2 : visite du M-Museum, du Scouts- en Gidsenmuseum et du Parcum. Déjeuner chez Wabi Sabi, pause café à Madmum, dîner chez Samourai ou You Sushi.",
+  "jour 3 : visite du Museum voor Dierkunde, promenade à pied sur le campus de la KU Leuven, pause à Wereldcafé.COOP. Dîner d'adieu chez Mama Wong ou El Sombrero."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine discret, de vie universitaire et de cuisine variée, qui aime flâner à pied et prendre son temps dans les cafés.",
+ "date": "2026-12-09T22:33:24Z",
+ "modele": "claude-haiku-5-5"
+}

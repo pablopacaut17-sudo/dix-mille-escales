@@ -1,0 +1,41 @@
+{
+ "accroche": "Desnogorsk est une jeune ville de l'oblast de Smolensk, née en 1974 pour accompagner la centrale nucléaire de Smolensk. Ses mémoriaux, ses monuments et ses cafés en font une escale à la fois sobre et surprenante.",
+ "pourquoi": [
+  "Une ville créée d'un seul tenant pour une centrale nucléaire, dont l'histoire se lit directement dans ses monuments et ses musées.",
+  "Plusieurs lieux de mémoire, dont un mémorial aux victimes des catastrophes radiologiques, qui invitent à une visite recueillie.",
+  "Un musée d'histoire locale (Историко-краеведческий музей) et un musée consacré au mouvement de recherche de disparus (Музей поискового движения) pour comprendre la vie de la cité.",
+  "Une vie de café et de restauration plus variée qu'on ne l'attend, avec une vingtaine d'adresses citées, des cafés aux bars et aux restaurants de sushis.",
+  "Des prix nettement inférieurs à ceux de la France : selon l'indice fourni, le niveau des prix serait d'environ 46 % du niveau français."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des musées et des mémoriaux avant de vous déplacer : ils ne figurent pas dans les informations dont nous disposons.",
+  "Les lieux de mémoire se visitent facilement à pied entre eux ; prévoyez un temps calme pour les mémoriaux, qui méritent davantage qu'un passage rapide.",
+  "Le mémorial dédié à B. M. Reva apparaît sous deux intitulés différents (« Б. М. Реве » et « Рева Б.М. ») : ne vous étonnez pas de le retrouver sous deux noms sur les cartes ou les listes.",
+  "Le parc AtomPark est le lieu à citer pour une sortie en plein air, à associer à une visite des monuments de la ville.",
+  "Pour les cafés, Coffee Like, Марципан, Деснолэнд, Аквамарин, Кофейня ou Meow coffee sont de bons points de départ pour une pause entre deux visites.",
+  "Si vous parlez peu le russe, notez les noms en cyrillique avant de partir : c'est souvent la seule façon de retrouver une adresse sur place.",
+  "Gardez en tête que la ville est très jeune : son histoire tient en quelques décennies, ce qui se ressent dans son urbanisme et ses monuments."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : les températures maximales de décembre à février restent négatives.",
+  "Sous-estimer les pluies de juin à août, mois où les précipitations sont les plus abondantes de l'année.",
+  "Confondre les deux chiffres de population fournis (32 451 pour les données générales, 28 728 pour 2014) : ce sont deux références différentes.",
+  "Aborder les mémoriaux comme de simples photos à prendre : ce sont des lieux de recueillement, dédiés à des victimes et à des bâtisseurs."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales qui atteignent 18 à 24 °C de mai à août, juillet étant le plus chaud (23,6 °C en moyenne). Les mois de janvier et février, avec des maximales autour de -6 °C et -5 °C, demandent une préparation sérieuse. Les pluies sont les plus fortes de mai à juillet, avec un pic en juillet (94 mm).",
+ "un_jour": [
+  "Matinée : visite du mémorial Хлеб нашей памяти, puis du mémorial aux victimes des catastrophes radiologiques (Жертвам радиационных катастроф).",
+  "Midi : pause au café Марципан ou à Coffee Like, puis déjeuner dans une des adresses de restauration rapide citées, comme Okno ou Kapibara.",
+  "Début d'après-midi : visite du Историко-краеведческий музей, qui donne le contexte de la création de la ville.",
+  "Fin d'après-midi : promenade vers le parc AtomPark, puis passage devant le Курган Славы et le monument Строителям города Десногорска и Смоленской атомной станции.",
+  "Soirée : dîner au Буржуй (restaurant) ou un verre au Рыжий лев (bar)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte historique. Commencez par le Историко-краеведческий музей, puis visitez le Музей поискового движения. Terminez l'après-midi par le Строителям города Десногорска и Смоленской атомной станции.",
+  "Jour 2 : mémoire et paysages. Consacrez la matinée aux mémoriaux (Хлеб нашей памяти, Жертвам радиационных катастроф, Памятник погибшим порякам всех поколений), puis passez l'après-midi au parc AtomPark et au Курган Славы.",
+  "Jour 3 : vie locale. Flânez entre les cafés et les restaurants de la ville : Деснолэнд, Аквамарин, Neko sushi & food, Дворик ou Хмелита. Terminez par le monument Дорожникам всех поколений et le mémorial à V. I. Lénine."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire du XXe siècle et de villes nées de grands projets industriels, qui apprécient les lieux de mémoire et un budget modéré.",
+ "date": "2026-12-09T16:46:02Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Bensalem est un township d'environ 60 000 habitants, dans le comté de Bucks, en Pennsylvanie. Ce n'est pas une destination de carte postale, mais un lieu de parcs et de tables variées pour qui veut prendre le temps d'une halte.",
+ "pourquoi": [
+  "Le township compte neuf espaces verts recensés, du parc d'État Benjamin Rush à de petits terrains de quartier comme Junod Playground.",
+  "La liste des restaurants couvre des cuisines très différentes : indienne, coréenne, japonaise, chinoise, pizzas et sandwichs américains.",
+  "Le Poquessing Creek Park et le Community Garden offrent des espaces plus calmes que les grands axes de la région.",
+  "On y vient pour une vie de quartier à taille humaine, loin de l'effervescence d'un centre-ville touristique."
+ ],
+ "conseils": [
+  "Les lieux recensés sont répartis sur l'ensemble du township : la voiture reste le moyen le plus simple pour les relier dans la journée.",
+  "Plusieurs enseignes apparaissent deux fois dans la liste (McDonald's, Burger King) ; si vous cherchez une table différente, privilégiez les restaurants indépendants comme Kpot ou Hunan Delight.",
+  "Pour un déjeuner sans prétention, All Star Pizza et Panera Bread sont une bonne option.",
+  "Selon l'indice fourni, les prix sont environ 30 % plus élevés qu'en France : prévoyez un budget en conséquence.",
+  "Les horaires d'ouverture des restaurants et des parcs ne figurent pas dans les informations disponibles ; vérifiez-les avant de vous déplacer.",
+  "Les températures d'hiver sont basses (environ 3 à 6 °C en tmax) : prévoyez des vêtements chauds et une veste imperméable.",
+  "Il pleut à peu près toute l'année, avec un maximum en juillet : un parapluie ou un coupe-vent imperméable est utile en toute saison.",
+  "Pour une pause café entre deux parcs, Dunkin' figure dans la liste des adresses."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur et les averses : les tmax atteignent près de 30 °C en juillet, mois le plus pluvieux.",
+  "Compter sur la marche pour relier les parcs entre eux, les lieux étant dispersés sur le territoire du township.",
+  "Sous-estimer le budget alors que les prix sont, selon l'indice, nettement au-dessus de ceux de la France.",
+  "Partir sans vérifier les horaires et les conditions d'accès des parcs, que les informations disponibles ne précisent pas.",
+  "Se limiter aux chaînes de restauration rapide alors que la liste propose aussi des cuisines asiatiques et des restaurants américains plus posés."
+ ],
+ "quand_partir": "Le printemps (avril-mai, tmax de 16,8 à 22,1 °C) et l'automne (septembre-octobre, tmax de 26,1 à 19,0 °C) offrent les températures les plus douces pour circuler entre les parcs. L'été est nettement plus chaud (jusqu'à 29,8 °C en juillet) et très pluvieux, tandis que l'hiver reste froid, avec des tmax entre 3 et 6 °C de décembre à février.",
+ "un_jour": [
+  "Matin : commencer par Benjamin Rush State Park, l'un des espaces verts les plus substantiels de la liste.",
+  "Midi : déjeuner au Shogun Japanese Hibachi & Sushi ou chez Kpot pour la cuisine coréenne.",
+  "Début d'après-midi : rejoindre Bensalem Central Park puis Firefighters' Park.",
+  "Fin d'après-midi : flâner au Poquessing Creek Park, puis passer au Community Garden.",
+  "Pause : un café chez Dunkin' avant de repartir."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner chez Panera Bread, puis Benjamin Rush State Park, Yezzi Park et Bensalem Community Park ; déjeuner chez All Star Pizza.",
+  "Jour 2 : Calvary AA Field, Junod Playground et Poquessing Creek Park dans la matinée ; dîner chez Hunan Delight ou Shagun Palace.",
+  "Jour 3 : Bensalem Central Park, Firefighters' Park et Community Garden ; dîner au Outback Steakhouse pour une table américaine plus soignée."
+ ],
+ "pour_qui": "Le voyageur en voiture qui apprécie les parcs, les balades sans programme serré et une cuisine variée, et qui ne cherche pas de monuments.",
+ "date": "2026-12-09T11:34:35Z",
+ "modele": "claude-haiku-5-5"
+}

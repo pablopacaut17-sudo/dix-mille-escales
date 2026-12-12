@@ -1,0 +1,41 @@
+{
+ "accroche": "Pinar del Río, capitale de sa province à l'ouest de Cuba, doit son nom à une pinède voisine de la rivière Guama. Elle garde la mémoire de sa réputation tabacole et de la guerre d'indépendance, avec des parcs, des musées et des fabriques à visiter.",
+ "pourquoi": [
+  "Son histoire urbaine est lisible : le village mentionné dès 1814 a obtenu le statut de ville en 1867, grâce notamment à la réputation de son tabac.",
+  "La tradition du tabac y reste visible, avec la Fábrica de Tabacos Francisco Donatien à visiter.",
+  "Les parcs du centre, comme le Parque Indipendencia, installé sur l'ancienne colline de Cuní, rythment bien une promenade à pied.",
+  "Le Jardín Botánico de Pinar del Río et le Museo Ciencias Naturales Tranquilino Sandalio de Noda offrent une pause loin de l'agitation des rues.",
+  "Les prix y sont, selon les données disponibles, d'environ la moitié de ceux de la France (indice 0,511)."
+ ],
+ "conseils": [
+  "Commencez par le Parque Indipendencia : c'est un point de repère simple pour vous orienter dans la ville.",
+  "Le Museo Provincial de Historia est un bon premier arrêt pour replacer Pinar del Río dans l'histoire de la province, de sa fondation à la guerre d'indépendance.",
+  "La région a été le théâtre de batailles dirigées par le général Antonio Maceo en 1896 : cette trame historique éclaire bien la visite du musée.",
+  "Les fabriques de tabac et de boissons se visitent davantage comme des sites à découvrir que comme des commerces ; renseignez-vous sur place pour connaître les modalités d'accès.",
+  "Pour un repas en terrasse ou en salle, La Casona (cuisine internationale et régionale) et Buena Fortuna (cuisine régionale) figurent parmi les adresses citées.",
+  "Pour les fruits de mer, El Marino est la référence de notre liste ; pour une halte rapide, El Ligerito propose des glaces.",
+  "Les horaires ne sont pas fiables dans ce guide : vérifiez-les sur place avant de vous déplacer, notamment pour les musées et les jardins.",
+  "Le Parque José Martí et le Parque Colón sont deux espaces verts pratiques pour se reposer entre deux visites."
+ ],
+ "a_eviter": [
+  "Visiter les sites en plein après-midi de juin à octobre, quand la chaleur est la plus forte et que les pluies sont les plus abondantes.",
+  "Partir sans horaires vérifiés : ils ne figurent pas dans les données de ce guide et peuvent changer.",
+  "Négliger les parcs du centre en ne visitant que les sites payants : ils font partie intégrante de la ville.",
+  "Oublier que la ville compte environ 187 000 habitants : prévoyez des trajets un peu plus longs que dans un petit bourg pour rejoindre les différents lieux."
+ ],
+ "quand_partir": "La saison sèche, de décembre à avril, est la plus agréable : les précipitations mensuelles y restent sous les 40 mm, avec des températures maximales moyennes entre 26 et 31 °C. De mai à octobre, les pluies deviennent plus abondantes (jusqu'à 124 mm en juin) et les maximales dépassent souvent 31 °C.",
+ "un_jour": [
+  "Matin : promenade au Parque Indipendencia, sur l'ancienne colline de Cuní, puis au Parque José Martí.",
+  "Midi : déjeuner à La Casona ou à Buena Fortuna.",
+  "Après-midi : visite du Museo Provincial de Historia, puis du Consejo Provincial de Artes Plásticas.",
+  "Fin de journée : détente au Parque Colón avant le dîner à Bacanal, qui propose des tapas et de la cuisine locale."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Parque Indipendencia, Parque José Martí, Parque Colón, Museo Provincial de Historia, Consejo Provincial de Artes Plásticas, et dîner à La Casona.",
+  "Jour 2 : tabac et sciences naturelles. Fábrica de Tabacos Francisco Donatien, Fábrica de Bebidas Casa Garay, Museo Ciencias Naturales Tranquilino Sandalio de Noda, puis dîner à Bacanal.",
+  "Jour 3 : mémoire et nature. Monumento Ernesto Guevara, Monumento a los Hermanos Saíz, Parque de los Mártires, Jardín Botánico de Pinar del Río, et déjeuner à El Marino pour les fruits de mer, avant une glace à El Ligerito."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, de tabac et de jardins, qui aime flâner à pied dans une ville de taille moyenne et prendre le temps de visiter ses musées.",
+ "date": "2026-12-09T08:21:26Z",
+ "modele": "claude-haiku-5-5"
+}

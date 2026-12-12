@@ -1,0 +1,42 @@
+{
+ "accroche": "Újszeged, quartier de la ville de Szeged au sud de la Hongrie, offre une petite ville tranquille où les musées, les jardins et les restaurants de poisson ou de cuisine régionale se découvrent à pied. Une étape agréable, sans agitation, pour qui aime flâner entre deux visites.",
+ "pourquoi": [
+  "Les musées y sont variés : histoire régionale avec le Musée Ferenc Móra, histoire du théâtre avec la collection Varga Mátyás, histoire des chemins de fer, de l'informatique ou de l'hydraulique.",
+  "La ville compte plusieurs lieux plus inattendus, comme le Fekete ház ou le Napsugaras tájház, qui rendent la visite moins uniforme qu'un simple parcours de monuments.",
+  "Le jardin botanique SZTE Füvészkert permet une pause verte au milieu de la visite.",
+  "La cuisine locale se goûte dans des restaurants de poisson et des établissements régionaux, ainsi que dans une belle variété de cafés et de pâtisseries.",
+  "Le niveau des prix est nettement plus bas qu'en France : d'après l'indice fourni, il se situe environ 32 % en dessous."
+ ],
+ "conseils": [
+  "Concentrez vos visites sur quelques musées par demi-journée plutôt que de tout enchaîner : la plupart se trouvent à distance de marche les uns des autres.",
+  "Vérifiez les horaires d'ouverture de chaque musée et de chaque restaurant avant de partir, car ils ne figurent pas dans les informations disponibles pour ce guide.",
+  "Pour dîner, les restaurants de poisson de type halászcsárda sont une façon authentique de goûter la cuisine régionale.",
+  "Si vous voyagez avec des enfants ou si vous aimez les sciences, l'Interaktív Természetismereti Tudástár et l'Informatikatörténeti Kiállítás sont des étapes ciblées.",
+  "Gardez une marge de temps pour le jardin botanique : c'est un lieu où l'on s'attarde volontiers.",
+  "Pour les amateurs de musique et de détente le soir, le Blues Kert Étterem et le Vegas Biliárd Pub offrent des ambiances différentes.",
+  "Avec un budget modéré, les cafés comme la Torta Művek ou la A Cappella Cukrászda et Kávéház sont des haltes simples pour reprendre des forces entre deux musées.",
+  "Comme la ville est compacte, privilégiez la marche ; réservez les transports pour les trajets plus longs."
+ ],
+ "a_eviter": [
+  "Vouloir tout visiter en une seule journée : la richesse de l'offre muséale mérite au moins deux jours.",
+  "Choisir ses repas au hasard sans consulter les types de cuisine proposés : certains établissements sont spécialisés (grill serbe, cuisine indienne, pizzeria, poisson).",
+  "Partir sans vérifier les horaires : les musées et les restaurants peuvent avoir des plages d'ouverture différentes d'un jour à l'autre.",
+  "Négliger la saison : les mois les plus pluvieux, comme juin, peuvent perturber les visites en extérieur."
+ ],
+ "quand_partir": "Les mois de juillet et d'août sont les plus chauds, avec des maximales autour de 30 °C, tandis que janvier et février sont les plus froids, avec des maximales de 3 à 6 °C. Les précipitations restent assez régulières toute l'année, entre 39 et 80 mm par mois, avec un maximum en juin ; le printemps et l'automne offrent des températures plus douces pour visiter à pied.",
+ "un_jour": [
+  "Matinée : visite du Musée Ferenc Móra pour découvrir l'histoire régionale.",
+  "Midi : déjeuner dans un restaurant de poisson, par exemple le Kiskőrössy Halászcsárda ou l'Öreg Kőrössy Halászcsárda.",
+  "Début d'après-midi : visite du Fekete ház et du Napsugaras tájház.",
+  "Fin d'après-midi : promenade au SZTE Füvészkert, puis pause dans un café comme la A Cappella Cukrászda et Kávéház.",
+  "Soirée : dîner au Vendéglő a régi hídhoz ou au Szeged Étterem."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte de l'histoire locale avec le Musée Ferenc Móra, la Vármúzeum és kőtár et le Varga Mátyás Színháztörténeti Gyűjtemije, suivie d'un dîner au Kiskőrössy Halászcsárda.",
+  "Jour 2 : Visites thématiques avec l'Informatikatörténeti Kiállítás, le Vasúttörténeti kiállítás, la Vízügyi Történeti Emlékhely et l'Interaktív Természetismereti Tudástár, puis pause au Kass Galéria et au Musée Fekete ház.",
+  "Jour 3 : Matinée au SZTE Füvészkert et à l'Église votive (Szeged), déjeuner au Classic Grill - szerb étterem & grillkert, et fin de journée tranquille au Blues Kert Étterem ou au Vegas Biliárd Pub."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire, de musées et de petites villes calmes, qui apprécient de découvrir une cuisine régionale à un prix raisonnable.",
+ "date": "2026-12-09T18:45:58Z",
+ "modele": "claude-haiku-5-5"
+}

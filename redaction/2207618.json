@@ -1,0 +1,42 @@
+{
+ "accroche": "Cheltenham est une localité australienne d'une vingtaine de milliers d'habitants, dont le charme tient surtout à ses nombreux espaces verts et à sa façade sur la baie. On y vient pour flâner entre parcs, plages et petits cafés, à un rythme tranquille.",
+ "pourquoi": [
+  "Les parcs y sont nombreux : une trentaine d'espaces verts, des grands parcs comme Cheltenham Park ou St Georges Park aux petites réserves de quartier.",
+  "La baie est accessible à pied depuis la ville, avec Beaumaris Bay et Keefers Cove pour se détendre au bord de l'eau.",
+  "Le Cheltenham Memorial Park, classé comme jardin, offre un cadre plus soigné pour une pause calme.",
+  "Les amateurs de patrimoine trouveront le Mordialloc Historical Museum et le Mentone War Memorial, deux lieux de mémoire locale.",
+  "Les passionnés de trains et de mécanique apprécieront la Steam Locomotive Society of Victoria, tout comme les familles avec le musée Twisted Science."
+ ],
+ "conseils": [
+  "Ne prévoyez pas seulement un parc : la ville compte une trentaine d'espaces verts, et les réserves plus discrètes, comme Banksia Reserve ou Illaroo Reserve, sont souvent les plus paisibles.",
+  "Pour le déjeuner, les cafés sont nombreux : The Little Elphant pour le petit-déjeuner, Applehead Deli pour un sandwich, G Plus Coffee ou The CNR pour un café.",
+  "Si vous aimez les saveurs grecques, Noti's Souvlaki Bar est une adresse à retenir ; pour les plats indiens et népalais, Aashirwad Tandoori est cité parmi les restaurants.",
+  "Les amateurs de fruits de mer peuvent tenter Kickin'Inn, tandis que Bad Shepherd Brewing, un pub de cuisine américaine, convient pour un dîner plus détendu.",
+  "Pour une pause sucrée ou désaltérante, Top Juice, Chatime et Teaser Black proposent du bubble tea et des jus.",
+  "Les prix sont plus élevés qu'en France : l'indice relevé est d'environ 1,18 fois le niveau français, il faut donc budgéter un peu plus.",
+  "Les fast-foods (Hungry Jack's, KFC, Burger Road, K For Kebab) sont une option simple si vous voulez manger vite entre deux visites.",
+  "Pensez à vérifier les horaires des musées et des restaurants avant de vous déplacer, car ces informations ne sont pas dans nos données."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les parcs sont dispersés et chacun mérite un peu de temps pour être apprécié.",
+  "Partir sans protection pendant la saison des pluies : octobre et novembre sont les mois les plus arrosés, avec environ 111 et 116 mm de pluie.",
+  "Ignorer la baie en venant uniquement pour les parcs : Beaumaris Bay et Keefers Cove sont des étapes très agréables.",
+  "Compter sur un budget identique à la France : les prix locaux sont environ 18 % plus élevés.",
+  "Supposer que tous les restaurants sont ouverts à toute heure : vérifiez les horaires à l'avance."
+ ],
+ "quand_partir": "Les mois les plus chauds sont janvier et février, avec des maximales moyennes proches de 26 °C, et les plus frais sont juin et juillet, autour de 13 °C. Février est le mois le moins pluvieux (32 mm), tandis que octobre et novembre sont les plus arrosés, avec 15 et 13 jours de pluie. Le printemps austral (septembre à novembre) et l'automne (mars à mai) offrent un bon compromis pour se promener dans les parcs.",
+ "un_jour": [
+  "Commencez la matinée au Cheltenham Memorial Park, un jardin calme idéal pour une première balade.",
+  "Déjeunez à The Little Elphant ou à Applehead Deli avant de partir vers la côte.",
+  "Passez l'après-midi à Beaumaris Bay puis à Keefers Cove pour profiter de la baie.",
+  "Terminez par un dîner à Noti's Souvlaki Bar ou à Kickin'Inn, selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des grands parcs, Cheltenham Park et St Georges Park, suivie d'une pause au Cheltenham Memorial Park et d'un café à G Plus Coffee.",
+  "Jour 2 : journée au bord de l'eau avec Beaumaris Bay et Keefers Cove, puis le Mentone War Memorial et le Mordialloc Historical Museum.",
+  "Jour 3 : découverte des activités plus originales, avec le musée Twisted Science et la Steam Locomotive Society of Victoria, puis une dernière pause au Bay Road Heathland Sanctuary."
+ ],
+ "pour_qui": "Cheltenham conviendra surtout aux voyageurs qui aiment la promenade lente, les espaces verts et la vie de quartier, et aux familles qui apprécieront les nombreux parcs et aires de jeux.",
+ "date": "2026-12-09T22:16:00Z",
+ "modele": "claude-haiku-5-5"
+}

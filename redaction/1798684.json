@@ -1,0 +1,42 @@
+{
+ "accroche": "Pingtan, ville chinoise d'un peu plus de 30 000 habitants, se découvre à pied entre deux sommets, quelques parcs et des tables locales. C'est une étape pour qui préfère le quotidien d'une ville moyenne aux grands sites.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec un peu plus de 30 000 habitants, où l'on peut observer la vie locale sans itinéraire chargé.",
+  "Deux sommets à gravir, le 脑顶坡 et le 朱玉山, pour une sortie hors du centre.",
+  "Deux espaces publics, le 龙潭社区广场 et la 平滩镇政府广场, qui permettent de voir comment les habitants occupent leur ville.",
+  "Une cuisine chinoise servie dans des restaurants locaux, à un niveau de prix d'environ 0,62 fois celui de la France."
+ ],
+ "conseils": [
+  "Les noms des lieux et des restaurants sont en caractères chinois : notez-les ou montrez-les sur votre téléphone pour vous faire comprendre.",
+  "Le niveau de prix est d'environ 0,62 fois celui de la France, ce qui permet de manger sans compter, mais vérifiez les tarifs sur place avant de commander.",
+  "Pour les sommets, privilégiez le matin : en juillet, les maximales moyennes dépassent 32 °C.",
+  "Prévoyez un parapluie si vous venez entre juin et septembre, période où les pluies mensuelles dépassent 130 mm.",
+  "Le 旮旯酒楼 propose une cuisine chinoise, idéale pour un premier repas sur place ; le 旭东酒楼 offre une autre option dans la ville.",
+  "Les parcs et les places sont les lieux où la ville se montre le mieux : passez-y en fin de journée, après les sommets.",
+  "Habillez-vous en couches : les hivers sont doux, autour de 11 à 12 °C en janvier et décembre, mais les nuits peuvent être plus fraîches.",
+  "Vérifiez les horaires d'ouverture des lieux sur place, les informations disponibles ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Monter aux sommets en milieu de journée en été, quand la chaleur est la plus forte.",
+  "Venir en été sans parapluie : juin à septembre concentrent l'essentiel des pluies de l'année.",
+  "Budgéter à partir des prix français : le niveau moyen est nettement inférieur, mais il reste à confirmer sur place pour chaque achat.",
+  "Négliger les parcs au profit des seuls sommets : ce sont les endroits où la vie quotidienne est la plus visible.",
+  "Partir sans noter les noms en chinois : sans eux, il est difficile de trouver les lieux et de commander."
+ ],
+ "quand_partir": "Les mois les plus secs sont décembre à février, avec 16 à 18 mm de pluie, mais les maximales restent fraîches, entre 11 et 14 °C. Octobre et novembre offrent des températures encore douces (22,7 °C puis 17,6 °C) et des pluies modérées, tandis que mars et avril (entre 19,7 et 24,9 °C) forment une période intermédiaire. L'été, avec des maximales jusqu'à 32,8 °C en juillet et des pluies abondantes, est la saison la moins propice.",
+ "un_jour": [
+  "Matin : montée au 脑顶坡 (Sommet), de préférence tôt pour éviter la chaleur estivale.",
+  "Midi : déjeuner au 旮旯酒楼, qui propose une cuisine chinoise.",
+  "Après-midi : découverte du 朱玉山 (Sommet).",
+  "Fin d'après-midi : promenade au 龙潭社区广场 (Parc) pour voir les habitants.",
+  "Soir : dîner au 旭東酒楼 (Restaurant)."
+ ],
+ "trois_jours": [
+  "jour 1 : montée au 脑顶坡 (Sommet) le matin, déjeuner au 旮旯酒楼, puis après-midi libre pour flâner dans la ville.",
+  "jour 2 : 朱玉山 (Sommet) dans la matinée, 平滩镇政府广场 (Parc) en fin de journée, dîner au 旭东酒楼.",
+  "jour 3 : 龙潭社区广场 (Parc) le matin pour observer la vie locale, puis retour au sommet qui vous a le plus plu avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher, visiter des espaces publics et manger local, et qui accepte de se repérer avec des noms en caractères chinois.",
+ "date": "2026-12-09T17:09:37Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Hruzkyi est une ville ukrainienne d'environ 52 000 habitants, où l'histoire se lit dans ses monuments, ses places et ses parcs. Ses cafés et ses bars, où l'on peut dîner pour environ 40 % des prix français, invitent à flâner entre deux visites.",
+ "pourquoi": [
+  "Les monuments et mémoriaux y sont nombreux, du char SU-100 à la locomotive à vapeur Ер 760-94, ce qui en fait une étape pour qui s'intéresse à l'histoire du XXe siècle.",
+  "Le musée d'histoire locale (Краєзнавчий музей) permet de situer la ville dans son contexte régional avant de partir à la découverte de ses rues.",
+  "Les parcs sont variés : le parc central de culture et de loisirs, le parc des Métallurgistes, le parc Vasyl Dzharty et l'ancien jardin offrent chacun une atmosphère différente.",
+  "Le niveau des prix est bas par rapport à la France, ce qui rend le séjour accessible à un budget modéré.",
+  "La diversité de l'offre de restauration, des cafés de quartier aux restaurants de grillades et bars, permet de varier les soirées."
+ ],
+ "conseils": [
+  "Les inscriptions et les plaques sont en ukrainien (alphabet cyrillique) : prenez le temps de repérer les noms en lettres latines sur votre téléphone, ou demandez votre chemin dans les cafés.",
+  "Le musée d'histoire locale est un bon point de départ : il éclaire le sens des monuments que vous verrez ensuite dans la ville.",
+  "Plusieurs monuments sont regroupés autour de places et de parcs centraux, ce qui permet de les visiter à pied dans une même demi-journée.",
+  "Pour une pause, les cafés sont nombreux et variés : le Кафе-бильярд, la Чайхана ou la Кав'ярня offrent des ambiances différentes, et le Велюр ou le Вернісаж conviennent à un arrêt tranquille.",
+  "Si vous cherchez un repas plus consistant, le Craft beer & grill est mentionné comme restaurant, tandis que le Челентано et le SunCity proposent des pizzas.",
+  "Le parc Металургів et le Парк розваг sont adaptés à une pause en famille ou à une fin d'après-midi plus légère.",
+  "En été, les températures moyennes maximales dépassent 26 °C : programmez les visites en plein air tôt le matin ou en fin de journée.",
+  "Consultez les conseils aux voyageurs publiés par les autorités de votre pays avant le départ, car la situation en Ukraine peut évoluer rapidement."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier la situation sécuritaire et les recommandations officielles de votre pays, la situation en Ukraine pouvant changer vite.",
+  "Venir en hiver sans équipement adapté : les maximales moyennes de décembre à février restent proches de 0 °C, voire négatives.",
+  "Compter sur des horaires d'ouverture précis sans les vérifier sur place, car les informations disponibles à ce sujet sont incomplètes.",
+  "Ignorer le caractère mémoriel de nombreux lieux : certains monuments sont dédiés à des événements de guerre et méritent une visite respectueuse.",
+  "Oublier que l'alphabet local est cyrillique : sans une application de traduction ou un peu de vocabulaire, les panneaux et menus peuvent être difficiles à lire."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des températures douces, autour de 22 à 23 °C en moyenne maximale, et des précipitations modérées. Juillet et août sont les mois les plus chauds, avec des maximales moyennes d'environ 30 °C, et août est le mois le moins arrosé de l'année avec 32 mm de pluie. Juin est le mois le plus pluvieux (59 mm), tandis que janvier et décembre sont les plus froids.",
+ "un_jour": [
+  "Commencer par le Краєзнавчий музей (Musée d'histoire locale) pour replacer la ville dans son contexte.",
+  "Poursuivre par la Міський сквер Слави (Square municipal de la Gloire), puis le Вічний вогонь (Flamme éternelle) et le mémorial aux liquidateurs de la catastrophe de Tchernobyl.",
+  "Déjeuner au Кафе-бильярд ou à la Чайхана selon l'envie.",
+  "Passer l'après-midi au Центральний парк культури та відпочинку (parc central de culture et de loisirs), puis au parc Металургів.",
+  "Terminer la journée par une pause au Велюр ou au Вернісаж, ou dîner au Craft beer & grill."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du centre historique avec le Краєзнавчий музей, la Міський сквер Слави, le Вічний вогонь et le Пам'ятник В. І. Леніну, suivie d'un dîner au Craft beer & grill.",
+  "jour 2 : parcours des mémoriaux (Пам'ятник Воїну-Визволителю, Меморіал пам'яті учасникам ВВВ, Паротяг Ер 760-94, СУ-100), avec une pause au Кафе-бильярд et une soirée à la Чайхана.",
+  "jour 3 : journée détente dans les parcs (Центрально-міський парк ім. Василія Джарти, Колишній сад, Парк розваг), avec un café au Вернісаж ou au Mr. Keks et un dernier repas au SunCity ou chez Челентано."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire et de mémoire, qui aime découvrir une ville ukrainienne hors des itinéraires habituels et profiter de parcs et de cafés à prix modérés.",
+ "date": "2026-12-09T12:16:15Z",
+ "modele": "claude-haiku-5-5"
+}

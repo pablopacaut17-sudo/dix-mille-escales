@@ -1,0 +1,43 @@
+{
+ "accroche": "Chef-lieu de l'arrondissement de Main-Taunus, dans le Land de Hesse, Hofheim am Taunus compte 37 750 habitants. Entre belvédères, jardins, vestiges romains et un passé judiciaire qui pèse encore sur la mémoire locale, la ville se découvre à pied, à son rythme.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec de nombreux parcs et jardins, comme le Kräutergarten, l'Adolf-Mohr-Anlage ou la Pfingstweide.",
+  "Des traces anciennes à lire sur le terrain : un tour romaine, un anneau de fortification extérieur et le site archéologique dit « Rundschanze ».",
+  "Une histoire locale marquée par les procès de sorcellerie de 1588 à 1602, sous l'archevêque-électeur Johann Adam von Bicken, où 23 femmes furent accusées et 15 exécutées.",
+  "Des belvédères offrant des vues sur la plaine, dont le Meisterturm, le Melibocusblick et le Blick in die Ebene.",
+  "Une offre de restauration variée, des cafés aux pizzerias, en passant par une cuisine thaïe et un restaurant international."
+ ],
+ "conseils": [
+  "Les noms des lieux sont allemands : notez-les avant le départ pour repérer facilement les panneaux et les adresses.",
+  "Commencez par le Stadtmuseum Hofheim pour replacer la ville dans son histoire avant de partir en balade.",
+  "Le Meisterturm, le Melibocusblick et le Blick in die Ebene se prêtent à une halte panoramique, idéalement par temps dégagé.",
+  "Pour les sommets, le Kapellenberg et le Bahnholz se combinent facilement dans une même marche.",
+  "Deux musées portent le nom de Heimatmuseum : l'un se trouve à Hofheim, l'autre à Kriftel. Précisez lequel vous visez.",
+  "Pour un café, l'Altes Rathaus Café et le Backhaus Heislitz sont deux adresses ciblées ; l'Eiscafé Venezia répond à l'envie de glace.",
+  "Les pizzerias ne manquent pas, dont la Pizzeria Lo Stivale, le Ristorante l'Opera et le Flammkuchen Restaurant, qui propose une alternative à la pizza classique.",
+  "Les amateurs de nature trouveront aux Krebsmühlwiesen bei Hofheim, réserve naturelle, et au Wildgehege, zoo, de quoi compléter une journée.",
+  "Les prix sont proches de ceux de la France : notre indicateur les situe environ 5 % au-dessus."
+ ],
+ "a_eviter": [
+  "Penser que tous les lieux cités sont à Hofheim : le Freizeitpark Kriftel et le Heimatmuseum Kriftel se trouvent à Kriftel.",
+  "Visiter les parcs en plein hiver sans vêtements chauds : en janvier, la température maximale moyenne tombe à 3,2 °C.",
+  "Négliger le passé de la ville : les mémoriaux, dont les Stolpersteine et le Mahnmal für den Frieden, appellent une visite respectueuse.",
+  "Sous-estimer la pluie en mai, mois le plus arrosé avec 71 mm en moyenne : un imperméable reste utile."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes comprises entre 19,9 °C et 26,9 °C, juillet étant le plus chaud. Mai est aussi le mois le plus pluvieux, avec 71 mm en moyenne. De décembre à février, les maximales moyennes restent entre 3 et 5 °C, ce qui convient davantage à une visite de musées qu'aux balades.",
+ "un_jour": [
+  "Matin : le Stadtmuseum Hofheim, puis le Wasserschloss Hofheim, château à découvrir sur le parcours.",
+  "Midi : déjeuner au Ristorante Luna Bianca ou au Restaurant Nassauer Hof.",
+  "Début d'après-midi : montée vers le Meisterturm ou le Kapellenberg, avec vue depuis le Blick in die Ebene.",
+  "Fin d'après-midi : promenade au Kräutergarten ou à l'Adolf-Mohr-Anlage.",
+  "Soirée : glace à l'Eiscafé Venezia ou verre au Balthasar, pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Stadtmuseum Hofheim, Wasserschloss Hofheim, pause à l'Altes Rathaus Café, puis recueillement devant le Mahnmal für den Frieden et les Stolpersteine.",
+  "Jour 2 : nature et hauteurs. Kapellenberg, Bahnholz, Meisterturm, Melibocusblick, puis les Krebsmühlwiesen bei Hofheim et les parcs Ziegeleipark et Pfingstweide.",
+  "Jour 3 : vestiges et détente. Römischer Wachturm, site « Rundschanze », tronçons de l'Äußerer Ringwall et Bunker, puis une excursion à Kriftel pour le Heimatmuseum et le Freizeitpark Kriftel."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, qui aime alterner musées, marches vers les belvédères et pauses dans les jardins et les parcs.",
+ "date": "2026-12-09T15:42:32Z",
+ "modele": "claude-haiku-5-5"
+}

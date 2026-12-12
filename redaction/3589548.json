@@ -1,0 +1,42 @@
+{
+ "accroche": "San Sebastián est une petite ville guatémaltèque d'environ 29 000 habitants, où l'on prend le temps de flâner loin des circuits touristiques. Un site à voir, un parc et une belle variété de tables en font une halte simple et agréable.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se découvre facilement à pied.",
+  "Un niveau de prix d'environ 57 % de celui de la France, qui rend les repas et les sorties très accessibles.",
+  "Le Turicentro Villas Aracely, un site à voir qui donne une bonne raison de sortir du centre.",
+  "Le parque Ocosito, un parc où l'on peut se poser sans pression.",
+  "Une offre gourmande variée, des pizzas de Mario's Pizza aux grillades de Churrasquitos Dona Yuli, en passant par les cafés comme Cafetos."
+ ],
+ "conseils": [
+  "Avec des prix environ 57 % plus bas qu'en France, un budget modeste suffit pour manger plusieurs fois par jour sans compter.",
+  "Pour le poulet grillé, comparez La Casa Del Pollo, Pollolondia et Pollo A La Lena : ce sont trois adresses de restauration rapide à tester selon l'envie du moment.",
+  "Pour une pause café ou un encas sur le pouce, Cibernet Danielito et Tortas Mexicanas Santa Lucia sont des repères utiles.",
+  "Pour un repas plus posé, Comedor Thelma, Restaurante Costa Azul et El Pasatiempo offrent une cuisine de restaurant classique.",
+  "Les bars Cervecería La Orientana et Cerviceheria San Francisco conviennent bien pour la fin de journée.",
+  "Privilégiez les visites du parc et des sites tôt le matin ou en fin d'après-midi, quand il fait moins chaud.",
+  "Pendant la saison des pluies, gardez un plan B couvert : cafés et restaurants permettent d'attendre une accalmie.",
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans prévoir d'alternative aux sorties en plein air, car les précipitations dépassent 250 mm par mois de mai à octobre.",
+  "Vous limiter aux enseignes connues comme Burger King : la ville compte bien d'autres adresses, plus locales, à découvrir.",
+  "Visiter les sites en pleine chaleur de midi, alors que les températures maximales avoisinent souvent 28 °C.",
+  "Organiser votre journée sur des horaires supposés, sans les avoir vérifiés localement."
+ ],
+ "quand_partir": "De décembre à mars, les pluies sont faibles (entre 6 et 23 mm par mois) et les maximales restent autour de 28 °C, ce qui est le moment le plus confortable pour marcher. Avril est le mois le plus chaud, avec une moyenne maximale de 31 °C, mais il reste encore peu arrosé avec 75 mm. De mai à octobre, les pluies sont nettement plus fortes, avec un pic de 377 mm en septembre.",
+ "un_jour": [
+  "Matin : promenade au parque Ocosito, avant que la chaleur ne monte.",
+  "Midi : déjeuner au Comedor Thelma ou au Restaurante Costa Azul.",
+  "Après-midi : visite du Turicentro Villas Aracely, site à voir de la ville.",
+  "Fin d'après-midi : café chez Cibernet Danielito ou à Cafetos.",
+  "Soirée : verre à la Cervecería La Orientana, puis dîner chez Churrasquitos Dona Yuli."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte à pied de la ville et promenade au parque Ocosito, puis dîner au Restaurante Costa Azul.",
+  "jour 2 : visite du Turicentro Villas Aracely le matin, déjeuner à La Rueda, après-midi libre entre les cafés Cibernet Danielito et Tortas Mexicanas Santa Lucia, soirée à la Cerviceheria San Francisco.",
+  "jour 3 : repas variés au Pollo A La Lena, à El Pasatiempo et à Las Palmas, puis dernier repas à Mario's Pizza avant le départ."
+ ],
+ "pour_qui": "Ce voyageur curieux de la vie locale, qui apprécie les petites villes calmes et les tables modestes, avec un budget serré mais sans renoncer à bien manger.",
+ "date": "2026-12-09T17:36:20Z",
+ "modele": "claude-haiku-5-5"
+}

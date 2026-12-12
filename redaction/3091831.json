@@ -1,0 +1,42 @@
+{
+ "accroche": "Mikołów, commune de Silésie fondée en 1222, se découvre à pied, entre parcs, collines et sites de mémoire. Ville sans prétention, elle offre une escapade calme où l'on prend le temps de goûter la cuisine régionale.",
+ "pourquoi": [
+  "La commune, fondée en 1222, compte de nombreux mémoriaux, dont plusieurs rappellent la Seconde Guerre mondiale et l'insurrection silésienne.",
+  "Un réseau de parcs se parcourt à pied, des Duże Planty et Małe Planty au Park Trzech Pokoleń et au Park Kieszonkowy.",
+  "Plusieurs sommets et collines, comme Góra św. Jana, Skały ou Wzgórze Kamionka, offrent de courtes balades en altitude.",
+  "La cuisine régionale a sa place, avec Karczma na Wzgórzu, « U Kusia » et les crêpes de Pod belkami.",
+  "Les prix sont modérés : le niveau est d'environ 68 % de celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le Muzeum w Mikołowie pour situer la ville et son histoire avant de partir à pied.",
+  "Le nom de la ville apparaît aussi en silésien (Mikołůw) et en allemand (Nikolai, Nicolei) ; ces variantes peuvent vous aider à lire d'anciens documents ou cartes.",
+  "La plupart des mémoriaux portent des inscriptions en polonais : prenez le temps de les lire, ou notez les intitulés pour les traduire ensuite.",
+  "Prévoyez des chaussures confortables si vous comptez gravir Góra św. Jana, Skały ou Taborowa Kępa.",
+  "Les Duże Planty et les Małe Planty se prêtent à une pause lente, idéale entre deux visites.",
+  "Pour une pause sucrée, WielkoLód et Kaprys proposent des glaces, et Ciga Kafe un café plus posé.",
+  "Les horaires des sites ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer, notamment pour la Tężnia solankowa.",
+  "Le niveau de prix étant inférieur à celui de la France, un budget restauration modeste suffit pour bien manger."
+ ],
+ "a_eviter": [
+  "Ne pas réserver de temps pour les parcs et les collines en ne voyant la ville qu'en transit rapide.",
+  "Venir en plein été sans parapluie : de mai à août, les précipitations sont les plus importantes de l'année, avec près de 77 à 96 mm par mois.",
+  "Aborder les mémoriaux sans recueillement : beaucoup rappellent des épisodes tragiques de l'histoire locale.",
+  "Supposer que tous les établissements sont ouverts aux mêmes heures sans les vérifier au préalable."
+ ],
+ "quand_partir": "De mai à août, les maximales atteignent 19 à 25,5 °C, mais ce sont aussi les mois les plus pluvieux, avec 77 à 96 mm par mois. Avril (14,1 °C, 51 mm) et septembre (19,8 °C, 79 mm) offrent un bon compromis pour marcher et visiter sans forte chaleur. De décembre à février, les maximales restent proches de 0 °C, avec un temps froid.",
+ "un_jour": [
+  "Matin : Muzeum w Mikołowie pour le contexte de la ville, puis le Plac 800-lecia Mikołowa.",
+  "Fin de matinée : promenade aux Duże Planty, puis aux Małe Planty.",
+  "Midi : déjeuner à la Karczma na Wzgórzu ou à la Restauracja « U Kusia », cuisine régionale.",
+  "Après-midi : montée vers Góra św. Jana ou Wzgórze Kamionka, puis visite de la Tężnia solankowa.",
+  "Soirée : glace chez WielkoLód ou Kaprys, ou dîner au Pub Baxter."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et histoire. Muzeum w Mikołowie, Plac 800-lecia Mikołowa, Bunkier - Obszar Warowny Śląsk (ruines), puis dîner chez Mimoza, cuisine polonaise.",
+  "Jour 2 : parcs et collines. Park Trzech Pokoleń, Park Kieszonkowy, Duże et Małe Planty, puis Góra św. Jana, Skały, Taborowa Kępa et Kopiec-grodzisko. Pause glace chez Kaprys.",
+  "Jour 3 : mémoire et tables locales. Pomnik Ofiar Faszyzmu 1939-1945, Mogiła żołnierzy ZSRR, Pomnik ofiar katastrofy smoleńskiej i ofiar Katynia, Karol Miarka, puis déjeuner à Pod belkami et dîner à la Restauracja Sajgon ou à Herbateka."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de mémoire, qui aime marcher dans les parcs, gravir des collines tranquilles et prendre son temps autour d'une table régionale.",
+ "date": "2026-12-09T15:32:31Z",
+ "modele": "claude-haiku-5-5"
+}

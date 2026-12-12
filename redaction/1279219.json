@@ -1,0 +1,43 @@
+{
+ "accroche": "Ahraura est une petite localité indienne d'environ 25 000 habitants, à l'écart des grands circuits touristiques. Les données disponibles décrivent peu de curiosités, mais elles montrent un climat très contrasté et un coût de la vie nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui convient à qui préfère les petites localités aux destinations très fréquentées.",
+  "Un niveau de prix d'environ 30 % de celui de la France selon les données disponibles, ce qui permet de voyager à petit budget.",
+  "Des hivers doux, avec des températures maximales d'environ 24 °C en décembre et en janvier, favorables aux journées passées dehors.",
+  "Un climat très marqué d'une saison à l'autre, avec des maximales qui dépassent 40 °C d'avril à juin, un contraste qui rend le calendrier du voyage décisif.",
+  "Une vie locale que l'on peut observer sans la mise en scène d'un site touristique, pour qui aime s'imprégner du quotidien."
+ ],
+ "conseils": [
+  "Visez la saison fraîche, de novembre à février, qui offre les conditions les plus confortables.",
+  "Les données dont nous disposons ne citent aucun lieu, adresse ni horaire : renseignez-vous sur place ou auprès de sources locales récentes avant de partir.",
+  "En mai, le mois le plus chaud, prévoyez de l'eau en quantité et une protection solaire, car les maximales moyennes atteignent 43 °C.",
+  "Organisez vos sorties extérieures tôt le matin ou en fin de journée lorsque la chaleur est la plus forte.",
+  "De juin à septembre, la saison des pluies, gardez de la souplesse dans votre itinéraire, surtout en juillet où les précipitations moyennes atteignent 247 mm.",
+  "Emportez un équipement de pluie si vous voyagez pendant la mousson, en particulier entre juin et septembre.",
+  "Le niveau de prix étant bas par rapport à la France, un budget modeste suffit pour l'essentiel, mais vérifiez localement les moyens de paiement acceptés.",
+  "Notez en langue locale le nom des lieux que vous souhaitez voir, afin de pouvoir demander votre chemin sans difficulté.",
+  "Dans une localité de cette taille, une tenue discrète est généralement bien reçue."
+ ],
+ "a_eviter": [
+  "Voyager en pleine période de mousson sans prévoir de retards liés aux pluies, notamment en juillet et en août.",
+  "Sortir en milieu de journée en mai, lorsque les températures moyennes maximales avoisinent 43 °C.",
+  "Compter sur des horaires ou des adresses anciens, les données fournies n'en contenant aucune de manière vérifiée.",
+  "Vouloir un programme touristique très chargé : les sites documentés sont absents des données disponibles, il faut donc prévoir une découverte plus libre."
+ ],
+ "quand_partir": "Les mois les plus agréables sont novembre, décembre, janvier et février, avec des maximales entre 24 et 29 °C et des pluies faibles, de 3 à 15 mm par mois. Octobre reste chaud (30,6 °C en moyenne) avec 35 mm de pluie. Il vaut mieux éviter avril à juin, en raison de la chaleur, et juillet à septembre, en raison des pluies abondantes.",
+ "un_jour": [
+  "Matin : marcher dans les rues de la localité avant la chaleur, en privilégiant octobre ou la saison fraîche.",
+  "Fin de matinée : faire une pause dans un lieu ombragé pour observer le rythme du quotidien.",
+  "Après-midi : se reposer à l'ombre pendant les heures les plus chaudes, en particulier de mars à juin.",
+  "Fin de journée : revenir dans les rues pour voir la vie locale au moment où la température baisse.",
+  "Note : aucun lieu précis n'étant cité dans les faits disponibles, complétez cette trame avec des adresses vérifiées sur place."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et découverte à pied de la localité, en se limitant aux premières heures de la journée si la saison est chaude.",
+  "Jour 2 : journée consacrée à la vie quotidienne et aux espaces animés de la ville, en privilégiant la matinée et la fin de journée.",
+  "Jour 3 : temps libre pour compléter la visite et préparer le départ, en vérifiant à l'avance les transports disponibles."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec les destinations peu documentées et les petits budgets, qui préfère s'imprégner du quotidien plutôt que cocher des sites.",
+ "date": "2026-12-09T21:49:47Z",
+ "modele": "claude-haiku-5-5"
+}

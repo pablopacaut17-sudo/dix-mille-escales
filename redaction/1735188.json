@@ -1,0 +1,40 @@
+{
+ "accroche": "Hutan Melintang est une petite ville malaisienne d'environ 28 000 habitants, où la chaleur reste constante toute l'année. Ici, on vient surtout pour flâner d'un café à l'autre et goûter une cuisine locale à petit prix.",
+ "pourquoi": [
+  "Les prix y sont nettement plus bas qu'en France : l'indicateur fourni situe le niveau général à environ 41 % de celui de la France.",
+  "Les températures maximales restent stables toute l'année, autour de 29 °C, ce qui rend le climat assez prévisible.",
+  "La ville propose un mélange de cafés malaisiens, de cuisine indienne et de restauration rapide, sur un rythme de ville moyenne.",
+  "Avec environ 28 000 habitants, c'est une escale calme, loin de l'agitation des grandes métropoles."
+ ],
+ "conseils": [
+  "Prévoyez une tenue légère et respirante : les maximales dépassent 28 °C chaque mois de l'année.",
+  "Emportez un parapluie ou une veste imperméable si vous venez entre octobre et décembre, périodes où les pluies mensuelles sont les plus fortes (plus de 260 mm).",
+  "Si vous voulez éviter la pluie la plus abondante, visez février ou juin, qui sont les mois les moins arrosés des données.",
+  "Le café malaisien OldTown White Coffee est un bon point de départ pour une matinée tranquille.",
+  "Pour un repas indien, le restaurant Khaliffa vous donnera un aperçu de la cuisine indienne présente dans la ville.",
+  "Pour un repas rapide, AnZ Burger et KFC sont les deux adresses de restauration rapide répertoriées.",
+  "Vérifiez les horaires sur place avant de vous déplacer, car nos données ne les mentionnent pas.",
+  "Le budget reste modéré : les dépenses courantes sont en moyenne plus faibles qu'en France, ce qui permet de multiplier les pauses gourmandes."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies d'octobre à décembre sans prévoir d'abri ni de parapluie.",
+  "Vous attendre à une offre de visites très dense : nos données ne recensent aucun monument ni site touristique.",
+  "Planifier une journée entière sans marge, car les adresses répertoriées sont peu nombreuses.",
+  "Comparer les prix directement aux tarifs français sans tenir compte de l'écart d'environ 60 % indiqué par l'indicateur."
+ ],
+ "quand_partir": "Les températures maximales sont presque identiques d'un mois à l'autre, entre 28,6 et 29,7 °C, donc la saison influence surtout la pluie. Les mois les plus secs sont février (137 mm) et juin (134 mm), tandis que octobre (303 mm) et novembre (309 mm) sont les plus arrosés. Pour un séjour confortable, privilégiez donc février ou juin.",
+ "un_jour": [
+  "Commencez la matinée au café OldTown White Coffee pour un café malaisien.",
+  "Déjeunez au restaurant Khaliffa, qui propose une cuisine indienne.",
+  "Faites une pause fraîcheur ou un repas léger à AnZ Burger dans l'après-midi.",
+  "Terminez la journée par un repas rapide au KFC, si l'envie de poulet se fait sentir."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner ou pause café à OldTown White Coffee, déjeuner à Khaliffa, puis fin de journée tranquille en ville.",
+  "Jour 2 : déjeuner rapide à AnZ Burger, après-midi libre pour observer le quotidien local, dîner au KFC.",
+  "Jour 3 : retour aux adresses préférées, OldTown White Coffee le matin et Khaliffa pour un dernier repas indien avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs à petit budget qui aiment la vie de quartier, les cafés et la découverte de cuisines locales et indiennes, dans une ville calme et modeste.",
+ "date": "2026-12-09T17:49:00Z",
+ "modele": "claude-haiku-5-5"
+}

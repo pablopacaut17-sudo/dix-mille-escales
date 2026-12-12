@@ -1,0 +1,40 @@
+{
+ "accroche": "Birūr est une petite ville indienne d'environ 23 500 habitants, où la vie quotidienne se découvre à pied, loin des grands circuits touristiques. Les prix y sont nettement plus bas qu'en France, et la cuisine régionale y a sa place.",
+ "pourquoi": [
+  "Ville à taille humaine, d'environ 23 500 habitants, où l'on peut se repérer facilement à pied.",
+  "Une adresse de cuisine régionale, le Preethi Canteen, pour goûter la table locale.",
+  "Un niveau de prix d'environ 30 % de celui de la France, selon l'indice disponible, ce qui permet de voyager à petit budget.",
+  "Une saison sèche de décembre à février, avec très peu de pluie, pour marcher dans de bonnes conditions."
+ ],
+ "conseils": [
+  "Votre budget ira loin : l'indice de prix disponible situe Birūr à environ 30 % du niveau français, prévoyez tout de même une marge pour les imprévus.",
+  "Le Preethi Canteen apparaît deux fois dans les données, sans précision de différence entre les deux fiches : vérifiez sur place l'adresse exacte avant de vous y rendre.",
+  "Privilégiez décembre à février : les températures maximales y sont modérées (de 27 à 32 °C) et les pluies quasi absentes.",
+  "En mars et avril, les maximales atteignent 35 °C : organisez vos sorties de marche tôt le matin et en fin de journée.",
+  "De juin à octobre, la mousson s'installe, avec un pic en juillet (234 mm) : emportez un imperméable et des chaussures qui supportent l'eau.",
+  "Les données ne précisent ni les horaires, ni les moyens de transport, ni les sites à visiter : renseignez-vous sur place ou auprès de sources locales avant de partir.",
+  "Pour l'essentiel de votre séjour, marchez plutôt que de vous fier à des distances estimées : la ville est petite, mais les repères manquent dans les sources disponibles.",
+  "Gardez de l'eau avec vous lors de vos déplacements, surtout dans la période la plus chaude de l'année."
+ ],
+ "a_eviter": [
+  "Venir en pleine mousson, de juin à septembre, sans prévoir des journées pluvieuses.",
+  "Choisir avril pour visiter : c'est le mois le plus chaud, avec une maximale moyenne de 35 °C.",
+  "Compter sur une seule adresse de restauration : les données n'en recensent que le Preethi Canteen, ce qui limite vos options.",
+  "Partir sans avoir vérifié les horaires et les accès, que les informations disponibles ne mentionnent pas.",
+  "Supposer que les prix seront comparables à ceux de la France : le niveau y est sensiblement plus bas."
+ ],
+ "quand_partir": "La période la plus agréable semble être de décembre à février, avec des maximales de 27 à 32 °C et des pluies très faibles (de 1 à 9 mm par mois). La chaleur remonte en mars et avril, jusqu'à 35 °C, puis la mousson apporte de fortes précipitations de juin à octobre, avec un pic de 234 mm en juillet.",
+ "un_jour": [
+  "Matin : marchez dans la ville tant que la température reste modérée, par exemple en décembre où la maximale moyenne est de 27 °C.",
+  "Midi : déjeunez au Preethi Canteen, qui propose une cuisine régionale.",
+  "Après-midi : faites une pause à l'ombre pendant les heures les plus chaudes, puis reprenez votre découverte à pied en fin de journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et première découverte à pied de la ville, avec un déjeuner au Preethi Canteen.",
+  "Jour 2 : journée libre pour explorer à votre rythme et repérer les lieux qui vous intéressent, les données ne recensant pas de sites précis ; retour au Preethi Canteen si vous aimez la cuisine régionale.",
+  "Jour 3 : dernière matinée pour flâner, puis départ en tenant compte des horaires de transport à vérifier sur place."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout à un voyageur curieux, qui aime découvrir une ville modeste à pied, goûter la cuisine régionale et voyager à petit budget en saison sèche.",
+ "date": "2026-12-09T22:28:04Z",
+ "modele": "claude-haiku-5-5"
+}

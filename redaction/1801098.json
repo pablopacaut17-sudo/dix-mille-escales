@@ -1,0 +1,40 @@
+{
+ "accroche": "Mapo est une ville chinoise d'environ 35 000 habitants, aux saisons très marquées : hivers frais, étés chauds et très pluvieux. Les informations disponibles portent surtout sur son climat et ses prix, et les conseils ci-dessous s'appuient sur ces repères.",
+ "pourquoi": [
+  "Avec environ 35 000 habitants, c'est une ville de taille modeste, où l'on peut se déplacer et se repérer à pied sans la densité d'une grande métropole.",
+  "Le niveau des prix est d'environ 0,62 fois celui de la France, ce qui permet de voyager avec un budget plus léger.",
+  "Le printemps et l'automne offrent des températures agréables, avec environ 23 à 29 °C en avril-mai et environ 22 °C en octobre.",
+  "Les saisons intermédiaires permettent de marcher et de flâner dehors plus longtemps qu'en plein été ou en plein hiver."
+ ],
+ "conseils": [
+  "Les données disponibles ne détaillent ni sites, ni hébergements, ni horaires : vérifiez-les auprès de sources récentes avant de partir.",
+  "En hiver, prévoyez des vêtements en couches : la température maximale moyenne de janvier n'est que d'environ 4,8 °C.",
+  "En été, emportez un vêtement imperméable et un parapluie : juillet enregistre en moyenne 214 mm de pluie, le mois le plus arrosé de l'année.",
+  "Pour les déplacements à pied, privilégiez les matinées en été, lorsque les maximales dépassent 32 °C de juin à août.",
+  "Le budget se prévoit plus bas qu'en France, mais vérifiez à l'avance les moyens de paiement acceptés, car ils peuvent différer de ceux auxquels vous êtes habitué.",
+  "Téléchargez une carte hors ligne et une application de traduction avant votre départ, pour vous orienter même sans connexion.",
+  "Notez l'adresse de votre hébergement en caractères chinois, afin de pouvoir la montrer aux taxis et aux passants.",
+  "Gardez une marge de temps dans vos déplacements : sans données précises sur les transports, mieux vaut ne pas planifier de correspondances serrées."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, de juin à août, sans prévoir d'activités couvertes ni de temps de repos.",
+  "Sous-estimer le froid de décembre à février, lorsque les températures maximales restent autour de 5 à 9 °C.",
+  "Partir sans itinéraire : les faits disponibles ne listent pas de lieux précis, il faut donc préparer ses visites soi-même.",
+  "Se fier à des informations anciennes sur les transports, les horaires ou les prix, qui peuvent avoir changé."
+ ],
+ "quand_partir": "Le printemps (avril-mai, maximales de 23 à 29 °C, pluie modérée) et l'automne (octobre-novembre, maximales de 22 °C puis 14 °C, pluie faible) sont les périodes les plus confortables. L'été, de juin à août, est chaud (jusqu'à 32,6 °C en moyenne maximale) et très pluvieux, tandis que l'hiver, de décembre à février, reste froid, avec des maximales entre 5 et 9 °C environ.",
+ "un_jour": [
+  "Matin : parcourir le centre à pied et repérer les lieux à visiter, en profitant de la fraîcheur du matin si vous êtes en été.",
+  "Midi : déjeuner dans un établissement local, où les prix sont sensiblement inférieurs à ceux pratiqués en France.",
+  "Après-midi : consacrer du temps à un lieu choisi la veille à partir de sources récentes, en gardant une marge pour les imprévus.",
+  "Fin de journée : profiter de la douceur des soirées de printemps ou d'automne pour une promenade sans programme."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement, puis découverte du centre à pied pour prendre ses repères.",
+  "jour 2 : visite approfondie de deux ou trois lieux repérés au préalable, en commençant tôt pour éviter la chaleur de l'après-midi en été.",
+  "jour 3 : temps libre pour revenir sur les endroits qui ont plu, avant un dernier repas local et le départ."
+ ],
+ "pour_qui": "Le voyageur autonome, qui apprécie les budgets modérés et sait préparer son itinéraire lui-même, sans attendre une liste de sites tout faite.",
+ "date": "2026-12-09T16:08:25Z",
+ "modele": "claude-haiku-5-5"
+}

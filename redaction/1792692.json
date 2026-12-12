@@ -1,0 +1,42 @@
+{
+ "accroche": "Tongchuan est une ville chinoise de taille modeste, avec environ 58 000 habitants. Les données disponibles décrivent surtout son climat et son niveau de prix, beaucoup moins ses sites, ce qui en fait une destination à préparer soi-même.",
+ "pourquoi": [
+  "La ville compte environ 58 000 habitants, une taille où la vie urbaine reste facile à parcourir à pied.",
+  "Le niveau des prix est d'environ 62 % du niveau français selon les données disponibles, ce qui allège sensiblement le budget.",
+  "Les hivers sont doux et secs : les températures maximales moyennes restent entre 10 et 14 °C de décembre à février, avec 9 à 12 mm de pluie par mois.",
+  "Le printemps et l'automne offrent des températures agréables pour la marche, avec des maxima moyens de 25,1 °C en avril et de 22,2 °C en octobre.",
+  "Pour un voyageur qui aime découvrir une ville par ses propres repérages, le manque d'informations touristiques devient une invitation à explorer."
+ ],
+ "conseils": [
+  "Préparez votre itinéraire avant le départ : les données ne citent aucun site précis, repérez donc sur une carte récente les quartiers et lieux qui vous intéressent.",
+  "Prévoyez un budget d'environ 60 % de ce que vous dépenseriez en France, en gardant une marge pour les imprévus.",
+  "En été, de juin à août, emportez un parapluie et des vêtements légers : juillet est le mois le plus arrosé (207 mm) et les maxima moyens dépassent 31 °C.",
+  "En hiver, des couches chaudes suffisent : les pluies sont rares, un imperméable n'est pas indispensable.",
+  "Sortez tôt le matin en été pour marcher avant la plus forte chaleur de la journée.",
+  "Vérifiez les horaires et les moyens de transport sur place ou auprès de votre hébergement, ces informations ne figurant pas dans les données disponibles.",
+  "Conservez une copie de votre passeport et les coordonnées de votre hébergement, imprimées et stockées séparément de l'original.",
+  "Téléchargez une application de traduction utilisable hors ligne, utile dans les quartiers où l'anglais est peu parlé.",
+  "Le nombre de jours de pluie n'étant pas connu, fiez-vous aux cumuls mensuels de précipitations pour organiser vos journées."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans protection contre la pluie et la chaleur, alors que juillet et août concentrent les plus fortes précipitations.",
+  "Convertir systématiquement chaque prix au niveau français, ce qui conduirait à surestimer le coût du séjour.",
+  "Partir sans itinéraire préparé, faute de lieux cités dans les données disponibles pour organiser les journées.",
+  "Se fier uniquement à des horaires ou à des informations pratiques non vérifiés sur place."
+ ],
+ "quand_partir": "Avril et octobre offrent des maxima moyens autour de 22 à 25 °C avec des pluies modérées (50 et 55 mm). De novembre à février, les maxima restent entre 10 et 17 °C avec des pluies comprises entre 9 et 22 mm. Juillet et août sont les mois les plus arrosés, avec 207 et 164 mm.",
+ "un_jour": [
+  "Matin : repérez sur une carte deux ou trois quartiers ou sites qui vous intéressent, les données disponibles ne citant aucun lieu précis.",
+  "Matinée : consacrez environ deux heures à la marche dans ces secteurs, de préférence tôt en été pour éviter la plus forte chaleur.",
+  "Après-midi : faites une pause au calme, à l'ombre ou à l'intérieur ; en été, gardez un parapluie à portée de main pour les averses.",
+  "Soir : dînez puis rentrez à l'hébergement, après avoir vérifié la veille les horaires des transports."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis premier repérage à pied du centre et de ses environs proches.",
+  "jour 2 : exploration approfondie des quartiers choisis lors de vos repérages, en adaptant le rythme à la météo du jour.",
+  "jour 3 : matinée libre pour revenir sur un lieu apprécié, puis départ en tenant compte des horaires de transport vérifiés à l'avance."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, prêt à préparer lui-même son itinéraire, qui apprécie les villes de taille modeste et un budget mesuré.",
+ "date": "2026-12-09T11:44:46Z",
+ "modele": "claude-haiku-5-5"
+}

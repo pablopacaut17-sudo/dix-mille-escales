@@ -1,0 +1,42 @@
+{
+ "accroche": "Shakhun'ya, aussi appelée Chakhounia, est une petite ville de l'oblast de Nijni Novgorod qui s'est développée autour d'une gare ferroviaire. Ici, l'histoire se lit surtout dans les rails et dans une locomotive exposée.",
+ "pourquoi": [
+  "La ville est née du chemin de fer : sa gare, ouverte en 1927 sur la ligne Nijni Novgorod – Kirov, a été le point de départ de son développement.",
+  "La locomotive Паровоз Л-2162 est un site à voir pour qui s'intéresse au patrimoine ferroviaire.",
+  "Le Краеведческий музей (musée d'histoire locale) permet de replacer la ville et sa région dans leur contexte.",
+  "Avec environ 20 000 habitants, c'est une ville de taille modeste, où l'on se déplace facilement et où l'on découvre la vie quotidienne plutôt qu'un décor touristique.",
+  "Les prix y sont sensiblement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 0,46 fois celui de la France."
+ ],
+ "conseils": [
+  "Les noms de lieux et d'enseignes sont en cyrillique : note-les en russe (Краеведческий музей, Паровоз Л-2162, Атмосфера) pour pouvoir les montrer ou les demander sur place.",
+  "Vérifie les horaires d'ouverture du musée et de la locomotive avant de partir, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Le musée et la locomotive se visitent sans difficulté dans une même demi-journée, ce qui laisse du temps pour le reste de la ville.",
+  "M-бургер propose une carte très variée (shish-kebab, pizza, soupe, salade, pancakes, thé), pratique si votre groupe a des envies différentes.",
+  "Atmosphère mêle cuisine locale et internationale : une bonne option pour changer des plats russes traditionnels.",
+  "Pour un repas rapide, la shawarma de Первомайская (Шаурма на Первомайской) fait partie des adresses de restauration rapide recensées.",
+  "Pour un repas simple et sans chichi, les cafés Дуэт et la Столовая ДРСП (cantine) sont à privilégier.",
+  "Télécharge une carte hors ligne et prévois une application de traduction, car peu d'éléments de signalétique seront compréhensibles sans l'alphabet cyrillique."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : en janvier, la température maximale moyenne tombe à -10,5 °C.",
+  "Espérer une offre touristique étoffée : les données ne recensent que deux sites à visiter, le musée et la locomotive.",
+  "Partir sans avoir noté les noms en cyrillique, ce qui complique les échanges et la recherche d'adresses.",
+  "Se fier à des horaires trouvés en ligne sans les vérifier, surtout pour les lieux à visiter."
+ ],
+ "quand_partir": "Les hivers sont longs et très froids, avec des maxima moyens négatifs de novembre à mars. De mai à août, les maxima moyens dépassent 15 °C, avec un pic en juillet (23,4 °C), mais juin et juillet sont aussi les mois les plus pluvieux (environ 90 mm chacun). Pour un séjour plus agréable, vise mai ou septembre, et prévois un coupe-vent imperméable.",
+ "un_jour": [
+  "Commence par le Краеведческий музей (musée d'histoire locale) pour comprendre le développement de la ville.",
+  "Rends-toi à la locomotive Паровоз Л-2162, site à voir, et prends le temps de la photographier.",
+  "Déjeune chez М-бургер, dont la carte couvre de nombreux plats différents.",
+  "Dans l'après-midi, rejoins la gare, autour de laquelle la ville s'est construite, et imagine l'arrivée du rail en 1927.",
+  "Termine la journée à Атмосфера, pour un dîner entre cuisine locale et internationale."
+ ],
+ "trois_jours": [
+  "jour 1 : Visite du Краеведческий музей pour découvrir l'histoire de la ville, de l'ouverture de la gare en 1927 à son statut de ville en 1943, puis flânerie dans le centre.",
+  "jour 2 : Découverte de la locomotive Паровоз Л-2162, puis temps libre autour de la gare pour observer la ville à pied et déjeuner chez М-бургер.",
+  "jour 3 : Journée consacrée aux adresses de restauration, comme Дуэт, la Столовая ДРСP, la shawarma de Первомайская et Атмосфера, et à une promenade libre, faute d'autres sites recensés."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine ferroviaire et de petits musées, qui préfère découvrir la vie de province russe à un programme de visites chargé.",
+ "date": "2026-12-09T22:55:35Z",
+ "modele": "claude-haiku-5-5"
+}

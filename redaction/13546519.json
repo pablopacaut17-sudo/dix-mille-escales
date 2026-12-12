@@ -1,0 +1,43 @@
+{
+ "accroche": "La Desna est une rivière qui traverse l'Ukraine et la Russie, affluent gauche du Dniepr. Entre mémoriaux, ruines industrielles, réserves naturelles et cafés très nombreux, elle se découvre à pied, sans programme trop serré.",
+ "pourquoi": [
+  "Les mémoriaux consacrés aux soldats, aux aviateurs soviétiques et à Taras Chevtchenko offrent une lecture directe de l'histoire locale.",
+  "Les ruines d'un ancien service technique de tramway et d'une usine d'asphalte inachevée racontent des projets interrompus, pour qui aime les lieux à l'abandon.",
+  "Les réserves « Biała Dibrova » (Bíla Diброva) et « Troïechtchynski louky » (Троєщинські луки) permettent de quitter le bâti et de marcher dans la nature.",
+  "La place Ankara et le parc Molodijny (Парк Молодіжний) forment des espaces de promenade où l'on se pose facilement entre deux visites.",
+  "Le choix de cafés et de restaurants est large, de la cuisine géorgienne à la cuisine japonaise en passant par les pizzas et les burgers."
+ ],
+ "conseils": [
+  "Les fiches disponibles ne donnent ni horaires ni tarifs : vérifiez-les sur place ou auprès de l'établissement avant de vous déplacer.",
+  "Le niveau des prix est d'environ 40 % de celui de la France, selon l'indice disponible, ce qui rend les repas et les cafés très abordables.",
+  "Prévoyez des chaussures de marche : les réserves naturelles et les abords de la rivière se parcourent mieux à pied qu'en quelques arrêts rapides.",
+  "Plusieurs lieux de mémoire portent des inscriptions en ukrainien ; un petit lexique ou une application de traduction vous aidera à en comprendre les textes.",
+  "Les cafés sont nombreux et variés : entre deux visites, c'est une bonne façon de reprendre des forces et de se repérer dans le quartier.",
+  "Pour les ruines, restez prudent et respectez les interdictions éventuelles : ce sont des bâtiments abandonnés, sans sécurité aménagée.",
+  "Si vous voulez goûter une cuisine régionale, la fiche « КАФЕ » (Café) est référencée comme proposant de la cuisine locale.",
+  "Le sushi et la cuisine japonaise sont bien représentés, avec plusieurs adresses comme « Евразия » ou « Суши бар »."
+ ],
+ "a_eviter": [
+  "Ne venez pas en croyant trouver une ville aux repères classiques : les lieux cités sont dispersés et demandent de bien préparer ses trajets.",
+  "Ne vous fiez pas à un seul horaire trouvé en ligne ; les informations disponibles ne précisent pas les heures d'ouverture, il faut donc confirmer.",
+  "N'entrez pas dans les bâtiments en ruine sans prudence : sols instables, débris et absence de sécurité sont à prévoir.",
+  "Évitez de planifier une visite des réserves par temps de forte pluie, la période de juin est la plus arrosée de l'année.",
+  "Ne limitez pas votre journée aux cafés : les mémoriaux et les espaces naturels méritent du temps."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales de 21 à 27 °C entre mai et août. Juin est le mois le plus pluvieux (73 mm), tandis que janvier et février, avec des maximales autour de -1 à -3 °C, demandent une tenue très chaude. Septembre et octobre, avec des températures encore douces et des pluies plus modérées, offrent un bon compromis pour les promenades.",
+ "un_jour": [
+  "Matin : visite du mémorial dédié aux soldats du village (Пам'ятник воїнам-односельцям) puis de la tombe de l'aviateur soviétique Koudriavtsev (Могила радянського льотчика Кудрявцева М.Б.).",
+  "Midi : déjeuner à « Сакварели », restaurant géorgien référencé dans les adresses locales.",
+  "Début d'après-midi : promenade au parc Molodijny (Парк Молодіжний) et sur la place Ankara (Площа Анкари).",
+  "Fin d'après-midi : pause café à « SIP-SIP Coffee & Cakes » ou à « kava 81 ».",
+  "Soirée : retour vers le mémorial de Taras Chevtchenko (Тарас Шевченко), particulièrement agréable à découvrir à la tombée du jour, si les horaires le permettent."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des mémoriaux, avec le mémorial aux quatre éclaireurs (Пам'ятний знак на честь чотирьох розвідників), la place Ankara et le monument à Taras Chevtchenko, suivis d'un dîner à « Евразия », restaurant européen et japonais.",
+  "Jour 2 : journée nature à la réserve « Biała Dibrova » (Лісовий заказник « Біла Діброва ») puis aux prairies de Troïechtchyna (Ландшафтний заказник « Троєщинські луки »), en prévoyant un pique-nique ou une pause à « Alle Garage » pour des burgers.",
+  "Jour 3 : exploration des ruines, avec l'ancien service technique de tramway (Занедбане трамвайне СТО) et l'usine d'asphalte inachevée (Недобудований асфальтовий завод), avant de finir au parc Molodijny et dans l'un des cafés de la liste, comme « CoffeeMania » ou « Opera coffee »."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout au voyageur curieux d'histoire, de mémoire et de lieux à l'abandon, qui aime marcher, alterner nature et découvertes urbaines, et qui apprécie les cafés de quartier à petit budget.",
+ "date": "2026-12-07T01:47:15Z",
+ "modele": "claude-haiku-5-5"
+}

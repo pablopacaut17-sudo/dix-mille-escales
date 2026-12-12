@@ -1,0 +1,42 @@
+{
+ "accroche": "São Tiago de Custoias est une petite ville portugaise d'environ 19 000 habitants, où l'on se déplace à pied entre jardins, petits musées et cafés de quartier. Elle se découvre lentement, au fil des parcs, des rotondes et de quelques monuments discrets.",
+ "pourquoi": [
+  "La ville compte de nombreux espaces verts, du Parque da Prelada au Parque do Carriçal en passant par le Jardim dos Caulinos, ce qui permet de flâner sans programme précis.",
+  "Les musées ont des thèmes inattendus : la pharmacie avec le Museu da Farmácia, le lin avec le Museu do Linho e do Linho, et la bière avec la Super Bock Casa da Cerveja.",
+  "Le patrimoine religieux et monumental est représenté par le Mosteiro de Leça do Balio et le Cubo das Sete Bicas.",
+  "La cuisine régionale est accessible dans des adresses comme la Casa das Iscas ou la Churrasqueira Portuguesa do Amial.",
+  "Les prix sont nettement plus bas qu'en France : l'indice fourni place le niveau général à environ 79 % de celui de la France."
+ ],
+ "conseils": [
+  "Prévoyez des chaussures confortables : la ville se visite surtout à pied, et les parcs sont répartis dans différents quartiers.",
+  "Le Museu da Farmácia et la Casa-Museu Abel Salazar peuvent se combiner dans une même matinée, mais vérifiez leurs horaires avant de partir, car ils ne figurent pas dans nos données.",
+  "Les petits jardins de coopératives, comme le Jardim da Cooperativa A Telha, se prêtent à une pause rapide entre deux visites.",
+  "Le Baloiço Parque da Ciência est un site à repérer pour une halte plus ludique, notamment avec des enfants.",
+  "La Ponte da Pedra et le Cruzeiro de Santana sont des haltes courtes, faciles à intégrer à une promenade.",
+  "Pour une pause pendant la journée, les cafés comme le Café das Sete Bicas ou le Café Sabores Magnólia proposent sandwichs et pâtisseries.",
+  "Si vous voulez changer de la cuisine locale, le Wok Royal et le Xiwu proposent des sushis et des plats asiatiques.",
+  "Dans les restaurants régionaux, privilégiez le déjeuner et vérifiez les horaires avant de vous déplacer, car nous ne disposons pas de ces informations."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires des musées avant de partir, car ces informations ne sont pas disponibles dans nos données.",
+  "Ne pas venir sans parapluie entre novembre et janvier : ce sont les mois les plus arrosés, avec plus de 200 mm de pluie.",
+  "Ne pas attendre de grands monuments : l'offre est surtout faite de parcs, de petits musées et de quelques sites ponctuels.",
+  "Ne pas se limiter aux enseignes de restauration rapide : plusieurs adresses régionales figurent dans la sélection."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec environ 24,6 °C de maximum en moyenne, et les plus secs, avec 18 mm et 8 mm de pluie. Juin et septembre offrent aussi des températures agréables (22 à 23 °C), mais septembre est plus arrosé avec 108 mm. De novembre à janvier, il fait plus frais (13,9 à 17 °C) et les pluies sont abondantes.",
+ "un_jour": [
+  "Matin : Largo do Souto, puis le Museu da Farmácia.",
+  "Midi : déjeuner à la Casa das Iscas, pour la cuisine régionale.",
+  "Début d'après-midi : Casa-Museu Abel Salazar, puis le Cubo das Sete Bicas.",
+  "Fin d'après-midi : promenade au Parque da Prelada.",
+  "Soir : dîner à la Churrasqueira Portuguesa do Amial."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées, avec le Museu da Farmácia, la Casa-Museu Abel Salazar, le Museu do Linho e do Linho, et la Super Bock Casa da Cerveja pour finir la journée.",
+  "Jour 2 : parcs et jardins, avec le Parque do Carriçal, le Jardim dos Caulinos, le Parque de São Mamede et le Parque António Sérgio, avec une pause au Baloiço Parque da Ciência.",
+  "Jour 3 : patrimoine et quartiers, avec le Mosteiro de Leça do Balio, la Ponte da Pedra, le Cruzeiro de Santana et la Rotunda Vasco da Gama, puis un déjeuner au Café Sabores Magnólia ou au O Brasinhas."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment flâner dans les jardins et découvrir de petits musées thématiques, en famille ou en couple, avec un budget modéré.",
+ "date": "2026-12-10T00:31:08Z",
+ "modele": "claude-haiku-5-5"
+}

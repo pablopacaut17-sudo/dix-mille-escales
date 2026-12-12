@@ -1,0 +1,43 @@
+{
+ "accroche": "Liski est une ville de l'oblast de Voronej, sur la rive gauche du Don, qui garde la trace de son passé à travers ses monuments, ses mémoriaux et ses parcs. Ses nombreux noms successifs racontent à eux seuls une histoire du XXe siècle russe.",
+ "pourquoi": [
+  "Les mémoriaux y sont nombreux et concentrés, du char IS au monument au soldat inconnu, en passant par la flamme éternelle et le mémorial aux combattants d'Afghanistan.",
+  "Son histoire est lisible dans la ville même : fondée sous le nom de Novaïa Pokrovka, rebaptisée Svoboda en 1928, puis Liski en 1943, Gueorguiou-Dej en 1965 avant de retrouver son nom en 1991.",
+  "Le front de juillet 1942, qui opposa la Wehrmacht à l'Armée rouge sur la rive droite du Don face à la ville, rend la visite particulièrement parlante pour qui s'intéresse à la Seconde Guerre mondiale.",
+  "Les parcs, de la « Ленинка » aux allées commémoratives, offrent des espaces de promenade pour se détendre entre deux visites.",
+  "La vie locale est d'un autre rythme que celui des grandes destinations, et les prix y sont nettement plus bas qu'en France, selon l'indice de niveau des prix fourni (0,462 par rapport à la France)."
+ ],
+ "conseils": [
+  "Prévoyez une demi-journée pour les mémoriaux : ils sont répartis dans la ville et se visitent plus facilement à pied, en prenant le temps de lire les inscriptions.",
+  "Le musée de la région (Краеведческий Музей) est le meilleur point de départ pour comprendre l'histoire locale avant de partir sur les monuments.",
+  "Si vous voyagez avec des enfants, le chemin de fer pour enfants (детская железная дорога) et le parc de loisirs sont des arrêts naturels dans la journée.",
+  "Les noms de rues et de lieux ont changé plusieurs fois ; si vous consultez de vieilles cartes ou des documents, cherchez aussi Svoboda, Gueorguiou-Dej ou Novaïa Pokrovka.",
+  "Pour vous repérer sur les textes en russe, retenez que « памятник » signifie monument et « Мемориал » mémorial, les deux termes figurant sur la plupart des lieux d'intérêt.",
+  "Les restaurants cités dans les sources sont variés : restauration rapide, cafés, pubs et même un restaurant de sushis, ce qui permet de manger simplement à toute heure.",
+  "Pour un repas plus local, « Русский Аппетит » apparaît à plusieurs reprises comme adresse de cuisine régionale et de restauration rapide.",
+  "Pour les soirées, les bars et pubs cités (Пенное, Хмельная миля, Спорт-бар, Кинобар Люмен Фильм) offrent des alternatives calmes à la restauration.",
+  "Vérifiez les horaires et tarifs sur place : les informations pratiques (horaires, prix) ne figurent pas dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Ne venez pas l'hiver sans équipement adapté : les températures moyennes de janvier descendent autour de -5,7 °C, et les visites en extérieur deviennent vite pénibles.",
+  "Ne limitez pas votre séjour aux seuls monuments : les parcs et la rive du Don méritent aussi du temps, surtout en saison chaude.",
+  "Ne confondez pas les noms historiques de la ville : l'erreur de transcription ou d'époque peut compliquer vos recherches comme vos échanges avec les habitants.",
+  "Ne comptez pas sur une offre touristique très développée : la ville est surtout fréquentée par les habitants et il faut anticiper les déplacements et les réservations."
+ ],
+ "quand_partir": "Les mois de mai à juin et de septembre offrent des températures agréables, avec des maximales autour de 20 à 25 °C. L'été est chaud, avec un pic autour de 28 à 29 °C en juillet, tandis que l'hiver est franchement froid, avec des températures maximales négatives de décembre à février. Les précipitations restent assez régulières toute l'année, entre 39 et 60 mm par mois.",
+ "un_jour": [
+  "Commencez par le Краеведческий Музей (musée de la région) pour découvrir l'histoire locale et les différents noms de la ville.",
+  "Poursuivez vers les mémoriaux du centre : la flamme éternelle, le char IS, le canon ZIS-2 et le monument au soldat inconnu.",
+  "Continuez avec le mémorial aux combattants d'Afghanistan et l'allée afghane, située dans les parcs.",
+  "Déjeunez à « Русский Аппетит », qui propose une cuisine régionale et de la restauration rapide.",
+  "Terminez la journée au Parc (Парк) ou au Сквер « Горки » pour une promenade tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Краеведческий Музей, puis visite du centre-ville et des monuments à la gloire de l'Armée rouge (flamme éternelle, soldat inconnu, char IS). Déjeuner à « Русский Аппетит ». Après-midi au mémorial de l'Afghanistan et à l'allée des Afghans, puis soirée dans un pub comme Пенное.",
+  "Jour 2 : journée consacrée aux parcs : Парк, Городской парк отдыха, Сквер « Горки », l'allée du 70e anniversaire de la victoire et la Ленинка. Pour les enfants, détour par la детская железная дорога et le Детский парк развлечений. Dîner à « Жар-Пицца » ou « Минутка ».",
+  "Jour 3 : visite du Паровоз ФД-20 1945 et des autres mémoriaux liés aux soldats et aux pogranichniki (gardes-frontières), puis temps libre pour les derniers lieux non visités. Pour les repas, restauration rapide à « Скоро Пицца » ou « Точка суши » avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout à un voyageur curieux d'histoire du XXe siècle et de la vie russe hors des grands circuits, qui apprécie les mémoriaux, les musées locaux et la flânerie dans les parcs.",
+ "date": "2026-12-09T11:55:45Z",
+ "modele": "claude-haiku-5-5"
+}

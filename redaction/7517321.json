@@ -1,0 +1,40 @@
+{
+ "accroche": "Mali est une ville chinoise d'environ 42 000 habitants, à ne pas confondre avec le pays d'Afrique de l'Ouest du même nom. Le climat y est contrasté : hivers froids et secs, étés chauds et nettement plus arrosés.",
+ "pourquoi": [
+  "Une localité de taille modeste, avec environ 42 000 habitants, qui se parcourt sans doute plus facilement qu'une grande métropole.",
+  "Un coût de la vie nettement plus bas qu'en France : le niveau de prix est évalué à 0,617 fois celui de la France.",
+  "Un calendrier climatique assez lisible, avec des températures modérées au printemps et en automne et des pluies plus faibles en avril et en octobre.",
+  "Une destination pour voyageurs qui préfèrent préparer leur itinéraire eux-mêmes plutôt que suivre un parcours balisé."
+ ],
+ "conseils": [
+  "Vérifiez la destination sur votre billet et votre réservation : le nom Mali désigne aussi un État d'Afrique de l'Ouest.",
+  "Les informations disponibles ne détaillent ni les transports ni les moyens d'accès : renseignez-vous avant le départ sur les liaisons vers la ville et sur place.",
+  "Le niveau de prix étant inférieur à celui de la France, un budget modeste suffit souvent, mais prévoyez une marge pour les imprévus.",
+  "Emportez une tenue chaude pour janvier et février, mois où la température maximale moyenne tourne autour de 1 à 4 °C.",
+  "En juillet et août, les pluies sont les plus fortes : un vêtement imperméable et un parapluie sont indispensables.",
+  "Dans une ville de cette taille, les services peuvent être plus limités qu'en métropole : emportez vos médicaments habituels et vérifiez l'accès à internet.",
+  "Apprenez quelques mots de chinois ou téléchargez une application de traduction utilisable hors connexion.",
+  "Demandez à votre hébergement de vous indiquer les lieux à visiter et les itinéraires à pied, les faits disponibles n'en citant aucun."
+ ],
+ "a_eviter": [
+  "Confondre la destination avec le Mali africain au moment de réserver billets et hébergement.",
+  "Partir en été sans vêtement imperméable ni solution de repli pour les jours de pluie, juillet étant le mois le plus arrosé.",
+  "Venir en hiver sans vêtements chauds, la température moyenne maximale de janvier étant d'environ 1 °C.",
+  "Improviser son itinéraire sans avoir vérifié les horaires et moyens de transport sur place."
+ ],
+ "quand_partir": "Avril et octobre offrent des températures modérées (environ 17 °C et 14 °C en moyenne maximale) avec des pluies relativement limitées (33 mm et 46 mm). Juin à août sont les mois les plus chauds et les plus arrosés, juillet atteignant 102 mm de pluie. De décembre à février, le froid domine, avec des précipitations faibles.",
+ "un_jour": [
+  "Matinée : marchez dans le centre-ville pour prendre la mesure de la ville et de son rythme.",
+  "Midi : déjeunez dans un établissement local, où les prix sont plus bas qu'en France.",
+  "Après-midi : demandez à votre hébergement les lieux à visiter à proximité et choisissez-en un ou deux selon vos envies.",
+  "Fin de journée : rentrez avant la nuit, en vérifiant au préalable les moyens de transport du retour."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier repérage à pied autour de l'hébergement, avec un plan papier ou hors ligne.",
+  "Jour 2 : journée de découverte de la ville, en alternant visites repérées sur place et temps libre dans les quartiers.",
+  "Jour 3 : journée de marge, à consacrer aux lieux restés en suspens ou à un changement de programme si la pluie l'impose."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec l'imprévu et la préparation sans guide, qui recherche une ville calme et peu coûteuse plutôt qu'une destination touristique balisée.",
+ "date": "2026-12-09T15:00:14Z",
+ "modele": "claude-haiku-5-5"
+}

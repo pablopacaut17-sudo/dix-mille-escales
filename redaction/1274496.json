@@ -1,0 +1,40 @@
+{
+ "accroche": "Chaumu, ville indienne d'un peu plus de 64 000 habitants, se découvre à son rythme, entre deux jardins et une belle variété d'adresses où manger. Les informations disponibles sont modestes, mais elles suffisent pour organiser une escale simple et agréable.",
+ "pourquoi": [
+  "Une ville de taille modeste, où l'on peut circuler sans se perdre dans l'immensité d'une grande métropole.",
+  "Deux jardins à visiter, le Sai Kripa Nersary et le Lakshmi Paradise, pour une pause au calme entre deux visites.",
+  "Une offre de restauration variée, des sweet shops aux cafés, à un niveau de prix d'environ 30 % de celui de la France.",
+  "Une fenêtre climatique agréable de novembre à février, avec peu de pluie et des températures maximales modérées."
+ ],
+ "conseils": [
+  "Visez la saison fraîche : de novembre à février, les maximales restent entre 20 et 27 °C et les pluies sont faibles.",
+  "Évitez les longues marches en pleine chaleur d'avril à juin, période où les maximales dépassent 37 °C.",
+  "Prévoyez des vêtements légers et un chapeau pour la saison chaude, et un imperméable pour la mousson de juillet à septembre.",
+  "Les jardins se prêtent bien aux haltes : visitez-les en matinée ou en fin de journée, aux heures les moins chaudes.",
+  "Pour les douceurs, tournez-vous vers les établissements au nom évocateur, comme le SB sweet shop ou l'Om Sai Mistan.",
+  "Les noms ne sont pas orthographiés de la même façon partout : « Ankit restaurant » et « Ankit resaurant » figurent tous deux dans les sources. Vérifiez l'enseigne exacte sur place.",
+  "La liste classe « subhash circle » comme glacier. Cette catégorie reste à confirmer sur place avant d'y compter.",
+  "Les adresses et horaires ne figurent pas dans nos données : demandez-les à votre hébergement ou à un habitant avant de partir."
+ ],
+ "a_eviter": [
+  "Visiter en plein après-midi en avril, mai ou juin, quand les maximales atteignent 37 à 39 °C.",
+  "Partir sans imperméable en juillet et août, les mois les plus arrosés, avec 235 mm de pluie et 23 jours pluvieux en juillet.",
+  "Compter sur une liste exhaustive : les données disponibles ne couvrent que deux jardins et une douzaine d'adresses de restauration et de café.",
+  "Vous fier aux intitulés sans vérification, car certains noms sont mal orthographiés et une catégorie semble erronée."
+ ],
+ "quand_partir": "Novembre à février est la meilleure période : novembre affiche 27,2 °C de maximale pour 5 mm de pluie, et février 26,1 °C pour 4 mm. Décembre et janvier sont plus frais, avec des maximales de 22,8 °C et 20,4 °C. Avril à juin est la période la plus chaude, et juillet à septembre concentre l'essentiel des pluies.",
+ "un_jour": [
+  "Matin : visite du Sai Kripa Nersary (Jardin), à l'heure où l'air est encore frais.",
+  "Midi : déjeuner à l'Om Sai Mistan ou au Shri Mahadev Resturent, deux adresses de la liste.",
+  "Après-midi : pause au Lakshmi Paradise (Jardin).",
+  "Fin de journée : dîner au New Pandit Restarunt ou à l'Ocean Blue, puis détour par le café Burger Farm."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Sai Kripa Nersary (Jardin) le matin, déjeuner à l'Om Sai Mistan, puis flânerie libre dans la ville.",
+  "Jour 2 : matinée au Lakshmi Paradise (Jardin), pause dégustation au SB sweet shop, fin d'après-midi au café Ankit restaurant ou Burger Farm.",
+  "Jour 3 : retour sur l'adresse que vous aurez le plus appréciée, dîner à l'Ocean Blue, et temps libre pour vos derniers achats ou une dernière promenade."
+ ],
+ "pour_qui": "Ce voyageur qui aime les escales tranquilles hors des circuits touristiques, qui goûte volontiers la cuisine locale et qui accepte de vérifier lui-même les informations pratiques sur place.",
+ "date": "2026-12-09T11:17:03Z",
+ "modele": "claude-haiku-5-5"
+}

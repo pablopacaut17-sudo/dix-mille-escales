@@ -1,0 +1,42 @@
+{
+ "accroche": "Norris Green est une localité britannique d'environ 19 600 habitants, où les parcs et les domaines verts occupent une place importante. Le voyageur qui aime marcher entre jardins, sites historiques et petites haltes gourmandes y trouvera de quoi remplir plusieurs journées.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, de Stanley Park à Walton Hall Park en passant par Bankfield Park, ce qui permet de passer d'une promenade à l'autre sans longs trajets.",
+  "Le domaine de Croxteth réunit en un même lieu une ferme-zoo, un jardin clos, une demeure à visiter et un petit train miniature.",
+  "Les mémoriaux, comme le World War I Memorial ou le Mac Lennan Monument, offrent des haltes recueillies au cœur des quartiers.",
+  "Les ruines des North et South Catacombs ajoutent une dimension plus inattendue à la visite.",
+  "L'offre de restauration est large, avec des pubs, des cafés pour le petit-déjeuner, des restaurants britanniques et de nombreuses options de restauration rapide."
+ ],
+ "conseils": [
+  "Organisez vos visites autour du domaine de Croxteth, qui rassemble plusieurs sites : la ferme-zoo, le Walled Garden, Croxteth Hall et le petit train. Vous y gagnerez du temps et éviterez les allers-retours.",
+  "Prévoyez des vêtements imperméables en toute saison : les précipitations sont présentes chaque mois, avec des valeurs plus élevées d'octobre à janvier.",
+  "Pour un petit-déjeuner ou un café, Shino's Coffee Lounge, Poached et Coffee in the Courtyard sont des adresses bien placées pour commencer la journée.",
+  "Pour un repas plus posé, Toby Carvery propose une cuisine britannique en salle, tandis que le Sefton Arms offre l'ambiance d'un pub.",
+  "Si vous voulez goûter à la cuisine locale rapide, les fish and chips sont présents chez plusieurs adresses, notamment Luo's Chippy, Lin's et Britannia Fast Food Liverpool.",
+  "Le Casbah Coffee Club et le Croxteth Community Garden sont de bonnes haltes pour une pause entre deux visites.",
+  "Les parcs se prêtent bien à un pique-nique les jours sans pluie, en particulier au printemps et en été.",
+  "Le niveau des prix est indiqué à 1,164 par rapport à la France : prévoyez un budget légèrement supérieur à ce que vous connaissez chez nous."
+ ],
+ "a_eviter": [
+  "Ne partez pas sans vêtements de pluie : aucun mois n'est réellement sec, et l'automne comme l'hiver sont les plus arrosés.",
+  "Ne concentrez pas toutes vos visites sur un seul jour : les sites sont dispersés entre parcs, mémoriaux et domaines, et chaque visite demande du temps.",
+  "Ne comptez pas uniquement sur des restaurants de qualité en salle : une grande part de l'offre relève de la restauration rapide.",
+  "Ne visez pas les mois d'hiver pour les longues promenades en plein air : les températures maximales descendent autour de 6 à 7 °C en janvier et février."
+ ],
+ "quand_partir": "Les mois de mai et juin sont les plus agréables pour visiter les parcs, avec des maximales autour de 14 à 17 °C et des précipitations relativement modérées en mai. Juillet et août sont les mois les plus chauds, avec des maximales voisines de 18 à 19 °C, mais aussi des pluies parmi les plus fortes. En hiver, de décembre à février, les maximales restent autour de 7 °C et les précipitations sont élevées.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Shino's Coffee Lounge ou Poached, puis départ vers le domaine de Croxteth.",
+  "Milieu de matinée : visite de la ferme-zoo de Croxteth Park Farm, puis du Croxteth Walled Garden.",
+  "Midi : déjeuner à Toby Carvery ou au Sefton Arms.",
+  "Après-midi : visite de Croxteth Hall, puis tour en petit train miniature à Croxteth Park.",
+  "Fin de journée : pause au Casbah Coffee Club ou au Coffee in the Courtyard."
+ ],
+ "trois_jours": [
+  "Jour 1 : Journée consacrée au domaine de Croxteth, avec la ferme-zoo, le Walled Garden, Croxteth Hall, le petit train miniature et le Croxteth Community Garden. Dîner dans une adresse de cuisine britannique ou au Sefton Arms.",
+  "Jour 2 : Parcours des grands parcs, avec Stanley Park, Norris Green Park, Walton Hall Park et Stalmire Gardens. Pique-nique si le temps le permet, puis retour vers Bankfield Park ou Mab Lane Community Woodland en fin de journée.",
+  "Jour 3 : Découverte de la mémoire locale, avec le World War I Memorial, le Mac Lennan Monument et Gloucester Villas, puis visite des North et South Catacombs (ruines) et du Shankly Gates. Terminez par un repas au Pizzaland Croxteth ou chez Hen Xing."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux randonneurs et aux amateurs de parcs et de jardins, qui aiment alterner promenades, sites historiques et haltes simples dans des cafés et des pubs.",
+ "date": "2026-12-10T00:12:43Z",
+ "modele": "claude-haiku-5-5"
+}

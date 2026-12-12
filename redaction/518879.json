@@ -1,0 +1,42 @@
+{
+ "accroche": "Novogireyevo est une station de la ligne 8 jaune du métro de Moscou, dans le raïon Novokossino, à l'est de la capitale. Autour d'elle, musées, parcs et tables de cuisines très variées attendent les voyageurs qui prennent le temps de les explorer.",
+ "pourquoi": [
+  "Le quartier rassemble plusieurs musées au caractère marqué, du musée Vadim Sidour au musée d'art naïf en passant par l'exposition consacrée à la guerre d'Afghanistan.",
+  "Les parcs offrent de belles occasions de marcher : le parc Perovski, le parc Fabritchny Prud et le domaine-musée de Kouskovo.",
+  "La restauration est variée, avec des adresses géorgiennes, ouzbeks, allemandes, japonaises et italiennes en plus des cafés et des chaînes de restauration rapide.",
+  "Le zoo Zoo-mini et la grande orangerie en pierre peuvent satisfaire les familles qui cherchent une sortie plus calme que le centre de Moscou.",
+  "Le niveau des prix est estimé à environ 46 % de celui de la France, ce qui rend le séjour nettement plus abordable pour un voyageur français."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture de chaque musée, parc et site avant de vous déplacer, car ces informations ne sont pas disponibles ici.",
+  "La station se trouve sur la ligne Kalininsko-Solntsevskaïa, repérable par sa couleur jaune, ce qui facilite les repères lors de vos trajets.",
+  "Le domaine-musée de Kouskovo mérite une demi-journée complète, en associant le musée et le parc.",
+  "Pour un déjeuner rapide, les cafés Cofix et Кофеметрия ou les enseignes de burgers et de pizza font l'affaire.",
+  "Pour un repas plus posé, Чайхона №1 propose une cuisine ouzbèke, Швили une cuisine géorgienne et Ганс и Марта une cuisine allemande.",
+  "Les noms des restaurants et des musées sont en cyrillique : apprendre à lire l'alphabet russe vous évitera bien des hésitations devant les enseignes.",
+  "Le parc Perovski et le parc Fabritchny Prud se prêtent bien à une pause entre deux visites.",
+  "Le Zoo-mini est une bonne option si vous voyagez avec des enfants, en fin de programme pour ne pas casser le rythme des musées."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires, puis découvrir un musée fermé ce jour-là.",
+  "Enchaîner tous les musées en une seule journée, ce qui rend la visite fatigante et superficielle.",
+  "Venir en plein hiver sans équipement adapté, alors que les températures maximales descendent autour de -4 °C en janvier et février.",
+  "Chercher les restaurants sous leur transcription latine : mieux vaut repérer les noms en cyrillique.",
+  "Prévoir uniquement des sorties en plein air sans plan B en cas de pluie, surtout en juillet, mois le plus arrosé."
+ ],
+ "quand_partir": "Les mois de mai et juin, avec des maximales autour de 17 à 23 °C, offrent les conditions les plus agréables pour marcher dans les parcs. Septembre, avec 17,4 °C en moyenne et 8 jours de pluie seulement, est une alternative très confortable. Juillet est à la fois le mois le plus chaud (25,7 °C) et le plus pluvieux, avec 74 mm de précipitations.",
+ "un_jour": [
+  "Matin : visite du musée Vadim Sidour, à proximité de la station.",
+  "Midi : déjeuner à Чайхона №1 pour la cuisine ouzbèke ou chez Швили pour la cuisine géorgienne.",
+  "Après-midi : découverte du domaine-musée Кусково (Kouskovo), avec le parc et la grande orangerie en pierre.",
+  "Fin de journée : promenade au parc Фабричный пруд ou au parc Перовский pour terminer tranquillement."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des musées du quartier, dont le musée Vadim Sidour, le musée d'art naïf, l'exposition sur la guerre d'Afghanistan et le Культурный центр «Интеграция» на Саянской.",
+  "Jour 2 : journée au domaine de Kouskovo, avec la grande orangerie en pierre, le Павильон «Эрмитаж» et la Дирекция (Швейцарский домик).",
+  "Jour 3 : Zoo-mini, promenade dans les parcs Фабричный пруд et Перовский, puis dîner chez Osteria Mario, Фантоцци ou Тануки selon votre envie."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux de musées moins fréquentés et de parcs tranquilles, qui aime alterner visites, promenades et tables variées à petit budget.",
+ "date": "2026-12-09T09:51:37Z",
+ "modele": "claude-haiku-5-5"
+}

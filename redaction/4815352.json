@@ -1,0 +1,42 @@
+{
+ "accroche": "Morgantown est une ville américaine de taille humaine, siège du comté de Monongalia en Virginie-Occidentale, fondée en 1772. Ses nombreux parcs et ses réserves naturelles invitent à flâner à son rythme.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui comptait 29 660 habitants au recensement de 2010 et environ 30 955 en 2018.",
+  "Un réseau de parcs dense, de Krepps Park à Wiles Hill Park, pour des promenades variées en ville.",
+  "Deux réserves naturelles accessibles, le Core Arboretum et le Falling Run Greenspace, pour respirer en dehors du centre.",
+  "Une mémoire ferroviaire et historique, avec le musée de la Mon Valley Railroad Historical Society et le South Park Historic District.",
+  "Une cuisine variée, des cafés et restaurants indépendants comme The Blue Moose Cafe ou Chaang Thai aux chaînes de restauration rapide."
+ ],
+ "conseils": [
+  "Organisez vos journées autour des parcs : une grande partie des lieux recensés sont des espaces verts, et ils se parcourent bien à pied.",
+  "Pour le café du matin, The Blue Moose Cafe est une option plus locale que les enseignes Starbucks ou Tim Hortons, également présentes.",
+  "Pour un dîner plus typé, Black Bear Burritos et Los Mariachis proposent une cuisine mexicaine, et Chaang Thai une cuisine thaïe.",
+  "Attendez-vous à des prix plus élevés qu'en France : l'indice fourni place le niveau des prix environ 30 % au-dessus de la France.",
+  "Si vous voyagez avec votre chien, Stanley's Spot Dog Park est un espace prévu pour les chiens.",
+  "Le Monongalia County War Memorial est un lieu de mémoire simple à intégrer à une visite du centre historique.",
+  "Vérifiez les horaires des musées et des galeries avant de vous déplacer, ces informations ne figurant pas dans les faits disponibles.",
+  "Prévoyez des vêtements chauds pour l'hiver, dont la température maximale moyenne de janvier n'atteint que 1,8 °C."
+ ],
+ "a_eviter": [
+  "Ne construire ses repas que sur les chaînes de restauration rapide, nombreuses dans la liste, et laisser de côté les cafés et restaurants indépendants.",
+  "Sous-estimer son budget en comptant sur les prix français, le niveau relevé étant nettement plus élevé.",
+  "Venir en plein hiver sans équipement adapté, les températures maximales moyennes restant proches de zéro de décembre à février.",
+  "Arriver sans avoir vérifié les horaires des lieux, qui peuvent varier selon les jours.",
+  "Prévoir uniquement des journées en extérieur en plein été : juillet et août sont les mois les plus chauds, avec des maximales moyennes proches de 28 °C."
+ ],
+ "quand_partir": "Les mois de mai, juin, septembre et octobre offrent des températures maximales moyennes agréables, entre environ 17 et 25 °C. Juillet et août sont les mois les plus chauds, avec des maximales moyennes autour de 28 °C, et juillet est aussi le mois le plus pluvieux avec 119 mm en moyenne. L'hiver reste froid, avec une maximale moyenne de 1,8 °C en janvier.",
+ "un_jour": [
+  "Matin : visite du Watts Museum.",
+  "Midi : pause déjeuner au Blue Moose Cafe.",
+  "Après-midi : promenade au Core Arboretum, puis au Falling Run Greenspace.",
+  "Soir : dîner thaï au Chaang Thai."
+ ],
+ "trois_jours": [
+  "Jour 1 : Watts Museum, Mon Valley Railroad Historical Society, South Park Historic District, puis Monongalia County War Memorial pour clore la journée.",
+  "Jour 2 : Core Arboretum, Falling Run Greenspace, Krepps Park et Wiles Hill Park, à pied ou en voiture selon vos préférences.",
+  "Jour 3 : Appalachian Gallery, Nath Sculpture Garden et Mascioli Park, avant un dîner au Dirty Bird ou chez Black Bear Burritos."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans les parcs, découvrir une petite ville américaine à son rythme et alterner promenades en nature, musées et bonnes tables locales.",
+ "date": "2026-12-09T17:11:03Z",
+ "modele": "claude-haiku-5-5"
+}

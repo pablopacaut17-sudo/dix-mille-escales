@@ -1,0 +1,41 @@
+{
+ "accroche": "Nether Edge est une petite ville britannique d'environ 19 000 habitants, où musées, fermes pédagogiques et cafés se succèdent à une échelle humaine. On y prend le temps de flâner entre une visite de musée, un café et une bière en pub.",
+ "pourquoi": [
+  "Les musées y sont variés, du Turner Museum of Glass au Weston Park Museum en passant par la Millennium Gallery et le Alfred Denny Museum.",
+  "La ville propose des lieux pour les enfants comme Heeley City Farm et Graves Park Animal Farm, un zoo et une ferme animalière.",
+  "La cuisine est diverse, avec de la cuisine régionale chez Spoon, des sushis chez Mr Miyagi, de la cuisine indienne chez Viraaj et italienne chez Grazie.",
+  "Les cafés y sont nombreux, comme Steam Yard, Kilnfolk, South Street Kitchen ou The Treehouse Board Game Cafe, où l'on peut passer une après-midi tranquille.",
+  "Les pubs sont bien représentés, dont The Benjamin Huntsman, Rutland Arms, Sheffield Water Works Company, The Woodseats Palace et Frog & Parrot."
+ ],
+ "conseils": [
+  "Réservez vos journées pour les musées et les fermes : le Turner Museum of Glass, le Shepherd Wheel et Bishop's House se visitent facilement dans une même journée, mais vérifiez leurs horaires avant de partir.",
+  "Prévoyez un budget un peu plus élevé qu'en France : selon les données disponibles, les prix sont en moyenne d'environ 16 % supérieurs à ceux pratiqués en France.",
+  "Pour un déjeuner rapide, Steam Yard et Greggs proposent sandwichs et pâtisseries, tandis que Spoon offre une option plus posée pour la cuisine régionale.",
+  "Mr Miyagi Revolving Sushi and Noodle Bar est idéal pour un repas décontracté, à choisir entre plusieurs assiettes qui circulent sur un tapis.",
+  "Les pubs sont un bon choix pour la soirée : Frog & Parrot, The Woodseats Palace et Rutland Arms conviennent aussi bien à un verre qu'à un repas simple.",
+  "Si vous voyagez avec des enfants, combinez une visite à Heeley City Farm avec un passage à Graves Park Animal Farm pour une journée centrée sur les animaux.",
+  "Le Treehouse Board Game Cafe est une bonne option pour une pause calme en fin d'après-midi, notamment si la pluie s'invite.",
+  "Les fast-foods (McDonald's, Burger King) sont présents dans la ville, mais la diversité des cafés et restaurants locaux mérite qu'on s'y arrête."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir de parapluie : les mois d'août, juillet et juin sont parmi les plus pluvieux, avec des précipitations supérieures à 70 mm.",
+  "Ne pas se fier au budget français : les prix sont environ 16 % plus élevés, il faut donc anticiper ses dépenses de restauration et de visites.",
+  "Éviter de planifier toutes les visites le même jour : les musées et les fermes demandent chacun du temps, et leurs horaires peuvent limiter les créneaux.",
+  "Ne pas limiter sa visite aux fast-foods : les cafés et restaurants indépendants offrent une expérience plus intéressante."
+ ],
+ "quand_partir": "Les mois les plus doux sont juillet et août, avec des températures maximales moyennes autour de 20 °C, mais ce sont aussi les mois les plus arrosés, avec environ 75 à 77 mm de pluie. Avril est le mois le moins pluvieux, avec 46 mm, et les températures commencent à remonter agréablement à partir de mai (16 °C en moyenne). Les mois de janvier et février sont les plus frais, avec des maximales autour de 6 °C.",
+ "un_jour": [
+  "Commencez la matinée au Turner Museum of Glass, puis poursuivez au Shepherd Wheel.",
+  "Déjeunez à Spoon pour goûter à la cuisine régionale, ou à Steam Yard pour un repas plus léger.",
+  "Dans l'après-midi, visitez la Millennium Gallery ou le Weston Park Museum, selon vos centres d'intérêt.",
+  "Terminez la journée par une pinte au Frog & Parrot ou au Rutland Arms."
+ ],
+ "trois_jours": [
+  "Jour 1 : Visites culturelles. Matin au Turner Museum of Glass et au Shepherd Wheel, déjeuner à Spoon, après-midi à la Millennium Gallery, soirée au Benjamin Huntsman.",
+  "Jour 2 : Musées et sites d'histoire. Matin à Bishop's House et au Alfred Denny Museum, déjeuner chez Viraaj ou Grazie, après-midi au Weston Park Museum et à la Site Gallery, fin de journée au Treehouse Board Game Cafe.",
+  "Jour 3 : Nature et détente. Matinée à Heeley City Farm, déjeuner chez Mr Miyagi Revolving Sushi and Noodle Bar, après-midi à Graves Park Animal Farm, dernier verre au Woodseats Palace ou au Sheffield Water Works Company."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux familles et aux voyageurs curieux de musées, de fermes pédagogiques et de cafés, qui apprécient une ville tranquille et des visites à rythme modéré.",
+ "date": "2026-12-10T00:34:43Z",
+ "modele": "claude-haiku-5-5"
+}

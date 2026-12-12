@@ -1,0 +1,43 @@
+{
+ "accroche": "Şaḩneh, ville iranienne d'environ 35 500 habitants, se découvre surtout au fil de ses nombreux parcs, dont les noms en persan jalonnent la ville. Entre étés très chauds et hivers frais, c'est une escale qui se construit au rythme des espaces verts.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 35 508 habitants, qui se parcourt à un rythme humain.",
+  "Quatorze parcs et bustans recensés, du پارک معلم au پارک شورا, pour des haltes variées.",
+  "Des étés très chauds, avec des maxima dépassant 36 °C en juillet, qui rendent les espaces ombragés particulièrement utiles.",
+  "Des mois secs de juin à septembre, avec des précipitations quasi nulles, pour des journées dehors sans souci de pluie.",
+  "L'occasion de lire la ville à travers son écriture : les noms de ses lieux sont donnés en persan."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en écriture persane : notez-les dans cet alphabet avant de partir, pour les montrer à un chauffeur ou à un passant.",
+  "Le mot « پارک » désigne un parc, et « بوستان » un jardin public : cette distinction aide à comprendre les noms affichés dans la liste.",
+  "Les noms se répètent : un پارک آزادگان et un بوستان آزادگان figurent tous deux dans les lieux recensés, d'où l'intérêt de vérifier le nom complet avant de vous déplacer.",
+  "En été, les maxima atteignent 36,9 °C en juillet : sortez tôt le matin ou en fin de journée, et emportez de l'eau et un chapeau.",
+  "En janvier, les maxima tournent autour de 5 °C : prévoyez une veste chaude pour les sorties.",
+  "Mars, avril et novembre cumulent plus de 45 mm de pluie chacun : un vêtement imperméable et un parapluie sont utiles à ces périodes.",
+  "Les parcs sont le cœur de la vie urbaine : réservez-leur plus qu'un passage rapide, car c'est là que l'on prend le temps.",
+  "Les données dont je dispose ne donnent aucun tarif : renseignez-vous sur place au moment de votre voyage."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein midi en juillet ou en août, quand les températures dépassent 35 °C.",
+  "Partir sans vêtements chauds en hiver, alors que les maxima de janvier avoisinent 5 °C.",
+  "Organiser des sorties en plein air en mars ou en avril sans prévoir de protection contre la pluie.",
+  "Se fier uniquement à une transcription française des noms : confondre un parc et un bustan, ou deux lieux homonymes, est facile.",
+  "Oublier que l'essentiel des lieux recensés sont des espaces verts : ne pas en tenir compte dans l'organisation des journées."
+ ],
+ "quand_partir": "Mai et octobre offrent des maxima autour de 23 à 25 °C, avec des précipitations modérées (21 mm en mai, 28 mm en octobre). Juin à septembre sont très secs mais très chauds, avec des maxima entre 30 et 37 °C ; janvier et février sont frais, autour de 5 à 7 °C.",
+ "un_jour": [
+  "Matin : commencez par le پارک معلم, à l'heure où la chaleur reste supportable en été.",
+  "Fin de matinée : poursuivez au بوستان بهشت, en profitant de l'ombre des espaces verts.",
+  "Midi : faites une pause à l'abri, dans un des parcs, plutôt que de vous exposer au soleil.",
+  "Fin d'après-midi : rejoignez le مجموعه تفریحی چهار باغ, ensemble récréatif de la liste.",
+  "Soirée : terminez au پارک ترنم, pour une dernière promenade."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des grands parcs, پارک معلم, پارک سئنه et پارک آزادگان, en matinée, puis une pause à l'ombre.",
+  "Jour 2 : les bustans, بوستان باران, بوستان حافظ, بوستان بسیج et بوستان آزادگان, à votre rythme, en alternant marche et pauses.",
+  "Jour 3 : espaces de détente, تفرجگاه دربند, پارک ترنم, پارک توحید, پارک شورا et پارک جانبازان, pour clore le séjour sans vous presser."
+ ],
+ "pour_qui": "Ce voyage s'adresse aux voyageurs curieux, prêts à flâner de parc en parc et à organiser leurs journées autour du climat.",
+ "date": "2026-12-09T16:06:45Z",
+ "modele": "claude-haiku-5-5"
+}

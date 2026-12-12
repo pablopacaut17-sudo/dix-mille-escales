@@ -1,0 +1,40 @@
+{
+ "accroche": "Marāgheh se découvre au fil de ses saisons très marquées, entre hivers frais et étés chauds et secs. Les données disponibles sont peu détaillées, donc ce guide s'en tient à ce qui peut être affirmé avec certitude.",
+ "pourquoi": [
+  "Les données annoncent 262 604 habitants, ce qui suggère une vie urbaine réelle plutôt qu'une simple étape de passage.",
+  "Les écarts de température sont nets : les maxima moyens dépassent 30 °C de juin à août, alors que janvier reste autour de 6,5 °C.",
+  "Les mois de juillet, août et septembre sont quasiment secs, avec 1 mm, 0 mm et 1 mm de pluie en moyenne.",
+  "Le printemps et l'automne offrent des températures plus modérées, avec des maxima moyens entre 15 et 27 °C de mars à mai, puis de septembre à novembre."
+ ],
+ "conseils": [
+  "Les faits fournis ne contiennent ni adresses, ni horaires, ni tarifs : vérifiez ces informations auprès de sources récentes avant de partir.",
+  "La fiche décrit Marāgheh comme un village, alors que la population indiquée est de 262 604 habitants. Ces deux informations ne concordent pas, et il vaut mieux vérifier la taille réelle de la localité avant de construire un itinéraire.",
+  "L'indicateur de prix (4,6 par rapport à la France) n'est pas accompagné de son unité dans les données. Ne le prenez pas pour un budget chiffré et renseignez-vous sur les dépenses courantes sur place.",
+  "Raisonnez en moyennes de températures : prévoyez des vêtements chauds pour l'hiver, avec des maxima moyens d'environ 6,5 °C en janvier, et des vêtements légers pour l'été, avec environ 32,6 °C en juillet.",
+  "Les pluies les plus marquées tombent en mars (42 mm) et en avril (30 mm) : un imperméable est utile au printemps.",
+  "Les normales ne donnent pas le nombre de jours de pluie, seulement les volumes mensuels : ne tirez pas de conclusions sur la fréquence des averses.",
+  "En été, organisez vos visites tôt le matin ou en fin de journée, quand les maxima moyens dépassent largement 30 °C.",
+  "Pour les formalités d'entrée et de séjour, consultez les sources officielles de votre pays, car ces informations ne figurent pas dans les données."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans adapter son rythme : de juin à août, les maxima moyens dépassent 30 °C.",
+  "Planifier son séjour sur la base de la mention « village » sans vérifier la taille réelle de la localité.",
+  "Compter sur des renseignements pratiques précis (adresses, horaires, tarifs) qui ne figurent pas dans les données disponibles.",
+  "Partir en hiver sans vêtements chauds : en janvier, les maxima moyens tournent autour de 6,5 °C."
+ ],
+ "quand_partir": "Mai, puis septembre et octobre, semblent les mois les plus équilibrés : mai affiche des maxima moyens de 26,9 °C pour 17 mm de pluie, tandis que septembre et octobre offrent 27,1 °C et 21,3 °C avec peu de précipitations. L'été est très chaud et sec, et l'hiver est frais, avec des maxima moyens compris entre 6 et 9 °C de décembre à février.",
+ "un_jour": [
+  "Matin : commencer la journée par une marche dans le centre, sans itinéraire arrêté, puisque les données ne citent aucun lieu précis et que les points d'intérêt sont à repérer sur place.",
+  "Midi : prendre une pause à l'ombre, surtout en été, quand les maxima moyens dépassent 30 °C.",
+  "Début d'après-midi : reprendre la visite en fin de journée, une fois la chaleur retombée, et observer la vie quotidienne des quartiers.",
+  "Soirée : terminer par un repas dans un lieu choisi sur place, en vérifiant au préalable ses horaires d'ouverture."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte du centre à pied, en repérant les transports et les services utiles.",
+  "Jour 2 : journée consacrée aux quartiers et aux marchés, en évitant les heures les plus chaudes si vous êtes en été.",
+  "Jour 3 : excursion ou visite plus approfondie selon les informations récentes obtenues sur place, puis départ."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec des informations pratiques incomplètes, qui aime préparer son séjour sur place et s'adapter aux contrastes saisonniers.",
+ "date": "2026-12-08T02:12:48Z",
+ "modele": "claude-haiku-5-5"
+}

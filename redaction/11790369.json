@@ -1,0 +1,42 @@
+{
+ "accroche": "Taito est l'un des vingt-trois arrondissements spéciaux qui composent Tokyo, et il réunit une densité remarquable de musées, de jardins et de lieux d'histoire. On y avance à petits pas, entre temples, galeries et collections qui couvrent aussi bien l'imprimerie que le sumo ou l'art contemporain.",
+ "pourquoi": [
+  "La concentration de musées est rare : on y trouve le Musée de l'imprimerie, le Musée du Sumo, le Musée des cerfs-volants (凧の博物館) ou encore le Musée de la publicité de Tokyo.",
+  "Le Temple Sensō et les jardins Kyu-Furukawa, Rikugi ou Kyū-Iwasaki-tei offrent des pauses calmes au milieu de la ville.",
+  "Le Musée national de Tokyo, le Musée national de l'art occidental et le Musée d'art contemporain de Tokyo permettent d'explorer l'art japonais, occidental et contemporain.",
+  "Le parc de Ueno et le zoo de Ueno forment une sortie plus détendue, qui convient bien à une journée en famille.",
+  "Selon l'indice fourni, le niveau des prix se situe environ 15 % en dessous de celui de la France, ce qui rend la visite plus confortable pour le budget."
+ ],
+ "conseils": [
+  "Groupez vos visites par thème plutôt que au hasard, car la liste des lieux est très longue et il serait vain de vouloir tout voir.",
+  "Vérifiez les horaires et les jours de fermeture de chaque musée avant de vous déplacer, car ils varient souvent d'un établissement à l'autre.",
+  "Prévoyez des chaussures confortables, la journée se passant souvent à marcher d'un lieu à l'autre.",
+  "Pour une pause rapide, les cafés sont nombreux : Starbucks, Doutor, Café Veloce ou Saint Marc Café sont faciles à trouver.",
+  "Pour un repas rapide, Mos Burger ou McDonald's dépannent, mais le restaurant Kameido Gyoza Honten, spécialisé dans les gyoza, offre une cuisine plus typée.",
+  "Pour une soirée différente, le pub Wald propose une ambiance allemande.",
+  "Réservez une demi-journée pour le Musée d'Edo-Tokyo, qui replace la ville dans son histoire et complète bien la visite du Musée Shitamachi.",
+  "Pour l'art contemporain, la galerie Ueda (ギャラリー上田) et la galerie Shibata Etsuko complètent utilement les grands musées.",
+  "Terminez une journée au Marunouchi House, belvédère qui se prête à une halte pour le panorama."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste compte plus de quarante lieux, et il vaut mieux choisir deux ou trois thèmes.",
+  "Sous-estimer la chaleur estivale : en août, la température maximale moyenne atteint 32,6 °C.",
+  "Négliger la pluie en septembre, le mois le plus arrosé avec 202 mm en moyenne, sans prévoir de quoi vous abriter.",
+  "Limiter vos repas aux enseignes de cafés et de restauration rapide, alors que le restaurant Kameido Gyoza Honten vaut le détour."
+ ],
+ "quand_partir": "Novembre offre les conditions les plus agréables des données fournies, avec 17,4 °C de maximales moyennes et 79 mm de pluie réparties sur 7 jours. Octobre et avril restent raisonnables, avec respectivement 22,1 °C et 19,6 °C, mais ils sont plus pluvieux. Janvier et février sont les mois les plus secs, mais frais, avec des maximales moyennes autour de 9 à 11 °C.",
+ "un_jour": [
+  "Commencez par le Temple Sensō, puis rendez-vous au Musée Shitamachi pour découvrir la vie des quartiers populaires d'autrefois.",
+  "Déjeunez au restaurant Kameido Gyoza Honten, spécialisé dans les gyoza.",
+  "Dans l'après-midi, visitez le Musée d'Edo-Tokyo pour replacer la ville dans son histoire.",
+  "Terminez au jardin Rikugi ou au jardin de Kyū-Iwasaki-tei pour une pause calme avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : journée consacrée à l'art et à l'histoire avec le Musée national de Tokyo, le Musée national de l'art occidental et le Musée d'Edo-Tokyo, en finissant par le Temple Sensō.",
+  "jour 2 : journée du parc et du zoo de Ueno, puis le Musée du Sumo et le Musée des cerfs-volants pour compléter la découverte des traditions japonaises.",
+  "jour 3 : journée d'art contemporain avec le Musée d'art contemporain de Tokyo et le Musée Yayoi Kusama (草間彌生美術館), suivie des jardins Kyu-Furukawa et d'une halte au Marunouchi House."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et d'histoire, prêt à marcher et à enchaîner les visites à un rythme posé, qui saura apprécier les jardins comme pauses entre deux collections.",
+ "date": "2026-12-09T07:37:34Z",
+ "modele": "claude-haiku-5-5"
+}

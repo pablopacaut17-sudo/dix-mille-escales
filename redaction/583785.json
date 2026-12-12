@@ -1,0 +1,43 @@
+{
+ "accroche": "Akhtyrskiy est une commune urbaine russe d'un peu moins de 20 000 habitants, fondée en 1863. C'est une petite ville à taille humaine, qui se découvre à pied entre deux monuments commémoratifs et une pause dans un café.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 19 500 habitants, où l'on peut circuler à pied sans se perdre.",
+  "Une histoire relativement jeune, puisque la localité a été fondée en 1863.",
+  "Deux monuments commémoratifs à découvrir : le mémorial aux pompiers et le monument aux soldats.",
+  "Un coût de la vie nettement inférieur à celui de la France, avec un niveau de prix d'environ 46 % du niveau français.",
+  "Des saisons contrastées, avec des étés chauds et des hivers froids, qui donnent une autre idée du climat russe."
+ ],
+ "conseils": [
+  "Les informations publiques sur la ville sont peu nombreuses : vérifiez les horaires et l'accès aux lieux auprès d'une source récente avant de vous déplacer.",
+  "Le russe s'écrit en cyrillique. Notez les noms des lieux en alphabet cyrillique (Памятник пожарным, Памятник воинам, РОСМА, Хот-Дог Городок) pour pouvoir les montrer à un passant ou à un chauffeur.",
+  "Les deux monuments sont des lieux de mémoire : adoptez une attitude recueillie et évitez les photos trop désinvoltes.",
+  "Pour le repas, la ville offre une adresse de café (РОСМА) et une restauration rapide (Хот-Dог Городок) : alternez les deux selon l'heure et l'envie.",
+  "Avec un niveau de prix proche de la moitié de celui de la France, un budget modeste suffit pour la plupart des dépenses courantes.",
+  "En été, les températures maximales dépassent 32 °C en juillet et août : prévoyez un chapeau, de l'eau et de la crème solaire.",
+  "En hiver, les maximales restent autour de 4 à 6 °C de décembre à février : habillez-vous en couches et prévoyez une bonne veste.",
+  "Décembre et janvier sont les mois les plus arrosés, avec 73 et 69 mm de pluie en moyenne : emportez un imperméable ou un parapluie.",
+  "Gardez de la monnaie locale en espèces pour les petites dépenses, surtout dans les lieux de restauration rapide."
+ ],
+ "a_eviter": [
+  "Organiser votre visite sans vérifier les horaires des lieux, faute d'informations publiques récentes.",
+  "Vous présenter sans les noms des lieux en cyrillique, ce qui complique les échanges avec les habitants.",
+  "Venir en plein hiver sans équipement adapté, alors que les maximales restent autour de 4 à 6 °C et que les pluies sont fréquentes.",
+  "Partir en plein été sans protection contre la chaleur, les maximales dépassant 32 °C en juillet et août.",
+  "Prévoir un programme trop chargé : les lieux recensés sont peu nombreux, mieux vaut laisser du temps libre."
+ ],
+ "quand_partir": "Les normales montrent un été chaud, avec des maximales au-dessus de 32 °C en juillet et août, et août est le mois le plus sec avec 31 mm de pluie. Les mi-saisons, avril-mai et septembre-octobre, offrent des maximales comprises entre 16 et 26 °C, plus agréables pour marcher. De décembre à février, les températures maximales restent entre 4 et 6 °C, ce qui réserve la visite aux voyageurs qui supportent le froid.",
+ "un_jour": [
+  "Commencer la matinée par le Памятник пожарным (mémorial aux pompiers).",
+  "Poursuivre la marche vers le Памятник воинам (monument aux soldats).",
+  "Déjeuner au РОСМА (café), une halte posée après la visite des monuments.",
+  "Terminer l'après-midi au Хот-Дог Городок (restauration rapide), pour un repas simple avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du Памятник пожарным (mémorial aux pompiers), puis déjeuner au РОСМА (café).",
+  "Jour 2 : visite du Памятник воинам (monument aux soldats), repas au Хот-Дог Городок (restauration rapide), et marche libre dans la ville.",
+  "Jour 3 : retour sur les deux monuments à un autre moment de la journée, pour les voir sous une autre lumière, puis temps libre selon vos envies, les informations disponibles sur la ville étant limitées."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes russes et de lieux de mémoire, qui aime marcher, prendre son temps et sortir des circuits touristiques classiques.",
+ "date": "2026-12-10T00:16:44Z",
+ "modele": "claude-haiku-5-5"
+}

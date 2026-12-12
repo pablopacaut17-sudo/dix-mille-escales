@@ -1,0 +1,41 @@
+{
+ "accroche": "Parkchester est d'abord une station aérienne du métro new-yorkais, située dans le Bronx, mais elle donne accès à plusieurs espaces de nature et de culture bien répartis autour d'elle. Venez avec un plan des lignes en poche, un goût pour les parcs et l'envie de sortir des circuits habituels.",
+ "pourquoi": [
+  "Le Bronx Zoo et le Jardin botanique de New York font partie des lieux recensés, de quoi occuper une journée entière entre faune et flore.",
+  "Les parcs de quartier, comme Soundview Park ou Walter Gladwin Park, offrent une pause plus calme entre deux visites.",
+  "Le Steere Herbarium et la Ross Gallery and Lecture Hall ajoutent une dimension scientifique et culturelle au séjour.",
+  "La station est desservie par l'IRT Lexington Avenue Line, l'une des lignes les plus fréquentées du réseau, ce qui simplifie les déplacements vers le reste de la ville."
+ ],
+ "conseils": [
+  "Vérifiez l'horaire avant de partir : en semaine, entre 06h30 et 20h45, c'est le service express <6> qui dessert la station dans la direction la plus chargée. Le reste du temps, ce sont les métros 6 qui y circulent.",
+  "Repérez les deux services sur les quais avant de monter, car ils ne fonctionnent pas aux mêmes moments.",
+  "Prévoyez un budget supérieur à celui que vous connaissez en France : l'indice fourni place les prix à environ 1,3 fois le niveau français.",
+  "Pour un repas plus varié que la restauration rapide, Michaelangelo's Little Italy, Pearl of China, Khalil Biryani House ou Nike's Pizzeria sont dans la liste des adresses recensées.",
+  "Pour un café ou un petit déjeuner rapide, Starbucks et Dunkin' figurent également parmi les adresses recensées.",
+  "Au Bronx Zoo comme au Jardin botanique, comptez une demi-journée au minimum pour ne pas courir d'un espace à l'autre.",
+  "Glissez une pause dans un parc de quartier entre deux visites : Ciccarone Park ou Susan Caserta Playground se prêtent bien à un arrêt sans programme.",
+  "En hiver, les températures maximales moyennes restent autour de 4 à 7 °C : prévoyez des vêtements chauds de décembre à février.",
+  "Gardez un parapluie dans le sac : les normales indiquent entre 8 et 14 jours de pluie par mois selon la saison."
+ ],
+ "a_eviter": [
+  "Ne supposez pas que le même train dessert toute la journée : le service express <6> et le 6 ne couvrent pas les mêmes plages horaires.",
+  "Ne vous contentez pas des enseignes de restauration rapide : McDonald's, Popeyes et Burger King sont très présents dans la liste des adresses recensées, et les autres options valent le détour.",
+  "Ne calquez pas votre budget sur vos habitudes françaises, car les prix sont environ 30 % plus élevés selon l'indice fourni.",
+  "N'essayez pas de tout voir en une demi-journée : le zoo et le jardin botanique demandent du temps."
+ ],
+ "quand_partir": "Les températures maximales moyennes les plus agréables se situent en mai (21,5 °C, 114 mm de pluie) et en juin (27,3 °C, 82 mm), avec un nombre de jours de pluie modéré. Juillet et août sont les mois les plus chauds (30,4 °C et 28,7 °C), mais juillet compte le plus de jours de pluie avec 14. Septembre reste doux avec 25 °C en moyenne, bien qu'octobre soit le mois le plus arrosé des normales avec 142 mm.",
+ "un_jour": [
+  "Matinée au Bronx Zoo, en prenant le temps de voir les African Wild Dogs, le Congo Gorilla Forest et Madagascar!.",
+  "Déjeuner à Pearl of China ou chez Khalil Biryani House, selon l'envie.",
+  "Après-midi au Jardin botanique de New York, avec un passage au Steere Herbarium.",
+  "Fin de journée dans un parc de quartier, comme Soundview Park ou Walter Gladwin Park."
+ ],
+ "trois_jours": [
+  "jour 1 : Bronx Zoo, avec les African Wild Dogs, Amazing Amphibians, Madagascar! et Congo Gorilla Forest. Dîner chez Michaelangelo's Little Italy.",
+  "jour 2 : Jardin botanique de New York, Belmont Little Farmers et Seabury MBD Community Park. Déjeuner à Clinton Hall.",
+  "jour 3 : matinée à la Ross Gallery and Lecture Hall et au Steere Herbarium, puis promenade dans Parkchester Southern Park, Church Triangle et Ciccarone Park. Arrêt au mémorial Ghost Bike: Michael Needham."
+ ],
+ "pour_qui": "Ce séjour convient aux voyageurs curieux de nature urbaine, de jardins et de quartiers hors des circuits touristiques classiques, qui acceptent de se déplacer en métro et de consacrer du temps aux sorties en plein air.",
+ "date": "2026-12-09T11:10:57Z",
+ "modele": "claude-haiku-5-5"
+}

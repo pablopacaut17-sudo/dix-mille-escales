@@ -1,0 +1,40 @@
+{
+ "accroche": "Quartier de Madrid, Lavapiés réunit une sélection variée de musées, de l'archéologie à l'art contemporain, et d'adresses qui vont du bocadillo au burrito en passant par la cuisine japonaise. C'est une base pratique pour un séjour à la fois culturel et gourmand.",
+ "pourquoi": [
+  "Le quartier rassemble un large éventail de musées, de l'archéologie à l'art contemporain, en passant par l'histoire de Madrid.",
+  "La cuisine y est variée : espagnole, régionale, italienne, japonaise, mexicaine, thaïe ou argentine.",
+  "Les prix sont plus bas qu'en France : l'indice du niveau des prix s'établit à 0,843 par rapport à la France.",
+  "Les cafés et pâtisseries, du petit-déjeuner au dessert, permettent de faire des pauses agréables entre deux visites."
+ ],
+ "conseils": [
+  "Réservez une matinée pour le Museo Nacional Centro de Arte Reina Sofía et le Museo Thyssen-Bornemisza, deux incontournables de la sélection.",
+  "Pour un petit-déjeuner ou un brunch, Pastelería América - dos et EL GUiRi, Brunch & Sweets figurent parmi les adresses proposées.",
+  "Pour des tapas et des bocadillos, El Brillante et Jewelry Bar Acorazada sont listés dans la sélection.",
+  "Le Museo del Jamón, qui propose charcuterie et cuisine espagnole, convient bien à un repas simple entre deux visites.",
+  "Le Museo de Cera et la Casa Museo del Ratón Pérez offrent une visite plus légère, adaptée à un programme en famille.",
+  "Le Palacio de Liria et le Palais royal de Madrid complètent un programme plus patrimonial.",
+  "Tierra Burrito Bar apparaît deux fois dans la sélection, en burrito et en mexicaine : il s'agit d'une seule adresse à retenir.",
+  "Les horaires, tarifs et réservations ne figurent pas dans les données disponibles : vérifiez-les auprès de chaque établissement avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Venir en plein été : les températures maximales moyennes dépassent 34 °C en juillet et en août.",
+  "Venir en mars sans prévoir de pluie : c'est le mois le plus arrosé, avec 103 mm en moyenne sur 12 jours.",
+  "Supposer que tous les musées ont les mêmes horaires ou tarifs : ces informations ne sont pas fournies et doivent être vérifiées une à une.",
+  "Se limiter à un seul type de restaurant : la sélection couvre des cuisines très différentes, de l'espagnole à l'asiatique."
+ ],
+ "quand_partir": "Avril et mai offrent les conditions les plus agréables, avec des maximales moyennes de 19,8 °C puis 24,6 °C et des pluies modérées (60 mm puis 43 mm). Septembre et octobre restent doux mais plus pluvieux. Juillet et août, avec des maximales autour de 35 °C et presque aucune pluie, sont très chauds.",
+ "un_jour": [
+  "Matin : visite du Museo Nacional Centro de Arte Reina Sofía, puis du Museo Thyssen-Bornemisza.",
+  "Midi : déjeuner à El Brillante, en cuisine espagnole et bocadillos.",
+  "Après-midi : visite du Museo Sorolla, puis du Museo del Romanticismo.",
+  "Soirée : tapas à Jewelry Bar Acorazada, ou dîner italien chez Ginos."
+ ],
+ "trois_jours": [
+  "Jour 1 : journée consacrée à l'art avec le Museo Nacional Centro de Arte Reina Sofía, le Museo Thyssen-Bornemisza et le Museo Sorolla, puis dîner espagnol à Bardbudo.",
+  "Jour 2 : journée d'histoire et de patrimoine avec le Museo de Historia de Madrid, le Palais royal de Madrid et le Palacio de Liria, déjeuner régional à Malpica, et brunch chez EL GUiRi, Brunch & Sweets.",
+  "Jour 3 : visites plus légères avec le Museo de Cera, la Casa Museo del Ratón Pérez et le Museo ABC, puis dîner japonais à Nagoya ou thaï chez Yothai, et café à la Pastelería América - dos."
+ ],
+ "pour_qui": "Le voyageur curieux d'art et de cuisine simple, qui aime alterner visites de musées et pauses gourmandes en terrasse.",
+ "date": "2026-12-09T14:41:44Z",
+ "modele": "claude-haiku-5-5"
+}

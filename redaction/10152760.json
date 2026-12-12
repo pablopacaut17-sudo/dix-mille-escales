@@ -1,0 +1,42 @@
+{
+ "accroche": "Barāra est une petite ville indienne de vingt et quelques milliers d'habitants, dont la gare ferroviaire est le principal repère connu. Elle se prête à un séjour simple et peu coûteux, à condition de bien choisir la saison.",
+ "pourquoi": [
+  "La gare ferroviaire constitue un point d'entrée concret pour rejoindre la ville en train, sans passer par un aéroport.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 30 % de celui de la France.",
+  "De décembre à février, les températures maximales restent autour de 20 à 24 °C, ce qui rend les journées agréables pour marcher.",
+  "Sa taille modeste (environ 21 500 habitants) permet de se repérer rapidement et de sortir des itinéraires habituels.",
+  "Octobre à mars est une période peu pluvieuse, avec moins de 35 mm de pluie par mois."
+ ],
+ "conseils": [
+  "Arrivez de préférence en fin d'automne ou en hiver : les mois de décembre à février offrent des maximales modérées et peu de pluie.",
+  "Prévoyez une protection solaire et de l'eau dès le printemps, car d'avril à juin les maximales dépassent 37 °C et atteignent 42 °C en mai.",
+  "Pour la mousson, de juillet à septembre, anticipez les déplacements : ces trois mois concentrent l'essentiel des pluies, avec plus de 140 mm par mois.",
+  "La gare étant le repère principal, retenez son nom et sa position avant de partir pour vous faire indiquer le chemin en cas de doute.",
+  "Le niveau de prix étant bas, prévoyez un budget modeste sur place, mais vérifiez les tarifs réels à votre arrivée, les données disponibles ne donnant pas de montants précis.",
+  "Les informations disponibles sur les sites à visiter sont limitées : renseignez-vous auprès des habitants ou de l'office de tourisme local pour compléter votre itinéraire.",
+  "Les mois d'octobre et de novembre sont particulièrement secs, avec respectivement 11 mm et 4 mm de pluie, ce qui convient bien à des déplacements à pied.",
+  "Gardez de la souplesse dans votre programme : dans une ville de cette taille, les horaires et les services peuvent différer de ce que l'on attend dans une grande métropole."
+ ],
+ "a_eviter": [
+  "Venir en mai ou en juin sans précaution : les températures maximales y sont les plus élevées de l'année, autour de 42 °C en mai.",
+  "Planifier de longues excursions à pied en plein été : les températures restent très élevées jusqu'en septembre, avec des maximales supérieures à 33 °C en juillet et août.",
+  "Prévoir des sorties en juillet ou en août sans tenir compte de la mousson, qui apporte les plus fortes pluies de l'année (246 mm en juillet).",
+  "Compter sur une offre touristique étoffée : les données disponibles ne décrivent qu'une gare ferroviaire et une ville de taille modeste.",
+  "Arriver sans repère précis : sans nom de lieu ou d'adresse vérifié, mieux vaut noter les coordonnées de votre hébergement avant de quitter la gare."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux de décembre à février, avec des maximales de 20 à 24 °C et peu de pluie. Octobre et novembre sont aussi secs, avec des températures encore douces (31 °C en octobre, 26 °C en novembre). Évitez avril à juin, très chauds, et juillet à septembre, lorsque la mousson concentre les pluies.",
+ "un_jour": [
+  "Matin : arrivez à la gare ferroviaire, le principal repère de la ville, et prenez le temps d'observer l'animation des quais avant de vous diriger vers le centre.",
+  "Milieu de matinée : déambulez à pied dans la ville pour vous familiariser avec son rythme et ses habitants, en profitant de la fraîcheur relative de la saison.",
+  "Midi : faites une pause à l'ombre pendant les heures les plus chaudes, surtout si vous êtes en saison sèche et chaude.",
+  "Après-midi : revenez vers la gare en fin de journée pour organiser la suite de votre voyage et vérifier les départs de train."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée par la gare ferroviaire, installation et première promenade à pied dans le centre-ville, à la fraîcheur du matin ou de la fin d'après-midi.",
+  "jour 2 : exploration à pied des quartiers accessibles depuis la gare, en prenant le temps de discuter avec les habitants pour compléter les informations disponibles.",
+  "jour 3 : dernière matinée libre, puis retour à la gare pour le départ, en prévoyant une marge confortable avant le train."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux et autonome, qui apprécie les petites villes peu touristiques, voyage en train et accepte une offre d'accueil et de services limitée en échange de prix bas.",
+ "date": "2026-12-09T23:16:53Z",
+ "modele": "claude-haiku-5-5"
+}

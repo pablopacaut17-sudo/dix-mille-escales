@@ -1,0 +1,41 @@
+{
+ "accroche": "Nokha est une petite ville indienne d'environ 27 300 habitants, où le quotidien se découvre surtout à pied, sans programme serré. Les faits disponibles sur la ville sont limités : ce guide s'appuie donc sur le climat et le niveau de prix pour vous aider à préparer votre séjour.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 27 300 habitants, où l'on se repère plus facilement qu'au cœur d'une grande métropole.",
+  "Un budget mesuré : le niveau de prix moyen est d'environ 30 % de celui de la France.",
+  "Une saison fraîche et sèche de novembre à février, avec des températures maximales autour de 24 à 29 °C et peu de pluie.",
+  "Une immersion dans la vie quotidienne d'une ville indienne de taille moyenne, hors des grands axes touristiques."
+ ],
+ "conseils": [
+  "Privilégiez novembre à février, périodes où les maximales restent modérées et les pluies faibles.",
+  "En avril, mai et juin, les maximales moyennes frôlent ou dépassent 40 °C : prévoyez chapeau, crème solaire et une bonne réserve d'eau.",
+  "Évitez de planifier de longues sorties en juillet, août et septembre, mois les plus pluvieux (de 159 à 265 mm), et emportez un imperméable léger.",
+  "Organisez vos déplacements et vos sorties extérieures tôt le matin ou en fin d'après-midi, surtout en saison chaude.",
+  "Le niveau de prix étant environ 30 % de celui de la France, un budget journalier modeste suffit pour l'essentiel, mais comparez les tarifs sur place.",
+  "Gardez de la petite monnaie pour les achats courants, plus pratique dans une ville de cette taille.",
+  "Les horaires, adresses et tarifs précis des établissements ne figurent pas dans nos informations : vérifiez-les avant de vous déplacer.",
+  "Prenez le temps de flâner : c'est en marchant sans itinéraire fixe que l'on saisit le mieux le rythme local."
+ ],
+ "a_eviter": [
+  "Voyager en pleine journée d'avril à juin, quand la chaleur est la plus forte.",
+  "Compter sur des sorties prolongées en pleine mousson, de juillet à septembre.",
+  "Vous fier à des horaires ou à des tarifs non vérifiés sur place.",
+  "Arriver sans prévoir de plan B pour les journées de pluie plus intense."
+ ],
+ "quand_partir": "Les mois les plus agréables sont novembre à février, avec des maximales moyennes de 24 à 29 °C et seulement 3 à 14 mm de pluie par mois. Octobre reste correct, avec environ 31 °C et 44 mm de pluie. À l'inverse, d'avril à juin la chaleur est forte, et de juillet à septembre les pluies se concentrent.",
+ "un_jour": [
+  "Matin : partez tôt à pied pour découvrir le centre avant que la chaleur ne s'installe.",
+  "Fin de matinée : flânez dans les rues les plus animées et observez la vie locale, sans itinéraire fixe.",
+  "Mi-journée : pause à l'ombre pour déjeuner, surtout si vous voyagez en saison chaude.",
+  "Fin d'après-midi : reprenez la promenade, la lumière et la température sont plus douces.",
+  "Soirée : dînez dans un établissement local, à un prix nettement inférieur au niveau français."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier tour à pied du centre en fin de matinée, puis repos pendant les heures chaudes.",
+  "jour 2 : exploration des quartiers à pied tôt le matin, en utilisant les moyens de transport locaux que vous trouverez sur place pour les trajets plus longs.",
+  "jour 3 : matinée libre pour revisiter un endroit qui vous a plu, déjeuner tranquille, puis départ en prenant le temps de repérer vos derniers achats."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime la vie quotidienne des villes de taille modeste, accepte de préparer son séjour sans compter sur des sites balisés et apprécie un budget modéré.",
+ "date": "2026-12-09T18:07:22Z",
+ "modele": "claude-haiku-5-5"
+}

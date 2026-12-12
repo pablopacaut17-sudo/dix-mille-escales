@@ -1,0 +1,42 @@
+{
+ "accroche": "Le XIe arrondissement de Budapest, aussi appelé Újbuda, s'étend sur la rive occidentale du Danube, à la périphérie du centre-ville. C'est un quartier de 139 049 habitants où l'on peut combiner musées, petites galeries et cafés sans la foule du cœur historique.",
+ "pourquoi": [
+  "Le quartier concentre une grande diversité de musées, du Musée national hongrois au Ludwig Múzeum consacré à l'art contemporain.",
+  "Les amateurs d'art trouveront de nombreuses galeries plus intimes, comme la Vigadó Galéria, la Bartók 1 Galéria ou la Godot Galéria.",
+  "Le Sziklakórház Atombunker Múzeum, un abri antiatomique transformé en musée, offre une visite d'un genre inhabituel.",
+  "Les musées thématiques, consacrés à l'électrotechnique, à la météorologie ou aux sciences naturelles, permettent des visites variées et moins fréquentées.",
+  "Les prix y sont, selon l'indice fourni, d'environ deux tiers de ceux pratiqués en France, ce qui rend les repas et les cafés agréables à budget modéré."
+ ],
+ "conseils": [
+  "Retenez les deux noms de l'arrondissement, Budapest XI. kerület et Újbuda (en allemand Neu-Buda), car ils apparaissent sur des plans et des panneaux que vous croiserez.",
+  "Le quartier se trouve à la périphérie du centre-ville : prévoyez du temps pour les trajets entre les musées et ne groupez pas trop de sites dans une même demi-journée.",
+  "Le Budai Vár-barlang, grotte située dans le secteur, se visite comme un site à part entière : gardez-lui une matinée pour éviter de le presser.",
+  "Les musées et galeries sont assez nombreux pour occuper plusieurs jours ; choisissez-en trois ou quatre par jour plutôt que de chercher l'exhaustivité.",
+  "Pour un déjeuner de cuisine locale, le Kőleves vendéglő propose une cuisine régionale ; pour une pause sucrée, l'Erdős és Fiai Cukrászda a une belle carte de pâtisseries.",
+  "Le Hadik kávéház et le Centrál Grand Cafe & Bar 1887 sont de bons endroits pour une pause prolongée en intérieur, à l'abri de la chaleur ou de la pluie.",
+  "Si vous souhaitez un repas plus soigné, le Claro Bisztró et l'Aranyhíd Étterem & Pub proposent des cuisines hongroise et internationale.",
+  "Pour la restauration rapide, les enseignes présentes (Burger King, KFC, McDonald's, Bamba Marha Burger Bar) sont nombreuses, mais elles gagnent à être complétées par les adresses locales."
+ ],
+ "a_eviter": [
+  "Ne réduisez pas votre séjour à l'enchaînement de fast-foods : les cafés et restaurants régionaux du quartier offrent une meilleure idée de la cuisine locale.",
+  "Ne prévoyez pas de sortie en plein air en mai sans parapluie : c'est le mois le plus arrosé, avec 84 mm de pluie réparties sur 12 jours.",
+  "N'arrivez pas en plein été sans protection contre la chaleur : en juillet, la température maximale moyenne atteint 29,5 °C.",
+  "Ne vous fiez pas à un seul nom sur les plans : l'arrondissement porte un nom hongrois et un nom allemand, et le second peut vous induire en erreur.",
+  "Ne comptez pas visiter plusieurs musées en une seule demi-journée : les trajets en périphérie du centre allongent facilement la journée."
+ ],
+ "quand_partir": "Les mois de mai à septembre sont les plus doux, avec des maximales moyennes allant de 21,1 °C en mai à 29,5 °C en juillet. Mai est toutefois le mois le plus pluvieux de l'année, alors que février est le plus sec avec 27 mm. En hiver, de décembre à février, les maximales moyennes restent inférieures à 9 °C, ce qui favorise les visites de musées et de galeries en intérieur.",
+ "un_jour": [
+  "Matin : visite du Ludwig Múzeum – Kortárs Művészeti Múzeum, consacré à l'art contemporain.",
+  "Midi : déjeuner au Kőleves vendéglő, avec sa cuisine régionale.",
+  "Après-midi : visite du Sziklakórház Atombunker Múzeum, puis, si le temps le permet, du Budai Vár-barlang.",
+  "Fin de journée : pause au Hadik kávéház, pour une pâtisserie et un café dans un cadre traditionnel."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée national hongrois, Magyar Nemzeti Galéria et Budapesti Történeti Múzeum, pour une première approche de l'histoire et de l'art hongrois, avec un dîner au Claro Bisztró.",
+  "Jour 2 : parcours des galeries, Vigadó Galéria, Bartók 1 Galéria, Godot Galéria, Titok Galéria et Palmetta Design és Textilművészeti Galéria, complété par une visite de l'Ari Kupsus Galéria et du Centre d'architecture FUGA de Budapest, puis un goûter à l'Erdős és Fiai Cukrászda.",
+  "Jour 3 : musées thématiques, Elektrotechnikai Múzeum, Természetrajzi Múzeum, Magyar Meteorológiai Gyűjtemény et Ady Endre Emlékmúzeum, avec un dernier repas à l'Aranyhíd Étterem & Pub et une pause au Centrál Grand Cafe & Bar 1887."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées atypiques et de galeries d'art contemporain, qui aiment prendre leur temps et alterner visites et pauses en café.",
+ "date": "2026-12-09T08:52:27Z",
+ "modele": "claude-haiku-5-5"
+}

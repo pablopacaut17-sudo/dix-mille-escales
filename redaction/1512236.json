@@ -1,0 +1,42 @@
+{
+ "accroche": "Capitale administrative de la République de Khakassie, Abakan se découvre à pied, de square en square, entre musées et cafés. Fondée en 1675, la ville garde la trace d'un passé bien plus ancien, puisque des ruines d'un palais de l'époque Han y ont été découvertes en 1940.",
+ "pourquoi": [
+  "Une histoire qui remonte loin : fondée en 1675, la ville a révélé en 1940 des ruines d'un palais datant de l'époque Han, vers 200 av. J.-C.",
+  "Un réseau dense de squares et de parcs, du Парк Черногорский au Сады мечты, qui invite à flâner d'un espace vert à l'autre.",
+  "Le Хакасский национальный музей, point de départ naturel pour comprendre la région, complété par la Абаканская картинная галерея им. Ф. Е. Пронских.",
+  "Un passage par l'histoire des exilés : de nombreux Lituaniens impliqués dans les soulèvements de 1794, 1830-1831 et 1863 y ont été exilés et condamnés à travailler dans les mines de fer.",
+  "Des prix nettement plus bas qu'en France : selon l'indice fourni, le niveau des prix s'établit à environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Le centre se parcourt à pied, et les squares s'enchaînent facilement : prévoyez de bonnes chaussures et des journées sans hâte.",
+  "Commencez par le Нулевой километр pour vous repérer dans la ville avant de partir explorer les autres lieux.",
+  "Pour une pause café, les enseignes Coffee Like sont très présentes dans la ville ; pour changer d'ambiance, essayez Богатство вкуса ou Малинники.",
+  "Pour un déjeuner de cuisine locale, Фазенда et Малинники proposent des plats régionaux, tandis que Журавль и лисица mêle cuisine russe et japonaise.",
+  "Si vous avez envie de sushis, Суши Мастер et Kaifa figurent parmi les adresses de la liste fournie.",
+  "Le Привокзальный сквер est proche de la gare ; c'est un bon endroit pour commencer ou finir une visite, et il se combine avec le Музей истории Красноярской железной дороги.",
+  "Avec des enfants, prévoyez le Детский парк «Орлёнок», le Абаканский зоопарк et les squares « Маленький принц », « Медвежонок » ou « Мамонтенок ».",
+  "Le budget reste modéré : la ville affiche un niveau de prix environ deux fois moindre que le niveau français, ce qui rend les repas et les cafés très accessibles.",
+  "Habillez-vous en couches selon la saison : les écarts de température sont importants entre l'hiver et l'été."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : la température moyenne maximale de janvier est de -13,6 °C.",
+  "Limiter votre visite aux parcs en oubliant les musées, qui offrent un éclairage précieux sur l'histoire régionale.",
+  "Compter sur les cafés pour tous vos repas : la liste comprend beaucoup d'enseignes de café et de restauration rapide, alors variez les adresses.",
+  "Sous-estimer la pluie d'été : juillet est le mois le plus arrosé, avec 80 mm en moyenne."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes de 17,9 °C en mai, 24,6 °C en juin, 25,6 °C en juillet et 16,5 °C en septembre. Juin et juillet sont aussi les mois les plus pluvieux, avec 71 et 80 mm, à garder en tête pour les sorties en plein air. Janvier et février, avec des maximales moyennes sous -9 °C, s'adressent surtout aux voyageurs qui supportent bien le froid.",
+ "un_jour": [
+  "Matin : commencez par le Нулевой километр, puis flânez au Сквер Пушкинский pour découvrir le rythme des squares locaux.",
+  "Fin de matinée : visitez le Хакасский национальный музей pour approfondir l'histoire et la culture de la Khakassie.",
+  "Déjeuner : arrêtez-vous à Фазенда ou Малинники pour goûter la cuisine régionale.",
+  "Après-midi : rendez-vous à la Абаканская картинная галерея им. Ф. Е. Пронских, puis terminez la journée au Парк Черногорский."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et histoire. Нулевой километр, Хакасский национальный музей, Абаканская картинная галерея им. Ф. Е. Пронских, déjeuner à Фазенда, puis Музей истории МВД.",
+  "jour 2 : promenade dans les parcs. Парк Победы, Сады мечты, Парк «Комсомольский», сквер Памяти Чернобыльцев et Парк «Культуры и Отдыха », avec une pause dans un café comme Богатство вкуса.",
+  "jour 3 : chemin de fer et nature. Привокзальный сквер, Музей истории Красноярской железной дороги, Абаканский зоопарк, Детский парк «Орлёнок », puis dîner de sushis chez Суши Мастер ; si le temps le permet, ajoutez le Хакасский, государственный природный заповедник au programme."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de vie locale, qui aime les promenades tranquilles de square en square et les découvertes hors des circuits habituels.",
+ "date": "2026-12-09T08:22:50Z",
+ "modele": "claude-haiku-5-5"
+}

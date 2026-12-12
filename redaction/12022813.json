@@ -1,0 +1,42 @@
+{
+ "accroche": "Les lieux retenus dans les faits mêlent musées d'art et de cultures du monde, galeries contemporaines et une belle variété d'adresses pour manger, des pizzerias aux restaurants régionaux en passant par les ramen. Le tout se visite sans précipitation, à un coût inférieur de 10 % environ à celui de la France.",
+ "pourquoi": [
+  "La Fondazione Prada et la galerie Still offrent de l'art contemporain, pour qui s'intéresse aux expositions récentes.",
+  "Le Mudec - Museo delle Culture et le Musée de Sant'Eustorgio permettent de croiser cultures du monde et histoire religieuse locale.",
+  "Le Musée diocésain et l'Antiquarium Alda Levi complètent le parcours avec des collections plus anciennes.",
+  "La liste de restaurants est variée : pizzerias, cuisine régionale, cuisine latino-américaine, ramen et pâtisserie.",
+  "Le niveau des prix est d'environ 10 % inférieur à celui de la France, selon les données disponibles."
+ ],
+ "conseils": [
+  "Les lieux cités sont localisés à Milan dans les faits, alors que la fiche indique « Stadera » : vérifiez l'adresse exacte de chaque étape avant de partir.",
+  "Pour un déjeuner simple, les pizzerias Pizzeria da Tito, Fabbrica ou I Capatosta constituent des options sûres, à réserver si vous voyagez en groupe.",
+  "Pour goûter la cuisine régionale, l'Osteria Milanese Oss Bus et l'Officina del riso sont les adresses les plus directement liées à la tradition locale.",
+  "Pour une pause sucrée, la Marlà Pasicceria figure parmi les cafés-pâtisseries recensés.",
+  "Pour un repas rapide entre deux visites, Flower Burger et La Belle Alliance proposent burgers et formules légères.",
+  "Les musées et galeries étant regroupés dans la même zone, prévoyez de les enchaîner plutôt que de les répartir sur plusieurs trajets.",
+  "Vérifiez les horaires d'ouverture de chaque musée et galerie directement auprès des établissements, car ces informations ne figurent pas dans les données disponibles.",
+  "Le printemps et l'automne offrent des températures douces pour les déplacements à pied entre les lieux."
+ ],
+ "a_eviter": [
+  "Visiter les musées en plein mois de mai sans parapluie : c'est le mois où l'on relève le plus de précipitations (181 mm sur 17 jours).",
+  "Planifier des sorties en extérieur en plein été sans prévoir de pauses : les températures maximales moyennes dépassent 29 °C en juillet et août.",
+  "Supposer que tous les restaurants sont proches les uns des autres : les adresses listées ne sont pas regroupées dans les données, il faut donc vérifier les trajets.",
+  "Arriver sans réservation dans les restaurants les plus populaires en soirée, notamment les pizzerias et les restaurants régionaux."
+ ],
+ "quand_partir": "Les mois les plus agréables selon les normales climatiques sont avril (18,3 °C de maximale moyenne, 101 mm de pluie) et septembre, où les températures restent douces avant le refroidissement d'octobre. L'hiver est plus frais, avec des maximales autour de 8 °C en janvier et décembre, mais reste assez sec en décembre (56 mm). Juillet et août sont les plus chauds, avec des maximales proches de 30 °C.",
+ "un_jour": [
+  "Matin : visite du Musée diocésain de Milan.",
+  "Midi : déjeuner à la Pizzeria da Tito ou à l'Officina del riso.",
+  "Début d'après-midi : visite du Musée de Sant'Eustorgio.",
+  "Fin d'après-midi : pause à la Marlà Pasicceria.",
+  "Soirée : dîner à l'Osteria Milanese Oss Bus."
+ ],
+ "trois_jours": [
+  "jour 1 : Musée diocésain de Milan et Musée de Sant'Eustorgio le matin, déjeuner à la Pizzeria da Tito, puis dîner à l'Osteria Milanese Oss Bus.",
+  "jour 2 : Mudec - Museo delle Culture et galerie Still, puis visite de la Fondazione Prada l'après-midi, avec un repas à Arepa'z pour goûter la cuisine vénézuélienne.",
+  "jour 3 : Antiquarium Alda Levi le matin, pause à la Marlà Pasicceria, déjeuner aux Tenoha ramen club, puis dernière visite libre et dîner à Via pasteria."
+ ],
+ "pour_qui": "Ce programme plaira surtout aux amateurs d'art et de musées qui aiment combiner visites culturelles et découverte gourmande, sans chercher un rythme trop soutenu.",
+ "date": "2026-12-09T17:27:22Z",
+ "modele": "claude-haiku-5-5"
+}

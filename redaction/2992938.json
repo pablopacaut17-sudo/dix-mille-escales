@@ -1,0 +1,44 @@
+{
+ "accroche": "À moins d'une vingtaine de kilomètres de la Suisse, aux portes du Jura, Montbéliard est dominée par le château des ducs de Wurtemberg. Longtemps possession wurtembergeoise tout en restant francophone, la ville garde dans ses rues, ses musées et son industrie la trace d'une histoire singulière.",
+ "pourquoi": [
+  "Une histoire peu commune : principauté possédée par les comtes de Wurtemberg pendant plus de 700 ans, rattachée à la France en 1793, Montbéliard est la seule ville francophone à avoir adopté le luthéranisme comme religion d'État.",
+  "Le château des ducs de Wurtemberg, présent dès le Xe siècle, domine toujours la cité et abrite plusieurs musées, ce qui permet de suivre l'histoire locale sur un seul site.",
+  "Le « style Montbéliard », un mobilier et une architecture présentés comme uniques en leur genre, se découvrent dans les musées du château et du musée Beurnier-Rossel.",
+  "Un patrimoine industriel marqué par les familles Peugeot et Japy, que le Musée de l'Aventure Peugeot permet de mieux comprendre.",
+  "Le parc du Près-La-Rose, dix hectares fleuris avec plus de cent variétés, se prête à une promenade tranquille au bord de l'Allan."
+ ],
+ "conseils": [
+  "Commencez par le château : c'est là que se lit le mieux l'histoire du comté, avant de descendre flâner en ville.",
+  "Regroupez la visite des musées du château (musée du Château des ducs de Wurtemberg, musée Cuvier, musée Beurnier-Rossel) dans une même demi-journée, puisqu'ils se trouvent sur le même site.",
+  "Cherchez la Pierre à poissons, ancien étal médiéval : on raconte que Guillaume Farel y aurait prêché la Réforme en 1524.",
+  "Gardez du temps pour le Près-La-Rose : entre les allées, le labyrinthe végétal et les bords de l'Allan, c'est le lieu idéal pour souffler.",
+  "Les amateurs de sciences trouveront le Pavillon des sciences, son atelier, la pendule de Foucault et la fontaine de Galilée.",
+  "Si vous vous intéressez à l'industrie automobile, le Musée de l'Aventure Peugeot est le point de départ logique, l'usine Stellantis de Sochaux restant le grand employeur de la région.",
+  "Pour déjeuner, La Pause Gourmande et Chez Cass'graine proposent une cuisine régionale et française ; pour une pause italienne, Pane Olio & Sale ou la Gelateria Becco.",
+  "Les prix sont alignés sur la moyenne française, sans surcoût particulier à redouter pour le logement ou la restauration.",
+  "Pour des pauses plus courtes, les parcs de la ville (Parc des Miches, Parc Salvador Allende, Parc de la Banane) sont répartis dans différents quartiers."
+ ],
+ "a_eviter": [
+  "Passer sans entrer au château : il est la clé de la ville et de son histoire.",
+  "Croire que Montbéliard se résume à son château : les musées d'art et d'histoire, de sciences et d'aventure industrielle demandent du temps.",
+  "S'attendre à une ville germanique : elle est restée francophone tout en ayant appartenu au Saint-Empire et aux comtes de Wurtemberg.",
+  "Vouloir tout voir en une seule journée : la liste des lieux est longue, entre parcs, mémoriaux et monuments.",
+  "Partir sans vérifier les horaires des musées et sites avant le déplacement, ces informations n'étant pas détaillées ici."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus doux, avec des maxima moyens d'environ 23 à 24 °C, mais aussi des pluies notables (près de 100 mm en août). Les intersaisons, d'avril à juin et en septembre, offrent des maxima compris entre 14 et 22 °C environ, mais mai est le mois le plus arrosé de l'année (105 mm). En hiver, les maxima tombent autour de 3 °C en janvier, avec 77 mm de pluie.",
+ "un_jour": [
+  "Matin : visite du château des ducs de Wurtemberg et de ses musées, dont le musée du Château des ducs de Wurtemberg et le musée Cuvier.",
+  "Fin de matinée : découverte de la Pierre à poissons, puis du Musée d'Art et d'Histoire.",
+  "Déjeuner : La Pause Gourmande ou Chez Cass'graine, pour une cuisine régionale.",
+  "Après-midi : promenade au Près-La-Rose, entre les allées fleuries, le labyrinthe végétal et les bords de l'Allan.",
+  "Fin d'après-midi : la Porte des ombres (cadran solaire) et la pendule de Foucault, avant un dîner à la Gelateria Becco ou chez Pane Olio & Sale pour un repas italien."
+ ],
+ "trois_jours": [
+  "Jour 1 : le château des ducs de Wurtemberg et ses musées (musée du Château, musée Cuvier, musée Beurnier-Rossel), puis la Pierre à poissons et le centre-ville.",
+  "Jour 2 : le Musée de l'Aventure Peugeot et le Pavillon des sciences avec son atelier, puis la pendule de Foucault, la fontaine de Galilée et l'Esplanade de l'industrie.",
+  "Jour 3 : le Près-La-Rose et le Parc des Miches, puis la Porte des ombres et une montée vers le sommet de La Chaux si le temps le permet, avant de rentrer."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et d'industrie, qui aime les musées, les parcs et les villes de taille moyenne loin des circuits touristiques de masse.",
+ "date": "2026-12-09T17:41:16Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "La Joya est une petite ville mexicaine de quelque 26 860 habitants, où l'on prend le temps : des parcs et espaces verts, un sommet à gravir, et des tables de cafés, de cenadurías et de restaurants de fruits de mer. Le voyageur qui cherche la vie locale plutôt que les grands monuments y trouvera son rythme.",
+ "pourquoi": [
+  "La ville est à taille humaine : avec environ 27 000 habitants, on s'y déplace sans effort et l'on sent le quotidien local.",
+  "Les espaces verts sont nombreux, du Jardin Botanico aux petits parcs de quartier comme le Parque patio ou le Parque privada versalles.",
+  "Le Cerro (Sommet) offre une excursion simple, à faire en matinée avant la chaleur.",
+  "La cuisine locale est variée, des carnitas de La Enramada aux ceviches de Guasave, en passant par la cenaduría Los Mochis.",
+  "Les prix sont plus modérés qu'en France, avec un niveau d'environ 70 % de celui de l'Hexagone, ce qui rend les repas et les cafés abordables."
+ ],
+ "conseils": [
+  "Plusieurs espaces verts apparaissent sous le même nom « Área verde » dans les données : demandez sur place l'emplacement exact de celui que vous cherchez avant de vous déplacer.",
+  "Les cafés comme Café Baristi, D'Volada Café ou Blue Luna Café sont de bons points de repli pour une pause entre deux visites.",
+  "Pour manger à l'heure locale, privilégiez les cenadurías et les puestos, qui restent la façon la plus simple de goûter la cuisine mexicaine du quotidien.",
+  "Les fruits de mer sont au cœur de l'offre locale : Los Ceviches de Guasave est un choix logique pour un déjeuner.",
+  "Si vous avez envie de varier, les adresses de cuisine chinoise (Kong Fui) et de sushis (Sushimi) sont présentes en ville.",
+  "Pour les terrains de football, les jours de match ou d'entraînement sont l'occasion d'observer la vie de quartier, à condition de rester discret.",
+  "En journée, prévoyez de l'eau et un chapeau pour les parcours en plein air, surtout de juin à septembre où les températures sont les plus élevées.",
+  "Vérifiez les horaires d'ouverture de chaque lieu sur place, les données disponibles ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Planifier les promenades en plein après-midi d'été : les mois de juillet et août sont les plus chauds, avec des maxima autour de 29 °C.",
+  "Se fier uniquement à une liste de lieux pour organiser une journée : mieux vaut repérer les adresses sur place et prévoir des marges de temps.",
+  "Enchaîner les visites sans pause : privilégiez une journée avec quelques temps forts plutôt qu'un programme chargé.",
+  "Arriver sans repérer à l'avance les restaurants que vous voulez tester, car certains sont de petites adresses de quartier."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux du printemps, de mars à mai, avec des maxima de 19 à 22 °C et des pluies faibles (29 mm en mars, 7 mm en mai). Octobre et novembre sont aussi doux, autour de 20 à 24 °C. De décembre à février, il fait plus frais (environ 17 °C) et il pleut davantage, jusqu'à 55 mm en février ; juillet et août sont les plus chauds, avec très peu de pluie.",
+ "un_jour": [
+  "Matin : monter au Cerro (Sommet) avant que la chaleur ne s'installe.",
+  "Fin de matinée : flâner au Área verde (Parc) et prendre le temps de marcher dans les allées.",
+  "Déjeuner : fruits de mer à Los Ceviches de Guasave.",
+  "Après-midi : visite du Jardin Botanico, puis pause au Café Baristi.",
+  "Soirée : dîner à la Cenaduría Los Mochis ou carnitas à La Enramada, puis verre à La Barrilera."
+ ],
+ "trois_jours": [
+  "Jour 1 : montée au Cerro (Sommet) le matin, puis Área verde (Parc) et Parque Versalles 2 dans l'après-midi ; dîner aux carnitas de La Enramada.",
+  "Jour 2 : matinée au Jardin Botanico, puis Parque patio et les terrains de football ; pause au D'Volada Café, et dîner à la Cenaduría Los Mochis.",
+  "Jour 3 : découverte du Parque privada versalles, déjeuner chez Kong Fui ou Sushimi selon l'envie, pause au Blue Luna Café, et fin de soirée à La Barrilera."
+ ],
+ "pour_qui": "Ce voyage s'adresse au voyageur curieux de vie de quartier, qui aime flâner dans les parcs, manger en petites adresses locales et prendre son temps plutôt que cocher une liste de monuments.",
+ "date": "2026-12-09T18:15:42Z",
+ "modele": "claude-haiku-5-5"
+}

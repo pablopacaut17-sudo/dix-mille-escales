@@ -1,0 +1,40 @@
+{
+ "accroche": "Waka est une petite ville d'Éthiopie d'environ 26 500 habitants, où le niveau des prix est nettement inférieur à celui de la France. Les données disponibles décrivent surtout son climat et son coût de la vie, et ce guide s'en tient à ce qui est vérifiable.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 26 500 habitants, qui se parcourt sans difficulté à pied.",
+  "Un niveau de prix d'environ 49 % de celui de la France, selon l'indice disponible, ce qui rend le séjour peu coûteux.",
+  "Des températures maximales moyennes stables tout au long de l'année, situées entre 22,8 °C et 30,2 °C selon le mois.",
+  "Une saison sèche bien marquée de décembre à mars, avec des volumes de pluie mensuels nettement plus faibles que le reste de l'année."
+ ],
+ "conseils": [
+  "Les jours de pluie mensuels ne sont pas renseignés : fiez-vous plutôt aux volumes mensuels, qui indiquent clairement les périodes humides.",
+  "Les températures maximales restent douces toute l'année : des vêtements légers et une veste pour les soirées suffisent généralement.",
+  "Entre avril et mai, les volumes de pluie atteignent leur maximum (254 mm et 248 mm) : prévoyez des plans de repli pour vos déplacements.",
+  "Le niveau des prix est un indice moyen et ne donne aucun tarif précis : comparez les prix sur place avant tout achat important.",
+  "Les faits fournis ne contiennent ni adresses ni horaires : vérifiez-les directement auprès de sources locales avant de vous déplacer.",
+  "Dans une ville de cette taille, demandez votre chemin et les bons repères aux habitants, plutôt que de compter sur une cartographie détaillée.",
+  "Les mois de juin à octobre sont humides de façon continue, avec des volumes compris entre 130 et 167 mm : anticipez des journées de pluie régulières.",
+  "Pour la chaleur et la lumière, privilégiez les déplacements en milieu de journée à la saison sèche, quand les températures sont les plus élevées."
+ ],
+ "a_eviter": [
+  "Planifier un séjour en avril ou mai sans prévoir d'alternatives, ces deux mois étant les plus arrosés de l'année.",
+  "Estimer vos dépenses à partir d'un indice moyen : il indique un ordre de grandeur, pas un prix réel.",
+  "Organiser votre journée autour d'adresses ou d'horaires non vérifiés.",
+  "Vous fier à une seule source pour les conditions de pluie : les volumes mensuels sont fiables, mais le nombre de jours de pluie reste inconnu."
+ ],
+ "quand_partir": "Les mois les plus secs sont janvier (30 mm), février (39 mm) et décembre (57 mm), avec des maxima proches de 26 à 30 °C. Avril et mai concentrent les pluies les plus abondantes, tandis que juin à octobre restent humides, avec des maxima plus frais, autour de 23 °C.",
+ "un_jour": [
+  "Matin : les faits fournis ne citant aucun lieu précis, commencez par une promenade à pied dans la ville pour repérer ses axes principaux, sa taille permettant de la découvrir sans transport.",
+  "Midi : déjeunez sur place ; le niveau des prix étant d'environ la moitié de celui de la France, la pause reste économique.",
+  "Après-midi : profitez des heures les plus chaudes pour une pause, puis reprenez vos explorations en fonction des renseignements obtenus localement.",
+  "Fin de journée : rentrez avant la tombée de la nuit et vérifiez vos horaires de transport auprès des habitants."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis découverte à pied du centre de la ville, en gardant une marge de temps pour les imprévus.",
+  "Jour 2 : journée libre, organisée selon les renseignements pris sur place, en privilégiant les heures fraîches du matin.",
+  "Jour 3 : dernière matinée pour les achats et les derniers repas, puis départ en tenant compte des conditions de pluie du mois."
+ ],
+ "pour_qui": "Voyageur autonome, à l'aise avec l'imprévu et la recherche d'informations sur place, qui cherche un séjour économique dans une petite ville.",
+ "date": "2026-12-09T18:21:46Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Treviglio est une ville italienne d'environ 25 000 habitants, où l'on circule à pied entre musées, parcs et restaurants variés. Son niveau de prix est légèrement plus bas que celui de la France, ce qui en fait une étape agréable pour qui cherche un rythme tranquille.",
+ "pourquoi": [
+  "Les musées sont nombreux pour une ville de cette taille : le Museo civico Ernesto e Teresa Della Torre, le Museo Same, le Museo Storico Verticale, Explorazione et La porta del cielo.",
+  "Les parcs offrent des espaces verts variés, du Parco del maglio au Parco Baden-Powell, en passant par le Parco del Roccolo.",
+  "La Cascina didattica Poldi Pezzoli, classée parmi les lieux de type zoo dans les données, permet une sortie plus familiale.",
+  "La ville propose une cuisine très diversifiée, allant de la piadina et de la pizza aux sushis, à la cuisine indienne ou mexicaine.",
+  "Les prix sont environ 10 % inférieurs à ceux de la France selon l'indice disponible, ce qui rend les repas et les sorties plus abordables."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou à vélo : avec une population d'environ 25 000 habitants, la ville se parcourt facilement sans voiture.",
+  "Vérifiez les horaires d'ouverture des musées avant de partir, car ils ne sont pas précisés ici et peuvent varier.",
+  "Pour un déjeuner rapide, la Piadineria ou Fab Poké offrent une formule simple, tandis que Villa Toscana ou Ristorante Albergo Cavallino conviennent mieux à un repas plus posé.",
+  "Si vous aimez le café du matin, Bar Atlantic et Caffè Sangalli sont deux adresses de type café à découvrir.",
+  "Le Parco del maglio est indiqué deux fois dans les données ; il s'agit du même lieu, inutile donc de le chercher deux fois.",
+  "Les amateurs d'agriculture et de machines apprécieront le Monumento Trattrice Cassani (SAME) et le Museo Same, qui se complètent bien.",
+  "Pour une pause sucrée ou un brunch, Hambery propose une large gamme, des pancakes aux bagels en passant par les gaufres.",
+  "Si vous voyagez avec des enfants, les parcs et la cascina didattique sont des étapes naturelles pour alterner visites et détente."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas une sortie extérieure longue en mai : c'est le mois le plus arrosé, avec 181 mm de pluie réparties sur 17 jours.",
+  "Ne comptez pas sur une visite en plein été sans protection, car juillet et août atteignent environ 30 °C en moyenne maximale.",
+  "N'oubliez pas de consulter les horaires avant de vous déplacer, notamment pour les musées et le mémorial Luciano Manara.",
+  "Ne vous limitez pas à un seul type de restaurant : la ville offre des options très variées, il serait dommage de manquer les spécialités régionales."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril et juin, avec des maximales autour de 18 °C en avril et près de 29 °C en juin, et des précipitations modérées. Les mois de janvier et décembre sont les plus frais, avec des maximales autour de 8 °C, tandis que mai et septembre sont les plus pluvieux. Ces valeurs sont des moyennes et ne garantissent rien pour des journées précises.",
+ "un_jour": [
+  "Commencez la matinée au Parco del maglio, puis rejoignez le Parco Baden-Powell pour une promenade tranquille.",
+  "Déjeunez à La Piadineria pour une pause simple, ou chez Fab Poké pour une option plus légère.",
+  "Visitez le Museo civico Ernesto e Teresa Della Torre et le Museo Same dans l'après-midi.",
+  "Terminez la journée par un dîner à Villa Toscana, adresse de cuisine italienne et régionale."
+ ],
+ "trois_jours": [
+  "jour 1 : Parco del maglio et Parco Baden-Powell le matin, puis déjeuner à La Piadineria. L'après-midi, promenade au Parco del Roccolo, et dîner chez Dal Carletto pour une pizza.",
+  "jour 2 : Visite des musées Museo civico Ernesto e Teresa Della Torre, Museo Same, Museo Storico Verticale, Explorazione et La porta del cielo, en alternant avec une pause à Caffè Sangalli. Soirée à Bulldog pour un verre dans un esprit pub.",
+  "jour 3 : Matinée à la Cascina didattica Poldi Pezzoli, puis visite du Monumento Trattrice Cassani (SAME) et du mémorial Luciano Manara. Déjeuner au Ristorante Albergo Cavallino et fin de journée tranquille au Parco Baden-Powell."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de petites villes italiennes, aux amateurs de musées locaux et d'histoire, ainsi qu'aux familles qui apprécient les parcs et les activités de plein air.",
+ "date": "2026-12-09T21:54:13Z",
+ "modele": "claude-haiku-5-5"
+}

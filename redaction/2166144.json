@@ -1,0 +1,42 @@
+{
+ "accroche": "Frankston est une ville australienne d'environ 37 000 habitants, où parcs, réserves naturelles et baie occupent une large part du paysage. C'est une destination à parcourir à pied, entre belvédère, jardins botaniques et quartiers où manger.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux : une quarantaine de parcs, réserves et jardins sont recensés, ce qui permet de composer des promenades très différentes.",
+  "Les George Pentland Botanical Gardens et le Marathon Garden offrent des lieux de verdure soignés pour une balade tranquille.",
+  "Oliver's Hill Lookout est un belvédère qui permet de prendre du recul sur la ville.",
+  "Davey's Bay et le Kananook Creek Bushland Reserve rapprochent la visite de l'eau, sans quitter l'agglomération.",
+  "La table est variée : pizzas, ramen, cuisine thaïe, fish and chips, kebabs ou cuisine italienne figurent parmi les adresses citées."
+ ],
+ "conseils": [
+  "Commencez par Oliver's Hill Lookout pour vous repérer avant d'explorer les parcs à pied.",
+  "Enchaînez les petites réserves de quartier dans l'ordre de votre itinéraire, plutôt que de revenir sans cesse vers le centre.",
+  "Pour une nature plus sauvage, privilégiez Sweetwater Creek Nature Reserve et Wallace Reserve plutôt que les parcs urbains.",
+  "Les prix sont, selon les données disponibles, environ 18 % plus élevés qu'en France : prévoyez un budget en conséquence, surtout pour les restaurants.",
+  "Pour une pause rapide, les cafés comme Virgo Espresso ou eeny meeny conviennent bien entre deux visites.",
+  "Pour un dîner plus posé, Sofia's Family Restaurant (italienne) ou Okami (japonaise) sont des options à considérer.",
+  "Prévoyez une veste pour les matinées et les soirées de juin et juillet, où la température moyenne maximale tourne autour de 13 °C.",
+  "Gardez un parapluie en octobre et novembre, les deux mois les plus pluvieux de l'année.",
+  "Vérifiez les horaires d'ouverture avant de partir, car les informations disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Ne pas limiter la visite aux restaurants de chaîne : la ville propose des adresses plus variées.",
+  "Ne pas partir sans budget prévu pour des prix supérieurs à ceux de la France.",
+  "Ne pas sous-estimer la pluie de fin de saison : octobre et novembre cumulent plus de 110 mm chacun.",
+  "Ne pas tout programmer en extérieur en hiver austral : juin et juillet comptent 13 jours de pluie par mois, prévoyez des alternatives en intérieur."
+ ],
+ "quand_partir": "Janvier et février sont les mois les plus chauds, avec des maximales moyennes de 26,2 °C et 25,7 °C, février étant le plus sec (32 mm). Mars et décembre, avec 23,9 °C en moyenne, sont également agréables. Juin et juillet sont les mois les plus frais, tandis qu'octobre et novembre concentrent les plus fortes pluies.",
+ "un_jour": [
+  "Matin : Oliver's Hill Lookout, pour le panorama depuis le belvédère.",
+  "Milieu de matinée : promenade dans les George Pentland Botanical Gardens.",
+  "Midi : repas simple à emporter au Frankston Thai Takeaway ou chez Captain Gummys Fish & Chips.",
+  "Après-midi : Davey's Bay, puis Kananook Creek Bushland Reserve pour finir le long de l'eau."
+ ],
+ "trois_jours": [
+  "Jour 1 : jardins et espaces cultivés, avec Marathon House & Garden, Marathon Garden et Joy of the Earth Community Garden, puis un dîner chez Okami.",
+  "Jour 2 : nature et réserves, avec Sweetwater Creek Nature Reserve, Wallace Reserve, Lawson Reserve et Outlook Reserve.",
+  "Jour 3 : bord de baie et parcs de quartier, avec Davey's Bay, Esplanade Reserve, Victoria Park et Kananook Reserve, pour finir au Frankston RSL, un pub de la ville."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime marcher, flâner dans les parcs et les jardins et découvrir une ville à travers ses quartiers et sa table.",
+ "date": "2026-12-09T15:47:35Z",
+ "modele": "claude-haiku-5-5"
+}

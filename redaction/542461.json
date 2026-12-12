@@ -1,0 +1,41 @@
+{
+ "accroche": "Krasnoarmeyskaya est une stanitsa de Russie fondée en 1794, qui compte environ 29 000 habitants. Entre son musée local, ses monuments et ses cafés, elle se découvre tranquillement, à votre rythme.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 29 000 habitants, où l'essentiel se visite en quelques jours.",
+  "Une histoire locale ancrée dans une fondation en 1794, que le Музей історії станиці (musée) permet de situer.",
+  "Une concentration de monuments et de mémoriaux, de l'avion (Самолёт) au canon (Пушка) en passant par le fer à cheval (Подкова).",
+  "Un budget mesuré : selon les données disponibles, le niveau de prix est d'environ 46 % de celui de la France.",
+  "Une offre de cafés variée, des bars et des pirožki (Пирожки) pour des pauses simples et économiques."
+ ],
+ "conseils": [
+  "Les noms de lieux sont en cyrillique : enregistrez-les dans votre application de cartes et montrez-les en russe pour vous orienter.",
+  "Commencez par le musée d'histoire de la stanitsa, qui donne le contexte avant de découvrir les monuments.",
+  "Regroupez les monuments et mémoriaux sur une demi-journée, et réservez l'autre moitié aux pauses et au musée.",
+  "Le café « Хохоро » est indiqué comme vente à emporter (« кофе с собой »), pratique pour une pause en marchant.",
+  "Pour un repas rapide et peu coûteux, les pirožki (Пирожки) sont la solution la plus simple.",
+  "Pour un petit-déjeuner ou une pause sucrée, la boulangerie-café « Добрый Пекарь » figure parmi les adresses à retenir.",
+  "Pour prolonger la soirée, les bars Фортуна et Сикару-бар offrent une alternative aux cafés.",
+  "Vérifiez les horaires sur place : ils ne figurent pas dans nos informations et peuvent changer."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires des musées et des cafés, qui ne figurent pas dans nos données.",
+  "Venir en plein été sans prévoir la chaleur : en juillet et août, les maxima moyens dépassent 31 °C.",
+  "Chercher les lieux uniquement en alphabet latin : la plupart des noms sont en cyrillique, et les recherches en latin peuvent échouer."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maxima moyens d'environ 32 °C, tandis que janvier est le plus froid (environ 4 °C de maximale). Pour une visite confortable à pied, privilégiez mai-juin (maxima de 23,5 °C et 28,3 °C) ou septembre (25,9 °C), avec des précipitations modérées.",
+ "un_jour": [
+  "Matin : commencez par le Музей історії станиці (musée) pour situer la fondation de 1794 et l'histoire locale.",
+  "Fin de matinée : rendez-vous au Самолёт (monument), puis au Ленин (monument).",
+  "Midi : déjeunez aux Пирожки (restauration rapide) pour un repas simple et économique.",
+  "Après-midi : visitez la Стелла, la Пушка et la Подкова, mémoriaux et monuments à découvrir sur place.",
+  "Soir : terminez au Сикару-бар ou au Фортуна, deux bars de la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : musée d'histoire de la stanitsa, puis le monument « 200 лет. основания » qui rappelle les deux cents ans de la fondation, et un café comme Кафе-пекарня « Добрый Пекарь ».",
+  "jour 2 : monuments Самолёт, Ленин et Пушка, avec déjeuner aux Пирожки et pause au café Хохоро à emporter.",
+  "jour 3 : mémoriaux Стелла et Подкова, puis dernière pause au café Волна ou au Гранд-кафе avant de repartir."
+ ],
+ "pour_qui": "Ce voyage convient surtout à un voyageur curieux d'histoire locale et de petites villes russes, qui apprécie les pauses café et un rythme de visite tranquille.",
+ "date": "2026-12-09T17:39:08Z",
+ "modele": "claude-haiku-5-5"
+}

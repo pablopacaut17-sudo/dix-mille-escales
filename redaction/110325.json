@@ -1,0 +1,39 @@
+{
+ "accroche": "Ad Dawādimī est une ville d'environ 87 000 habitants, située à quelque 300 km à l'ouest de Riyad, dans la province de Riyad. C'est une étape calme où l'on prend le temps de déjeuner, de dîner et de boire un café à la manière locale.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à environ 300 km à l'ouest de Riyad, qui permet de sortir des circuits de la capitale.",
+  "Une vie locale à découvrir à table, avec une sélection d'adresses allant du café à la cuisine régionale.",
+  "Des prix sensiblement plus bas qu'en France, le niveau de prix étant d'environ 61 % de celui de la France.",
+  "Des hivers doux, avec des températures maximales mensuelles d'environ 21 à 28 °C de novembre à mars."
+ ],
+ "conseils": [
+  "Pour un café, commencez par قوافل البُن, un établissement dont le nom est écrit en arabe ; il figure en tête de la sélection locale.",
+  "Pour un repas régional, le restaurant Kudu est une adresse à retenir : il est indiqué comme cuisine régionale.",
+  "Les enseignes sont en arabe : montrez le nom écrit à un habitant ou à votre hôtel pour vérifier l'adresse avant de partir.",
+  "Pour un repas rapide, la sélection comprend notamment مطعم قرص وسمن et une enseigne de pizza, Pizza Hut.",
+  "Le restaurant مطعم بخاري, dont le nom signifie « à la vapeur », est une option à essayer pour un repas différent.",
+  "Les pluies sont très faibles : de 0 à 8 mm par mois selon la saison, les sorties sont peu gênées.",
+  "Hors été, la ville se visite plus confortablement : d'avril à octobre, les maximales dépassent 32 °C, il faut donc prévoir de l'eau et sortir tôt ou en fin de journée."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : de juin à septembre, les maximales mensuelles vont de 38,8 à 41,8 °C.",
+  "Sortir à midi en juillet ou en août, lorsque les températures maximales atteignent 41 à 42 °C.",
+  "Se fier au seul nom des enseignes arabes sans vérifier l'adresse sur place ou auprès d'un habitant.",
+  "Oublier la distance depuis Riyad : la ville est à environ 300 km, il faut donc organiser le trajet en conséquence."
+ ],
+ "quand_partir": "De novembre à mars, les températures maximales mensuelles vont d'environ 21 à 28 °C, avec des pluies comprises entre 2 et 8 mm : c'est la période la plus agréable pour sortir et déambuler. De juin à septembre, les maximales dépassent 38 °C et il ne pleut pratiquement pas, ce qui impose de sortir tôt le matin ou en fin de journée.",
+ "un_jour": [
+  "Matin : un café au قوافل البُن, pour commencer la journée à la manière locale.",
+  "Midi : déjeuner au restaurant Kudu, qui propose une cuisine régionale.",
+  "Après-midi : pause à l'intérieur pendant la chaleur, puis passage au مطعم بخاري pour un repas plus léger.",
+  "Soir : dîner au مطعم مذاق الحمام, dans la sélection des restaurants de la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée depuis Riyad, à environ 300 km, puis café au قوافل البُن en fin de matinée et dîner au مطعم قرص وسمن.",
+  "jour 2 : déjeuner au restaurant Kudu, pause à l'ombre pendant les heures chaudes, puis dîner au مطعم مذاق الحمام.",
+  "jour 3 : petit déjeuner au قوافل البُن, déjeuner au الرياش - مثلوثة, puis départ, avec un repas rapide possible chez Pizza Hut avant la route."
+ ],
+ "pour_qui": "Ce voyageur curieux de la vie quotidienne saoudienne, qui aime découvrir les cafés et la cuisine locale, qui préfère les villes moins fréquentées et qui organise son séjour en hiver ou au printemps.",
+ "date": "2026-12-09T10:08:26Z",
+ "modele": "claude-haiku-5-5"
+}

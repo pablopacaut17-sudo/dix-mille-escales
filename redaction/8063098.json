@@ -1,0 +1,43 @@
+{
+ "accroche": "Favoriten, dixième arrondissement de Vienne au sud de la ville, est l'arrondissement le plus peuplé de la capitale autrichienne. Ses musées nombreux et variés, de l'aquarium au musée du Retro Gaming, en font une étape à part pour qui veut voir Vienne autrement.",
+ "pourquoi": [
+  "La liste des lieux à voir est particulièrement dense, avec plus de quarante musées, galeries et sites, ce qui permet de choisir selon ses goûts.",
+  "Le Haus des Meeres, aquarium de l'arrondissement, est une option appréciée pour une sortie avec des enfants ou un après-midi différent des musées.",
+  "Le Zoom Kindermuseum et le Miniatur Tirolerland s'adressent aux familles, tandis que le Musée d'Histoire militaire de Vienne ou le Bestattungsmuseum attireront les visiteurs curieux d'histoire et de sujets plus inattendus.",
+  "Les cuisines proposées vont de la cuisine régionale autrichienne (Salm Bräu, Café Savoy) à la cuisine coréenne (Tokki) ou chinoise (Mei Wei), ce qui offre une belle variété pour les repas.",
+  "Le niveau des prix y est en moyenne environ 7 % plus élevé qu'en France, ce qui reste dans l'ordre de grandeur d'une capitale européenne."
+ ],
+ "conseils": [
+  "Vérifiez la localisation de chaque lieu avant de construire votre parcours, car la liste mêle des établissements répartis dans la ville : mieux vaut regrouper vos visites par secteur.",
+  "Consultez les horaires et jours de fermeture directement auprès des musées, les informations à ce sujet n'étant pas disponibles ici.",
+  "Pour un déjeuner simple, la Meierei im Stadtpark propose petit-déjeuner, café, glaces et cuisine régionale, ce qui en fait une halte pratique entre deux visites.",
+  "Si vous cherchez une ambiance locale le soir, le Salm Bräu et le Bierstadl proposent tous deux de la cuisine régionale, le second avec une touche allemande.",
+  "Pour manger rapidement ou à petit budget, Berfin, Noodle King ou Fladerei Mittersteig (pita) répondent à ce besoin.",
+  "Gardez en tête que plusieurs musées sont regroupés autour de la Karlskirche et du Karlsplatz dans la liste : un même créneau peut donc servir à deux visites voisines.",
+  "Prévoyez de la monnaie et vérifiez les modes de paiement acceptés, car les tarifs sont légèrement supérieurs à ceux de France.",
+  "Pour les familles, combinez les musées pour enfants avec un temps libre, en alternant intérieur et découverte, plus confortable par temps de pluie."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la densité de l'offre impose de sélectionner trois ou quatre lieux par jour au maximum.",
+  "Partir en septembre sans parapluie, mois le plus pluvieux de l'année avec 102 mm de précipitations.",
+  "Planifier les visites sans vérifier les horaires, qui ne figurent pas dans les informations disponibles.",
+  "Se limiter aux enseignes de restauration rapide alors que plusieurs tables régionales sont proposées dans l'arrondissement.",
+  "Négliger le budget, les prix étant environ 7 % plus élevés qu'en France."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être mai et juin, avec des températures maximales autour de 20 à 26 °C, ou octobre, plus doux avec 16 °C en moyenne et 8 jours de pluie seulement. Juillet et août sont les mois les plus chauds, avec jusqu'à 27,5 °C, tandis que janvier et décembre restent froids, autour de 5 °C.",
+ "un_jour": [
+  "Matin : visite du Haus des Meeres (aquarium) pour commencer la journée en douceur.",
+  "Midi : déjeuner à la Meierei im Stadtpark, qui sert petit-déjeuner, café et cuisine régionale.",
+  "Après-midi : visite de la Heidi Horten Collection ou du Musée d'Histoire militaire de Vienne selon vos centres d'intérêt.",
+  "Fin d'après-midi : passage au Retro Gaming Museum ou au Qwien, pour une visite plus légère.",
+  "Soir : dîner au Salm Bräu ou au Café Savoy, pour goûter à la cuisine régionale autrichienne."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte des musées d'art, avec la Heidi Horten Collection, l'Albertina et le Leopold Museum, complétés par un déjeuner à la Meierei im Stadtpark.",
+  "jour 2 : Journée en famille ou axée sur les sujets insolites, avec le Haus des Meeres, le Zoom Kindermuseum, le Miniatur Tirolerland et le Retro Gaming Museum, puis un dîner au Bierstadl.",
+  "jour 3 : Histoire et musées locaux, avec le Musée d'Histoire militaire de Vienne, le Bezirksmuseum Favoriten (non cité, à remplacer par le Bezirksmuseum Meidling ou Margareten), le Dritte Mann Museum, puis une dernière halte gourmande au Café Savoy."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées variés et aux familles, qui apprécieront la diversité des lieux et la possibilité de composer des journées sur mesure.",
+ "date": "2026-12-09T08:14:05Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Entre belvédères, ravins boisés et jardins botaniques, cette ville déroule des paysages inattendus à chaque détour. Les prix y sont environ 40 % de ceux pratiqués en France, ce qui rend le séjour particulièrement accessible.",
+ "pourquoi": [
+  "Le réseau de parcs et de ravins, du Ботсад au Журавлівський гідропарк, permet de marcher longtemps sans quitter la ville.",
+  "Les monuments et mémoriaux, de la Скорботна Мати au Курган, racontent une histoire récente et forte, qui mérite une visite attentive.",
+  "Le Музей Харківського авіаційного заводу et l'Океанаріум complètent le programme pour les visiteurs curieux d'industrie et de découverte.",
+  "Les prix sont environ deux fois et demie plus bas qu'en France, ce qui rend repas et cafés très abordables.",
+  "Les pauses café ne manquent pas, entre Sweeter, Beans & Brews et Coffee&cake."
+ ],
+ "conseils": [
+  "Les noms de lieux sont donnés en ukrainien : gardez-les sous les yeux, sur votre carte ou votre téléphone, pour vous repérer facilement.",
+  "Le Ботсад se parcourt à pied : empruntez le Переход в Ботсаду, puis alternez le Асфальтный подъем et le спуск pour varier les points de vue.",
+  "Le Курган est un sommet offrant une vue d'ensemble ; prévoyez de le rejoindre en fin de journée pour profiter de la lumière.",
+  "Les ravins (Овраг) sont plusieurs et certains sentiers sont pentus : des chaussures de marche sont indispensables.",
+  "Plusieurs lieux sont des mémoriaux, dont des sépultures comme les Братські могили : une tenue et un comportement recueillis s'imposent.",
+  "Pour les jours de pluie, le Музей et l'Океанаріум offrent une alternative aux parcs, la pluie tombant entre 38 et 67 mm par mois.",
+  "Pour un repas varié, Light Hall propose une carte très large, de la grillade à la cuisine japonaise.",
+  "Pour une cuisine locale, Шале propose des plats régionaux, à côté de kebabs et de cafés.",
+  "Le budget reste modéré : un repas ou un café coûte nettement moins cher qu'en France."
+ ],
+ "a_eviter": [
+  "Parcourir les ravins et le Ботсад par temps de pluie sans chaussures adaptées, les sentiers devenant glissants.",
+  "Oublier que plusieurs lieux sont des mémoriaux et photographier ou faire du bruit sans retenue.",
+  "Vouloir tout voir en une seule journée : les parcs et les ravins demandent du temps.",
+  "Venir en hiver sans prévoir de froid, les températures descendant autour de -4 °C en janvier."
+ ],
+ "quand_partir": "Mai, juin et septembre offrent des températures agréables, avec des maximales de 21 à 25 °C. Juillet et août sont les mois les plus chauds, autour de 28 à 29 °C, et juillet est aussi le mois le plus pluvieux (67 mm). De décembre à février, les maximales restent négatives ou proches de zéro.",
+ "un_jour": [
+  "Matin : Гарний вид на місто pour une première vue d'ensemble, puis le Курган pour le sommet.",
+  "Midi : déjeuner à Шале pour la cuisine régionale, ou chez Light Hall si vous préférez une carte plus large.",
+  "Après-midi : Переход в Ботсаду et le sentier du Ботсад, en alternant montée et descente.",
+  "Fin d'après-midi : Журавлівський гідропарк pour profiter du bord de l'eau.",
+  "Soir : une glace chez Gelato-Tato pour clore la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : mémoire et monuments, avec la Скорботна Мати, la Братська могила, le Пам'ятник загиблому велосипедисту et le Меморіальний комплекс Слави.",
+  "jour 2 : industrie et découverte, avec le Музей Харківського авіаційного заводу, l'Океанаріум, le Пам'ятник льотчику et le Пам'ятник Н.Є. Жуковському.",
+  "jour 3 : nature et ravins, avec le Ботсад, le Сокольники-Помірки, les Дерева гінкго, le Карякін Сад, le Колодязь et le Журавлівський гідропарк, avant de terminer au Я люблю Харків."
+ ],
+ "pour_qui": "Le voyageur curieux de nature urbaine, de longues marches et d'histoire récente, qui cherche une ville peu touristique et voyage à petit budget.",
+ "date": "2026-12-09T08:23:29Z",
+ "modele": "claude-haiku-5-5"
+}

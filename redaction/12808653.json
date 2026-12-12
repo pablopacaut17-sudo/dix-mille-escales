@@ -1,0 +1,43 @@
+{
+ "accroche": "Le 10e arrondissement de Paris réunit des musées très différents, du Petit Palais au musée Grévin en passant par la Cité des Sciences et de l'Industrie. Entre deux visites, on y trouve une cuisine variée, des cafés et des bars qui rythment bien une journée.",
+ "pourquoi": [
+  "Les musées sont nombreux et variés : beaux-arts au Petit Palais, sciences à la Cité des Sciences et de l'Industrie, techniques au musée des Arts et Métiers, littérature à la Maison de Victor Hugo.",
+  "Le musée du Louvre et le musée de l'Orangerie offrent deux visites très contrastées pour qui veut combiner grandes collections et salles plus intimes.",
+  "La table est plurielle : cuisine japonaise, taïwanaise, péruvienne, italienne, française ou caribéenne sont représentées parmi les adresses citées.",
+  "Les cafés et salons de thé, comme la Caféothèque de Paris ou Stella Café Teatime Paris, se prêtent bien aux pauses entre deux musées.",
+  "Le niveau de prix est comparable à la moyenne française, ce qui facilite la planification d'un séjour sans surcoût particulier."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les conditions de visite de chaque musée avant de partir, car ils peuvent varier selon les périodes.",
+  "Regroupez les visites par thème : le Petit Palais et le musée Cernuschi sont tous deux consacrés à l'art, ce qui permet de les enchaîner dans une même demi-journée.",
+  "Réservez le matin pour les musées les plus fréquentés, et gardez l'après-midi pour les visites plus calmes.",
+  "Prévoyez une pause café ou thé en milieu de journée : les adresses de type salon de thé sont nombreuses dans la liste.",
+  "Pour un déjeuner rapide entre deux visites, les bentos de Juji Ya ou les adresses de restauration rapide offrent une solution simple.",
+  "Le musée Grévin et la Cité des Sciences et de l'Industrie plaisent aux familles ; ajustez le rythme en conséquence.",
+  "Si vous voulez prolonger la soirée, les bars Falstaff et Creed ou Le Fumoir figurent parmi les adresses à découvrir.",
+  "Gardez de la souplesse dans votre programme : la météo change beaucoup d'un mois à l'autre, et les musées constituent une bonne solution de repli."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : le nombre de musées impose de faire des choix.",
+  "Ne pas vérifier les horaires avant de se déplacer, surtout pour les jours de fermeture.",
+  "Négliger les pauses : enchaîner les visites sans s'arrêter fatigue vite, à plus forte raison en hiver lorsque les journées sont courtes.",
+  "Partir sans parapluie en automne ou en été : les mois de juillet, octobre et novembre comptent parmi les plus pluvieux de l'année.",
+  "Choisir ses restaurants au hasard sans consulter la liste : certaines adresses sont spécialisées (pizza, ceviche, udon) et répondent à des envies précises."
+ ],
+ "quand_partir": "Les températures maximales vont de 7 °C en janvier à environ 25 °C en juillet et août, avec une douceur sensible d'avril à septembre. Février est le mois le plus sec, avec 46 mm de pluie en neuf jours ; juillet est au contraire le plus arrosé, avec 89 mm. Le printemps et le début de l'automne offrent un bon compromis entre douceur et précipitations modérées.",
+ "un_jour": [
+  "Matin : visite du musée des Arts et Métiers, consacré aux techniques et à l'innovation.",
+  "Midi : déjeuner au Bistrot lyonnais, cuisine française.",
+  "Après-midi : visite du Petit Palais, musée des beaux-arts de la Ville de Paris.",
+  "Fin d'après-midi : pause thé et pâtisserie à Stella Café Teatime Paris.",
+  "Soir : verre au bar Falstaff ou à Creed."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée à la Cité des Sciences et de l'Industrie, déjeuner à Gemma pour la pizza, après-midi à la Maison de Victor Hugo, dîner au Fumoir.",
+  "Jour 2 : visite du musée du Louvre le matin, déjeuner à Udon Kisin, après-midi au musée de l'Orangerie et pause à la Caféothèque de Paris, dîner au Café Contresort.",
+  "Jour 3 : matinée au musée Cernuschi puis au Petit Palais, déjeuner à La Cevicheria, après-midi au musée Grévin, goûter à Columbus Café & Co, fin de séjour au bar Falstaff."
+ ],
+ "pour_qui": "Ce quartier convient surtout aux amateurs de musées et de culture qui apprécient de combiner visites, cafés et tables variées sur quelques jours.",
+ "date": "2026-12-09T10:16:30Z",
+ "modele": "claude-haiku-5-5"
+}

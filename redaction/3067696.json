@@ -1,0 +1,42 @@
+{
+ "accroche": "Prague se découvre comme un livre d'architecture ouvert sur la Vltava, où chaque quartier garde la trace des empereurs, des réformateurs et des bouleversements du XXe siècle. Il suffit de se laisser porter d'une place à l'autre pour sentir l'épaisseur de l'histoire européenne.",
+ "pourquoi": [
+  "Le centre historique est inscrit au patrimoine mondial de l'UNESCO, et Rainer Maria Rilke, né dans la ville, la décrivait comme un « poème épique d'architecture ».",
+  "Peu de villes d'Europe centrale permettent de passer en quelques heures du gothique du couvent Sainte-Agnès à la synagogue vieille-nouvelle, puis au pont Charles.",
+  "Prague a été capitale du Saint-Empire sous Charles IV, et le souvenir de Jan Hus et de la réforme naissante donne une profondeur particulière à la visite des églises.",
+  "Le Printemps de Prague de 1968 et la révolution de Velours de 1989 rendent la promenade en ville plus parlante pour qui s'intéresse à la guerre froide.",
+  "Le niveau des prix y est inférieur à celui de la France (indice 0,776), ce qui permet de consacrer davantage de son budget aux visites et aux sorties."
+ ],
+ "conseils": [
+  "Commencez par le pont Charles tôt le matin : c'est un lieu que l'on partage vite avec beaucoup de visiteurs, et la lumière sur la Vltava y est plus douce.",
+  "Gardez du temps pour Malá Strana, quartier dont la construction disparate, encouragée au XIIIe siècle, se lit dans ses rues et ses façades.",
+  "Prévoyez de bonnes chaussures : la ville est faite de pavés, de côtes et d'escaliers, notamment pour rejoindre la colline du Hradčany.",
+  "Dans les églises, pensez à la tenue et au silence, car beaucoup sont des lieux de culte avant d'être des monuments.",
+  "Lisez quelques pages sur Jan Hus ou sur le Printemps de Prague avant de visiter, cela donne du relief à ce que vous verrez.",
+  "Emportez un vêtement de pluie : même en été, l'été est la saison la plus arrosée avec août, et les averses y sont fréquentes.",
+  "Pour les rotondes Sainte-Croix, Saint-Martin et Saint-Longin, rassemblez-les dans une même matinée de marche plutôt que de les disperser sur plusieurs jours.",
+  "Gardez une demi-journée libre pour simplement flâner le long de la Vltava, sans programme, pour sentir l'échelle de la ville."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : le patrimoine est dense et les distances à pied, entre la Vieille Ville, Malá Strana et la colline, demandent du temps.",
+  "Chercher des vestiges romans partout : la plupart des bâtiments médiévaux visibles datent de périodes plus tardives, les constructions romanes ayant laissé surtout des caves voûtées.",
+  "Oublier la dimension religieuse des lieux et les traiter comme de simples décors pour photographies.",
+  "Ignorer l'histoire du XXe siècle : la ville porte encore les traces de la période communiste, et la comprendre change la lecture de la visite.",
+  "Voyager en plein mois d'août sans prévoir de pluie, car c'est le mois où les précipitations sont les plus abondantes."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures agréables, avec des maximales de 19,5 °C en mai, 25,4 °C en juin et 21,2 °C en septembre. Septembre se distingue par 9 jours de pluie seulement, contre 14 en juillet. Janvier est le mois le plus froid, avec une maximale moyenne de 4,4 °C, et juillet le plus chaud, avec 26,0 °C.",
+ "un_jour": [
+  "Matin : traversez le pont Charles, admirez la Vltava et la silhouette de la colline du Hradčany.",
+  "Mi-journée : explorez la Vieille Ville, en vous arrêtant devant le palais de la Vieille Ville, appelé aussi Maison des seigneurs de Kunštát et Poděbrady.",
+  "Après-midi : rejoignez la synagogue vieille-nouvelle, puis le couvent Sainte-Agnès pour découvrir le gothique ancien.",
+  "Fin de journée : redescendez vers Malá Strana pour une promenade calme dans ses rues."
+ ],
+ "trois_jours": [
+  "Jour 1 : Vieille Ville et quartier juif. Palais de la Vieille Ville (Maison des seigneurs de Kunštát et Poděbrady), synagogue vieille-nouvelle, couvent Sainte-Agnès, puis les rotondes Sainte-Croix, Saint-Martin et Saint-Longin si le temps le permet.",
+  "Jour 2 : Vltava et Malá Strana. Pont Charles, dont la construction a succédé au pont de Judith écroulé en 1342, puis promenade dans le quartier de Malá Strana et temps libre au bord du fleuve.",
+  "Jour 3 : colline du Hradčany et histoire moderne. Cathédrale Saint-Guy, basilique Saint-Georges, puis une lecture du Printemps de Prague de 1968 et de la révolution de Velours de 1989 pour replacer la ville dans son histoire récente."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'histoire et d'architecture, prêts à marcher beaucoup et à s'intéresser autant aux lieux de mémoire qu'aux monuments.",
+ "date": "2026-11-29T07:33:21Z",
+ "modele": "claude-haiku-5-5"
+}

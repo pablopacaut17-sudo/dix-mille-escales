@@ -1,0 +1,41 @@
+{
+ "accroche": "Tūyserkān est une ville iranienne d'environ 50 000 habitants, où les parcs occupent une place importante. C'est une escale à taille humaine, idéale pour flâner, prendre le temps et observer la vie locale.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 50 000 habitants, qui se découvre sans précipitation.",
+  "Huit parcs à fréquenter, du parc du Lac Mādar au parc Laleh, pour des promenades au fil des saisons.",
+  "Un musée d'histoire et de culture, le Musée de Tūyserkān, pour mieux comprendre la ville avant de la parcourir.",
+  "Des adresses simples pour se restaurer : un petit-déjeuner au restaurant Master Breakfast, un café dans le bain traditionnel Sarāb et une glacerie locale, le glacier Nemat."
+ ],
+ "conseils": [
+  "Les noms des lieux ne sont fournis qu'en persan : notez-les en écriture persane pour les montrer aux habitants ou à un chauffeur.",
+  "Commencez par le musée pour replacer la ville dans son histoire avant d'enchaîner les parcs.",
+  "Les parcs se prêtent mieux aux heures fraîches, le matin ou en fin de journée, surtout hors de l'hiver.",
+  "Le petit-déjeuner au Master Breakfast est une bonne entrée en matière pour la journée.",
+  "Le café du bain traditionnel Sarāb offre une pause calme entre deux visites.",
+  "Terminez la journée par une halte gourmande au glacier Nemat.",
+  "Vérifiez les horaires sur place avant de vous déplacer, notamment ceux du musée et des restaurants, qui ne sont pas renseignés ici.",
+  "L'indice de prix fourni (4,6 par rapport à la France) n'est pas accompagné d'unité claire : considérez-le comme un ordre de grandeur et vérifiez les tarifs sur place."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi d'été : de juin à août, les températures maximales dépassent 32 °C et atteignent 36 °C en juillet.",
+  "Venir en hiver sans vêtements chauds : en janvier, la température maximale moyenne n'est que de 4,4 °C.",
+  "Compter sur la pluie de début de printemps comme sur un temps stable : mars et avril sont les mois les plus arrosés, avec 46 mm et 52 mm.",
+  "Partir sans avoir vérifié les horaires du musée et des restaurants."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux de transition : mai, avec une température maximale moyenne de 24,4 °C et 20 mm de pluie, et septembre-octobre, avec des maximales entre 21,8 °C et 29,7 °C et peu de précipitations. L'été (juillet et août, avec des maximales proches de 36 °C) et le cœur de l'hiver sont moins propices à la découverte à pied.",
+ "un_jour": [
+  "Matin : petit-déjeuner au restaurant Master Breakfast (مستر صبحانه).",
+  "Fin de matinée : visite du Musée d'histoire et de culture de Tūyserkān (موزه تاریخ و فرهنگ تویسرکان).",
+  "Après-midi : promenade dans le parc du Lac Mādar (دریاچه مادر), puis au parc Laleh (لاله).",
+  "Fin d'après-midi : détente au parc Aristo (پارک ارسطو).",
+  "Soirée : pause gourmande au glacier Nemat (بستنی نعمت تویسرکان)."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Musée d'histoire et de culture de Tūyserkān, puis après-midi au parc du Lac Mādar (دریاچه مادر) et au parc Laleh (لاله).",
+  "Jour 2 : petit-déjeuner au Master Breakfast, puis les parcs Khabarnegar (بوستان خبرنگار), Zarhan (بوستان زرهان) et Mahallati (پارک محلاتی), en privilégiant les heures fraîches.",
+  "Jour 3 : les parcs Nobvat (پارک نبوت), Traffic (پارک ترافیک) et Aristo (پارک ارسطو), avec une pause au café du bain traditionnel Sarāb (حمام سنتی سراب) et une dernière halte au glacier Nemat avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie quotidienne iranienne, qui aime flâner dans les parcs et découvrir une ville à taille humaine, loin des grands circuits.",
+ "date": "2026-12-09T12:27:07Z",
+ "modele": "claude-haiku-5-5"
+}

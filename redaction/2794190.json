@@ -1,0 +1,42 @@
+{
+ "accroche": "Commune bruxelloise de près de 22 000 habitants, Koekelberg fait partie des 19 communes bilingues de la Région de Bruxelles-Capitale. On y croise une histoire seigneuriale ancienne, une vingtaine d'adresses culturelles et une belle variété de tables, à parcourir sans se presser.",
+ "pourquoi": [
+  "Une commune à taille humaine, avec près de 22 000 habitants, qui se découvre au rythme de la promenade.",
+  "Une offre culturelle dense pour une commune de cette taille, des musées de la bande dessinée et de la bière jusqu'à deux adresses consacrées à René Magritte.",
+  "Une histoire locale documentée : la famille des Coeckelberghe, citée dès le milieu du XIIe siècle, a donné son nom au territoire.",
+  "Une situation sur un axe de pénétration majeur qui mène de Bruxelles à Gand et à la mer du Nord, pratique pour prolonger le séjour.",
+  "Une cuisine variée, de la restauration rapide aux tables régionales, japonaises, italiennes ou asiatiques."
+ ],
+ "conseils": [
+  "Vérifiez les horaires de chaque musée et galerie avant de partir : ils ne figurent pas dans nos données, et ils peuvent varier.",
+  "Deux adresses de notre sélection portent le nom de René Magritte (Musée Magritte Museum et Museum René Magritte Musée). Vérifiez laquelle correspond à votre envie avant de vous déplacer.",
+  "Pour les amateurs de bande dessinée, le Centre Belge de la Bande Dessinée et le Brussels Comics Figurines Museum se complètent bien dans une même matinée.",
+  "Alternez musées et galeries d'art pour éviter la fatigue : les galeries Alice Gallery, Anna 4 Art Gallery et Gallery Katarzyna Napiórkowska offrent une pause plus intime entre deux visites.",
+  "Pour un repas posé, privilégiez les restaurants de cuisine régionale comme Drug Opera et Le Marmiton, plutôt que la restauration rapide.",
+  "Prévoyez un budget légèrement supérieur à celui de la France : l'indice de niveau des prix fourni est d'environ 1,06 par rapport à la France.",
+  "Emportez un imperméable : les jours de pluie sont fréquents toute l'année, avec 13 à 14 jours par mois dans plusieurs mois.",
+  "Si vous aimez la bière, réservez du temps pour le Belgian Beer World, l'une des adresses les plus directement liées à la culture locale de notre liste."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires : nos données ne les donnent pas, et un musée fermé ruine une journée de visite.",
+  "Confondre les deux musées consacrés à Magritte et se déplacer pour le mauvais.",
+  "Sous-estimer la pluie et ne pas prévoir de protection, même en été.",
+  "Enchaîner trop de musées dans la même journée, au risque de n'en garder aucun souvenir précis.",
+  "Attendre le dernier moment pour réserver un restaurant populaire : une bonne table se prépare à l'avance."
+ ],
+ "quand_partir": "Les mois de mai à septembre affichent des températures maximales moyennes comprises entre 18 et 23 °C, les plus agréables pour flâner. Janvier reste le mois le plus froid, avec 5,9 °C en moyenne maximale, et les pluies sont présentes toute l'année. Avril et août sont les mois les moins arrosés en volume, avec 52 mm de pluie chacun.",
+ "un_jour": [
+  "Matin : commencez par le Musée des Égouts, puis enchaînez avec le Centre Belge de la Bande Dessinée.",
+  "Déjeuner : arrêtez-vous à Le Marmiton pour la cuisine régionale, ou à Drug Opera pour une autre adresse régionale.",
+  "Après-midi : rendez-vous au Musée Magritte Museum, puis au Musée d'Art Abstrait.",
+  "Fin de journée : finissez au Belgian Beer World, avant un dîner chez Per Bacco (pizza italienne) ou chez Kabuki (japonais)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée des Égouts, Centre Belge de la Bande Dessinée, Brussels Comics Figurines Museum et Librarium, puis dîner chez Lil Bao.",
+  "Jour 2 : Musée Fin de siècle, Musée Oldmasters, Maison Autrique, puis les galeries Alice Gallery, Anna 4 Art Gallery et Gallery Katarzyna Napiórkowska, avec un dîner chez Drug Opera.",
+  "Jour 3 : Musée de la ville de Bruxelles, Bruxella 1238, Coudenberg et Musée des illusions, avant de terminer au FrietMuseum et de dîner chez Mamma Roma (pizza)."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime les musées variés, la bande dessinée et les quartiers à taille humaine, et qui souhaite découvrir Bruxelles hors de ses grands axes touristiques.",
+ "date": "2026-12-09T23:06:10Z",
+ "modele": "claude-haiku-5-5"
+}

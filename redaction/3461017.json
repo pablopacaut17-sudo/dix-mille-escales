@@ -1,0 +1,42 @@
+{
+ "accroche": "Irati, commune de l'État du Paraná au Brésil, se découvre au fil de ses parcs, de ses places et de la colline de la Santa. C'est une escale calme pour qui préfère flâner plutôt que cocher des monuments.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux, du Bosque São Francisco da Assis au Parque Aquático de Irati, en passant par plusieurs petits jardins.",
+  "La Colina da Santa et l'Estátua da Santa forment un ensemble à découvrir en fin de journée.",
+  "Les prix y sont nettement plus bas qu'en France : l'indicateur fourni situe le niveau à environ 60 % de celui de la France.",
+  "La cuisine est variée, des pâtisseries et cafés de la Panificadora São Tiago aux burgers de la Bohème, en passant par la cuisine régionale de l'Italiano Restaurante.",
+  "Le climat permet de marcher presque toute l'année, avec des températures douces en saison fraîche."
+ ],
+ "conseils": [
+  "Prévoyez de passer d'une place à l'autre, de la Praça da Matriz à la Praça da Bandeira, plutôt que de chercher à tout voir en une fois.",
+  "Plusieurs entrées de la liste portent le nom de zone résidentielle « ZR1 (Plano Diretor 2016) » : il s'agit du même nom, inutile de les chercher une à une.",
+  "Les petits espaces verts comme les Jardinetes da Bandeira, Lydia et Neia se repèrent en marchant, entre deux visites plus importantes.",
+  "Pour une pause sucrée, la Sorveteria do Guenho est une adresse simple pour une glace.",
+  "Pour un repas rapide, le Poderoso Pastel et le Subway sont des options de restauration rapide.",
+  "Les données disponibles ne donnent ni adresses précises ni horaires : vérifiez-les sur place ou auprès de l'hébergement avant de partir, notamment pour le parc aquatique.",
+  "Pour les sorties à pied, mieux vaut partir tôt le matin pendant les mois les plus chauds, de décembre à février, où les maxima tournent autour de 27 °C.",
+  "Glissez un imperméable dans votre sac en janvier, le mois le plus arrosé avec environ 176 mm de pluie."
+ ],
+ "a_eviter": [
+  "Ne pas arriver sans avoir vérifié les horaires des parcs et du parc aquatique, car ces informations ne figurent pas dans les données disponibles.",
+  "Ne pas sous-estimer la chaleur de décembre à février, lorsque les températures maximales atteignent environ 27 °C.",
+  "Ne pas surcharger le programme : la ville se visite à un rythme lent, et les étapes gagnent à être espacées.",
+  "Ne pas perdre de temps à identifier chaque entrée « Jd Int » ou « ZR1 » de la liste : les données ne précisent pas ce qu'elles recouvrent exactement."
+ ],
+ "quand_partir": "Les mois de mai à août sont les plus frais, avec des maxima entre 19 et 21 °C environ. De décembre à février, les températures maximales avoisinent 27 °C, et janvier est le mois le plus pluvieux (176 mm). Pour marcher confortablement, avril-mai ou septembre offrent un bon compromis, avec des maxima autour de 23 à 25 °C.",
+ "un_jour": [
+  "Matinée au Bosque São Francisco da Assis, puis flânerie jusqu'à la Praça da Matriz.",
+  "Déjeuner à la Panificadora São Tiago pour un repas léger, ou à l'Italiano Restaurante pour la cuisine régionale.",
+  "Après-midi à la Praça da Bandeira et aux Jardinetes da Bandeira, Lydia et Neia.",
+  "Fin d'après-midi sur la Colina da Santa, puis visite de l'Estátua da Santa.",
+  "Pause glace à la Sorveteria do Guenho avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre, avec la Praça da Matriz, la Praça da Bandeira et le Jardinete da Bandeira, puis dîner au Maxim's ou à la Bohème.",
+  "Jour 2 : journée des parcs, avec le Bosque São Francisco da Assis, le Parque Aquático de Irati (après vérification des horaires), les Jardinetes Lydia et Neia, et déjeuner au Poderoso Pastel.",
+  "Jour 3 : colline et quartiers, avec la Colina da Santa, l'Estátua da Santa, une balade dans les zones résidentielles ZR1, puis une dernière pause à la Sorveteria do Guenho."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans une ville calme à petit budget, et qui accepte de préparer sa visite lui-même faute d'informations détaillées sur place.",
+ "date": "2026-12-09T11:39:59Z",
+ "modele": "claude-haiku-5-5"
+}

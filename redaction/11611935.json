@@ -1,0 +1,41 @@
+{
+ "accroche": "Katō est une ville de la préfecture de Hyōgo, au Japon, dont la population est d'environ 40 645 habitants. Son territoire associe parcs, sommets et mémoires locales, à un rythme loin des grands axes touristiques.",
+ "pourquoi": [
+  "Le parc préfectoral de Yashiro no Mori (兵庫県立やしろの森公園) est le site le plus cité dans les faits disponibles, avec son pavillon forestier (林間の東屋) pour une pause au calme.",
+  "Le sommet du mont Mikusa (三草山) offre une destination de randonnée ou de vue, à distance raisonnable du centre-ville.",
+  "Le parc et terrain de Kume (久米公園グラウンド) permet de découvrir la vie de quartier, loin de l'effet de foule.",
+  "La ville est relativement abordable : son niveau de prix est d'environ 15 % inférieur à celui de la France, selon l'indice disponible.",
+  "Le repère de l'ancien village de Kamifukuda (上福田村道路元標) rappelle l'organisation administrative locale avant la création de la ville, fondée le 20 mars 2006."
+ ],
+ "conseils": [
+  "Ne vous fiez pas à un seul jour de visite : les cinq sites répertoriés sont dispersés, et mieux vaut en prévoir deux ou trois pour les parcourir sans précipitation.",
+  "Vérifiez à l'avance les horaires d'accès et les conditions de transport, car les faits disponibles ne les détaillent pas.",
+  "Au parc de Yashiro no Mori, prenez le temps de vous arrêter au pavillon forestier : c'est un bon endroit pour se reposer entre deux promenades.",
+  "Pour le mont Mikusa, adaptez votre équipement à la saison : les mois de juin à septembre sont plus humides et plus chauds.",
+  "Emportez de quoi vous protéger de la pluie en été, les normales de juin à septembre étant nettement plus arrosées que celles de l'hiver.",
+  "Le budget est plus léger qu'en France, mais gardez une marge pour les imprévus liés au transport entre les sites.",
+  "Pour les visites de sites de mémoire comme le repère de Kamifukuda, prévoyez un moment calme et respectueux, sans vous attarder hors du chemin.",
+  "Un petit lexique japonais aide beaucoup : les noms de lieux sont souvent affichés uniquement en japonais, il est donc utile de noter les caractères avant de partir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les sites se trouvent à distances variables et les déplacements prennent du temps.",
+  "Partir sans vérifier la météo : les normales montrent des étés chauds et pluvieux, et un hiver plus frais et sec.",
+  "Oublier que les noms de lieux sont principalement en japonais, ce qui complique la lecture des indications sur place.",
+  "Arriver à l'improviste dans les lieux de mémoire sans se renseigner sur leurs conditions de visite."
+ ],
+ "quand_partir": "Les normales indiquent des températures maximales d'environ 17,5 à 21,6 °C en avril et mai, et de 16,7 °C en novembre, ce qui rend ces périodes plus agréables pour la marche. Juin, juillet, août et septembre sont les mois les plus chauds et les plus pluvieux, avec jusqu'à 29,7 °C et 204 mm de pluie en juillet. Janvier et février sont les mois les plus frais, avec des maximales autour de 9 °C.",
+ "un_jour": [
+  "Matin : rendez-vous au parc préfectoral de Yashiro no Mori (兵庫県立やしろの森公園) pour une promenade dans le parc.",
+  "Midi : pause au pavillon forestier du parc (林間の東屋) pour un repas ou un temps de repos.",
+  "Après-midi : direction le sommet du mont Mikusa (三草山) pour profiter de la vue, selon votre niveau de marche.",
+  "Fin de journée : passage au parc et terrain de Kume (久米公園グラウンド) pour une dernière balade tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du parc préfectoral de Yashiro no Mori (兵庫県立やしろの森公園) et de son pavillon forestier (林間の東屋), en prenant le temps de flâner.",
+  "Jour 2 : excursion vers le sommet du mont Mikusa (三草山), en adaptant le rythme à votre condition physique et à la météo.",
+  "Jour 3 : visite du parc et terrain de Kume (久米公园グラウンド) et du repère de l'ancien village de Kamifukuda (上福田村道路元標), avant de rentrer en fin de séjour."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de nature et de vie locale, qui apprécient les promenades tranquilles et les lieux éloignés des circuits touristiques classiques.",
+ "date": "2026-12-09T15:14:53Z",
+ "modele": "claude-haiku-5-5"
+}

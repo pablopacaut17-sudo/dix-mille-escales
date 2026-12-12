@@ -1,0 +1,42 @@
+{
+ "accroche": "Rabkavi est une ville indienne d'environ 74 000 habitants, qui se découvre sans programme trop serré. Ce guide s'en tient aux faits vérifiés : peu de lieux y sont documentés, et c'est justement ce qui rend chaque conseil utile.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 74 000 habitants, qui se prête à une découverte calme et sans précipitation.",
+  "Un budget modéré : le niveau général des prix y est d'environ 30 % de celui de la France.",
+  "Un hiver relativement doux et sec : de décembre à février, les maxima tournent autour de 31 à 35 °C et les pluies restent très faibles.",
+  "Une adresse de restauration repérée dans les faits, le Swagat Hotel (Restaurant), pour un premier repas sur place."
+ ],
+ "conseils": [
+  "Les informations disponibles ne recensent qu'une adresse de restauration : avant de partir, renseignez-vous auprès de votre hébergement ou sur des sources récentes pour compléter votre sélection.",
+  "Vérifiez les horaires d'ouverture de chaque adresse avant de vous déplacer, car ils ne sont pas connus ici.",
+  "De mars à juin, la chaleur est forte, avec des maxima qui atteignent 37 à 39 °C : sortez tôt le matin ou en fin de journée.",
+  "Emportez une protection solaire, un chapeau et une bouteille d'eau, surtout si vous marchez longtemps en journée.",
+  "Le niveau des prix étant d'environ 30 % de celui de la France, un budget quotidien modeste est réaliste, mais prévoyez tout de même de quoi régler les petites dépenses.",
+  "De juin à octobre, la mousson apporte des pluies abondantes, avec un pic à 130 mm en juillet : prévoyez un imperméable et des chaussures qui sèchent vite.",
+  "Après une averse forte, vérifiez l'état des rues avant de repartir à pied.",
+  "Ne supposez rien sur les transports : les données disponibles ne les décrivent pas, renseignez-vous sur place avant votre premier déplacement.",
+  "Gardez sur vous le nom et l'adresse de votre hébergement, écrits dans la langue locale si possible, pour les trajets de retour."
+ ],
+ "a_eviter": [
+  "Voyager en pleine chaleur d'avril et de mai, lorsque les maxima moyens atteignent 37,7 à 39,1 °C.",
+  "Venir en juillet ou en août sans prévoir la pluie, puisque ce sont les mois les plus arrosés, avec 120 à 130 mm.",
+  "Compter sur un programme détaillé de sites à visiter : peu de lieux sont documentés, il faut donc accepter de flâner et d'improviser.",
+  "Partir sans renseignements récents sur les horaires et les adresses, les données disponibles étant limitées.",
+  "Sortir en milieu de journée sans protection, la chaleur étant alors la plus forte dans la plupart des mois chauds."
+ ],
+ "quand_partir": "Les meilleures conditions se trouvent de novembre à février : les maxima moyens restent entre 30 et 35 °C et les précipitations sont faibles, de 1 à 17 mm par mois. Mars et avril sont nettement plus chauds, jusqu'à 39,1 °C en avril, tandis que la mousson de juin à octobre apporte des pluies abondantes, avec un pic de 130 mm en juillet.",
+ "un_jour": [
+  "Matin : partez à pied tôt, avant la chaleur, pour parcourir les rues de la ville à votre rythme.",
+  "Midi : déjeunez au Swagat Hotel (Restaurant), seule adresse de restauration repérée dans les faits, après avoir vérifié ses horaires.",
+  "Après-midi : faites une pause à l'ombre pendant les heures les plus chaudes, puis reprenez la marche en fin de journée.",
+  "Soirée : rentrez à votre hébergement et demandez à votre hôte l'itinéraire le plus sûr pour revenir de nuit."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis premier tour à pied dans la ville en fin de journée, avec un repas au Swagat Hotel (Restaurant).",
+  "Jour 2 : départ tôt le matin pour explorer les rues à pied, pause à l'ombre en milieu de journée, puis soirée calme près de votre hébergement.",
+  "Jour 3 : journée souple pour revenir sur les endroits qui vous ont plu, faire vos derniers achats et préparer votre départ."
+ ],
+ "pour_qui": "Un voyageur curieux et autonome, qui aime découvrir une ville sans programme figé et qui peut voyager pendant la saison fraîche et sèche de l'hiver.",
+ "date": "2026-12-09T10:43:24Z",
+ "modele": "claude-haiku-5-5"
+}

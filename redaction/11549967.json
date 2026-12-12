@@ -1,0 +1,40 @@
+{
+ "accroche": "Trafalgar est un quartier administratif du district de Chamberí, à Madrid, où les visites culturelles sont nombreuses et l'ambiance plus calme que dans les quartiers les plus fréquentés. Vingt musées et galeries y sont recensés, ce qui permet de construire des journées riches sans quitter un espace à taille humaine.",
+ "pourquoi": [
+  "Une concentration de musées rare : vingt lieux culturels sont recensés, du Musée archéologique national au Musée Thyssen-Bornemisza, en passant par le Musée Sorolla.",
+  "Une grande variété de thèmes, de l'histoire de Madrid au Musée de Cera, en passant par le Musée del Traje ou la Casa Museo del Ratón Pérez.",
+  "Une offre gastronomique diversifiée, qui va des cafés et brunchs aux tapas, à la cuisine régionale espagnole, mexicaine, japonaise ou italienne.",
+  "Des prix inférieurs à ceux de la France : selon les données disponibles, le niveau général est d'environ 16 % en dessous de celui du pays."
+ ],
+ "conseils": [
+  "Limitez-vous à deux ou trois musées par jour : avec une telle densité, vouloir tout voir en une fois conduit à une visite superficielle.",
+  "Réservez vos matinées aux grands établissements comme le Musée archéologique national ou le Museo Nacional Centro de Arte Reina Sofía, et gardez l'après-midi pour des visites plus ciblées.",
+  "Pour l'art contemporain, associez le Museo de Arte Contemporáneo au Museo Nacional Centro de Arte Reina Sofía, qui se complètent bien.",
+  "Le Museo de Cera et la Casa Museo del Ratón Pérez conviennent bien à une visite en famille avec des enfants.",
+  "Pour un déjeuner rapide et typique, El Brillante est référencé pour ses bocadillos, et Patio de Leones pour la cuisine espagnole.",
+  "Pour un café ou un brunch, EL GUiRi, Brunch & Sweets propose un large choix, des pancakes aux pâtisseries.",
+  "Le Museo del Jamón, classé comme épicerie fine, est une bonne étape pour goûter des produits espagnols avant un repas.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, car ces informations ne figurent pas dans les données dont nous disposons."
+ ],
+ "a_eviter": [
+  "Visiter en plein été : juillet et août affichent des températures maximales moyennes supérieures à 34 °C.",
+  "Ignorer la saison des pluies : mars est le mois le plus arrosé, avec 103 mm de pluie réparties sur 12 jours.",
+  "Tout voir en une seule journée : la densité de musées impose de faire des choix.",
+  "Partir sans vérifier les horaires des établissements, qui peuvent varier d'un lieu à l'autre."
+ ],
+ "quand_partir": "Le printemps (avril et mai, avec des maximales de 19,8 à 24,6 °C) et l'automne (octobre et novembre, de 22,4 à 14,7 °C) offrent des températures agréables pour enchaîner les visites à pied. Juillet et août sont les mois les plus chauds et les plus secs, tandis que les hivers restent doux, autour de 10 à 11 °C en moyenne maximale en janvier et décembre.",
+ "un_jour": [
+  "Matin : Musée archéologique national, puis Espacio Fundación Telefónica.",
+  "Déjeuner : El Brillante pour ses bocadillos, ou Patio de Leones pour la cuisine espagnole.",
+  "Après-midi : Museo Sorolla, puis Museo del Romanticismo.",
+  "Fin de journée : Museo del Jamón pour découvrir des produits espagnols, puis Jewelry Bar Acorazada pour des tapas."
+ ],
+ "trois_jours": [
+  "jour 1 : histoire et patrimoine avec le Museo de Historia de Madrid, le Palais royal de Madrid et le Palacio de Liria, puis un déjeuner à Malpica ou chez Orio, deux restaurants de cuisine régionale.",
+  "jour 2 : art avec le Museo Thyssen-Bornemisza, le Museo Nacional Centro de Arte Reina Sofía et le Museo de Arte Contemporáneo, suivi d'un dîner chez Ojalá (cuisine internationale et locale) ou chez Tiki Taco (cuisine mexicaine).",
+  "jour 3 : découvertes avec le Museo de Cera, la Casa Museo del Ratón Pérez, Andén Cero - Estación de Chamberí et le Museo Tiflológico, et une pause café ou brunch chez EL GUiRi, Brunch & Sweets."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et d'art, qui aime alterner visites culturelles et pauses gourmandes dans un quartier plus calme que le centre.",
+ "date": "2026-12-09T22:01:42Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Preston est une localité de Melbourne, dans l'État de Victoria, en Australie, peuplée d'environ 33 790 habitants. On y trouve quelques adresses culturelles et une belle variété de cafés et de restaurants venus d'horizons très différents.",
+ "pourquoi": [
+  "Une ville de taille modeste, où l'on peut circuler sans précipitation et prendre le temps de s'arrêter.",
+  "Une vie culturelle concentrée : une galerie d'art contemporain, un musée consacré à l'islam en Australie et un mémorial de guerre.",
+  "Un aquarium, le V and L Aquarium, qui convient à une sortie en famille.",
+  "Une scène de cafés bien fournie, du café de spécialité à la pâtisserie portugaise.",
+  "Une cuisine du monde : persane, vietnamienne, indienne, portugaise ou internationale, à côté des grands classiques du burger."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture, les adresses précises et les tarifs ne figurent pas dans nos données : vérifiez-les avant de vous déplacer.",
+  "Pour un café du matin, Artiga Specialty Coffee, Extracted et Boundary Espresso sont des adresses spécialisées dans le café.",
+  "Casa Nata propose des spécialités portugaises, idéales pour goûter à une pause l'après-midi.",
+  "Pour un repas du soir différent, Str'eat Pho sert de la cuisine vietnamienne et Maryam Restaurant de la cuisine persane.",
+  "Si vous aimez la cuisine indienne, comparez Paradise Indian Restaurant et Everest Indian.",
+  "Pour un déjeuner rapide, Grill'd, Chew Burger et Burger Road proposent des burgers, et Fish On High des fish and chips.",
+  "Gardez de la place pour un dessert : Stathmos propose pâtisseries et gâteaux.",
+  "Le niveau général des prix est environ 18 % supérieur à celui de la France selon l'indice retenu : prévoyez votre budget en conséquence.",
+  "Emportez un vêtement imperméable si vous venez en octobre ou novembre, les mois les plus pluvieux."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et de l'aquarium, qui ne figurent pas dans nos données.",
+  "Venir en juin ou juillet sans prévoir fraîcheur et pluie : ce sont les mois où il pleut le plus souvent, avec 13 jours de pluie.",
+  "Limiter ses repas aux enseignes de restauration rapide : la ville propose une cuisine bien plus variée.",
+  "Calculer son budget comme en France : les prix sont environ 18 % plus élevés."
+ ],
+ "quand_partir": "Février est le mois le plus sec, avec 32 mm de pluie en moyenne et des températures maximales autour de 25,7 °C. Mars et décembre sont aussi agréables, avec des maximales proches de 24 °C. Octobre et novembre sont les mois les plus arrosés, avec plus de 110 mm de pluie chacun.",
+ "un_jour": [
+  "Matin : prenez un café à Artiga Specialty Coffee ou chez Extracted.",
+  "Matinée : visitez la galerie Gertrude Contemporary.",
+  "Déjeuner : arrêtez-vous à Str'eat Pho pour une soupe vietnamienne ou chez Maryam Restaurant pour la cuisine persane.",
+  "Après-midi : consacrez du temps au Islamic Museum of Australia, puis au War Memorial.",
+  "Soirée : dînez chez Brother Bon, qui propose une cuisine internationale, après une halte à l'V and L Aquarium si vous avez encore du temps."
+ ],
+ "trois_jours": [
+  "jour 1 : cafés et art contemporain. Commencez par Artiga Specialty Coffee, visitez la galerie Gertrude Contemporary, puis goûtez les pâtisseries portugaises de Casa Nata.",
+  "jour 2 : mémoire et cultures. Visitez le War Memorial et l'Islamic Museum of Australia, puis dînez chez Maryam Restaurant.",
+  "jour 3 : famille et cuisine variée. Passez la journée à l'V and L Aquarium, déjeunez de fish and chips chez Fish On High, puis terminez par un dessert chez Stathmos ou un dîner indien chez Paradise Indian Restaurant."
+ ],
+ "pour_qui": "Le voyageur curieux de culture contemporaine et de cuisine du monde, qui préfère les villes à taille humaine et les cafés de quartier.",
+ "date": "2026-12-09T16:27:53Z",
+ "modele": "claude-haiku-5-5"
+}

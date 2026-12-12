@@ -1,0 +1,40 @@
+{
+ "accroche": "Gerisek est une ville malaisienne d'environ 33 000 habitants, où les températures restent élevées toute l'année. Les données disponibles sont sobres, mais elles suffisent à préparer un séjour calme, en tenant compte des saisons de pluie.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 33 000 habitants, qui offre un cadre plus calme qu'une grande métropole.",
+  "Des températures maximales stables tout au long de l'année, entre 28,5 °C et 30,3 °C selon les mois.",
+  "Un niveau de prix nettement inférieur à celui de la France : l'indice est de 0,413, soit environ 41 % du niveau français.",
+  "Un point de départ pour découvrir la Malaisie à votre propre rythme, loin des itinéraires standardisés."
+ ],
+ "conseils": [
+  "Les données disponibles ne citent ni lieux ni adresses : renseignez-vous sur place ou auprès d'un office de tourisme avant de partir pour construire votre programme.",
+  "Prévoyez des vêtements légers et respirants, les maxima dépassant 28 °C presque toute l'année.",
+  "Emportez un parapluie ou un vêtement de pluie : les précipitations sont importantes en toutes saisons.",
+  "Organisez les visites en extérieur tôt le matin ou en fin de journée, pour éviter la chaleur de midi.",
+  "Hydratez-vous régulièrement et gardez toujours de l'eau sur vous lors des sorties.",
+  "Les données ne précisent pas le nombre de jours de pluie : une averse ne signifie pas forcément une journée perdue, mais il est sage de prévoir une marge dans votre programme.",
+  "Comparez les prix avant de réserver : l'indice général est bas, mais les tarifs varient selon les services.",
+  "Les données ne décrivent pas les transports : vérifiez les liaisons et leurs horaires avant votre départ."
+ ],
+ "a_eviter": [
+  "Partir en novembre ou décembre sans plan B pour la pluie, ces deux mois étant les plus arrosés de l'année.",
+  "Planifier des visites en extérieur en plein après-midi, aux heures les plus chaudes.",
+  "Établir un programme trop serré, sans marge pour s'adapter aux averses.",
+  "Estimer votre budget sur la base des prix français, qui sont nettement plus élevés que les prix locaux."
+ ],
+ "quand_partir": "Les mois les moins arrosés sont février (104 mm), janvier (154 mm) et mars (159 mm), tandis que novembre (260 mm) et décembre (230 mm) sont les plus pluvieux. Les températures maximales varient peu, de 28,5 °C en décembre à 30,3 °C en avril, si bien que la saison influence surtout la pluie.",
+ "un_jour": [
+  "Matin : flâner dans le centre-ville tôt, lorsque la chaleur reste supportable, et repérer sur place les lieux qui vous intéressent.",
+  "Midi : faire une pause à l'ombre et s'hydrater avant de reprendre les visites.",
+  "Début d'après-midi : visiter un ou deux sites choisis à l'avance, en privilégiant les espaces couverts si de fortes averses sont annoncées.",
+  "Fin de journée : profiter de la fraîcheur relative du soir pour une promenade et un dîner sur place."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier tour du centre-ville à pied, en fin de journée pour éviter la chaleur.",
+  "jour 2 : journée consacrée aux visites principales du matin, avec une pause prévue pendant les heures les plus chaudes.",
+  "jour 3 : journée plus souple, réservée aux découvertes à votre rythme et à une marge de sécurité en cas de pluie."
+ ],
+ "pour_qui": "Un voyageur curieux, à budget modéré, qui aime découvrir une ville de taille moyenne à son rythme et accepte de préparer lui-même son programme.",
+ "date": "2026-12-09T16:35:59Z",
+ "modele": "claude-haiku-5-5"
+}

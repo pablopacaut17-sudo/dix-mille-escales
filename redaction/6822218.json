@@ -1,0 +1,42 @@
+{
+ "accroche": "Motosu est une ville de la préfecture de Gifu, au Japon, née en 2004 de la fusion de plusieurs bourgs et d'un village. Elle se découvre au fil de ses nombreux parcs, de ses musées locaux et de ses sommets modestes.",
+ "pourquoi": [
+  "Vous y trouverez une quarantaine de parcs, du grand espace de Kumano Kōen aux petits jardins de quartier, ce qui en fait une ville à parcourir lentement.",
+  "Le musée folklorique de Motosu (本巣民俗資料館) offre un aperçu de la vie locale, loin des circuits habituels.",
+  "Le musée Kofun et kaki (古墳と柿の館) et le musée Fuyu-kaki no Sato (富有柿の里) s'intéressent à un territoire marqué par ses tombes anciennes et ses vergers de kakis, d'après leurs noms.",
+  "Les sommets de Yamaguchi-jōshi (山口城址) et d'Ōhirayama (大平山) permettent de quitter la plaine pour une courte marche.",
+  "Les prix y sont légèrement inférieurs à ceux de la France, avec un niveau évalué à environ 85 % du niveau français."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en japonais dans la plupart des cas : notez les caractères (漢字) plutôt que leur seule transcription, pour les montrer à un taxi ou à un passant.",
+  "Les horaires d'ouverture des musées et des restaurants ne sont pas connus ici : vérifiez-les avant de vous déplacer, car ils peuvent varier selon les jours.",
+  "Avec trente-trois parcs répertoriés, prévoyez une demi-journée pour en voir plusieurs sans précipitation, en choisissant ceux qui sont proches les uns des autres.",
+  "Le parc Kumano (熊野公園) et le parc Hotaru (本巣ほたる公園) sont de bons points de départ pour vous orienter dans la ville.",
+  "Pour le déjeuner, la liste comprend des restaurants de grillades comme Yakiniku Daimon (焼肉大門) et des restaurants japonais comme Washoku Otohime (和食処乙姫), ainsi que plusieurs cafés, dont Alice (アリス) et Blue Onion (ブルーオニオ).",
+  "Le café Nyanta (にゃんたカフェ) se prête à une pause entre deux visites ; comme pour les autres adresses, vérifiez l'ouverture le jour même.",
+  "Les dates de fermeture éventuelles des musées ne figurent pas dans les données : renseignez-vous à l'avance pour ne pas vous heurter à une porte close.",
+  "Le climat change nettement d'une saison à l'autre : emportez une veste légère en intersaison et des vêtements respirants en été."
+ ],
+ "a_eviter": [
+  "Ne prévoir qu'une seule visite pour toute la ville : les parcs sont nombreux et dispersés, et les vouloir tous voir en une journée conduit à la fatigue plus qu'à la découverte.",
+  "Partir en plein été sans protection : en juillet et août, les températures maximales moyennes dépassent 28 °C et juillet est le mois le plus arrosé avec 248 mm de pluie.",
+  "Compter sur la pluie comme un imprévu sans plan B : les mois de juin à septembre sont très arrosés, et les sorties en plein air deviennent alors moins agréables.",
+  "Négliger le froid de l'hiver : en janvier, la température maximale moyenne n'est que de 4,5 °C, ce qui impose des vêtements chauds pour les visites extérieures.",
+  "Arriver sans vérifier les adresses : la plupart des établissements ne sont pas accompagnés d'informations pratiques dans les données disponibles, donc contrôlez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Le printemps (avril-mai, avec des maximales de 16,6 à 21,7 °C) et l'automne (octobre-novembre, avec 20,3 °C en octobre puis 14,1 °C en novembre) offrent des températures douces pour parcourir les parcs. Juillet est le mois le plus pluvieux avec 248 mm, alors que février est le plus sec avec 93 mm. Les mois d'été sont très chauds, avec un maximum moyen de 29,3 °C en août.",
+ "un_jour": [
+  "Matin : commencez par le parc Kumano (熊野公園), puis rejoignez le sommet Yamaguchi-jōshi (山口城址) pour une courte visite.",
+  "Midi : déjeunez au restaurant Washoku Otohime (和食処乙姫) ou au restaurant Ruiji Yakiniku (ろばた焼丸金), qui figurent parmi les adresses répertoriées.",
+  "Début d'après-midi : visitez le musée folklorique de Motosu (本巣民俗資料館) pour découvrir l'histoire locale.",
+  "Fin d'après-midi : terminez par le parc Hotaru (本巣ほたる公園) avant de faire une pause au café Alice (アリス)."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourez les parcs de la ville, en commençant par le parc Kumano (熊野公園), puis le parc Chūō (中央公園) et le parc Usagi (うさぎ公園), et terminez la journée au parc Panda (パンダ公园).",
+  "Jour 2 : consacrez la journée aux musées, avec le musée folklorique de Motosu (本巣民俗資料館), le musée Kofun et kaki (古墳と柿の館) et le musée Fuyu-kaki no Sato (富有柿の里), puis déjeunez au Café Restaurant Colmar (カフェレストラン コルマール).",
+  "Jour 3 : montez au sommet Ōhirayama (大平山), puis descendez vers le parc Bunshu (文殊公園) avant de finir le séjour au restaurant Hiro (ひろ)."
+ ],
+ "pour_qui": "Ce séjour conviendra à un voyageur curieux de la vie ordinaire japonaise, qui aime flâner dans des parcs, visiter des musées locaux et découvrir une ville moins fréquentée, plutôt qu'un voyageur à la recherche de monuments célèbres.",
+ "date": "2026-12-09T16:39:24Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Pingjin est une ville de taille modeste, d'environ 55 000 habitants, où le rythme semble plus calme que dans les grandes métropoles chinoises. Les données disponibles sont sobres, mais elles dessinent une destination à découvrir à pied, en saison douce, avec un budget contenu.",
+ "pourquoi": [
+  "L'échelle humaine de la ville, avec environ 55 000 habitants, permet de se repérer sans effort et de flâner sans itinéraire rigide.",
+  "Les prix sont en moyenne environ 38 % inférieurs à ceux de la France, ce qui rend le séjour plus accessible.",
+  "Les saisons sont nettement tranchées : des hivers frais, autour de 10 °C en moyenne, et des étés chauds, avec plus de 30 °C en juillet et août.",
+  "Le printemps et l'automne offrent des températures agréables et des précipitations plus modérées, propices aux longues marches."
+ ],
+ "conseils": [
+  "Avant de réserver, confirmez l'orthographe exacte du nom et la région où se situe la ville, car les données dont nous disposons ne permettent pas de la localiser précisément.",
+  "Notez l'adresse de votre hébergement en caractères chinois, pour la montrer aux chauffeurs de taxi ou aux personnes que vous croiserez.",
+  "Votre budget quotidien pourra être sensiblement plus léger qu'en France, les prix étant en moyenne environ 38 % inférieurs.",
+  "Emportez un parapluie ou un vêtement imperméable si vous venez entre mai et octobre, période où les pluies sont les plus abondantes.",
+  "En été, planifiez les sorties importantes tôt le matin ou en fin d'après-midi, les maxima moyens dépassant 28 °C de juin à septembre.",
+  "En hiver, prévoyez des couches chaudes pour les soirées, car les températures maximales moyennes restent autour de 10 °C en décembre et janvier.",
+  "Choisissez un hébergement proche du centre pour limiter les trajets, la ville étant de taille modeste.",
+  "Les mois de janvier et de décembre sont les plus secs, avec environ 18 mm de pluie : c'est une option à considérer si vous supportez le froid."
+ ],
+ "a_eviter": [
+  "Réserver sans vérifier le nom et la région de la ville, ce qui risque de vous faire arriver au mauvais endroit.",
+  "Venir en juillet ou en août sans protection contre la chaleur, ces mois étant parmi les plus chauds et les plus arrosés.",
+  "Sous-estimer la fraîcheur de l'hiver et partir avec des vêtements trop légers, les maxima moyens tournant autour de 10 °C.",
+  "Planifier des sorties en plein air sous la pluie en juin, mois le plus arrosé avec environ 190 mm de précipitations."
+ ],
+ "quand_partir": "Mars et novembre allient des températures modérées, autour de 17 à 18 °C en mars et de 16 °C en novembre, et des précipitations inférieures à 60 mm. Avril reste agréable avec environ 23 °C, mais les pluies s'intensifient nettement à partir de mai, et juin à septembre sont les mois les plus arrosés.",
+ "un_jour": [
+  "Matin, avant la chaleur : marche dans le quartier où vous logez pour prendre vos repères et repérer les commerces ouverts.",
+  "Midi : déjeuner dans une adresse repérée sur place, de préférence à l'écart des axes les plus fréquentés, selon votre budget.",
+  "Après-midi : déambulation libre dans le centre, en privilégiant les heures les plus fraîches si vous êtes en été.",
+  "Fin de journée : retour à l'hébergement avant les averses fréquentes de la saison humide, ou dîner dans un quartier proche."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première promenade dans le quartier de votre hébergement pour vous orienter, puis dîner à proximité.",
+  "jour 2 : journée d'exploration à pied du centre, en alternant pauses à l'ombre et temps libre, avec un plan de repli en cas de pluie.",
+  "jour 3 : matinée libre pour revenir sur les endroits qui vous ont plu, puis préparation du départ en tenant compte des horaires de transport à confirmer sur place."
+ ],
+ "pour_qui": "Le voyageur curieux et autonome, à l'aise pour découvrir une ville à son rythme sans programme touristique balisé, et qui apprécie un budget modéré.",
+ "date": "2026-12-09T12:00:11Z",
+ "modele": "claude-haiku-5-5"
+}

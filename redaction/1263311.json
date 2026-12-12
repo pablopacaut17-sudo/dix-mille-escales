@@ -1,0 +1,41 @@
+{
+ "accroche": "Mau est une ville indienne d'environ 246 000 habitants, où le voyageur croise surtout une vie urbaine ordinaire, loin des codes d'une destination touristique. Elle se visite plus facilement pendant la saison fraîche, de novembre à février, quand les températures restent supportables.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec une vie quotidienne visible dans la rue, pour qui veut voir l'Inde au rythme de ses habitants.",
+  "Un budget modeste : selon les données disponibles, le niveau de prix y est d'environ 30 % de celui de la France.",
+  "Des hivers doux, avec des maximales d'environ 23 °C en décembre et en janvier, qui rendent les journées de marche agréables.",
+  "Un contraste saisonnier marqué, qui offre des ambiances très différentes selon le mois de visite."
+ ],
+ "conseils": [
+  "Privilégiez novembre, décembre, janvier ou février : les maximales y restent entre 23 et 28 °C et les pluies sont faibles.",
+  "De juillet à septembre, la mousson concentre l'essentiel des précipitations ; prévoyez un vêtement imperméable et des chaussures qui sèchent vite.",
+  "En avril, mai et juin, les maximales dépassent 40 °C : sortez tôt le matin ou en fin de journée, et gardez de l'eau sur vous.",
+  "Malgré des prix bas, comparez les tarifs avant d'accepter une prestation, surtout pour les transports et l'hébergement.",
+  "Prévoyez de la monnaie en petites coupures pour les achats du quotidien, plus pratique dans une ville de cette taille.",
+  "Demandez à votre hébergement les adresses utiles, les horaires des commerces et les moyens de transport : ces informations ne figurent pas dans les données dont nous disposons.",
+  "Emportez un chapeau et une protection solaire toute l'année, les températures étant élevées même en hiver certains jours.",
+  "Gardez une marge dans votre programme : une ville qui se découvre à pied demande du temps pour se repérer."
+ ],
+ "a_eviter": [
+  "Venir en pleine mousson, de juin à septembre, sans plan de repli pour les journées pluvieuses.",
+  "Programmer des sorties en plein après-midi en avril, mai ou juin, quand les maximales avoisinent ou dépassent 40 °C.",
+  "Se fier uniquement au niveau de prix général pour établir son budget, sans vérifier les tarifs sur place.",
+  "Partir sans avoir vérifié les informations pratiques, car les horaires et les accès ne sont pas détaillés dans les faits disponibles."
+ ],
+ "quand_partir": "Novembre, décembre, janvier et février sont les mois les plus confortables, avec des maximales entre 23 et 28 °C et peu de pluie. Mars et octobre restent possibles, mais la chaleur monte vite au printemps, avec plus de 40 °C de avril à juin. De juin à septembre, les pluies sont abondantes, avec un pic de 285 mm en juillet.",
+ "un_jour": [
+  "Matin, avant la chaleur : marche à pied dans le centre-ville pour observer le rythme de la journée et repérer les axes principaux.",
+  "Fin de matinée : pause dans un lieu de restauration choisi sur place, de préférence sur recommandation de votre hébergement.",
+  "Début d'après-midi : repos à l'ombre ou à l'intérieur, les heures les plus chaudes étant à éviter en saison sèche et pré-mousson.",
+  "Fin d'après-midi : reprise des balades, quand la température baisse, pour profiter de la vie de quartier.",
+  "Soirée : retour à l'hébergement en fin de journée, en vérifiant au préalable l'itinéraire et les moyens de transport."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et repérage à pied du quartier où vous logez, avec une première sortie en fin de journée.",
+  "Jour 2 : exploration du centre-ville le matin, en privilégiant les déplacements à pied, puis temps libre l'après-midi pour se reposer.",
+  "Jour 3 : sortie plus libre, consacrée aux lieux qui vous ont le plus intéressé, avec une marge pour les imprévus et les déplacements."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux de la vie urbaine ordinaire, à l'aise avec l'imprévu et prêt à adapter son programme au climat et au rythme local.",
+ "date": "2026-12-09T07:25:29Z",
+ "modele": "claude-haiku-5-5"
+}

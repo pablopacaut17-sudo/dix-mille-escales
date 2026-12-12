@@ -1,0 +1,42 @@
+{
+ "accroche": "Haramachi est une petite ville japonaise d'environ 20 000 habitants, où l'on prend le temps entre zoo, parcs et sommet. Ses restaurants, de la cuisine japonaise au ramen en passant par un café et un pub, permettent de découvrir la vie locale sans précipitation.",
+ "pourquoi": [
+  "Le zoo Tobe (愛媛県立とべ動物園) est l'un des lieux les plus connus de la ville et convient bien à une sortie en famille.",
+  "Plusieurs parcs se succèdent, du parc Tsutanigaike (通谷池公園) au parc de la Préfecture d'Ehime (愛媛県総合運動公園), ce qui permet de varier les promenades.",
+  "Le sommet Ōtomoyama (大友山) offre une balade à la découverte des paysages alentour.",
+  "L'offre de restauration est variée, avec des restaurants japonais, un restaurant de ramen, une enseigne de restauration rapide et un café.",
+  "Selon l'indice fourni, les prix sont à environ 85 % du niveau français, ce qui rend le séjour relativement abordable."
+ ],
+ "conseils": [
+  "Dans une ville de cette taille, les restaurants et sites ne sont pas toujours signalés en français : préparez les noms en japonais (par exemple 和風料理 開花亭 ou らーめん萬楽　南高井店) pour les montrer sur place.",
+  "Vérifiez les horaires du zoo et des restaurants avant de partir, car les données disponibles ne les précisent pas.",
+  "Le restaurant 真砂家 砥部本店 et le restaurant 開花亭 sont de bons choix pour goûter à la cuisine japonaise traditionnelle.",
+  "Pour une pause plus légère, le café 三日月とカフェ est situé dans la ville et se prête bien à un arrêt entre deux visites.",
+  "Le parc 砥部町陶街道ゆとり公園 porte un nom qui évoque la céramique : c'est une bonne occasion de flâner dans un cadre calme.",
+  "Prévoyez des vêtements imperméables si vous venez en été, la saison la plus pluvieuse s'étendant de juin à août.",
+  "Les restaurants de la liste sont variés en ambiance : certains sont plutôt familiaux, d'autres plus tranquilles, à choisir selon votre humeur du moment.",
+  "Prenez le temps de passer d'un parc à l'autre : la ville se découvre plus facilement à pied ou en petite balade qu'en enchaînant les visites."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans préparation : juillet affiche en moyenne 28 °C et 268 mm de pluie, avec de fortes chaleurs et des averses marquées.",
+  "Se fier uniquement aux horaires habituels : vérifiez l'ouverture du zoo et des restaurants avant de vous déplacer.",
+  "Supposer que tous les menus sont traduits en français ou en anglais : munissez-vous des noms et des descriptions en japonais.",
+  "Sous-estimer la fraîcheur de l'hiver : en janvier, la température maximale moyenne n'atteint que 8,9 °C.",
+  "Vouloir tout voir en une seule journée : entre le zoo, les parcs et le sommet, mieux vaut répartir les visites."
+ ],
+ "quand_partir": "Le printemps (avril-mai) et l'automne (octobre-novembre) offrent des températures maximales agréables, entre 17 °C et 22 °C environ, avec moins de pluie que pendant l'été. Juillet et août sont les mois les plus chauds, avec près de 30 °C en août, tandis que janvier et décembre restent frais, avec des maximales autour de 9 à 11 °C.",
+ "un_jour": [
+  "Matinée : visite du zoo Tobe (愛媛県立とべ動物園), en prenant le temps de flâner.",
+  "Déjeuner : cuisine japonaise au restaurant 和風料理 開花亭 ou au restaurant 真砂家 砥部本店.",
+  "Après-midi : promenade au parc Tsutanigaike (通谷池公園) pour une pause au calme.",
+  "Fin de journée : arrêt au café 三日月とカフェ ou dîner au restaurant SKY GARDEN."
+ ],
+ "trois_jours": [
+  "Jour 1 : Journée au zoo Tobe (愛媛県立とべ動物園), déjeuner au restaurant 和風料理 開花亭, puis soirée au restaurant クラブハウス夢屋 ou au pub シャルマン.",
+  "Jour 2 : Visite des parcs, avec le parc de la Préfecture d'Ehime (愛媛県総合運動公園), le jardin オアシスガーデン et le parc Tsutanigaike (通谷池公園), avec déjeuner au restaurant 豚太郎砥部店.",
+  "Jour 3 : Montée vers le sommet Ōtomoyama (大友山), puis détente au parc 砥部町陶街道ゆとり公園 et dernier repas au restaurant あこう ou au restaurant らーめん萬楽　南高井店."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment les petites villes calmes, les balades en plein air et la cuisine locale, notamment les familles et les amateurs de nature.",
+ "date": "2026-12-09T23:45:04Z",
+ "modele": "claude-haiku-5-5"
+}

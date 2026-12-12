@@ -1,0 +1,41 @@
+{
+ "accroche": "Bắc Từ Liêm est l'un des districts urbains de Hanoï, au cœur de la région du delta du Fleuve Rouge, avec plus de 340 000 habitants. On y trouve une vingtaine de parcs, jardins et mémoriaux, ainsi que de nombreux cafés où flâner entre deux visites.",
+ "pourquoi": [
+  "Le district est formé en 2013 à partir d'un territoire qui appartenait à la province de Hà Tây avant son rattachement à Hanoï en 2008, ce qui donne à la visite un ancrage historique récent.",
+  "La densité de parcs et de jardins, de Công viên Hòa Bình à la Vườn Thực vật Hà Nội, en fait un bon endroit pour respirer entre deux déplacements en ville.",
+  "Plusieurs mémoriaux de martyrs (Liệt sĩ) et le monument de la Trận địa tên lửa Chèm permettent de comprendre l'histoire militaire et locale du secteur.",
+  "Le Vườn Chuối, classé comme site archéologique, et le musée H6 - Nhà truyền thống offrent un regard plus précis sur le passé de la région.",
+  "Le niveau des prix est nettement plus bas qu'en France : selon l'indicateur fourni, il atteint environ 38 % du niveau français."
+ ],
+ "conseils": [
+  "Le district est avant tout un quartier de vie urbaine plutôt qu'un site touristique concentré : prévoyez de vous déplacer d'un lieu à l'autre et gardez du temps pour les pauses.",
+  "Les noms des lieux sont donnés en vietnamien ; notez-les avec leur orthographe exacte pour les montrer à un chauffeur ou les rechercher sur une carte.",
+  "La culture du café est très présente : on compte une vingtaine d'adresses listées, du café classique au bubble tea, comme Quận Cafe, Trà sữa lofi ou Highlands Coffee.",
+  "Pour un repas typiquement local, la Quán bánh xèo Thanh Nga et le Phở Thái Tử proposent cuisine régionale et soupes de nouilles.",
+  "Les restaurants de viande y sont variés : le Nhà Hàng King BBQ mêle barbecue, cuisine coréenne et sushis, tandis que le quán thịt bò Wagyu propose une cuisine japonaise.",
+  "Dans le parc du Vườn Thực vật Hà Nội comme dans les jardins de Vườn hoa Đặng Thuỳ Trâm, les allées sont l'occasion de voir la vie de quartier le matin ou en fin de journée.",
+  "Les parcs des ensembles résidentiels de Vân Canh (A, B et C) sont plus calmes que les grands espaces verts et conviennent à une promenade tranquille.",
+  "Évitez de planifier des visites en plein air aux heures les plus chaudes et prévoyez une protection contre la pluie, surtout en été."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les lieux sont dispersés sur un vaste district et les trajets prennent du temps.",
+  "Visiter les parcs et sites archéologiques en plein été sans protection : les températures moyennes maximales dépassent 31 °C de mai à septembre.",
+  "Partir sans parapluie entre juin et septembre, période où les précipitations sont les plus fortes et où l'on compte 20 à 25 jours de pluie par mois.",
+  "Se fier uniquement aux noms français : la plupart des lieux ne sont indiqués qu'en vietnamien dans les données disponibles."
+ ],
+ "quand_partir": "Les mois de décembre à février sont les plus frais (tmax entre 21 et 22 °C) et les plus secs, avec 18 à 68 mm de pluie mensuelle. Mars et avril sont plus doux, avec des maximales autour de 26 à 30 °C et des pluies encore modérées. Juin à septembre sont très chauds et très arrosés, septembre étant le mois le plus pluvieux avec 385 mm.",
+ "un_jour": [
+  "Matin : promenade au Công viên Hòa Bình, puis visite du Vườn Hoa Hữu Nghị.",
+  "Midi : déjeuner à la Quán bánh xèo Thanh Nga ou au Phở Thái Tử.",
+  "Début d'après-midi : visite du Vườn Thực vật Hà Nội.",
+  "Fin d'après-midi : pause café à Trà chanh Bụi Phố ou au Highlands Coffee, puis dîner au Nhà Hàng King BBQ."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des espaces verts, avec le Công viên Hòa Bình, la Vườn Hoa Hữu Nghị, la Vườn Thực vật Hà Nội et le Vườn hoa Đặng Thuỳ Trâm, puis une pause au Quận Cafe.",
+  "Jour 2 : hommage et histoire, avec le Đài tưởng niệm Liệt sĩ Phú Diễn, le Mémorial de Vân Canh, le Vườn Chuối, le Trận địa tên lửa Chèm et le musée H6 - Nhà truyền thống, suivi d'un dîner à la Nha Hang Nhat Nuong.",
+  "Jour 3 : vie de quartier et gastronomie, avec la promenade dans les parcs du Mai Dịch (Công viên Mai Dịch et Công viên Nghĩa trang Mai Dịch), le Center Musical Park, le déjeuner au Phở Thái Tử et une dernière halte au Cà Phê Tom ou au cafe Việt."
+ ],
+ "pour_qui": "Ce district s'adresse aux voyageurs curieux de la vie urbaine vietnamienne, amateurs de parcs, d'histoire locale et de cafés, qui préfèrent découvrir un quartier au rythme de la vie quotidienne plutôt qu'une ville de monuments.",
+ "date": "2026-12-07T02:33:50Z",
+ "modele": "claude-haiku-5-5"
+}

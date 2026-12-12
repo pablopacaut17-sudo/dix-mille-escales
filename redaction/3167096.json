@@ -1,0 +1,43 @@
+{
+ "accroche": "Sassari, la deuxième ville de Sardaigne, se visite à pied, entre cathédrale, ruelles médiévales et places animées. Son identité tient autant à son dialecte, proche du toscan, qu'à ses fêtes populaires.",
+ "pourquoi": [
+  "Le centre historique se découvre à pied, avec les demeures de l'ancienne Platha, dont le cours Victor-Emmanuel occupe aujourd'hui l'axe nord-sud.",
+  "Les musées réunissent des collections très variées, des vestiges préhistoriques du musée Sanna aux œuvres du XXe siècle de la pinacothèque et au musée ethnographique Francesco Bande.",
+  "La ville a une histoire médiévale riche : commune libre dès 1294, elle a conservé l'Albergo Cittadino et le palais communal.",
+  "La Cavalcata Sarda, avec ses costumes traditionnels venus de nombreux villages de l'île, offre un aperçu vivant des traditions sardes.",
+  "Sassari est une bonne base pour découvrir le nord de la Sardaigne, avec ses nuraghe et ses vestiges romains."
+ ],
+ "conseils": [
+  "Commencez par le musée archéologique Giovanni Antonio Sanna : il permet de situer les nuraghe, les vestiges romains et le ziggurat du mont d'Accodi avant de parcourir la ville.",
+  "Prévoyez de la marche dans les ruelles étroites et tortueuses du centre, qui conservent le tracé de l'ancienne enceinte.",
+  "Visitez la cathédrale San Nicola et l'église San Antonio Abate, deux repères du patrimoine religieux de la ville.",
+  "Le Teatro civico se trouve près de l'ancienne place de la Commune, là où s'élevaient l'hôtel de ville et ses environs.",
+  "Au musée de la Frumentaria, vous trouverez un autre espace muséal installé dans un bâtiment ancien.",
+  "Dans les parcs de la ville, comme le parc de Monserrato ou la Piazza Moti Antifeudali, la pause est facile entre deux visites.",
+  "Pour déjeuner à la sarde, le Tie Break et la Trattoria L'Assassino proposent une cuisine régionale ; SAMADRIGHE et Il Civico ajoutent une carte italienne et régionale.",
+  "Pour une glace, la Gelateria Slurp est sur la liste des adresses à essayer.",
+  "Les prix sont un peu inférieurs à ceux de la France (indice 0,901 par rapport à la France), ce qui rend les repas et les visites confortables pour un budget modéré."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : juillet est le mois le plus chaud, avec une température maximale moyenne de 30,9 °C, et la visite des sites en extérieur demande de l'anticipation.",
+  "Chercher la langue sarde dans la rue : le parler local est le sassarais, un dialecte toscan très différent du sarde.",
+  "Négliger la Cavalcata Sarda si vous êtes là à la fin du printemps : son défilé se tient le dimanche matin, et tout le centre s'anime ensuite.",
+  "Confondre les sites romains : les aqueducs de Predda Niedda, Pala di Carru et Pischina sont des sites archéologiques distincts, à voir séparément."
+ ],
+ "quand_partir": "Le printemps et l'automne offrent des températures maximales moyennes agréables, de 18,8 °C en avril à 22,9 °C en mai et de 22,0 °C en octobre. L'été est le plus chaud (30,9 °C en juillet), tandis que novembre est le mois le plus arrosé, avec 89 mm de pluie en moyenne.",
+ "un_jour": [
+  "Matin : visite du musée archéologique Giovanni Antonio Sanna, pour découvrir les témoignages du néolithique et les nuraghe.",
+  "Mi-journée : déjeuner au Tie Break ou à la Trattoria L'Assassino, pour goûter la cuisine régionale.",
+  "Début d'après-midi : promenade dans le centre, du cours Victor-Emmanuel à la Piazza d'Italia, en passant par la Fontana del Rosello.",
+  "Fin d'après-midi : visite de la cathédrale San Nicola et de l'église San Antonio Abate.",
+  "Soirée : pause glacée à la Gelateria Slurp, puis dîner à Il Civico."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au musée Sanna, puis promenade dans le centre historique (cours Victor-Emmanuel, Piazza d'Italia, Fontana del Rosello) ; après-midi à la cathédrale San Nicola et à l'église San Antonio Abate.",
+  "jour 2 : visite de la pinacothèque nationale et du musée d'art du XXe et du XXIe siècle, du musée ethnographique Francesco Bande et du musée de la Frumentaria ; soirée au Teatro civico si une programmation vous intéresse.",
+  "jour 3 : découverte du patrimoine militaire et médiéval, avec la Casa Farris, le Palazzo Re Enzo, la Colonna Mariana et la Barbacane du château aragonais, puis une dernière pause dans les parcs, comme le Parco di Monserrato."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de traditions populaires, qui aime marcher dans une ville à taille humaine et découvrir la Sardaigne hors des plages.",
+ "date": "2026-12-09T09:57:23Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Puli est une ville taïwanaise d'environ 86 000 habitants, où l'on peut combiner sommets, parcs et musées consacrés à l'artisanat. Entre deux randonnées, on y goûte une cuisine variée, des raviolis aux pâtisseries traditionnelles.",
+ "pourquoi": [
+  "Les sommets sont nombreux et variés, de 虎子山 et 培亭山 à 犁頭尖山 et 牛眠山, ce qui permet de choisir selon son envie de marche.",
+  "Les musées sont d'esprit très différent : un musée du travail du bois (敲敲木工房), un musée des insectes (木生昆蟲博物館) et un musée de la laque (龍南漆器博物館).",
+  "Un monument marque le centre géographique de Taïwan (台灣地理中心碑), avec le parc voisin (中心碑公園) pour une pause tranquille.",
+  "Les parcs urbains sont nombreux, de 仁愛公園 à 長壽公園 en passant par 泰安公園, pour une flânerie calme.",
+  "La table est variée : cuisine hakka au restaurant 亞卓鄉土客家菜, ramen au 橫濱拉麵, nouilles au bœuf au 青島水餃牛肉麵, et pâtisseries traditionnelles chez 古記‧一誠堂餅行."
+ ],
+ "conseils": [
+  "Beaucoup de noms de sommets, de musées et de restaurants ne figurent qu'en chinois dans nos sources : notez les caractères ou montrez-les à votre hôte pour vous faire comprendre.",
+  "Pour les sommets, prévoyez de l'eau et des chaussures adaptées, et partez tôt pour profiter de la fraîcheur du matin.",
+  "Le belvédère 埔里市景色 et le 觀景平台 sont de bons endroits pour embrasser la ville d'un regard, en fin de journée.",
+  "Les parcs se prêtent bien à une pause entre deux visites ; prévoyez-y une halte plutôt que de les traverser en hâte.",
+  "Pour un petit déjeuner sur le pouce, 珍愛早餐店 et 享便宜 sont des adresses simples ; pour un brunch, A-bao阿寶 埔里四維店.",
+  "Les火鍋 (hotpot) se partagent à plusieurs : 鬲饕火鍋店, 惹鍋埔里店 et 小鼎火鍋 conviennent bien à un dîner de groupe.",
+  "Pour un dessert, le glacier Feeling18 propose de la glace italienne, et 古記‧一誠堂餅行 vend des gâteaux traditionnels comme les 鳳梨酥 et les 發糕.",
+  "Si vous voulez voir le site de vol libre, renseignez-vous sur place auprès du 飛行傘報到處 avant de vous y rendre."
+ ],
+ "a_eviter": [
+  "Ne pas planifier de randonnées pendant la saison des pluies (mai à septembre), où les précipitations sont les plus fortes.",
+  "Ne pas entreprendre plusieurs sommets dans la même journée sans marge de temps.",
+  "Ne pas se fier à des horaires supposés : vérifiez-les sur place pour les musées, parcs et restaurants.",
+  "Ne pas s'aventurer dans les ruines (廢墟) sans précaution ni sans avoir vérifié l'accès.",
+  "Ne pas oublier que la plupart des menus et des enseignes sont en chinois ; prévoyez un moyen de traduction."
+ ],
+ "quand_partir": "Les mois les plus secs sont décembre à février, avec 69 à 75 mm de pluie et des maxima autour de 15 à 17 °C, fraîcheur idéale pour les sommets. De mai à septembre, les pluies sont les plus fortes, jusqu'à 327 mm en août, pour des maxima de 24 à 26 °C. Mars-avril et octobre-novembre offrent un compromis, avec des maxima de 19 à 22 °C et des pluies modérées.",
+ "un_jour": [
+  "Matin : montez au sommet 培亭山 ou 虎子山 (Sommet) en partant tôt.",
+  "Midi : déjeunez au restaurant 亞卓鄉土客家菜 (cuisine régionale hakka).",
+  "Après-midi : visitez le musée 敲敲木工房 (Musée) puis le site 廣興紙寮 (Site à voir).",
+  "Fin de journée : profitez de la vue depuis le belvédère 埔里市景色 (Belvédère), puis dînez chez 三樂餐廳 (cuisine chinoise)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visitez le 台灣地理中心碑 (Mémorial) et le parc 中心碑公園 (Parc), déjeunez au 青島水餃牛肉麵 (nouilles au bœuf), puis flânez au 仁愛公園 (Parc).",
+  "Jour 2 : explorez le 龍南漆器博物館 (Musée) et le 木生昆蟲博物館 (Musée), visitez le 大馬璘遺址文化園區 (Parc), et terminez par un dîner en groupe au 鬲饕火鍋店 (hotpot).",
+  "Jour 3 : randonnée vers le 犁頭尖山 (Sommet) ou le 牛眠山 (Sommet), pause au 觀景平台 (Belvédère), petit déjeuner au 珍愛早餐店 avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'artisanat et de nature, qui aime marcher, goûter aux cuisines locales et prendre son temps plutôt que de suivre un programme serré.",
+ "date": "2026-12-09T10:09:44Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Sugita est un établissement humain d'environ 21 300 habitants, où l'on découvre une vie de quartier à travers ses restaurants de ramen, ses cafés et ses petits musées. Entre sommets, belvédères, vestiges de résidences seigneuriales et cuisine variée, c'est une étape qui se savoure à pied, au rythme de la journée.",
+ "pourquoi": [
+  "Une offre culturelle de proximité, avec un musée des sciences consacré à l'espace pour les enfants (はまぎんこども宇宙科学館) et un ancien laboratoire d'analyses transformé en musée (旧細菌検査室).",
+  "Un passé local lisible sur le terrain : les sites de résidences de seigneurs locaux (陣屋跡) de Morima et de Mamiya ainsi que les ruines de Nobemido (能見堂跡).",
+  "Des sommets accessibles et plusieurs points de vue, comme Kōjinyama (荒神山), Shimizuzakayama (清水坂山), Enkaizan (円海山), le belvédère Miharashidai (見晴台) et le belvédère Kitadai (北台展望台).",
+  "Une cuisine très variée pour un quartier de cette taille : ramen, sushis, cuisine chinoise, curry, glaces, cafés et pâtisseries.",
+  "Des prix sensiblement plus bas qu'en France, avec un niveau de prix d'environ 15 % inférieur à celui de la France selon l'indice fourni."
+ ],
+ "conseils": [
+  "Organisez votre journée par type de lieu plutôt que par ordre d'apparition : musées le matin ou en fin d'après-midi, sommets et belvédères en milieu de journée quand la lumière est bonne.",
+  "Les ramen sont très représentés ici : comparez plusieurs adresses, comme ラーメン杉田家, ラーメン 赤ひげ, カマリヤ大将 ou がんこ亭氷取沢本店, plutôt que de vous limiter à une seule.",
+  "Les horaires ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de chaque établissement avant de programmer une visite.",
+  "Pour une pause sans dépense, le parc 笹下四丁目第二公園 est un bon endroit pour souffler entre deux visites.",
+  "Le café Komeda (コメダ珈琲店) couvre un large éventail, du petit-déjeuner aux pâtisseries et aux hot-dogs, ce qui en fait une bonne option pour un début de matinée ou une pause l'après-midi.",
+  "En été, les températures moyennes maximales dépassent 28 °C de juillet à août : prévoyez de l'eau et faites les montées tôt le matin ou en fin de journée.",
+  "Les mémoriaux 記念碑 et 鎮魂 demandent un comportement calme et respectueux ; ils se visitent naturellement entre deux lieux historiques.",
+  "Gardez le bon réflexe de consulter les prévisions du jour avant une randonnée vers les sommets, surtout en automne où les précipitations sont les plus fortes."
+ ],
+ "a_eviter": [
+  "Planifier un programme de montagne en septembre ou octobre sans plan B, car ce sont les mois les plus arrosés (environ 215 à 222 mm de pluie).",
+  "Enchaîner les sommets en plein été, lorsque les maximales moyennes atteignent 28 à 30 °C en juillet et août.",
+  "Concentrer toutes ses visites sur un seul jour sans tenir compte des horaires, qui ne figurent pas dans les données disponibles.",
+  "Passer les mémoriaux en vitesse sans prendre le temps de les regarder, alors qu'ils appellent une attitude recueillie.",
+  "Ne goûter qu'un seul type de cuisine : le choix est large entre ramen, sushis, cuisine chinoise et plats occidentaux, et la diversité fait partie de l'intérêt de la ville."
+ ],
+ "quand_partir": "Les mois de novembre et d'avril-mai offrent les températures les plus agréables, avec des maximales moyennes entre 15 et 22 °C et des précipitations modérées (environ 97 mm en novembre, 129 à 142 mm en avril-mai). Janvier et février sont les plus secs mais aussi les plus froids, avec des maximales autour de 7 à 8 °C. Les données ne donnent pas le nombre de jours de pluie, donc les précipitations en millimètres sont le seul indicateur disponible.",
+ "un_jour": [
+  "Matin : montée vers Kōjinyama (荒神山) ou Shimizuzakayama (清水坂山), en vérifiant la météo avant le départ.",
+  "Midi : déjeuner de ramen chez ラーメン杉田家 ou de sushis chez 奴寿司.",
+  "Début d'après-midi : visite du musée はまぎんこども宇宙科学館 ou du musée 旧細菌検査室.",
+  "Fin d'après-midi : pause au belvédère 見晴台 ou 北台展望台 pour profiter de la vue.",
+  "Soirée : dîner de cuisine chinoise chez 中国料理 みなみ ou de cuisine japonaise chez さかえや食堂."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et parc. Matinée à はまぎんこども宇宙科学館, puis 旧細菌検査室 l'après-midi, et pause au parc 笹下四丁目第二公園 en fin de journée.",
+  "Jour 2 : sites historiques. Visite de 森間宮陣屋跡 et de 間宮氏氷取沢陣屋跡（磯子区NO.56遺跡）, puis les ruines de 能見堂跡, avec un temps de recueillement devant la 記念碑 et le 鎮魂.",
+  "Jour 3 : sommets et belvédères. Montée vers 円海山 ou 清水坂山, suivie de la vue depuis 見晴台 et 北台展望台, avec un repas de ramen ou de sushis à votre convenance."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier japonaise, qui aime les musées de proximité, les belvédères et la cuisine variée, et qui préfère les découvertes à pied à un programme chargé.",
+ "date": "2026-12-09T23:22:50Z",
+ "modele": "claude-haiku-5-5"
+}

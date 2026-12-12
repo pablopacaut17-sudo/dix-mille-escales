@@ -1,0 +1,41 @@
+{
+ "accroche": "Mokameh est une ville indienne d'environ 60 700 habitants, à découvrir à l'échelle humaine, loin des grands circuits. Ses saisons contrastées, entre chaleurs sèches et mousson marquée, en dessinent le rythme.",
+ "pourquoi": [
+  "Une ville de taille moyenne, où le quotidien local se laisse observer de près.",
+  "Un coût de la vie bas : l'indice fourni place les prix à environ 30 % du niveau français.",
+  "Un hiver nettement plus doux, de novembre à février, avec des maxima moyens entre 23 et 28 °C et très peu de pluie.",
+  "Un contraste saisonnier fort, qui permet de voir la ville à la saison des pluies, de juin à septembre.",
+  "Une destination pour voyageurs qui aiment préparer peu et découvrir sur place, puisque les données disponibles ne listent aucun site précis."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent ni monuments, ni musées, ni adresses : renseignez-vous sur place, auprès de votre hébergement ou des habitants, pour repérer ce qui mérite une visite.",
+  "Prévoyez un budget modeste : selon l'indice fourni, les prix sont environ 30 % de ceux pratiqués en France, mais vérifiez les tarifs au cas par cas.",
+  "Privilégiez la saison fraîche, de novembre à février, pour marcher et sortir en journée dans de bonnes conditions.",
+  "Dès le printemps, emportez de l'eau et protégez-vous du soleil : en avril et mai, les maxima moyens dépassent 40 °C.",
+  "Pendant la mousson, de juin à septembre, prévoyez un imperméable et gardez des itinéraires souples, car juillet cumule en moyenne 277 mm de pluie.",
+  "Organisez vos sorties tôt le matin ou en fin de journée, en particulier lorsque la chaleur est forte.",
+  "Si possible, faites-vous accompagner ou renseigner par une personne parlant votre langue, pour mieux comprendre le fonctionnement local."
+ ],
+ "a_eviter": [
+  "Venir en pleine chaleur, d'avril à juin, quand les maxima moyens atteignent 40 à 41,6 °C.",
+  "Programmer des sorties en plein après-midi pendant la saison chaude.",
+  "Sous-estimer la mousson : juin et juillet cumulent en moyenne 154 et 277 mm de pluie, ce qui peut perturber les déplacements.",
+  "Bâtir un itinéraire rigide sans vérifier sur place les lieux ouverts et accessibles, faute de repères documentés ici."
+ ],
+ "quand_partir": "Les normales favorisent la période de novembre à février, avec des maxima moyens de 23 à 28 °C et des pluies très faibles, à 2 mm en novembre comme en décembre. Mars et avril deviennent vite chauds, puis la mousson de juin à septembre apporte des précipitations abondantes, jusqu'à 277 mm en juillet. Les données fournies ne précisent pas le nombre de jours de pluie.",
+ "un_jour": [
+  "Tôt le matin : sortez avant la chaleur pour explorer les rues à pied, le moment le plus agréable de la journée.",
+  "Milieu de matinée : prenez le temps d'observer la vie locale et d'échanger avec les habitants, le meilleur moyen de repérer les lieux qui comptent pour eux.",
+  "Midi : faites une pause à l'ombre pendant les heures les plus chaudes, surtout entre avril et juin.",
+  "Fin d'après-midi : reprenez les balades lorsque la lumière baisse et que l'air se rafraîchit.",
+  "Soirée : dînez simplement, à des prix modérés au regard de l'indice fourni."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et prise de repères. Installez-vous, repérez le quartier de votre hébergement et demandez sur place quels lieux visiter.",
+  "Jour 2 : journée à pied, le matin tôt, avec pause à l'ombre à midi et reprise de la promenade en fin de journée.",
+  "Jour 3 : rythme souple. Revenez sur les endroits qui vous ont plu, prenez le temps d'un dernier échange avec les habitants, puis préparez votre départ."
+ ],
+ "pour_qui": "Voyageur autonome, curieux et patient, qui aime découvrir une ville indienne de taille moyenne sans itinéraire balisé et sait s'adapter au climat.",
+ "date": "2026-12-09T11:33:26Z",
+ "modele": "claude-haiku-5-5"
+}

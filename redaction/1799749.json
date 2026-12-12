@@ -1,0 +1,40 @@
+{
+ "accroche": "Nanshu est une petite ville chinoise d'environ 40 000 habitants, où l'on découvre deux parcs au rythme d'une visite tranquille. Ses saisons sont très marquées, entre hivers frais et étés chauds et pluvieux.",
+ "pourquoi": [
+  "Avec environ 40 000 habitants, la ville offre un cadre à taille humaine, loin de l'agitation des grandes agglomérations.",
+  "Deux parcs figurent parmi les lieux à voir : le 文化广场 et le 南墅公园.",
+  "Les prix sont nettement plus bas qu'en France, le niveau général étant d'environ 62 % du niveau français.",
+  "Le climat est très contrasté : la température maximale moyenne passe de 2,9 °C en janvier à 32,1 °C en juillet, ce qui donne des saisons bien tranchées."
+ ],
+ "conseils": [
+  "Les informations pratiques sur Nanshu sont rares : avant de partir, vérifiez les transports, les hébergements et les horaires des parcs, qui ne figurent pas dans nos données.",
+  "Prévoyez un budget plus léger qu'en France, car les prix y sont en moyenne environ 38 % inférieurs.",
+  "Si vous venez en été, emportez de quoi vous protéger de la chaleur : les maximales moyennes de juin à août dépassent 30 °C.",
+  "Juillet et août sont les mois les plus arrosés, avec environ 170 mm de pluie chacun : prévoyez un vêtement imperméable et un plan B pour vos sorties.",
+  "En hiver, habillez-vous chaudement, car la maximale moyenne de janvier ne dépasse pas 3 °C.",
+  "Les mois de printemps et d'automne sont les plus doux pour flâner dehors, avec des maximales moyennes entre 20 et 27 °C.",
+  "Notez les noms des parcs en caractères chinois (文化广场, 南墅公园) pour pouvoir les montrer à un chauffeur de taxi ou à un passant si vous ne parlez pas le chinois.",
+  "Gardez de la souplesse dans votre programme : avec seulement deux lieux répertoriés, une partie de la découverte se fera au hasard de vos déambulations."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie, alors que juillet et août concentrent les plus fortes précipitations de l'année.",
+  "Partir sans vérifier les informations pratiques, car les horaires, transports et hébergements ne sont pas documentés ici.",
+  "Sous-estimer le froid hivernal, en particulier en janvier et décembre, quand les maximales moyennes restent autour de 3 à 5 °C.",
+  "Construire un séjour autour de nombreuses visites : la liste des lieux à voir se limite à deux parcs."
+ ],
+ "quand_partir": "Les mois d'avril-mai et de septembre-octobre offrent des maximales moyennes comprises entre 20 et 27 °C, avec des pluies modérées (de 23 à 67 mm par mois). Juillet et août sont les plus chauds, au-delà de 30 °C, et les plus pluvieux, avec environ 170 mm par mois. Janvier et décembre sont frais, avec des maximales moyennes entre 3 et 5 °C.",
+ "un_jour": [
+  "Matin : promenade dans le parc 文化广场 pour une première approche de la ville.",
+  "Midi : déjeuner dans l'établissement de votre choix, les prix étant nettement plus bas qu'en France.",
+  "Après-midi : visite du parc 南墅公园, à votre rythme.",
+  "Fin de journée : retour tranquille vers votre hébergement, en profitant de la lumière du soir."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au parc 文化广场, puis après-midi libre pour vous repérer en ville.",
+  "jour 2 : visite du parc 南墅公园, suivie de temps libre pour flâner.",
+  "jour 3 : journée souple, à consacrer à une seconde visite de l'un des deux parcs selon la météo, ou à un temps de repos."
+ ],
+ "pour_qui": "Le voyageur curieux de découvrir une petite ville chinoise, qui apprécie la flânerie dans les parcs, le rythme calme et les petits budgets, et qui accepte de préparer lui-même son itinéraire faute de données détaillées.",
+ "date": "2026-12-09T15:18:58Z",
+ "modele": "claude-haiku-5-5"
+}

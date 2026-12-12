@@ -1,0 +1,42 @@
+{
+ "accroche": "Kogota est une petite ville de la préfecture de Miyagi, dans le nord du Japon, avec environ 20 000 habitants. On y trouve des parcs de quartier nombreux, quelques tertres funéraires anciens et une belle sélection de restaurants de ramen, de sushis et d'izakaya.",
+ "pourquoi": [
+  "Le nombre de parcs de quartier, plus de vingt, en fait un bon endroit pour flâner à pied entre deux escales.",
+  "Les sites anciens, comme les tertres Gotō-jinja Kofun et Hozuka Kofun ou le site de Yamamae, permettent de remonter le temps sans longs trajets.",
+  "Une ville de taille modeste, où l'on se déplace facilement et où la vie locale reste visible au quotidien.",
+  "Une cuisine variée, des ramen de Ichikō ou Genkotsuya aux sushis de Sushi Tajiriya, pour un budget inférieur d'environ 15 % à celui de la France.",
+  "Un cadre tranquille, loin de l'agitation des grandes villes japonaises, pour un séjour plus calme."
+ ],
+ "conseils": [
+  "Repérez d'abord la gare, car plusieurs parcs portent le nom de « Eki » (gare) et servent de repères : Kogota-ekimae Kōen et les parcs Eki-Higashi 1, 2 et 3.",
+  "Le Musée Misato Chōyakuba Kinsei Bungakukan est un bon point de départ pour comprendre l'histoire locale avant de partir à pied vers les sites anciens.",
+  "Le belvédère consacré à la locomotive à vapeur C11 367 mérite un arrêt si vous aimez les trains anciens.",
+  "Les prix sont en moyenne environ 15 % plus bas qu'en France (indice de 0,847), ce qui rend les repas et les sorties accessibles.",
+  "Pour un déjeuner rapide, Gekkotsu-ya Kogota-ten et Sen-ryū proposent des ramen ; pour une pause sucrée ou un café, T Cafe est dans la liste des adresses.",
+  "Pour une soirée, les izakaya Iza-kaya Shurakuʼ, Dining Shun-sai, Ōban Kappō et Yoidokoro Sakura sont à considérer ; prévoyez de réserver si possible.",
+  "Si vous n'avez pas envie de sortir, Teн Four propose une livraison de pizza en restauration rapide.",
+  "Gardez une marge de temps dans l'itinéraire : les horaires d'ouverture ne figurent pas dans nos données, il faut donc les vérifier sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Supposer que tous les lieux sont ouverts en même temps : les horaires ne sont pas connus ici, vérifiez-les avant chaque visite.",
+  "Planifier une visite des tertres anciens sans prévoir la marche, car les sites sont dispersés dans la ville et leurs accès ne sont pas détaillés.",
+  "Négliger la barrière de la langue : peu d'informations sont disponibles en français ou en anglais sur les établissements, ayez les noms en japonais sous la main.",
+  "Partir en juillet ou en septembre sans parapluie : juillet est le mois le plus arrosé (176 mm) et septembre et octobre sont aussi très pluvieux."
+ ],
+ "quand_partir": "Mai et juin offrent des températures agréables, de 18,8 °C à 22,6 °C en moyenne maximale, avec des précipitations modérées au printemps (101 mm en mai). Le mois d'août est le plus chaud (27,4 °C de moyenne maximale), tandis que janvier est le plus froid (3,5 °C), ce qui fait de l'automne (novembre, 12,9 °C et 86 mm) une option plus douce pour la marche.",
+ "un_jour": [
+  "Matin : visite du Musée Misato Chōyakuba Kinsei Bungakukan pour découvrir l'histoire locale.",
+  "Fin de matinée : balade vers le parc Shiga Kōen ou le parc Yamamae Kōen, en repérant les tertres de Gotō-jinja Kofun et Hozuka Kofun dans le même secteur.",
+  "Déjeuner : ramen chez Ichikō ou Gekkotsu-ya Kogota-ten.",
+  "Après-midi : arrêt au belvédère de la locomotive C11 367, puis détente dans le parc Kogota Kōen ou le parc Ushikai Mizube Kōen.",
+  "Soirée : dîner dans une izakaya comme Iza-kaya Shurakuʼ ou Yoidokoro Sakura."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre autour de la gare, avec les parcs Eki-Higashi 1, 2 et 3, le parc Kogota-ekimae Kōen et la visite du Musée Misato Chōyakuba Kinsei Bungakukan. Dîner chez Sushi Tajiriya.",
+  "Jour 2 : journée consacrée au patrimoine, avec les sites de Yamamae Iseki, Gotō-jinja Kofun et Hozuka Kofun, puis le belvédère de la locomotive C11 367. Déjeuner à Sen-ryū et soirée au Dining Shun-sai.",
+  "Jour 3 : promenade dans les parcs de quartier comme Yanagihara Yūen, Yamanokami Jidō Kōen et Kesho-zaka Kōen, avec une pause au T Cafe, puis retour tranquille vers la gare."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux qui aiment les petites villes calmes, la marche tranquille et la découverte de la vie locale hors des circuits touristiques habituels.",
+ "date": "2026-12-10T00:08:58Z",
+ "modele": "claude-haiku-5-5"
+}

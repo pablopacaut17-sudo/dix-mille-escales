@@ -1,0 +1,42 @@
+{
+ "accroche": "Soubré est une ville du sud-ouest ivoirien, chef-lieu de la région de la Nawa, bâtie sur une courbe du fleuve Sassandra. On y vient pour sa vie locale, ses maquis animés et ses forêts alentour, où vivent encore buffles et éléphants.",
+ "pourquoi": [
+  "Le fleuve Sassandra dessine une courbe autour de la ville, ce qui offre des perspectives agréables sur l'eau.",
+  "Le barrage hydroélectrique, long de 4500 mètres et en place depuis juin 2017, témoigne de la transformation récente de la région.",
+  "Soubré est la dixième ville la plus peuplée de Côte d'Ivoire, avec une vie urbaine bien réelle loin des circuits touristiques.",
+  "Les forêts des environs abritent encore une faune abondante, dont buffles et éléphants.",
+  "Les prix y sont nettement plus bas qu'en France, le niveau général étant environ la moitié du niveau français."
+ ],
+ "conseils": [
+  "Garde les fins d'après-midi pour les abords du fleuve Sassandra, où la lumière est plus douce et la chaleur moins forte.",
+  "Les maquis, nombreux dans les faits, sont le cœur de la vie locale : c'est là qu'on se retrouve le soir et qu'on mange simplement.",
+  "Pour un repas plus calme, les restaurants sénégalais, ghanéen ou africain de la liste offrent une alternative aux maquis.",
+  "Les kiosques à café sont idéaux pour une pause rapide dans la journée, sans s'attarder.",
+  "Les horaires et les tarifs des établissements ne sont pas connus à l'avance : demande-les sur place avant de t'installer.",
+  "Le niveau de prix étant environ la moitié de celui de la France, un budget modeste suffit largement pour bien manger.",
+  "Les forêts alentour sont le lieu où l'on peut apercevoir buffles et éléphants ; renseigne-toi localement sur les accès avant de partir.",
+  "Prévois de l'eau et un chapeau : les températures maximales tournent autour de 28 à 31 °C toute l'année."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies de juin sans plan B : c'est le mois le plus arrosé, avec environ 258 mm de pluie.",
+  "Partir en forêt à la légère, sans renseignements locaux, alors que buffles et éléphants y vivent.",
+  "Sortir en milieu de journée sous le soleil, les températures restant élevées toute l'année.",
+  "Supposer que tous les établissements ouvrent aux mêmes heures : les horaires ne sont pas connus d'avance, vérifie-les sur place."
+ ],
+ "quand_partir": "Les mois les plus secs sont janvier (environ 22 mm de pluie) et décembre (environ 44 mm), avec des maximales autour de 30 à 31 °C. Juin est le mois le plus arrosé (environ 258 mm), tandis que juillet et août sont un peu moins pluvieux, autour de 130 mm chacun.",
+ "un_jour": [
+  "Matin : découvre la ville et ses rues, en gardant les déplacements courts à cause de la chaleur.",
+  "Midi : déjeune dans un restaurant de la liste, par exemple Restaurant LE GRAND Z ou Restaurant El Shaddat, ou dans un maquis.",
+  "Après-midi : rejoins les abords du fleuve Sassandra, là où la ville épouse sa courbe.",
+  "Fin de journée : va voir le barrage hydroélectrique, qui s'étend sur 4500 mètres.",
+  "Soir : termine au Maquis la cachette ou à la Terrasse du Maitre pour un dernier repas local."
+ ],
+ "trois_jours": [
+  "jour 1 : installe-toi, flâne dans la ville et déjeune au Restaurant sénégalais, puis profite du fleuve Sassandra en fin de journée.",
+  "jour 2 : consacre la journée au barrage hydroélectrique et aux kiosques à café pour des pauses tranquilles, avant un dîner au Restaurant ghaneen.",
+  "jour 3 : renseigne-toi auprès des habitants sur les forêts alentour, où buffles et éléphants sont encore présents, puis termine par un repas au Maquis classe 4."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de la vie ivoirienne hors des grandes villes, qui aime les échanges simples, les maquis et les paysages de fleuve et de forêt.",
+ "date": "2026-12-09T08:59:36Z",
+ "modele": "claude-haiku-5-5"
+}

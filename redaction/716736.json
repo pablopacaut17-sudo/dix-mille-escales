@@ -1,0 +1,41 @@
+{
+ "accroche": "Orosháza, ville de près de 31 000 habitants du comitat de Békés, se découvre à un rythme tranquille, entre musées, jardins et parcs. Son histoire, de l'occupation ottomane à la monarchie austro-hongroise, se lit encore dans ses lieux de mémoire.",
+ "pourquoi": [
+  "Le patrimoine local est riche pour une ville de cette taille, avec une dizaine de musées, du musée automobile au musée de la littérature consacré à József Darvas.",
+  "La ville a été fondée le 24 avril 1744, et plusieurs mémoriaux rappellent son histoire, dont le « Fájdalom kapuja » et le monument « Orosháza újratelepítése ».",
+  "Les parcs et jardins sont nombreux, comme l'arboretum Rágyánszky, l'Árpád-kert ou le Gyopáros, ce qui permet de flâner à pied entre deux visites.",
+  "La vie de café et de bar est animée, avec une vingtaine d'adresses entre pubs (söröző, kocsma), cafés (presszó) et buvettes.",
+  "Le niveau des prix est environ deux tiers de celui de la France, d'après les données disponibles, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des musées avant de partir, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Préparez quelques mots de hongrois : la plupart des lieux portent des noms locaux, et les menus sont rédigés dans cette langue.",
+  "Les « söröző » et « kocsma » sont des lieux de vie locaux plutôt que des établissements touristiques : c'est là qu'on prend une bière en fin de journée.",
+  "Pour un repas plus sérieux, la cuisine régionale se trouve à l'Aranypatkó csárda ou à la Diófa Csárda, tandis que les buvettes comme le Magdi Büfé ou le Julcsi Büfé conviennent pour un déjeuner rapide.",
+  "Les cafés (presszó) comme le Kristály Presszó, le Mokka Presszó ou le Medica Presszó sont adaptés à une pause l'après-midi.",
+  "Les parcs se prêtent bien à une promenade à pied : concentrez votre visite sur un même quartier pour gagner du temps.",
+  "Prévoyez des vêtements chauds en hiver, les températures moyennes de janvier avoisinant 3 °C à l'après-midi.",
+  "Emportez un parapluie en juin, mois le plus pluvieux de l'année d'après les normales."
+ ],
+ "a_eviter": [
+  "Arriver sans vérifier les horaires : beaucoup de musées et de lieux culturels de petites villes ferment en dehors des heures habituelles.",
+  "Concentrer toute la visite sur les musées sans profiter des parcs et jardins, qui forment une part importante de l'offre de la ville.",
+  "Visiter en plein été sans prévoir de pause : en juillet et août, les températures moyennes maximales dépassent 30 °C.",
+  "Chercher uniquement des restaurants de type occidental : la ville compte peu d'adresses étrangères, et la cuisine locale se trouve surtout dans les csárda."
+ ],
+ "quand_partir": "Les mois de mai à septembre offrent les températures les plus agréables pour se promener, avec des maximales moyennes entre 23 et 31 °C. Juin est le mois le plus arrosé (79 mm de pluie en moyenne), tandis que janvier et février sont les plus froids, avec des maximales autour de 3 à 6 °C. Le printemps (avril) et l'automne (octobre) offrent un compromis intéressant entre douceur et faible affluence.",
+ "un_jour": [
+  "Matinée au Kaáli Autó-Motor Múzeum, puis au Városi Képtár, pour découvrir la ville par ses collections.",
+  "Déjeuner à la Diófa Csárda ou à l'Aranypatkó csárda, pour goûter à la cuisine régionale.",
+  "Après-midi au Rágyánszky arborétum, puis promenade vers l'Árpád-kert et le Gyopáros.",
+  "Pause au Kristály Presszó, avant de terminer par une visite du Mémorial « Orosháza újratelepítése »."
+ ],
+ "trois_jours": [
+  "jour 1 : Matinée au Kaáli Autó-Motor Múzeum et au Városi Képtár, déjeuner au Larosa Étterem, puis après-midi au Darvas József Irodalmi Emlékház et au Kútmúzeum.",
+  "jour 2 : Visite du Szántó Kovács János Területi Múzeum et du Laktanya emlészoba, déjeuner à l'Aranypatkó csárda, puis promenade au Rágyánszky arborétum et au Mikolai kert.",
+  "jour 3 : Découverte des mémoriaux (« Fájdalom kapuja », « I. vh. emlékmű », « Orosháza újratelepítése »), passage par le Történelmi Emlékpark, avant une soirée dans un des pubs du centre, comme le Vaskakas ou le Nimród Söröző."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire locale et de vie de quartier, qui apprécient les musées de taille modeste, les promenades dans les parcs et les tables sans prétention.",
+ "date": "2026-12-09T17:01:00Z",
+ "modele": "claude-haiku-5-5"
+}

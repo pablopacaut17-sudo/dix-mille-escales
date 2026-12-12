@@ -1,0 +1,44 @@
+{
+ "accroche": "Presnia est un arrondissement du centre de Moscou, au nord-ouest du district administratif central, où se côtoient la Maison Blanche, des immeubles staliniens, le quartier financier de Moskva-City et plus de quinze musées. On y passe d'une maison-musée littéraire à un parc zoologique, puis à une tour de verre, en quelques kilomètres.",
+ "pourquoi": [
+  "Le quartier réunit des lieux très différents : le zoo de Moscou, l'étang du Patriarche, le cimetière de Vagankovo et la Maison Blanche, siège du gouvernement russe.",
+  "L'immeuble d'habitation de la place Koudrine, l'un des sept gratte-ciel staliniens de Moscou, permet de voir de près l'architecture de l'époque.",
+  "Moskva-City, quartier financier récemment construit, contraste avec les quartiers plus anciens de l'arrondissement.",
+  "La liste des musées est dense : maisons-musées consacrées à Pouchkine, Maïakovski ou Soljenitsyne, musée d'architecture Chtchoussev, galeries d'art contemporain.",
+  "Les prix y sont nettement inférieurs à ceux de la France, avec un indice de 0,46 par rapport au niveau français."
+ ],
+ "conseils": [
+  "Les noms des musées sont en russe : notez-les en cyrillique avant le départ pour les montrer à un chauffeur ou les repérer sur une carte.",
+  "La rivière Presnia, qui a donné son nom au quartier, est entièrement voûtée depuis 1908 : on ne la voit plus, mais elle reste à l'origine de l'arrondissement.",
+  "Le zoo de Moscou et l'étang du Patriarche sont de bonnes pauses entre deux visites de musées.",
+  "Les cafés ne manquent pas : Skuratov Coffee, Stars Coffee, Roaster coffee et Prime figurent parmi les adresses citées.",
+  "Pour un repas rapide, Burger King et Вкусно — и точка sont présents dans le quartier.",
+  "Pour un repas plus soigné, Джонджоли et Didi proposent de la cuisine géorgienne, Caspian de la cuisine azerbaïdjanaise, et Vasilchuki Chaihona №1 de la cuisine ouzbèke.",
+  "La Maison Blanche est un bâtiment officiel : on la regarde de l'extérieur, sans compter la visiter.",
+  "Sortez des axes principaux pour voir les quartiers résidentiels et industriels, qui font partie de l'identité de l'arrondissement.",
+  "En hiver, les températures moyennes maximales descendent à -4 °C en janvier : prévoyez des vêtements chauds et privilégiez les visites en intérieur."
+ ],
+ "a_eviter": [
+  "Ne pas oublier que Presnia est un arrondissement de Moscou, et non une ville indépendante : cherchez l'hébergement et les transports en fonction de Moscou.",
+  "Ne pas prévoir de longues journées en extérieur en janvier et février, mois où les maximales restent sous zéro.",
+  "Ne pas tenter de visiter tous les musées en une fois : la liste en compte plus d'une quinzaine, choisissez selon vos centres d'intérêt.",
+  "Ne pas réduire le séjour aux musées : le zoo, l'étang et Moskva-City offrent un autre rythme.",
+  "Ne pas se présenter sans noter les noms en cyrillique des lieux, qui ne figurent pas toujours en alphabet latin."
+ ],
+ "quand_partir": "Décembre à février sont les mois les plus froids, avec des maximales négatives, peu propices aux longues promenades. Mai et juin (17 °C puis 23,2 °C de maximales) ainsi que septembre (17,4 °C, 40 mm de pluie) offrent des températures douces. Juillet est le mois le plus chaud (25,7 °C) mais aussi le plus pluvieux, avec 74 mm.",
+ "un_jour": [
+  "Matin : visite du Musée de Moscou (Музей Москвы), puis de la Galerie Ilia Glazounov (Галерея Ильи Глазунова).",
+  "Midi : déjeuner au Гамбринус, restaurant allemand et italien, ou au Caspian, restaurant azerbaïdjanais.",
+  "Après-midi : zoo de Moscou, puis promenade à l'étang du Patriarche.",
+  "Fin d'après-midi : place Koudrine et son immeuble stalinien, puis Moskva-City pour voir le quartier financier.",
+  "Soir : dîner au Джонджоли ou au Didi, restaurants géorgiens."
+ ],
+ "trois_jours": [
+  "Jour 1 : journée littéraire avec la maison-musée Alexandre Pouchkine (Музей-квартира А. С. Пушкина), la maison-musée Vladimir Maïakovski (Музей-квартира Владимира Маяковского) et la maison-musée Alexandre Soljenitsyne (Музей-квартира Александра Солженицына), en finissant au Skuratov Coffee.",
+  "Jour 2 : architecture et histoire, avec le musée d'architecture Chtchoussev (Государственный музей архитектуры им. А. В. Щусева), le musée d'histoire de la littérature russe Dahl (Государственный музей истории российской литературы имени В.И. Даля), puis le cimetière de Vagankovo, et une vue sur la place Koudrine et la Maison Blanche depuis l'extérieur.",
+  "Jour 3 : art contemporain et nature urbaine, avec le Московский музей современного искусства, le Мультимедиа Арт Музей, le zoo de Moscou et l'étang du Patriarche, avant un dernier dîner au Vasilchuki Chaihona №1."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire, de littérature et d'art contemporain, qui aiment alterner musées, architecture et quartiers résidentiels et administratifs.",
+ "date": "2026-12-09T09:10:08Z",
+ "modele": "claude-haiku-5-5"
+}

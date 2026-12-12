@@ -1,0 +1,43 @@
+{
+ "accroche": "Perché sur la colline de la Croix-Rousse, au nord de la Presqu'île, le 4e arrondissement de Lyon garde l'empreinte de l'ancienne commune qui lui a donné son nom. On y croise des lieux de mémoire, des musées plus discrets et une cuisine très variée, de la française à la coréenne en passant par l'arménienne et la géorgienne.",
+ "pourquoi": [
+  "Le quartier a une identité propre : il reprend les frontières de l'ancienne commune de La Croix-Rousse, créée en 1852 avec les cinq premiers arrondissements lyonnais.",
+  "Il offre des musées à taille humaine, dont le Centre d'Histoire de la Résistance et de la Déportation, qui permet d'aborder l'histoire locale par un angle précis.",
+  "La carte des restaurants est particulièrement diverse, avec des tables française, italienne, japonaise, coréenne, turque, africaine ou issues de l'Europe de l'Est.",
+  "Sa situation en limite de la Presqu'île et de Caluire-et-Cuire en fait un bon point de départ pour circuler entre le centre et les pentes de la colline.",
+  "Les prix y sont, selon les données disponibles, proches de la moyenne française, ce qui évite les surprises par rapport au reste du pays."
+ ],
+ "conseils": [
+  "Ne vous fiez pas à une seule adresse : le quartier concentre une quinzaine de tables très différentes, dont plusieurs cafés et restaurants rapides, ce qui permet de composer un repas selon l'envie du moment.",
+  "Pour un déjeuner de type bistrot, les adresses françaises comme Danton, Fiston ou Le Bistrot des voisines constituent une base solide.",
+  "Si vous cherchez une cuisine plus inattendue, Nostalgie propose une carte d'Europe de l'Est et du Caucase, tandis qu'Ogam et Okawali offrent une alternative coréenne et japonaise.",
+  "Pour un petit-déjeuner ou une pause en fin de matinée, LiveStation DIY et Tomé, qui est un café et salon de thé, conviennent bien à une halte tranquille.",
+  "Le Petit Musée de Guignol est signalé ici par sa boutique de souvenirs : c'est une bonne façon de rapporter un objet lié à la culture lyonnaise sans passer par les grandes enseignes.",
+  "Vérifiez les horaires d'ouverture des musées et des galeries avant de vous déplacer, car ceux-ci peuvent varier selon les périodes de l'année.",
+  "Prévoyez de bonnes chaussures : le quartier est installé sur une colline, et les déplacements à pied entre les différents points d'intérêt demandent un peu d'effort.",
+  "Pensez à réserver dans les restaurants les plus fréquentés, notamment le week-end, en particulier pour les tables de cuisine française ou régionale."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule demi-journée : entre les musées et les restaurants, mieux vaut choisir deux ou trois étapes et prendre le temps de les apprécier.",
+  "Oublier de vérifier les jours et horaires d'ouverture des musées avant de venir, surtout hors saison.",
+  "Partir sans parapluie entre septembre et novembre, périodes où les précipitations sont les plus abondantes.",
+  "Se limiter à une seule catégorie de restaurants et passer à côté de la diversité de la carte locale.",
+  "Sous-estimer la pente lors des déplacements à pied, en particulier avec des bagages ou une poussette."
+ ],
+ "quand_partir": "Les mois les plus doux vont d'avril à juin, avec des maximales autour de 16 à 27 °C, et de septembre à octobre, où elles restent entre 18 et 23 °C. Juillet et août sont les plus chauds, avec des températures maximales proches de 28 à 29 °C, tandis que janvier, avec une maximale moyenne de 6,7 °C, est le mois le plus frais. Les mois les moins arrosés sont août (48 mm) et février (43 mm), alors qu'octobre est le plus pluvieux (107 mm).",
+ "un_jour": [
+  "Matinée : petit-déjeuner ou café à Tomé ou LiveStation DIY, pour commencer sans précipitation.",
+  "Fin de matinée : visite du Centre d'Histoire de la Résistance et de la Déportation, un musée qui mérite au moins une heure pour être parcouru avec attention.",
+  "Déjeuner : brasserie lyonnaise à Brasserie L'Est - Bocuse ou Brasserie Le Sud - Bocuse, ou bistrot à Danton ou Fiston.",
+  "Après-midi : visite de la Fondation Bullukian, puis passage à la Galerie d'Art Platini, deux lieux qui se prêtent à une promenade plus calme.",
+  "Fin de journée : dîner à Nostalgie pour la cuisine d'Europe de l'Est et du Caucase, ou à Okawali pour un repas japonais."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du quartier et de son histoire. Visite du Centre d'Histoire de la Résistance et de la Déportation, puis déjeuner à Brasserie L'Est - Bocuse. Dans l'après-midi, flânerie sur la colline de la Croix-Rousse et installation dans l'un des cafés, comme Tomé, avant le dîner à Flair, qui propose une cuisine française et japonaise.",
+  "jour 2 : Art et musées. Matinée à la Fondation Bullukian, puis à la Galerie d'Art Platini. Déjeuner chez Le Bistrot des voisines ou Micro Sillon, selon l'envie de cuisine traditionnelle ou régionale. Après-midi libre pour une halte à la boutique souvenirs du Petit Musée de Guignol, avant un dîner à La Storia nostra ou Fratelli Parisi pour la cuisine italienne.",
+  "jour 3 : Repas et découverte à la carte. Commencez par un petit-déjeuner à LiveStation DIY, puis choisissez une cuisine que vous n'avez pas encore essayée : Cigkoftem pour la cuisine turque en format rapide, Restaurant Ivoire pour la cuisine africaine, ou Ogam pour la coréenne. Terminez la journée par un dîner à Yamato ou Belles Saisons."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire locale, aux amateurs de cuisine variée et à ceux qui apprécient les balades calmes à l'écart du centre le plus fréquenté.",
+ "date": "2026-12-09T16:00:31Z",
+ "modele": "claude-haiku-5-5"
+}

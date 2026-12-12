@@ -1,0 +1,43 @@
+{
+ "accroche": "Angarsk est une ville industrielle de l'oblast d'Irkoutsk, née autour d'un combinat et reliée au reste de la Russie par le Transsibérien. Elle séduira ceux qui aiment les villes de travail, avec leurs parcs, leurs mémoriaux et leurs cafés.",
+ "pourquoi": [
+  "Une ville façonnée par l'industrie : construite à partir de 1946, elle a été officiellement fondée en 1951 autour d'un combinat, et son activité repose encore sur le complexe pétrochimique et la chimie de l'uranium.",
+  "Une ville de parcs et de mémoriaux : le Parc des Constructeurs, le Parc des Pétrochimistes et le Parc du 10e anniversaire d'Angarsk invitent à la promenade, tandis que plusieurs monuments, dont celui aux conquérants de l'espace, jalonnent la ville.",
+  "Une halte sur le Transsibérien : la ville est desservie par la grande ligne ferroviaire, ce qui en fait une étape simple à intégrer dans un trajet plus long.",
+  "Des musées inattendus : le Musée des horloges et le Musée des minéraux offrent une visite à faire entre deux balades.",
+  "Une diversité culturelle discrète : la ville est en majorité orthodoxe, avec une petite paroisse catholique consacrée à saint Joseph."
+ ],
+ "conseils": [
+  "Les noms de lieux figurent en cyrillique : copiez-les en russe (Ангарск, Музей Часов, Парк Нефтехимиков) dans une application de traduction ou montrez-les à votre interlocuteur.",
+  "Les faits disponibles ne donnent ni adresses ni horaires : vérifiez les heures d'ouverture des musées et des sites auprès de votre hébergement avant de vous déplacer.",
+  "Le Transsibérien est le fil conducteur du voyage : Angarsk se rejoint facilement par le rail, ce qui permet de prévoir une étape sans trajet compliqué.",
+  "Réservez une demi-journée pour les parcs : ils sont nombreux et répartis dans la ville, et ce sont de bons endroits pour marcher entre deux visites.",
+  "Prévoyez des vêtements très chauds en hiver : la température maximale moyenne de janvier est de -15,4 °C.",
+  "Pour les pauses, les cafés comme Coffee Like, Shokoladnitsa ou Zerno sont des adresses simples, idéales pour un café ou une douceur.",
+  "Pour un repas plus complet, variez les styles : restaurants asiatiques (Zvezda Vostoka, Chin-Chin, Kurumkan), barbecue chez Shamkir ou shashlik chez ShashlykoFF.",
+  "Selon l'indicateur fourni, le niveau des prix est nettement inférieur à celui de la France (ratio de 0,462), ce qui rend les repas et cafés abordables.",
+  "Respectez les lieux de culte, en particulier les églises orthodoxes, qui sont au cœur de la vie de la ville."
+ ],
+ "a_eviter": [
+  "Venir en janvier sans équipement adapté, quand les maximales moyennes descendent à -15,4 °C.",
+  "Visiter en juillet sans prévoir la pluie : c'est le mois le plus arrosé, avec 100 mm en moyenne.",
+  "Vous fier à des horaires non vérifiés : les faits ne permettent pas de garantir l'ouverture des musées ou des sites.",
+  "S'aventurer dans les bâtiments abandonnés, comme le site connu sous le nom de Бесхозное здание : restez à l'extérieur et prudent."
+ ],
+ "quand_partir": "Mai, juin et septembre sont les mois les plus agréables, avec des maximales moyennes entre 16 et 25 °C et des précipitations plus modérées qu'en juillet. Juillet est le mois le plus chaud (26,4 °C de maximale moyenne) mais aussi le plus pluvieux. Les mois d'hiver, de novembre à mars, sont très froids, avec des maximales négatives.",
+ "un_jour": [
+  "Matin : promenade dans le Parc des Constructeurs (Строителей) ou le Parc des Pétrochimistes (Нефтехимиков), pour découvrir la ville à pied.",
+  "Fin de matinée : visite du Musée des minéraux, puis du Musée des horloges (Музей Часов).",
+  "Déjeuner dans un restaurant asiatique, par exemple Zvezda Vostoka ou Chin-Chin.",
+  "Après-midi : passage au Mémorial à V.I. Lénine et au Monument aux conquérants de l'espace (Покорителю космоса).",
+  "Fin de journée : montée au belvédère Сурок, d'où l'on peut observer la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et nature urbaine. Commencez par le Parc du 10e anniversaire d'Angarsk, poursuivez au Parc des Constructeurs, puis finissez par le parc du Palais de la Création (Дворец Творчества) avec son zoo.",
+  "Jour 2 : musées et mémoriaux. Visitez le Musée des minéraux et le Musée des horloges, puis le site Энергетик ДК. L'après-midi, parcourez les mémoriaux : Воинам-интернационалистам, Памятник декабристам, Первостроителям et Цветок — Дружба народов.",
+  "Jour 3 : vie locale et dernière balade. Déjeunez au Shamkir ou au Kurumkan, prenez un café chez Shokoladnitsa ou Zerno, puis consacrez l'après-midi au belvédère Сурок et aux abords de la ville. Pour la vie religieuse, la petite paroisse catholique Saint-Joseph est un lieu à connaître. Terminez par un retour vers la gare pour reprendre le Transsibérien."
+ ],
+ "pour_qui": "Le voyageur curieux des villes industrielles, qui aime les musées atypiques, les longues promenades dans les parcs et les découvertes culinaires simples, notamment ceux qui font étape sur le Transsibérien.",
+ "date": "2026-12-09T07:26:33Z",
+ "modele": "claude-haiku-5-5"
+}

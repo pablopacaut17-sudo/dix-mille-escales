@@ -1,0 +1,41 @@
+{
+ "accroche": "Kusatsu, dans la préfecture de Shiga, est une ville-étape qui conserve la trace de ses anciennes routes, du Tōkaidō au Nakasendō. Entre musées, parcs et une cuisine très variée, elle se découvre au rythme d'une flânerie.",
+ "pourquoi": [
+  "Son passé routier se lit encore : Kusatsu-juku était la 52e des cinquante-trois stations du Tōkaidō, et la ville se trouve à la jonction des routes du Tōkaidō et du Nakasendō.",
+  "Hiroshige lui a consacré une estampe : la 53e de sa série sur le Tōkaidō représente Kusatsu-juku.",
+  "Le musée du lac Biwa, installé à Kusatsu, aide à comprendre le rôle de cette région autour du lac.",
+  "Les amateurs de nature trouveront la 栗東市自然観察の森 (Réserve naturelle) ainsi que plusieurs parcs, dont le SL公園.",
+  "Le niveau des prix est d'environ 0,85 fois celui de la France, ce qui rend les repas et les sorties accessibles."
+ ],
+ "conseils": [
+  "Commencez par la 草津宿本陣 (Musée) pour replacer la ville dans le réseau des relais routiers organisé par le shogunat Tokugawa au début de l'époque d'Edo.",
+  "Pour remonter plus loin dans le temps, retenez que le palais Kusatsu Goshō fut construit en 1422 par le shogun Ashikaga Yoshimochi, et que Oda Nobunaga fit reconstruire le pont de Seta.",
+  "La liste des restaurants est très variée : pour des pâtes et de la pizza, essayez トラットリア・デラ・メーラ ou Sunday bake river garden.",
+  "Pour de la cuisine chinoise ou des nouilles, 麻辣屋 シャンシャンタン et 中華料理ときわ sont cités dans les faits.",
+  "Pour un repas rapide, 吉野家 et 大戸屋 proposent des plats japonais simples.",
+  "Les cafés comme カフェ スイーツワークスアラベスク舎 草津 ou Book house ひらがき The Gut offrent une pause agréable entre deux visites.",
+  "Les noms de lieux sont souvent en japonais : notez-les en kanji pour pouvoir les montrer à un passant ou à un chauffeur.",
+  "Pour le soir, 炎の鳥 et ワンカルビ　puls proposent des grillades, pratiques si vous aimez le barbecue."
+ ],
+ "a_eviter": [
+  "Ne réduisez pas Kusatsu à une ville de passage : son histoire de relais routiers mérite au moins une demi-journée.",
+  "Ne partez pas en plein été sans prévoir la chaleur, la température maximale moyenne dépasse 31 °C de juillet à août.",
+  "N'oubliez pas la saison des pluies : de mai à août, les totaux mensuels dépassent 200 mm.",
+  "Ne vous fiez pas à des horaires supposés : les heures d'ouverture et les tarifs des lieux ne figurent pas dans les informations disponibles, vérifiez-les sur place."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux où il pleut le moins : janvier (47 mm, 8 jours de pluie) et novembre (86 mm, 6 jours de pluie), avec des maximales moyennes de 8 à 17 °C. Avril, avec 19,5 °C de maximale moyenne, est aussi doux. Juillet et août, avec des maximales moyennes de 31 à 33 °C et des pluies fréquentes, demandent plus de préparation.",
+ "un_jour": [
+  "Matin : visite de la 草津宿本陣 (Musée) pour l'histoire de la station de Kusatsu-juku.",
+  "Midi : déjeuner à 中華料理ときわ ou au 大戸屋.",
+  "Après-midi : 栗東歴史民俗博物館 (Musée), puis la 栗東市自然観察の森 (Réserve naturelle).",
+  "Fin de journée : le 龕禅堂 (Belvédère), puis dîner à 炎の鳥."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée à la 草津宿本陣 (Musée), déjeuner à 吉野家, puis l'après-midi au musée du lac Biwa et dîner à 麻辣屋 シャンシャンタン.",
+  "jour 2 : parcs et nature, avec le 海老川第一公園, la 西渋川五位児童遊園, le SL公園 et la 栗東市自然観察の森 (Réserve naturelle), en fin de journée une pause au café Book house ひらがき The Gut.",
+  "jour 3 : lieux de mémoire, avec le 艸津川 (Mémorial), la 嵐の中の母子像 (Mémorial) et le 住蓮房母公墓 (Mémorial), puis dîner à Sunday bake river garden ou ワンカルビ　puls."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire des routes et de la vie de quartier, qui aime flâner à pied, varier les repas et sortir des circuits les plus fréquentés.",
+ "date": "2026-12-09T08:47:43Z",
+ "modele": "claude-haiku-5-5"
+}

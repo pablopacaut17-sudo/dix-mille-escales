@@ -1,0 +1,41 @@
+{
+ "accroche": "Bektemir est une ville de taille modeste, où l'on vient surtout pour flâner sur les bords du Tchirtchik et goûter une cuisine locale variée à petits prix. Les étés y sont très chauds, les hivers froids, et le voyage se prépare donc avec soin.",
+ "pourquoi": [
+  "Le belvédère de la promenade « Tchirtchik » à Kuylyuk offre un lieu agréable pour marcher et profiter de la vue sur la rivière.",
+  "Le site « Метал база Вера Н » et le site « Куйма Венера Водник » vous permettent de découvrir des lieux à voir sur place, sans programme chargé.",
+  "La scène culinaire est riche : on trouve aussi bien des restaurants locaux que des cafés, des restaurations rapides, un bar et des adresses coréennes ou russes.",
+  "Le coût de la vie est bas : le niveau des prix atteint environ 38 % du niveau français, ce qui rend les repas et les sorties très abordables.",
+  "La ville se parcourt facilement à pied ou sur de courtes distances, avec une atmosphère calme et peu touristique."
+ ],
+ "conseils": [
+  "Les noms des lieux et des restaurants sont en cyrillique : copiez-les dans votre téléphone ou notez-les en alphabet cyrillique pour les montrer aux taxis et aux passants.",
+  "Vérifiez la localisation exacte de chaque site avant de partir, car les adresses précises ne figurent pas dans les informations disponibles.",
+  "Pour un déjeuner sur le pouce, les enseignes « EVOS » et « Feed Up » proposent des formules rapides (burgers, hot dogs) pour les journées chargées.",
+  "Pour goûter la cuisine locale, tournez-vous vers « Чебуречная » (kebab), « Самса » ou « Лагман Бектемир », où le lagman est au menu.",
+  "Le « Чинор кафе » est une bonne adresse pour un repas local, à essayer en fin de journée après les visites.",
+  "Pour une sortie le soir, le bar « Craft » et le café « Дос Амигос » sont des options simples et pratiques.",
+  "En été, programmez vos visites extérieures tôt le matin ou en fin d'après-midi, car les températures dépassent largement 35 °C de juin à août.",
+  "Emportez des vêtements chauds si vous venez en hiver : les températures maximales descendent autour de 6 à 7 °C en janvier et décembre."
+ ],
+ "a_eviter": [
+  "Visiter les sites en plein après-midi d'été, quand les maximales atteignent environ 37 °C en juillet : mieux vaut sortir tôt ou tard.",
+  "Partir sans noter les noms en cyrillique des lieux et des restaurants, car peu d'informations sont disponibles en alphabet latin.",
+  "Venir en hiver sans prévoir des vêtements adaptés, les maximales tombent à 6 ou 7 °C en janvier et décembre.",
+  "Compter uniquement sur les adresses de cette liste sans vérifier leur ouverture sur place, les horaires n'étant pas renseignés."
+ ],
+ "quand_partir": "Les meilleures périodes sont avril-mai et septembre-octobre, avec des maximales comprises entre environ 21 et 30 °C et des précipitations modérées. Juin à août sont très chauds (jusqu'à 37,7 °C en juillet) mais très secs, tandis que les mois de décembre à mars sont froids et plus pluvieux, mars étant le mois le plus arrosé avec 53 mm.",
+ "un_jour": [
+  "Matin : commencez par le « Метал база Вера Н » (site à voir), puis rejoignez le « Куйма Венера Водник » à pied ou en taxi.",
+  "Midi : déjeunez au « Чинор кафе » (restaurant local) ou à la « Чебуречная » pour un kebab.",
+  "Après-midi : promenez-vous sur la « Набережная Чирчик » à Kuylyuk, jusqu'au belvédère.",
+  "Soir : terminez par un verre au bar « Craft » ou dînez à « Лагман Бектемир » pour goûter le lagman."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des sites, avec le « Метал база Вера Н » et le « Куйма Венера Водник » en matinée, puis un déjeuner au « Чинор кафе ».",
+  "Jour 2 : promenade sur la « Набережная Чирчик » à Kuylyuk en fin de journée, avec un dîner à « Самса » ou « Миллий таомлар » pour goûter la cuisine locale.",
+  "Jour 3 : journée plus libre pour tester les adresses de votre choix (« Florencia », « HUMO », « Koryo », « Мисо »), avant un dernier verre au « Craft » ou au « Дос Амигос »."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux et indépendant, qui aime la cuisine de rue, les balades simples au bord de l'eau et les budgets maîtrisés, plutôt qu'aux amateurs de sites monumentaux.",
+ "date": "2026-12-09T17:00:34Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Une ville portuaire polonaise où les fleuves, les bords d'eau et les places rythment la journée, entre musées, églises et belvédères. On y prend le temps de flâner, de manger local et de regarder le fleuve passer.",
+ "pourquoi": [
+  "Le cadre fluvial, avec les berges, les belvédères et les croisières proposées sur l'eau, offre des vues agréables à toute heure.",
+  "Les musées sont nombreux et variés, de l'art moderne à l'histoire locale en passant par les sciences et la technique.",
+  "Le centre rassemble des monuments religieux et civiques, comme la cathédrale Saint-Jacques et le château des ducs de Poméranie, facilement accessibles à pied.",
+  "Les mémoriaux, dont celui de Jean-Paul II et celui consacré aux événements de décembre 1970, donnent une lecture sensible de l'histoire récente de la ville.",
+  "Les prix de la restauration et des cafés sont environ deux tiers du niveau français, ce qui rend les repas et les pauses agréables à budget modéré."
+ ],
+ "conseils": [
+  "Pour un premier repas, la cuisine régionale est bien représentée : la Spiżarnia Szczecińska et Ładoga proposent des plats polonais, et Harnaś en fait partie également.",
+  "Si vous aimez le poisson, Paprykarz Fish Market et Rybarex sont tous deux orientés fruits de mer et poisson.",
+  "Pour une pause sucrée, la Pijalnia Czekolady E.Wedel est un café connu pour le chocolat, et Limone Cafe est une bonne adresse pour les glaces.",
+  "Les cafés et restaurants de type pizzeria sont nombreux, de Pizzeria Peperoni à Pizzeria Po Sąsiedzku : pratique si vous voulez manger simplement entre deux visites.",
+  "Prévoyez des vêtements chauds en hiver, les températures maximales restant proches de zéro de décembre à février.",
+  "Gardez une journée souple pour les musées, car plusieurs se regroupent dans le même quartier et se visitent aisément à pied.",
+  "Les belvédères, comme les Wały Chrobrego ou le point de vue de la Grobla, se prêtent bien à la fin de journée ou à une promenade pendant une pause.",
+  "Le Reefguard, consacré à l'aquariophilie, peut compléter une visite familiale ou un après-midi pluvieux."
+ ],
+ "a_eviter": [
+  "Visiter les sites extérieurs en plein hiver sans protection : les maximales restent autour de 1 à 3 °C en janvier et février, et les jours sont courts.",
+  "Compter uniquement sur les sorties en bateau ou les belvédères par temps de pluie : juillet est le mois le plus arrosé avec environ 85 mm de précipitations.",
+  "Limiter son itinéraire aux seuls monuments : les musées et mémoriaux apportent une vraie profondeur à la visite et méritent du temps.",
+  "Se fier à un seul type d'établissement pour les repas : la ville propose à la fois cuisine régionale, poisson, cuisines asiatiques et pizzas, à varier au fil des jours."
+ ],
+ "quand_partir": "Le printemps (avril-mai) et la fin de l'été (septembre) offrent des températures douces, autour de 13 à 24 °C selon les mois, avec des précipitations modérées. Juillet et août sont les plus chauds mais aussi les plus pluvieux en juillet. Les mois de décembre à février, avec des maximales proches de zéro, conviennent surtout à ceux qui recherchent une atmosphère hivernale.",
+ "un_jour": [
+  "Matin : visite de la cathédrale Saint-Jacques et du château des ducs de Poméranie, deux sites au cœur de la ville.",
+  "Midi : déjeuner à la Spiżarnia Szczecińska ou à Ładoga pour goûter à la cuisine régionale.",
+  "Après-midi : visite du Muzeum Narodowe w Szczecinie ou du Muzeum Historii Szczecina, selon votre intérêt pour l'art ou l'histoire locale.",
+  "Fin d'après-midi : promenade sur les Wały Chrobrego, puis vue sur la Grobla depuis le point de vue dédié.",
+  "Soirée : pause à la Pijalnia Czekolady E.Wedel avant le dîner dans une pizzeria du centre."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec la cathédrale Saint-Jacques, le château des ducs de Poméranie et l'horloge à boules, puis dîner à Paprykarz Fish Market.",
+  "Jour 2 : journée muséale avec le Muzeum Narodowe w Szczecinie, le Muzeum Sztuki Współczesnej et la Galeria Sztuki Dawnej, complétée par un déjeuner à Hospudka et une visite du Morskie Centrum Nauki.",
+  "Jour 3 : promenade au bord de l'eau sur les Wały Chrobrego, arrêt aux mémoriaux (Jean-Paul II et décembre 1970), croisière sur l'Odra si la météo le permet, et dernier repas à Unagi Sushi ou Kathmandu."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs de musées, d'histoire et de promenades au bord de l'eau, qui apprécient une ville de taille moyenne, abordable et facile à parcourir à pied.",
+ "date": "2026-12-09T22:49:15Z",
+ "modele": "claude-haiku-5-5"
+}

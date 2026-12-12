@@ -1,0 +1,42 @@
+{
+ "accroche": "Biləcəri est une localité d'Azerbaïdjan où l'on prend le temps : parcs, monuments et quartiers aux noms bien à eux se découvrent à pied, sans programme serré. Entre cafés, restaurants abordables et sites comme le volcan de boue de Keyrəki, la ville se visite au rythme de ses habitants.",
+ "pourquoi": [
+  "Les parcs y sont nombreux, du Heydər Əliyev Parkı au Zeytun bağı, et offrent de bons endroits pour une promenade tranquille.",
+  "Le volcan de boue de Keyrəki et le hammam Zəngəzur sortent du circuit habituel et donnent à la visite une touche singulière.",
+  "Les monuments et mémoriaux, comme le 20 Yanvar Abidəsi ou le Şəhid Teymur Zeynalov bulağı, témoignent de la mémoire locale.",
+  "La vie de café est bien présente, avec des adresses variées : MAER's Coffee, Milli book cafe ou Coffee Passengers.",
+  "Les prix sont nettement plus bas qu'en France : l'indice fourni le situe à environ 0,37 fois le niveau français."
+ ],
+ "conseils": [
+  "Les quartiers portent presque tous le nom de « Dairəsi » (district) : Sulutəpə, Binəqədi, Xocəsən, Ağ Saray, Xırdalan ou Biləcəri. Les repérer ainsi aide à organiser ses journées par secteur.",
+  "Les noms des lieux sont en azerbaïdjanais : les noter ou les garder en capture d'écran facilite les échanges et les déplacements.",
+  "Pour une pause au calme, la Çay evi, située au niveau de la station Biləcəri, est un endroit simple où s'arrêter.",
+  "Pour le petit-déjeuner, Altun et Kür Restoranı proposent cette option, parmi d'autres plats.",
+  "Les restaurants géorgiens et turcs, comme Saraçlı et Komagene, offrent une alternative à la cuisine de rue.",
+  "En été, mieux vaut sortir tôt le matin pour les parcs et les sites en plein air, les températures moyennes maximales dépassant souvent 27 °C.",
+  "Pour une soirée plus animée, le Çardaq Pub & Restoran et Maxara sont deux adresses de type pub.",
+  "Prévoir des chaussures qui supportent la boue si l'on se rend au volcan de Keyrəki."
+ ],
+ "a_eviter": [
+  "Visiter les sites en plein midi de juillet ou août, quand les températures moyennes maximales atteignent environ 28 °C.",
+  "Partir en novembre, mois le plus pluvieux (25 mm en moyenne), ou en octobre (22 mm), sans prévoir un vêtement imperméable.",
+  "Planifier sans tenir compte de la dispersion des lieux entre plusieurs dairəsi : mieux vaut regrouper les visites par quartier.",
+  "Se fier à des horaires anciens : ceux-ci n'étant pas fournis ici, il faut les vérifier sur place avant de se déplacer."
+ ],
+ "quand_partir": "Mai et juin offrent des températures agréables (moyennes maximales de 19,6 °C puis 24,9 °C) avec peu de pluie (10 puis 6 mm). Juillet et août sont les plus secs (3 et 4 mm) mais aussi les plus chauds, avec des maximales autour de 28 °C. Janvier à mars, plus frais, et octobre-novembre, plus arrosés, sont moins indiqués.",
+ "un_jour": [
+  "Matin : promenade au Zeytun bağı ou au Heydər Əliyev Parkı, pour commencer la journée au calme.",
+  "Fin de matinée : visite des monuments 20 Yanvar Abidəsi et Qamət Abbasov Abidəsi, puis du Şəhid Teymur Zeynalov bulağı.",
+  "Déjeuner à Saraçlı (cuisine géorgienne) ou au Kür Restoranı (poisson et kebab).",
+  "Après-midi : découverte du volcan de boue de Keyrəki, puis du hammam Zəngəzur.",
+  "Soirée : café à la Çay evi près de la station Biləcəri, ou à Coffee Passengers."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et centre-ville. Matin au Heydər Əliyev Parkı, puis Zərifə Əliyeva parkı et la statue de Zərifə Əliyeva. Déjeuner à Kür Restoranı, après-midi au Dəmiryolçular Parkı, soirée au Çardaq Pub & Restoran.",
+  "jour 2 : quartiers et mémoire. Visite de Sulutəpə (Aşağı Sulutəpə et Sulutəpə Dairəsi), puis de Binəqədi Mərkəz et du Şəhid Bulağı. Déjeuner à Komagene, après-midi au Həmzə Babaşovun heykəli et au monument 1941-1945, dîner à Melon.",
+  "jour 3 : nature et détente. Matinée au Keyrəki palçıq vulkanı, puis Zəngəzur Hamamı l'après-midi. Pause au Milli book cafe ou à Qaya Kafe, et dernière promenade au Zeytun bağı ou au 20 Yanvar Parkı."
+ ],
+ "pour_qui": "Un voyageur curieux de la vie de quartier, qui aime flâner dans les parcs, s'arrêter dans les cafés et découvrir une localité au rythme local.",
+ "date": "2026-12-09T15:00:57Z",
+ "modele": "claude-haiku-5-5"
+}

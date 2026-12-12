@@ -1,0 +1,42 @@
+{
+ "accroche": "Stary Oskol, ville de l'oblast de Belgorod fondée en 1593 sur une ligne de fortifications autour de Moscou, se découvre à travers ses nombreux monuments et ses vestiges d'un passé tourmenté. Elle offre une image de la Russie loin des grands circuits, où l'histoire se lit dans les pierres, les statues et les locomotives exposées.",
+ "pourquoi": [
+  "La ville a été créée comme élément de la ligne de fortification autour de Moscou en 1593, et ce passé militaire imprègne encore son paysage.",
+  "Les monuments sont très nombreux, du mémorial de la Seconde Guerre mondiale à la statue d'Alexandre Pouchkine, en passant par des monuments aux fondateurs de la ville.",
+  "Le musée d'histoire locale et le musée d'art permettent de comprendre l'évolution de la région, de ses origines à l'industrialisation.",
+  "L'industrialisation d'après-guerre, liée à la création d'une aciérie en 1975, a façonné une ville vivante qui se visite hors des sentiers touristiques.",
+  "Les prix y sont, selon l'indicateur fourni, proches de la moitié du niveau français, ce qui rend le séjour économique."
+ ],
+ "conseils": [
+  "Commencez par le musée d'histoire locale (Старооскольский краеведческий музей), le meilleur point de départ pour replacer la ville dans son histoire avant de partir à pied.",
+  "Le château nommé « Oskol » (Крепость «Оскол») rappelle le rôle défensif de la cité ; prévoyez de le relier à une promenade sur la ligne de fortifications.",
+  "Les ruines de la pharmacie Turminski (Аптека Турминского) et l'ancien bâtiment de l'école municipale de 1870 offrent de belles étapes pour une lecture architecturale du centre.",
+  "Le parc Solnechny (Парк Солнечный) est un bon endroit pour une pause entre deux visites, surtout durant les mois chauds.",
+  "Les mémoriaux sont nombreux et souvent dispersés : regroupez-les par secteur pour éviter les allers-retours inutiles.",
+  "Pour une halte gourmande, la pâtisserie Shu-shu et le café Sliki, spécialisé en desserts, sont des adresses idéales pour une pause sucrée.",
+  "Pour un repas plus local, le restaurant Novyy Vek propose une cuisine régionale, tandis que le Shpachek propose une cuisine internationale.",
+  "Si vous voulez prendre un verre en soirée, le bar Tesny est une option simple au cœur de la ville."
+ ],
+ "a_eviter": [
+  "Visiter la ville en plein hiver sans préparation : les températures maximales restent négatives de décembre à février.",
+  "Partir en juin ou juillet sans parapluie, ces deux mois étant les plus pluvieux de l'année.",
+  "Enchaîner tous les mémoriaux sans plan : leur nombre rend la visite fatigante si l'on ne les regroupe pas.",
+  "Se fier uniquement aux adresses de restauration rapide : la ville propose des cafés et restaurants plus intéressants pour découvrir la vie locale."
+ ],
+ "quand_partir": "Les mois les plus agréables correspondent à la fin du printemps et au début de l'automne, avec des maximales entre 20 et 27 °C de mai à août. Les températures tombent sous zéro de décembre à février, avec -5,9 °C de maximale moyenne en janvier, et les précipitations sont les plus fortes en juin et juillet (64 et 66 mm).",
+ "un_jour": [
+  "Matinée : visite du musée d'histoire locale pour replacer la ville dans son contexte historique.",
+  "Midi : déjeuner au Novyy Vek, restaurant de cuisine régionale.",
+  "Après-midi : marche sur les monuments du centre, dont le mémorial aux fondateurs de la ville et la statue d'Alexandre Pouchkine.",
+  "Fin d'après-midi : détente au parc Solnechny.",
+  "Soirée : verre au bar Tesny."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du musée d'histoire locale, du château « Oskol » et de la zone des ruines de la pharmacie Turminski.",
+  "Jour 2 : parcours des mémoriaux de la Seconde Guerre mondiale (monument à Joukov, monument à Vatoutine, monument « Mère endeuillée » et monument « 22 juin 1941 »), avec une pause au parc Solnechny.",
+  "Jour 3 : visite du musée d'art, découverte des monuments liés à l'industrie comme la locomotive SU-211-75 et le char BMP-1, puis dernier repas au Shpachek."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire militaire et d'industrie, prêts à sortir des circuits classiques pour découvrir une ville russe de taille moyenne.",
+ "date": "2026-12-09T07:31:34Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Au centre de l'île de Montréal, Rosemont–La Petite-Patrie se découvre à pied, à vélo ou en métro, entre jardins, bibliothèque et cinéma de quartier. C'est un arrondissement où l'on flâne volontiers d'un café à l'autre.",
+ "pourquoi": [
+  "Espace pour la vie réunit le Jardin botanique de Montréal et l'Insectarium de Montréal, deux sorties qui intéressent autant les adultes que les enfants.",
+  "La bibliothèque Marc-Favreau, d'une superficie de 3 000 m², est un bel édifice contemporain, avec une salle pour enfants équipée d'un plancher chauffant.",
+  "Le Cinéma Beaubien est l'un des rares cinémas de quartier encore en activité à Montréal, un lieu qui fait partie de l'identité de l'arrondissement.",
+  "L'arrondissement est bien desservi par les lignes bleue et orange du métro, par le Service rapide par bus Pie-IX et par plusieurs pistes cyclables, dont deux axes en site protégé du Réseau express vélo.",
+  "La scène culinaire y est variée, avec des cafés, des pizzerias, des bistros et des tables de cuisine grecque, vietnamienne ou indienne."
+ ],
+ "conseils": [
+  "Pour un premier contact avec le quartier, installez-vous à proximité de la station de métro Rosemont, où se trouve la bibliothèque Marc-Favreau.",
+  "Le vélo est une excellente façon de circuler : l'arrondissement est traversé par plusieurs pistes cyclables, dont deux axes en site protégé du Réseau express vélo.",
+  "Pour les longs trajets, combinez métro et bus : les lignes bleue et orange du métro desservent l'arrondissement, et le Service rapide par bus Pie-IX le traverse.",
+  "Le Cinéma Beaubien compte 5 salles et accueille environ 250 000 visiteurs par an ; vérifiez les séances sur place ou auprès de l'établissement avant de vous déplacer.",
+  "Les cafés du quartier sont nombreux et variés, de Café Sfouf (libanais) à Chat l'heureux (sandwichs, bagels, salades), idéals pour une pause entre deux visites.",
+  "Prévoyez un budget légèrement supérieur à celui de la France : l'indice des prix est de 1,09 par rapport à la France.",
+  "Les jardins et l'Insectarium du complexe Espace pour la vie se visitent à l'intérieur comme à l'extérieur ; habillez-vous en conséquence selon la saison.",
+  "Pour un repas plus soigné, Chez Jean-Paul est répertorié comme restaurant de fine dining, tandis que Mont-Royal Hot Dog convient à une halte rapide."
+ ],
+ "a_eviter": [
+  "Sous-estimer le froid hivernal : en janvier, la température maximale normale est de -5,9 °C, et les mois de décembre à mars restent nettement sous zéro.",
+  "Organiser une journée entière sans prévoir de pause : le quartier se parcourt bien, mais ses principales visites demandent du temps, notamment à Espace pour la vie.",
+  "Oublier les pluies estivales : juin, juillet et août sont les mois les plus arrosés, avec jusqu'à 130 mm en août et 14 jours de pluie en juin.",
+  "Compter sur la voiture pour se déplacer : le métro, le bus et le vélo sont des moyens de transport bien développés dans l'arrondissement.",
+  "Partir sans vérifier les horaires et les séances : certains lieux culturels ou restaurants peuvent avoir des horaires variables, mieux vaut confirmer à l'avance."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus chauds, avec une température maximale normale allant jusqu'à 25,1 °C en juillet, mais ce sont aussi les mois les plus pluvieux. Mai et septembre offrent des températures plus douces, autour de 18 à 20 °C, avec moins de pluie. En hiver, de décembre à mars, les températures maximales normales restent négatives ou proches de zéro.",
+ "un_jour": [
+  "Matin : visite d'Espace pour la vie, avec le Jardin botanique de Montréal et l'Insectarium de Montréal.",
+  "Midi : pause déjeuner au Café Sfouf ou au Chat l'heureux.",
+  "Après-midi : découverte de la bibliothèque Marc-Favreau, à proximité de la station de métro Rosemont.",
+  "Fin d'après-midi : visite de l'Écomusée du Fier Monde, évoquant l'histoire du quartier voisin.",
+  "Soir : séance au Cinéma Beaubien, puis dîner à Kesté (pizza) ou au Phyllo Bar Melina's (cuisine grecque)."
+ ],
+ "trois_jours": [
+  "jour 1 : Espace pour la vie, avec le Jardin botanique de Montréal et l'Insectarium de Montréal, puis dîner au Café Olimpico ou à Mont-Royal Hot Dog.",
+  "jour 2 : Bibliothèque Marc-Favreau le matin, Écomusée du Fier Monde l'après-midi, puis dîner à Double Menton et Saucisson ou à Robin des Bois.",
+  "jour 3 : balade à vélo sur les axes du Réseau express vélo, pauses dans les cafés du quartier (Paquebot Café, Café des Habitudes), et séance au Cinéma Beaubien en soirée."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de vie locale, aux familles avec enfants, et à ceux qui aiment les cafés, les bibliothèques et les promenades à vélo plutôt que les grands monuments.",
+ "date": "2026-12-09T08:45:45Z",
+ "modele": "claude-haiku-5-5"
+}

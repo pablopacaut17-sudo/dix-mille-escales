@@ -1,0 +1,42 @@
+{
+ "accroche": "Shawei, station du métro de Shenzhen, sert de point d'entrée à un ensemble de parcs, de places et de réserves naturelles de mangroves. Entre belvédères, petits musées et tables variées, on peut y passer une journée ou plusieurs sans se presser.",
+ "pourquoi": [
+  "Le belvédère Free Sky (云际观光) et le Feilan Dyke (飞蓝堤) offrent des points de vue sur le paysage environnant.",
+  "Les réserves naturelles, dont le Parc écologique des mangroves de Futian (福田红树林生态公园) et la Réserve de Mai Po, permettent de sortir de l'effervescence urbaine.",
+  "Les parcs et places de quartier sont très nombreux, du Jardin Jinxiu (锦绣园) au Parc Huanggang (皇岗公园), et se prêtent à de longues promenades.",
+  "La cuisine est variée, de la cuisine du Sichuan (子都概念川菜) au hotpot, en passant par les sushis, les pubs irlandais et les burgers.",
+  "Les prix sont nettement plus bas qu'en France : le niveau général est d'environ 62 % du niveau français."
+ ],
+ "conseils": [
+  "Notez en caractères chinois le nom des lieux qui vous intéressent, car la signalétique et les interlocuteurs sont plus à l'aise en chinois.",
+  "Les belvédères et les réserves naturelles sont les deux pôles les plus marquants : prévoyez une demi-journée pour chacun.",
+  "Pour une pause, les salons de bubble tea comme Jasmine Milk (茉莉奶白) ou A Ma Shou Zuo (阿嬷手作) sont pratiques entre deux visites.",
+  "Le hotpot du restaurant Yi Ye Yi Shi Jie (一叶一世界) et la cuisine du Sichuan de Zi Du Gainian Chuan Cai (子都概念川菜) sont de bons choix pour un dîner convivial.",
+  "Les pubs et restaurants occidentaux, comme McCawley's Irish Pub ou The Kitchen Futian, offrent une alternative si vous souhaitez manger autrement.",
+  "Vérifiez les conditions d'accès aux réserves de Mai Po et de Lok Ma Chau avant de vous y rendre, car il s'agit de zones protégées.",
+  "Le parapluie est indispensable de juin à septembre, période où les jours de pluie sont les plus nombreux.",
+  "Certains parcs sont de petite taille, comme les jardins de rue et les places de quartier : ils se visitent bien entre deux autres étapes."
+ ],
+ "a_eviter": [
+  "Venir en été sans parapluie : en août, on compte 318 mm de pluie sur 26 jours.",
+  "Marcher longuement en milieu de journée en juillet, quand les températures moyennes maximales atteignent 31,6 °C.",
+  "Considérer Shawei comme une ville autonome : c'est d'abord une station du métro de Shenzhen, et c'est à l'échelle de cette agglomération qu'il faut organiser ses déplacements.",
+  "Se fier uniquement aux noms en anglais : beaucoup de lieux ne sont signalés qu'en chinois.",
+  "Ne prévoir que des restaurants occidentaux alors que la sélection locale est riche."
+ ],
+ "quand_partir": "La période la plus agréable va de décembre à février, avec des températures maximales moyennes de 20 à 22 °C et des pluies faibles (20 à 53 mm par mois). Novembre reste sec, avec 81 mm de pluie sur 8 jours. De juin à septembre, la chaleur (au-delà de 30 °C) et les fortes pluies rendent les promenades plus contraignantes.",
+ "un_jour": [
+  "Matin : promenade au Parc écologique des mangroves de Futian (福田红树林生态公园), puis visite de la Réserve naturelle de Futian (广东内伶仃福田国家级自然保护区).",
+  "Déjeuner : bubble tea et en-cas au salon Jasmine Milk (茉莉奶白), ou repas plus léger à The Kitchen Futian.",
+  "Après-midi : visite du Musée Sanfeng (三丰艺术馆) et des galeries Mu Xing (木星美术馆) ou Zhuang Yujun (庄玉君艺术馆), selon vos centres d'intérêt.",
+  "Fin de journée : coucher de soleil depuis le belvédère Free Sky (云际观光), puis dîner au restaurant Zi Du Gainian Chuan Cai (子都概念川菜)."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs urbains et places de quartier, dont le Jardin Jinxiu (锦绣园), le Parc Huanggang (皇岗公园), le Parc Fuminzhuimeng (福民追梦公园) et la Place culturelle de Shuiwei (水围文化广场). Dîner en hotpot au restaurant Yi Ye Yi Shi Jie (一叶一世界).",
+  "Jour 2 : journée nature avec les réserves de Mai Po et de Lok Ma Chau, puis le Parc écologique des mangroves de Futian. Pause au café Tom York Cafe et dîner au restaurant Liu Qian Guan (六千馆).",
+  "Jour 3 : musées et belvédère. Visite du Musée des sciences (科普展馆), du Musée Xiasha (下沙博物馆) et de la Galerie Guangdong Lingnan d'art artisanal (广东岭南工艺美术馆), puis coucher de soleil au Feilan Dyke (飞蓝堤)."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de nature urbaine et de cuisine locale, qui aime flâner dans les parcs, observer les zones humides et découvrir des musées de taille modeste.",
+ "date": "2026-12-09T16:38:51Z",
+ "modele": "claude-haiku-5-5"
+}

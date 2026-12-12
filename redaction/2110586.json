@@ -1,0 +1,41 @@
+{
+ "accroche": "Watari est un bourg du district de Watari, dans la préfecture de Miyagi, sur la côte pacifique du Tōhoku. Marquée par le tsunami de 2011, la ville se découvre à pied, entre musée local, sites archéologiques, parcs et belvédères.",
+ "pourquoi": [
+  "Watari compte 33 459 habitants : c'est une petite ville à taille humaine, où l'on se déplace facilement à pied entre les lieux à voir.",
+  "La ville a été sérieusement endommagée par le tsunami de 2011, ce qui donne une lecture particulière de son territoire et de sa reconstruction.",
+  "Le musée 亘理町立郷土資料館 et les sites 堤ノ内遺跡 et 竹の花遺跡 permettent de remonter le passé local.",
+  "Les parcs (中野東公園, 亘理公園, めぐみ公园, よしだ防災広場) et les sommets 三門山 et 愛宕山 offrent des pauses en plein air.",
+  "La cuisine est variée, des ramen et soba aux donburi de fruits de mer, à un niveau de prix d'environ 85 % de celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le 亘理町立郷土資料館 : c'est le meilleur point de départ pour comprendre l'histoire du bourg avant de partir sur les sites.",
+  "Notez les noms japonais des lieux (亘理要害本丸詰ノ門, 竹の花横穴墓, etc.) pour les montrer à un passant ou sur votre téléphone, les indications en français étant rares.",
+  "Les faits ne précisent pas les horaires : vérifiez-les avant de partir, surtout pour les petits établissements.",
+  "Pour un repas simple, 米沢ラーメンすえひろ et 中華蕎麦 會 proposent des ramen, et よし田家 des soba.",
+  "Pour goûter la cuisine régionale, 和風レストラン 田園 亘理店 et 食事処だいもん sont cités comme tels, et どんぶり亭 松本 pour les donburi aux fruits de mer.",
+  "Pour une pause café, 中町カフェー et カフェレストラン ROUTE66 sont à considérer ; カフェ カーネリアン propose aussi pizzas et glaces.",
+  "Les sommets 三門山 et 愛宕山 offrent une autre perspective sur la ville : prévoyez de bonnes chaussures."
+ ],
+ "a_eviter": [
+  "Partir en juillet sans prévoir la pluie : c'est le mois le plus arrosé, avec 202 mm en moyenne.",
+  "Arriver en attendant une grande ville : Watari est un bourg, et il vaut mieux organiser ses repas et ses trajets à l'avance.",
+  "Aborder la ville comme une simple étape touristique en oubliant l'histoire de 2011 ; mieux vaut visiter avec respect les zones touchées.",
+  "Sous-estimer les écarts de température, de 1,3 °C de moyenne maximale en janvier à 27,8 °C en août."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 1,3 °C en janvier à 27,8 °C en août. Le printemps (avril-mai, de 13,8 à 19,5 °C) et l'automne (octobre-novembre, de 11,3 à 17,6 °C) offrent des conditions plus douces. Juillet, avec 202 mm de pluie, est le mois à éviter pour les sorties à pied.",
+ "un_jour": [
+  "Matin : visite du 亘理町立郷土資料館 pour découvrir l'histoire locale.",
+  "Midi : déjeuner à la 和風レストラン 田園 亘理店 ou chez どんぶり亭 松本 pour goûter la cuisine régionale.",
+  "Après-midi : les sites 堤ノ内遺跡 et 竹の花遺跡, puis le belvédère 竹の花横穴墓.",
+  "Fin d'après-midi : promenade au 亘理公園, puis la 亘理要害本丸詰ノ門.",
+  "Soirée : dîner chez 松寿司 ou 中華蕎麦 會, ou verre au bar 藤五郎."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et histoire. Musée 亘理町立郷土資料館, porte 亘理要害本丸詰ノ門, parc 亘理公園, puis dîner chez Chinese Kitchen 善や.",
+  "Jour 2 : parcs et sommets. 中野東公園, めぐみ公園, よしだ防災広場, puis les sommets 三門山 et 愛宕山, avec une pause à 中町カフェー.",
+  "Jour 3 : archéologie et belvédères. 堤ノ内遺跡, 竹の花遺跡, 竹の花横穴墓 et 亘理要害跡(臥牛城跡), avec un déjeuner chez 米沢ラーメンすえひろ et une soirée à 香園 ou au Ohana."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire récente et de petites villes hors des circuits, qui aime marcher, manger simplement et se déplacer en autonomie.",
+ "date": "2026-12-09T16:32:47Z",
+ "modele": "claude-haiku-5-5"
+}

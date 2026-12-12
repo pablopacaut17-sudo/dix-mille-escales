@@ -1,0 +1,42 @@
+{
+ "accroche": "Việt Yên est une ville du nord du Viêt Nam qui compte environ 205 900 habitants, et où la vie se déroule en grande partie autour de ses cafés. Les informations disponibles sur ses sites touristiques sont rares, ce qui laisse place à la flânerie et à la découverte sur place.",
+ "pourquoi": [
+  "Une ville de plus de 200 000 habitants, où l'on prend le temps de vivre au rythme local plutôt que de suivre un programme de visites.",
+  "Une scène de cafés variée : quatre adresses recensées, qui proposent café, bubble tea, pâtisseries et jus selon les endroits.",
+  "Des dépenses modérées : selon l'indice fourni, le niveau de prix y atteint environ 38 % de celui de la France.",
+  "Une période sèche de décembre à avril, pendant laquelle les pluies restent faibles et les températures modérées."
+ ],
+ "conseils": [
+  "Commencez par les cafés recensés : Quán Gió Coffee, cingcha, Cáo - Coffee & Tea et Trà Sữa Mỳ Cay THEONE xóm Giá. cingcha est le seul de la liste à mentionner gâteaux et jus.",
+  "Les noms des enseignes sont vietnamiens : copiez-les tels quels sur une carte ou une application pour les retrouver facilement.",
+  "Les adresses précises ne figurent pas dans les données disponibles : vérifiez-les avant de partir, puis demandez votre chemin sur place.",
+  "Entre juin et septembre, les pluies sont fréquentes et abondantes : gardez un imperméable ou un parapluie à portée de main.",
+  "Les températures de janvier et de décembre restent plus douces que celles de l'été : une veste légère suffit pour les soirées.",
+  "Le budget étant modéré, vous pouvez vous installer longuement dans un café sans compter chaque dépense.",
+  "Les données disponibles ne mentionnent ni hébergement ni moyens de transport : renseignez-vous et réservez avant votre arrivée.",
+  "Quelques mots de vietnamien pour commander faciliteront les échanges, même si l'on ne parle pas la langue."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans prévoir de plan B : de juin à septembre, la pluie dépasse 300 mm par mois.",
+  "Planifier une journée de visites de monuments : les données disponibles n'en recensent aucun.",
+  "Sous-estimer la chaleur de l'été : de juin à août, les maximales tournent autour de 32 à 33 °C.",
+  "Compter sur une adresse sans la vérifier au préalable, car les données ne donnent pas d'adresses précises.",
+  "Partir sans avoir réservé son hébergement, faute d'informations sur les options disponibles."
+ ],
+ "quand_partir": "Les mois de décembre à avril sont les plus secs, avec des pluies mensuelles comprises entre 18 et 89 mm, et des maximales entre 21 et 30 °C. Janvier est le mois le plus frais (21,4 °C en moyenne maximale). De juin à septembre, les pluies sont très abondantes (318 à 385 mm par mois) et les maximales atteignent 31 à 33 °C.",
+ "un_jour": [
+  "Matin : prenez un café au Cáo - Coffee & Tea, qui propose café et bubble tea.",
+  "Fin de matinée : marchez dans les rues de Việt Yên pour observer la vie locale à votre rythme.",
+  "Midi : faites une pause au Trà Sữa Mỳ Cay THEONE xóm Giá, pour un café ou une boisson fraîche.",
+  "Après-midi : installez-vous au Quán Gió Coffee et prenez le temps de lire ou de discuter.",
+  "Fin de journée : terminez chez cingcha, qui propose gâteaux et jus en plus des boissons chaudes."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier tour à pied du centre. Prenez un café au Quán Gió Coffee pour vous imprégner de l'ambiance.",
+  "Jour 2 : tournée des cafés. Commencez par le Cáo - Coffee & Tea, puis rejoignez cingcha pour une pause gourmande avec gâteau et jus.",
+  "Jour 3 : retour au Trà Sữa Mỳ Cay THEONE xóm Giá pour un dernier café, puis temps libre avant le départ, en prenant soin de vérifier vos horaires de transport à l'avance."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne, qui aime flâner, s'attarder dans les cafés et découvrir une ville sans suivre un parcours de monuments.",
+ "date": "2026-12-09T08:12:34Z",
+ "modele": "claude-haiku-5-5"
+}

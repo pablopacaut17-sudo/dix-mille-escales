@@ -1,0 +1,42 @@
+{
+ "accroche": "Kuji est une petite ville de la préfecture d'Iwate, sur la côte Pacifique du Tōhoku, sérieusement touchée par le tsunami consécutif au séisme de 2011. Entre musées, parcs au bord du port et de la rivière, et tables allant des sushis à la cuisine indienne ou indonésienne, elle se découvre à pas tranquilles.",
+ "pourquoi": [
+  "Une ville à l'histoire récente : le bourg a été créé en 1889, et Kuji est devenue ville en 2006 avant d'être marquée par le séisme de 2011.",
+  "Un mémorial dédié à la catastrophe de 2011 rappelle la place que cet épisode occupe encore dans la vie de la ville.",
+  "Une offre muséale variée, du musée Showa no Omoide au musée Mifune en passant par le musée d'histoire et de folklore local.",
+  "De nombreux parcs, dont plusieurs se trouvent près du port de Kuji et de la rivière Kuji, pour une promenade tranquille.",
+  "Des prix sensiblement plus bas qu'en France : l'indice fourni est de 0,847 par rapport à la France, soit environ 15 % de moins."
+ ],
+ "conseils": [
+  "La liste de restaurants est dominée par les sushis et les restaurants de nouilles, mais on y trouve aussi une table de fruits de mer, un restaurant indien et un restaurant indonésien.",
+  "Le restaurant 地場食材レストラン 山海里 met en avant les produits locaux et les fruits de mer, un bon choix pour goûter ce que la côte offre.",
+  "Les faits ne donnent ni horaires ni jours de fermeture : vérifiez-les sur place ou avant le départ, surtout pour les musées et les restaurants.",
+  "Les parcs sont nombreux et parfois petits, comme les « pocket parks » du centre-ville ; prévoyez de les enchaîner à pied plutôt que de vouloir tous les voir.",
+  "Le mémorial du séisme de 2011 et le monument du tsunami se visitent avec recueillement, car ils rappellent une catastrophe encore présente dans la mémoire locale.",
+  "Le café 「ズーズー・イングリッシュカフェ」 porte un nom anglais et peut être une pause agréable en journée.",
+  "Pour une soirée, les pubs 魚民 et 寿々㐂 figurent dans la liste ; comme pour le reste, il est prudent de vérifier leurs horaires.",
+  "Le niveau de prix étant plus bas qu'en France, les repas et les petites dépenses quotidiennes restent accessibles."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans vêtements chauds : en janvier, la température maximale moyenne n'atteint que 0,9 °C.",
+  "Négliger la pluie de l'été et de l'automne : juillet (148 mm), septembre (146 mm) et octobre (135 mm) sont les mois les plus arrosés.",
+  "Se fier à la liste de restaurants sans vérifier les horaires, faute d'information à ce sujet dans les faits.",
+  "Compter voir toute la ville en une demi-journée : entre musées, parcs et mémorial, il faut au moins une journée pleine.",
+  "Traiter le mémorial du tsunami comme un simple point de passage photographique."
+ ],
+ "quand_partir": "Les normales montrent un été chaud, avec 24,5 °C de maximale moyenne en août, mais aussi des pluies abondantes de juillet à octobre. Mai et juin offrent des températures plus douces (15,1 °C puis 19,1 °C) et des précipitations un peu plus modérées (90 et 97 mm). Les mois de décembre à février, avec des maximales autour de 1 °C, sont les plus froids.",
+ "un_jour": [
+  "Matin : visite du musée 昭和の想い出博物館　レトロ館, puis du 久慈市立三船十段記念館.",
+  "Midi : déjeuner au 地場食材レストラン 山海里, pour des fruits de mer et des produits locaux.",
+  "Après-midi : promenade au 久慈港シーサイドパーク, puis au 久慈川河川公園.",
+  "Fin de journée : recueillement au 東日本大震災モニュメント, avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et histoire. Matin au 昭和の想い出博物館　レトロ館 et au 久慈市立三船十段記念館, après-midi au 久慈市歴史民俗資料室, puis le 庚申塔 pour une pause sur le chemin.",
+  "jour 2 : parcs de la ville. Enchaînez le 巽山公园, le 諏訪公園, le 大平公園, l'ゆいっこパーク et l'あすなろ公園, en ponctuant la journée d'un repas à la 麺屋八戒 ou au 鬼は内.",
+  "jour 3 : littoral et mémoire. Visite du 東日本大震災モニュメント et du 久慈港シーサイドパーク, déjeuner au 海ごはん 浜や, dîner à l'ワルン・インドネシア, et fin de soirée au pub 寿々㐂."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire récente et de vie de province, qui aime flâner dans les parcs, goûter une cuisine variée et préfère les petites villes aux grands sites touristiques.",
+ "date": "2026-12-09T16:19:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Borshchahivka est une ville ukrainienne de près de 180 000 habitants, dont la gare ferroviaire structure la vie locale. Entre parcs verdoyants, cafés animés et restaurants de cuisines géorgienne, ouzbèke, italienne et japonaise, elle se découvre à pied, au rythme de ses habitants.",
+ "pourquoi": [
+  "Ses nombreux parcs et squares, comme le Parc « Святошин » ou le Parc « Совки », offrent des espaces de promenade pour se détendre loin de l'animation de la gare.",
+  "Le site Величавий Дуб (le Chêne majestueux) constitue une halte naturelle et paisible à découvrir au fil de la journée.",
+  "La scène culinaire est variée, avec des restaurants géorgiens comme Megobari et Хачапурі та Вино, un restaurant ouzbek, Узбецький плов №1, et des adresses ukrainiennes comme Ресторан « Апельсин ».",
+  "Les cafés sont nombreux et conviviaux, de CoffeeIsland à Менталітет en passant par SPLETNI coffee & lounge, ce qui permet de faire des pauses agréables entre deux visites.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 40 % de celui de la France, ce qui rend le séjour accessible à petit budget."
+ ],
+ "conseils": [
+  "Les fiches ne donnent ni adresses complètes ni horaires : vérifiez les heures d'ouverture du musée et des lieux de visite avant de vous déplacer, car elles ne sont pas garanties.",
+  "Les noms des lieux sont en ukrainien : copiez-les en cyrillique dans votre application de cartes ou montrez-les à un habitant pour vous orienter plus facilement.",
+  "Le Musée « Київпастранс » est un Centre historique d'exposition et de restauration : prévoyez-y une visite d'une à deux heures, en gardant à l'esprit qu'il s'agit d'un lieu spécialisé.",
+  "Pour les pauses café, privilégiez les adresses de quartier comme KoffeVarka ou Кава У Ліжко, plus calmes que les grands axes.",
+  "Le restaurant Hanami apparaît sous deux entrées distinctes dans les données, l'une à Work1 et l'autre dans une autre configuration : demandez confirmation de l'adresse sur place.",
+  "Pour un repas rapide, Lviv Croissants (sandwichs) ou Just Pizza (pizza, burgers) sont des options simples et peu coûteuses.",
+  "Le Pub Портер est une bonne adresse pour une soirée plus détendue après la journée de visite.",
+  "Avant de partir, consultez les recommandations officielles de votre pays, la situation en Ukraine pouvant évoluer rapidement."
+ ],
+ "a_eviter": [
+  "Visiter le Mémorial Братська могила воїнів Радянської Армії sans prévoir un temps de recueillement : c'est un lieu de mémoire qui mérite de la retenue.",
+  "Se fier uniquement aux noms ukrainiens pour se repérer sans vérifier l'adresse : certains lieux se ressemblent et les fiches ne donnent pas toujours les adresses exactes.",
+  "Compter sur les horaires d'ouverture sans les vérifier : les données ne les précisent pas.",
+  "Oublier que les rues et parcs portent des noms ukrainiens dans les cartes en ligne : une recherche en français peut donner des résultats inexacts.",
+  "Planifier une visite trop chargée au printemps ou en été : ce sont les mois les plus pluvieux, avec des précipitations proches de 70 mm en juin."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales comprises entre 21 °C et 27 °C en été. Juin est le mois le plus arrosé (73 mm de pluie en moyenne), tandis que septembre, avec environ 20,7 °C et 48 mm de pluie, offre un bon compromis pour se promener dans les parcs. De décembre à février, les températures restent négatives en moyenne, avec un minimum d'environ -3 °C en janvier.",
+ "un_jour": [
+  "Matin : promenade au Parc « Святошин » (Парк відпочинку), l'un des espaces verts les plus accessibles de la ville.",
+  "Midi : déjeuner au Ресторан « Апельсин » pour goûter à la cuisine ukrainienne, ou à Megobari pour une cuisine géorgienne.",
+  "Après-midi : visite du Историчний Експозиційно-реставраційний Центр КП « Київпастранс », musée consacré à l'histoire des transports et de la restauration.",
+  "Fin d'après-midi : halte au Величавий Дуб, site naturel à voir au calme avant le coucher du soleil.",
+  "Soirée : verre au Pub Портер pour clore la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs du centre, avec le Сквер імені Августина Волошина, le Сквер Львівських Митців et le Parc « Sport », puis déjeuner à Plitky et pause café à ДеКава.",
+  "Jour 2 : visite du Musée Київпастранс le matin, recueillement au Mémorial Братська могила воїнів Радянської Армії l'après-midi, puis dîner à Хачапурі та Вино.",
+  "Jour 3 : balade vers le Парк «Совки» et le Орлятко, déjeuner à Узбецький плов №1, puis dernière pause café au Менталітет ou à SPLETNI coffee & lounge avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux et autonomes, qui aiment flâner dans les parcs, découvrir une cuisine variée à petits prix et s'intéresser à l'histoire locale.",
+ "date": "2026-12-09T08:24:54Z",
+ "modele": "claude-haiku-5-5"
+}

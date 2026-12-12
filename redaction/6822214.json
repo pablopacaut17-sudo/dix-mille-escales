@@ -1,0 +1,43 @@
+{
+ "accroche": "Hashima est une ville de la préfecture de Gifu, dans le centre du Japon, née en 1954 de la fusion d'un bourg et de neuf villages voisins. Ses nombreux parcs, ses digues et ses restaurants variés en font une étape calme, loin des circuits habituels.",
+ "pourquoi": [
+  "La région faisait autrefois partie de l'ancienne province de Mino, et son histoire se lit encore dans des sites comme les ruines du château de Moribe (森部城跡).",
+  "La ville compte de très nombreux parcs, du grand parc sportif polyvalent (総合運動公園) au jardin 養虫山人庭園, ce qui permet de marcher et de se reposer facilement.",
+  "Plusieurs mémoriaux liés aux digues et à la Nagara, comme la stèle 長良川堤防破堤治水碑, rappellent la lutte contre les crues dans cette plaine.",
+  "Le musée d'histoire et de folklore réunit aussi un musée du cinéma (羽島市映画資料館), une combinaison peu fréquente dans une ville de cette taille.",
+  "Selon l'indice fourni, les prix sont d'environ 15 % inférieurs à ceux de la France, ce qui rend le séjour agréable pour le budget."
+ ],
+ "conseils": [
+  "Le nom des lieux est affiché en japonais : notez-le en caractères (羽島市歴史民俗資料館, 森部城跡, etc.) pour le montrer aux habitants ou aux chauffeurs.",
+  "Les horaires d'ouverture des musées, parcs et restaurants ne figurent pas dans les données disponibles : vérifiez-les sur place avant de vous déplacer.",
+  "Les parcs sont répartis dans toute la ville, y compris près de la gare (駅前公園) : c'est un bon endroit pour une pause entre deux visites.",
+  "Pour un repas rapide, les enseignes Mister Donut (ミスタードーナツ), Komeda (コメダ珈琲店) ou Mac Donald's (マクドナルド) sont présentes dans la liste des adresses.",
+  "Pour une cuisine japonaise classique, la liste comprend des sushis (寿し安, 潮寿し, あおきや), des grillades (焼肉むらちゃん) et des restaurants de cuisine japonaise comme 藤吉本店 ou みそかつ亭.",
+  "Si vous aimez la cuisine chinoise, le restaurant 中華料理 四川園 figure parmi les adresses sélectionnées, et Gusto propose aussi ce type de plats.",
+  "Pour une cuisine indienne, la liste mentionne スワガタム.",
+  "Les lieux étant dispersés et de taille modeste, prévoyez de combiner plusieurs sites dans une même demi-journée plutôt que de tout visiter à la suite."
+ ],
+ "a_eviter": [
+  "Venir en juillet sans protection contre la pluie : c'est le mois le plus arrosé, avec 248 mm en moyenne.",
+  "Partir pour voir de grands monuments : la plupart des lieux recensés sont des parcs, des mémoriaux ou des sites de ruines.",
+  "Supposer que tous les commerces suivent les mêmes horaires : vérifiez avant de vous déplacer pour un repas ou une visite.",
+  "Compter sur des informations précises sur les transports ou les tarifs : les données disponibles ne les détaillent pas, il faut les consulter sur place.",
+  "Oublier que les noms sont en japonais : sans le nom écrit en caractères, il peut être difficile de se faire comprendre."
+ ],
+ "quand_partir": "Le printemps (avril, avec 16,6 °C de maximale moyenne, et mai, avec 21,7 °C) et l'automne sont les périodes les plus douces. Novembre, à 14,1 °C et 102 mm de pluie en moyenne, est particulièrement sec parmi les mois doux. Juillet et août sont les plus chauds, jusqu'à 29,3 °C en août, et juillet est le mois le plus pluvieux.",
+ "un_jour": [
+  "Matin : visite du musée d'histoire et de folklore et du musée du cinéma (羽島市歴史民俗資料館・羽島市映画資料館).",
+  "Midi : déjeuner dans un restaurant japonais comme 藤吉本店 ou みそかつ亭.",
+  "Début d'après-midi : promenade jusqu'aux ruines du château de Moribe (森部城跡).",
+  "Fin d'après-midi : découverte des digues avec la stèle 長良川堤防破堤治水碑 et la lanterne 輪中堤の灯明.",
+  "Soirée : détente au parc 総合運動公園 ou au jardin 養虫山人庭園 avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la ville et de son histoire. Musée d'histoire et de folklore, ruines du château de Moribe, puis dîner au restaurant 藤吉本店.",
+  "jour 2 : promenade dans les parcs. Commencez par 総合運動公園, puis enchaînez avec 駅前公園 et 千代田公園, et terminez par une pause au café Komeda (コメダ珈琲店).",
+  "jour 3 : découverte des digues et de l'eau. Mémorial 輪中堤の樹連坊の切割, stèle 長良川堤防破堤治水碑, puis le parc aquatique 墨俣アクアパーク pour finir la journée."
+ ],
+ "pour_qui": "Le voyageur curieux qui veut découvrir le Japon hors des circuits classiques, et qui aime les promenades dans les parcs, les petits sites historiques et la cuisine locale.",
+ "date": "2026-12-09T11:02:36Z",
+ "modele": "claude-haiku-5-5"
+}

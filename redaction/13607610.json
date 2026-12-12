@@ -1,0 +1,42 @@
+{
+ "accroche": "Minskyi Masyv, localité ukrainienne d'environ 33 000 habitants, se découvre à pied entre un zoo, des musées, des parcs et des cafés variés. Le coût de la vie y est nettement plus bas qu'en France, ce qui permet de flâner sans compter.",
+ "pourquoi": [
+  "Le zoo Зоопарк Екзоленд offre une sortie en famille et figure parmi les lieux les plus importants à voir dans la ville.",
+  "Les musées sont variés : le Музей пожежної справи consacré à la lutte contre l'incendie et la Хата на Пріорці, qui présente une habitation traditionnelle.",
+  "Les espaces verts se succèdent, du parc Плити au square à thème échecs Шаховий тематичний сквер, en passant par le site du chêne « Бай-Бай ».",
+  "La restauration est étonnamment diversifiée pour une ville de cette taille : pizzas, sushis, cuisine ukrainienne, grillades, pâtisseries et cafés.",
+  "Les prix sont sensiblement plus bas qu'en France, avec un niveau évalué à environ 0,4 fois le niveau français."
+ ],
+ "conseils": [
+  "Les données ne fournissent ni horaires ni tarifs : vérifiez-les sur place ou auprès de sources récentes avant de programmer vos visites.",
+  "Les noms des lieux sont en ukrainien. Notez-les en cyrillique pour les montrer à un commerçant ou un chauffeur.",
+  "Pour un déjeuner rapide et local, Пузата Хата propose de la cuisine ukrainienne, et Кинь Грусть est réputée pour ses grillades et ses saucisses.",
+  "Pour une pause café posée, Незабаром, BLACK MILK et Yep Coffee proposent pâtisseries, thés et sandwichs.",
+  "Les amateurs de sushis ont le choix entre Sushi-Point, Kiwami sushi, Суші et Євразія, qui associe cuisine européenne et japonaise.",
+  "Le pub This Is Пивбар convient pour un verre en soirée après une journée de visites.",
+  "Le budget se prévoit facilement, les prix étant nettement inférieurs à ceux de la France.",
+  "Prévoyez un imperméable au printemps et en été, car juin est le mois le plus arrosé."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud, les maximales moyennes de janvier étant de -3 °C.",
+  "Sous-estimer les pluies de mai et de juin, qui sont les mois les plus arrosés de l'année.",
+  "Vouloir tout voir en une seule journée : les lieux se répartissent mieux sur deux ou trois jours.",
+  "Compter sur des informations pratiques ponctuelles, comme les horaires d'ouverture, qui ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales dépassent 20 °C, avec un pic de 27,1 °C en juillet. Juin est le mois le plus pluvieux (73 mm), tandis qu'août (50 mm) et septembre (48 mm) sont plus secs. De décembre à février, les maximales restent négatives, ce qui fait de l'hiver une saison froide.",
+ "un_jour": [
+  "Commencer la matinée au zoo Зоопарк Екзоленд.",
+  "Déjeuner chez Кинь Грусть pour goûter la cuisine locale, grillades et saucisses.",
+  "Visiter le Музей пожежної справи, puis la Хата на Пріорці.",
+  "Faire une pause pâtisserie à Незабаром ou chez BLACK MILK.",
+  "Terminer la journée au parc Плити."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au zoo Зоопарк Екзоленд, déjeuner chez Пузата Хата, après-midi au Музей пожежної справи, dîner chez il Molino.",
+  "Jour 2 : visite de la Хата на Пріорці, pause café chez Yep Coffee, puis découverte des restaurants de sushis Sushi-Point et Kiwami sushi, et verre au This Is Пивбар.",
+  "Jour 3 : promenade au site Дуб “Бай-Бай”, halte au Сквер на Оболонській площі, 1, après-midi au Шаховий тематичний сквер, et dernière dégustation chez Молоко від фермера."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs en famille et aux curieux de vie locale, qui apprécieront la modération des prix, les musées de proximité et les pauses café.",
+ "date": "2026-12-09T16:38:37Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "À la lisière nord-ouest de Tunis, la Manouba est le chef-lieu d'un gouvernorat qui se visite à un rythme calme, loin des circuits habituels. Ses palais, ses parcs et son hippodrome offrent une autre façon de découvrir la Tunisie, à deux pas de la capitale.",
+ "pourquoi": [
+  "La municipalité, créée par décret en 1942, compte parmi les plus anciennes du Grand Tunis, ce qui donne à la ville une vraie profondeur historique.",
+  "Plusieurs palais y sont ouverts à la visite, dont le Palais Kobbet Ennhas, le Palais Ksar Saïd et le Musée National Militaire du Palais al Warda.",
+  "Les parcs et jardins (Parc municipal d'Ettadhamen, Parc Cité El Yosr, parc al Nassim) permettent de marcher et de se poser en dehors de l'agitation urbaine.",
+  "L'hippodrome de Ksar Saïd offre un décor différent des sites habituels, et les jardins de la cité Ettadhamen ajoutent une dimension de vie de quartier.",
+  "Le coût de la vie y est nettement plus bas qu'en France : le niveau des prix est, selon l'indice disponible, d'environ 0,4 fois celui de la France."
+ ],
+ "conseils": [
+  "Ville de banlieue, la Manouba se découpe mal à pied : prévoyez un taxi ou un louage pour passer d'un site à l'autre, en particulier entre les palais et les parcs.",
+  "Le Palais Ksar Saïd apparaît dans les faits à la fois comme musée et comme jardin : renseignez-vous sur place pour savoir quelle partie est ouverte à la visite avant de vous y rendre.",
+  "Pour le Musée National Militaire du Palais al Warda, vérifiez les horaires d'ouverture avant de vous déplacer, les informations disponibles ne les précisant pas.",
+  "Les cafés sont nombreux et constituent le principal lieu de pause : c'est là que l'on se pose entre deux visites, comme le font les habitants.",
+  "Pour manger sur le pouce, les sandwicheries et les adresses de burgers ou de pizza offrent des options simples et peu coûteuses.",
+  "Demandez votre chemin en français ou en arabe ; les habitants sont la meilleure source d'information sur les lieux à voir au-delà de la liste touristique.",
+  "Le Palais Kobbet Ennhas, surnommé « Château » dans les listes, se prête bien à une visite en fin de matinée, avant la chaleur.",
+  "Gardez de l'eau et un chapeau dès le printemps, car les températures montent vite dans les parcs et les jardins découverts."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans plan d'ombre : juillet et août dépassent régulièrement 35 °C en moyenne, et les sites en plein air deviennent éprouvants l'après-midi.",
+  "Compter sur les transports en commun pour enchaîner plusieurs sites dans la journée, la ville se parcourant plus facilement en taxi.",
+  "Se fier à une seule source pour les horaires des musées et palais : les informations sont à confirmer sur place.",
+  "Partir sans parapluie entre octobre et décembre, périodes où il pleut presque une journée sur trois en moyenne."
+ ],
+ "quand_partir": "Le printemps et l'automne sont les périodes les plus agréables, avec des maximales autour de 20 à 28 °C. Avril, par exemple, affiche une maximale moyenne de 22,2 °C pour 6 jours de pluie, alors que mai est le mois le plus arrosé (64 mm). Juillet et août, avec des maximales moyennes de 37 °C et 35,5 °C, sont à éviter pour les visites en extérieur.",
+ "un_jour": [
+  "Matin : visite du Palais Kobbet Ennhas (Château), avant que la chaleur ne monte.",
+  "Midi : pause dans un café du centre, par exemple le Mosaiqua ou le Zitouna bardo, pour un café et un repas léger.",
+  "Début d'après-midi : promenade au Parc municipal d'Ettadhamen ou au Parc Cité El Yosr.",
+  "Fin d'après-midi : détente au parc al Nassim ou au jardin de la cité Ettadhamen, à l'heure où l'air se rafraîchit."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Palais Kobbet Ennhas (Château) puis visite du Palais Ksar Saïd ; déjeuner dans un café de la ville, puis retour au calme au Parc municipal d'Ettadhamen.",
+  "jour 2 : visite du Musée National Militaire du Palais al Warda (horaires à vérifier sur place) ; après-midi à l'hippodrome de Ksar Saïd, puis un café au Coffee ou au café Pyramid.",
+  "jour 3 : matinée au Complexe des Jeunes de la cité Ettadhamen et dans les jardins ; déjeuner rapide dans une sandwicherie ou chez Baguette & Baguette, puis fin de journée au Park Cité El Yosr et au parc al Nassim."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale et d'histoire, qui préfère les palais, les parcs et les cafés de quartier aux circuits touristiques classiques.",
+ "date": "2026-12-09T16:52:44Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Havertown est une ville de Pennsylvanie d'environ 50 000 habitants, à l'échelle humaine. Ses étés chauds et pluvieux et ses hivers frais demandent un peu de préparation, mais la ville se découvre tranquillement, à pied et à son rythme.",
+ "pourquoi": [
+  "Une ville de taille humaine, avec environ 50 000 habitants, qui se parcourt sans précipitation.",
+  "Une immersion dans la Pennsylvanie, à l'échelle d'une ville ordinaire plutôt que d'une destination touristique.",
+  "Des saisons nettement marquées : les températures moyennes maximales vont de 3,3 °C en janvier à 29,8 °C en juillet.",
+  "Un printemps et un automne plus modérés, qui permettent de sortir dans de bonnes conditions."
+ ],
+ "conseils": [
+  "Préparez une garde-robe à plusieurs couches : la température maximale moyenne passe d'environ 3 °C en hiver à près de 30 °C en été.",
+  "Prévoyez un parapluie ou un imperméable en toutes saisons, car les cumuls mensuels de pluie restent entre 78 et 124 mm tout au long de l'année.",
+  "Budgétez environ 30 % de plus qu'en France : l'indice des prix fourni est de 1,306 par rapport à la France.",
+  "En été, juillet et août sont à la fois les mois les plus chauds et les plus arrosés : sortez tôt le matin ou en fin de journée et buvez régulièrement.",
+  "En hiver, les maximales restent autour de 3 à 6 °C en janvier et février : privilégiez les vêtements chauds et imperméables.",
+  "Pour les déplacements, renseignez-vous sur place sur les moyens de transport disponibles avant de réserver votre hébergement.",
+  "Vérifiez les horaires des lieux que vous souhaitez visiter, car ils peuvent varier selon la saison et les jours de la semaine.",
+  "Réservez votre hébergement à l'avance si votre séjour tombe en pleine saison estivale."
+ ],
+ "a_eviter": [
+  "Partir sans imperméable ou parapluie, la pluie étant présente presque toute l'année.",
+  "Sous-estimer votre budget en se basant sur les prix français, qui sont environ 30 % moins élevés.",
+  "Arriver en plein été sans prévoir la chaleur, avec des maximales proches de 30 °C en juillet.",
+  "Venir en hiver avec une garde-robe légère, les températures maximales restant proches de 3 à 5 °C en janvier et février."
+ ],
+ "quand_partir": "Juillet est le mois le plus chaud, avec une maximale moyenne de 29,8 °C et 124 mm de pluie, tandis que janvier est le plus froid, avec 3,3 °C en moyenne maximale. Mai (22,1 °C) et l'automne, notamment septembre et octobre (26,1 °C et 19,0 °C), offrent des températures plus douces, avec des précipitations de 96 à 110 mm, comparables au reste de l'année.",
+ "un_jour": [
+  "Matin : promenade à pied dans les rues de la ville, à votre rythme, pour prendre la mesure de son ambiance et de son quartier.",
+  "Midi : pause déjeuner dans un établissement de votre choix, en comparant les prix avant de vous installer.",
+  "Après-midi : visite des lieux qui vous intéressent localement, en vérifiant leurs horaires avant de partir.",
+  "Fin de journée : retour au calme dans votre hébergement, en prévoyant une tenue adaptée si la pluie est annoncée."
+ ],
+ "trois_jours": [
+  "jour 1 : installation et premier tour à pied du centre-ville pour repérer les principaux axes et services.",
+  "jour 2 : découverte des environs de Havertown en Pennsylvanie, en fonction des moyens de transport disponibles sur place, et visite des lieux qui vous attirent.",
+  "jour 3 : retour sur les endroits appréciés la veille, achats ou temps libre, puis préparation du départ."
+ ],
+ "pour_qui": "Le voyageur qui aime les villes à taille humaine, les saisons bien marquées et la vie de quartier, et qui accepte de prévoir un budget supérieur à celui de la France.",
+ "date": "2026-12-09T12:27:10Z",
+ "modele": "claude-haiku-5-5"
+}

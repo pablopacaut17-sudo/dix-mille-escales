@@ -1,0 +1,43 @@
+{
+ "accroche": "Liepāja, ville côtière de Lettonie, a porté successivement les noms de Lyva, Libau puis Liepāja, et son histoire portuaire se lit encore dans ses églises baroques, ses forts et ses jardins. C'est une étape à la fois historique et paisible.",
+ "pourquoi": [
+  "Une histoire portuaire visible dans la ville : fondée par des pêcheurs couroniens à l'embouchure de la Lyva, elle est mentionnée dès 1253 et a obtenu ses droits de ville en 1625.",
+  "Un patrimoine baroque remarquable, avec l'autel de l'église Sainte-Anne (1697) et la cathédrale de la Sainte Trinité, dont l'orgue du XVIIIe siècle et la décoration en plâtre de 1762 méritent le détour.",
+  "Des musées et des monuments qui racontent la guerre d'indépendance de la Lettonie, comme le monument au colonel Oskars Kalpaks au cimetière du Nord.",
+  "Des parcs variés, du Jūrmalas parks au Raiņa parks en passant par la Rožu laukums, ainsi qu'une passerelle au bord du lac de Liepāja.",
+  "Un coût de la vie nettement inférieur à celui de la France : le niveau des prix est d'environ 25 % plus bas, selon les données disponibles."
+ ],
+ "conseils": [
+  "Les noms de lieux figurant dans les sources sont en letton : notez-les avec leur orthographe avant le départ, ou utilisez une carte capable d'afficher les noms d'origine.",
+  "Les horaires d'ouverture ne figurent pas dans les informations dont nous disposons : vérifiez-les sur place avant de vous déplacer vers la cathédrale, l'église Sainte-Anne ou les musées.",
+  "Le musée de Liepāja et le musée de l'Occupation se prêtent bien à une même matinée, car l'un éclaire l'histoire locale et l'autre les périodes plus sombres du XXe siècle.",
+  "Les ruines de Pulverkalni et le Dienvidu forts sont de bons prétextes à une promenade au-delà du centre, et conviennent à qui aime les vestiges.",
+  "Pour un déjeuner de cuisine lettone, O!Bistro est une option simple ; Pumpurs Māja propose une cuisine européenne plus soignée.",
+  "Pour une pause pâtisserie ou un café, la boulangerie ROMA Beķereja et le café Caffeine figurent parmi les adresses citées.",
+  "Si vous aimez la cuisine d'Europe de l'Est, les chebureki, spécialité russe, se trouvent parmi les options de restauration rapide.",
+  "Les monuments de mémoire sont nombreux : prenez le temps de lire ou de repérer le monument aux marins et pêcheurs morts en mer, dans le parc de Jūrmala."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement chaud : la température maximale moyenne descend à 0,1 °C en janvier et en février.",
+  "Visiter en octobre sans prévoir la pluie, car c'est le mois le plus arrosé de l'année avec 82 mm de précipitations en moyenne.",
+  "Partir sans noter l'orthographe lettone des lieux, dont les noms diffèrent souvent de ceux que l'on trouve dans les guides en français.",
+  "Négliger les monuments de mémoire, qui sont nombreux et constituent une part essentielle de l'identité de la ville.",
+  "Compter sur des horaires sans les vérifier, en particulier pour les églises et les musées."
+ ],
+ "quand_partir": "Les mois de mai à août sont les plus doux, avec des maximales moyennes allant de 14,4 °C en mai à 21,0 °C en juillet. Avril est le mois le plus sec (35 mm), tandis qu'octobre est le plus pluvieux (82 mm). Pour une visite à pied des parcs et des forts, la fin du printemps et le début de l'été semblent les plus confortables.",
+ "un_jour": [
+  "Matin : visiter la cathédrale de la Sainte Trinité pour son orgue et ses décors, puis l'église Sainte-Anne et son autel de 1697.",
+  "Fin de matinée : découvrir le musée de Liepāja, puis le Liepājas okupācijas muzejs (musée de l'occupation) pour compléter l'histoire locale.",
+  "Déjeuner : O!Bistro pour la cuisine lettone ou Pumpurs Māja pour une cuisine européenne.",
+  "Après-midi : flâner dans la Rožu laukums et le Raiņa parks, puis marcher jusqu'à la passerelle du lac de Liepāja.",
+  "Fin de journée : monter ou se diriger vers le Dienvidu forts, puis rentrer par le Jāņa Čakstes laukums."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et patrimoine religieux. Cathédrale de la Sainte Trinité et son orgue, église Sainte-Anne, puis le musée de Liepāja et le Garage 1965 (Musée) pour mieux comprendre la ville.",
+  "Jour 2 : mémoire et mémoriaux. Le monument à Oskars Kalpaks au cimetière du Nord, le mémorial Kārlis XII, le mémorial Pēteris I, puis le monument aux marins et pêcheurs du parc de Jūrmala. Terminer par les ruines de Pulverkalni.",
+  "Jour 3 : parcs et nature. Le Putnu vērošanas tornis (belvédère d'observation des oiseaux), le Kopienas dārzs, la place Mirdzas Ķempes, le Ventspils ielas parks et le Dunikas ielas parks, en prenant le temps de flâner."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire portuaire et de patrimoine discret, qui aime flâner entre églises, musées et parcs plutôt que chercher l'animation d'une grande capitale.",
+ "date": "2026-12-09T11:04:40Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Yonezawa, ville de la préfecture de Yamagata au nord de Honshū, s'organise autour de son château et de la mémoire des seigneurs Uesugi. C'est une escapade calme, faite de mémoriaux, de musées consacrés au textile et au saké, et de bœuf local.",
+ "pourquoi": [
+  "Le château de Yonezawa se trouve au centre de la ville, ce qui permet de rayonner à pied depuis un même point.",
+  "La gastronomie locale est liée au bœuf de Yonezawa, qui porte le nom de la ville.",
+  "Les mémoriaux sont nombreux et souvent proches les uns des autres, des statues de Uesugi Kenshin et de Uesugi Yōzan aux stèles plus discrètes.",
+  "Les musées couvrent des sujets variés, de l'histoire du tissage (米沢織物歴史資料館) à la brasserie de saké Tōkō (酒造資料館 東光の酒蔵).",
+  "Selon l'indice fourni, les prix sont environ 15 % inférieurs à ceux de la France."
+ ],
+ "conseils": [
+  "Commencez par le centre, autour du château, pour limiter les trajets et enchaîner plusieurs visites dans la même matinée.",
+  "Le bœuf de Yonezawa est la spécialité à goûter, mais les faits ne précisent pas quel établissement le propose : renseignez-vous sur place.",
+  "Pour une pause simple, 可祝屋 et 伝右エ門 proposent des soba, et 自家製面めんこう des ramen et des tsukemen.",
+  "Pour une cuisine japonaise plus posée, 花膳 et べに花庵 figurent parmi les adresses à considérer.",
+  "Pour un café ou un dessert, CAFE LABORATORY, ベルハウス・コーヒー et コメダ珈琲 sont listés.",
+  "Les horaires des musées, mémoriaux et restaurants ne figurent pas dans les données : vérifiez-les avant de vous déplacer.",
+  "Pour une soirée plus animée, la liste mentionne des salles de karaoké et un bowling, à confirmer sur place.",
+  "Prévoyez des vêtements adaptés à la saison, car les écarts de température sont marqués d'un mois à l'autre."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans vêtements chauds : la température maximale moyenne de janvier est de -0,8 °C.",
+  "Organiser tout votre séjour en juillet sans prévoir de pluie : c'est le mois le plus arrosé, avec 204 mm.",
+  "Compter sur des horaires sans les avoir vérifiés, les données n'en donnent aucun.",
+  "Limiter votre repas à une seule adresse : la ville propose une grande variété de cuisines, des soba aux plats italiens et thaïs."
+ ],
+ "quand_partir": "Mai et juin offrent des maximales moyennes de 18,5 °C et 22,8 °C, avec des pluies modérées en mai (87 mm). Août est le mois le plus chaud (27,4 °C) mais juillet est le plus arrosé (204 mm), et septembre comme octobre restent doux avec des pluies plus abondantes. L'hiver, de décembre à février, est nettement plus froid, avec des maximales moyennes proches de zéro.",
+ "un_jour": [
+  "Matin : visite du château de Yonezawa, au centre de la ville, puis de la statue de Uesugi Yōzan (上杉鷹山公之像).",
+  "Fin de matinée : musée d'histoire du tissage (米沢織物歴史資料館).",
+  "Déjeuner : soba à 可祝屋 ou cuisine japonaise à 花膳.",
+  "Après-midi : brasserie de saké Tōkō (酒造資料館 東光の酒蔵), puis musée Suzuki Shinbi (鈴木晋美術館).",
+  "Fin de journée : dîner de bœuf ou de cuisine régionale, et un café à CAFE LABORATORY."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Château de Yonezawa, statues de Uesugi Yōzan, Uesugi Kenshin et Uesugi Kagekatsu avec Naoe Kanetsugu (上杉景勝公と直江兼続公 主従像), puis le sanctuaire Uesugi (上杉神社攝社 縣社松岬神社).",
+  "Jour 2 : musées. Kōshōden (稽照殿), musée d'archéologie municipal (米沢市埋蔵文化財資料室), musée du tissage, brasserie de saké Tōkō et musée Suzuki Shinbi. Déjeuner à 自家製面めんこう.",
+  "Jour 3 : nature et patrimoine. Cèdre de Nagamachi-ura (長町裏のエゾヒノキ), site archéologique de Sanka-kan (餐霞館遺跡), sanctuaire Kasuga (春日神社). Dîner à 上杉伯爵邸 puis glace à IL GELATO."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de textile, qui aime flâner à pied, goûter une cuisine régionale et s'éloigner des grands circuits touristiques.",
+ "date": "2026-12-09T09:52:33Z",
+ "modele": "claude-haiku-5-5"
+}

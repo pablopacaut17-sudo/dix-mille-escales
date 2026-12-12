@@ -1,0 +1,42 @@
+{
+ "accroche": "Palacio n'est pas une ville mais un quartier administratif du district Centro de Madrid, où se trouvent la place de l'Orient, le palais royal et le Théâtre royal. On y marche d'une place à l'autre, de musée en galerie, avec de nombreuses adresses où manger.",
+ "pourquoi": [
+  "Le quartier concentre de grands sites madrilènes : le palais royal, le Théâtre royal et la place de l'Orient se visitent à pied en une même demi-journée.",
+  "La liste des lieux à voir est riche en musées, du Musée archéologique national au Musée Thyssen-Bornemisza, en passant par le Musée Sorolla et le Musée del Romanticismo.",
+  "Les places de la Villa, de l'Incarnation et Saint-Dominique offrent des pauses calmes entre deux visites.",
+  "La carte des restaurants couvre des cuisines très variées, de l'espagnole au japonais, en passant par l'italienne et la mexicaine.",
+  "Selon l'indice fourni, les prix sont d'environ 16 % inférieurs à ceux de la France, ce qui rend le séjour plus confortable pour le budget."
+ ],
+ "conseils": [
+  "Commencez par la place de l'Orient et le palais royal, qui donnent le ton du quartier avant d'entrer dans les musées.",
+  "Réservez votre demi-journée musée en fonction de vos centres d'intérêt : archéologie et histoire de Madrid d'un côté, art et peinture de l'autre.",
+  "Le Musée Thyssen-Bornemisza et le Musée Sorolla sont deux visites complémentaires pour qui aime la peinture, l'un très large, l'autre centré sur un seul artiste.",
+  "Le Musée del Traje et le Musée de Cera conviennent bien à une visite en famille ou à un après-midi plus léger.",
+  "Pour un premier repas, le Museo del Jamón et le Restaurante Atxuri proposent une cuisine espagnole, tandis que Tierra Burrito Bar et Tiki Taco offrent une option mexicaine.",
+  "Pour un café ou un brunch, El Gu'iri, Brunch & Sweets et Toma Cafe Olavide sont cités parmi les adresses du quartier.",
+  "Vérifiez les horaires et les jours de fermeture de chaque musée avant de partir, car ces informations ne figurent pas dans nos faits.",
+  "Gardez une marge de temps entre les visites : les places du quartier invitent à s'arrêter et à flâner."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des musées demande au moins deux jours pour être parcourue sans précipitation.",
+  "Visiter les grands musées en plein après-midi d'été, alors que les températures moyennes de juillet et août dépassent 34 °C.",
+  "Venir en mars sans parapluie : c'est le mois le plus arrosé, avec environ 103 mm de pluie répartis sur 12 jours.",
+  "Confondre Palacio avec la ville de Madrid entière : c'est un quartier, et il faut prévoir de se déplacer pour découvrir les autres quartiers de la capitale.",
+  "Choisir un restaurant uniquement sur sa catégorie sans vérifier les horaires, car les services ne sont pas détaillés dans nos faits."
+ ],
+ "quand_partir": "Le printemps (avril et mai) et le début de l'automne sont les périodes les plus agréables pour marcher d'une place à l'autre, avec des températures moyennes de 20 à 25 °C en mai. Juillet et août sont très chauds (environ 35 °C de moyenne maximale), tandis que janvier est le mois le plus frais (10,5 °C en moyenne maximale). Mars est le mois le plus pluvieux, avec 12 jours de pluie.",
+ "un_jour": [
+  "Matin : place de l'Orient, puis visite du palais royal, avec le Théâtre royal à proximité.",
+  "Midi : déjeuner au Museo del Jamón ou au Restaurante Atxuri, en cuisine espagnole.",
+  "Après-midi : Musée Thyssen-Bornemisza ou Musée Sorolla, selon vos goûts en peinture.",
+  "Fin de journée : détente sur les places de la Villa, de l'Incarnation ou Saint-Dominique, puis dîner à Ginos ou Yothai pour changer de cuisine."
+ ],
+ "trois_jours": [
+  "Jour 1 : place de l'Orient, palais royal et Théâtre royal le matin ; déjeuner au Museo del Jamón ; l'après-midi, Musée archéologique national ; soirée libre sur la place Saint-Dominique.",
+  "Jour 2 : Musée Thyssen-Bornemisza et Musée Sorolla ; pause café à Toma Cafe Olavide ; après-midi au Musée del Romanticismo ou au Musée del Traje ; dîner à Tang Chu ou Nagoya.",
+  "Jour 3 : matinée au Musée de Cera ou à l'Espacio Fundación Telefónica ; déjeuner à Tierra Burrito Bar ; après-midi dans les places de la Villa et de l'Incarnation, avec visite du Musée de la Biblioteca Nacional de España si l'horaire le permet."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux amateurs de musées et d'histoire qui veulent flâner entre les places et découvrir une cuisine variée à prix raisonnables.",
+ "date": "2026-12-09T22:27:45Z",
+ "modele": "claude-haiku-5-5"
+}

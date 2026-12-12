@@ -1,0 +1,41 @@
+{
+ "accroche": "Nithari est une ville indienne de taille modeste, d'environ 50 000 habitants, où le séjour se vit surtout autour de ses cafés et de ses cantines. Les prix y sont environ trois fois inférieurs à ceux de la France, et le climat impose de bien choisir sa saison.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 50 000 habitants, qui offre un cadre bien différent de celui des grandes agglomérations indiennes.",
+  "Un budget contenu : le niveau des prix est d'environ 0,3 fois celui de la France.",
+  "Une petite scène de cafés et de cantines, avec cinq adresses à découvrir : Good Food Kitchen, Cafe Masti, Nescafe canteen, Amul Canteen et Tadka cafe.",
+  "Une saison sèche agréable de novembre à février, avec des températures maximales comprises entre 18 et 27 °C."
+ ],
+ "conseils": [
+  "Les informations dont on dispose ne décrivent ni monuments ni sites précis : renseignez-vous sur place auprès de vos hôtes ou des habitants pour savoir ce qui mérite une visite.",
+  "Avec un niveau de prix d'environ 0,3 par rapport à la France, un budget quotidien modéré suffit largement pour les repas et les déplacements courants.",
+  "Commencez la journée par un café chez Cafe Masti, adresse idéale pour se poser avant de sortir.",
+  "Pour un déjeuner rapide, les adresses de restauration rapide comme Good Food Kitchen ou Tadka cafe sont pratiques quand on découvre la ville à pied.",
+  "Les cantines Amul Canteen et Nescafe canteen conviennent bien pour un repas simple et économique le soir.",
+  "En juillet, août et septembre, la mousson apporte beaucoup de pluie (258 mm en juillet, sur 22 jours) : prévoyez un imperméable et un plan de repli pour vos sorties.",
+  "D'avril à juin, les maximales dépassent 37 °C : sortez tôt le matin ou en fin de journée et gardez de l'eau avec vous.",
+  "En janvier, la maximale moyenne descend à 18,7 °C : une couche chaude est utile pour les soirées."
+ ],
+ "a_eviter": [
+  "Venir pendant la mousson de juillet à septembre sans prévoir d'alternatives pour vos journées dehors.",
+  "Sortir en milieu de journée entre avril et juin, quand la chaleur dépasse régulièrement 37 °C.",
+  "Compter sur une offre touristique structurée : les informations disponibles ne détaillent pas de circuits ni de sites.",
+  "Partir sans vérifier les horaires des adresses retenues, car aucun horaire n'est indiqué dans les données disponibles.",
+  "Ne prévoir qu'une seule option pour chaque repas : mieux vaut connaître une adresse de secours parmi les cinq citées."
+ ],
+ "quand_partir": "Les normales climatiques désignent novembre à février comme la période la plus confortable, avec peu de pluie (4 à 18 mm par mois) et des maximales entre 18 et 27 °C. Mars reste doux, avec 30,6 °C et 16 mm de pluie. Il vaut mieux éviter juillet à septembre, marqués par de fortes pluies, et avril à juin, où les températures maximales atteignent 37 à 38 °C.",
+ "un_jour": [
+  "Matin : café ou petit-déjeuner chez Cafe Masti pour bien commencer la journée.",
+  "Milieu de journée : déjeuner rapide à Good Food Kitchen ou au Tadka cafe, en privilégiant l'ombre si vous êtes en saison chaude.",
+  "Après-midi : marche dans la ville à votre rythme, en vous renseignant sur place sur les lieux à voir.",
+  "Soir : dîner simple et économique à l'Amul Canteen ou au Nescafe canteen."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis premier café chez Cafe Masti et premier repas au Tadka cafe pour prendre vos repères dans la ville.",
+  "Jour 2 : journée de découverte à pied, avec déjeuner à Good Food Kitchen et dîner à l'Amul Canteen ; demandez sur place les lieux à visiter.",
+  "Jour 3 : matinée libre et dernier repas au Nescafe canteen avant le départ."
+ ],
+ "pour_qui": "Il conviendra surtout au voyageur autonome, à l'aise hors des circuits habituels, qui apprécie la vie quotidienne locale et les repas simples à petit prix.",
+ "date": "2026-12-09T12:26:58Z",
+ "modele": "claude-haiku-5-5"
+}

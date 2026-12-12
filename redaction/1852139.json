@@ -1,0 +1,43 @@
+{
+ "alerte": "Incohérence dans les faits fournis : les lieux listés (上黒岩岩陰遺跡, 旧山中家住宅, 四辻ノ森, 二箆山, 御三戸獄, 久万山食堂) et les normales climatiques correspondent à la région de Kumakōgen/Kuma, dans la préfecture d'Ehime, et non à Shinagawa (Tokyo). Ce texte ne localise donc pas les lieux et doit être vérifié avant publication.",
+ "accroche": "Shinagawa rassemble des sites aux noms singuliers, entre sommets, vestiges archéologiques et demeure traditionnelle. Les conseils ci-dessous se limitent aux éléments vérifiés.",
+ "pourquoi": [
+  "Le site archéologique de 上黒岩岩陰遺跡 et son musée associé permettent de suivre l'histoire préhistorique de la région.",
+  "La demeure traditionnelle 旧山中家住宅 offre un aperçu de l'architecture locale ancienne.",
+  "Les sommets 四辻ノ森 et 二箆山 se prêtent à une marche dans un cadre de relief.",
+  "Le site 御三戸獄 complète un parcours centré sur les paysages et l'histoire du lieu.",
+  "Les prix sont en moyenne environ 15 % inférieurs à ceux de la France, selon l'indice fourni."
+ ],
+ "conseils": [
+  "Commencez par le musée 上黒岩岩陰遺跡考古館 : il donne le contexte qui rend la visite du site archéologique plus parlante.",
+  "Prévoyez une demi-journée au minimum pour combiner musée, site archéologique et demeure traditionnelle.",
+  "Pour les sommets, prenez en compte les températures fraîches de l'hiver et de l'automne, qui peuvent être nettement plus basses en altitude.",
+  "Emportez une veste légère même en été : les écarts de température entre le jour et la fin de journée peuvent être marqués en montagne.",
+  "Gardez une marge pour la pluie : les mois de juin et de septembre sont les plus arrosés selon les normales fournies.",
+  "Le restaurant 久万山食堂 est la seule adresse de restauration recommandée ici ; ne comptez pas sur une offre variée sur place.",
+  "Vérifiez les horaires d'ouverture du musée et des sites avant de partir, ces informations ne figurant pas dans les faits.",
+  "Les prix étant plus abordables qu'en France, un budget modéré suffit pour l'hébergement et les repas, selon l'indice fourni."
+ ],
+ "a_eviter": [
+  "Visiter les sommets par temps de pluie, au vu des cumuls mensuels élevés en été.",
+  "Partir en plein hiver sans équipement adapté, les températures maximales descendant autour de 5 °C en janvier.",
+  "Arriver sans avoir vérifié les horaires des sites, qui ne sont pas connus à partir des faits.",
+  "Compter sur une grande offre gastronomique : un seul restaurant est mentionné."
+ ],
+ "quand_partir": "Les normales indiquent des maximales d'environ 5 °C en janvier et de 28 °C en août, avec des cumuls de pluie les plus élevés en juin (296 mm) et en septembre (262 mm). Le printemps (avril et mai) et l'automne (octobre et novembre) offrent des températures plus douces avec des pluies plus modérées.",
+ "un_jour": [
+  "Matin : visite du musée 上黒岩岩陰遺跡考古館 pour découvrir le contexte du site.",
+  "Fin de matinée : découverte du site archéologique 上黒岩岩陰遺跡.",
+  "Midi : déjeuner au 久万山食堂.",
+  "Après-midi : visite de la demeure 旧山中家住宅.",
+  "Fin de journée : retour par la route, en gardant une marge de temps avant la nuit."
+ ],
+ "trois_jours": [
+  "jour 1 : musée 上黒岩岩陰遺跡考古館 puis site archéologique 上黒岩岩陰遺跡, déjeuner au 久万山食堂.",
+  "jour 2 : randonnée vers le sommet 四辻ノ森, puis visite du site 御三戸獄 selon l'accessibilité.",
+  "jour 3 : marche vers le sommet 二箆山, puis visite de la demeure 旧山中家住宅 avant le départ."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'archéologie et d'histoire locale, qui aiment combiner musées, sites et randonnées modérées.",
+ "date": "2026-12-06T03:07:48Z",
+ "modele": "claude-haiku-5-5"
+}

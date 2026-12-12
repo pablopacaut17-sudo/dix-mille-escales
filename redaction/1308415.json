@@ -1,0 +1,43 @@
+{
+ "accroche": "Mudon est une ville birmane d'environ 89 000 habitants, où le rythme quotidien se découvre surtout en flânant. Les prix y sont nettement plus bas qu'en France, ce qui rend le séjour accessible à petit budget.",
+ "pourquoi": [
+  "Une ville à taille humaine, peu touristique dans nos données, où l'on peut se promener sans programme chargé.",
+  "Des prix environ deux fois moins élevés qu'en France selon notre indicateur, qui permettent de manger et de se déplacer à moindre coût.",
+  "Un lieu répertorié comme belvédère, qui offre une occasion de prendre de la hauteur sur la ville (à vérifier sur place, voir les conseils).",
+  "Un centre de restauration rapide où l'on goûte à la cuisine chinoise à petit prix, un bon point de départ pour se restaurer.",
+  "Une saison sèche d'environ novembre à mars, plus agréable pour marcher en ville."
+ ],
+ "conseils": [
+  "Les températures restent élevées toute l'année, autour de 28 à 34 °C en moyenne mensuelle : prévoyez de l'eau en permanence et des vêtements légers et couvrants.",
+  "Pour les sorties à pied, privilégiez les matinées et la fin d'après-midi, quand il fait un peu moins chaud, et gardez les heures de midi pour une pause à l'ombre.",
+  "Les prix sont bas : gardez de petites coupures sur vous pour régler les achats du quotidien sans difficulté.",
+  "Notez les noms des lieux en birman, car peu de panneaux sont accessibles en alphabet latin : vous pourrez ainsi montrer l'écriture locale pour vous faire orienter.",
+  "Le lieu listé comme belvédère est aussi décrit comme magasin de pièces pour motos : avant de vous déplacer, vérifiez sur place de quoi il s'agit réellement.",
+  "Le centre de restauration Kaung Kyaik Food Center est une bonne option pour un repas simple et économique, idéal en pause de visite.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : renseignez-vous sur place avant de planifier une visite à une heure précise.",
+  "Gardez une journée souple dans votre programme : la ville se prête aux découvertes improvisées plutôt qu'aux parcours serrés.",
+  "Si vous voyagez entre juin et septembre, munissez-vous d'un équipement contre la pluie, car ce sont les mois les plus arrosés."
+ ],
+ "a_eviter": [
+  "Planifier un séjour en pleine mousson, de juin à septembre, avec des précipitations supérieures à 300 mm par mois, sans prévoir de plan B à l'abri.",
+  "Sortir à midi pendant les mois les plus chauds, en mars et avril, où les températures moyennes dépassent 33 °C.",
+  "Compter sur une liste de sites étoffée : nos données ne recensent qu'un seul lieu à voir et une seule adresse de restauration.",
+  "Supposer que le belvédère répertorié est un point de vue accessible sans vérification, car sa description le rattache aussi à un commerce de pièces détachées.",
+  "Oublier d'emporter de l'eau et de la crème solaire lors de longues marches en plein air."
+ ],
+ "quand_partir": "La saison sèche s'étend d'environ novembre à mars, avec des précipitations mensuelles faibles (3 à 28 mm), ce qui rend les déplacements à pied plus confortables. Avril est le mois le plus chaud (33,7 °C en moyenne), tandis que les mois de juin à septembre sont les plus pluvieux, avec entre 316 et 506 mm de pluie par mois.",
+ "un_jour": [
+  "Matin : commencez par le lieu répertorié comme belvédère, en vérifiant sur place sa nature avant de vous y rendre.",
+  "Fin de matinée : flânez dans les rues de la ville, à votre rythme, pour observer la vie locale.",
+  "Midi : déjeunez au Kaung Kyaik Food Center, où l'on sert de la restauration rapide chinoise à petit prix.",
+  "Après-midi : faites une pause à l'ombre pendant les heures les plus chaudes, puis reprenez la promenade en fin de journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : Arrivée et installation. Prenez vos repères en flânant dans le centre, puis déjeunez au Kaung Kyaik Food Center.",
+  "Jour 2 : Visite du lieu répertorié comme belvédère tôt le matin, quand il fait plus frais, puis après-midi libre à l'ombre et découverte des rues à pied en fin de journée.",
+  "Jour 3 : Journée sans programme fixe pour revenir sur les lieux qui vous ont plu et profiter du rythme local. Nos données ne recensent pas d'autres sites : les découvertes se feront sur place."
+ ],
+ "pour_qui": "Le voyageur patient et curieux, qui aime flâner dans une ville peu touristique et s'adapte volontiers à un rythme local, avec un budget modéré.",
+ "date": "2026-12-09T10:03:15Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Foso est une petite ville du Ghana d'environ 20 000 habitants, où la vie se déroule à une échelle humaine. Elle convient à qui aime prendre son temps, observer le quotidien et découvrir des adresses locales à petit budget.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, où l'on prend facilement le temps de flâner et d'observer la vie locale.",
+  "Un coût de la vie nettement inférieur à celui de la France : selon l'indice disponible, les prix y sont d'environ la moitié de ceux pratiqués en France.",
+  "Des températures élevées mais stables toute l'année, avec des maximales mensuelles comprises entre 27 et 32 °C, sans saison froide à anticiper.",
+  "Une période plus sèche de décembre à février, avec des précipitations nettement plus faibles que le reste de l'année, propice aux sorties en extérieur.",
+  "Une vie de bars et de tables locales, notamment Veromays, qui propose une cuisine africaine."
+ ],
+ "conseils": [
+  "Les faits disponibles ne décrivent ni sites ni monuments : avant de partir, renseignez-vous auprès d'un hébergeur ou de sources locales sur ce qui mérite une visite.",
+  "Les horaires des établissements ne sont pas connus ici : vérifiez-les sur place avant de vous déplacer.",
+  "Prévoyez des vêtements légers et de l'eau, car les maximales dépassent 27 °C toute l'année.",
+  "De mai à octobre, les pluies sont régulières et abondantes, avec un pic en juin : emportez un imperméable ou un parapluie et prévoyez un plan B pour les sorties.",
+  "Avec des prix environ deux fois moindres qu'en France en moyenne, votre budget se gère plus facilement, mais l'indice reste une moyenne et ne remplace pas une vérification sur place.",
+  "Pour déjeuner, Veromays propose une cuisine africaine dans un cadre de bar ; pour un verre en soirée, Vero's Drinking Parlour est une autre option.",
+  "Dans une ville de cette taille, les habitants sont la meilleure source d'information : n'hésitez pas à demander votre chemin et leurs adresses favorites.",
+  "Les rencontres locales restent sans doute la meilleure façon de découvrir Foso, les données disponibles ne recensant pas de grands lieux touristiques."
+ ],
+ "a_eviter": [
+  "Partir sans programme préparé : les lieux à visiter ne figurant pas dans les données, il vaut mieux se renseigner à l'avance.",
+  "Se fier à des horaires supposés : vérifiez-les avant de vous rendre dans un établissement.",
+  "Sortir en milieu de journée en plein soleil, alors que les températures restent élevées toute l'année.",
+  "Organiser un séjour de mai à octobre sans prévoir de solution en cas de forte pluie.",
+  "Supposer que tous les prix suivent la moyenne : l'indice donne une tendance générale, pas un tarif précis."
+ ],
+ "quand_partir": "Les températures maximales restent stables toute l'année, entre 27 et 32 °C selon les mois, ce qui limite les variations saisonnières. Les mois les moins arrosés sont décembre (29 mm), janvier (26 mm) et février (55 mm), ce qui en fait la période la plus favorable aux sorties en extérieur. La saison des pluies s'étend de mai à octobre, avec un pic en juin (236 mm).",
+ "un_jour": [
+  "Matin : une marche tranquille à travers la ville, en profitant des heures les moins chaudes pour prendre la mesure de son rythme.",
+  "Midi : déjeuner chez Veromays, bar proposant une cuisine africaine.",
+  "Après-midi : temps libre pour observer la vie locale, en vérifiant au préalable les horaires des lieux visités.",
+  "Soir : un verre à Vero's Drinking Parlour pour clore la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, puis premier repas chez Veromays pour prendre le pouls de la ville.",
+  "jour 2 : exploration à pied des quartiers, en demandant aux habitants les lieux à voir, les données disponibles ne les recensant pas.",
+  "jour 3 : matinée libre pour revenir sur les endroits appréciés, puis une dernière soirée à Vero's Drinking Parlour avant le départ."
+ ],
+ "pour_qui": "Ce voyageur curieux, à l'aise avec l'imprévu et la découverte du quotidien local, qui cherche une escale calme et peu coûteuse plutôt qu'une ville aux grands sites touristiques.",
+ "date": "2026-12-09T23:56:46Z",
+ "modele": "claude-haiku-5-5"
+}

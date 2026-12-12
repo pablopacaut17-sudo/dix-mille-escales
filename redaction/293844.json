@@ -1,0 +1,43 @@
+{
+ "accroche": "Kiryat-Bialik, ville du district de Haïfa dans le nord d'Israël, doit son nom au poète Haïm Nahman Bialik et s'est développée à partir de 1934. Elle se visite au fil de ses nombreux parcs, de ses belvédères et de ses lieux de mémoire.",
+ "pourquoi": [
+  "Le nombre de parcs et de jardins, de Gilad park à Capsule Park en passant par Gan Esther, en fait une ville où l'on peut marcher et s'arrêter souvent.",
+  "Les belvédères, comme Tel Afek ou la Vue de la piscine d'Achel (תצפית בריכת אשל), offrent des points de vue sur le paysage environnant.",
+  "Le site archéologique de Tel Afek (תל אפק) et les ruines de la ville de la baie (עיר המפרץ) permettent d'approcher l'histoire locale.",
+  "Le musée Beit Fisher (מוזיאון בית פישר) et la maison Grushkevitz (בית גרושקביץ) donnent une lecture plus personnelle de la ville.",
+  "La ville est assez petite pour que l'on passe d'un parc à l'autre à pied, sans organisation compliquée."
+ ],
+ "conseils": [
+  "Repérez les noms en hébreu sur les panneaux : plusieurs lieux n'ont qu'une appellation hébraïque, suivie de leur type (parc, belvédère, musée), ce qui aide à s'orienter.",
+  "Pour les parcs, prévoyez de les combiner par petites boucles plutôt que de tous les viser en une fois ; le Zoo (חי פארק) et le Parc de Gan Esther (גן אסתר) peuvent constituer une sortie à part entière.",
+  "Pour un déjeuner rapide, les pizzerias et les restaurants de burgers sont nombreux, comme Pizza Shemesh Kiryat Motzkin ou Eat Vinny.",
+  "Pour des sushis, Sea Sushi et Jafanika (ג'אפניקה) sont cités dans les adresses de la ville.",
+  "Pour une pause café, Landwer (לנדוור), Aroma (ארומה) ou Idan HaKafe (עידן הקפה) constituent des options à portée de marche.",
+  "Pour une cuisine israélienne, le restaurant BENEDICT est une option à considérer.",
+  "Pour une table plus soignée, la Galerie au village (גלריה בכפר) propose une cuisine internationale.",
+  "Si vous cherchez une glace, LEGGENDA est mentionné comme adresse de restauration rapide et glaces."
+ ],
+ "a_eviter": [
+  "Ne partez pas du principe que la visite sera bon marché : selon les données disponibles, le niveau des prix est environ 1,32 fois celui de la France.",
+  "Évitez les heures les plus chaudes de l'été, quand les maxima moyens dépassent 29 °C en juillet et août ; les parcs et les belvédères se prêtent mieux aux matinées et aux fins de journée.",
+  "Ne vous fiez pas uniquement aux appellations en français : plusieurs lieux n'ont qu'un nom hébreu sur les sources, prenez le temps de le vérifier.",
+  "Ne visez pas la ville en une seule journée si vous voulez voir à la fois les parcs, les musées et les sites archéologiques.",
+  "Ne partez pas en hiver sans vêtements imperméables : janvier et décembre comptent plus de 115 mm de pluie en moyenne."
+ ],
+ "quand_partir": "Les mois les plus favorables semblent être avril-mai et septembre-octobre, lorsque les températures maximales restent entre 20 et 28 °C environ et que les précipitations diminuent nettement. L'été est sec et très chaud, avec des maxima de 29 à 30 °C en moyenne en juillet et août et presque aucune pluie. Les mois de décembre à février sont plus frais, avec les précipitations les plus importantes de l'année.",
+ "un_jour": [
+  "Matin : marche dans le Parc Gan Esther (גן אסתר) puis dans le Gilad park.",
+  "Mi-journée : arrêt au Musée Beit Fisher (מוזיאון בית פישר) ou à la maison Grushkevitz (בית גרושקביץ), selon vos centres d'intérêt.",
+  "Déjeuner : pizza ou burger à Eat Vinny ou chez Pizza Shemesh Kiryat Motzkin.",
+  "Après-midi : montée au belvédère Tel Afek (מצפור תל אפק) puis visite du site archéologique de Tel Afek (תל אפק).",
+  "Fin de journée : détente au Parc Capsule Park, avant un café à Landwer (לנדוור)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs de la ville, en commençant par le Zoo (חי פארק), puis Gan Esther (גן אסתר) et Gilad park.",
+  "Jour 2 : musées et mémoire, avec le Musée Beit Fisher (מוזיאון בית פישר), la maison Grushkevitz (בית גרושקביץ), le Monument aux morts (אנדרטה לנופלים) et le Mémorial des Juifs d'Éthiopie morts en route pour Eretz Israël (יהודי אתיופיה שנספו בדרכם לארץ ישראל).",
+  "Jour 3 : belvédères et site archéologique, avec Tel Afek (תל אפק), le belvédère de la piscine d'Achel (תצפית בריכת אשל) et les ruines de la ville de la baie (עיר המפרץ), puis dîner au BENEDICT ou à la Galerie au village (גלריה בכפר)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de la vie ordinaire d'une ville israélienne, qui aime marcher dans les parcs, s'arrêter aux belvédères et lire l'histoire locale.",
+ "date": "2026-12-09T14:25:11Z",
+ "modele": "claude-haiku-5-5"
+}

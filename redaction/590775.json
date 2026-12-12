@@ -1,0 +1,43 @@
+{
+ "accroche": "Lasnamäe est l'arrondissement le plus peuplé de Tallinn, avec plus de 115 000 habitants. On y découvre la capitale estonienne au quotidien, entre musées, parcs, jardins, sites archéologiques et mémoriaux.",
+ "pourquoi": [
+  "Le quartier concentre plusieurs musées, dont le Kumu kunstimuuseum, le Musée Pierre le Grand, le Filmimuuseum et l'Eesti Ajaloomuuseum.",
+  "Les parcs et jardins y sont nombreux, du Lillepi park au Tondiloo park, en passant par le Pae aed, le Laagna aed ou le Hiie park.",
+  "Deux sites archéologiques, le Kultusekivi et l'Iru linnamägi, offrent une respiration historique loin des musées.",
+  "La carte des restaurants est variée, des cafés aux adresses géorgiennes, asiatiques ou grillades.",
+  "Le grand nombre de mémoriaux donne un aperçu de la mémoire locale et de l'histoire du quartier."
+ ],
+ "conseils": [
+  "Le Kumu kunstimuuseum est le musée d'art le plus important de la liste ; ses horaires ne figurent pas dans nos informations, vérifiez-les avant de vous déplacer.",
+  "Le Lillepi park et le Tondiloo park se prêtent bien à une promenade enchaînée, sans itinéraire compliqué à préparer.",
+  "Le Kultusekivi et l'Iru linnamägi sont des sites archéologiques plutôt discrets : ayez une carte ou une application avec vous pour les repérer.",
+  "Pour une cuisine géorgienne et des grillades, Armudu est une adresse à retenir ; pour une pause plus légère, Reval Cafe propose salades et pancakes.",
+  "Kajakas sert pizzas et petits-déjeuners, pratique si vous commencez tôt une journée de visites.",
+  "Supchik Kohvik propose de la soupe, une option simple pour un déjeuner rapide.",
+  "Hesburger est présent à plusieurs adresses du quartier, utile si vous cherchez une solution rapide entre deux visites.",
+  "D'après l'indice fourni, les prix sont environ 14 % en dessous du niveau français : le budget restauration et visites reste donc abordable.",
+  "Le quartier compte de nombreux mémoriaux, dont plusieurs consacrés à Vladimir Lenin ; si l'histoire du XXe siècle vous intéresse, l'Eesti Ajaloomuuseum peut compléter utilement la visite."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires supposés : les musées, galeries et parcs doivent être vérifiés avant le déplacement.",
+  "Venir en hiver sans équipement chaud, les températures moyennes descendant à -2,1 °C en janvier et -2,7 °C en février.",
+  "Oublier un imperméable ou un parapluie en été et en automne, car juin, juillet, août, octobre et novembre sont les mois les plus arrosés.",
+  "Enchaîner tous les mémoriaux à la suite sans pause ; mieux vaut en choisir quelques-uns et les associer à un parc ou à un musée.",
+  "Compter uniquement sur un seul restaurant : la liste est large, et mieux vaut varier les adresses selon l'heure et l'envie."
+ ],
+ "quand_partir": "Les normales indiquent des maximales autour de 20 à 21 °C en juillet, le mois le plus chaud, contre environ -2 °C en janvier et février. Juin à août sont aussi les mois les plus pluvieux (72, 65 et 72 mm), tandis qu'avril, avec 40 mm, est l'un des plus secs. Mai et septembre offrent un entre-deux, avec des maximales de 12,7 °C et 15,6 °C.",
+ "un_jour": [
+  "Matin : visite du Kumu kunstimuuseum, le musée d'art du quartier.",
+  "Déjeuner : pause chez Armudu, pour la cuisine barbecue et géorgienne, ou chez Supchik Kohvik pour une soupe rapide.",
+  "Après-midi : Musée Pierre le Grand ou Filmimuuseum, puis Eesti Ajaloomuuseum pour approfondir l'histoire du pays.",
+  "Fin de journée : promenade au Lillepi park ou au Tondiloo park, puis dîner chez Kajakas (pizzas)."
+ ],
+ "trois_jours": [
+  "jour 1 : Kumu kunstimuuseum le matin, Eesti Ajaloomuuseum l'après-midi, pause au Reval Cafe pour des pancakes ou une salade.",
+  "jour 2 : Kultusekivi et Iru linnamägi, sites archéologiques à repérer avec une carte, puis promenade au Pae aed et au Laagna aed, et dîner chez Armudu.",
+  "jour 3 : Filmimuuseum, Musée Pierre le Grand et Tallinna Kunstihoone Lasnamäe paviljon, galerie du quartier, puis détente au Hiie park ou au Kose park, avant un dîner chez Chopsticks, adresse asiatique de la liste."
+ ],
+ "pour_qui": "Ce quartier plaira surtout aux voyageurs curieux de la vie quotidienne d'une capitale, aux amateurs de musées et d'histoire, et à ceux qui aiment flâner dans les parcs et les jardins.",
+ "date": "2026-12-09T09:19:25Z",
+ "modele": "claude-haiku-5-5"
+}

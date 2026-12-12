@@ -1,0 +1,41 @@
+{
+ "accroche": "Sansheng est une petite ville chinoise d'environ 19 300 habitants, où l'on se déplace facilement à pied et où le coût de la vie reste nettement inférieur à celui de la France. Les étés y sont chauds et très pluvieux, les hivers doux et plutôt secs, ce qui conditionne fortement le bon moment pour y aller.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 19 300 habitants, qui se parcourt aisément à pied et offre un rythme de visite calme.",
+  "Un budget allégé : le niveau général des prix est d'environ 0,62 fois celui de la France.",
+  "Des hivers doux, avec des températures maximales moyennes de 11,7 °C en janvier et de 14,1 °C en février.",
+  "Une fin d'année relativement sèche : décembre enregistre en moyenne 34 mm de pluie réparties sur 8 jours.",
+  "Des printemps et automnes contrastés, où les maximales passent de 19 °C en mars à 26 °C en mai, et de 23 °C en octobre à 18 °C en novembre."
+ ],
+ "conseils": [
+  "Les données disponibles ne décrivent ni sites, ni adresses, ni transports : préparez votre liste de lieux avant le départ auprès d'un office de tourisme, de votre hébergement ou de sources locales récentes.",
+  "Notez l'adresse de votre hébergement et les lieux que vous souhaitez voir en caractères chinois, pour pouvoir les montrer à un chauffeur ou à un passant.",
+  "De mai à septembre, chaque mois dépasse 150 mm de pluie ; emportez un vêtement imperméable et un petit parapluie, et gardez une marge dans votre programme extérieur.",
+  "En juillet et août, les maximales atteignent en moyenne 33 à 35 °C : sortez tôt le matin ou en fin de journée, et réservez les heures les plus chaudes à un repos à l'intérieur.",
+  "Au printemps et à l'automne, les écarts de température sont sensibles d'un mois à l'autre : une veste légère ou un pull fin suffira souvent.",
+  "Avec un niveau de prix d'environ 62 % de celui de la France, vous pouvez prévoir un budget quotidien plus serré que chez vous, mais vérifiez les tarifs sur place pour chaque poste de dépense.",
+  "Gardez de la souplesse dans votre planning : en été, les jours de pluie sont fréquents, et les itinéraires à pied doivent pouvoir se transformer en visites couvertes."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir ni chaleur ni pluie : juillet est le mois le plus arrosé (250 mm) et août le plus chaud (34,7 °C en moyenne).",
+  "Construire un itinéraire fondé sur une liste de sites touristiques non vérifiée : les faits disponibles n'en mentionnent aucun.",
+  "Partir sans noter son adresse et son nom de lieu en caractères chinois.",
+  "Compter sur des habitudes françaises de réservation ou de paiement sans les avoir vérifiées au préalable."
+ ],
+ "quand_partir": "Décembre, janvier et février sont les mois les plus secs (de 34 à 39 mm de pluie), avec des maximales autour de 12 à 14 °C. Novembre (17,8 °C, 70 mm) et mars (19,4 °C, 102 mm) offrent un compromis plus doux et moins arrosé que le printemps. Juillet, le mois le plus arrosé (250 mm), et août, le plus chaud (34,7 °C), sont les moins adaptés à une visite à pied.",
+ "un_jour": [
+  "Matin : commencer la journée à pied dans le centre-ville, en partant tôt pour profiter de la fraîcheur, surtout de juin à septembre où les maximales dépassent 29 °C.",
+  "Milieu de matinée : repérer les lieux notés avant le départ et vérifier les horaires auprès de votre hébergement ou d'un office de tourisme.",
+  "Midi : déjeuner dans un établissement local, le niveau des prix étant d'environ 62 % de celui de la France.",
+  "Après-midi : consacrer une ou deux visites aux lieux choisis, en privilégiant les espaces couverts si le temps se gâte.",
+  "Fin de journée : rentrer avant les averses fréquentes de l'été, puis préparer le programme du lendemain."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre-ville, en repérant les axes principaux et les services utiles (banque, pharmacie, transports).",
+  "Jour 2 : journée consacrée aux lieux que vous aurez identifiés avant le départ, en commençant tôt pour éviter la chaleur de l'après-midi.",
+  "Jour 3 : journée souple, à garder pour les imprévus ou la pluie ; prévoir des activités en intérieur et un retour sans précipitation."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime découvrir une ville chinoise de taille modeste à pied, qui accepte de préparer lui-même son programme et qui profitera d'un budget allégé.",
+ "date": "2026-12-10T00:21:50Z",
+ "modele": "claude-haiku-5-5"
+}

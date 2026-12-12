@@ -1,0 +1,41 @@
+{
+ "accroche": "À Assiniboine South, au Canada, la vie de quartier se découvre à pied, entre parcs, jardins et petits musées qui racontent l'histoire locale. Une ville de taille modeste, où l'on prend le temps de flâner.",
+ "pourquoi": [
+  "Le zoo et le parc Assiniboine offrent de grands espaces verts à explorer en famille ou seul.",
+  "Les jardins, dont l'English Garden et le Leo Mol Sculpture Garden, invitent à une promenade calme entre plantes et sculptures.",
+  "Les musées, comme le Historical Museum of Saint James-Assiniboia ou le Living Prairie Museum, donnent un aperçu concret de l'histoire et du paysage de la région.",
+  "Le nombre important de petits parcs de quartier permet de découvrir la vie locale loin des circuits touristiques.",
+  "Les mémoriaux et sites comme le CNR Locomotive 6043 ou le Fort Garry Horse Monument ajoutent une dimension historique à la visite."
+ ],
+ "conseils": [
+  "Prévoyez une journée entière pour le parc Assiniboine, qui regroupe plusieurs lieux à voir.",
+  "Les musées sont répartis dans la ville : groupez-les par secteur pour limiter les déplacements.",
+  "Les cafés, comme le Daily Grind Coffee ou le Tim Hortons, sont pratiques pour une pause entre deux visites.",
+  "Pour un repas plus posé, le Smitty's propose des pancakes, et le Tundra Grill une cuisine américaine.",
+  "Si vous aimez la cuisine asiatique, Sei Sushi, Dragon Palace et Tokyo Sushi sont présents dans la ville.",
+  "Les prix sont, selon l'indice disponible, environ 9 % plus élevés qu'en France : prévoyez un budget en conséquence.",
+  "Les habitants fréquentent souvent les petits parcs de quartier : c'est une bonne façon de vous mêler à la vie locale.",
+  "Habillez-vous en couches, car les écarts de température entre saisons sont marqués."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : les températures maximales descendent autour de -10 °C de décembre à février.",
+  "Sous-estimer la distance entre les différents lieux et tenter de tout voir en une seule demi-journée.",
+  "Compter uniquement sur la restauration rapide : la ville propose aussi des restaurants plus posés comme The Keg ou Boston Pizza.",
+  "Oublier un imperméable en juin, mois le plus pluvieux de l'année avec environ 88 mm de pluie."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des températures maximales douces, autour de 18 °C et 20 °C, avec des pluies modérées. Juillet est le mois le plus chaud, avec environ 27 °C en moyenne maximale, tandis que janvier et février sont très froids, avec des maximales autour de -10 °C.",
+ "un_jour": [
+  "Matin : promenade au parc Assiniboine et visite du zoo.",
+  "Midi : déjeuner au Daily Grind Coffee ou au Smitty's.",
+  "Après-midi : flânerie dans l'English Garden puis au Leo Mol Sculpture Garden.",
+  "Fin de journée : visite du Living Prairie Museum."
+ ],
+ "trois_jours": [
+  "Jour 1 : parc Assiniboine, zoo Assiniboine Park, English Garden et Leo Mol Sculpture Garden.",
+  "Jour 2 : musées du secteur, dont le Historical Museum of Saint James-Assiniboia, le Charleswood Museum, le Pavilion Gallery Museum et le Grant's Old Mill, avec un dîner au Boston Pizza ou au The Keg.",
+  "Jour 3 : Living Prairie Museum, puis petits parcs comme Kelly Landing et Beaverdam Creek Park, avant de terminer par le Fort Garry Horse Monument et le CNR Locomotive 6043."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux familles, aux amateurs de jardins et de musées, et aux voyageurs qui aiment la promenade tranquille dans des espaces verts.",
+ "date": "2026-12-09T16:03:50Z",
+ "modele": "claude-haiku-5-5"
+}

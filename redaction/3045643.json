@@ -1,0 +1,43 @@
+{
+ "accroche": "Capitale du comitat de Nógrád, non loin de la frontière slovaque, Salgótarján doit son essor au charbon découvert en 1850 et garde la trace d'un château médiéval dominant la vallée. Entre musées, mémoriaux et une vingtaine de sommets accessibles, c'est une étape qui se découvre à pied et à petit rythme.",
+ "pourquoi": [
+  "Le passé minier de la ville : la houille trouvée en 1850 aux alentours du village a marqué son développement, et le Bányamúzeum y est consacré.",
+  "Une histoire longue et contrastée, du château de Salgó, mentionné dès 1348 et passé entre les mains des Turcs, des hussites et du roi Matthias Corvin, jusqu'aux mémoriaux du XXe siècle.",
+  "Un paysage de collines : la liste compte une vingtaine de sommets, comme le Szent Imre-hegy, le Szilas-tető ou le Kovács-hegy, idéaux pour des promenades de proximité.",
+  "Une géologie singulière, avec la grotte basaltique de Baglyas-kő et la falaise surnommée vulkánembrió.",
+  "Un coût de la vie modéré : le niveau de prix est d'environ 0,68 fois celui de la France selon les données disponibles."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées et mémoriaux ne figurent pas dans les données disponibles : vérifiez-les sur place avant de programmer votre journée.",
+  "Pour goûter un lángos, deux adresses de la liste sont spécialisées dans ce produit : Györgyike lángossütője et Ízvarázs lángos.",
+  "Pour un repas assis, le Kiskulacs Vendéglő et le Nemzeti Önkiszolgáló Étterem figurent parmi les restaurants recensés, le second en formule self-service.",
+  "Sanyi Sütő est référencé pour sa cuisine régionale, une bonne occasion de goûter autre chose que les grands classiques de la restauration rapide.",
+  "Pour une pause sucrée, Godó Cukrászda et Tavaszi cukrászda proposent glaces et gâteaux, selon les catégories indiquées.",
+  "Beaucoup de sites sont désignés en hongrois et répertoriés par leur seul type, comme Sommet ou Mémorial : notez les noms avant de partir pour les retrouver plus facilement.",
+  "Les sommets se gravissent plus confortablement en dehors des périodes les plus chaudes, en emportant de l'eau et des chaussures adaptées.",
+  "Les adresses de restauration de la liste ne sont données qu'avec leur catégorie, sans adresse ni horaire : considérez-les comme des pistes à confirmer sur place."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans parapluie : juillet est le mois le plus arrosé, avec environ 83 mm de pluie en moyenne.",
+  "Arriver en hiver sans prévoir le froid, puisque janvier affiche une température maximale moyenne d'environ 0,4 °C.",
+  "Compter sur des horaires d'ouverture non vérifiés pour les musées ou les mémoriaux.",
+  "Limiter sa visite au centre-ville en oubliant les sites situés sur les hauteurs ou dans les environs, comme la grotte de Baglyas-kő.",
+  "Traiter la liste des restaurants comme un guide à jour : elle n'indique ni adresses ni horaires, et les établissements peuvent avoir changé."
+ ],
+ "quand_partir": "Les normales indiquent des maximales d'environ 0 à 3 °C de décembre à février, et de 25 à près de 28 °C de juin à août. Les températures sont douces en avril, mai, septembre et octobre, entre 15 et 22 °C, mais juillet reste le mois le plus pluvieux avec environ 83 mm.",
+ "un_jour": [
+  "Matin : visitez le mémorial du 8 décembre 1956, puis le Millenniumi emlékpark tout proche.",
+  "Midi : déjeunez au Kiskulacs Vendéglő ou au Nemzeti Önkiszolgáló Étterem.",
+  "Après-midi : passez au Bányamúzeum pour l'histoire minière, puis au Dornyay Béla Múzeum.",
+  "Fin d'après-midi : montez vers le Szent Imre-hegy ou le Szilas-tető pour la vue sur la ville.",
+  "Pause : terminez par une glace à Godó Cukrászda."
+ ],
+ "trois_jours": [
+  "jour 1 : Musées et mémoire. Mémorial du 8 décembre 1956, Millenniumi emlékpark, Bányamúzeum et Dornyay Béla Múzeum, avec un déjeuner au Kiskulacs Vendéglő.",
+  "jour 2 : Nature et sommets. Grotte basaltique de Baglyas-kő, falaise de Baglyas-kő, réserve naturelle du Pécs-kő, puis ascension du Kis-Somlya et du Kovács-hegy, avec un lángos chez Györgyike lángossütője.",
+  "jour 3 : Monuments et pauses gourmandes. Mazsola et Ilonka, locomotives-sculptures, Trianon emlékmű, mémoriaux Radnóti Miklós et Madách Imre, puis un repas régional chez Sanyi Sütő et une pause à Tavaszi cukrászda."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle et de mémoire du XXe siècle, qui aime les balades sur les collines et les tables simples à petit budget.",
+ "date": "2026-12-09T16:17:09Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Cheorwon est un district de la province du Gangwon, à l'écart des grands axes touristiques du pays. Ses sommets, ses belvédères et ses tables de bœuf et de soupe de bœuf donnent à la visite un rythme calme et très local.",
+ "pourquoi": [
+  "Les sommets rassemblés autour de la ville, comme le Geumhaksan, le Gatmobawisan, le Sukhyangbong ou le Sujeongsan, offrent des randonnées à la mesure d'une escapade de quelques jours.",
+  "Plusieurs belvédères, dont un belvédère sur platelage en bois (데크전망대), permettent de voir le paysage sans effort particulier.",
+  "Le mémorial au sommet du Geumhaksan (금학산정상석) donne un but simple à une montée et une récompense au sommet.",
+  "Le parc Ojiri (오지리체육공원) offre un espace de promenade et de détente, loin de l'agitation des centres urbains.",
+  "Le niveau des prix est d'environ 0,75 par rapport à la France, ce qui rend le séjour sensiblement plus économique."
+ ],
+ "conseils": [
+  "Pour les sommets, prévoyez des chaussures de marche et de l'eau, et partez tôt dans la journée pour profiter de la lumière et éviter la chaleur de l'été.",
+  "Les noms des lieux sont souvent écrits uniquement en coréen : notez-les en hangeul sur votre téléphone pour pouvoir les montrer aux taxis ou aux passants.",
+  "Les restaurants 만원횟집 et 별미횟집 sont des établissements de poisson cru (횟집) : c'est le bon choix si vous recherchez des spécialités de la mer.",
+  "Pour un repas plus consistant, le restaurant 철원한우마을 propose du bœuf coréen (한우) et le 영미네곰탕 sert une soupe de bœuf (곰탕), un classique de la cuisine locale.",
+  "Comme le niveau de prix est inférieur à celui de la France, un repas au restaurant reste abordable même pour un budget serré.",
+  "Vérifiez les horaires des lieux avant de partir, car ils ne sont pas précisés dans les informations dont nous disposons.",
+  "Gardez une marge de temps dans votre journée : les distances entre les sommets et les lieux de restauration peuvent prendre plus de temps qu'on ne l'imagine.",
+  "Prévoyez des vêtements chauds pour l'hiver, les températures moyennes en janvier et en décembre étant négatives."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de plan B : juillet et août concentrent l'essentiel des pluies, avec environ 372 mm en juillet et 282 mm en août.",
+  "Partir en randonnée sans eau ni équipement adapté, surtout si la météo est incertaine.",
+  "Compter sur un restaurant de poisson pour un repas végétarien ou sans fruits de mer, les établissements de type 횟집 étant spécialisés dans le poisson.",
+  "Ne pas tenir compte du caractère très local de la ville : la signalétique et les informations en français sont probablement limitées, préparez donc quelques repères en coréen."
+ ],
+ "quand_partir": "Les mois de mai et de début juin, avec des températures maximales autour de 21 °C en mai et de 26 °C en juin, sont les plus agréables pour marcher. Septembre et octobre offrent aussi des températures douces, avec des pluies plus modérées en octobre (61 mm). Les hivers sont froids, avec des maximales négatives en janvier, et les mois de juillet et août sont très arrosés.",
+ "un_jour": [
+  "Matin : montée vers le Geumhaksan (금학산) pour atteindre le mémorial du sommet (금학산정상석).",
+  "Midi : déjeuner au restaurant 철원한우마을 pour goûter le bœuf coréen (한우).",
+  "Après-midi : détour par le belvédère sur platelage en bois (데크전망대) pour admirer les environs.",
+  "Fin de journée : promenade au parc Ojiri (오지리체육공원).",
+  "Soirée : dîner de soupe de bœuf au restaurant 영미네곰탕."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, découverte du parc Ojiri (오지리체육공원) et dîner au restaurant 만원횟집 ou 별미횟집 pour les produits de la mer.",
+  "Jour 2 : randonnée vers le Geumhaksan (금학산) et le mémorial du sommet (금학산정상석), puis halte aux belvédères (전망대), avant un déjeuner au restaurant 철원한우마을.",
+  "Jour 3 : sommets du Gatmobawisan (갓모바위산), du Sukhyangbong (숙향봉) et du Sujeongsan (수정산) selon votre forme, puis dernier repas au restaurant 영미네곰탕 avant le départ."
+ ],
+ "pour_qui": "Ce district convient surtout aux randonneurs et aux voyageurs curieux qui aiment sortir des itinéraires classiques, en acceptant de se débrouiller sans grand appui en français.",
+ "date": "2026-12-09T15:14:50Z",
+ "modele": "claude-haiku-5-5"
+}

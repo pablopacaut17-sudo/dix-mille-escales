@@ -1,0 +1,42 @@
+{
+ "accroche": "Ce guide ne peut pas recommander ce voyage sans réserve : la zone est située dans une région de conflit armé, et les faits disponibles ne permettent pas d'évaluer les conditions de sécurité actuelles. Ce qui suit décrit les lieux et les repères pratiques, à lire avec la plus grande prudence.",
+ "pourquoi": [
+  "Les faits recensent une trentaine de lieux, dont des musées (beaux-arts, histoire, et un Musée de la miniature du livre) et une vingtaine de parcs et squares.",
+  "Le Musée d'art de Horlivka (Горлівський художній музей) et le Musée d'histoire (Історичний музей) sont les deux musées généraux mentionnés.",
+  "Le Musée de la miniature du livre (Музей мініатюрної книги) est un lieu singulier, peu courant dans les itinéraires de voyage.",
+  "Les étangs d'Ozerianivka (Озерянівські ставки) et le parc Gorki (Парк культури та відпочинку імені Горького) offrent des espaces de promenade en plein air.",
+  "Le niveau de prix est d'environ 40 % de celui de la France (indice 0,405), ce qui rend les dépenses sur place très modérées."
+ ],
+ "conseils": [
+  "Vérifiez d'abord la situation sécuritaire auprès des autorités de votre pays, dont les conseils aux voyageurs changent rapidement dans cette région ; c'est la première chose à faire avant toute décision.",
+  "Le nom de la localité n'est pas clair dans les faits : la ville est indiquée comme Tsentralno-Miskyi, alors que les lieux cités renvoient à Horlivka (Горлівка). Vérifiez le nom exact et la localisation avant de réserver quoi que ce soit.",
+  "Les faits ne donnent ni horaires, ni adresses précises, ni tarifs : renseignez-vous sur place ou auprès d'une source actuelle avant de vous déplacer.",
+  "Les noms des établissements de restauration sont souvent des kiosques (« Ларек ») ou des cafés de quartier ; leur ouverture peut être irrégulière, prévoyez une alternative.",
+  "Dans la rue, photographiez-vous et photographiez les monuments avec discrétion : certains mémoriaux ont une portée politique ou militaire sensible.",
+  "Emportez de l'argent liquide en quantité raisonnable et une copie de vos documents, les moyens de paiement pouvant ne pas fonctionner partout.",
+  "Prévoyez des vêtements chauds en hiver (températures moyennes maximales négatives de décembre à février) et de la pluie en juin, mois le plus arrosé.",
+  "Restez attentif aux consignes locales à chaque déplacement, et ne vous approchez pas de zones militaires ou de chantiers."
+ ],
+ "a_eviter": [
+  "Voyager sans avoir consulté les recommandations officielles de sécurité de votre pays.",
+  "Compter sur des horaires ou des tarifs qui ne sont pas vérifiés pour organiser une journée serrée.",
+  "Photographier des installations militaires, des postes de contrôle ou des monuments à caractère politique sans précaution.",
+  "Se déplacer seul sans avoir prévenu un proche de votre itinéraire et de vos horaires de retour.",
+  "Supposer que les paiements par carte seront acceptés dans les kiosques et petits établissements."
+ ],
+ "quand_partir": "Les normales indiquent des températures maximales moyennes de -2,8 °C en janvier à 29,7 °C en juillet et août. Les mois les plus pluvieux sont juin (61 mm) et juillet (56 mm), et les plus secs août (32 mm) et avril (41 mm). Le printemps (avril-mai) et l'automne (septembre-octobre) offrent des températures plus douces pour la marche dans les parcs, sous réserve de la situation sécuritaire.",
+ "un_jour": [
+  "Matinée au Musée d'art de Horlivka (Горлівський художній музей), puis au Musée d'histoire (Історичний музей).",
+  "Pause au Musée de la miniature du livre (Музей мініатюрної книги) et à la place de la Victoire (площа Перемоги).",
+  "Déjeuner au restaurant « Пристань » ou au café « Аратта » (cuisine régionale), selon disponibilité.",
+  "Après-midi dans le parc Gorki (Парк культури та відпочинку імені Горького), puis promenade jusqu'aux étangs d'Ozerianivka (Озерянівські ставки) en fin de journée."
+ ],
+ "trois_jours": [
+  "jour 1 : Musées de la ville, le Musée d'art de Horlivka (Горлівський художній музей), le Musée d'histoire (Історичний музей) et le Musée de la miniature du livre (Музей мініатюрної книги), avec un déjeuner au café Аратта.",
+  "jour 2 : Parcours des mémoriaux et places : place de la Victoire (площа Перемоги), place de la Révolution (Революції площа), place cathédrale (Соборна площа), monument aux soldats afghans (Воїнам-афганцям) et monument au Т-34-76.",
+  "jour 3 : Détente dans les parcs : square des Communards (Сквер Комунарів), parc Iubileini (Парк Ювілейний), parc scolaire (Шкільний парк), puis les étangs d'Ozerianivka (Озерянівські ставки) pour terminer la journée."
+ ],
+ "pour_qui": "Ce voyage ne convient qu'à un voyageur expérimenté, qui s'est informé des risques et des consignes officielles, et qui s'intéresse à l'histoire et aux monuments commémoratifs.",
+ "date": "2026-12-09T09:14:24Z",
+ "modele": "claude-haiku-5-5"
+}

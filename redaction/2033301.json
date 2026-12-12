@@ -1,0 +1,40 @@
+{
+ "accroche": "Youhao est une ville chinoise d'environ 78 400 habitants, où les hivers sont longs et très froids et où les étés sont chauds et pluvieux. Son niveau de prix, proche de 62 % de celui de la France, en fait une destination où le budget se gère plus aisément.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 78 400 habitants, qui permet de se déplacer sans la densité d'une grande métropole.",
+  "Des prix sensiblement plus bas qu'en France, le niveau général étant d'environ 62 % de celui du pays de référence.",
+  "Des saisons très contrastées, qui offrent un dépaysement marqué selon le moment de l'année choisi.",
+  "Des températures douces à la mi-saison, en mai et en septembre, qui se prêtent davantage à la marche et à la découverte à pied."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements très chauds pour l'hiver, car les températures maximales moyennes de janvier descendent autour de -17 °C.",
+  "Gardez un vêtement imperméable et un parapluie pour l'été, la saison la plus arrosée s'étendant de juin à août, avec plus de 117 mm de pluie en juin, 158 mm en juillet et 138 mm en août.",
+  "Comptez votre budget en tenant compte d'un niveau de prix environ 38 % inférieur à celui de la France, ce qui laisse une marge confortable pour les repas et les transports.",
+  "Préparez quelques phrases en chinois ou une application de traduction, les faits disponibles ne décrivant pas d'équipements touristiques qui fonctionneraient en anglais.",
+  "Vérifiez les horaires d'ouverture directement sur place ou auprès de votre hébergement, ces informations n'étant pas disponibles dans les données dont nous disposons.",
+  "Pour une visite au printemps ou à l'automne, choisissez de préférence mai ou septembre, où les maximales avoisinent 18 °C et les précipitations restent modérées, autour de 67 à 69 mm.",
+  "Emportez des vêtements en couches si vous venez en intersaison, car l'écart entre les températures du matin et de l'après-midi peut être important.",
+  "Conservez sur vous une copie de votre passeport et de votre hébergement, dans une ville où vous aurez peut-être besoin de les présenter."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août sans prévoir de protection contre la pluie, car ce sont les mois les plus arrosés de l'année.",
+  "Sous-estimer le froid de décembre à février, période où les maximales restent négatives et où un équipement léger serait insuffisant.",
+  "Supposer que les prix seront identiques à ceux de la France, alors qu'ils se situent en moyenne nettement en dessous.",
+  "Arriver sans aucun moyen de communication, les faits ne permettant pas de supposer que l'anglais soit largement pratiqué."
+ ],
+ "quand_partir": "Les mois les plus agréables sont mai et septembre, avec des maximales moyennes d'environ 18 °C et des pluies modérées. Juin à août sont plus chauds, mais aussi les plus pluvieux, avec des maximales dépassant 24 °C et des précipitations comprises entre 117 et 158 mm. De novembre à mars, les températures restent négatives en moyenne et les pluies sont faibles.",
+ "un_jour": [
+  "Matin : prenez le temps de marcher dans la ville pour repérer ses quartiers et ses axes principaux, en vous arrêtant selon votre envie.",
+  "Midi : déjeunez dans un établissement local, en profitant du niveau de prix plus bas que celui de la France.",
+  "Après-midi : consacrez-vous à une visite des lieux qui vous intéressent, en vérifiant leurs horaires sur place, car les faits disponibles ne les précisent pas.",
+  "Fin de journée : terminez par une promenade calme, en gardant à l'esprit la température, qui peut chuter rapidement en hiver."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville à pied, pour vous familiariser avec l'organisation de la ville et ses principaux repères.",
+  "Jour 2 : exploration des quartiers situés en périphérie, en prenant les transports locaux et en prévoyant une pause déjeuner sur place.",
+  "Jour 3 : temps libre pour revenir sur les endroits qui vous ont plu, avec une attention particulière au temps de la journée selon la saison choisie."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, à l'aise avec la communication sans anglais courant, et qui apprécie les villes de taille modeste ainsi que les budgets maîtrisés.",
+ "date": "2026-12-09T10:29:44Z",
+ "modele": "claude-haiku-5-5"
+}

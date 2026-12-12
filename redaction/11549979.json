@@ -1,0 +1,42 @@
+{
+ "accroche": "Opañel est une station de la ligne 6 du métro de Madrid, ouverte le 7 mai 1981 sous le nom d'Elvas, puis rebaptisée du nom du quartier où elle se situe. Elle sert de point d'entrée à une ville riche en musées, galeries et adresses variées.",
+ "pourquoi": [
+  "La station a une histoire simple et précise : inaugurée par le président du gouvernement espagnol Leopoldo Calvo-Sotelo, elle a changé de nom pour prendre celui de son quartier.",
+  "La liste de lieux à voir est longue et mêle grands musées, comme le Museo Nacional Centro de Arte Reina Sofía, et palais, comme le Palais royal de Madrid.",
+  "Les musées plus insolites, comme le Museo de las ilusiones, le Museo de la Felicidad ou le Museo De La Luz Madrid, permettent de sortir des parcours classiques.",
+  "La restauration couvre des cuisines très diverses, de l'espagnole à la cubaine, l'indienne, la mexicaine ou la gallega, ainsi que des cafés et glaciers.",
+  "Selon l'indice fourni, le niveau des prix est d'environ 84 % de celui de la France, ce qui laisse une marge confortable pour les repas et les visites."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et jours d'ouverture de chaque musée avant de partir, car les faits fournis ne les indiquent pas.",
+  "Le Palais royal de Madrid et la Galería de las Colecciones Reales se visitent naturellement dans la même demi-journée.",
+  "Le Yacimiento Paleontológico de la Carpetana est lié à une station de métro portant le nom de Carpetana : prévoyez un trajet en métro pour y aller.",
+  "Pour un petit-déjeuner ou un brunch, Scarlett Café et Bite Me Café proposent des formules variées.",
+  "Pour une pause sucrée, la Chocolatería San Ginés et la Heladería Moustache sont deux adresses citées dans les faits.",
+  "Pour un dîner traditionnel, la Taberna del Capitán Alatriste et Malacatín figurent parmi les restaurants à la cuisine régionale et madrilène.",
+  "Le Museo del Jamón est une adresse simple pour goûter un casse-croûte espagnol sans grand déplacement.",
+  "Gardez en tête que Opañel désigne d'abord une station : les faits ne détaillent pas le quartier lui-même, donc appuyez-vous sur les lieux listés pour organiser vos journées."
+ ],
+ "a_eviter": [
+  "Considérer Opañel comme une ville autonome : les faits la décrivent comme une station du métro de Madrid.",
+  "Supposer que tous les lieux cités sont à pied de la station : les faits ne donnent aucune distance, prévoyez donc les trajets.",
+  "Sortir en plein été en milieu de journée : juillet et août affichent des températures maximales autour de 34 à 35 °C.",
+  "Ignorer la pluie du printemps : mars est le mois le plus arrosé avec 103 mm sur 12 jours de pluie.",
+  "Partir sans vérifier les horaires des musées, faute d'information fiable dans les faits."
+ ],
+ "quand_partir": "Les mois de mai et d'octobre offrent des températures maximales modérées, autour de 24,6 °C en mai et 22,4 °C en octobre, avec des pluies raisonnables. Juillet et août sont très chauds, avec environ 34 à 35 °C et peu de pluie, tandis que janvier et décembre restent frais, autour de 10 à 11 °C.",
+ "un_jour": [
+  "Matin : visite du Palais royal de Madrid, puis de la Galería de las Colecciones Reales.",
+  "Midi : déjeuner à la Taberna del Capitán Alatriste ou à Malacatín.",
+  "Après-midi : visite du Museo Nacional Centro de Arte Reina Sofía.",
+  "Fin de journée : pause gourmande à la Chocolatería San Ginés ou à la Heladería Moustache."
+ ],
+ "trois_jours": [
+  "Jour 1 : Palais royal de Madrid, Galería de las Colecciones Reales, Museo de la Catedral de la Almudena, déjeuner à Casa María.",
+  "Jour 2 : Museo Nacional Centro de Arte Reina Sofía, Real Monasterio de Santa Isabel, Centro Cultural La Corrala, puis Museo del Ferrocarril, en prenant le métro jusqu'à la station Carpetana pour le Yacimiento Paleontológico de la Carpetana.",
+  "Jour 3 : Planetario de Madrid, Museo de las ilusiones, Museo de la Felicidad, Museo De La Luz Madrid, dîner au Museo del Jamón ou à Al Son de Cuba."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de musées variés, y compris insolites, qui aime alterner visites culturelles et tables de cuisines différentes, à un budget modéré.",
+ "date": "2026-12-09T16:26:48Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Deeside est une conurbation qui s'étend de part et d'autre de la frontière entre l'Angleterre et le pays de Galles, près de l'estuaire de la Dee. Entre châteaux, parcs, réserves naturelles et mémoriaux, on y découvre une région à cheval sur deux nations.",
+ "pourquoi": [
+  "Le territoire chevauche la frontière anglo-galloise, ce qui permet de passer d'un pays à l'autre au fil d'une même promenade.",
+  "Les châteaux de Hawarden, Old Hawarden et Ewloe rappellent l'histoire militaire et seigneuriale de la région.",
+  "Les parcs urbains et les réserves naturelles, comme Wepre Park, Taliesin Nature Reserve ou Standard Pools, offrent des espaces de marche calmes.",
+  "Le Greenacres Animal Park, un zoo, plaira aux familles qui voyagent avec des enfants.",
+  "Les mémoriaux de Hawarden, Connah's Quay et Boar, ainsi que le site du Boars Head pub, témoignent de la mémoire locale."
+ ],
+ "conseils": [
+  "Deeside est une conurbation et non une ville compacte : prévoyez de vous déplacer d'un secteur à l'autre, puisqu'elle regroupe Broughton, Connah's Quay, Hawarden, Queensferry, Saltney, Sealand et Shotton.",
+  "Hawarden est le secteur le plus riche en sites patrimoniaux, avec Hawarden Castle, Old Hawarden Castle, Hawarden Park et le mémorial de Hawarden.",
+  "Le château d'Ewloe (Castell Ewloe) se visite en combinaison avec les parcs voisins si vous logez dans le secteur de Connah's Quay.",
+  "Wepre Park et Burntwood Hill sont de bons choix pour une marche de la journée, en dehors des heures de pointe de la circulation.",
+  "Les noms de lieux apparaissent en anglais et en gallois selon les panneaux : Glannau Dyfrdwy est le nom gallois de Deeside, ce qui aide à se repérer.",
+  "Pour le déjeuner, les pubs comme The Plough, The Broad Oak, Clwyd ou The Red Hall offrent une pause simple et conviviale.",
+  "Le Hawarden Farm Shop Cafe est une halte utile pour un café ou une collation entre deux visites.",
+  "Les fish and chips et les kebabs sont les spécialités les plus représentées dans la restauration locale, à côté des nombreuses enseignes de restauration rapide."
+ ],
+ "a_eviter": [
+  "Ne vous attendez pas à un centre-ville historique dense : la région s'organise en plusieurs bourgs distincts, et il faut planifier les trajets.",
+  "Ne comptez pas sur des prix français : le niveau des prix est estimé à environ 16 % au-dessus de celui de la France.",
+  "Ne réduisez pas votre séjour à la restauration rapide : la liste de restauration comprend aussi des pubs, un restaurant britannique et un restaurant indien, à essayer.",
+  "Ne sous-estimez pas la pluie, surtout d'octobre à décembre où les précipitations moyennes atteignent 91 mm par mois."
+ ],
+ "quand_partir": "Les mois les plus doux sont juillet et août, avec des températures maximales moyennes de 19,5 °C et 18,9 °C, mais aussi les plus arrosés, avec 83 mm de pluie par mois. Avril est le mois le moins pluvieux, avec 56 mm en moyenne, pour des maximales autour de 11,9 °C. Les mois d'hiver, de décembre à février, sont les plus froids, avec des maximales moyennes entre 6 °C et 6,6 °C.",
+ "un_jour": [
+  "Commencez par le secteur de Hawarden et visitez Hawarden Castle, puis Old Hawarden Castle.",
+  "Ensuite, rendez-vous au Hawarden Memorial et déjeunez au Hawarden Farm Shop Cafe ou dans un pub comme The Broad Oak.",
+  "Dans l'après-midi, rejoignez Wepre Park pour une marche tranquille dans le paysage de la Dee.",
+  "Terminez la journée par un dîner au The Wepre Bar & Grill, restaurant britannique qui propose aussi des burgers."
+ ],
+ "trois_jours": [
+  "Jour 1 : Hawarden. Visite de Hawarden Castle et de Old Hawarden Castle, puis Hawarden Park et le Hawarden Memorial. Déjeuner au Hawarden Farm Shop Cafe.",
+  "Jour 2 : Connah's Quay et Ewloe. Visite du Castell Ewloe, du Connah's Quay War Memorial et du Level Road Park, puis dîner au Ewloe Kebab and Pizza House ou au Fay Von Fish and Chips.",
+  "Jour 3 : nature et famille. Journée au Greenacres Animal Park, suivie d'une marche à Burntwood Hill ou à Taliesin Nature Reserve, avec un dîner au The Plough ou au The Red Hall."
+ ],
+ "pour_qui": "Ce territoire conviendra surtout aux voyageurs curieux d'histoire frontalière, aux amateurs de marche et de nature, et aux familles qui apprécieront un zoo et des parcs calmes.",
+ "date": "2026-12-09T16:52:52Z",
+ "modele": "claude-haiku-5-5"
+}

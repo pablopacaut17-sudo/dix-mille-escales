@@ -1,0 +1,44 @@
+{
+ "accroche": "Misato, dans la préfecture de Saitama, compte environ 142 000 habitants et se découvre à pied, entre parcs et adresses de restauration très variées. C'est une étape paisible, où le quotidien japonais se voit sans détour.",
+ "pourquoi": [
+  "La 大谷口歴史公園, classée comme parc historique, offre un cadre de promenade différent des autres espaces verts de la ville.",
+  "Les quatre parcs et espaces relevés, dont la 旭町水辺広場 près de l'eau, permettent de varier les balades au fil de la journée.",
+  "La restauration est diversifiée : ramen, udon, sushis, steak américain, cuisine italienne ou plats de bols de viande, à tous les budgets.",
+  "Les prix sont environ 15 % inférieurs à ceux de la France, selon l'indice relevé (0,847), ce qui rend les repas et les cafés agréables à multiplier.",
+  "Une ville de taille moyenne, où l'on voit la vie locale plutôt que des décors pensés pour les visiteurs."
+ ],
+ "conseils": [
+  "Pour un déjeuner rapide, 吉野家 et すき家 proposent des bols de viande, et なか卯 des plats d'udon, une formule simple et prévisible.",
+  "Pour des ramen, 天下一品 et ラーメン花月嵐 sont les adresses à retenir, tandis que 日高屋 propose une cuisine chinoise.",
+  "Si vous voulez un repas plus posé, STEAK HOUSE BULL sert une cuisine américaine, et サイゼリヤ une cuisine italienne simple.",
+  "Pour les sushis, すし銚子丸 est la référence signalée dans les adresses relevées.",
+  "Les cafés スターBUCKS et ドトールコーヒーショップ sont pratiques pour une pause entre deux visites.",
+  "Les noms des enseignes sont en japonais : notez-les en caractères avant de partir pour les repérer facilement dans la rue.",
+  "Les parcs se prêtent aux pauses et aux pique-niques en saison douce ; prévoyez de quoi vous asseoir.",
+  "Le budget est plus léger qu'en France : vous pouvez alterner repas rapides et restaurants sans trop compter.",
+  "Les enseignes McDonald's apparaissent à plusieurs reprises dans les adresses relevées, ce qui peut servir de repère lorsque vous vous orientez."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août, quand les températures moyennes maximales atteignent 31,9 °C et 32,6 °C.",
+  "Se fier uniquement aux fast-foods : la liste offre aussi des sushis, des steaks et des ramen, à goûter.",
+  "Sortir sans parapluie en septembre, le mois le plus arrosé avec 202 mm de pluie sur 14 jours.",
+  "Oublier qu'en janvier les maxima moyens ne dépassent pas 9,4 °C : habillez-vous chaudement pour les balades en parc.",
+  "Supposer que les horaires sont identiques partout : vérifiez-les auprès de chaque établissement avant de vous y rendre."
+ ],
+ "quand_partir": "Les mois les plus agréables pour se promener dans les parcs sont avril et octobre, avec des maxima moyens de 19,6 °C et 22,1 °C. Novembre est l'un des mois les moins arrosés de l'année, avec 79 mm de pluie sur 7 jours, pour des maxima moyens de 17,4 °C. Juillet et août, avec des maxima moyens supérieurs à 31 °C, sont les plus chauds.",
+ "un_jour": [
+  "Matin : promenade dans la 大谷口歴史公園, un parc historique pour commencer la journée au calme.",
+  "Midi : déjeuner de ramen au 天下一品, adresse signalée dans la liste relevée.",
+  "Après-midi : pause dans la 新松戸中央公园 (新松戸中央公園), puis balade à la 新松戸南公園 (新松戸南公園).",
+  "Fin d'après-midi : détente au bord de l'eau, à la 旭町水辺広場.",
+  "Soir : dîner de sushis à la すし銚子丸."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée à la 大谷口歴史公園, déjeuner au 天下一品, après-midi à la 新松戸中央公園 et fin de journée à la 旭町水辺広場, dîner chez 吉野家 pour un repas simple.",
+  "jour 2 : déjeuner d'udon chez なか卯, pause café chez ドトールコーヒーショップ, puis balade à la 新松戸南公園 ; dîner au STEAK HOUSE BULL.",
+  "jour 3 : ramen chez ラーメン花月嵐 à midi, retour aux parcs pour une dernière promenade, et dîner de sushis chez すし銚子丸 avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne japonaise, qui aime les promenades dans les parcs, les repas simples et les prix modérés.",
+ "date": "2026-12-09T08:49:19Z",
+ "modele": "claude-haiku-5-5"
+}

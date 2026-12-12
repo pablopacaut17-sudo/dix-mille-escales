@@ -1,0 +1,41 @@
+{
+ "accroche": "Roquette réunit un ensemble de musées et une scène de restauration variée, de la cuisine régionale aux pubs et aux cafés. La ville se prête bien à une visite à pied, sans programme trop chargé.",
+ "pourquoi": [
+  "Les musées de la liste, dont la Maison de Victor Hugo, le Musée des Arts et Métiers et la Maison européenne de la Photographie, offrent de quoi occuper une journée entière.",
+  "La liste des restaurants couvre des cuisines très différentes : taiwanaise, italienne, péruvienne, caribéenne, française et régionale.",
+  "Les cafés sont nombreux dans la sélection, ce qui permet de faire des pauses entre deux visites sans se disperser.",
+  "Les prix sont alignés sur la moyenne française (indice 1,0), ce qui simplifie l'établissement d'un budget.",
+  "Avec une population d'environ 45 800 habitants, la ville reste à une échelle où l'on peut circuler sans difficulté."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez l'adresse exacte de chaque lieu : la liste mêle des établissements qui portent des noms de grandes villes (le Louvre, le Musée Grévin), et leur localisation doit être confirmée avant d'organiser vos déplacements.",
+  "Les horaires d'ouverture, les tarifs d'entrée et les jours de fermeture ne figurent pas dans les données disponibles : consultez les sites officiels des musées avant votre visite.",
+  "Réservez à l'avance dans les restaurants les plus demandés, en particulier pour le dîner, afin d'éviter d'attendre.",
+  "Plusieurs enseignes apparaissent deux fois dans la liste, comme McDonald's : il peut s'agir d'implantations différentes, à vérifier selon votre itinéraire.",
+  "Pour un déjeuner rapide entre deux musées, les cafés et les enseignes de restauration rapide de la sélection suffisent largement.",
+  "Pour goûter à la cuisine régionale, les restaurants Ty Louis, La Fille à Papa et Le Bistrot lyonnais proposent des plats français et régionaux.",
+  "Prévoyez un vêtement imperméable : la pluie est fréquente toute l'année, avec au moins 9 jours pluvieux par mois.",
+  "Les musées se visitent bien en demi-journée chacun ; regroupez-les par secteur pour limiter les trajets."
+ ],
+ "a_eviter": [
+  "Visiter les musées sans réservation ni vérification préalable des horaires, car ces informations ne sont pas connues ici.",
+  "Vouloir tout voir en une seule journée : mieux vaut choisir deux ou trois établissements et laisser du temps pour les repas.",
+  "Partir sans vêtements de pluie, surtout entre octobre et janvier où les jours de pluie sont les plus nombreux.",
+  "Se fier uniquement à la liste pour choisir un restaurant sans vérifier l'adresse, les horaires ou la disponibilité."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de transition : avril, mai et septembre, avec des températures maximales moyennes comprises entre 15 et 22 °C. Juillet et août sont les plus chauds (environ 25 °C), tandis que janvier et décembre sont les plus frais (environ 7 à 9 °C). La pluie est répartie tout au long de l'année, avec un minimum en février (46 mm) et un maximum en juillet (89 mm).",
+ "un_jour": [
+  "Matin : visite de la Maison de Victor Hugo, puis promenade vers le Musée des Arts et Métiers.",
+  "Midi : déjeuner au Bistrot lyonnais ou à La Fille à Papa, deux adresses de cuisine française.",
+  "Après-midi : visite de la Maison européenne de la Photographie, suivie d'une pause au Café Derissa Coffee ou à la Caféothèque de Paris.",
+  "Soir : dîner à Gemma, restaurant italien, ou à La Cevicheria pour une cuisine péruvienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la Maison de Victor Hugo le matin, déjeuner au Bistrot lyonnais, puis après-midi consacré à la Maison européenne de la Photographie et une pause à la Caféothèque de Paris.",
+  "Jour 2 : matinée au Musée des Arts et Métiers, déjeuner à Pasta & Fagioli, puis après-midi au Musée Grévin et dîner au Fumoir, restaurant de cuisine française.",
+  "Jour 3 : visite du Musée du Louvre en matinée, déjeuner à Ty Louis (cuisine régionale), puis temps libre pour découvrir les cafés et bars de la sélection, comme Falstaff ou Columbus Café & Co."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs qui aiment les musées et la vie de café, et qui souhaitent une ville au rythme tranquille, à visiter à pied.",
+ "date": "2026-12-09T14:33:00Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Oyugis est une petite ville kényane d'environ 20 000 habitants, où le rythme se règle sur la taille des lieux plutôt que sur une liste de sites à cocher. Peu de lieux y sont documentés, ce qui convient à qui préfère flâner, s'orienter sur place et demander son chemin.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, qui se parcourt sans effort et laisse le temps d'observer la vie locale.",
+  "Un coût de la vie nettement inférieur à celui de la France : l'indice disponible place le niveau des prix à environ 44 % de celui de la France.",
+  "Un climat chaud toute l'année, avec des températures maximales moyennes comprises entre 23,5 °C et 28 °C selon les mois.",
+  "Un point de repère pour se poser : l'Oyugisnet IT Centre, qui propose un café, est la seule adresse recensée dans les données disponibles."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent qu'une adresse de restauration, l'Oyugisnet IT Centre (Café). Prévoyez de demander sur place les autres options pour vos repas.",
+  "Les données ne précisent ni les horaires ni les moyens de paiement. Vérifiez-les sur place avant d'engager une dépense importante.",
+  "Avec des prix à environ 44 % de ceux de la France, le budget courant reste modeste, mais une estimation à jour reste utile avant le départ.",
+  "Les pluies se concentrent : avril, mai et novembre dépassent 200 mm en moyenne. Emportez un vêtement de pluie et des chaussures qui supportent l'humidité.",
+  "Même hors saison des pluies, les températures restent élevées. Privilégiez des vêtements légers et une protection contre le soleil.",
+  "Les données ne disent rien de la sécurité ni des transports. Consultez des sources officielles et récentes avant de partir.",
+  "Le café de l'Oyugisnet IT Centre peut servir de halte pour vous orienter et demander conseil au personnel.",
+  "Votre carnet d'adresses se constituera surtout sur place : demandez aux habitants leurs bonnes adresses, en gardant à l'esprit qu'il s'agit d'une ville de taille modeste."
+ ],
+ "a_eviter": [
+  "Compter sur une offre de restauration variée : une seule adresse est documentée ici.",
+  "Partir en pleine saison des pluies sans préparation, alors qu'avril, mai et novembre sont les mois les plus arrosés.",
+  "Sous-estimer la chaleur : les températures maximales moyennes restent au-dessus de 23 °C toute l'année.",
+  "Voyager sans plan de repli ni vérification des déplacements, faute d'informations documentées sur les liaisons."
+ ],
+ "quand_partir": "Juin à août est la période la moins arrosée : juillet (66 mm) et juin (100 mm) comptent parmi les mois les plus secs, avec les températures maximales les plus douces, autour de 23,5 à 24,5 °C. Février est aussi peu pluvieux (68 mm) mais c'est le mois le plus chaud, avec 28 °C en moyenne. Avril et novembre, qui dépassent 230 mm, sont à éviter si vous avez le choix.",
+ "un_jour": [
+  "Matin : arrivée et tour à pied pour repérer le centre et prendre vos repères dans une ville d'environ 20 000 habitants.",
+  "Midi : déjeuner à l'Oyugisnet IT Centre (Café), la seule adresse recensée dans les données disponibles.",
+  "Après-midi : demander aux habitants et au personnel du café les adresses et les moyens de déplacement utiles pour la suite de votre séjour.",
+  "Fin de journée : noter les informations recueillies et vérifier vos options pour le lendemain avant la tombée de la nuit."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, découverte du centre à pied et premier repas à l'Oyugisnet IT Centre (Café), où vous pourrez vous renseigner sur la suite.",
+  "jour 2 : journée consacrée aux échanges avec les habitants pour compléter votre carnet d'adresses, en privilégiant les matinées, plus fraîches en saison chaude.",
+  "jour 3 : temps libre pour revenir sur les lieux qui vous ont plu, puis préparation du départ en vérifiant les déplacements et les conditions locales."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec l'imprévu, qui veut découvrir une petite ville kényane hors des circuits touristiques et qui aime se renseigner directement auprès des habitants.",
+ "date": "2026-12-10T00:02:55Z",
+ "modele": "claude-haiku-5-5"
+}

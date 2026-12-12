@@ -1,0 +1,41 @@
+{
+ "accroche": "Jurong Town, ville de plus de 262 000 habitants à Singapour, offre un visage plus résidentiel et verdoyant que le centre de la cité-État. On y croise des musées, des parcs aux noms variés et quelques vestiges discrets, à découvrir à un rythme tranquille.",
+ "pourquoi": [
+  "Les musées sont nombreux et complémentaires : le Singapore Discovery Centre, le Science Centre Singapore et le Chinese Heritage Centre permettent de couvrir sciences, histoire et héritage chinois en quelques heures.",
+  "Le réseau de parcs est dense, du Jurong Lake Gardens au Bukit Gombak Park, ce qui permet de marcher, pique-niquer ou simplement flâner loin de l'agitation urbaine.",
+  "Le quartier réserve des curiosités moins fréquentées, comme le Twin Pagoda, la Confucius statue, le Bonsai Garden ou les ruines de Stone Tables et de Fence Ruins.",
+  "Les options de restauration sont variées, avec des cafés, des restaurants chinois, indonésiens, thaïs ou hotpot, pour goûter à une cuisine de quartier plutôt qu'à une offre purement touristique.",
+  "Les prix paraissent un peu inférieurs à ceux de la France, selon l'indice fourni (0,79 par rapport à la France)."
+ ],
+ "conseils": [
+  "Prévoyez deux journées pleines : les musées et les parcs sont répartis sur un territoire étendu, et les déplacements prennent du temps.",
+  "Commencez par le Science Centre Singapore ou le Singapore Discovery Centre, puis rejoignez les parcs en fin de journée, quand la chaleur baisse un peu.",
+  "Les températures maximales tournent autour de 30 °C toute l'année : partez tôt le matin, emportez de l'eau et réservez les activités en plein air pour les heures les plus fraîches.",
+  "Gardez un parapluie ou un imperméable léger à portée de main, car il pleut plus de vingt jours par mois en moyenne, même pendant les mois les moins arrosés.",
+  "Le Local market est un bon endroit pour un déjeuner simple et sans prétention, entre deux visites.",
+  "Pour une pause sucrée ou un café, les enseignes présentes sur place (KOI Thé, Mixue, LiHO, Starbucks, Suzuki Cafe and Roastery) sont pratiques, sans qu'il soit nécessaire de chercher loin.",
+  "Les ruines et vestiges, comme les Drain Remains ou le Nantah Arch, se visitent en quelques minutes : intégrez-les à une promenade plutôt que de leur consacrer un trajet à part.",
+  "Les horaires d'ouverture et les tarifs des musées et des sites ne figurent pas dans nos données : vérifiez-les avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Prévoir trop de visites dans une seule journée : entre la chaleur et la distance entre les lieux, la fatigue s'installe vite.",
+  "Visiter sous la pluie sans plan B : mieux vaut réserver les musées pour les jours humides et les parcs pour les jours secs.",
+  "Partir sans eau ni protection solaire, en particulier pour les parcs ouverts où l'ombre peut manquer.",
+  "Ne pas vérifier les horaires des sites en plein air et des musées, qui peuvent varier et que nous n'avons pas pu confirmer."
+ ],
+ "quand_partir": "Les températures maximales restent proches de 30 °C presque toute l'année, sans grand écart entre les saisons. Février est le mois le moins arrosé (96 mm sur 18 jours de pluie), suivi de juillet (152 mm) et de septembre-octobre, plus secs que le reste de l'année. Novembre, décembre et janvier sont les mois les plus pluvieux.",
+ "un_jour": [
+  "Matin : Science Centre Singapore, pour une visite consacrée aux sciences.",
+  "Midi : déjeuner au Local market, puis pause fraîche chez KOI Thé ou Mixue.",
+  "Après-midi : Chinese Heritage Centre, puis Twin Pagoda et Confucius statue.",
+  "Fin de journée : promenade au Chinese Garden et au Jurong Lake Gardens, avant le dîner chez Xiang Xiang ou Legendary Hong Kong."
+ ],
+ "trois_jours": [
+  "Jour 1 : Journée musées. Singapore Discovery Centre le matin, Science Centre Singapore l'après-midi, puis Chinese Heritage Centre en fin de journée. Dîner au Sanook Kitchen ou chez HaHa Hotpot.",
+  "Jour 2 : Journée patrimoine et jardins. Bonsai Garden et Twin Pagoda le matin, Confucius statue et Chinese Garden ensuite, puis Jurong Lake Gardens. Ruines de Stone Tables, Fence Ruins, Drain Remains et Nantah Arch sur le chemin du retour.",
+  "Jour 3 : Journée nature et quartiers. Butterfly Maze et Therapeutic Garden le matin, Bukit Gombak Park et Firefly Park dans l'après-midi, puis Our Museum @ Taman Jurong et Nanyang Ruby Park. Terminez par un café à Suzuki Cafe and Roastery."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux familles et aux voyageurs curieux qui aiment alterner musées, parcs et promenades tranquilles, loin du centre de Singapour.",
+ "date": "2026-12-08T02:12:02Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Acacias est une station de la ligne 5 du métro de Madrid, un point d'ancrage pratique pour explorer une capitale riche en musées. Entre collections d'art, petites galeries et tables très variées, la ville se découvre station après station.",
+ "pourquoi": [
+  "La sélection compte dix-neuf lieux culturels, de l'archéologie au Musée Thyssen-Bornemisza en passant par le Musée Reina Sofía, ce qui permet de construire des journées très différentes les unes des autres.",
+  "La ligne 5 relie la station à d'autres points du réseau madrilène, ce qui facilite les allers-retours entre les musées.",
+  "Les prix sont en moyenne environ 16 % inférieurs à ceux de la France, selon l'indice disponible.",
+  "La cuisine est très variée : tapas et bocadillos espagnols, burritos mexicains, cuisine japonaise, thaïe, chinoise ou italienne figurent dans la sélection."
+ ],
+ "conseils": [
+  "Repérez la station Acacias sur le plan du métro avant de partir, puis vérifiez le trajet jusqu'à chaque musée que vous souhaitez voir.",
+  "Les lieux proposés sont de natures très différentes : grands musées d'art, maison-musée comme la Casa Museo del Ratón Pérez, ou site paléontologique comme le Yacimiento Paleontológico de la Carpetana.",
+  "Pour un brunch ou une pâtisserie, EL GUiRi, Brunch & Sweets propose une carte large, du petit-déjeuner aux pancakes et aux tapas.",
+  "Pour un café ou un repas rapide entre deux visites, Starbucks et Dunkin' Coffee figurent dans la sélection.",
+  "Pour goûter une cuisine plus locale, El Brillante est référencé pour ses bocadillos, et le Museo del Jamón pour la charcuterie espagnole.",
+  "Les amateurs de burritos trouveront Tierra Burrito Bar, qui propose une cuisine mexicaine.",
+  "Le niveau de prix étant inférieur à celui de la France, l'addition au restaurant paraîtra souvent modérée.",
+  "Les horaires et tarifs des musées ne figurent pas dans les informations disponibles : vérifiez-les directement auprès de chaque établissement avant votre visite."
+ ],
+ "a_eviter": [
+  "Planifier des visites en plein été sans tenir compte de la chaleur : juillet et août affichent des maxima moyens d'environ 34 à 35 °C.",
+  "Partir en mars sans prévoir de parapluie, car c'est le mois le plus arrosé, avec 103 mm de pluie réparties sur 12 jours.",
+  "Enchaîner plusieurs musées sans pause, au risque de se fatiguer vite face à la richesse des collections.",
+  "Supposer que tous les lieux listés sont à pied de la station Acacias : vérifiez les distances sur le plan avant de organiser vos journées."
+ ],
+ "quand_partir": "Les normales climatiques favorisent le printemps avancé et le début de l'automne. Mai, avec des maxima moyens de 24,6 °C et 43 mm de pluie sur 6 jours, est particulièrement adapté à la visite. Juillet et août, avec plus de 34 °C et très peu de pluie, demandent d'organiser ses journées autour de la chaleur.",
+ "un_jour": [
+  "Matin : visite du Musée archéologique national.",
+  "Midi : déjeuner à El Brillante, réputé pour ses bocadillos.",
+  "Après-midi : visite du Museo Thyssen-Bornemisza ou du Museo Nacional Centro de Arte Reina Sofía.",
+  "Soir : dîner chez Tang Chu, cuisine japonaise et asiatique, ou chez Ojalá, cuisine internationale et locale."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Museo de Historia de Madrid, puis visite du Museo de la Catedral de la Almudena et du Palais royal de Madrid ; dîner au Museo del Jamón pour la charcuterie espagnole.",
+  "jour 2 : journée consacrée à l'art avec le Museo Thyssen-Bornemisza, le Museo Nacional Centro de Arte Reina Sofía, le Museo de Arte Contemporáneo et le Museo ABC ; pause brunch à EL GUiRi, Brunch & Sweets.",
+  "jour 3 : visite du Museo del Romanticismo, du Museo de Cera et de la Casa Museo del Ratón Pérez, puis du Museo del Reloj Grassy ; déjeuner à Malpica, cuisine régionale, et dîner à Yothai, cuisine thaïe, pizza et tapas."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de cuisine variée, qui aime alterner visites culturelles et pauses dans des cafés, et qui apprécie une ville dont les prix sont un peu plus doux qu'en France.",
+ "date": "2026-12-09T16:00:30Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Filakit est une ville éthiopienne d'environ 26 500 habitants, à taille humaine, où le coût de la vie atteint à peine la moitié de celui de la France. Les informations disponibles sont modestes, mais elles suffisent à préparer une escale simple, de préférence pendant la saison sèche.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 26 500 habitants, où l'on peut se repérer plus facilement que dans une grande métropole.",
+  "Un niveau de prix proche de la moitié de celui de la France, selon l'indice disponible, ce qui laisse une marge confortable au quotidien.",
+  "Une saison sèche bien marquée de décembre à février, avec des températures maximales douces, autour de 24 à 26 °C.",
+  "Une escale pour qui cherche à sortir des circuits les plus fréquentés et à s'installer le temps de quelques journées."
+ ],
+ "conseils": [
+  "Les données disponibles ne citent aucun site, quartier ni adresse : avant de partir, constituez votre propre liste de lieux à partir de sources récentes et vérifiez qu'ils existent toujours.",
+  "L'indice de prix est une moyenne : attendez-vous à payer environ la moitié du niveau français, mais comparez les tarifs sur place avant de conclure un achat important.",
+  "Privilégiez les mois de décembre à février, où les précipitations restent faibles (moins de 15 mm par mois en moyenne).",
+  "Si vous venez entre juin et septembre, prévoyez une protection contre la pluie : juillet (285 mm) et août (273 mm) sont les mois les plus arrosés.",
+  "Emportez des vêtements légers pour la journée, les températures maximales moyennes oscillant entre 21 et 27 °C selon la saison.",
+  "Vérifiez avant le départ les conditions d'entrée dans le pays et les recommandations de votre ministère des affaires étrangères.",
+  "Demandez à votre hébergement les horaires et les moyens de transport locaux, qui ne figurent pas dans les données dont nous disposons.",
+  "Apprenez quelques formules de politesse dans la langue locale : elles faciliteront les échanges au quotidien.",
+  "Téléchargez une carte hors ligne avant de partir, au cas où le réseau serait faible."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, de juillet à août, sans prévoir de retards dans vos déplacements.",
+  "Improviser son itinéraire sans avoir vérifié les horaires et les moyens de transport, faute d'informations fiables sur place.",
+  "Supposer que les prix seront identiques à ceux pratiqués en France, ou au contraire bien inférieurs : l'indice ne reflète qu'une moyenne.",
+  "Négliger les vérifications administratives et sécuritaires avant le départ."
+ ],
+ "quand_partir": "Les normales indiquent une saison sèche de décembre à février, avec environ 7 à 14 mm de pluie par mois et des maximales autour de 24 à 26 °C. Les mois de juillet et d'août, avec plus de 270 mm de pluie chacun et des maximales proches de 22 °C, sont à éviter si vous voulez circuler facilement.",
+ "un_jour": [
+  "Matinée : marcher dans le centre de la ville pour vous faire une idée de sa taille, de son rythme et de ses axes principaux.",
+  "Mi-journée : faire une pause dans un lieu repéré sur place, en demandant conseil à votre hébergement.",
+  "Après-midi : visiter les lieux que vous aurez sélectionnés avant le départ, en vérifiant leurs horaires d'ouverture.",
+  "Fin de journée : rentrer avant la nuit et préparer le programme du lendemain avec les personnes que vous aurez rencontrées."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et découverte du centre à pied, pour prendre vos repères et vérifier les moyens de transport disponibles.",
+  "Jour 2 : visite des lieux sélectionnés avant le départ, en partant tôt pour profiter de la journée et rentrer sans précipitation.",
+  "Jour 3 : excursion dans les environs si les transports le permettent, en veillant à rentrer avant la nuit."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, qui accepte l'imprévu, sait s'informer sur place et apprécie les petites villes loin des flux touristiques.",
+ "date": "2026-12-09T18:21:51Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Echizen, ville du nord de la préfecture de Fukui, fabrique son papier washi depuis au moins 774, date d'un texte qui le mentionne. Ses céramiques, issues de l'un des six anciens sites de production du Japon, en font une étape discrète et instructive pour qui s'intéresse aux savoir-faire.",
+ "pourquoi": [
+  "Le washi, papier traditionnel attesté dans un texte de 774, reste aujourd'hui le papier traditionnel le plus vendu au Japon.",
+  "La ville est l'un des six anciens sites de céramique du Japon, avec Shigaraki, Bizen, Seto, Tamba et Tokoname.",
+  "De nombreux parcs jalonnent la ville, dont le parc Shiba... ",
+  "L'histoire de la province, contrôlée successivement par les clans Shiba, Asakura puis Oda à partir de 1573, se lit dans ses fiefs et ses anciennes villes.",
+  "Le niveau des prix est d'environ 85 % de celui de la France, selon l'indice fourni."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des musées, parcs et restaurants avant de partir : ces informations ne figurent pas dans les données disponibles.",
+  "Les noms des lieux sont donnés en japonais ; notez-les en caractères ou enregistrez-les dans une application de traduction pour les montrer sur place.",
+  "Le temple 御誕生寺 (surnommé 猫寺, « temple aux chats ») figure parmi les belvédères de la ville et mérite une visite pour son cadre.",
+  "Le musée 宇野茶道美術館 est consacré à l'art du thé, un bon point de départ si vous vous intéressez à la culture japonaise.",
+  "Pour manger, la ville propose une grande variété : ramen chez 8番らーめん, sushis chez 寿司天狗, gyoza à 餃子の王将, ou barbecue à 焼肉福久たじべえ.",
+  "Les parcs de la ville, comme 紫式部公園, s'associent à une figure littéraire : le jardin et la statue de 紫式部 y sont présents.",
+  "Prévoyez un vêtement imperméable selon la saison, les mois de juillet et décembre étant les plus arrosés.",
+  "Le niveau de prix étant inférieur à celui de la France, un budget modéré suffit pour se restaurer sur place."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en décembre sans protection contre la pluie, ces mois étant les plus arrosés avec 249 mm et 237 mm.",
+  "Confondre l'ancienne province d'Echizen, qui couvrait la moitié nord de Fukui, avec la ville actuelle.",
+  "Partir sans vérifier les horaires des musées, qui ne figurent pas dans ces informations.",
+  "Ignorer les noms japonais des lieux, peu lisibles sans préparation pour qui ne lit pas le japonais.",
+  "Se limiter à la cuisine locale alors que la ville propose aussi des restaurants italiens, indiens ou chinois."
+ ],
+ "quand_partir": "Avril et mai, avec des températures maximales de 15,2 à 20,3 °C et des pluies modérées (136 et 137 mm), sont les mois les plus agréables d'après les moyennes. Juillet et août montent à 27,3 et 28,7 °C de maximum, juillet étant le mois le plus arrosé. Janvier et février, avec des maxima de 4,6 à 5,6 °C, sont les mois les plus froids.",
+ "un_jour": [
+  "Matin : flânez au 芦山公園 (parc), puis visitez le 越前市武生公会堂記念館 (musée).",
+  "Midi : déjeunez au 吉田食堂 (restaurant japonais) ou au 8番らーめん (ramen).",
+  "Après-midi : montez au 村国山頂上 (sommet), puis rendez-vous au 御誕生寺（猫寺） (belvédère).",
+  "Fin de journée : découvrez le 私設鉄道博物館（旧村国駅跡） (musée) avant de dîner au 焼肉福久たじべえ (barbecue)."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et histoire locale, avec le 武生中央公園 (parc), le 越前市武生公会堂記念館 (musée) et le 私設鉄道博物館（旧村国駅跡） (musée), puis dîner au 寿司天狗 (restaurant japonais).",
+  "jour 2 : arts et littérature, avec le 宇野茶道美術館 (musée), le 紫式部公園 (parc), le 紫式部像 (mémorial) et le 紫式部公園庭園 (jardin), puis déjeuner au 餃子の王将 (gyoza).",
+  "jour 3 : randonnée et temples, avec le 村国山頂上 (sommet), le 不動明王参道 (mémorial) et le 御誕生寺（猫寺） (belvédère), puis dîner au 焼肉福久たじべえ (barbecue)."
+ ],
+ "pour_qui": "Le voyageur curieux d'artisanat, d'histoire et de cuisine simple, qui aime flâner dans les parcs et prendre son temps.",
+ "date": "2026-12-09T10:17:41Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Sankt Peter, ville autrichienne d'environ 20 000 habitants, se visite au rythme des galeries et des musées, entre cafés aux gâteaux généreux et restaurants où l'on mange régional, asiatique ou italien. Le climat est doux en été et froid en hiver, avec des pluies régulières toute l'année.",
+ "pourquoi": [
+  "Une vie culturelle dense pour une ville de cette taille, avec des musées d'art moderne, un musée régional et plusieurs galeries d'art contemporain.",
+  "Une halte idéale pour qui aime la photographie, grâce au Raum für Fotografie, et les petites galeries indépendantes comme the artbooster ou Art Ist.",
+  "Une cuisine variée : cuisine régionale autrichienne, crêpes et flammkuchen à l'Île de France, sushis chez yoko, pizzas à la Pizzeria Santa Maria.",
+  "Un rythme de visite à taille humaine, où l'on peut voir l'essentiel en quelques jours sans longs trajets entre les lieux.",
+  "Une découverte originale avec le Figuren-Museum für Kaffeebeigaben, petit musée aux thèmes inhabituels qui change des grands classiques."
+ ],
+ "conseils": [
+  "Commencez par le Landesmuseum Kärnten pour avoir une vue d'ensemble de la région avant de parcourir les galeries.",
+  "Les galeries sont nombreuses mais de taille modeste : prévoyez une heure à une heure et demie par lieu pour en profiter sans vous presser.",
+  "Pour une pause sucrée, le Fahrnberger, café réputé pour ses cakes, est un bon endroit pour reprendre des forces entre deux visites.",
+  "Les Wienerroither et Magdas Lokal proposent une cuisine régionale : c'est le meilleur moyen de goûter la table autrichienne locale.",
+  "Le Bierhaus zum Augustin ou le Hofbräu zum Lindwurm conviennent pour un dîner plus animé, dans l'esprit des pubs autrichiens.",
+  "Les prix sont proches de ceux de la France, environ 7 % plus élevés selon l'indice disponible : le budget se prépare comme pour une visite en métropole régionale.",
+  "Vérifiez les horaires d'ouverture des galeries privées avant de vous déplacer, car elles sont souvent plus petites et moins régulières que les musées publics.",
+  "Prévoyez un vêtement de pluie, les précipitations sont présentes tout au long de l'année, avec un pic en été.",
+  "Le Cafe im Klinikum et le Cafe Restaurant Vogelhaus offrent des options simples si vous cherchez une pause sans itinéraire précis."
+ ],
+ "a_eviter": [
+  "Vouloir tout visiter en une seule journée : la densité des galeries demande de répartir les visites sur deux ou trois jours.",
+  "Partir sans vérifier les horaires des galeries privées, dont les jours et heures d'ouverture peuvent être limités.",
+  "Ne goûter qu'à la cuisine internationale : la table régionale autrichienne fait partie de l'expérience locale.",
+  "Sous-estimer la pluie en été, saison où les précipitations sont les plus abondantes de l'année.",
+  "Chercher uniquement les grands monuments : la ville se découvre surtout à travers ses musées et ses galeries."
+ ],
+ "quand_partir": "Les températures maximales montent à environ 24 °C en juillet et 23,6 °C en août, mais ce sont aussi les mois les plus arrosés, avec 114 à 125 mm de pluie. Mai et juin offrent un bon compromis, avec des maximales de 17,5 °C à 21,9 °C et des pluies un peu plus modérées. Janvier et février sont les mois les plus froids, autour de 1 à 2 °C en maximale, avec environ 45 à 56 mm de pluie.",
+ "un_jour": [
+  "Matin : visite du Landesmuseum Kärnten pour découvrir l'histoire et les collections de la région.",
+  "Midi : déjeuner régional à Magdas Lokal ou au Gasthaus im Landhaushof.",
+  "Après-midi : parcours entre le Museum Moderner Kunst Kärnten et la Landhausgalerie.",
+  "Fin d'après-midi : pause gourmande au Fahrnberger, puis retour vers les galeries plus petites comme Galerie Kunstwerk ou galerie 31.",
+  "Soirée : dîner au Bierhaus zum Augustin ou à Asia Haus, selon l'envie."
+ ],
+ "trois_jours": [
+  "jour 1 : Landesmuseum Kärnten le matin, Museum Moderner Kunst Kärnten et Landhausgalerie l'après-midi, dîner à Magdas Lokal.",
+  "jour 2 : Robert Musil Museum, Diözesanmuseum et wissens.wert.welt pour varier entre littérature, patrimoine religieux et sciences, déjeuner au Wienerroither, puis Stadtgalerie et Raum für Fotografie.",
+  "jour 3 : galeries contemporaines (the artbooster, Art Ist, Galerie Freimüller Renate, BV-Galerie), pause au Cafe Restaurant Vogelhaus, puis Figuren-Museum für Kaffeebeigaben et dîner au Okto Dining ou chez yoko."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'art contemporain et de photographie, ainsi qu'aux voyageurs curieux qui aiment flâner entre petites galeries, musées et bonnes tables locales.",
+ "date": "2026-12-09T23:49:37Z",
+ "modele": "claude-haiku-5-5"
+}

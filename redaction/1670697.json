@@ -1,0 +1,43 @@
+{
+ "accroche": "Beidou, ville de Taïwan d'environ 33 000 habitants fondée en 1945, se découvre à pied, entre parcs, musées et tables très variées. C'est une halte calme, où l'on prend le temps de flâner.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on circule sans se presser d'un quartier à l'autre.",
+  "Un ensemble de parcs très différents, du jardin 傳世園 aux espaces le long de la rivière, comme le 北斗河濱公園.",
+  "Des musées de dimension modeste, comme le 北斗郡守官舍 et le 花與樹博物館, faciles à intégrer dans une matinée.",
+  "Une offre de restauration étonnamment variée : cuisine chinoise, japonaise, pizzas, dumplings, cafés, et une adresse végétarienne, 快樂屋素食工坊.",
+  "Un site à voir, la 貝林古堡菲尼克斯教堂, qui peut servir de point d'orgue à une visite."
+ ],
+ "conseils": [
+  "Les noms de lieux sont donnés en chinois : notez les caractères sur votre téléphone ou montrez-les directement à vos interlocuteurs.",
+  "Les horaires d'ouverture et les jours de fermeture ne figurent pas dans nos données : vérifiez-les avant de partir, en particulier pour les musées et l'église.",
+  "Pendant l'été, où la température moyenne maximale dépasse 29 °C, privilégiez le matin ou la fin de journée pour les promenades dans les parcs.",
+  "Les cafés 鹿熊咖啡, 木屋咖啡館 et 勾叄珈琲 se prêtent bien à une pause entre deux visites.",
+  "Pour les dumplings, 八方雲集, 四海遊龍 et 阿芳扁食麵 offrent un bon point de comparaison pour un repas simple.",
+  "Si vous cherchez un repas végétarien, 快樂屋素食工坊 figure parmi les adresses proposées.",
+  "Les enseignes de restauration rapide, comme 松屋 ou 達美樂披薩, conviennent aux repas rapides entre deux visites.",
+  "Entre mai et septembre, emportez un parapluie : c'est la période la plus arrosée de l'année."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi d'été, lorsque les températures moyennes maximales atteignent 29 à 30 °C.",
+  "Venir sans parapluie entre mai et septembre, période où les précipitations mensuelles vont de 187 mm à 329 mm.",
+  "Partir sans avoir vérifié les horaires des musées et de la 貝林古堡菲尼克斯教堂.",
+  "Ne pas noter les noms en chinois : sans eux, il est difficile de repérer les adresses sur place.",
+  "Limiter son programme à un seul type de cuisine alors que la ville propose une belle diversité."
+ ],
+ "quand_partir": "Décembre à février est la période la plus sèche, avec 42 à 49 mm de pluie par mois et des maxima autour de 21 à 23 °C, idéale pour marcher dans les parcs. Octobre et novembre offrent aussi des conditions agréables, avec 60 mm et 46 mm de pluie et des maxima entre 26,5 et 28,5 °C. De mai à septembre, les pluies deviennent abondantes, jusqu'à 329 mm en août, et la chaleur culmine à 30,1 °C en juillet.",
+ "un_jour": [
+  "Matin : commencer par le musée 北斗郡守官舍 pour découvrir la ville à travers son patrimoine.",
+  "Milieu de matinée : poursuivre au musée 花與樹博物館.",
+  "Déjeuner : tester une adresse japonaise comme 圓味壽司 ou la cuisine chinoise de 阿婆米糕.",
+  "Après-midi : promenade au 北斗河濱公園, puis pause au jardin 傳世園.",
+  "Fin de journée : dîner au 北斗范氏肉圓生, l'une des adresses les plus distinctives de la liste."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée 北斗郡守官舍 le matin, puis 北斗河濱公園 et 北斗環保公園 l'après-midi, avec dîner au 北斗范氏肉圓生.",
+  "Jour 2 : Musée 花與樹博物館 et jardin 傳世園 le matin, déjeuner à 志瑩香積館, puis parcs 玄璣公園 et 怡心園 en fin de journée, avec pause au café 木屋咖啡館.",
+  "Jour 3 : Site 貝林古堡菲尼克斯教堂, puis les parcs 好田森林 et 萬景景觀, avec un dernier repas aux 四海遊龍 ou 八方雲集 avant de quitter la ville."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans une ville calme, alterner parcs et petits musées, et goûter une cuisine très variée loin des grands circuits touristiques.",
+ "date": "2026-12-09T16:35:06Z",
+ "modele": "claude-haiku-5-5"
+}

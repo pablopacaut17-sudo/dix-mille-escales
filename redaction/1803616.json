@@ -1,0 +1,43 @@
+{
+ "accroche": "Xishan est une ville chinoise d'environ 98 000 habitants, où parcs et anciens lieux d'enseignement se partagent l'espace. Elle se découvre à un rythme tranquille, à pied et sans itinéraire trop chargé.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec une population d'environ 98 000 habitants, où l'on circule sans se presser.",
+  "Les parcs et jardins, comme le 状元洲文化公园, le Maple Leaf Garden et le Plum Blossom Garden, offrent des pauses vertes entre deux visites.",
+  "Le 渌江书院 associe un parc et un musée, ce qui permet de le visiter en une seule étape.",
+  "Le Wu Xian Tang Hall est un musée qui se glisse facilement dans une journée de découverte.",
+  "Selon l'indice fourni, les prix sont environ 38 % moins élevés qu'en France, ce qui laisse une marge confortable pour le budget."
+ ],
+ "conseils": [
+  "Combinez les sites par thème : la liste mêle musées et parcs, ce qui permet d'alterner visites intérieures et promenades en plein air.",
+  "Le 渌江书院 apparaît sous deux graphies (Lijiang et Lujiang) dans les données. Vérifiez le nom en caractères chinois 渌江书院 avant de consulter un plan ou de demander votre chemin.",
+  "Montrez les noms en caractères chinois sur votre téléphone : ils sont plus fiables que les traductions pour se faire comprendre sur place.",
+  "Les seules adresses recensées pour manger sont des restaurations rapides. Pour goûter la cuisine locale, demandez une suggestion à un habitant plutôt que de vous fier à cette seule liste.",
+  "Les horaires d'ouverture des musées et des parcs ne figurent pas dans nos données : consultez-les sur place ou auprès de l'office de tourisme avant de partir.",
+  "Habillez-vous en couches, car les températures maximales moyennes vont d'environ 10 °C en janvier à près de 31 °C en juillet.",
+  "Prévoyez un parapluie de mai à juillet, période la plus pluvieuse, avec 254 mm de pluie en juin.",
+  "Profitez des parcs comme pauses naturelles entre deux visites, surtout aux heures les plus chaudes de l'été."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de pauses : juillet et août affichent des maxima moyens supérieurs à 30 °C.",
+  "Planifier une sortie de plein air en juin, mois le plus arrosé avec 254 mm de pluie en moyenne.",
+  "Se contenter des restaurations rapides pour découvrir la cuisine locale, faute d'autres adresses dans nos données.",
+  "Partir sans noter les noms en chinois des lieux, en particulier celui du 渌江书院 dont la transcription varie selon les sources.",
+  "Organiser sa visite des musées sans avoir vérifié les horaires, qui ne figurent pas dans nos informations."
+ ],
+ "quand_partir": "L'automne est la période la plus agréable : en octobre, la température maximale moyenne est de 23,9 °C pour 71 mm de pluie, et septembre reste chaud (28,2 °C) avec 98 mm. Le printemps de mars et avril est doux, avec des maxima de 17,6 à 22,8 °C, mais avril est déjà plus arrosé (197 mm). Juin, le mois le plus pluvieux, et juillet-août, les plus chauds, sont à éviter si vous voulez profiter des parcs.",
+ "un_jour": [
+  "Commencez par le 状元洲文化公园 pour une première promenade dans un parc.",
+  "Rejoignez le 渌江书院, qui associe un parc et un musée.",
+  "Visitez le Wu Xian Tang Hall, un musée à découvrir en fin de matinée ou dans l'après-midi.",
+  "Terminez par le Maple Leaf Garden ou le Plum Blossom Garden pour une pause tranquille.",
+  "Pour le déjeuner, les adresses recensées sont des restaurations rapides : complétez par une suggestion locale."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du 状元洲文化公园, puis visite du 渌江书院, qui réunit parc et musée dans un même lieu.",
+  "jour 2 : Visite du Wu Xian Tang Hall, suivie d'une promenade au Maple Leaf Garden pour profiter des espaces verts.",
+  "jour 3 : Balade au Plum Blossom Garden, puis temps libre pour flâner et demander des adresses de restaurants aux habitants."
+ ],
+ "pour_qui": "Ce voyageur curieux, qui apprécie les musées de taille modeste, les jardins et la flânerie, et qui recherche un budget mesuré.",
+ "date": "2026-12-09T09:46:13Z",
+ "modele": "claude-haiku-5-5"
+}

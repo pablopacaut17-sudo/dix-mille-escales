@@ -1,0 +1,41 @@
+{
+ "accroche": "Hai Bà Trưng est l'un des districts de Hanoï, nommé d'après les deux Sœurs Trung, héroïnes nationales vietnamiennes. Ici, l'histoire du pays se lit dans les musées, les pagodes et les galeries d'art, entre parcs et cafés.",
+ "pourquoi": [
+  "Le district porte le nom des deux Sœurs Trung, figures majeures de l'histoire nationale, ce qui donne un fil conducteur à la visite.",
+  "La concentration de musées, du Musée national d'histoire vietnamienne à la Prison Hoa Lo, permet de retracer une grande partie du passé du pays.",
+  "Le Mausolée de Hô Chi Minh et le Musée Ho Chi Minh offrent une approche directe de la figure centrale du Viêt Nam contemporain.",
+  "Les galeries d'art sont nombreuses, de la Nguyen Art Gallery à la Blue Gallery, ce qui permet de flâner sans programme figé.",
+  "Le niveau des prix est nettement inférieur à celui de la France, avec un coût de la vie d'environ 0,38 fois le niveau français selon les données disponibles."
+ ],
+ "conseils": [
+  "Réservez une matinée pour le Mausolée de Hô Chi Minh et le Musée Ho Chi Minh, puis consacrez l'après-midi aux musées voisins de votre parcours, en vérifiant les horaires d'ouverture sur place.",
+  "La Prison Hoa Lo est un lieu chargé d'histoire ; prévoyez du temps pour la visite plutôt que de la rattacher à une autre étape.",
+  "Le Parc Thống Nhất et le Parc du lac Đền Lừ sont des espaces agréables pour souffler entre deux visites, notamment en fin de journée.",
+  "Le Zoo de Thủ Lệ (Công viên Thủ Lệ) peut occuper une demi-journée avec des enfants ou en famille.",
+  "Pour un café posé, les adresses sont nombreuses : Highlands Coffee, présent à plusieurs endroits, Cộng Cà Phê, Cafe Mộc ou Là Việt Coffee.",
+  "Pour un repas typiquement local, le Bún Chả Ta propose une cuisine régionale hanoïenne, et le Phở Gia Truyền des soupes vietnamiennes.",
+  "Si vous aimez la viande grillée, King BBQ propose buffet, grill et hotpot, tandis que El Gaucho est tourné vers les grillades.",
+  "Le Lotte Skywalk offre une vue en hauteur sur la ville, à intégrer en fin de journée si le temps est dégagé."
+ ],
+ "a_eviter": [
+  "Planifier les visites en extérieur pendant le cœur de l'été : de juin à septembre, les hauteurs de pluie sont élevées, jusqu'à 385 mm en septembre.",
+  "Enchaîner trop de musées dans une même journée : la densité historique de ces lieux demande du recul et du temps.",
+  "Ignorer les horaires : vérifiez-les sur place pour chaque lieu avant de vous déplacer, ces informations n'étant pas toutes disponibles ici.",
+  "Ne prévoir qu'une visite rapide des galeries : elles sont nombreuses et réparties dans le district, il vaut mieux en choisir deux ou trois."
+ ],
+ "quand_partir": "Les mois les plus secs vont de novembre à avril, avec des précipitations faibles en décembre (18 mm) et janvier (43 mm). Les températures maximales y sont plus douces, entre 21 et 26 °C en hiver, tandis que l'été dépasse 31 °C avec des pluies plus abondantes.",
+ "un_jour": [
+  "Matin : Mausolée de Hô Chi Minh, puis Musée Ho Chi Minh.",
+  "Midi : déjeuner au Bún Chả Ta ou au Phở Gia Truyền.",
+  "Début d'après-midi : Prison Hoa Lo, puis Musée national d'histoire vietnamienne.",
+  "Fin d'après-midi : pause au Parc du lac Đền Lừ ou au Parc Thống Nhất."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée Ho Chi Minh, Mausolée de Hô Chi Minh, Prison Hoa Lo, Musée national d'histoire vietnamienne, puis dîner au Bún Chả Ta.",
+  "Jour 2 : Musée des beaux-arts du Viêt Nam, Musée des femmes du Vietnam, tournée des galeries (Nguyen Art Gallery, Blue Gallery, Vĩnh Long Gallery), puis Lotte Skywalk en fin de journée.",
+  "Jour 3 : Pagode Môt Côt, Parc Thống Nhất, Zoo de Thủ Lệ, Parc du lac Đền Lừ, et dîner au King BBQ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de musées, qui aime prendre son temps, alterner visites culturelles, pauses dans les parcs et découverte de la cuisine locale.",
+ "date": "2026-12-08T00:32:09Z",
+ "modele": "claude-haiku-5-5"
+}

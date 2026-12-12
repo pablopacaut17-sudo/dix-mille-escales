@@ -1,0 +1,41 @@
+{
+ "accroche": "Toshima est l'un des vingt-trois arrondissements spéciaux qui composent Tokyo, avec environ 301 600 habitants. Entre jardins, musées très variés et quartiers populaires comme Yanaka Ginza, c'est une façon concrète de découvrir la vie tokyoïte en dehors des grands axes.",
+ "pourquoi": [
+  "La densité de musées surprend : du musée du papier au musée Mori Ogai, en passant par le musée de la calligraphie, le musée des billets et timbres ou le musée des jeux de confiserie (駄菓子屋ゲーム博物館).",
+  "Les jardins offrent des ambiances variées, du jardin Rikugi au jardin botanique de Koishikawa, en passant par le jardin Kyu-Furukawa, pour alterner promenades calmes et visites.",
+  "Yanaka Ginza permet de sentir le Tokyo du quotidien, loin des zones les plus fréquentées.",
+  "Les familles et les amateurs de sorties variées trouveront de quoi s'occuper avec l'aquarium Sunshine, Nanjatown ou le parc aquatique d'Otonashi.",
+  "Le niveau des prix est un peu plus bas qu'en France, d'environ 15 % selon les données disponibles, ce qui aide à mieux répartir son budget."
+ ],
+ "conseils": [
+  "Prévoyez plusieurs demi-journées plutôt qu'une seule visite : les sites sont répartis et plusieurs sont des musées spécialisés de taille modeste.",
+  "Le belvédère Sky Circus offre une vue d'ensemble : c'est une bonne fin de journée, à associer à une autre visite dans le même secteur.",
+  "Flânez à Yanaka Ginza et prenez le temps de regarder les petites boutiques, c'est là que l'ambiance du quartier est la plus sensible.",
+  "Les cafés sont très nombreux, notamment les chaînes Starbucks, Doutor et Tully's : pratique si vous cherchez une halte rapide entre deux visites.",
+  "Pour un repas plus local, les adresses comme Sushi Kaz (sushis) ou le restaurant de ramen 無敵家 permettent de goûter à une cuisine ancrée dans le quartier.",
+  "La restauration rapide est omniprésente (McDonald's, Mos Burger, KFC) : c'est un recours commode pour un déjeuner rapide ou un repas tardif.",
+  "Apprenez à repérer quelques mots en japonais sur les enseignes et les panneaux (les noms des lieux sont souvent donnés en japonais), cela facilite la recherche sur place.",
+  "Vérifiez les horaires de chaque musée et de chaque jardin avant de partir, car ils varient d'un site à l'autre."
+ ],
+ "a_eviter": [
+  "Visiter les jardins et les parcs en plein été : en août, la température maximale moyenne atteint 32,6 °C.",
+  "Partir en septembre sans prévoir de quoi vous protéger de la pluie : c'est le mois le plus arrosé, avec 202 mm sur 14 jours de pluie en moyenne.",
+  "Enchaîner les visites sans pause : la plupart des sites sont des musées ou des jardins qui se parcourent mieux à rythme modéré.",
+  "Limiter votre découverte aux grandes chaînes de cafés et de fast-food, alors que le quartier offre aussi des lieux plus singuliers."
+ ],
+ "quand_partir": "Les mois de janvier et février sont les plus secs (35 et 54 mm de pluie en moyenne), mais aussi les plus frais, avec des maximales de 9,4 °C et 10,9 °C. Novembre est une bonne alternative, avec 17,4 °C de maximale moyenne et 79 mm de pluie sur 7 jours, tandis que juillet et août, avec plus de 31 °C, sont éprouvants pour les longues balades.",
+ "un_jour": [
+  "Le matin, promenade au jardin Rikugi, puis pause au parc Asukayama.",
+  "Déjeuner au restaurant Sushi Kaz ou au restaurant de ramen 無敵家.",
+  "L'après-midi, visite du musée du papier ou du musée Mori Ogai (森鴎外記念館).",
+  "En fin de journée, montée au belvédère Sky Circus pour la vue sur la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée à Yanaka Ginza, puis visite du musée commémoratif de 田端文士村記念館 et de la 駄菓子屋ゲーム博物館 pour découvrir l'histoire et les jeux populaires du quartier.",
+  "jour 2 : journée consacrée aux jardins, avec le jardin Kyu-Furukawa, le jardin botanique de Koishikawa et le jardin d'azalées du sanctuaire de Nezu, complétée par le musée de la calligraphie et le musée d'art d'Otani.",
+  "jour 3 : après-midi à l'aquarium Sunshine et à Nanjatown, suivi du belvédère Sky Circus au coucher du jour, puis dîner au restaurant Sushi Kaz."
+ ],
+ "pour_qui": "Le voyageur curieux de musées atypiques et de quartiers hors des circuits habituels, qui aime alterner visites culturelles, promenades dans les jardins et découverte de la vie de quartier.",
+ "date": "2026-12-08T00:36:06Z",
+ "modele": "claude-haiku-5-5"
+}

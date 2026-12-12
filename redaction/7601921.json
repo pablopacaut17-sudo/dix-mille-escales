@@ -1,0 +1,41 @@
+{
+ "accroche": "Zhongxing New Village, fondée le 5 juillet 1956 et peuplée d'environ 25 500 habitants, est une ville relativement jeune à Taïwan. Entre parcs, collines, musées et petites tables locales, elle se découvre au rythme tranquille d'une ville de taille modeste.",
+ "pourquoi": [
+  "Une ville jeune, fondée le 5 juillet 1956, qui se visite en prenant le temps, en commençant par le musée 國史館臺灣文獻館 et le monument 中興會堂.",
+  "Des parcs nombreux et variés, du jardin botanique 方舟植物園 au parc 中山公園, en passant par le 中興特區公園 et le 向上公園.",
+  "Des collines accessibles, avec les sommets 大虎山, 內轆山 et 林子頭, ainsi que plusieurs belvédères pour profiter des vues.",
+  "Une cuisine variée, des nouilles 阿和擔仔麵 et 南投意麵 aux raviolis de 八方雲集, en passant par la cuisine japonaise de 爭鮮迴轉壽司.",
+  "Des lieux adaptés aux familles, comme le zoo 九九峰動物樂園 et le 酷比親子運動公園."
+ ],
+ "conseils": [
+  "Les collines de Hushan (虎山) se prêtent bien à une journée complète : le 虎山登山道入口, la 虎山39號防空洞, le 虎山藝術館, le 虎山公園 et le 虎山親水公園 sont regroupés autour de ce massif.",
+  "Les horaires des musées, du zoo et des parcs ne figurent pas dans nos données : vérifiez-les sur place ou auprès de l'office de tourisme avant de programmer votre journée.",
+  "Si vous voulez des nouilles, comparez 阿和擔仔麵, 三角麵攤, 九號麵館 et 南投意麵, qui proposent des plats de ce type.",
+  "Pour de la cuisine chinoise plus généreuse, le 元爵味黃燜雞米飯 et la 茴香餃子宴 sont des adresses à essayer.",
+  "Montrez les noms en caractères chinois (繁體字) lors de vos demandes : c'est souvent plus efficace que la prononciation pour se faire comprendre.",
+  "Le 梅園餡餅粥 et la 炒飯傳人 offrent des options de repas simples pour une pause entre deux visites.",
+  "Pour un café ou une pause sucrée, le 星巴克 et le J一間冰品館 sont sur la liste des adresses repérées.",
+  "Gardez un parapluie dans votre sac en été : les mois de juin à août concentrent les plus fortes pluies de l'année."
+ ],
+ "a_eviter": [
+  "Planifier de longues randonnées sur les sommets en plein été, en juin, juillet ou août, lorsque les pluies sont les plus abondantes.",
+  "Partir sans vérifier les horaires des musées et du zoo, car ces informations ne sont pas disponibles dans notre sélection.",
+  "Ne manger que dans les enseignes de restauration rapide, alors que la ville propose des restaurants de nouilles, de raviolis et de cuisine japonaise.",
+  "Oublier de prévoir un plan B couvert pour les jours de pluie, en particulier pour les visites de musées et de sites plus éloignés."
+ ],
+ "quand_partir": "Les mois les plus secs et les plus doux sont novembre (26,5 °C, 46 mm de pluie), décembre (22,9 °C, 42 mm) et février (22,6 °C, 45 mm), avec janvier également peu arrosé (49 mm). Entre juin et août, les précipitations dépassent 200 mm par mois, avec un maximum de 329 mm en août, pour des températures maximales pouvant atteindre 30,1 °C en juillet. Les mois de mars et d'avril, avec environ 82 à 115 mm de pluie, sont un bon compromis si vous supportez la chaleur naissante.",
+ "un_jour": [
+  "Matinée au musée 國史館臺灣文獻館, puis visite du monument 中興會堂 situé à proximité.",
+  "Déjeuner simple au 阿和擔仔麵 ou au 九號麵館.",
+  "Après-midi au 虎山公園, avec la montée par le 虎山登山道入口 jusqu'au sommet 大虎山 et une halte au belvédère.",
+  "Fin de journée au 光華公園(兒童公園) ou au 中山公園, puis dîner au 爭鮮迴轉壽司 ou à la 八方雲集."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville, avec le 國史館臺灣文獻館, le 中興會堂, le 中興特區公園 et le 向上公園, puis un dîner aux 八方雲集.",
+  "Jour 2 : collines et musées, avec le 虎山公園, le 虎山藝術館, le 工藝設計館 et la montée vers le 內轆山 ou le 林子頭, suivie d'un repas au 梅園餡餅粥.",
+  "Jour 3 : nature et famille, avec le zoo 九九峰動物樂園, le jardin 方舟植物園, le 酷比親子運動公園 et une dernière pause au J一間冰品館."
+ ],
+ "pour_qui": "Le voyageur curieux de l'histoire d'une ville nouvelle, qui aime les parcs, les promenades en collines et la cuisine simple, et qui voyage volontiers en famille.",
+ "date": "2026-12-09T18:41:01Z",
+ "modele": "claude-haiku-5-5"
+}

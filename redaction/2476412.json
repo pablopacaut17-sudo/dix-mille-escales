@@ -1,0 +1,40 @@
+{
+ "accroche": "El Hed est une ville algérienne d'environ 31 900 habitants qui se découvre au fil de la flânerie et de la vie des cafés. Les faits disponibles ne décrivent pas ses monuments : prenez donc le temps d'observer, de demander et de vous laisser guider par les habitants.",
+ "pourquoi": [
+  "Une ville de taille moyenne, où la vie quotidienne se lit dans les rues et dans les cafés du centre.",
+  "Des prix nettement plus bas qu'en France : selon les données disponibles, le niveau général des prix atteint environ 42 % de celui de la France.",
+  "Un climat très contrasté, avec des étés chauds (jusqu'à 33,4 °C de moyenne maximale en juillet) et des mi-saisons plus douces.",
+  "Des adresses précises pour une pause, comme le Café de la Soummam et le Café de la place."
+ ],
+ "conseils": [
+  "Avec des prix d'environ 42 % du niveau français, votre budget pour les repas et les consommations sera nettement plus léger qu'en France.",
+  "Les deux cafés identifiés, le Café de la Soummam et le Café de la place, sont les repères les plus sûrs de votre séjour ; vérifiez toutefois leurs horaires sur place, car ils ne figurent pas dans les données.",
+  "Une entrée « Vente d'alcool (Bar) » figure dans les données sans nom ni adresse : ne la considérez pas comme un établissement identifié et renseignez-vous localement.",
+  "En été, sortez tôt le matin ou en fin de journée, et gardez de l'eau sur vous, les maximales moyennes dépassant 32 °C de juillet à août.",
+  "Les pluies sont abondantes de novembre à mars, avec un pic en janvier (121 mm en moyenne) : emportez un vêtement imperméable pour la saison froide.",
+  "Les hivers restent doux, autour de 11 à 12 °C en moyenne maximale en janvier et décembre : privilégiez des couches superposables plutôt que des vêtements très chauds.",
+  "Les faits ne citent ni musées ni monuments : gardez du temps libre et demandez sur place les lieux que les habitants recommandent."
+ ],
+ "a_eviter": [
+  "Visiter le centre en pleine chaleur de juillet ou août, lorsque les maximales moyennes dépassent 32 °C.",
+  "Partir sans vêtement de pluie en hiver, la saison humide s'étendant de novembre à mars.",
+  "Compter sur des horaires d'ouverture précis : aucune information fiable à ce sujet ne figure dans les faits, il faut vérifier sur place.",
+  "Prévoir un programme trop serré autour de quelques lieux : laissez de la marge pour flâner et improviser."
+ ],
+ "quand_partir": "Les mois les plus agréables selon les normales sont avril-mai et septembre-octobre, avec des maximales moyennes entre 19 et 27 °C. Juin à août sont très chauds (33,4 °C en juillet) mais peu pluvieux, alors que novembre à mars sont les mois les plus arrosés, avec des maximales autour de 11 à 16 °C.",
+ "un_jour": [
+  "Matin : partez à pied tôt, avant la chaleur, pour observer les rues du centre à votre rythme.",
+  "Fin de matinée : arrêt au Café de la place pour un café et pour observer la vie de la place.",
+  "Midi : pause au Café de la Soummam, adresse de restauration identifiée dans les données.",
+  "Après-midi : flânerie libre dans les rues, en évitant les heures les plus chaudes si vous êtes en été.",
+  "Fin de journée : retour au Café de la place pour une dernière halte, après avoir vérifié ses horaires."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première découverte à pied du centre, suivie d'une pause au Café de la place pour prendre vos repères.",
+  "jour 2 : matinée consacrée à marcher sans itinéraire fixe, puis pause au Café de la Soummam ; l'après-midi, repos à l'ombre si la saison est chaude.",
+  "jour 3 : retour au Café de la place pour un dernier moment, puis découverte libre des lieux que vous aurez recommandés sur place avant de repartir."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, à l'aise avec l'imprévu, qui aime observer la vie locale autour d'un café et qui recherche une destination économique.",
+ "date": "2026-12-09T16:54:33Z",
+ "modele": "claude-haiku-5-5"
+}

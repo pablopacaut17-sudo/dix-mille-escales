@@ -1,0 +1,43 @@
+{
+ "accroche": "Ramenki est un district de l'ouest de Moscou dont le nom vient probablement d'une forêt dense, et dont l'histoire remonte au village de Vorobevo, mentionné dès 1453. Ici, on découvre une Moscou plus résidentielle, entre musées discrets, cafés et restaurants variés.",
+ "pourquoi": [
+  "Le district a une histoire longue : le village de Vorobevo, qui a donné son nom au plateau des Monts des Moineaux (anciennement Monts Lénine), est mentionné dès 1453 dans le testament de Sophie de Lituanie.",
+  "Les musées du quartier sont peu nombreux mais variés, avec une galerie d'art contemporain, un musée consacré à la défense de Moscou et deux cabinets-musées dédiés à des scientifiques, Vinogradov et Vernadski.",
+  "Ramenki abrite l'Université d'État de Moscou et les studios de Mosfilm, ce qui donne au quartier une atmosphère universitaire et cinématographique.",
+  "La vie locale s'y découvre à travers une offre de restauration très diversifiée, de la cuisine indienne et chinoise aux grillades, en passant par les cafés et la cuisine japonaise.",
+  "Les prix y sont nettement plus bas qu'en France, avec un indice de 0,462 par rapport au niveau français, ce qui rend la découverte du quartier agréable pour un petit budget."
+ ],
+ "conseils": [
+  "Ramenki est un district résidentiel et universitaire : prévoyez de vous y déplacer à pied entre les lieux, en acceptant que les sites soient parfois éloignés les uns des autres.",
+  "Le quartier compte beaucoup d'adresses de restauration rapide, notamment plusieurs points de vente de la chaîne Вкусно — и точка, utiles pour un repas simple et peu coûteux.",
+  "Pour un dîner plus posé, les restaurants de grillades comme Гудман ou Бутчер, ou la cuisine japonaise de Тануки et Якитория, offrent une belle alternative aux fast-foods.",
+  "Si vous cherchez un café pour une pause, Шоколадница, Фантазеры ou One Price Coffee figurent parmi les adresses citées dans le quartier.",
+  "Le cabinet-musée d'Alexandre Vinogradov et celui de Vladimir Vernadski sont de petites maisons-musées consacrées à des savants : prévoyez un temps de visite court et vérifiez les horaires avant de vous déplacer.",
+  "Les musées sont à associer à une promenade dans le quartier pour sentir son identité de village devenu ville, car son passé agricole et kolkhozien s'y lit encore.",
+  "Pensez à vérifier le pouvoir d'achat avant de payer : avec des prix autour de la moitié du niveau français, un repas ou un café reviennent très abordablement.",
+  "Le district est aussi connu pour ses structures souterraines présumées, dont la « Metro-2 », mais ces éléments ne sont que des hypothèses : ne venez pas pour les voir."
+ ],
+ "a_eviter": [
+  "Ne partez pas de Ramenki sans vérifier les horaires des musées : les cabinets-musées sont de petits lieux dont l'ouverture peut être restreinte.",
+  "Ne venez pas en hiver sans équipement adapté : les températures maximales de janvier et février restent négatives, avec des moyennes autour de -4 °C.",
+  "N'emportez pas un parapluie seulement pour l'été : juillet est le mois le plus pluvieux, avec 74 mm de pluie, et les mois d'octobre à décembre comptent 14 à 15 jours de pluie.",
+  "Ne cherchez pas les structures souterraines évoquées : leur existence est présumée et la Metro-2 est qualifiée de prétendue dans les faits.",
+  "Ne vous limitez pas à un seul type de restaurant : l'offre est variée, et les fast-foods côtoient cuisines chinoise, indienne et japonaise."
+ ],
+ "quand_partir": "Les mois les plus agréables sont mai, juin et septembre, avec des maximales comprises entre 17 et 23 °C environ. Juillet est le mois le plus chaud, avec une maximale moyenne de 25,7 °C, mais aussi le plus arrosé. Pour éviter le gel, évitez décembre à février, où les maximales restent négatives.",
+ "un_jour": [
+  "Commencez par la Галерея XXI века (Galerie du XXIe siècle) pour une première immersion dans l'art contemporain du quartier.",
+  "Poursuivez par le Государственный музей обороны Москвы (Musée d'État de défense de Moscou) pour découvrir l'histoire de la ville pendant la guerre.",
+  "Consacrez une pause au Мемориальный кабинет-музей академика А. П. Виноградова, consacré au savant Alexandre Vinogradov.",
+  "Prolongez la visite avec le Мемориальный кабинет-музей Владимира Ивановича Вернадского, dédié au géochimiste Vladimir Vernadski.",
+  "Terminez la journée par un dîner à Гудман (grillades) ou à Тануки (japonaise), selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : découvrez la Галерея XXI века (Galerie du XXIe siècle), puis déjeunez dans un café comme Шоколадница ou Фантазеры, avant une promenade libre dans le quartier.",
+  "Jour 2 : visitez le Государственный музей обороны Москвы (Musée d'État de défense de Moscou), puis dînez chez Sivarus (cuisine indienne) ou Старый Сычуань (cuisine chinoise).",
+  "Jour 3 : consacrez la matinée aux deux cabinets-musées, celui d'Alexandre Vinogradov et celui de Vladimir Vernadski, puis terminez par un repas dans un restaurant japonais comme Якитория ou Udon Noodle Bar."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire locale, de musées de niche et de vie de quartier, qui préfèrent un séjour calme et à petit budget à l'agitation du centre.",
+ "date": "2026-12-09T09:01:15Z",
+ "modele": "claude-haiku-5-5"
+}

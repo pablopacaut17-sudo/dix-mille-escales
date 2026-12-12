@@ -1,0 +1,40 @@
+{
+ "accroche": "Lahat est une ville malaisienne de taille modeste, qui compte un peu plus de 30 000 habitants. Elle convient à qui préfère découvrir un lieu à son rythme plutôt que suivre un parcours balisé.",
+ "pourquoi": [
+  "Une ville de taille humaine, à l'écart des grands flux touristiques, où l'on peut se déplacer à pied et observer la vie quotidienne.",
+  "Des températures maximales quasi constantes, entre 26 et 28 °C toute l'année, ce qui permet de prévoir un séjour sans changement de tenue majeur d'un mois à l'autre.",
+  "Un niveau de prix nettement inférieur à celui de la France : d'après les données disponibles, il s'établit à environ 41 % du niveau français.",
+  "Un bon point de départ pour un voyageur autonome qui aime construire son itinéraire sur place."
+ ],
+ "conseils": [
+  "Les données disponibles ne décrivent pas de sites précis : prenez le temps de demander sur place les lieux à voir, à votre hébergement ou auprès des habitants.",
+  "Calez vos sorties extérieures sur les matinées et les fins d'après-midi, car les maximales avoisinent 26 à 28 °C toute l'année.",
+  "Prévoyez un parapluie ou une veste imperméable si vous venez entre octobre et janvier, période où les cumuls de pluie sont les plus élevés.",
+  "Si vous voulez voyager sans trop de pluie, les mois de février, juin, juillet et août sont les moins arrosés selon les normales.",
+  "Le niveau de prix étant bas par rapport à la France, un budget quotidien modeste suffit en général pour se nourrir et se déplacer, mais comparez les prix avant d'acheter.",
+  "Gardez de la monnaie locale en petites coupures, car les petites transactions sont fréquentes dans une ville de cette taille.",
+  "Emportez de l'eau et une protection solaire pour les déplacements en journée, la chaleur restant présente toute l'année.",
+  "Renseignez-vous sur les moyens de transport locaux avant d'arriver, les informations disponibles ne détaillant pas leur fonctionnement."
+ ],
+ "a_eviter": [
+  "Prévoir des excursions ou des marches longues en pleine mi-journée, quand la chaleur est la plus forte.",
+  "Partir sans protection contre la pluie en fin d'année, période où les cumuls mensuels dépassent 300 mm en novembre et décembre.",
+  "Compter sur des horaires d'ouverture ou des tarifs précis sans les vérifier sur place, faute de données fiables à ce sujet.",
+  "Comparer les prix uniquement avec la France sans tenir compte des usages locaux et de la négociation éventuelle."
+ ],
+ "quand_partir": "Les températures maximales restent stables entre 26 et 28 °C tout au long de l'année. Les mois les plus secs sont février (environ 117 mm), juin (134 mm) et juillet (146 mm), tandis que novembre (329 mm) et décembre (320 mm) sont les plus pluvieux. Les périodes de février à mars ou de juin à août offrent donc le plus de jours favorables aux déplacements à pied.",
+ "un_jour": [
+  "Matin : commencer la visite à pied dans le centre-ville, avant la chaleur de la mi-journée.",
+  "Fin de matinée : s'arrêter dans un lieu fréquenté par les habitants pour observer la vie locale et goûter une spécialité que l'on vous recommandera sur place.",
+  "Mi-journée : faire une pause à l'ombre, en profitant des heures les plus chaudes pour se reposer.",
+  "Fin d'après-midi : revenir en ville pour une promenade quand la température baisse légèrement, puis dîner à un prix nettement inférieur à celui pratiqué en France."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première promenade à pied dans le centre-ville pour repérer les quartiers et les moyens de transport.",
+  "Jour 2 : journée consacrée aux lieux recommandés par votre hébergement ou par les habitants, avec des pauses à l'ombre aux heures chaudes.",
+  "Jour 3 : matinée libre pour revisiter un quartier aimé, achats de petites coupures ou de produits locaux, puis départ en fin de journée."
+ ],
+ "pour_qui": "Un voyageur autonome, curieux et à l'aise avec une ville peu touristique, qui aime découvrir le quotidien local sans itinéraire imposé.",
+ "date": "2026-12-09T17:11:21Z",
+ "modele": "claude-haiku-5-5"
+}

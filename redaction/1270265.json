@@ -1,0 +1,40 @@
+{
+ "accroche": "Harūr est une ville indienne d'environ 25 000 habitants, à taille humaine, où la découverte passe surtout par la table. Les dix adresses de restauration recensées offrent une cuisine variée à des prix nettement plus bas qu'en France.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 25 000 habitants, Harūr se parcourt à pied et se découvre à votre rythme.",
+  "Une cuisine variée : restaurants indiens, pizzeria, cuisine multiculturelle et café filtre se partagent la liste des adresses.",
+  "Des prix modérés : le niveau de prix relevé s'établit à environ 30 % de celui de la France.",
+  "Un climat chaud une bonne partie de l'année, avec une saison nettement plus sèche de janvier à mars."
+ ],
+ "conseils": [
+  "Les données disponibles ne mentionnent ni monument ni site touristique : prévoyez un séjour centré sur la vie locale et la table, et renseignez-vous sur place.",
+  "Pour un petit-déjeuner, le Salem Yercaud Filter Coffee est l'adresse à privilégier si vous voulez goûter un café filtre.",
+  "Pour un repas indien, Om Sri Annapoorna, AKG Restaurant et Sri Balamurugan Hotel sont trois adresses à comparer.",
+  "Pour changer de registre, la Pizza House propose de la pizza et le Punjabi Dhaba évoque la cuisine punjabie.",
+  "Dans les restaurants indiens, précisez votre niveau de piment au moment de commander.",
+  "Les prix étant nettement inférieurs à ceux de France, un repas reste modeste, mais ne comptez pas sur des tarifs précis sans vérification sur place.",
+  "Évitez de programmer les sorties en pleine journée pendant les mois les plus chauds, de mars à mai, où les maxima moyens dépassent 35 °C.",
+  "Emportez de quoi vous protéger de la pluie si vous venez de septembre à novembre, période la plus arrosée de l'année."
+ ],
+ "a_eviter": [
+  "Venir en avril sans prévoir la chaleur : le maximum moyen y atteint 37,2 °C.",
+  "Partir en octobre sans protection contre la pluie : c'est le mois le plus arrosé, avec 174 mm en moyenne.",
+  "Compter sur des horaires ou des tarifs précis : ces informations ne figurent pas dans les données disponibles.",
+  "Organiser le séjour autour de visites de monuments : aucun n'est recensé ici."
+ ],
+ "quand_partir": "Janvier à mars est la période la plus sèche, avec 7, 6 et 16 mm de pluie en moyenne et des maxima entre 29 et 36 °C. Décembre reste doux, avec un maximum moyen de 27,3 °C pour 53 mm de pluie. De mai à novembre, la saison des pluies rend les sorties plus incertaines, octobre étant le mois le plus arrosé.",
+ "un_jour": [
+  "Matin : petit-déjeuner au Salem Yercaud Filter Coffee, pour un café filtre.",
+  "Midi : déjeuner à Om Sri Annapoorna ou à l'AKG Restaurant, deux adresses de cuisine indienne.",
+  "Après-midi : promenade à pied dans la ville, en profitant des heures les moins chaudes.",
+  "Soir : dîner au Barbequeen Restaurant ou au Punjabi Dhaba."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville à pied, petit-déjeuner au Salem Yercaud Filter Coffee et déjeuner à Om Sri Annapoorna.",
+  "Jour 2 : repas à la Pizza House ou au Harur Kitchen Multicuisine Restaurant, puis dîner au Punjabi Dhaba.",
+  "Jour 3 : repas au restaurant The Secret Wonders, puis dernière halte au Sri Balamurugan Hotel avant de repartir."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de vie locale et de cuisine, qui accepte de ne pas avoir de grands sites à visiter et de composer avec la chaleur.",
+ "date": "2026-12-09T18:42:49Z",
+ "modele": "claude-haiku-5-5"
+}

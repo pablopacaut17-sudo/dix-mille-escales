@@ -1,0 +1,42 @@
+{
+ "accroche": "Espoo compte plus de 320 000 habitants, et son centre, l'Espoon keskus (Esbo centrum en suédois), rassemble musées, parcs, réserves naturelles et sites archéologiques. C'est une ville à découvrir au rythme de la promenade, entre histoire locale et verdure.",
+ "pourquoi": [
+  "Le quartier central réunit une grande variété de lieux, des musées aux réserves naturelles en passant par les parcs et les sites archéologiques.",
+  "Des musées de taille modeste, comme le Talomuseo Glims ou le Koulumuseo Lagstad, permettent de découvrir l'histoire locale.",
+  "Les espaces verts sont nombreux, du Kaupungintalon puisto au Tornivuori, et les réserves de Karvasbackan, Träskmossen et Kasavuori offrent des balades plus sauvages.",
+  "Les sites archéologiques de Bastvik Kasberget et de Viirukallio intéresseront ceux qui s'intéressent au passé du territoire.",
+  "L'offre de restauration est variée, de la cuisine thaïe de Taste of Thailand aux pizzas napolitaines d'Edvin Pizza Napoletana."
+ ],
+ "conseils": [
+  "Le quartier porte deux noms, Espoon keskus en finnois et Esbo centrum en suédois : utile à savoir si vous consultez des cartes ou des documents bilingues.",
+  "Le Centre fait administrativement partie du district de Vanha-Espoo, mais il est rattaché à Kanta-Espoo pour les statistiques : vérifiez le périmètre retenu avant de comparer des chiffres.",
+  "Les parcs sont nombreux et souvent petits, comme le Mikon puisto, le Noropuisto ou le Toivonpuisto : on peut les enchaîner à pied dans la même demi-journée.",
+  "Les prix sont en moyenne environ 11 % plus élevés qu'en France (indice 1,113), prévoyez un budget en conséquence.",
+  "Pour un repas simple, les restaurants de restauration rapide et les pizzerias sont nombreux, comme Kotipizza, Pizza Service ou Papachi.",
+  "Pour une pause, l'Oittaan kahvila est classé comme café dans les lieux recensés.",
+  "Les horaires d'ouverture des musées et des restaurants ne figurent pas dans mes données : vérifiez-les avant de vous déplacer.",
+  "Le Glimsin 4H-kotieläinpiha est une cour d'animaux de ferme, à inclure si vous voyagez avec des enfants."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : les températures maximales moyennes sont négatives en janvier (-0,9 °C) et en février (-1,1 °C).",
+  "Oublier un imperméable en août, mois le plus arrosé avec 101 mm de pluie réparties sur 15 jours.",
+  "Supposer que les musées ouvrent tous les jours sans vérifier les horaires, qui ne sont pas indiqués dans mes données.",
+  "Sous-estimer votre budget, car les prix sont plus élevés qu'en France.",
+  "Vouloir tout voir en une journée : les lieux recensés sont nombreux et dispersés entre le centre urbain et les réserves naturelles."
+ ],
+ "quand_partir": "De juin à août, les températures maximales moyennes vont de 19,5 °C à 21,8 °C, ce qui rend les parcs et les balades agréables. Juin est le mois de la période estivale le moins arrosé avec 52 mm, tandis qu'août est le plus pluvieux. Mars est le mois le moins arrosé de l'année (42 mm), mais les températures restent fraîches, autour de 2,4 °C.",
+ "un_jour": [
+  "Matin : flâner au Kaupungintalon puisto, puis poursuivre au Kirkkopuisto.",
+  "Fin de matinée : visiter le Talomuseo Glims ou le Koulumuseo Lagstad.",
+  "Déjeuner : tester la cuisine thaïe de Taste of Thailand ou la cuisine asiatique de Chopsticx.",
+  "Après-midi : prendre le temps au Espoon kaupunginpuutarha, puis découvrir le Tornivuori."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le Talomuseo Glims, le Koulumuseo Lagstad, le Kaupungintalon puisto et le Kirkkopuisto.",
+  "Jour 2 : parcours muséal avec le Studio Kukkapuro, le Lilla Karyll, le Meijeri, le Taidetalo Pikku-Aurora et le Tilanhoitajantalo, complété par les Stockmannin rauniot.",
+  "Jour 3 : nature et archéologie avec les réserves de Karvasbackan, Träskmossen et Kasavuori, les sites de Bastvik Kasberget et Viirukallio, et la cour d'animaux du Glimsin 4H-kotieläinpiha."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire locale, d'espaces verts et de réserves naturelles, qui aiment flâner et voyager à un rythme posé.",
+ "date": "2026-12-07T02:57:05Z",
+ "modele": "claude-haiku-5-5"
+}

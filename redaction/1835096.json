@@ -1,0 +1,40 @@
+{
+ "accroche": "Taesal-li est une petite ville sud-coréenne d'environ 23 000 habitants, dont le principal attrait connu tient à deux sommets, le 틀목봉 et le 옥녀봉. On y vient pour la marche et pour un séjour calme, à un prix inférieur d'environ un quart à celui de la France.",
+ "pourquoi": [
+  "Les deux sommets, 틀목봉 et 옥녀봉, offrent deux randonnées distinctes à partir de la même ville.",
+  "Avec environ 23 000 habitants, la ville reste à taille humaine, loin de l'agitation des grands centres urbains.",
+  "Selon l'indice disponible, le niveau des prix est d'environ 0,75 par rapport à la France, ce qui rend le séjour plus économique.",
+  "Le climat contrasté, avec des hivers froids et des étés chauds et pluvieux, permet de choisir une saison selon le type de sortie recherché."
+ ],
+ "conseils": [
+  "Privilégiez le printemps ou l'automne pour les randonnées : les températures y sont modérées et les pluies moins fréquentes qu'en été.",
+  "Évitez de planifier vos sorties en juillet et août, mois les plus arrosés de l'année, avec plus de 240 mm de pluie chacun.",
+  "Emportez des vêtements chauds si vous venez entre décembre et mars, les températures maximales ne dépassant pas 5 °C en janvier et février.",
+  "Prévoyez un vêtement imperméable toute l'année, car il pleut dans chaque mois de l'année selon les normales fournies.",
+  "Vérifiez sur place les horaires et l'accès aux sommets, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Comptez sur un budget inférieur à celui de la France, l'indice de prix étant d'environ 0,75 par rapport à celui-ci.",
+  "Mettez à profit la ville pour la journée d'arrivée afin de vous repérer et de préparer vos sorties du lendemain.",
+  "Gardez les noms coréens des sommets (틀목봉 et 옥녀봉) pour les demander ou les lire sur les panneaux, plus fiables que leur simple transcription."
+ ],
+ "a_eviter": [
+  "Partir en randonnée en plein été sans prévoir de pluie : juillet concentre à lui seul 329 mm de précipitations.",
+  "Sous-estimer le froid hivernal, les températures moyennes maximales descendant à 2 °C en janvier.",
+  "Vous fier uniquement à ce guide pour les horaires ou les accès aux sommets, qui n'y sont pas précisés.",
+  "Oublier que la saison des pluies s'étend sur plusieurs mois et ne pas adapter vos dates en conséquence."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être avril-mai et octobre, où les maximales vont de 11,8 °C à 18,4 °C pour des précipitations modérées, entre 51 et 86 mm. Juillet et août sont les mois les plus humides, avec plus de 240 mm chacun, tandis que décembre à février sont secs mais froids.",
+ "un_jour": [
+  "Matin : montée vers le 틀목봉, en partant tôt pour profiter de la fraîcheur.",
+  "Midi : pause pique-nique au sommet ou au retour, en emportant de l'eau.",
+  "Après-midi : randonnée vers le 옥녀봉, en vérifiant sur place le lien entre les deux sommets.",
+  "Fin de journée : retour en ville pour un dîner à prix modéré, selon le niveau de prix de la région."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée à Taesal-li, découverte de la ville et repérage des accès aux sommets, en vous renseignant sur place sur les horaires.",
+  "jour 2 : randonnée vers le 틀목봉, la journée la plus exigeante si les conditions le permettent, avec une marge pour la pluie.",
+  "jour 3 : ascension du 옥녀봉 le matin, puis temps libre avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux randonneurs et aux voyageurs qui recherchent une ville calme, peu touristique et à prix modérés, et qui acceptent d'adapter leurs dates au climat.",
+ "date": "2026-12-09T22:36:24Z",
+ "modele": "claude-haiku-5-5"
+}

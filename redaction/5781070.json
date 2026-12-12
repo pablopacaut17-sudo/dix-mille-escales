@@ -1,0 +1,42 @@
+{
+ "accroche": "Sandy Hills se découvre au fil de ses nombreux parcs, de ses jardins et du sommet de Flatiron Mesa. Ce sont les espaces verts, bien plus que les monuments, qui rythment la visite de cette ville d'environ 90 000 habitants.",
+ "pourquoi": [
+  "Les parcs structurent la visite : Willowcreek Park, Scott Cowdell Park, Union Park ou Willow Pond offrent des haltes variées à travers la ville.",
+  "Le sommet de Flatiron Mesa permet de prendre de la hauteur sur la ville, à quelques pas de Flat Iron Mesa Park.",
+  "Les jardins, comme le Historic Sandy Community Garden ou le Sego Lily Gardens, ajoutent une atmosphère plus calme à la balade.",
+  "Le Sandy Museum offre une étape culturelle pour compléter la découverte des espaces verts.",
+  "La table y est variée, avec des restaurants indiens, italiens, chinois et mexicains en plus de la restauration rapide."
+ ],
+ "conseils": [
+  "Les parcs étant nombreux, enchaînez-les en voiture si vous voulez en voir plusieurs dans la même journée.",
+  "Dimple Dell apparaît sous plusieurs noms dans les données (Regional Park, Recreation Center Park, Park) : vérifiez sur une carte lequel vous cherchez avant de partir.",
+  "Pour un café, Sunset Coffee Company et Honeysuckle Coffee Co. sont les deux adresses à retenir.",
+  "Pour une pause sucrée, Baskin-Robbins est une adresse spécialisée dans les glaces.",
+  "Pour un repas plus soigné que le fast-food, Napoli's Italian Restaurant (cuisine italienne, fruits de mer, pâtes) ou Curry Connect (cuisine indienne) sont de bons choix.",
+  "Prévoyez un budget supérieur à celui de la France : selon l'indice fourni, les prix sont environ 30 % plus élevés.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les avant de vous rendre au musée ou dans les restaurants.",
+  "En juillet et août, les températures moyennes dépassent 30 °C : privilégiez les promenades en parc tôt le matin ou en fin de journée."
+ ],
+ "a_eviter": [
+  "Ne pas se limiter à la restauration rapide, très présente dans la ville, alors que des restaurants plus variés existent.",
+  "Ne pas confondre les différents Dimple Dell : la liste en compte plusieurs, dont deux intitulés simplement Dimple Dell Park.",
+  "Éviter de programmer une longue balade dans les parcs en plein après-midi de juillet ou d'août, les mois les plus chauds.",
+  "Ne pas arriver en hiver sans équipement adapté : en décembre et janvier, la température maximale moyenne avoisine 0,5 °C, et décembre est le mois le plus arrosé de l'année."
+ ],
+ "quand_partir": "Mai, septembre et octobre offrent les températures les plus douces, avec des maxima moyens compris entre 15 et 24 °C. Juillet et août sont les plus chauds, avec plus de 30 °C en moyenne, tandis que juillet est aussi le mois le moins pluvieux, avec 19 mm. Décembre et janvier sont les mois les plus froids.",
+ "un_jour": [
+  "Matin : promenade à Willowcreek Park, puis halte paisible à Willow Pond.",
+  "Midi : déjeuner à Napoli's Italian Restaurant ou chez Curry Connect.",
+  "Après-midi : visite du Sandy Museum, puis détente au Historic Sandy Community Garden.",
+  "Fin de journée : montée au sommet de Flatiron Mesa pour prendre de la hauteur sur la ville.",
+  "Pause gourmande : glace chez Baskin-Robbins."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs du centre, avec Willowcreek Park, Scott Cowdell Park, Main Street Park et Union Park.",
+  "Jour 2 : jardins et grands parcs, avec Sego Lily Gardens, Dimple Dell Regional Park, Alta Canyon Park et Lone Peak Park.",
+  "Jour 3 : sommet et musée, avec Flatiron Mesa, Flat Iron Mesa Park, Falcon Park, le Sandy Museum et Granite Park."
+ ],
+ "pour_qui": "Ce sera idéal pour les voyageurs qui aiment marcher, se promener en plein air et enchaîner les pauses tranquilles dans les parcs, plus que pour les amateurs de vie urbaine intense.",
+ "date": "2026-12-09T10:02:22Z",
+ "modele": "claude-haiku-5-5"
+}

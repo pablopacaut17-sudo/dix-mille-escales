@@ -1,0 +1,43 @@
+{
+ "accroche": "Sé est le cœur historique de Macao, un quartier où se succèdent musées, temples, maisons anciennes et petits jardins. On s'y promène à pied, de place en place, avant de faire une pause dans un café ou de s'attarder au bord de l'eau.",
+ "pourquoi": [
+  "Le quartier concentre un grand nombre de musées, du Musée de l'Art de Macao au Musée maritime, en passant par le Musée du Grand Prix et la Maison-mémorial Sun Yat-sen.",
+  "Les jardins et places se succèdent à pied, du Jardin Lou Lim Ioc au Jardin Saint-François, ce qui permet de ponctuer la visite de pauses.",
+  "La cuisine est variée, entre restaurants vietnamiens, japonais, sud-européens et cafés chinois aux spécialités locales.",
+  "Le Miradouro da Penha offre un point de vue sur la ville, accessible au cœur d'une promenade dans le quartier.",
+  "Selon l'indice fourni, les prix sont d'environ 28 % inférieurs à ceux de la France, ce qui rend la visite confortable pour un budget modeste."
+ ],
+ "conseils": [
+  "Regroupez les musées par zone plutôt que de les enchaîner au hasard : une demi-journée suffit pour en visiter plusieurs sans vous épuiser.",
+  "Les noms des lieux sont donnés en chinois, en portugais et en anglais selon les supports ; gardez le nom portugais ou chinois sous la main pour vous repérer sur les panneaux.",
+  "Si vous aimez l'automobile, le Musée du Grand Prix est un arrêt qui vaut le détour.",
+  "Pour une pause café, Connect Coffee Roasters, Singing Bean Coffee, Cafe Voyage ou GOTA COFFEE sont cités parmi les adresses du quartier.",
+  "Les jardins sont un bon refuge entre deux visites : prenez le temps de vous asseoir au Jardin Triangular ou au Jardin des Arts.",
+  "Pour une pause sucrée ou une collation à la chinoise, la Maison Tin Ngai Ping, Tin Ngai Ping étant citée sous le nom de Fan Tat Bing Sit, est une adresse à essayer.",
+  "Les sites religieux comme le Chinese Temple et le Templo Yu Hong se visitent en début de journée, avant que la chaleur ne s'installe.",
+  "Le Fisherman's Wharf, ou Doca dos Pescadores, se prête bien à une fin de journée au bord de l'eau."
+ ],
+ "a_eviter": [
+  "Visiter en juin ou en août sans prévoir de parapluie : ce sont les mois les plus pluvieux, avec 288 mm en juin et 234 mm en août.",
+  "Sous-estimer la chaleur de l'été : en août, les températures maximales moyennes atteignent 30,2 °C, avec une humidité que la saison pluvieuse accentue.",
+  "Enchaîner tous les musées sans pause, au risque de ne plus rien retenir des collections.",
+  "Se fier uniquement au nom anglais des lieux, parfois moins répandu que le portugais ou le chinois sur place.",
+  "Partir sans vérifier les horaires d'ouverture des musées et des sites avant de vous déplacer."
+ ],
+ "quand_partir": "De décembre à février, les maximales moyennes restent entre 19 et 21 °C et les pluies sont faibles, entre 21 et 35 mm par mois, ce qui convient bien aux longues marches. Octobre et novembre offrent aussi des conditions agréables, avec des maximales de 24,9 à 27,9 °C et des pluies modérées. De mai à septembre, les précipitations dépassent 170 mm par mois et les températures montent jusqu'à 30 °C.",
+ "un_jour": [
+  "Matin : visite du Musée de l'Art de Macao (澳門藝術博物館), puis promenade au Jardin Lou Lim Ioc (盧廉若公園).",
+  "Midi : déjeuner au Terra Mar, restaurant sud-européen, ou au Bep Macao, adresse vietnamienne du quartier.",
+  "Après-midi : visite de la Casa Garden (東方基金會會址) et de la Casa do Mandarim (鄭家大屋), puis pause au Jardin S. Francisco (加思欄花園).",
+  "Fin d'après-midi : montée au Miradouro da Penha (主教山眺望台) pour la vue sur la ville.",
+  "Soirée : balade au Fisherman's Wharf (澳門漁人碼頭), suivie d'un dîner au restaurant japonais 稻庭."
+ ],
+ "trois_jours": [
+  "Jour 1 : patrimoine et mémoire. Matin au Musée maritime, puis au Musée du Grand Prix. Après-midi à la Maison-mémorial Sun Yat-sen (澳門國父紀念館) et au Musée Mémorial Lin Zexu (澳門林則徐紀念館). Dîner au Terra Mar ou au restaurant de barbecue Churrascaria da Três Cervejas.",
+  "Jour 2 : jardins et places. Matin au Jardin Lou Lim Ioc, puis au Jardin S. Francisco. Déjeuner au Bep Macao. Après-midi au Largo de Monte Carlo, à la Praça de Ferreira do Amaral (亞馬喇前地) et à la Praça Flor de Lótus (金蓮花廣場), avant de finir au Parc Municipal Dr. Sun Yat Sen (紀念孫中山市政公園).",
+  "Jour 3 : ville et bord de l'eau. Matin au Chinese Temple et au Templo Yu Hong, puis à l'Anim'Arte NAM VAN (南灣．雅文湖畔). Déjeuner à la Pâtisserie-café Singing Bean Coffee ou au Cafe Voyage. Après-midi au Musée de la Culture du Thé (澳門茶文化館), suivie de la montée au Miradouro da Penha. Soirée au Fisherman's Wharf."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de musées, qui aime flâner entre jardins et cafés sans programme trop serré.",
+ "date": "2026-12-09T12:16:50Z",
+ "modele": "claude-haiku-5-5"
+}

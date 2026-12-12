@@ -1,0 +1,41 @@
+{
+ "accroche": "Vagonoremont est une ville russe d'environ 50 000 habitants, à l'écart des grands circuits touristiques. Musées, parcs, un aquarium et une belle variété de tables y composent un séjour simple, à taille humaine.",
+ "pourquoi": [
+  "Une ville de taille modeste, où l'on peut voir l'essentiel sans se presser.",
+  "Une offre muséale qui mêle culture slave, hommage au poète Sergueï Essenine et mémoire militaire, avec le mémorial « Вечная слава защитникам Отечества ».",
+  "Des espaces verts variés, dont le parc Lianozovo et le parc « Северные Дубки ».",
+  "Des prix nettement plus bas qu'en France : le niveau général est d'environ 46 % du niveau français.",
+  "Une offre de restauration très diversifiée, de la pizza aux plats japonais, en passant par la cuisine russe au Теремок."
+ ],
+ "conseils": [
+  "Le niveau des prix atteint environ 46 % du niveau français, ce qui rend le budget repas et sorties assez modéré.",
+  "Le musée Essenine est présenté comme une antenne du Musée d'État Essenine de Moscou : si la poésie vous intéresse, c'est une halte à ne pas manquer.",
+  "Pour goûter une cuisine plus locale, le Теремок propose des crêpes et des plats russes, et le Купец est répertorié comme restaurant.",
+  "Pour la cuisine japonaise, Тануки et Якитория figurent parmi les adresses à considérer.",
+  "Habillez-vous chaudement de décembre à février : les températures maximales moyennes y sont négatives.",
+  "Emportez un parapluie : juillet est le mois le plus arrosé, et décembre compte le plus de jours de pluie (15).",
+  "Le parc Lianozovo est un parc de culture et de loisirs, adapté à une demi-journée de promenade.",
+  "Les horaires et tarifs des lieux ne figurent pas dans nos données : vérifiez-les avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Venir sans vêtements chauds entre décembre et février, alors que les maximales moyennes restent sous zéro.",
+  "Prévoir des sorties en plein air sans marge en juillet, le mois le plus pluvieux avec 74 mm.",
+  "Se limiter à la restauration rapide : la ville compte aussi des cafés et des restaurants plus posés, comme Шоколадница.",
+  "Supposer que tous les lieux sont ouverts à toute heure sans vérification préalable."
+ ],
+ "quand_partir": "Les normales suggèrent que mai-juin et septembre sont les périodes les plus confortables, avec des maximales entre 17 et 23 °C et des pluies modérées. Septembre est le mois le plus sec (40 mm, 8 jours de pluie). Juillet est le plus chaud (25,7 °C) mais aussi le plus arrosé (74 mm).",
+ "un_jour": [
+  "Matin : visite du Музей славянской культуры им. Константина Васильева, pour découvrir la culture slave.",
+  "Midi : déjeuner au Теремок pour des crêpes et des plats russes.",
+  "Après-midi : promenade au parc Lianozovo ou au parc « Северные Дубки ».",
+  "Fin de journée : détour par le Mémorial « Вечная слава защитникам Отечества » et, si le temps le permet, la Пивоварня усадьбы Алтуфьево."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Музей славянской культуры им. Константина Васильева, puis du musée Essenine (branche de Moscou), et dîner au Купец.",
+  "Jour 2 : journée dans les parcs, au parc Lianozovo et au parc « Северные Дубки », avec le Сказочный поезд et l'Океанариум Рио pour les enfants ou les curieux de faune marine.",
+  "Jour 3 : Mémorial « Вечная слава защитникам Отечества », brasserie du domaine d'Altoufievo, puis dîner à Тануки ou au IL Патио pour une cuisine italienne."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire et de culture locales, qui apprécie le rythme calme d'une ville moyenne et un budget maîtrisé.",
+ "date": "2026-12-09T12:30:21Z",
+ "modele": "claude-haiku-5-5"
+}

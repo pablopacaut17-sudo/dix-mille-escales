@@ -1,0 +1,41 @@
+{
+ "accroche": "Qods est une ville de l'ouest de la province de Téhéran, à environ 32 km de la capitale, fondée en 1989 et connue auparavant sous le nom de « Fort Hassan Khan ». Ses nombreux jardins et parcs en font une escapade simple pour qui veut quitter Téhéran le temps d'une journée.",
+ "pourquoi": [
+  "Située à environ 32 km de Téhéran et à 20 km de l'autoroute Fatah, la ville se prête à une sortie d'une journée sans long trajet.",
+  "Ville relativement jeune, fondée en 1989, elle garde la mémoire de son ancien nom, « Fort Hassan Khan », lié à deux châteaux en forme de porte.",
+  "La liste des lieux recensés compte une quarantaine de jardins et de parcs, ce qui permet de flâner plutôt que de suivre un parcours de monuments.",
+  "Plusieurs sites sont des sources ou des espaces naturels, comme la source Chashmeh Azgi (چشمه ازگی) et le parc forestier Azki (پارک جنگلی ازکی).",
+  "L'offre de cafés et de restaurants est variée, des cafés de spécialité aux restaurants de kebab et de poulet."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en persan : notez-les dans cette écriture (قهوه، باغ، پارک) pour les montrer aux habitants ou les retrouver dans une recherche.",
+  "Qods se trouve à 20 km de l'autoroute Fatah, un repère utile pour organiser votre trajet depuis Téhéran.",
+  "Plusieurs jardins portent le nom de « tâlâr », qui désigne une salle de réception : certains sont aussi des restaurants, comme le باغ تالار قصر زرین.",
+  "Beaucoup de parcs sont de grands espaces ouverts : prévoyez de l'eau et un chapeau si vous marchez longtemps en journée.",
+  "Les cafés sont nombreux et plusieurs restent de petites adresses : le café Kenya (قهوه کنیا) et le café Masir (قهوه مسیر) sont parmi les plus simples à repérer dans la liste.",
+  "Pour un repas rapide, les fast-foods sont nombreux, comme le Limoa (فست فود لیموا) ou le Ghoul Burger (فست فود غول برگر).",
+  "Les données fournies donnent un niveau de prix de 4,6 par rapport à la France, sans unité précisée : comparez les tarifs sur place avant de vous engager.",
+  "Vérifiez les horaires d'ouverture des jardins et des parcs la veille, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Partir en juillet ou en août en milieu de journée : les températures maximales atteignent 36 à 38 °C.",
+  "Compter sur la pluie de mars pour une promenade en plein air : c'est le mois le plus arrosé, avec 51 mm sur 7 jours.",
+  "Penser que la ville se trouve dans la capitale : elle est à environ 32 km de Téhéran, il faut donc prévoir le trajet.",
+  "Oublier que les noms officiels sont en persan : une recherche en alphabet latin peut donner des résultats incomplets."
+ ],
+ "quand_partir": "Avril, mai et octobre sont les mois les plus agréables, avec des températures maximales autour de 26 à 30 °C et peu de pluie (16 mm en avril, 14 mm en mai, 9 mm en octobre). De juin à août, les maxima dépassent 36 °C avec presque aucune pluie : mieux vaut sortir tôt le matin ou en fin de journée. Mars est le mois le plus humide, avec 51 mm de pluie sur 7 jours.",
+ "un_jour": [
+  "Matin : commencez par la source Chashmeh Azgi (چشمه ازگی, site à voir), puis promenez-vous dans le parc forestier Azki (پارک جنگلی ازکی).",
+  "Fin de matinée : visitez la serre Ramezani (گلخانه رمضانی), un jardin à découvrir avant le déjeuner.",
+  "Déjeuner : arrêtez-vous au restaurant Dāmun (باغ دامون) ou à l'Āshpazkhāneh Dāyi (آشپزخانه دایی), deux adresses de la liste.",
+  "Après-midi : marquez une pause au café Kenya (قهوه کنیا) ou au Espresso Clinic (کلینیک اسپرسو), puis terminez par le parc Valiasr (پارک ولیعصر)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découvrez les jardins de la ville, à commencer par le jardin et la maison Malek (عمارت ملک), suivi du jardin Elia (باغ تالار ایلیا) et du jardin Peyk (باغ و عمارت پیک), puis dînez au restaurant Hayat (رستوران حیات).",
+  "Jour 2 : consacrez la journée aux parcs, avec le parc Valiasr (پارک ولیعصر), le parc national (پارک ملی), le parc Hafez (بوستان حافظ) et le parc Shaghayegh (پارک شقایق), en profitant de la fraîcheur du matin.",
+  "Jour 3 : terminez avec les jardins Peymān (باغ پیمان), Bist (باغ بیست) et Baran (باغ تالار باران), puis déjeunez au Tālār Amirān (تالار امیران) ou au fast-food Limoa (فست فود لیموا) avant de rentrer."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime flâner dans les jardins et les parcs, prendre un café en terrasse et sortir de la capitale sans programme chargé.",
+ "date": "2026-12-07T03:24:11Z",
+ "modele": "claude-haiku-5-5"
+}

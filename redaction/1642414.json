@@ -1,0 +1,42 @@
+{
+ "accroche": "Jombang est un district indonésien d'environ 126 000 habitants, qui se découvre à pied, entre parcs, monuments et tables de cuisine régionale. Les prix y sont nettement plus bas qu'en France, ce qui permet de manger et de se déplacer sans grand budget.",
+ "pourquoi": [
+  "Pour une ville de cette taille, la liste des lieux à voir est fournie, avec une quinzaine de parcs, monuments et jardins à parcourir.",
+  "Les prix sont, selon les données disponibles, un peu plus d'un tiers du niveau français, ce qui rend les repas et les pauses très accessibles.",
+  "La cuisine régionale est bien représentée, aux côtés de restaurants chinois, de nouilles et de fruits de mer, ce qui offre une belle variété de tables.",
+  "Les cafés Semerbak et WiFi Corner Juanda permettent de faire des pauses confortables entre deux visites.",
+  "Le mémorial Tugu Garuda et le musée Gardu Papak complètent la découverte de la ville par deux visites différentes des parcs et des monuments."
+ ],
+ "conseils": [
+  "Les parcs sont les lieux les plus nombreux de la liste : enchaînez-les à pied, en privilégiant les heures fraîches de la matinée ou de la fin de journée.",
+  "Pendant les mois les plus chauds, de août à octobre, les maxima normaux dépassent 32 °C ; réservez les visites en plein air aux premières heures.",
+  "Les prix étant nettement inférieurs à ceux de la France, un budget modeste suffit pour les repas, mais un petit comparatif reste utile avant de commander.",
+  "Pour un déjeuner rapide et simple, Mie Djoedes, spécialisé dans les nouilles, est une option facile à intégrer à un parcours à pied.",
+  "Pour les fruits de mer, Lesehan Bambu Asri et Rumah Makan Mulyo Redjo figurent parmi les adresses à retenir.",
+  "Les cafés Semerbak et WiFi Corner Juanda sont de bons endroits pour s'arrêter quelques minutes à l'ombre, surtout en pleine chaleur.",
+  "Les monuments se visitent facilement en complément des parcs : repérez leurs noms sur une carte avant de partir pour organiser votre itinéraire.",
+  "Les horaires d'ouverture des lieux ne figurent pas dans les informations disponibles : vérifiez-les sur place avant chaque visite."
+ ],
+ "a_eviter": [
+  "Viser la saison des pluies, de novembre à mars, où les précipitations normales dépassent 280 mm par mois, sans prévoir de plan B pour les visites en plein air.",
+  "Sortir en milieu de journée en septembre ou octobre, mois où les maxima normaux atteignent environ 35 °C.",
+  "Partir sans avoir vérifié les horaires des parcs et des monuments, qui ne sont pas renseignés dans les données disponibles.",
+  "Se limiter à un seul type de cuisine, alors que l'offre mêle cuisine régionale, chinoise, nouilles et fruits de mer.",
+  "Organiser les visites sans carte, les lieux étant répartis dans toute la ville et non regroupés dans un seul quartier."
+ ],
+ "quand_partir": "D'avril à octobre, les précipitations normales diminuent fortement, jusqu'à 11 mm en août et 17 mm en septembre. Les mois de juillet à octobre sont aussi les plus chauds, avec des maxima normaux de 30 à 35 °C, tandis que de novembre à mars, plus humides (de 133 à 326 mm de pluie par mois), les visites en plein air sont plus contraignantes.",
+ "un_jour": [
+  "Matin : parc RTH Kebon Rojo, puis Alun-Alun Jombang.",
+  "Mi-journée : déjeuner à Lesehan Bambu Asri ou Rumah Makan Mulyo Redjo.",
+  "Après-midi : musée Gardu Papak, puis mémorial Tugu Garuda.",
+  "Fin de journée : parc Simpang Lima Jombang, puis une pause au café Semerbak."
+ ],
+ "trois_jours": [
+  "Jour 1 : Alun-Alun Jombang, Ringin Contong et Taman ASEAN dans la matinée et l'après-midi, puis dîner à ZAM-ZAM.",
+  "Jour 2 : Monumen Pendidikan Ki Hadjar Dewantara, Monumen TRIP et Monumen Brigjend. R. Kretarto, puis le mémorial Tugu Garuda, avec déjeuner chez Mie Djoedes.",
+  "Jour 3 : RTH Keplaksari, Simpang Lima Jombang et le jardin Pekarangan, puis le musée Gardu Papak, avec dîner au De Nala Food Court ou chez Dapur Dewi Kahyangan."
+ ],
+ "pour_qui": "Ce district conviendra surtout au voyageur curieux qui aime flâner dans les parcs, visiter des monuments et goûter une cuisine locale, avec un budget modeste.",
+ "date": "2026-12-09T09:05:33Z",
+ "modele": "claude-haiku-5-5"
+}

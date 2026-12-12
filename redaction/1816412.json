@@ -1,0 +1,40 @@
+{
+ "accroche": "Biantang est une ville chinoise à taille humaine, d'environ 46 000 habitants, où l'on peut flâner à son rythme loin de l'agitation des grandes métropoles. Ses saisons sont nettement marquées, avec des hivers frais et des étés chauds et très pluvieux, ce qui dessine un calendrier de voyage bien défini.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 46 260 habitants, où la vie quotidienne garde un rythme plus posé que dans les grandes agglomérations.",
+  "Un budget contenu : le niveau des prix y est d'environ 62 % de celui de la France, selon les données disponibles.",
+  "Des saisons contrastées, avec des températures maximales moyennes allant de 4,6 °C en janvier à 32,3 °C en juillet, qui donnent à chaque période de l'année un caractère propre.",
+  "Des intersaisons agréables, au printemps et à l'automne, quand les températures sont douces et les pluies limitées."
+ ],
+ "conseils": [
+  "Évitez de voyager en juin, juillet et août si vous le pouvez : ce sont les mois les plus chauds et les plus arrosés, avec 228 mm de pluie en juillet.",
+  "Si vous venez en été, prévoyez un vêtement de pluie et des chaussures qui sèchent vite. En hiver, emportez un manteau chaud, car les maximales moyennes descendent à 4,6 °C en janvier.",
+  "Téléchargez avant le départ une application de traduction avec mode hors ligne ainsi qu'une carte consultable sans connexion, car certains services cartographiques et réseaux sociaux utilisés en Europe ne sont pas toujours accessibles en Chine.",
+  "Gardez sur vous l'adresse de votre hébergement écrite en caractères chinois, afin de la montrer aux chauffeurs de taxi.",
+  "Le paiement mobile est très répandu dans les commerces chinois. Prévoyez une solution de paiement compatible, et gardez un peu d'argent liquide en secours.",
+  "Comme la ville accueille peu de voyageurs étrangers, l'anglais y est probablement peu parlé. Apprenez quelques formules de base en mandarin, ce sera très apprécié.",
+  "Partez tôt le matin pour profiter de la fraîcheur, surtout en mai ou en septembre, où l'après-midi reste chaud.",
+  "Les horaires et les modalités de transport local ne figurent pas dans nos données : vérifiez-les sur place à votre arrivée."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans protection contre la pluie : juillet cumule une température maximale moyenne de 32,3 °C et 228 mm de précipitations.",
+  "Sous-estimer le froid hivernal : en janvier et en décembre, les maximales moyennes restent nettement en dessous de 10 °C.",
+  "Compter uniquement sur l'anglais ou sur les applications occidentales, sans préparation préalable.",
+  "Ne pas avoir sur soi l'adresse de son hébergement en caractères chinois, ce qui complique les trajets en taxi."
+ ],
+ "quand_partir": "Avril et octobre offrent les conditions les plus douces, avec des maximales moyennes d'environ 23 °C et 22 °C et des pluies limitées (38 mm et 33 mm). Juin à août concentrent la chaleur et la majeure partie des précipitations, tandis que décembre à février restent frais, avec des maximales inférieures à 9 °C.",
+ "un_jour": [
+  "Matin : partez tôt à pied pour découvrir le tissu urbain avant la chaleur de midi, en profitant de la fraîcheur.",
+  "Milieu de matinée : entrez dans quelques commerces et marchés de quartier pour observer le quotidien local, en réglant vos achats avec votre solution de paiement mobile.",
+  "Midi : déjeunez dans un établissement fréquenté par les habitants, en vous aidant de quelques phrases en mandarin ou d'une application de traduction.",
+  "Après-midi : faites une pause à l'ombre pendant les heures les plus chaudes, puis reprenez la promenade en fin de journée, quand la lumière s'adoucit."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis première promenade à pied dans le quartier de votre hébergement pour vous repérer, avec votre adresse en caractères chinois en poche.",
+  "Jour 2 : journée consacrée à la découverte de la ville à pied, en alternant sorties le matin et pauses à l'intérieur aux heures chaudes.",
+  "Jour 3 : temps libre pour des flâneries sans programme, puis préparation du départ en vérifiant sur place les horaires de transport."
+ ],
+ "pour_qui": "Ce voyageur curieux et autonome, qui aime la vie quotidienne d'une ville de taille modeste et accepte de s'organiser autour de la langue et des paiements.",
+ "date": "2026-12-09T14:30:24Z",
+ "modele": "claude-haiku-5-5"
+}

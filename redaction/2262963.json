@@ -1,0 +1,43 @@
+{
+ "accroche": "À moins de 40 km au sud de Lisbonne, Setúbal est une ville portuaire où l'on passe sans effort des rues du centre historique aux forts et aux plages de la côte. Son centre, classé dans son ensemble au titre des monuments nationaux, mérite plus qu'une simple escale.",
+ "pourquoi": [
+  "Le centre historique est classé dans son ensemble parmi les monuments nationaux, avec ses demeures seigneuriales, ses maisons bourgeoises et ses édifices religieux.",
+  "Trois forts jalonnent le littoral : São Filipe, Santiago do Outão et Albarquel, pour un parcours qui mêle histoire militaire et paysages marins.",
+  "Les plages se répartissent entre la péninsule de Troia et le parc naturel de l'Arrábida, ce qui permet de choisir entre deux ambiances.",
+  "Les musées sont variés : collection d'arts décoratifs et d'art sacré dans le couvent de Jésus, maison natale du poète Bocage, archéologie et ethnographie de la région.",
+  "Les prix sont sensiblement plus bas qu'en France, les indices fournis situant le niveau à environ 79 % de celui du pays."
+ ],
+ "conseils": [
+  "Commencez par le musée municipal, installé dans le couvent de Jésus : sa collection, qui couvre les XVe au XVIIe siècles, aide à comprendre la ville avant de la parcourir.",
+  "Ne confondez pas les deux grands espaces balnéaires : la péninsule de Troia et les plages du parc de l'Arrábida sont distinctes, à vous de choisir selon l'ambiance recherchée.",
+  "Pour un détour culturel léger, la maison natale de Manuel Maria Barbosa du Bocage est une annexe du musée municipal, donc facile à associer à la visite principale.",
+  "Pour les cafés et pâtisseries, The World Needs Nata et A Bica figurent parmi les adresses citées.",
+  "Pour le poisson et les fruits de mer, Cervejaria Flórida, Charroco et Restaurante Antónios sont les adresses à retenir.",
+  "Pour des tapas et petiscos, Botânica, Cantinho dos Petiscos et Taberna Londrina proposent une cuisine portugaise ou régionale.",
+  "Le Jardim do Bonfim offre une pause verte au milieu de la visite, et compte parmi les nombreux parcs et espaces verts de la ville.",
+  "Les sommets d'Alto da Cruz, de Cabeço Gordo et de Nico permettent de prendre de la hauteur sur la ville et ses environs."
+ ],
+ "a_eviter": [
+  "Limiter ses repas aux enseignes de restauration rapide : plusieurs McDonald's et Burger King figurent dans la sélection, alors que la cuisine locale est bien représentée.",
+  "Confondre les plages de Troia et celles de l'Arrábida, qui ne sont pas au même endroit et ne se visitent pas de la même façon.",
+  "Venir en plein mois d'août sans prévoir la chaleur : les températures maximales moyennes atteignent 29,1 °C pour un mois presque sans pluie.",
+  "Sous-estimer l'hiver : en décembre, la pluie moyenne atteint 110 mm sur 11 jours, ce qui oblige à prévoir des visites en intérieur.",
+  "Négliger les forts, qui font partie des sites les plus marquants de la ville et s'intègrent bien à une promenade le long de la côte."
+ ],
+ "quand_partir": "Mai et juin sont les mois les plus agréables : les maximales moyennes vont de 23,4 °C à 25,9 °C, avec peu de pluie (18 et 22 mm). Septembre reste doux, avec une maximale moyenne de 25,8 °C, mais il pleut davantage (48 mm). Les mois d'hiver, de novembre à mars, sont plus frais et plus humides, avec des maximales autour de 15 à 18 °C.",
+ "un_jour": [
+  "Matinée au musée municipal, dans le couvent de Jésus, pour sa collection de peintures, d'arts décoratifs et d'art sacré.",
+  "Poursuivre avec la maison natale de Bocage, consacrée à la vie et à l'œuvre du poète.",
+  "Déjeuner à la Cervejaria Flórida, qui propose poisson, fruits de mer et cuisine portugaise.",
+  "Après-midi au Jardim do Bonfim, puis montée vers le sommet d'Alto da Cruz pour la vue sur la ville.",
+  "Dîner aux Cafés The World Needs Nata ou A Bica, ou dans un restaurant de petiscos comme Botânica."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Musée de Setúbal, maison de Bocage, Pelourinho, Chafariz da Praça Teófilo Braga, puis déjeuner à la Taberna Londrina et soirée dans les petiscos du Cantinho dos Petiscos.",
+  "Jour 2 : forts et littoral. Visite des forts de São Filipe, de Santiago do Outão et d'Albarquel, baignade sur les plages du parc de l'Arrábida, et dîner à Charroco.",
+  "Jour 3 : péninsule de Troia et archéologie. Journée à la Praia Troia Rio, puis visite de la Fábrica Romana de Salga et du musée d'archéologie et d'ethnographie du district, avant un dernier repas au Restaurante Antónios."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de patrimoine, qui aime alterner musées, promenades en ville et baignades, et qui apprécie une cuisine de poisson sans dépenser beaucoup.",
+ "date": "2026-12-09T09:14:41Z",
+ "modele": "claude-haiku-5-5"
+}

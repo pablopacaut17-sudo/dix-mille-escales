@@ -1,0 +1,42 @@
+{
+ "accroche": "Petite ville du Staffordshire, Lichfield se visite à pied, en un temps modéré, avec une cathédrale à trois flèches pour point d'orgue. Son passé court de l'époque romaine, avec le site de Letocetum, jusqu'au siège d'un évêché fondé en 669.",
+ "pourquoi": [
+  "La cathédrale, édifiée entre 1195 et 1249, est le monument qui signe la ville et se reconnaît à ses trois flèches.",
+  "Lichfield a vu naître le lexicographe Samuel Johnson, dont le musée et le mémorial retracent le parcours.",
+  "L'histoire médiévale y est lisible : siège de l'évêché des Merciens depuis 669, la ville fut brièvement élevée au rang de troisième archevêché d'Angleterre sous Offa de Mercie.",
+  "Les parcs et réserves naturelles y sont nombreux, comme Beacon Park, Fosseway Heath Nature Reserve and Wetlands ou Darnford Moors Ecology Park.",
+  "La ville est à environ 25 km au nord de Birmingham et à 175 km au nord-ouest de Londres, ce qui en fait une halte calme à distance raisonnable de ces grandes métropoles."
+ ],
+ "conseils": [
+  "Prévoyez de consacrer une bonne partie de la journée au centre : la cathédrale, la bibliothèque du Chapter House et les musées se regroupent naturellement autour de la visite principale.",
+  "Le Samuel Johnson Birthplace Museum est le lieu le plus directement lié à l'identité de la ville ; ne le manquez pas si vous aimez la littérature ou l'histoire des dictionnaires.",
+  "Erasmus Darwin House et la statue d'Erasmus Darwin vous feront découvrir une autre figure locale, moins connue que Johnson mais tout aussi attachée à Lichfield.",
+  "Pour une pause au calme, les parcs de la ville, comme Beacon Park ou Shortbutts Park, offrent des espaces de promenade simples entre deux visites.",
+  "Pour manger, les options vont des cafés (Coffee#1, Costa, Saxon Hill Cafe) aux restaurants (The Quill and Scholar pour le grill, The Greek Chef pour la cuisine grecque, Poquito pour les tapas) et aux pubs (The Beacon, The Acorn Inn, The Whippet Inn).",
+  "Si vous avez un peu de temps, le site romain de Letocetum se trouve à quelques kilomètres au sud de la ville actuelle, sur l'axe de Watling Street.",
+  "Les prix sont, selon l'indice disponible, environ 16 % plus élevés qu'en France ; prévoyez un budget en conséquence pour les repas et l'hébergement.",
+  "Gardez un imperméable à portée de main : les précipitations sont réparties sur toute l'année, avec des totaux mensuels supérieurs à 60 mm la majeure partie du temps."
+ ],
+ "a_eviter": [
+  "Venir en attendant une grande ville : Lichfield compte un peu plus de 30 000 habitants et son intérêt tient surtout à son patrimoine et à ses espaces verts.",
+  "Négliger la cathédrale en la voyant seulement de l'extérieur ; son intérieur et la bibliothèque du Chapter House complètent la visite.",
+  "Oublier que la ville est à 25 km de Birmingham et à 175 km de Londres : planifiez vos trajets en conséquence plutôt que de la traiter comme un simple arrêt.",
+  "Espérer retrouver sur place le trésor du Staffordshire : il a été découvert dans un champ à Hammerwich, à quelques kilomètres au sud-ouest, et non dans la ville.",
+  "Compter uniquement sur un seul type d'établissement pour vos repas : les options sont variées, mais certaines adresses n'ont pas le même format (café, pub, restauration rapide)."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 6 °C en janvier et décembre à environ 21 °C en juillet, ce qui donne des mois d'été doux et des hivers frais. Les précipitations sont les plus faibles en avril (48 mm) et les plus élevées en octobre (78 mm), juillet et août étant également bien arrosés (72 mm chacun). Le printemps et le début de l'été offrent donc le meilleur compromis pour les visites en extérieur.",
+ "un_jour": [
+  "Matin : visite de la cathédrale à trois flèches, puis de la bibliothèque du Chapter House.",
+  "Midi : déjeuner au Saxon Hill Cafe, au Quill and Scholar ou dans l'un des pubs du centre.",
+  "Début d'après-midi : Samuel Johnson Birthplace Museum, puis statue et mémorial de Samuel Johnson.",
+  "Fin d'après-midi : Erasmus Darwin House, puis promenade à Beacon Park."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique et patrimoine littéraire. Cathédrale, Chapter House Library, Samuel Johnson Birthplace Museum, Erasmus Darwin House, Clock Tower et Franciscan Friary.",
+  "Jour 2 : nature et parcs. Fosseway Heath Nature Reserve and Wetlands, Darnford Moors Ecology Park, Beacon Park, Shortbutts Park et Borrowcop Locks Canal Park, avec une pause dans l'un des cafés ou pubs de la ville.",
+  "Jour 3 : histoire ancienne et découvertes régionales. Visite du site romain de Letocetum, à quelques kilomètres au sud de Lichfield, puis retour en ville pour le mémorial de Captain E J Smith de la RMS Titanic et une dernière promenade dans Christian Fields."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire médiévale, de littérature et de patrimoine tranquille, qui apprécie les villes à taille humaine et les promenades dans les parcs.",
+ "date": "2026-12-09T16:15:46Z",
+ "modele": "claude-haiku-5-5"
+}

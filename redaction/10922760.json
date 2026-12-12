@@ -1,0 +1,38 @@
+{
+ "accroche": "Mokēri est une petite ville indienne d'environ 20 000 habitants, où le rythme reste celui d'une localité à taille humaine. Ses saisons dessinent deux visages très différents : une période sèche propice à la marche et une mousson qui arrose généreusement la région.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 19 700 habitants, qui permet de sortir des itinéraires les plus balisés.",
+  "Deux adresses de restauration à découvrir, référencées dans nos relevés sous les noms « m » et « t ».",
+  "Des dépenses nettement plus modérées qu'en France : l'indicateur fourni situe le niveau général des prix à environ 30 % du niveau français.",
+  "Une saison sèche de décembre à mars, avec moins de 30 mm de pluie par mois et des températures maximales moyennes entre 29 et 33 °C."
+ ],
+ "conseils": [
+  "Évitez la mousson si vous comptez sortir chaque jour : de juin à septembre, les cumuls mensuels dépassent 270 mm, et juin comme juillet approchent ou dépassent 575 mm.",
+  "Gardez en tête que le niveau des prix est d'environ 30 % de celui de la France, ce qui laisse une marge confortable pour vos repas et vos déplacements.",
+  "Les restaurants « m » et « t » sont les seules adresses de restauration dont nous disposons : vérifiez leurs horaires sur place, ces informations ne figurent pas dans nos données.",
+  "En mars et avril, les maximales avoisinent 32 °C : sortez tôt le matin et réservez les heures les plus chaudes de l'après-midi à une pause à l'ombre.",
+  "Janvier et février sont les mois les plus secs, avec 4 à 7 mm de pluie en moyenne : c'est le moment idéal pour marcher dans la ville.",
+  "Dès mai, la pluie s'intensifie nettement (230 mm en moyenne) : prévoyez un vêtement imperméable et un plan B à l'abri.",
+  "Avec une population d'environ 19 700 habitants, les services peuvent être plus limités que dans une grande métropole ; renseignez-vous à l'avance sur l'hébergement et les transports."
+ ],
+ "a_eviter": [
+  "Venir pendant la mousson en comptant sur des sorties quotidiennes, alors que juin et juillet cumulent plus de 575 mm de pluie chacun.",
+  "Sous-estimer la chaleur de mars et avril, avec des maximales autour de 32 à 33 °C.",
+  "Partir sans avoir vérifié les horaires des restaurants, que nos relevés ne précisent pas."
+ ],
+ "quand_partir": "Les mois de décembre à mars sont les plus secs, avec moins de 30 mm de pluie par mois et des maximales comprises entre 29 et 33 °C. Mars et avril restent chauds, puis la pluie augmente nettement à partir de mai. Juin et juillet concentrent les plus fortes précipitations, autour de 580 mm par mois.",
+ "un_jour": [
+  "Matin : marchez dans la ville pendant la fraîcheur relative de la journée, en prenant le temps d'observer les rues à votre rythme.",
+  "Midi : déjeunez au restaurant « m », référencé dans nos relevés.",
+  "Après-midi : faites une pause à l'ombre pendant les heures les plus chaudes, puis reprenez la balade en fin de journée.",
+  "Soir : dînez au restaurant « t », après avoir vérifié ses horaires."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et première découverte à pied de la ville, puis déjeuner au restaurant « m ».",
+  "jour 2 : journée plus calme, avec une balade libre le matin et un dîner au restaurant « t » en fin de journée.",
+  "jour 3 : matinée libre pour revenir sur ce qui vous a plu, puis départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux qui aime les petites villes, qui accepte de s'adapter au rythme local et qui préfère voyager en saison sèche.",
+ "date": "2026-12-10T00:11:28Z",
+ "modele": "claude-haiku-5-5"
+}

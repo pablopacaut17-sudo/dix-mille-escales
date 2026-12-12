@@ -1,0 +1,42 @@
+{
+ "accroche": "Nishishinminato est une petite ville portuaire d'un peu moins de 36 000 habitants, où le port, les parcs et quelques musées rythment les journées. On s'y promène sans programme serré, au gré des espaces verts et des tables du quartier.",
+ "pourquoi": [
+  "Le port donne le ton de la ville, avec le site du 海王丸 et le quai 万葉ふ頭 pour les flâneries en front de mer.",
+  "Les parcs sont nombreux, du 三日曽根公園 au 吉久緑地, et offrent des pauses tranquilles entre deux visites.",
+  "La 富山新港臨海野鳥園 s'adresse aux amateurs d'oiseaux et prolonge la découverte du littoral.",
+  "Les musées, comme le 射水市新湊博物館 et le 大楽寺コレクション, apportent une lecture locale de la ville.",
+  "La cuisine est variée pour une ville de cette taille : sushis, curry indien, ramen, pizza et glaces se trouvent dans des adresses différentes."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux ne s'affichent qu'en japonais : notez les caractères, comme 海王丸 ou 新港の森, pour les montrer ou demander son chemin.",
+  "Le budget est un atout, puisque le niveau des prix est d'environ 15 % inférieur à celui de la France selon l'indice disponible.",
+  "Pour un déjeuner de sushis et de fruits de mer, 海み屋 est l'adresse à retenir, et la 漁協女性部食堂 est une autre table à tester.",
+  "Les amateurs de curry ont le choix entre カシミール et ザイカ・カレーハウス, deux restaurants indiens.",
+  "La 琥珀物語 est pratique quand le groupe a des envies différentes, avec ramen, curry, glaces et sandwichs au même endroit.",
+  "Pour une pause café, 六角堂, 貴婦人館 et あいの風茶寮 sont les adresses citées, la première proposant aussi glaces et pizza.",
+  "Plusieurs parcs portent le nom du quartier 吉久 (吉久2丁目, 吉久3丁目, 吉久緑地, 吉久さくら台児童公園) : groupez-les pour une seule balade plutôt que de les enchaîner au hasard.",
+  "Les écarts de température sont importants entre l'hiver et l'été : prévoyez une veste pour les mois froids et des vêtements légers pour les mois chauds."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver pour une journée de plein air : janvier est le mois le plus froid, avec une température maximale moyenne d'environ 6 °C, et décembre le plus pluvieux.",
+  "Partir en été sans parapluie : juillet et août sont les plus chauds, avec plus de 27 °C, et restent très arrosés (228 mm et 170 mm).",
+  "Compter sur des horaires ou des tarifs précis : les informations disponibles ne les donnent pas, il faut donc les vérifier sur place ou auprès des lieux avant de se déplacer.",
+  "Négliger les restaurants de quartier pour se limiter aux chaînes : les adresses locales, comme 海み屋 ou la 漁協女性部食堂, valent le détour."
+ ],
+ "quand_partir": "Mai est le mois le plus sec de l'année (109 mm), avec une température maximale moyenne de 19,4 °C, ce qui en fait une période agréable pour les promenades. Juin et septembre restent doux et acceptables, avec des maximales autour de 23 à 25 °C, mais les pluies y sont plus fréquentes. Juillet et août sont les plus chauds et les plus arrosés de la saison estivale, tandis que décembre et janvier sont les mois les plus froids et humides.",
+ "un_jour": [
+  "Matinée au port : visite du 海王丸, puis promenade sur le quai 万葉ふ頭.",
+  "Balade au 新港の森 et à la 富山新港臨海野鳥園, dans le secteur du port.",
+  "Déjeuner à la 海み屋 pour les sushis, ou à la 漁協女性部食堂.",
+  "Après-midi au 射水市新湊博物館, puis au 大楽寺コレクション.",
+  "Fin de journée dans le 吉久緑地, avant un dîner à la 琥珀物語 ou une glace à la 六角堂."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du port et du littoral, avec le 海王丸, le quai 万葉ふ頭, le 新港の森 et la 富山新港臨海野鳥園, puis dîner à la 海み屋.",
+  "Jour 2 : journée culturelle avec le 射水市新湊博物館, le 大楽寺コレクション, le 縣社 氣多神社 et le 越中一宮鎮坐 大伴神社, avec une halte pour voir le Tram car 5022 et un curry chez カシミール ou ザイカ・カレーハウス.",
+  "Jour 3 : balade dans les parcs du quartier 吉久 (吉久2丁目, 吉久3丁目, 吉久さくら台児童公園, 吉久緑地), en passant par le 六渡寺公園 et le 宮中新公園, avant une dernière pause café à la 貴婦人館."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de la vie portuaire et de quartier, qui aime flâner dans les parcs et goûter une cuisine simple et variée, loin de l'agitation des grandes villes.",
+ "date": "2026-12-09T16:01:38Z",
+ "modele": "claude-haiku-5-5"
+}

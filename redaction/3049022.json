@@ -1,0 +1,42 @@
+{
+ "accroche": "Lágymányos, dans la capitale hongroise, réunit musées nationaux, galeries d'art contemporain et cafés de quartier à une échelle humaine. On y passe d'une collection d'art décoratif à une pâtisserie, puis à un bain thermal, sans jamais avoir l'impression de courir.",
+ "pourquoi": [
+  "Le quartier concentre des musées très variés, du Musée national hongrois au Musée Ludwig d'art contemporain, en passant par le Musée des arts décoratifs (Iparművészeti Múzeum) et le Musée d'histoire naturelle (Természetrajzi Múzeum).",
+  "Les galeries d'art sont nombreuses et petites, comme la Godot Galéria, la Bartók 1 Galéria ou la Faur Zsófi Galéria, ce qui permet de découvrir la création actuelle sans fatigue.",
+  "Le patrimoine juif est bien représenté, avec la Synagogue de la rue Dohány, le Centre commémoratif de l'Holocauste et le Musée juif hongrois et ses archives.",
+  "La cuisine hongroise et les cafés se trouvent à tous les prix, du Kőleves vendéglő à la pâtisserie Erdős és Fiai Cukrászda.",
+  "Les prix sont sensiblement plus bas qu'en France : le niveau général est d'environ deux tiers du niveau français."
+ ],
+ "conseils": [
+  "Regroupez les galeries par secteur plutôt que de les visiter au hasard : plusieurs sont petites et peuvent se faire dans une même demi-journée.",
+  "Pour goûter la cuisine locale, tournez-vous vers des adresses comme le Kőleves vendéglő, le Gettó Gulyás ou la Grinzingi Borozó, plutôt que vers les enseignes de restauration rapide.",
+  "Pour un café du matin, la Fekete propose petit-déjeuner et pâtisseries, et la Budapest Baristas ou la My Little Melbourne Coffee conviennent pour un café plus soigné.",
+  "Réservez une pause pour les pâtisseries de l'Erdős és Fiai Cukrászda, qui propose notamment des pogacha et des croissants.",
+  "Le Rudas Gyógyfürdő és Uszoda est un bain thermal à inclure dans votre programme ; vérifiez les horaires sur place ou auprès de l'établissement avant de vous déplacer.",
+  "Pour les lieux de mémoire, comme la Synagogue de la rue Dohány ou le Centre commémoratif de l'Holocauste, adoptez une tenue sobre et un comportement recueilli.",
+  "Si vous aimez les plantes, le jardin de l'ELTE Fűvészkert offre une pause calme entre deux visites.",
+  "Le Pub Fecske Presszó combine petit-déjeuner, cuisine hongroise et plats variés, pratique pour une pause déjeuner sans réflexion."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les musées et les galeries demandent du temps, surtout si vous ajoutez un bain thermal.",
+  "Vous contenter de la restauration rapide (Burger King, McDonald's, KFC) alors que le quartier propose de nombreuses tables hongroises et des cafés.",
+  "Partir en mai sans prévoir de quoi vous protéger de la pluie : c'est le mois le plus arrosé, avec 84 mm de pluie réparties sur 12 jours.",
+  "Sous-estimer l'hiver : en janvier, les températures maximales moyennes ne dépassent pas 5,6 °C.",
+  "Négliger les horaires des établissements, qui peuvent varier : vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Juin et septembre sont les meilleures périodes : juin affiche une température maximale moyenne de 27,5 °C avec 6 jours de pluie seulement, et septembre 23,2 °C. Juillet et août sont plus chauds (près de 30 °C en juillet), tandis que janvier et février sont froids, avec des maximales moyennes autour de 5 à 8 °C.",
+ "un_jour": [
+  "Matin : visite du Musée national hongrois, pour commencer par une vue d'ensemble de l'histoire du pays.",
+  "Midi : déjeuner au Kőleves vendéglő, une adresse de cuisine régionale.",
+  "Après-midi : découverte du Musée Ludwig d'art contemporain, puis de la Galerie nationale hongroise (Magyar Nemzeti Galéria).",
+  "Fin de journée : pause pâtisserie à l'Erdős és Fiai Cukrászda, avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : patrimoine juif, avec la Synagogue de la rue Dohány, le Centre commémoratif de l'Holocauste et le Musée juif hongrois et ses archives, puis un dîner au Gettó Gulyás.",
+  "Jour 2 : musées d'art et de sciences, avec l'Iparművészeti Múzeum, le Musée d'histoire naturelle et le Musée de l'électrotechnique (Elektrotechnikai Múzeum), suivis d'une pause au café Hadik.",
+  "Jour 3 : galeries d'art contemporain, comme la Godot Galéria, la Bartók 1 Galéria, la Faur Zsófi Galéria et la Vigadó Galéria, puis détente au Rudas Gyógyfürdő és Uszoda et promenade au jardin de l'ELTE Fűvészkert."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux d'histoire et d'art contemporain, qui aime les cafés et la cuisine simple, et qui souhaite un séjour à petit budget.",
+ "date": "2026-12-10T00:09:35Z",
+ "modele": "claude-haiku-5-5"
+}

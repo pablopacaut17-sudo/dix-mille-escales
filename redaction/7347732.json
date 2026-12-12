@@ -1,0 +1,42 @@
+{
+ "accroche": "Chengjiao est une petite ville chinoise d'environ 20 000 habitants, où l'on vit au rythme local, loin des grands axes touristiques. Entre jardin, parcs au bord de l'eau et tables animées, elle se découvre à pied et sans programme serré.",
+ "pourquoi": [
+  "Le 北山植物园 (jardin botanique) offre un cadre de verdure pour une promenade calme, loin de l'agitation urbaine.",
+  "Le 滨江生态湿地公园, parc de zone humide au bord du fleuve, permet de voir la ville autrement, entre eau, végétation et allées piétonnes.",
+  "Le 钟楼公园 (parc) est un lieu simple où observer la vie quotidienne des habitants, en particulier en fin de journée.",
+  "La cuisine locale est variée, des hotpots aux nouilles au bœuf, avec des adresses qui ne visent pas les touristes.",
+  "Le niveau de prix y est nettement plus bas qu'en France, selon les données disponibles (environ 62 % du niveau français), ce qui rend le séjour facile à budgéter."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied entre les parcs et les restaurants, c'est le moyen le plus agréable de sentir la ville.",
+  "Les menus et enseignes sont en chinois : apprenez à reconnaître quelques caractères clés, ou montrez simplement l'écran de votre téléphone pour commander.",
+  "Le 重庆胖胖自助火锅 propose une formule self-service, idéale pour goûter plusieurs plats sans se disperser.",
+  "Le 伊兰清真牛肉面馆 est une bonne option pour un repas régional simple et rapide ; le nom indique une cuisine halal.",
+  "Le 云腾茶楼, café traditionnel de type salon de thé, convient à une pause longue entre deux visites.",
+  "Pour un déjeuner rapide, le 德克士, chaîne de restauration rapide, est une solution facile à trouver et à comprendre.",
+  "Prévoyez des vêtements adaptés à l'été chaud et humide, en gardant une protection contre la pluie, surtout entre juin et septembre.",
+  "Les parcs sont plus agréables tôt le matin ou en fin de journée, quand la chaleur est moins forte."
+ ],
+ "a_eviter": [
+  "Visiter Chengjiao en plein été sans prévoir de pause à l'ombre : juillet affiche une température maximale moyenne de 25,2 °C et le mois le plus arrosé, avec 110 mm de pluie.",
+  "Vous fier uniquement à des traductions automatiques pour les noms de plats : vérifiez les ingrédients auprès du personnel, surtout pour les hotpots.",
+  "Chercher une offre touristique très structurée : la ville est de taille modeste et l'information en français est probablement rare.",
+  "Prévoir une visite en hiver sans équipement chaud : en janvier, la température maximale moyenne n'atteint que 1,4 °C."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril et octobre, avec des températures maximales moyennes d'environ 16 °C en avril et 14 °C en octobre, et des pluies modérées (39 mm en avril, 51 mm en octobre). Mai et septembre restent envisageables, mais la pluie y est plus marquée (76 mm et 88 mm). Juillet et août sont chauds et très pluvieux, tandis que décembre à février sont froids.",
+ "un_jour": [
+  "Matin : promenade au 北山植物园 pour profiter de la fraîcheur et de la verdure.",
+  "Midi : déjeuner au 伊兰清真牛肉面馆, pour un repas régional simple.",
+  "Après-midi : balade au 滨江生态湿地公園 (滨江生态湿地公园), le long de l'eau et des zones humides.",
+  "Fin de journée : pause au 云腾茶楼, puis flânerie au 钟楼公园 pour voir la vie locale.",
+  "Soir : dîner au 重庆胖胖自助火锅 ou au 82°C养生焖锅, selon l'envie de hotpot."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au 北山植物园, déjeuner au 德克士 pour une pause simple, après-midi au 云腾茶楼 pour se reposer.",
+  "Jour 2 : matinée au 滨江生态湿地公园, déjeuner au 伊兰清真牛肉面馆, après-midi au 钟楼公园, dîner en hotpot au 重庆胖胖自助火锅.",
+  "Jour 3 : journée libre pour revenir dans les lieux préférés, avec un dernier dîner au 82°C养生焖锅 pour goûter un autre style de hotpot."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, autonomes et à l'aise avec la découverte d'une ville chinoise de taille modeste, qui aiment les promenades dans les parcs et la cuisine locale.",
+ "date": "2026-12-09T23:45:19Z",
+ "modele": "claude-haiku-5-5"
+}

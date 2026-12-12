@@ -1,0 +1,43 @@
+{
+ "accroche": "Khasnahzān compte un peu plus de 146 000 habitants et offre une ville à découvrir à pied entre parcs, belvédères et portes de ville. Ses quartiers anciens, comme Qalaa Nwe et Zerevani, se parcourent facilement et réservent des vues sur l'ensemble de la ville.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux, avec Kasnazan Park, les zones G et G2 et le parc des dinosaures, pour des promenades détendues.",
+  "Les belvédères permettent de voir la ville d'en haut, notamment depuis le mont Kasnazan et le site d'Apple Tiles.",
+  "Le patrimoine est plus varié qu'il n'y paraît, entre quartiers historiques, portes de ville, monuments et sites à voir.",
+  "Les prix sont sensiblement plus bas qu'en France : selon l'indice fourni, le niveau général est d'environ la moitié de celui de la France.",
+  "La ville est à taille humaine, ce qui permet de tout relier sans précipitation."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux ne sont disponibles qu'en écriture kurde ou arabe : notez-les dans ces alphabets pour les montrer à un chauffeur ou à un passant.",
+  "Certains lieux apparaissent deux fois dans les données, comme Tasa ou le monument militaire : vérifiez sur place que vous parlez bien du même endroit avant de planifier votre itinéraire.",
+  "Les belvédères se prêtent bien à la fin de journée, quand la chaleur retombe et que la lumière rend les vues plus agréables.",
+  "Le mont Kasnazan et les belvédères se combinent facilement avec une balade dans les parcs voisins pour une demi-journée complète.",
+  "Les restaurants se répartissent entre restauration rapide et restaurants plus complets : Chicken Box et Dal's burger pour un repas simple, Habm ou Chef city restraunt pour un dîner plus posé.",
+  "Pour une pause sucrée ou un café, le lieu Fillafilo, qui propose glaces et cafés, est une option pratique.",
+  "Les noms de restaurants et de sites sont très variés en langue : rien ne vous empêche de comparer les menus de deux ou trois adresses voisines avant de choisir.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : renseignez-vous sur place avant de vous déplacer, surtout pour les parcs et les sites payants."
+ ],
+ "a_eviter": [
+  "Sortir en milieu de journée entre juin et septembre, quand les températures maximales dépassent 37 °C et atteignent 43 °C en juillet.",
+  "Venir en hiver sans prévoir de pluie : décembre, janvier et février sont les mois les plus arrosés après mars.",
+  "Planifier sans vérifier les doublons de la liste de sites, qui peuvent induire en erreur sur le nombre réel de lieux à voir.",
+  "Supposer que tous les sites sont ouverts en permanence, faute d'horaires vérifiés.",
+  "Confondre restauration rapide et restaurant : certaines adresses ne proposent que des plats à emporter ou du fast-food."
+ ],
+ "quand_partir": "Octobre et novembre sont les mois les plus agréables, avec des maximales autour de 30 °C en octobre puis près de 20 °C en novembre, et peu de pluie en octobre. Mars et avril restent doux, mais sont plus arrosés, avec environ 50 mm de pluie en mars. Entre juin et septembre, les températures dépassent largement 37 °C, avec presque aucune pluie.",
+ "un_jour": [
+  "Matin : promenade à Kasnazan Park, puis détente dans les zones G et G2, réputées pour leurs espaces verts.",
+  "Fin de matinée : visite du parc des dinosaures (متنزه الديناصورات), classé parmi les sites à voir.",
+  "Déjeuner : Chicken Box pour du poulet frit et des burgers, ou Dal's burger pour un repas rapide.",
+  "Après-midi : montée au mont Kasnazan (جبل كسنزان), puis arrêt au belvédère d'Apple Tiles pour les vues sur la ville.",
+  "Soirée : dîner à Gold n Brown ou à Granada pizza selon votre envie."
+ ],
+ "trois_jours": [
+  "jour 1 : quartiers anciens — parcourir le quartier de Qalaa Nwe (گەڕەکی قەڵای نوێ), la porte de ville de Qalaa Nwe, la porte de ville de Zerevani (گەڕەکی زێرەڤانی), puis dîner chez Habm.",
+  "jour 2 : belvédères et monuments — monter au mont Kasnazan, visiter le belvédère de Maghdid Khoshnaw Kashi, le monument militaire, la tekiye (تەکیە), puis dîner à Chef city restraunt.",
+  "jour 3 : nature et famille — visiter le zoo (باخچەی ئاژەڵانی), passer du temps à Kasnazan Park et dans la zone G2, et terminer par le parc des dinosaures ou Tasa selon le temps disponible."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, qui aime les parcs, les vues depuis les belvédères et les quartiers moins touristiques, et qui apprécie un budget modéré.",
+ "date": "2026-12-09T08:45:47Z",
+ "modele": "claude-haiku-5-5"
+}

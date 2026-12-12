@@ -1,0 +1,40 @@
+{
+ "accroche": "Mentiri est une ville d'environ 39 000 habitants au Brunei, où la table tient une place centrale : une vingtaine d'adresses sont recensées, de la cuisine malaisienne, indienne ou chinoise aux enseignes de restauration rapide. Le climat reste chaud toute l'année, et les prix y sont nettement plus bas qu'en France.",
+ "pourquoi": [
+  "Une offre culinaire variée pour une ville de cette taille, avec des restaurants malaisiens, indiens, chinois, arabes et de fruits de mer.",
+  "Des prix nettement inférieurs à ceux de la France : le niveau moyen est d'environ 45 % de celui pratiqué en France.",
+  "Un climat chaud et stable d'une saison à l'autre, avec des températures maximales moyennes comprises entre 28 et 29,4 °C.",
+  "Des pauses plus légères, comme le bubble tea de Gong Cha, faciles à intégrer entre deux repas."
+ ],
+ "conseils": [
+  "Le nom Nasi Katok apparaît sous plusieurs variantes (Nasi Katok, Nasi Katok 29, Nasi Katok $1.50) : précisez laquelle vous visez avant de vous déplacer.",
+  "Plusieurs adresses ne sont listées que comme restaurant, sans précision de cuisine : renseignez-vous sur place plutôt que de vous fier au nom.",
+  "La cuisine malaisienne est la plus représentée dans la liste, c'est donc un bon point de départ pour découvrir la ville à petit budget.",
+  "Les enseignes de restauration rapide comme KFC, Pizza Hut ou The Bun Burger offrent une solution simple pour un repas sans réservation à prévoir.",
+  "Les températures varient très peu d'un mois à l'autre, prévoyez donc des vêtements légers qui conviennent toute l'année.",
+  "Entre octobre et décembre, les cumuls de pluie sont les plus élevés de l'année : un vêtement de pluie ou un parapluie sera utile.",
+  "Pour un repas de fruits de mer, JNA est la seule adresse de ce type dans les données disponibles.",
+  "Le niveau de prix étant plus bas qu'en France, un repas dans un restaurant local reste accessible même pour un budget modéré."
+ ],
+ "a_eviter": [
+  "Choisir un restaurant sur le seul nom, car plusieurs enseignes portent des noms très proches.",
+  "Partir en octobre, novembre ou décembre sans protection contre la pluie, mois les plus arrosés avec 312 à 333 mm.",
+  "Supposer qu'une adresse listée comme simple restaurant propose une cuisine précise.",
+  "Penser que les prix sont identiques à ceux de la France et sous-estimer la différence de budget."
+ ],
+ "quand_partir": "Les températures maximales moyennes restent entre 28 et 29,4 °C toute l'année, sans saison nettement plus chaude que les autres. La principale différence concerne la pluie : elle est la plus faible en février et mars (143 à 155 mm) et la plus forte d'octobre à décembre (312 à 333 mm). Février et mars sont donc les mois les moins arrosés.",
+ "un_jour": [
+  "Matin : commencez par un bubble tea chez Gong Cha, une pause simple avant de sortir.",
+  "Midi : déjeunez au Nasi Katok 29 pour un plat malaisien.",
+  "Après-midi : faites une halte au Maharani Restaurant pour une cuisine indienne.",
+  "Soir : terminez au JNA pour un repas de fruits de mer."
+ ],
+ "trois_jours": [
+  "jour 1 : cuisine malaisienne, avec le Nasi Katok 29 puis le Nasi Katok $1.50 pour comparer les adresses qui portent ce nom.",
+  "jour 2 : cuisines du monde, avec le Maharani Restaurant (indienne) le midi, le Lian Fu (chinoise) le soir, et une pause à l'Adi Kebab.",
+  "jour 3 : repas simples et pauses, avec un bubble tea chez Gong Cha, un repas rapide au Pizza Hut ou au KFC, puis un dernier repas de fruits de mer au JNA."
+ ],
+ "pour_qui": "Le voyageur gourmand et attentif au budget, qui aime tester des cuisines variées dans des adresses sans prétention et qui ne craint pas de se renseigner sur place.",
+ "date": "2026-12-09T15:27:56Z",
+ "modele": "claude-haiku-5-5"
+}

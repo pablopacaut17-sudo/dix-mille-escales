@@ -1,0 +1,39 @@
+{
+ "accroche": "Braine-le-Comte est une petite ville wallonne du Hainaut, née d'un village fondé par saint Géry et marquée par un passé de forteresse comtale. Entre anciens châteaux, parcs et sablières transformées en réserves naturelles, elle se visite à rythme calme.",
+ "pourquoi": [
+  "Son histoire se lit sur le terrain : le château fort élevé par le comte Baudouin IV, détruit en 1677, et les anciennes portes de Mons et de Bruxelles, disparues en 1776, racontent une ville longtemps disputée.",
+  "Les châteaux de la Houssière et les ruines du Castia offrent deux approches différentes du patrimoine local, l'un bâti, l'autre laissé à la nature.",
+  "Les anciennes sablières du Marouset et du Point du Jour, la première en parc et la seconde en réserve naturelle, permettent des promenades plus sauvages que ce que laisse imaginer une ville de vingt mille habitants.",
+  "Ville natale du docteur Sylvius (François Du Bois, 1581-1649), théologien dont le commentaire de la Somme théologique de saint Thomas d'Aquin fit autorité, Braine-le-Comte a une dimension intellectuelle discrète qui surprend."
+ ],
+ "conseils": [
+  "Commencez par l'église des Dominicains, qui sert aussi de musée, pour replacer la ville dans son histoire avant d'aller voir les lieux de plein air.",
+  "Pour comprendre les lieux, gardez en tête la chronologie : la localité appartint au chapitre de Sainte-Waudru de Mons avant d'être acquise par le comte de Hainaut en 1150, puis cédée à la maison d'Arenberg en 1652.",
+  "Prévoyez de la marche : les parcs, le château de la Houssière et les anciennes sablières sont répartis dans la ville et ses environs, et se combinent mieux à pied qu'en enchaînant les arrêts.",
+  "Les lieux de mémoire (Aux Morts, Columbarium, Joseph Martel) se visitent facilement dans la foulée d'un parcours urbain et demandent du recueillement plus que du temps.",
+  "Pour déjeuner sur le pouce, les friteries et sandwicheries de la ville, comme Ze Frit'kot, la Friterie de la Gare ou Sandwichs a Gogo, sont les options les plus simples ; pour un repas assis, Washoku Kyo, L'Acropole ou Jade d'Orient offrent d'autres cuisines.",
+  "Les pubs (Café Torine, Le Terminus, Mon Plaisir, Aux étangs) constituent une étape conviviale en fin de journée, et Le Caillou est une adresse de restaurant à retenir pour un dîner.",
+  "Selon l'indice fourni, les prix sont légèrement supérieurs à ceux de la France (1,062 fois le niveau français) : un budget standard suffit, sans surcoût important à anticiper."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : la ville compte de nombreux parcs et sites répartis sur son territoire, et les mêler à la hâte donne un parcours fatigant et peu lisible.",
+  "Chercher le château fort médiéval intact : il fut détruit en 1677 et ne subsiste que dans l'histoire et dans les ruines associées au nom du Castia.",
+  "Se limiter aux seules adresses d'une même rue pour manger : la ville offre une variété de cuisines (japonaise, vietnamienne, grecque, chinoise, pizzeria) qui vaut le détour.",
+  "Ignorer la saison des pluies : l'août est le mois le plus arrosé des normales fournies (78 mm), et l'hiver reste pluvieux, ce qui pèse sur les promenades en plein air."
+ ],
+ "quand_partir": "Les mois les plus doux sont juin et juillet, avec des maxima moyens d'environ 21 à 23 °C, même si juillet reste pluvieux (72 mm). Avril se distingue par le total de précipitations le plus faible de l'année (42 mm), ce qui en fait une option intéressante pour les promenades dans les parcs et les sablières, alors que janvier et février, avec des maxima autour de 4 à 6 °C, sont les mois les plus froids.",
+ "un_jour": [
+  "Matinée : visite de l'église des Dominicains (Musée), puis du GRAM Galerie, pour découvrir l'histoire et l'art de la ville.",
+  "Midi : déjeuner à la Friterie de la Gare ou chez Sandwichs a Gogo, avant de reprendre la route vers les parcs.",
+  "Après-midi : promenade au Square de la Victoire et au parc Cabu, puis découverte de la Résidence de la Houssière et du château de la Houssière.",
+  "Fin de journée : verre au Café Torine ou au Terminus, puis dîner au Caillou."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville, avec l'église des Dominicains (Musée), le GRAM Galerie, le Square de la Victoire et le parc Cabu, complétés par un dîner chez Jade d'Orient ou L'Acropole.",
+  "Jour 2 : journée patrimoniale, avec le château de la Houssière, la Résidence de la Houssière, le parc des Anciennes Cliniques et les ruines du château du Castia, en mêlant pauses friterie et pause au Mon Plaisir ou à Aux étangs.",
+  "Jour 3 : journée nature et mémoire, avec les anciennes sablières du Marouset et du Point du Jour (réserve naturelle), le repère géodésique Bonhomme de fer, puis les lieux de mémoire Aux Morts, Columbarium et Joseph Martel, avant de terminer au Caillou."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire locale et de patrimoine discret, qui aime marcher dans des parcs et des sites naturels et apprécie les visites en dehors des grands circuits touristiques.",
+ "date": "2026-12-09T23:55:17Z",
+ "modele": "claude-haiku-5-5"
+}

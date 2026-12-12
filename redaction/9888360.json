@@ -1,0 +1,42 @@
+{
+ "accroche": "Katanawa est une ville de collines, où les sommets, les tumulus anciens et les mémoriaux se succèdent à quelques minutes de marche les uns des autres. On y vient pour marcher, remonter le temps dans les vestiges archéologiques et manger des udon à petit prix.",
+ "pourquoi": [
+  "La ville compte un grand nombre de sommets accessibles, parmi lesquels 糠塚山, 金塚山, 観音山 et 松尾山, qui offrent des balades variées.",
+  "Les sites archéologiques y sont nombreux, dont 下白水大塚古墳, 堂の前古墳, 老司瓦窯跡 et 新城山城跡, ce qui en fait une bonne destination pour qui s'intéresse à l'histoire ancienne.",
+  "Le musée 春日奴国の丘歴史資料館 permet de replacer les sites dans leur contexte avant de partir sur le terrain.",
+  "Les parcs, comme カワセミ公園, 白水ヶ丘中央公園 ou 野多目中央公園, offrent des pauses calmes entre deux randonnées.",
+  "Les prix y sont légèrement inférieurs à ceux de la France, avec un niveau estimé à environ 85 % du niveau français."
+ ],
+ "conseils": [
+  "Commencez par le musée 春日奴国の丘歴史資料館 : il vous aidera à identifier les tumulus et les vestiges que vous verrez ensuite.",
+  "Plusieurs sommets se visitent en une demi-journée ; prévoyez de l'eau et des chaussures adaptées, car le terrain est vallonné.",
+  "Les sites archéologiques et mémoriaux sont dispersés : mieux vaut organiser votre circuit par quartier plutôt que de passer d'un bout à l'autre de la ville.",
+  "Pour un repas rapide et économique, les enseignes d'udon sont nombreuses, notamment 資さんうどん, こまどりうどん et 丸亀製麵.",
+  "Pour une pause plus posée, 星乃珈琲店 et もなかの種 proposent des cafés.",
+  "Les stations de restauration rapide comme すき家, マクドナルド ou くら寿司 sont présentes si vous voulez manger vite.",
+  "Les parcs de la ville, comme 昇町親水公園 ou 松ケ枝公園, sont de bons endroits pour une pause en fin de visite.",
+  "Vérifiez les horaires des musées et des parcs sur place avant votre venue, car ces informations ne figurent pas dans notre base."
+ ],
+ "a_eviter": [
+  "Visiter les sommets en plein été : les températures moyennes de juillet et août dépassent 29 °C et les pluies y sont très fortes.",
+  "Partir sans plan : les sites sont éloignés les uns des autres et les transports entre eux ne sont pas détaillés ici.",
+  "Négliger le musée : sans lui, les tumulus et les vestiges restent difficiles à interpréter.",
+  "Ne compter que sur les grandes enseignes : plusieurs restaurants indépendants et cafés de la liste méritent une visite."
+ ],
+ "quand_partir": "Les mois les moins arrosés sont janvier (70 mm) et décembre (79 mm), mais les températures y restent fraîches, autour de 8 °C au maximum en janvier. Le printemps (de mars à mai) et l'automne (octobre et novembre) offrent des températures douces, entre 13 °C et 23 °C, et des précipitations modérées, avec 108 mm en octobre. Juin et juillet, avec 299 mm et 357 mm de pluie, sont les mois à éviter pour les randonnées.",
+ "un_jour": [
+  "Matin : visite du musée 春日奴国の丘歴史資料館 pour situer les sites archéologiques de la région.",
+  "Late morning : découverte du site 下白水大塚古墳, puis du 堂の前古墳, à quelques pas l'un de l'autre.",
+  "Déjeuner : udon à ウエスト 春日下白水店 ou à 資さんうどん.",
+  "Après-midi : balade jusqu'au sommet 糠塚山, puis retour par カワセミ公園.",
+  "Fin de journée : pause au 白水ヶ丘中央公園 avant le retour."
+ ],
+ "trois_jours": [
+  "Jour 1 : Histoire et archéologie. Musée 春日奴国の丘歴史資料館, puis les tumulus 下白水大塚古墳, 安徳大塚古墳 et 堂の前古墳, et les vestiges de 老司瓦窯跡.",
+  "Jour 2 : Collines et sommets. Ascensions de 糠塚山, 金塚山, 観音山 et 松尾山, avec pause sur les hauteurs ; prévoyez un déjeuner léger et de l'eau.",
+  "Jour 3 : Mémoire et parcs. Visite des mémoriaux comme 慰霊碑, 忠魂碑 et 岡本忠霊塔, puis détente dans 野多目中央公園 et 松ケ枝公園, et dîner à しゃぶしゃぶ温野菜 ou 福一ラーメン."
+ ],
+ "pour_qui": "Ce guide conviendra surtout aux randonneurs curieux d'histoire et d'archéologie, qui aiment alterner marche, sites anciens et pauses simples dans des parcs et des cafés.",
+ "date": "2026-12-09T12:28:42Z",
+ "modele": "claude-haiku-5-5"
+}

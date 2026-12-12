@@ -1,0 +1,42 @@
+{
+ "accroche": "Spring Valley est un village du comté de Rockland, dans l'État de New York, desservi par le Metro-North Railroad. Ses trois parcs et une restauration de quartier très variée, des cafés aux restaurants colombiens et au barbecue, en font une étape simple et sans prétention.",
+ "pourquoi": [
+  "Trois parcs municipaux, Harry Reiss Park, Viola Town Park et Tennyson Park, offrent des haltes de plein air entre deux visites.",
+  "La desserte par le Metro-North Railroad permet de rejoindre le village sans voiture.",
+  "La carte des restaurants est étonnamment variée, des cafés et pâtisseries aux spécialités colombiennes et au barbecue.",
+  "Avec une population d'environ 32 600 habitants, le village garde une échelle humaine, loin de l'agitation d'une grande métropole."
+ ],
+ "conseils": [
+  "Prévoyez un budget plus élevé qu'en France : l'indice des prix fourni place Spring Valley environ 30 % au-dessus du niveau français.",
+  "Le Metro-North est une option pratique pour arriver sans voiture ; vérifiez les horaires directement auprès de l'opérateur avant de partir.",
+  "Les trois parcs se prêtent bien à une pause dans la journée. Renseignez-vous sur leurs conditions d'accès avant de vous y rendre.",
+  "Pour un café ou un petit-déjeuner, Hava Java, Starbucks et les trois adresses Dunkin' de la liste sont les options les plus simples à trouver.",
+  "Pour un repas plus posé, Noches de Colombia, Monsey BBQ et le Nanuet Diner sont les adresses à privilégier sur la liste.",
+  "Les enseignes de restauration rapide sont nombreuses et pratiques, mais elles restent peu représentatives du lieu : mieux vaut en garder une ou deux pour les jours de fatigue.",
+  "En été, la chaleur peut être forte : emportez de l'eau et une protection solaire pour vos sorties dans les parcs.",
+  "Quelle que soit la saison, un vêtement imperméable ou un parapluie est utile, car les pluies sont fréquentes, surtout en juillet (14 jours de pluie)."
+ ],
+ "a_eviter": [
+  "S'attendre à un centre-ville piéton très animé : les faits disponibles ne décrivent pas de quartier de ce type.",
+  "Sous-estimer le coût des repas, compte tenu de l'écart de prix avec la France.",
+  "Ne manger que dans des chaînes de restauration rapide, alors que la liste propose aussi des tables plus typées.",
+  "Venir en plein été sans protection contre la chaleur, avec des maximales moyennes proches de 30 °C en juillet.",
+  "Partir en automne sans vêtements de pluie : octobre enregistre en moyenne 142 mm de précipitations."
+ ],
+ "quand_partir": "Les normales vont d'environ 4 °C de maximale en janvier à plus de 30 °C en juillet. Mai (21,5 °C) et septembre (25 °C) offrent des températures plus modérées, mais les précipitations restent présentes toute l'année. Novembre est le mois le plus sec (63 mm), avec 8 jours de pluie.",
+ "un_jour": [
+  "Matin : promenade au parc Harry Reiss Park.",
+  "Déjeuner : sandwich et café à Hava Java, ou repas chez Panera Bread.",
+  "Début d'après-midi : visite de Viola Town Park.",
+  "Fin d'après-midi : pause au parc Tennyson Park.",
+  "Dîner : cuisine colombienne à Noches de Colombia, ou barbecue à Monsey BBQ."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs Harry Reiss Park et Viola Town Park, avec un petit-déjeuner à Starbucks ou chez Dunkin'.",
+  "Jour 2 : visite de Tennyson Park, puis déjeuner chez Hava Java ou Panera Bread et dîner à Noches de Colombia ou Monsey BBQ.",
+  "Jour 3 : petit-déjeuner au IHOP ou au Nanuet Diner, puis temps libre pour revenir sur les adresses préférées, avant un départ en train depuis la desserte Metro-North."
+ ],
+ "pour_qui": "Le voyageur qui cherche le calme, une vie de quartier sans artifice et une cuisine variée, et qui se déplace volontiers en train.",
+ "date": "2026-12-09T16:43:52Z",
+ "modele": "claude-haiku-5-5"
+}

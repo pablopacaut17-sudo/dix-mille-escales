@@ -1,0 +1,43 @@
+{
+ "accroche": "Dorogomilovo est un district de Moscou, à l'ouest de la ville, où se côtoient grands espaces verts comme le Mont Poklonnaïa et le parc de la Victoire, et une concentration de musées littéraires et d'espaces d'art contemporain. On y vient autant pour l'histoire que pour la vie de quartier.",
+ "pourquoi": [
+  "Le district concentre des musées consacrés à la littérature russe, avec les appartements-musées de Pouchkine et de Maïakovski, le musée Dal et la maison-musée Herzen.",
+  "Le Mont Poklonnaïa et le parc de la Victoire offrent un espace de promenade vaste, qui se prête à une journée au grand air.",
+  "Les galeries d'art contemporain, comme le Centre d'État d'art contemporain ou le Multimedia Art Museum, permettent de compléter la visite historique par une découverte plus récente.",
+  "Les lieux insolites, comme la Maison du géant ou la Maison à l'envers, donnent à la visite une dimension ludique.",
+  "Le niveau de prix y est nettement inférieur à celui de la France, avec un indice d'environ 0,46 par rapport au niveau français, ce qui rend les cafés et restaurants accessibles."
+ ],
+ "conseils": [
+  "Prévoyez de réserver votre journée autour de deux ou trois lieux maximum : les musées littéraires se visitent plus tranquillement à leur rythme.",
+  "Vérifiez les horaires d'ouverture de chaque musée et galerie avant de partir, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Le Mont Poklonnaïa et le parc de la Victoire se parcourent mieux à pied, en prévoyant de bonnes chaussures et des vêtements adaptés à la saison.",
+  "Pour une pause rapide, les cafés sont nombreux dans le district, comme Skuratov Coffee, Stars Coffee ou Boring Coffee.",
+  "Pour un repas plus complet dans un cadre traditionnel, Вареничная №1 propose une cuisine russe, tandis que Гамбринус offre des grillades et une cuisine italienne.",
+  "Si vous aimez les fruits de mer, Чёрное море et Atlantica sont deux restaurants spécialisés dans ce domaine.",
+  "Pour une cuisine différente, Caspian (azerbaïdjanaise), Kefi (grecque) et Pho Ngon (vietnamienne) offrent des alternatives variées.",
+  "Pipes Studio, qui propose sandwichs, petit-déjeuner, soupes et pâtisseries, convient bien pour un repas léger entre deux visites."
+ ],
+ "a_eviter": [
+  "Visiter le district en plein hiver sans équipement adapté : les températures moyennes de janvier et février sont négatives, avec un tmax moyen d'environ -4 °C.",
+  "Venir en juillet sans prévoir de la pluie : c'est le mois le plus arrosé, avec 74 mm de précipitations en moyenne.",
+  "Enchaîner trop de musées dans la même journée, ce qui fatiguerait la visite des lieux plus intimes comme les appartements-musées.",
+  "Ne pas vérifier à l'avance les horaires et les jours de fermeture des établissements, qui peuvent varier.",
+  "Compter uniquement sur les cafés pour les repas : certains lieux, comme les restaurants de fruits de mer, nécessitent parfois de réserver."
+ ],
+ "quand_partir": "Les mois de mai et juin, avec des températures maximales moyennes de 17 °C en mai et 23,2 °C en juin, sont particulièrement agréables pour les promenades en plein air. Septembre, avec 17,4 °C et 8 jours de pluie en moyenne, offre aussi des conditions favorables. Juillet est le mois le plus chaud, mais aussi le plus pluvieux.",
+ "un_jour": [
+  "Matin : promenade au Mont Poklonnaïa et dans le parc de la Victoire.",
+  "Midi : déjeuner à Вареничная №1 ou dans un café du district, comme Skuratov Coffee.",
+  "Début d'après-midi : visite de l'appartement-musée Pouchkine ou du Musée Pouchkine.",
+  "Fin d'après-midi : découverte de la Galerie A3 ou du Multimedia Art Museum.",
+  "Soirée : dîner à Гамбринус ou à Kefi, selon l'envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des musées littéraires, avec l'appartement-musée Pouchkine, l'appartement-musée Maïakovski, le musée Dal, la maison-musée Herzen et l'appartement-mémorial Andreï Biély, puis dîner à Вареничная №1.",
+  "Jour 2 : journée en plein air avec le Mont Poklonnaïa, le parc de la Victoire et l'avenue Koutouzov, avec une pause dans un café comme Stars Coffee ou Prime.",
+  "Jour 3 : découverte de l'art contemporain avec le Centre d'État d'art contemporain, le Multimedia Art Museum et la Galerie A3, puis visite du Musée de Moscou et de la Maison du géant, et dîner à Caspian ou à Kefi."
+ ],
+ "pour_qui": "Ce district s'adresse surtout aux voyageurs curieux de littérature et d'art contemporain, qui apprécient les visites tranquilles et les promenades en plein air.",
+ "date": "2026-12-09T11:01:51Z",
+ "modele": "claude-haiku-5-5"
+}

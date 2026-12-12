@@ -1,0 +1,41 @@
+{
+ "accroche": "Aonla est une ville indienne d'environ 50 000 habitants, un établissement humain où le quotidien local se découvre à pied et sans programme figé. Les données disponibles sont sobres, mais elles suffisent à choisir la bonne saison et à se faire une idée du budget.",
+ "pourquoi": [
+  "Une ville d'environ 50 000 habitants, à taille humaine, où l'on peut se repérer sans être submergé par une grande métropole.",
+  "Un niveau de prix nettement plus bas qu'en France : l'indicateur fourni s'établit à environ 0,30 fois le niveau français.",
+  "Une fenêtre climatique agréable de décembre à février, avec des maxima mensuels entre 21 et 26 °C et peu de pluie.",
+  "Une destination pour voyageurs curieux, qui acceptent de chercher l'information sur place plutôt que de suivre un parcours balisé."
+ ],
+ "conseils": [
+  "Les données dont je dispose ne décrivent ni sites, ni adresses, ni horaires : avant le départ, consultez des sources locales récentes et demandez à votre hébergement de vous indiquer ce qui est ouvert.",
+  "Visez la saison fraîche : de décembre à février, les températures maximales restent entre 21 et 26 °C et les pluies sont faibles.",
+  "Évitez la période de avril à juin, où les maxima mensuels atteignent 39 à 42 °C ; si vous devez voyager à ce moment-là, organisez vos sorties tôt le matin.",
+  "Prévoyez des vêtements légers pour la journée, complétés d'une couche plus chaude pour les matinées fraîches de janvier, où le maximum avoisine 21 °C.",
+  "En saison de mousson, de juin à septembre, emportez un imperméable et des chaussures qui sèchent vite : juillet et août cumulent à eux seuls plus de 600 mm de pluie.",
+  "Avec des prix en moyenne très inférieurs à ceux de France, un budget quotidien modeste couvre les repas et les déplacements courants ; comparez toutefois quelques tarifs avant de commander.",
+  "Demandez sur place les horaires des transports et des services : ils ne figurent pas dans les données dont je dispose et peuvent varier.",
+  "Gardez de la souplesse dans votre itinéraire : la météo, très contrastée selon les mois, peut vous conduire à réorganiser vos journées."
+ ],
+ "a_eviter": [
+  "Venir en mai ou en juin, quand les températures maximales dépassent 41 °C.",
+  "Partir en pleine mousson sans équipement adapté, alors que juillet et août concentrent l'essentiel des pluies de l'année.",
+  "Improviser sans aucune information locale : les données disponibles ne donnent ni sites ni horaires, il faut donc les obtenir sur place.",
+  "Ignorer l'écart saisonnier : le maximum passe d'environ 21 °C en janvier à plus de 42 °C en mai, ce qui impose de adapter le rythme et la tenue."
+ ],
+ "quand_partir": "Les normales favorisent la période de décembre à février, avec des maxima entre 21 et 26 °C et des précipitations faibles, de 10 à 27 mm par mois. Octobre et novembre restent agréables, avec des maxima de 26 à 30 °C et peu de pluie. Mars est déjà plus chaud, autour de 32 °C, tandis que avril à juin deviennent très chauds.",
+ "un_jour": [
+  "Matin : faites le tour du centre à pied pour vous repérer, en vous appuyant sur les indications de votre hébergement.",
+  "Fin de matinée : flânez dans les rues animées à votre rythme, en observant la vie quotidienne plutôt qu'en suivant un itinéraire strict.",
+  "Midi : déjeunez dans un lieu fréquenté par les habitants ; le niveau des prix étant environ trois fois inférieur à celui de la France, c'est une bonne occasion de comparer.",
+  "Après-midi : demandez à un habitant, à votre hébergement ou à un guide local les endroits à voir, puisque aucune adresse n'est fournie dans les données disponibles.",
+  "Fin de journée : rentrez avant la nuit en vérifiant votre itinéraire et les horaires de transport."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier parcours à pied dans le centre, pour prendre la mesure de la ville et de son rythme.",
+  "Jour 2 : exploration des quartiers à votre rythme, avec des pauses dans des lieux fréquentés par les habitants et des échanges avec les personnes que vous croisez.",
+  "Jour 3 : si les transports locaux le permettent, excursion dans les environs, après vérification des horaires sur place ; sinon, journée plus calme consacrée à ce qui vous a le plus plu."
+ ],
+ "pour_qui": "Le voyageur curieux et autonome, à l'aise pour s'orienter et chercher l'information sur place, qui recherche une ville indienne de taille moyenne et un budget réduit.",
+ "date": "2026-12-09T12:29:33Z",
+ "modele": "claude-haiku-5-5"
+}

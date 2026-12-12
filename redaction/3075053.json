@@ -1,0 +1,41 @@
+{
+ "accroche": "Hostivař, quartier du sud-est de Prague rattaché à la capitale en 1922, offre une alternative plus calme au centre historique, avec parcs, collines et réserves naturelles à proximité. C'est une halte pour qui veut voir une autre facette de la ville, loin des foules.",
+ "pourquoi": [
+  "Les parcs et jardins, comme le Park Křitinská ou le Park u Chodovské vodní tvrze, permettent de marcher au calme au cœur d'un quartier résidentiel.",
+  "Le château de Chodovská tvrz, le zámek Petrovice et le Záběhlický zámek offrent plusieurs points de visite au fil d'une promenade.",
+  "Les sommets de Milíčovský vrch, Homole et Kozinec donnent l'occasion de sortir de la ville et de profiter de vues sur les environs.",
+  "Les réserves naturelles du Milíčovský les a rybníky et des Meandry Botiče se prêtent aux balades à pied, hors de l'agitation urbaine.",
+  "Les restaurants régionaux et les brasseries-restaurants du quartier, comme U Švehly ou Pivovar Hostivar 1, permettent de manger à des prix inférieurs à ceux de la France."
+ ],
+ "conseils": [
+  "Hostivař se parcourt bien à pied entre les parcs, les châteaux et les sommets, mais les distances entre les sites sont plus grandes que dans le centre : prévoyez une demi-journée par zone plutôt que de tout voir en une fois.",
+  "Le niveau de prix est d'environ 78 % de celui de la France, ce qui rend les repas et les cafés du quartier particulièrement abordables.",
+  "Pour un repas en mode simple, la Kavárna a cukrárna Proutěná propose café, glaces et gâteaux, tandis que Pizza U Hasičů et Allegria couvrent les envies de pizza.",
+  "Les zoos Divoká zahrada et Zoopark Milíčov sont de bonnes options pour une sortie en famille ou une matinée détendue.",
+  "Les deux réserves naturelles, Milíčovský les a rybníky et Meandry Botiče, sont idéales pour une marche de plusieurs heures ; prévoyez des chaussures adaptées.",
+  "Le Hradiště Hostivař, site archéologique, et la Tvrz Václava IV, ruines, complètent une visite sur l'histoire locale.",
+  "Pour une pause entre deux visites, l'Opatovské Terasy et le Selský Dvůr proposent une cuisine régionale.",
+  "Vérifiez les horaires des châteaux, zoos et restaurants avant de vous déplacer, car les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Venir en pensant trouver le même rythme et les mêmes services que dans le centre historique de Prague : Hostivař est un quartier résidentiel.",
+  "Sous-estimer les distances entre les parcs, les collines et les réserves naturelles et tenter de tout voir en une seule journée.",
+  "Partir pour les sommets ou les réserves sans équipement adapté en cas de pluie, surtout en août, le mois le plus arrosé.",
+  "Limiter son choix de repas aux restaurants proches de l'entrée du quartier sans regarder la liste des adresses régionales et des cafés."
+ ],
+ "quand_partir": "Les mois de mai à septembre sont les plus doux, avec des maximales comprises entre environ 19 et 26 °C. Juillet est le mois le plus pluvieux en nombre de jours (14), tandis qu'août cumule le plus de précipitations (91 mm). Mars est le mois le plus sec (29 mm), mais les températures restent fraîches, autour de 11 °C.",
+ "un_jour": [
+  "Matin : promenade au Park Křitinská ou au Park u Chodovské vodní tvrze.",
+  "Midi : déjeuner au Pivovar Hostivar 1 ou à U Švehly.",
+  "Après-midi : visite du Chodovská tvrz (château), puis du Hradiště Hostivař.",
+  "Fin de journée : montée au Milíčovský vrch pour la vue sur les environs, et pause à la Kavárna a cukrárna Proutěná."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs (Park Křitinská, Park u Chodovské vodní tvrze, Zahrada les Zora) et du Chodovská tvrz, avec déjeuner à Pivstro u Petry.",
+  "Jour 2 : balade dans les réserves naturelles du Milíčovský les a rybníky et des Meandry Botiče, puis ascension de Homole ou Kozinec et dîner aux Opatovské Terasy.",
+  "Jour 3 : visite des zoos Divoká zahrada et Zoopark Milíčov, suivie des châteaux de Petrovice et de Záběhlický zámek, puis dîner au Pivovar Hostivar H2."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment les balades en nature, les parcs et les sorties en famille, et qui souhaitent découvrir Prague hors du centre touristique.",
+ "date": "2026-12-10T00:26:07Z",
+ "modele": "claude-haiku-5-5"
+}

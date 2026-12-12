@@ -1,0 +1,41 @@
+{
+ "accroche": "Ilave est une petite ville péruvienne d'environ 22 200 habitants, où la vie tourne autour de ses parcs et de ses places. C'est une étape tranquille, à découvrir à pied et au rythme local.",
+ "pourquoi": [
+  "Quatre espaces verts, places et parcs, se parcourent à pied et donnent le ton de la ville.",
+  "La Plaza et la Plaza de Armas, deux parcs voisins dans l'esprit, permettent de commencer la visite sans effort.",
+  "Le Parque del Niño et le Parque Aguila Guerrera offrent des pauses calmes entre deux visites.",
+  "Les restaurants de poulet, nombreux en ville, et le café Deleites offrent des options simples pour manger et se reposer.",
+  "Les prix y sont nettement plus bas qu'en France, environ deux tiers du niveau français selon les données disponibles."
+ ],
+ "conseils": [
+  "Prévoyez de marcher : les lieux à voir sont des parcs et des places, faciles à enchaîner à pied.",
+  "Pour un déjeuner rapide et copieux, les restaurants de poulet (Polleria Central, Polleria Golden Chicken, Polleria Arcángel, Polleria Mi Casa Rustica) sont l'option la plus répandue en ville.",
+  "Si vous aimez la cuisine asiatique, le Chifa al Paso El Dorado propose une alternative aux plats de poulet.",
+  "Faites une pause au café Deleites pour vous asseoir et observer la vie locale entre deux visites.",
+  "Les budgets y sont modérés : comptez environ deux tiers des dépenses françaises pour les repas et les services courants.",
+  "Emportez des vêtements chauds : les températures maximales restent autour de 12 à 15 °C toute l'année.",
+  "Gardez un imperméable ou un parapluie en saison des pluies, de décembre à mars.",
+  "Ne prévoyez pas de visites longues : la ville se découvre en quelques heures à pied."
+ ],
+ "a_eviter": [
+  "Venir en janvier ou février sans prévoir de la pluie : ce sont les mois les plus arrosés, avec environ 110 mm de précipitations chacun.",
+  "Chercher une offre culturelle dense : la ville se résume surtout à ses parcs et à quelques adresses de restauration.",
+  "Planifier une journée entière sans pause : les lieux sont proches, la visite peut donc sembler vite terminée si on ne prend pas le temps de s'arrêter.",
+  "Sous-estimer la fraîcheur : même en plein été austral, les maximales ne dépassent guère 12 à 13 °C en juin, juillet et août."
+ ],
+ "quand_partir": "Les mois les plus secs sont juin, juillet et août, avec seulement 6 à 9 mm de pluie mensuelle, mais aussi les températures maximales les plus basses, autour de 11,5 à 12,4 °C. Novembre est le mois le plus doux, avec 15,1 °C en moyenne maximale, et des pluies modérées (36 mm). Janvier et février sont les plus arrosés, avec 110 mm chacun.",
+ "un_jour": [
+  "Matin : flânerie au Parque Aguila Guerrera, puis au Parque del Niño.",
+  "Midi : déjeuner à la Polleria Central ou à la Polleria Golden Chicken.",
+  "Après-midi : promenade sur la Plaza, puis sur la Plaza de Armas.",
+  "Fin de journée : pause au café Deleites, puis dîner au Chifa al Paso El Dorado."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des deux places, la Plaza puis la Plaza de Armas, à pied, avec une halte au café Deleites.",
+  "Jour 2 : parcours des parcs, le Parque del Niño et le Parque Aguila Guerrera, avec déjeuner à la Polleria Arcángel et dîner au Chifa al Paso El Dorado.",
+  "Jour 3 : journée souple pour revenir dans les lieux préférés, tester une autre adresse de poulet (Polleria Mi Casa Rustica) et prendre le temps de se reposer."
+ ],
+ "pour_qui": "Le voyageur qui aime les petites villes tranquilles, la marche sans programme strict et les adresses simples, avec un budget mesuré.",
+ "date": "2026-12-09T23:00:20Z",
+ "modele": "claude-haiku-5-5"
+}

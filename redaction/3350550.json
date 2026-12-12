@@ -1,0 +1,41 @@
+{
+ "accroche": "Capunda est une ville angolaise d'environ 21 000 habitants, où l'échelle reste humaine et les prix bien inférieurs à ceux de la France. Il faut l'aborder à son rythme, en acceptant que les informations pratiques soient à vérifier sur place.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 21 260 habitants, où l'on peut se repérer et se déplacer sans dispositif lourd.",
+  "Un niveau des prix d'environ 46 % de celui de la France, qui permet un budget nettement plus léger que chez nous.",
+  "Des températures maximales élevées et assez stables toute l'année, entre 27,6 °C en décembre et 30,8 °C en mai.",
+  "Une saison sèche bien marquée de juin à août, pendant laquelle les pluies sont quasi absentes (entre 0 et 6 mm par mois).",
+  "Une ville qui convient à qui veut sortir des parcours balisés et observer un quotidien sans mise en scène touristique."
+ ],
+ "conseils": [
+  "Les données dont nous disposons ne mentionnent ni lieux, ni adresses, ni horaires précis : avant de partir, renseignez-vous auprès de sources locales ou d'un contact sur place pour savoir ce qui est ouvert et accessible.",
+  "Privilégiez la saison sèche, de juin à août, où les précipitations sont presque nulles : les déplacements à pied et les activités en extérieur y sont bien plus confortables.",
+  "Évitez de programmer vos sorties en novembre, le mois le plus arrosé, avec en moyenne 142 mm de pluie.",
+  "De mai à octobre, les maxima avoisinent ou dépassent 30 °C : planifiez les activités extérieures tôt le matin ou en fin de journée.",
+  "Prévoyez des vêtements légers et respirants, ainsi qu'une protection solaire, la chaleur étant présente toute l'année.",
+  "De octobre à avril, les pluies sont fréquentes et parfois abondantes : emportez un imperméable et des chaussures qui supportent l'eau.",
+  "Les données ne précisent pas le nombre de jours de pluie : appuyez-vous donc sur les cumuls mensuels pour anticiper vos journées.",
+  "Avec un niveau de prix près de moitié moindre qu'en France, un budget plus souple que chez vous suffit en général, mais vérifiez les tarifs réels une fois sur place."
+ ],
+ "a_eviter": [
+  "Venir en novembre sans plan B : c'est le mois le plus pluvieux des données, avec 142 mm en moyenne.",
+  "Sortir en pleine chaleur de l'après-midi : toute l'année, les températures maximales tournent autour de 28 à 31 °C.",
+  "Compter sur des informations précises sur des lieux ou des horaires avant d'arriver : les données disponibles n'en contiennent pas.",
+  "Calquer votre budget sur les prix français sans rien vérifier : le niveau général est plus bas, mais les tarifs réels se constatent sur place."
+ ],
+ "quand_partir": "La saison sèche, de juin à août, est la période la plus favorable, avec des cumuls de pluie compris entre 0 et 6 mm par mois. Mai, qui affiche les maxima les plus élevés de l'année (30,8 °C), et septembre, avec 32 mm de pluie, restent des mois secs mais très chauds. Novembre à mars concentrent l'essentiel des pluies, soit environ 70 % du total annuel.",
+ "un_jour": [
+  "Matin : partir tôt, avant la chaleur, pour une première marche à pied dans le centre de la ville, qui compte environ 21 000 habitants.",
+  "Fin de matinée : flâner dans les rues et observer la vie quotidienne, en repérant sur place les lieux qui vous intéressent.",
+  "Midi : faire une pause à l'ombre pendant les heures les plus chaudes, les maxima dépassant généralement 28 °C.",
+  "Fin d'après-midi : reprendre la marche ou sortir de nouveau, lorsque la température baisse, pour profiter de la lumière du soir."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis une première découverte à pied du centre en fin de journée, lorsque la chaleur diminue.",
+  "Jour 2 : journée consacrée aux quartiers et aux lieux repérés avec des habitants ou un contact sur place, en privilégiant les heures fraîches du matin.",
+  "Jour 3 : matinée libre pour revenir sur un endroit apprécié, puis temps calme avant le départ, en gardant de la marge pour les imprévus."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec l'imprévu et l'absence de repères touristiques balisés, qui apprécie une ville de taille modeste et un budget allégé.",
+ "date": "2026-12-09T23:24:09Z",
+ "modele": "claude-haiku-5-5"
+}

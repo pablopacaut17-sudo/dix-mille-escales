@@ -1,0 +1,42 @@
+{
+ "accroche": "Fondée en 1070 par le roi Olaf III, Bergen a été capitale du royaume de Norvège jusqu'en 1299, et elle reste une ville portuaire ouverte sur les fjords. Entre halle médiévale, musées variés, funiculaires vers les hauteurs et cafés, elle invite à la flânerie.",
+ "pourquoi": [
+  "Une histoire médiévale visible sur place, avec Håkonshallen, la grande halle construite vers 1260, et le donjon Rosenkrantztårnet.",
+  "Des musées très différents les uns des autres, du Norges Fiskerimuseum à l'aquarium Akvariet i Bergen, en passant par Gamle Bergen et le Buekorpsmuseet.",
+  "Une ville entourée de fjords, que l'on peut voir depuis les hauteurs par le Fløibanen ou l'Ulriksbanen, ou depuis l'eau avec Fjordsightseeing.",
+  "Une vie culturelle portée par l'université et les galeries, comme Galleri Allmenningen, Galleri Geo ou Rasmus Meyers samlinger.",
+  "Une offre variée de cafés et de pubs, de Godt Brød au Pingvinen, pour prolonger les journées."
+ ],
+ "conseils": [
+  "Le centre historique correspond au bydel de Bergenhus, qui compte environ 35 000 habitants ; c'est là que se trouvent Håkonshallen et la Bergenhus festning, à regrouper dans une même matinée.",
+  "Les Bergenois raisonnent souvent en strøk, quartiers traditionnels qui portent le nom d'anciens domaines agricoles. Les entendre citer aide à comprendre les conversations locales.",
+  "Les prix sont environ 19 % plus élevés qu'en France, selon l'indice fourni : prévoyez un budget en conséquence, surtout pour la restauration.",
+  "Emportez un vêtement imperméable : les mois les plus arrosés sont décembre, novembre et octobre.",
+  "Le Fløibanen et l'Ulriksbanen mènent vers les hauteurs de la ville. Vérifiez leurs horaires avant de partir, car ce guide ne les indique pas.",
+  "Le restaurant Escalón existe à Veiten comme à Fløien : si vous montez au Fløien, vous pouvez y dîner sur place.",
+  "Pour voir les fjords, Fjordsightseeing propose des excursions. Renseignez-vous sur les départs et les tarifs avant de réserver.",
+  "Le Bryggens museum et l'Escape Bryggen sont à associer à une visite du quartier historique du port, qui se parcourt facilement à pied.",
+  "Le Magic Ice Bar et l'Escalón sont des options plus festives à intégrer à une soirée, en complément des pubs comme Roll & Rock."
+ ],
+ "a_eviter": [
+  "Partir sans protection contre la pluie, surtout entre octobre et décembre, les mois les plus humides.",
+  "Préparer un budget identique à celui de la France : les prix sont nettement plus élevés, notamment pour manger.",
+  "Ignorer les horaires des funiculaires et des excursions en fjord, qu'il faut vérifier sur place.",
+  "Se repérer uniquement avec les huit bydeler administratifs : les habitants utilisent surtout les strøk, plus parlants au quotidien."
+ ],
+ "quand_partir": "Les températures moyennes maximales vont de -0,1 °C en janvier à 17,4 °C en juillet, qui est le mois le plus doux, suivi d'août à 16,7 °C. Les précipitations sont les plus faibles en mai, avec 141 mm, et les plus fortes en décembre, avec 319 mm. Le printemps et l'été offrent donc les conditions les plus agréables pour marcher et monter aux hauteurs.",
+ "un_jour": [
+  "Matin : visite de Håkonshallen et du Rosenkrantztårnet, deux témoins du Moyen Âge, puis de la Bergenhus festning.",
+  "Midi : déjeuner au Godt Brød, ou au Café Opera si vous préférez une pause plus calme.",
+  "Après-midi : montée en Fløibanen jusqu'aux hauteurs, avec vue sur la ville et les fjords, puis visite du Gamle Bergen.",
+  "Soirée : dîner à l'Escalón Fløien, avant de finir au Pingvinen ou au Roll & Rock."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Håkonshallen, Rosenkrantztårnet, Bergenhus festning et Bryggens museum, puis un café au Dromedar kaffebar.",
+  "Jour 2 : musées. Norges Fiskerimuseum, Bergen Sjøfartsmuseum, Buekorpsmuseet, Rasmus Meyers samlinger et Universitetsmuseet i Bergen, en alternant avec les galeries du centre.",
+  "Jour 3 : hauteurs et fjords. Fløibanen ou Ulriksbanen le matin, une excursion avec Fjordsightseeing si le temps le permet, puis Damsgård hovedgård et une dernière soirée dans un pub."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de musées et de paysages de fjords, qui accepte la pluie et un budget plus élevé qu'en France.",
+ "date": "2026-12-08T00:53:23Z",
+ "modele": "claude-haiku-5-5"
+}

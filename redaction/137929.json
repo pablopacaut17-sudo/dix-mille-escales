@@ -1,0 +1,42 @@
+{
+ "accroche": "Dārān est une petite ville iranienne d'environ 20 000 habitants, où l'on peut flâner de parc en parc et s'arrêter dans des cafés et restaurants de quartier. Entre espaces verts, un sommet à gravir et un lieu de mémoire, elle se découvre à un rythme paisible.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, où l'on prend le temps de regarder la vie locale.",
+  "Plusieurs parcs répartis dans la ville, dont le parc Moallem (پارک معلم) et le parc du lac (پارک دریاچه).",
+  "Le sommet Tepe Shohada (تپه شهدا), à gravir pour découvrir la ville d'en haut.",
+  "Le mémorial Golestan Shohada (گلستان شهدا), un lieu de recueillement qui témoigne de la mémoire locale.",
+  "Une offre de restauration variée, des restaurants aux cafés comme Ām Hushang (ام هوشنگ) ou Khāne-ye Dustī (خانه دوستی), qui propose du bubble tea."
+ ],
+ "conseils": [
+  "Les noms des lieux ne sont disponibles ici qu'en écriture persane : montrez-les à un habitant ou à un chauffeur pour vous orienter.",
+  "Le nom « پارک معلم » apparaît deux fois dans les lieux recensés : vérifiez l'emplacement exact avant de vous déplacer.",
+  "Un parc est signalé comme en cours de construction : ne le prévoyez pas comme un espace déjà aménagé.",
+  "Le parc شقایق (Shaqayeq) et le parc du lac se prêtent bien à une pause au calme en fin d'après-midi.",
+  "En été, les maxima moyens dépassent 30 °C de juin à septembre : privilégiez les matinées et la fin de journée pour les parcs et la montée au sommet.",
+  "Pour déjeuner, le Khāne-ye Moʿallem (خانه معلم) et le Tālār Tarnom (تالار ترنم) figurent parmi les restaurants recensés.",
+  "Les horaires et les tarifs ne sont pas renseignés ici : vérifiez-les sur place avant de vous déplacer.",
+  "En hiver, les maxima tournent autour de 4 à 6 °C en janvier et février : prévoyez des couches chaudes."
+ ],
+ "a_eviter": [
+  "Visiter en plein été à midi, quand les maxima moyens atteignent 31 à 33 °C, sans protection contre le soleil.",
+  "Venir en décembre ou en janvier avec une garde-robe légère, les maxima moyens restant autour de 4 à 6 °C.",
+  "Se fier à un nom de lieu sans l'écriture persane, surtout pour les noms qui se répètent.",
+  "Compter sur le parc en construction comme espace déjà ouvert et aménagé.",
+  "Partir en avril sans parapluie : c'est le mois le plus arrosé, avec 45 mm de pluie en moyenne."
+ ],
+ "quand_partir": "Mai et octobre sont les mois les plus agréables : les maxima moyens sont de 22,7 °C en mai et 20 °C en octobre, avec respectivement 15 et 13 mm de pluie. Août est le mois le plus sec (0 mm), mais il est aussi très chaud, avec des maxima moyens de 31,3 °C. Janvier et février sont les mois les plus froids, avec des maxima moyens de 4 à 6 °C.",
+ "un_jour": [
+  "Matin : promenade dans le parc Moallem (پارک معلم).",
+  "Midi : déjeuner au Khāne-ye Moʿallem (خانه معلم), restaurant.",
+  "Après-midi : montée au sommet Tepe Shohada (تپه شهدا), puis visite du mémorial Golestan Shohada (گلستان شهدا).",
+  "Fin de journée : détente au parc du lac (پارک دریاچه), puis café à Ām Hushang (ام هوشنگ)."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs du centre, dont le parc Moallem (پارک معلم) et le parc شقایق, avec une pause au Tālār Tarnom (تالار ترنم) pour le déjeuner.",
+  "Jour 2 : matinée sur le sommet Tepe Shohada (تپه شهدا), après-midi au mémorial Golestan Shohada (گلستان شهدا), dîner au Khāne-ye Moʿallem (خانه معلم).",
+  "Jour 3 : fin de matinée au parc du lac (پارک دریاچه), pause bubble tea au Khāne-ye Dustī (خانه دوستی), et dîner à Ātish (آتیش)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux et patient, qui apprécie les petites villes, les parcs et la vie de quartier, et qui accepte de se faire aider pour lire les noms en persan.",
+ "date": "2026-12-09T23:56:46Z",
+ "modele": "claude-haiku-5-5"
+}

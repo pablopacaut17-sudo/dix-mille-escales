@@ -1,0 +1,43 @@
+{
+ "accroche": "Blackheath s'organise autour de The Heath, un jardin public du sud-est de Londres à la frontière des boroughs de Lewisham et de Greenwich. Entre promenades, musées consacrés à la marine et à l'astronomie, et tables très variées, le quartier se visite au rythme qu'on lui donne.",
+ "pourquoi": [
+  "Le jardin public The Heath donne son nom au quartier et sert de point de départ naturel à la promenade.",
+  "Plusieurs musées se trouvent dans un même secteur, dont le Cutty Sark, la Queen's House, le National Maritime Museum et le Fan Museum.",
+  "Le méridien de Greenwich traverse la partie ouest de Blackheath, ce qui permet de voir de près une référence géographique bien connue.",
+  "Le Village, point central du quartier, est partagé entre deux districts, ce qui donne accès à deux secteurs administratifs à explorer à pied.",
+  "La liste des adresses couvre des registres variés, du pub au restaurant vietnamien en passant par les cafés, ce qui permet de manger autrement d'un jour à l'autre."
+ ],
+ "conseils": [
+  "Le Village est le centre de Blackheath : commencez-y votre visite pour vous repérer entre les deux districts.",
+  "Commencez par The Heath, qui structure les déplacements dans le quartier et ses environs.",
+  "Prévoyez un budget un peu plus large qu'en France : l'indice fourni place les prix environ 16 % au-dessus du niveau français.",
+  "Pour un pie and mash, adressez-vous à Goddards at Greenwich ; pour du fish and chips ou un pie dans un cadre de pub, The Ashburnham Arms figure dans la liste.",
+  "Pour un repas à l'anglaise, Bill's est une option directe ; pour une pause café, The Coffee Studio, The Waiting Room et Costa sont cités.",
+  "Pour la cuisine vietnamienne, Pho et Cafe Green sont les deux adresses indiquées ; pour les sushis, The Sushi Co et Sticks'n'Sushi.",
+  "La liste compte beaucoup d'enseignes de restauration rapide : si vous voulez goûter à la cuisine locale, privilégiez les pubs, cafés et restaurants indépendants.",
+  "La Ben Oakley Gallery et The Fan Museum se prêtent bien à une visite plus lente, à intercaler entre deux déplacements plus longs.",
+  "Vérifiez la météo avant de partir : octobre est le mois le plus arrosé, avec 88 mm de pluie répartis sur 13 jours."
+ ],
+ "a_eviter": [
+  "Partir en automne sans imperméable : octobre cumule 88 mm de pluie sur 13 jours.",
+  "Enchaîner tous les lieux à voir en une seule journée : la liste en compte huit, dont plusieurs musées qui demandent du temps.",
+  "Choisir ses repas uniquement parmi les enseignes de restauration rapide, très nombreuses dans la liste.",
+  "Se fier aux prix français : l'indice fourni place le niveau des prix environ 16 % au-dessus de la France.",
+  "Oublier que le Village est partagé entre deux districts, ce qui peut compliquer les repères si l'on pense être dans un seul."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juillet (23,0 °C de maximale moyenne) et août (22,8 °C), et janvier est le mois le plus froid (7,4 °C). Avril et août sont les mois où il pleut le moins, avec respectivement 38 mm et 40 mm, tandis qu'octobre est le plus pluvieux.",
+ "un_jour": [
+  "Promenade dans The Heath, le jardin public qui donne son nom au quartier.",
+  "Déjeuner au Village, point central de Blackheath, ou pie and mash chez Goddards at Greenwich.",
+  "Visite de la Queen's House et du National Maritime Museum.",
+  "Découverte du Cutty Sark, puis dîner à The Ashburnham Arms."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du quartier, avec The Heath, le Village, puis dîner chez Pho ou Cafe Green pour la cuisine vietnamienne.",
+  "jour 2 : les musées de Greenwich, avec le Cutty Sark, l'Observatoire royal de Greenwich, la Queen's House et le National Maritime Museum, et un déjeuner à Bill's.",
+  "jour 3 : patrimoine et galeries, avec le Painted Hall, l'Old Royal Naval College Visitor Centre, The Fan Museum et la Ben Oakley Gallery, puis une pause au The Coffee Studio."
+ ],
+ "pour_qui": "Ce quartier plaira surtout aux voyageurs qui aiment alterner promenades dans un espace vert, visites de musées et tables variées, avec un budget un peu plus confortable qu'en France.",
+ "date": "2026-12-09T21:49:02Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Timachiovsk, centre administratif du raïon Timachiovski dans le kraï de Krasnodar, est née d'un village cosaque fondé en 1794 au bord de la Kirpili. Ses écoles, son bureau de poste, sa gare et ses mémoriaux racontent une histoire de province russe qui se découvre à pied, sans itinéraire pressé.",
+ "pourquoi": [
+  "Son histoire commence avec un village cosaque fondé en 1794, et les étapes de sa croissance (première école en 1874, bureau de poste en 1912, gare en 1914) offrent un fil conducteur pour la visite.",
+  "Ville d'un peu plus de 53 000 habitants en 2013, elle offre une vie urbaine à taille modeste, loin des circuits touristiques habituels.",
+  "Plusieurs mémoriaux et monuments, dont le monument aux vétérans de la guerre d'Afghanistan et un mémorial dédié à Pouchkine, jalonnent la ville.",
+  "Une vingtaine d'adresses où manger et boire, entre cuisine régionale, pizzerias et pubs, permettent de goûter la vie locale.",
+  "Le niveau des prix y est, selon l'indice disponible, d'environ 0,46 celui de la France, ce qui rend le séjour peu coûteux."
+ ],
+ "conseils": [
+  "Les noms des lieux et des établissements sont donnés en russe : notez leur graphie cyrillique pour les demander sur place ou les repérer sur une carte.",
+  "La ville a été occupée pendant la Seconde Guerre mondiale puis en grande partie brûlée lors de la retraite allemande ; les lieux de mémoire appellent une visite recueillie.",
+  "L'ancien bâtiment de l'école, premier établissement ouvert en 1874, se prête à une visite reliée à l'histoire de la ville.",
+  "Pour la cuisine régionale, #Двор et Юг sont signalés comme adresses à essayer ; Вареничная est référencée pour les plats régionaux.",
+  "Pour une pause rapide ou une pizza sans façon, Додо Пицца et Жар пицца sont dans la liste des adresses recensées.",
+  "Pour un verre le soir, Пивбар 1, Телега et Пиво Юга sont des bars et pubs à essayer.",
+  "Le parc Снежинка est une bonne option pour une promenade entre deux visites.",
+  "Les horaires des établissements et des lieux ne figurent pas dans mes données : vérifiez-les sur place avant de partir.",
+  "Si vous ne lisez pas le russe, préparez une liste des noms en cyrillique, ou utilisez une application de traduction pour les menus et les panneaux."
+ ],
+ "a_eviter": [
+  "Limiter son programme à une seule adresse pour les repas, alors que la liste en propose une vingtaine.",
+  "Venir en plein hiver sans préparation : en janvier, la température maximale moyenne n'atteint que 3,5 °C.",
+  "Traiter les mémoriaux comme de simples décors, alors que la ville a connu l'occupation, les destructions et un massacre de Juifs en août 1942.",
+  "Organiser une journée en plein après-midi de juillet ou d'août, quand les maxima moyens dépassent 32 °C.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, faute de données fiables sur ce point."
+ ],
+ "quand_partir": "Les mois de transition sont les plus agréables : mai, avec un maximum moyen de 24,1 °C et 52 mm de pluie, et septembre, avec 26,4 °C et 41 mm. Juillet et août dépassent 32 °C en moyenne, août étant toutefois le mois le moins pluvieux avec 31 mm. Janvier et février, avec des maxima autour de 4 à 5 °C, sont les mois les plus froids.",
+ "un_jour": [
+  "Matin : visite de la gare, mise en service en 1914 sur la ligne Primorsko-Akhtarsk - Ekaterinodar, puis du mémorial Паровоз Су215-50.",
+  "Fin de matinée : visite du Музей семьи Степановых, l'un des musées de la ville.",
+  "Déjeuner à #Двор ou Юг, deux adresses classées dans la cuisine régionale.",
+  "Après-midi : promenade au parc Снежинка, puis recueillement devant le monument aux vétérans de la guerre d'Afghanistan et le Вечный Огонь.",
+  "Soirée : verre à Пиво Юга ou Пивбар 1."
+ ],
+ "trois_jours": [
+  "jour 1 : centre et histoire locale. Visite du Музей семьи Степановых, puis de l'ancien bâtiment de l'école, et des mémoriaux Бывшее Здание школы et А.С. Пушкину. Dîner à Вареничная.",
+  "jour 2 : mémoire et monuments. Matinée consacrée aux mémoriaux Попко, Епестиния Фёдоровна Степановна, Ленин, à la пушка et au Вечный Огонь. Après-midi au monument aux vétérans de la guerre d'Afghanistan. Soirée à Телега ou Пиво ЮГА.",
+  "jour 3 : gare et détente. Visite de la gare et du mémorial Паровоз Су215-50, puis promenade au parc Снежинка. Déjeuner à Юг, et pause café à Милан ou Час-Пик avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de vie de province russe, qui aime flâner dans une petite ville, lire les mémoriaux et prendre son temps dans les cafés, plutôt que de chercher les grands sites.",
+ "date": "2026-12-09T12:06:46Z",
+ "modele": "claude-haiku-5-5"
+}

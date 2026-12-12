@@ -1,0 +1,44 @@
+{
+ "accroche": "Rāvu est une petite ville indienne d'environ 36 000 habitants, où l'on vient plutôt pour flâner et prendre le temps que pour cocher une liste de monuments. Ses repères sont simples : une porte de ville, quelques adresses où manger et un coût de la vie nettement plus bas qu'en France.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 36 000 habitants, où l'on se repère vite à pied.",
+  "La Silicon City Gate, une porte de ville qui sert de point de repère et de première image de la ville.",
+  "Une sélection d'adresses variées, de la restauration rapide à la pizza jusqu'aux restaurants et aux cafés.",
+  "Un niveau de prix d'environ 30 % de celui de la France, ce qui permet un budget modéré.",
+  "Une saison sèche et relativement douce de novembre à février, propice aux balades."
+ ],
+ "conseils": [
+  "Privilégiez novembre à février : ce sont les mois les plus doux et les moins arrosés, avec 12 mm de pluie ou moins par mois.",
+  "Évitez la période de mousson : de juin à septembre, les cumuls de pluie dépassent 125 mm par mois, avec un pic de 288 mm en juillet.",
+  "De mars à mai, la chaleur devient forte : les températures maximales moyennes passent de 36 °C à plus de 42 °C. Sortez tôt le matin et en fin de journée.",
+  "Prenez la Silicon City Gate comme point de repère pour vous orienter, et donnez-la comme point de rendez-vous si vous voyagez à plusieurs.",
+  "Les ressources disponibles sur Rāvu sont limitées : ne partez pas avec une liste de sites à voir, mais avec l'envie de découvrir la ville au fil des rues.",
+  "Pour une pause rapide, Domino's propose de la pizza ; pour un café, le Dev Darbar est sur la liste des adresses.",
+  "Pour un déjeuner ou un dîner plus posé, Annapurna Restaurent, JAM et hul adda sont les trois restaurants à essayer.",
+  "Les horaires d'ouverture, les modes de paiement et les tarifs précis ne sont pas renseignés ici : vérifiez-les sur place avant de vous déplacer.",
+  "Emportez de l'eau et une protection solaire pour les déplacements à pied, surtout en saison chaude."
+ ],
+ "a_eviter": [
+  "Venir pendant la mousson, de juin à septembre, quand les pluies sont les plus abondantes.",
+  "Se promener en plein midi de mars à mai, lorsque les températures moyennes dépassent 36 °C.",
+  "Attendre une offre culturelle dense : seul un site est recensé à ce jour.",
+  "Arriver avec des attentes de grande métropole indienne : Rāvu est une petite ville.",
+  "Partir sans avoir vérifié les horaires des restaurants et cafés, qui ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus agréables : les températures maximales moyennes restent entre 27,8 °C et 31,7 °C, avec très peu de pluie. Les mois de juin à septembre concentrent l'essentiel des précipitations, tandis que mars à mai sont les plus chauds.",
+ "un_jour": [
+  "Le matin, rendez-vous à la Silicon City Gate, de préférence tôt, avant que la chaleur ne monte.",
+  "Déjeuner à Annapurna Restaurent ou chez JAM, selon l'envie.",
+  "Prendre un café au Dev Darbar pour une pause au milieu de la journée.",
+  "Flâner à pied dans les rues autour de la porte, en gardant la Silicon City Gate comme repère.",
+  "Dîner à hul adda, puis, si besoin d'un repas rapide, passer par Domino's."
+ ],
+ "trois_jours": [
+  "Jour 1 : Arrivée, découverte de la Silicon City Gate en début de journée, puis déjeuner à Annapurna Restaurent et premier café au Dev Darbar pour prendre la mesure de la ville.",
+  "Jour 2 : Journée libre pour marcher sans itinéraire fixe, avec un déjeuner chez JAM et un dîner à hul adda ; prévoir de revenir à la porte à un autre moment de la journée pour la voir sous un autre jour.",
+  "Jour 3 : Matinée tranquille, dernier café au Dev Darbar, puis repas final dans l'un des restaurants non encore essayés, et un passage par Domino's si l'on cherche une option rapide avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, à l'aise avec les petites villes peu touristiques, qui aime flâner et qui cherche un séjour à petit budget.",
+ "date": "2026-12-09T16:00:41Z",
+ "modele": "claude-haiku-5-5"
+}

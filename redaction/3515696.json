@@ -1,0 +1,43 @@
+{
+ "accroche": "Teziutlán est une ville mexicaine d'environ 103 500 habitants, où les parcs et les cafés rythment la vie quotidienne. Elle se découvre à pied, au rythme de ses espaces verts et de ses adresses de restauration et de bars.",
+ "pourquoi": [
+  "Ville mexicaine de taille moyenne, avec ses parcs, ses cafés et ses bars, pour observer la vie locale sans programme trop chargé.",
+  "Une série d'espaces verts, du parc El Pinal au jardin de l'hôpital, pour flâner entre deux déplacements.",
+  "Une offre de restauration variée, des pollos ahumados aux pizzas, en passant par les cafés et les bars.",
+  "Un niveau de prix d'environ 0,7 fois celui de la France, qui rend le séjour plus léger pour le budget.",
+  "Un climat doux une grande partie de l'année, avec des maximales entre 19 et 29 °C selon les mois."
+ ],
+ "conseils": [
+  "Commencez la journée par les parcs, où l'on se déplace facilement à pied et où la matinée est agréable.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "La Cafetería del Kiosco est un bon point de départ pour une pause café au cœur de la ville.",
+  "Pour un repas simple, Pollos ahumados Flaviu's (cuisine mexicaine) et La Palapa Norteña (poulet, restauration rapide) sont deux options directes.",
+  "Italian Coffe figure deux fois dans les adresses sous deux graphies : il s'agit probablement du même établissement, à confirmer sur place.",
+  "Les bars de la ville, comme Bar Caballo Loco, Restaurant Bar Tarantinos ou Bar La Toxica, sont les bonnes adresses pour la sortie du soir.",
+  "Avec un niveau de prix inférieur à celui de la France, prévoyez un budget repas et sorties modéré.",
+  "Entre juin et octobre, les pluies sont abondantes : emportez un imperméable ou un parapluie.",
+  "Quelques mots d'espagnol faciliteront les échanges dans les cafés, les restaurants et les parcs."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans équipement adapté, surtout en septembre, le mois le plus arrosé.",
+  "Compter sur des horaires d'ouverture non vérifiés, notamment pour les cafés et les bars.",
+  "Limiter son séjour aux parcs sans goûter à la vie de café et de bar qui fait le quotidien de la ville.",
+  "Considérer la liste des adresses comme exhaustive : elle ne couvre sans doute pas toute l'offre locale."
+ ],
+ "quand_partir": "La meilleure période est de décembre à avril, quand les pluies mensuelles restent entre 32 et 52 mm et que les maximales vont de 19,5 °C à 28,5 °C. Entre juin et octobre, les précipitations deviennent nettement plus fortes, avec un pic de 276 mm en septembre.",
+ "un_jour": [
+  "Matin : promenade au Parque El Carmen puis au Parque Teziutlan.",
+  "Fin de matinée : détente au parc El Pinal et le long du Paseo de los Poetas.",
+  "Déjeuner : Restaurante La Toscana ou Restuarante La Única, selon l'envie.",
+  "Après-midi : pause café à la Cafetería del Kiosco.",
+  "Soir : verre au Cafe-Bar Retro ou au Bar Caballo Loco."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et espaces verts, avec Zona Verde, le jardin de l'hôpital et le parc El Pinal.",
+  "jour 2 : découverte culinaire, avec Pollos ahumados Flaviu's, Mi viejo Cafe, Pizzas Angelotti et Restaurante La Toscana.",
+  "jour 3 : cafés et bars, avec la Cafetería del Kiosco, Italian Coffe, Cafe-Bar Retro, Restaurant Bar Tarantinos et Bar La Toxica."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie urbaine mexicaine ordinaire, qui aime flâner dans les parcs, s'attabler dans les cafés et prendre son temps.",
+ "date": "2026-12-09T09:35:17Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Depok est une ville de la province de Java occidental, à quelques encablures de Jakarta, dont l'histoire commence avec un ancien employé de la VOC et une légende de terres partagées. Ses parcs nombreux, ses cafés étudiants et sa cuisine indonésienne du quotidien en font une étape plus intime que les grandes villes voisines.",
+ "pourquoi": [
+  "Depok est une cité d'environ 200 km², qui a acquis son autonomie administrative en 1982 puis s'est agrandie en 1999, ce qui en fait une ville récente à l'échelle de l'Indonésie.",
+  "Son histoire remonte à 1696, lorsque Cornelis Chastelein, ancien employé de la VOC, achète un terrain entre Batavia et Bogor, à l'emplacement de l'actuelle Depok.",
+  "La ville compte une grande quantité de parcs et d'espaces verts, du Taman Merdeka au Hutan Kota Palem, ce qui permet de flâner sans quitter la verdure.",
+  "L'Université d'Indonésie y est implantée, et ses campus, ses cafés et ses espaces culturels donnent à la ville une atmosphère étudiante.",
+  "Les prix y sont nettement plus bas qu'en France : l'indicateur fourni est d'environ 0,37, celui de la France servant de référence à 1."
+ ],
+ "conseils": [
+  "Pour goûter la cuisine locale, commencez par le WARJON, adresse de cuisine indonésienne simple, puis essayez le Bakso Keraton ou le Bakmi Langgara si vous voulez varier les plats.",
+  "Les cafés du campus ont un vrai rôle de lieu de vie : le Tomorro Coffee FISIP UI et le Twin House FISIP UI sont de bons endroits pour s'asseoir et observer la vie locale.",
+  "Le Kopi Bajawa Flores Depok propose une carte régionale axée sur le café, idéal si vous aimez découvrir les cafés d'autres îles de l'archipel.",
+  "Les parcs sont nombreux et petits : composez votre itinéraire d'un parc à l'autre plutôt que de chercher un grand site unique.",
+  "Le Saji Resto & Cafe offre une carte très large, entre cuisine indonésienne, japonaise et pizzas, pratique si vous voyagez avec quelqu'un qui n'aime pas la cuisine locale au quotidien.",
+  "Depok étant une ville où l'on se déplace beaucoup d'un quartier à l'autre, prévoyez du temps de trajet entre les lieux plutôt que de les enchaîner trop serrés.",
+  "Vérifiez sur place les horaires d'ouverture du musée d'anatomie de la faculté de médecine et de la galerie Saung Palakali Creative ART avant de vous y rendre.",
+  "Pour un moment calme, le Taman Situ Rawa Besar et le parc Hutan Kota Palem sont des lieux où prendre le temps de marcher loin du trafic."
+ ],
+ "a_eviter": [
+  "Viser Depok uniquement pour ses monuments : la ville compte peu de sites historiques signalés dans les faits, son intérêt tient surtout aux parcs, aux cafés et au quotidien local.",
+  "Prévoir de sortir en pleine chaleur de l'après-midi, les températures maximales dépassent souvent 30 °C toute l'année.",
+  "Ignorer la saison des pluies : de novembre à mars, les précipitations sont abondantes et réparties sur près de 27 jours par mois.",
+  "Confondre la légende du testament de Chastelein avec un fait historique établi : la libération des esclaves par testament reste une légende, non attestée dans les sources fournies."
+ ],
+ "quand_partir": "Les mois de juillet et août sont les plus secs, avec environ 100 mm de pluie et une quinzaine de jours pluvieux, ce qui les rend les plus favorables. Les températures maximales restent cependant élevées, autour de 32 °C, et octobre est le mois le plus chaud avec 33,1 °C. La saison des pluies s'étend de novembre à mars, avec les mois de janvier et décembre les plus arrosés.",
+ "un_jour": [
+  "Matin : commencez par le parc Alun-Alun Kota Depok, espace central de la ville, pour prendre le rythme local.",
+  "Midi : déjeunez au WARJON, cuisine indonésienne simple et familière.",
+  "Après-midi : visitez le Taman Bhinneka Tunggal Ika FISIP UI, puis le Musée d'anatomie de la faculté de médecine de l'Université d'Indonésie, si ses horaires le permettent.",
+  "Fin de journée : détendez-vous au Taman Situ Rawa Besar, puis prenez un café au Tomorro Coffee FISIP UI."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le parc Alun-Alun Kota Depok, le parc Taman Merdeka et le Tugu Gong Sibolong, suivis d'un dîner au Bakso Keraton.",
+  "Jour 2 : journée sur le campus et les espaces culturels, avec le Taman Bhinneka Tunggal Ika FISIP UI, le Wood de l'Université d'Indonésie, la galerie Saung Palakali Creative ART, puis un café au Twin House FISIP UI.",
+  "Jour 3 : détente dans la nature avec le Hutan Kota Palem et le Taman Situ Rawa Besar, puis déjeuner au Saji Resto & Cafe et dernier café au Kopi Bajawa Flores Depok."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien urbain indonésien, qui aime les parcs, les cafés et la cuisine locale, et qui cherche une étape calme et peu touristique près de Jakarta.",
+ "date": "2026-12-02T08:57:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Rūdehen compte environ 28 500 habitants et se découvre à un rythme tranquille, entre parcs, cafés et restaurants de quartier. C'est une ville où l'on vient flâner et manger simplement, loin des itinéraires standard.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui se visite sans programme trop chargé et permet de voir la vie quotidienne de ses habitants.",
+  "Plusieurs parcs à découvrir : بوستان چشمه, پارک معلم, پارک پرچم et بام رودهن (محمد داغی), autant d'étapes pour une pause au calme.",
+  "Un mémorial, la مقبره شهدای گمنام, lieu de recueillement qui mérite d'être visité avec le respect qui convient.",
+  "Une restauration variée, des cafés aux restaurants traditionnels, en passant par les kebabs et les spécialités à base de tête et de pieds (کله پاچه, پاچه).",
+  "Des tables très différentes les unes des autres, des sélfs universitaires aux maisons de cuisine traditionnelle (سفره خانه سنتی), pour goûter la cuisine locale à petit prix."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en persan : notez-les dans cette écriture ou montrez-les à votre interlocuteur pour éviter les malentendus.",
+  "Pour une pause simple et rapide, les sélfs (سلف) des établissements universitaires et central sont une option pratique, à vérifier sur place.",
+  "Les adresses spécialisées en کله پاچه ou en پاچه, سیراب, بناگوش se découvrent mieux en commandant une seule spécialité pour commencer.",
+  "Les cafés sont nombreux et conviennent aux pauses entre deux visites ; choisissez-en un près du parc où vous vous trouvez.",
+  "Les parcs offrent le meilleur cadre pour une pause : privilégiez-les tôt le matin ou en fin de journée, en dehors de la chaleur de l'été.",
+  "Entre juin et août, les maximales dépassent 36 °C sans pluie : prévoyez chapeau, bouteille d'eau et une sieste à l'ombre.",
+  "Au printemps et en hiver, les pluies sont fréquentes, surtout en mars : emportez un vêtement imperméable et un parapluie.",
+  "Les horaires d'ouverture des restaurants, cafés, parcs et du mémorial ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Au mémorial, adoptez une tenue sobre et un comportement discret, comme dans tout lieu de mémoire."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi d'été, lorsque les températures atteignent leur maximum entre juin et août.",
+  "Partir sans protection contre la pluie en mars, mois le plus arrosé, ou en hiver, lorsque les jours de pluie sont nombreux.",
+  "Compter sur l'anglais dans les restaurants de quartier : une bonne partie des enseignes et des cartes sont en persan.",
+  "Traiter le mémorial comme un simple décor pour des photos, sans prendre en compte son caractère de recueillement.",
+  "Vouloir tout voir en une seule journée : les cinq parcs et les nombreuses tables se découvrent mieux en prenant son temps."
+ ],
+ "quand_partir": "Les normales favorisent avril-mai et octobre, avec des maximales entre environ 25 et 30 °C et peu de pluie. De juin à août, la chaleur est forte, avec plus de 36 °C et aucune pluie, ce qui impose de sortir tôt ou tard dans la journée. De décembre à mars, il fait plus frais (maximales entre environ 10 et 18 °C) et les jours de pluie sont plus nombreux, mars étant le mois le plus arrosé.",
+ "un_jour": [
+  "Matin : promenade au بوستان چشمه (parc), pour commencer la visite dans le calme.",
+  "Midi : déjeuner au رستوران سنتی جوان, restaurant traditionnel de la ville.",
+  "Après-midi : visite du مقبره شهدای گمنام (mémorial), lieu de recueillement à aborder avec respect.",
+  "Fin de journée : détente au پارک پرچم (parc), puis pause au کافه صاحبقرانیه.",
+  "Soirée : dîner au طباخی مجید ou au کره کباب کارینو, selon votre envie de spécialités ou de kebab."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au بوستان چشمه, déjeuner au رستوران سنتی جوان, après-midi au پارک معلم et pause au کافه آروما.",
+  "Jour 2 : visite du مقبره شهدای گمنام le matin, déjeuner au سفره خانه سنتی کارن, puis promenade au پارک پرچم en fin de journée.",
+  "Jour 3 : découverte du بام رودهن (محمد داغی) (parc), déjeuner au رستوران آقایی ou au رستوران قلمستان, et dîner au کافه رستوران تعطیلات pour goûter pizzas et plats persans."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne iranienne, qui aime flâner dans les parcs, prendre le temps dans les cafés et goûter une cuisine simple, plus qu'il ne recherche les grands monuments.",
+ "date": "2026-12-09T17:46:39Z",
+ "modele": "claude-haiku-5-5"
+}

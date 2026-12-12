@@ -1,0 +1,42 @@
+{
+ "accroche": "Kotu, ville gambienne d'environ 19 600 habitants, se découvre d'abord à table : les adresses recensées couvrent des cuisines africaine, libanaise, indienne, italienne, chinoise et américaine. Les prix y sont nettement inférieurs à ceux de la France, ce qui permet de multiplier les essais.",
+ "pourquoi": [
+  "Une cuisine très variée pour une ville de cette taille, avec une vingtaine d'adresses allant des plats africains aux spécialités libanaises, indiennes ou chinoises.",
+  "Un niveau de prix qui allège le budget : l'indicateur fourni place Kotu à 0,326 par rapport à la France.",
+  "Une halte verte avec le Private park, le seul lieu à visiter recensé dans les données.",
+  "Une saison sèche bien marquée, de novembre à mai, avec des pluies faibles pour organiser ses journées.",
+  "Des pauses gourmandes, comme l'Elidi's Coffee & Bar, pour les cafés, les gâteaux et les petits-déjeuners."
+ ],
+ "conseils": [
+  "Commencez la journée à l'Elidi's Coffee & Bar, adresse répertoriée pour le café, les gâteaux et le petit-déjeuner.",
+  "Pour un repas local, Darboe, Homeway Restaurant et African Queen proposent une cuisine africaine.",
+  "Pour changer de registre, Jewel of India (indienne), Olivia ou Al Rawshe Lebanese Restaurant (libanaises) et Tao (chinoise) couvrent d'autres horizons.",
+  "Pour les grillades et les burgers, Green Mamba et Jay's sont les deux adresses à retenir.",
+  "Pour une pizza, Macezars et Gusto sont proposés ; Gusto mentionne la pizza italienne.",
+  "Ashu's Restaurant figure deux fois dans la liste : confirmez sur place l'adresse que vous cherchez.",
+  "Les données ne donnent ni adresses détaillées ni horaires : vérifiez-les auprès de votre hébergement avant de vous déplacer.",
+  "Prévoyez un imperméable de juillet à septembre, période où les pluies sont les plus abondantes."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans précaution : juillet, août et septembre cumulent environ 680 mm de pluie.",
+  "Vous attendre à une offre de visites étoffée : les faits ne recensent qu'un seul lieu à voir.",
+  "Supposer qu'un restaurant est ouvert à n'importe quelle heure, faute d'horaires disponibles dans les données.",
+  "Confondre les doublons de la liste : Ashu's Restaurant apparaît deux fois, sans précision supplémentaire."
+ ],
+ "quand_partir": "De novembre à mai, les précipitations mensuelles restent entre 2 et 16 mm, ce qui fait de cette période la plus confortable pour se promener. Les températures maximales moyennes oscillent entre 26 et 30 °C toute l'année, avec un pic en octobre et novembre (29,5 à 29,8 °C). De juillet à septembre, les pluies deviennent nettement plus fortes, jusqu'à 290 mm en août.",
+ "un_jour": [
+  "Petit-déjeuner à l'Elidi's Coffee & Bar, pour un café et une part de gâteau.",
+  "Matinée au Private park.",
+  "Déjeuner à Darboe ou Homeway Restaurant, pour une cuisine africaine.",
+  "Pause glacée à Ice land.",
+  "Dîner chez Green Mamba pour les grillades, ou à Jewel of India pour la cuisine indienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à l'Elidi's Coffee & Bar, visite du Private park, puis dîner chez Green Mamba.",
+  "Jour 2 : déjeuner à African Queen ou Darboe, après-midi libre, pause à Ice land.",
+  "Jour 3 : repas chez Tao ou Olivia pour changer de cuisine, puis pizza à Macezars ou Gusto."
+ ],
+ "pour_qui": "Le voyageur gourmand et attentif à son budget, pour qui la table est le principal centre d'intérêt du séjour.",
+ "date": "2026-12-10T00:12:30Z",
+ "modele": "claude-haiku-5-5"
+}

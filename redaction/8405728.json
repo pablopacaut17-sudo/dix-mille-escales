@@ -1,0 +1,41 @@
+{
+ "accroche": "Lirang est une petite ville chinoise d'environ 20 000 habitants, où les étés chauds et très pluvieux contrastent avec des hivers doux et secs. Les prix y sont nettement plus bas qu'en France, ce qui en fait une étape abordable pour qui aime sortir des circuits habituels.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, loin de l'affluence des grandes métropoles.",
+  "Des prix sensiblement inférieurs à ceux de la France : selon l'indice disponible, ils atteignent environ 62 % du niveau français.",
+  "Des hivers doux et secs, avec moins de 20 mm de pluie par mois en décembre et en janvier.",
+  "Une occasion d'observer la vie quotidienne d'une cité de province chinoise, sans le rythme d'une métropole."
+ ],
+ "conseils": [
+  "Les données dont nous disposons ne citent aucun site précis, aucune adresse ni horaire : renseignez-vous auprès de sources récentes et locales avant de partir.",
+  "En juillet, la température moyenne des maximales atteint 31,1 °C : planifiez les sorties à pied le matin ou en fin de journée.",
+  "De mai à septembre, les cumuls mensuels dépassent 140 mm : emportez un vêtement de pluie et un parapluie.",
+  "En janvier, les maximales moyennes ne dépassent pas 9,5 °C : prévoyez un manteau chaud et des couches superposables.",
+  "Avec des prix à environ 62 % du niveau français, le budget reste modéré, mais gardez une marge pour les imprévus.",
+  "Dans une ville de cette taille, l'offre d'hébergement et de transport peut être plus limitée : il est prudent de réserver à l'avance.",
+  "Consultez les prévisions météo locales la veille de chaque sortie, car les moyennes ne renseignent pas sur le nombre exact de jours de pluie.",
+  "Prévoyez une journée de réserve dans votre programme pour vous adapter aux conditions du moment."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans protection contre la chaleur et la pluie, qui se combinent de mai à septembre.",
+  "Compter sur une offre touristique très dense : la ville compte environ 20 000 habitants.",
+  "Planifier des excursions extérieures en juin, le mois le plus arrosé avec 190 mm de pluie.",
+  "Partir en hiver avec une garde-robe légère, alors que les maximales de janvier tournent autour de 9,5 °C.",
+  "Négliger la vérification de la météo locale avant chaque journée en extérieur."
+ ],
+ "quand_partir": "Les mois les plus confortables sont ceux où il pleut modérément et où les températures restent tempérées : mars (17,5 °C, 57 mm) et novembre (16,2 °C, 53 mm) offrent un bon compromis. L'hiver, de décembre à février, est doux et sec, avec des maximales de 9,5 à 12,4 °C. L'été, juin est le mois le plus arrosé (190 mm) et juillet le plus chaud (31,1 °C en moyenne des maximales).",
+ "un_jour": [
+  "Matin : promenade à pied dans la ville, de préférence avant la chaleur si vous voyagez en saison chaude.",
+  "Midi : déjeuner dans un établissement local, les tarifs étant nettement inférieurs à ceux pratiqués en France.",
+  "Après-midi : pause à l'abri en cas d'averse, puis reprise des visites extérieures lorsque le temps s'éclaircit.",
+  "Fin de journée : retour à l'hébergement avant la nuit, en gardant de l'énergie pour le lendemain."
+ ],
+ "trois_jours": [
+  "Jour 1 : installation, repérage du quartier où vous logez et première promenade à pied pour prendre la mesure de la taille de la ville.",
+  "Jour 2 : journée consacrée à la vie quotidienne, en fin de matinée et en fin d'après-midi, en évitant les heures les plus chaudes ou les averses.",
+  "Jour 3 : journée de souplesse, à réserver aux éventuelles activités reportées à cause de la météo, puis départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne d'une petite ville chinoise, qui accepte une offre touristique modeste et sait adapter son programme à la météo.",
+ "date": "2026-12-10T00:07:36Z",
+ "modele": "claude-haiku-5-5"
+}

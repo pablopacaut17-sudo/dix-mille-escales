@@ -1,0 +1,42 @@
+{
+ "accroche": "Munich, capitale de la Bavière, associe depuis des siècles tradition brassicole, art et foi catholique, que rappelle sa cathédrale Notre-Dame. Son nom vient des moines d'un monastère bénédictin, et la ville se découvre entre ses grands musées et ses brasseries.",
+ "pourquoi": [
+  "Ses collections d'art ancien et classique, comme l'Alte Pinakothek, la Neue Pinakothek et la Pinakothek der Moderne, sont parmi les plus renommées du monde.",
+  "Sa culture de la bière est vivante, avec des brasseries historiques, de nombreux Wirtshäuser traditionnels et des spécialités comme la Weißwurst et le Leberkäs.",
+  "Le Deutsches Museum est le plus grand musée au monde consacré aux sciences et aux techniques, et il attire plus d'un million de visiteurs par an.",
+  "Munich concilie tradition bavaroise et modernité, entre l'opéra, la Hofbräuhaus et le siège de BMW, avec la BMW Welt.",
+  "La ville se trouve non loin des Préalpes bavaroises, et le château de Nymphenburg offre une escapade élégante hors du centre."
+ ],
+ "conseils": [
+  "L'Alte Pinakothek et la Pinakothek der Moderne sont deux ensembles distincts : prévoyez du temps pour chacun plutôt que de tout enchaîner dans la même visite.",
+  "La Weißwurst, saucisse blanche cuite, est originaire de Munich (1857) et se déguste idéalement dans un Wirtshaus, avec une bonne bière de blé.",
+  "La Helles, lager pâle introduite en 1895, est la bière munichoise la plus populaire aujourd'hui, tandis que la Dunkles brune rappelle le XIXe siècle.",
+  "Méfiez-vous de la Starkbier, la bière munichoise la plus forte, dont le taux d'alcool se situe entre 6 et 9 %.",
+  "Beaucoup de Wirtshäuser disposent de petits espaces extérieurs, agréables aux beaux jours ; les plus vastes sont appelés Bierpalast.",
+  "Les Schaugewächshäuser, serres d'exposition, complètent utilement une visite des musées par temps pluvieux.",
+  "Les prix sont légèrement supérieurs à ceux de la France, avec un indice de 1,048 : gardez-en compte dans votre budget.",
+  "Les petites galeries d'art contemporain, nombreuses dans la ville, valent le détour pour qui veut dépasser les grands musées."
+ ],
+ "a_eviter": [
+  "Réduire Munich à sa fête de la bière : la ville compte des musées et des galeries de premier plan qui méritent plusieurs jours.",
+  "Confondre les différentes Pinakothek ou en négliger une : la Neue Pinakothek figure elle aussi parmi les musées de peinture les plus renommés.",
+  "Croire que la bière servie à l'Oktoberfest est une bière ordinaire : c'est une Märzen, au taux d'alcool plus élevé que la Helles.",
+  "Sous-estimer la Starkbier, qui peut atteindre 9 % d'alcool.",
+  "Venir en plein hiver sans prévoir le froid : en janvier, la température maximale moyenne n'atteint que 4,6 °C."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes dépassent 17 °C, juillet et juin étant les mois les plus chauds avec environ 24 °C. Ces mois sont aussi les plus arrosés, août enregistrant en moyenne 145 mm de pluie, il faut donc prévoir un imperméable. Janvier, avec une maximale moyenne de 4,6 °C, est le mois le plus froid.",
+ "un_jour": [
+  "Matin : visitez l'Alte Pinakothek, puis la Pinakothek der Moderne, pour comparer l'art ancien et l'art moderne.",
+  "Midi : déjeunez au restaurant Zum Alten Markt (cuisine régionale) ou au Haidhauser Augustiner.",
+  "Après-midi : consacrez-la au Deutsches Museum, plus grand musée au monde consacré aux sciences et techniques, ou au Residenzmuseum und Schatzkammer.",
+  "Soirée : rendez-vous à la Hofbräuhaus pour goûter une Helles ou une Weißbier dans une ambiance bavaroise."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre historique, avec la cathédrale Notre-Dame, le Residenzmuseum und Schatzkammer et le Bayerisches Nationalmuseum, puis la Hofbräuhaus le soir.",
+  "Jour 2 : l'art, avec les Pinakothek, la Glyptothèque, les Staatliche Antikensammlungen, le Lenbachhaus et le Museum Brandhorst.",
+  "Jour 3 : la périphérie et la mémoire, avec le château de Nymphenburg et les Schaugewächshäuser, puis le Bier- und Oktoberfestmuseum, la DenkStätte Weiße Rose ou la BMW Welt selon vos envies."
+ ],
+ "pour_qui": "Le voyageur curieux d'art, d'histoire et de culture brassicole, qui aime alterner les musées le jour et les tables traditionnelles le soir.",
+ "date": "2026-11-29T07:30:49Z",
+ "modele": "claude-haiku-5-5"
+}

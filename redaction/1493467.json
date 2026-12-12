@@ -1,0 +1,42 @@
+{
+ "accroche": "Roubtsovsk est une ville industrielle du kraï de l'Altaï, née d'un village fondé en 1886 et façonnée par le chemin de fer puis par l'industrie de guerre. Elle se découvre à pied, entre monuments, musée local, parc au bord de l'eau et cafés de quartier.",
+ "pourquoi": [
+  "Son histoire est lisible dans les rues : village fondé en 1886, ville en 1927, puis industrialisation pendant la Seconde Guerre mondiale avec des équipements et du personnel évacués d'Ukraine.",
+  "Les monuments sont nombreux et variés, des statues de Lénine et de Marx et Engels aux matériels militaires exposés en plein air, comme les MiG-15, MiG-17 et le char T-62.",
+  "Le Parc-Naberejnaya offre un lieu de promenade au bord de l'eau pour une pause entre deux visites.",
+  "La carte des restaurants est variée, de la cuisine italienne aux sushis, en passant par la cuisine grecque et les plats régionaux.",
+  "Selon l'indice fourni, les prix y sont d'environ 46 % du niveau français, ce qui rend les repas et les cafés accessibles."
+ ],
+ "conseils": [
+  "Commencez par le musée de lore local (МБУК Краеведческий музей г. Рубцовска) : c'est le moyen le plus simple de comprendre l'histoire de la ville avant de partir sur les mémoriaux.",
+  "De nombreux monuments sont en plein air et se découvrent à pied. Prévoyez des chaussures confortables et du temps, surtout si vous voulez voir les matériels militaires.",
+  "Les noms sont presque toujours en russe. Notez-les en cyrillique (Рубцовск, Горком, Парк-Набережная) pour pouvoir les montrer aux habitants ou au chauffeur de taxi.",
+  "Dans les cafés, les menus ne sont généralement pas traduits. Demandez conseil au personnel et n'hésitez pas à montrer ce que vous voulez.",
+  "Les restaurants de sushis sont nombreux dans la liste recensée, ce qui permet de manger léger à l'heure du déjeuner.",
+  "Les horaires d'ouverture des musées et des lieux à visiter ne sont pas renseignés ici : vérifiez-les sur place avant de vous déplacer.",
+  "Avant de partir, renseignez-vous sur les moyens de paiement acceptés, car les informations disponibles sur ce point sont insuffisantes.",
+  "Si vous vous intéressez au passé ouvrier, les lieux liés à l'usine de tracteurs et à l'industrie agricole, comme la Maison de la culture de l'usine Altaïselmach, valent le détour."
+ ],
+ "a_eviter": [
+  "Attendre une offre touristique dense : les lieux recensés sont surtout des monuments, un parc, un musée et des cafés.",
+  "Venir en hiver sans préparation : en janvier, la température maximale moyenne tombe à -13,5 °C.",
+  "Oublier que les noms de rues et de lieux sont en russe : sans cyrillique, les adresses et les enseignes sont difficiles à repérer.",
+  "Citer un chiffre de population sans vérifier sa source, car les données fournies ne sont pas cohérentes entre elles."
+ ],
+ "quand_partir": "Juin, juillet et août sont les mois les plus chauds, avec des maximales moyennes de 26 à 28 °C, mais juillet est aussi le mois le plus pluvieux (56 mm). Mai et septembre offrent des températures plus douces, autour de 20 °C et 18,5 °C en moyenne des maximales. Janvier et février restent très froids, avec des maximales moyennes proches de -10 à -13 °C.",
+ "un_jour": [
+  "Matin : visite du musée de lore local (МБУК Краеведческий музей г. Рубцовска) pour l'histoire de la ville.",
+  "Fin de matinée : promenade vers le Горком et la maison de M. A. Roubtsov (Дом М. А. Рубцова).",
+  "Déjeuner : table italienne au restaurant Mamma mia, ou sushis à Жемчужина.",
+  "Après-midi : détour par la cathédrale Saint-Michel-Archange (Михаило-Архангельский собор), puis le Парк-Набережная.",
+  "Fin de journée : passage devant les monuments en plein air, comme le char T-62 et le MiG-15, et pause au café Эдем."
+ ],
+ "trois_jours": [
+  "Jour 1 : musée de lore local, Горком, maison de M. A. Roubtsov, cathédrale Saint-Michel-Archange, puis promenade au Парк-Набережная.",
+  "Jour 2 : parcours des mémoriaux militaires, avec le monument aux soldats du Régiment d'infanterie de Roubtsovsk (1941-1943), le monument aux victimes d'Afghanistan, le char T-62, le MiG-15, le MiG-17 et les véhicules BMP-1 et BRM-ZK, et le monument « Непокорённые ».",
+  "Jour 3 : monuments liés à l'industrie et aux transports, dont le tracteur DT-54 et le monument aux cheminots morts pendant la Grande Guerre patriotique, puis cafés pour clore le séjour, comme Веранда на Рубцовском ou Арт кафе."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle soviétique et de mémoire militaire, qui accepte une ville peu touristique et aime flâner sans itinéraire trop balisé.",
+ "date": "2026-12-09T08:35:09Z",
+ "modele": "claude-haiku-5-5"
+}

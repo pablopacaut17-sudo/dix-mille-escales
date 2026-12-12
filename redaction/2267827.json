@@ -1,0 +1,42 @@
+{
+ "accroche": "Chef-lieu de Madère, Funchal s'ouvre sur l'océan Atlantique depuis la côte sud de l'île, avec des quartiers qui grimpent vers les collines. Entre cathédrale, musées thématiques et belvédères, elle se découvre au rythme de ses pentes et de ses vues.",
+ "pourquoi": [
+  "Funchal est une ville portuaire d'escale, fondée au XVe siècle, dont le centre garde la trace de quatre siècles d'histoire religieuse et maritime.",
+  "La cathédrale, construite à partir de 1514 dans un style romano-gothique, possède l'un des plus beaux plafonds en bois du Portugal, originaire de l'île.",
+  "La ville concentre un nombre de musées remarquable pour sa taille, de la photographie à l'électricité, en passant par la broderie et l'art sacré.",
+  "Les jardins et les belvédères, comme le Jardin tropical du Palais de Monte ou la Torre da Igreja do Colégio, offrent des points de vue sur la ville et l'océan.",
+  "La vie de café et les tables portugaises y sont accessibles, avec un niveau de prix inférieur à celui de la France selon l'indice disponible."
+ ],
+ "conseils": [
+  "Prévoyez deux ou trois musées par demi-journée plutôt qu'une longue liste : beaucoup sont petits et se visitent vite, mais la densité fatigue.",
+  "Le Teleférico do Funchal permet de rejoindre les hauteurs sans effort, mais vérifiez les horaires et les conditions sur place avant de partir.",
+  "Pour déjeuner de poisson ou de sandwichs, O Calhau est un bon choix ; pour la cuisine portugaise, Solar da Ajuda et Casal da Penha sont cités parmi les tables de la ville.",
+  "Pour une pause sucrée, Nata7 est l'adresse à retenir pour le pastel de nata, et les cafés Museu Café, Fortaleza et Jacafé complètent bien une visite à pied.",
+  "Réservez une demi-journée pour le Jardin tropical du Palais de Monte et le Museu Monte Palace, qui se trouvent dans les hauteurs et demandent du temps.",
+  "Les chaussures confortables sont indispensables : la ville est en pente, et les trajets à pied entre les quartiers montent souvent.",
+  "Lisez un peu l'histoire de la ville avant de visiter le centre : la cathédrale et les églises racontent une période politique et religieuse très riche.",
+  "Si vous aimez la variété, mélangez les adresses : Baozi pour la cuisine chinoise, Il Basilico pour la pizza ou Why Not? pour le grill."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans prévoir de la pluie : novembre, décembre et janvier sont les mois les plus arrosés de l'année.",
+  "Enchaîner tous les musées sur une seule journée, ce qui épuise et fait perdre le plaisir de la visite.",
+  "Se limiter aux enseignes de restauration rapide, alors que la ville propose des cafés et des tables portugaises à découvrir.",
+  "Ignorer les pentes et sous-estimer les distances à pied entre le centre et les hauteurs.",
+  "Visiter la cathédrale et les églises sans savoir qu'elles ont traversé des épisodes difficiles, comme le sac de la ville en 1566."
+ ],
+ "quand_partir": "Les mois de juillet et août sont les plus secs, avec environ 5 et 8 mm de pluie, mais août est aussi le mois le plus chaud, avec une température maximale moyenne d'environ 24 °C. Avril, mai et juin offrent des températures plus douces (entre 18 et 21 °C environ) et des précipitations encore modérées. De novembre à janvier, les maximales restent autour de 17 à 20 °C, mais les pluies sont nettement plus fréquentes.",
+ "un_jour": [
+  "Matin : la cathédrale de Funchal, dont le plafond en bois et les lignes romano-gothiques méritent un long regard.",
+  "Fin de matinée : le Museu Quinta das Cruzes, puis la Torre da Igreja do Colégio pour un premier point de vue sur la ville.",
+  "Après-midi : le Teleférico do Funchal jusqu'aux hauteurs, puis le Jardin tropical du Palais de Monte et le Museu Monte Palace.",
+  "Soir : dîner à Solar da Ajuda ou Casal da Penha, puis pastel de nata à Nata7."
+ ],
+ "trois_jours": [
+  "jour 1 : centre historique. Cathédrale de Funchal, Museu de Arte Sacra, Museu Quinta das Cruzes, Torre da Igreja do Colégio, puis dîner à Solar da Ajuda.",
+  "jour 2 : les hauteurs. Teleférico do Funchal, Jardin tropical du Palais de Monte, Museu Monte Palace, et une pause au Museu Café ou à Fortaleza.",
+  "jour 3 : musées thématiques. Museu da Electricidade, Museu do Bordado, Madeira Story Centre et MAMMA, avec un déjeuner à O Calhau et une dernière pâtisserie chez Nata7."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine et de musées, qui aime alterner visites culturelles, marches en pente et pauses dans les cafés.",
+ "date": "2026-12-09T09:31:52Z",
+ "modele": "claude-haiku-5-5"
+}

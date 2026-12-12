@@ -1,0 +1,42 @@
+{
+ "accroche": "Khulayş est une localité saoudienne d'environ 20 000 habitants, où le climat rythme les journées. Elle convient à qui préfère préparer son séjour avec soin et s'adapter à la chaleur.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 20 000 habitants, qui permet de sortir des itinéraires les plus courants.",
+  "Un coût de la vie inférieur à celui de la France : l'indice du niveau des prix est de 0,611 par rapport à la France.",
+  "Des hivers doux, avec des températures maximales moyennes entre 28,7 °C en janvier et 30,6 °C en février.",
+  "Des pluies très rares : de juin à septembre, les cumuls mensuels sont compris entre 0 et 1 mm.",
+  "Un séjour qui donne à voir un climat désertique marqué, avec de forts contrastes entre l'hiver et l'été."
+ ],
+ "conseils": [
+  "Viser la saison la plus douce, de décembre à février, où les maxima moyens sont les plus bas de l'année.",
+  "Éviter de planifier des sorties longues de juin à septembre, quand les maxima moyens dépassent 40 °C.",
+  "Organiser les déplacements et les sorties à pied tôt le matin et en fin de journée, lorsque la chaleur est moins forte.",
+  "Emporter chapeau, lunettes, crème solaire et une réserve d'eau, même pour de courtes sorties.",
+  "Prévoir un parapluie seulement pour le mois de novembre, le plus arrosé avec 11 mm en moyenne.",
+  "Le niveau des prix étant d'environ 61 % de celui de la France, le budget peut être plus léger, mais il faut vérifier les tarifs sur place.",
+  "Les informations disponibles ne décrivent ni sites ni adresses : il est donc utile de consulter des sources locales à jour et une carte détaillée avant le départ.",
+  "Vérifier sur place les horaires d'ouverture et de transport, qui ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Voyager en plein été : entre juin et septembre, les maxima moyens vont de 40,5 °C à 41,5 °C.",
+  "Sortir à pied en milieu de journée, quand la chaleur est la plus forte.",
+  "Partir sans eau ni protection solaire, même pour une courte promenade.",
+  "Compter sur des informations précises sur les lieux : les données disponibles n'en décrivent aucun, il faut donc préparer son itinéraire en amont."
+ ],
+ "quand_partir": "Les mois de décembre à février sont les plus doux, avec des maxima moyens entre 28,7 °C et 30,6 °C et très peu de pluie. De mars à mai, la chaleur monte rapidement, jusqu'à 39,8 °C en mai. Juin à septembre sont les mois les plus chauds, avec des maxima au-delà de 40 °C et des pluies quasi nulles.",
+ "un_jour": [
+  "Tôt le matin : sortir à pied dans la ville pour profiter de la fraîcheur relative avant que les températures ne montent.",
+  "Fin de matinée : faire une pause à l'ombre et bien s'hydrater, si possible en intérieur.",
+  "Début d'après-midi : se reposer pendant les heures les plus chaudes.",
+  "Fin d'après-midi : reprendre les visites en extérieur, une fois la chaleur retombée.",
+  "Soirée : profiter de la ville à la fraîcheur relative, en vérifiant sur place les horaires disponibles."
+ ],
+ "trois_jours": [
+  "jour 1 : prise en main de la ville à pied, tôt le matin, en repérant le centre ainsi que les points d'eau et d'ombre utiles.",
+  "jour 2 : journée plus libre, organisée autour des heures fraîches, avec une sortie plus longue en fin de journée.",
+  "jour 3 : retour sur les endroits découverts les jours précédents, puis préparation du départ en confirmant les horaires de transport sur place."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, habitué à préparer son séjour en amont, qui sait s'adapter à un climat très chaud et recherche une ville modeste à budget mesuré.",
+ "date": "2026-12-09T23:55:19Z",
+ "modele": "claude-haiku-5-5"
+}

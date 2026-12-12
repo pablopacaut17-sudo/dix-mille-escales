@@ -1,0 +1,42 @@
+{
+ "accroche": "Kukatpally est une ville indienne de plus de 340 000 habitants, où les parcs, les statues et les jardins offrent une façon calme de découvrir le quotidien local. Entre cafés modernes et cuisine végétarienne, on y trouve des contrastes qui ne se résument pas à une carte postale.",
+ "pourquoi": [
+  "Les parcs sont nombreux et variés, du grand Kanjerla Laxmi Narayan Yadav Park au petit Children's Park, ce qui permet de multiplier les pauses à l'ombre entre deux visites.",
+  "Les statues et mémoriaux, comme celles de B.R. Ambedkar, Jawaharlal Nehru ou Vivekananda, donnent un aperçu de la place des grandes figures de l'histoire indienne dans l'espace public.",
+  "Le Tanjore Paintings Art Gallery consacre un lieu à la peinture de Tanjore, un art traditionnel qui mérite qu'on lui accorde une heure.",
+  "La cuisine locale est accessible, avec des restaurants végétariens, des adresses régionales comme Raja Vari Ruchulu et des cafés pour les pauses.",
+  "Les prix y sont nettement inférieurs à ceux de la France, l'indice de niveau de prix étant d'environ 0,30 par rapport à la France."
+ ],
+ "conseils": [
+  "Organisez vos visites en fin de journée ou tôt le matin, car les températures dépassent souvent 34 °C de mars à mai.",
+  "Prévoyez un parapluie ou un vêtement imperméable si vous venez entre juin et septembre, période où les précipitations sont les plus abondantes.",
+  "Les parcs sont nombreux mais inégalement connus : repérez-les à l'avance sur une carte pour éviter les détours inutiles.",
+  "Le Lakshmi Ganesh Aquarium et la galerie Tanjore sont des visites d'intérieur, utiles les jours de forte chaleur ou de pluie.",
+  "Pour manger végétarien, le Jain Kitchen, Pure Vegetarian Restaurant est une adresse à retenir, en plus des nombreuses options indiennes comme Khandani Rajdhani ou Chutneys.",
+  "Pour une pause fraîche ou sucrée, les glaces et lassis sont proposés dans plusieurs établissements, dont le Lassi shop.",
+  "Le réseau de cafés comme The Study Sip ou Cliff Cafe offre une alternative plus occidentale si vous avez besoin de repères familiers.",
+  "Gardez de la monnaie et évitez d'afficher des objets de valeur dans les parcs très fréquentés, comme dans toute grande agglomération."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi d'avril ou de mai, lorsque les températures moyennes maximales avoisinent 36 °C.",
+  "Partir sans protection contre la pluie pendant la mousson, de juillet à septembre, qui concentre la majeure partie des précipitations annuelles.",
+  "Se fier uniquement à une liste de lieux : plusieurs noms se répètent dans les données (comme « park » ou « NTR Statue »), il faut donc vérifier sur place ce que l'on trouve réellement.",
+  "Compter sur des horaires d'ouverture sans les avoir confirmés, ceux-ci n'étant pas disponibles dans les informations dont nous disposons."
+ ],
+ "quand_partir": "La période la plus confortable s'étend de novembre à février, avec des maximales autour de 28 à 32 °C et des pluies faibles, voire absentes en février. Mars à mai est nettement plus chaud, avec jusqu'à 36,4 °C en avril, tandis que juin à septembre est la saison des pluies, avec un maximum de 266 mm en juillet.",
+ "un_jour": [
+  "Matin : promenade au Kanjerla Laxmi Narayan Yadav Park, puis visite du Vasanth Nagar Park à proximité.",
+  "Midi : déjeuner au Jain Kitchen, Pure Vegetarian Restaurant ou au Raja Vari Ruchulu pour goûter la cuisine régionale.",
+  "Début d'après-midi : visite du Tanjore Paintings Art Gallery, à l'abri de la chaleur.",
+  "Fin d'après-midi : temps libre au Lakshmi Ganesh Aquarium, puis pause glace ou lassi au Lassi shop.",
+  "Soirée : dîner au Barbeque Nation ou au Chutneys, selon l'envie."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Kanjerla Laxmi Narayan Yadav Park et au Children's Park ; déjeuner au Jain Kitchen ; après-midi à la galerie Tanjore ; soirée au Cliff Cafe.",
+  "jour 2 : visite des statues B.R. Ambedkar, Jawaharlal Nehru et Vivekananda, avec pauses dans le Hill Top Lake Park et le Swami Vivekananda Park ; déjeuner au Raja Vari Ruchulu ; après-midi au Lakshmi Ganesh Aquarium ; dîner à Khandani Rajdhani.",
+  "jour 3 : matinée au Shyam Prasad Mukharjee Municipal Park et au Sapthagiri Park ; visite du Chanda Naik Nagar Arch et du jardin N Gardens ; déjeuner à TGI Fridays ou au LEGEND'S FOOD COURT ; après-midi libre au The Study Sip avant le départ."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout au voyageur curieux de la vie quotidienne indienne, qui aime flâner dans les parcs, découvrir les statues et les petites galeries, et qui accepte de se déplacer sans itinéraire touristique balisé.",
+ "date": "2026-12-07T02:32:32Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Bikramganj est une ville indienne d'un peu plus de 48 000 habitants, loin des grands circuits touristiques. Les données disponibles sont peu nombreuses, mais elles dessinent une étape simple à construire autour d'un parc, d'un aquarium et de quelques adresses où manger et boire un café.",
+ "pourquoi": [
+  "La ville compte environ 48 000 habitants, une taille qui laisse place à une découverte sans itinéraire balisé.",
+  "L'Inter College Ground est un parc où l'on peut passer un moment en plein air.",
+  "Le RB Aquarium House offre une visite possible pendant les heures les plus chaudes de la journée.",
+  "La sélection de restaurants et de cafés est variée, du Desi Chai Cafe à la Coffee House, en passant par le Khushboo Raj Hotel.",
+  "Les prix sont nettement inférieurs à ceux de la France : selon l'indice fourni, le niveau de prix atteint environ 30 % de celui de la France."
+ ],
+ "conseils": [
+  "Visez la saison fraîche : de novembre à février, les températures maximales moyennes vont de 23,7 à 28,8 °C et les pluies restent faibles.",
+  "D'avril à juin, sortez tôt le matin ou en fin de journée, car les maxima moyens dépassent 35 °C et atteignent 42,7 °C en mai.",
+  "Tenez compte de la mousson : de juin à septembre, les cumuls mensuels vont de 152 mm en juin jusqu'à 279 mm en juillet.",
+  "Le budget est modéré : avec un niveau de prix d'environ 0,3 par rapport à la France, les repas et les cafés restent accessibles.",
+  "Pour dîner, Zaika, Red Chilli Family Restraunt et Khushboo Raj Hotel font partie des adresses relevées ; Zaika est indiqué comme cuisine grecque, ce qui mérite d'être vérifié sur place.",
+  "Pour une pause café, le Desi Chai Cafe et la Coffee House sont les deux adresses répertoriées.",
+  "Les horaires, tarifs et adresses précises ne figurent pas dans nos données : renseignez-vous sur place avant vos visites, notamment pour l'aquarium.",
+  "Les jours de pluie ne sont pas documentés ici ; appuyez-vous sur les cumuls mensuels pour organiser vos journées."
+ ],
+ "a_eviter": [
+  "Voyager au cœur de la chaleur : en mai, les maxima moyens atteignent 42,7 °C, ce qui rend les visites en extérieur très pénibles.",
+  "Arriver en juillet ou en août sans plan de repli : ces deux mois cumulent 279 mm et 244 mm de pluie.",
+  "Compter sur des horaires ou des tarifs non vérifiés : ils ne figurent pas dans les données disponibles.",
+  "Prévoir une journée autour d'un seul lieu : la liste des curiosités est courte, mieux vaut combiner parc, aquarium et tables."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus agréables, avec des maxima moyens compris entre 23,7 et 28,8 °C et des pluies inférieures à 15 mm par mois. Avril et mai affichent des maxima moyens supérieurs à 40 °C, et la mousson de juin à septembre concentre l'essentiel des précipitations. Octobre, avec 51 mm de pluie et 30,4 °C en moyenne, correspond à une période intermédiaire.",
+ "un_jour": [
+  "Début de matinée : visite de l'Inter College Ground, avant que la chaleur ne monte.",
+  "Fin de matinée : découverte du RB Aquarium House, à l'intérieur, pour se mettre à l'abri du soleil.",
+  "Déjeuner au Khushboo Raj Hotel ou au Red Chilli Family Restraunt.",
+  "Après-midi : pause au Desi Chai Cafe ou à la Coffee House.",
+  "Soir : dîner chez Zaika, à confirmer sur place selon l'orientation culinaire de l'adresse."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de l'Inter College Ground en début de journée, puis déjeuner au Khushboo Raj Hotel et pause à la Coffee House.",
+  "Jour 2 : visite du RB Aquarium House, suivie d'un café au Desi Chai Cafe et d'une soirée libre pour flâner dans la ville.",
+  "Jour 3 : temps calme autour des adresses de restauration, avec un dîner au Red Chilli Family Restraunt ou chez Zaika, avant le départ."
+ ],
+ "pour_qui": "Ce voyageur curieux, attiré par les villes indiennes hors des circuits habituels, à l'aise avec un programme léger et prêt à vérifier sur place les informations pratiques.",
+ "date": "2026-12-09T12:39:49Z",
+ "modele": "claude-haiku-5-5"
+}

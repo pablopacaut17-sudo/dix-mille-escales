@@ -1,0 +1,44 @@
+{
+ "accroche": "High Park North est un établissement humain de Toronto, en Ontario, fondé en 1883 et peuplé d'environ 22 000 habitants. On y vient pour un zoo, des espaces d'art et d'histoire, et une belle variété de cafés et de tables.",
+ "pourquoi": [
+  "Une échelle de quartier : avec environ 22 000 habitants, l'endroit reste à taille humaine, loin de l'idée d'une grande destination touristique.",
+  "Une histoire ancienne pour Toronto, puisque le lieu remonte à sa fondation en 1883, et une maison historique, Lambton House, à découvrir.",
+  "Des lieux culturels variés : un musée d'art contemporain, une galerie, un zoo et une maison-musée.",
+  "Une cuisine très diversifiée, qui va des cafés de spécialité aux sushis, en passant par les plats mexicains, indiens, thaïs, ukrainiens et italiens."
+ ],
+ "conseils": [
+  "Commencez la journée au café : Coffee Tree Roastery et Golden Gecko Coffee figurent parmi les adresses les plus utiles pour une pause du matin.",
+  "Pour un petit-déjeuner plus copieux, Creme de la Creme Cafe est répertorié comme adresse spécialisée dans le breakfast.",
+  "Pour un déjeuner rapide, Fat Bastard Burrito et Burrito Boyz proposent des burritos mexicains en restauration rapide.",
+  "Pour un repas italien, comparez La Capricciosa, réputée pour ses pizzas, et Queen's Pasta Café pour les pâtes.",
+  "Prévoyez un budget un peu supérieur à celui de la France : l'indice de prix est de 1,09 par rapport à la France.",
+  "Habillez-vous en couches, car les écarts saisonniers sont importants : la température maximale moyenne de janvier est de -0,4 °C, contre 26,2 °C en juillet.",
+  "Gardez une veste imperméable ou un parapluie à portée de main : juin (97 mm) et avril (92 mm) sont les mois les plus arrosés.",
+  "Pour un dîner asiatique, Momiji Sushi et Kenkou Shushi proposent des sushis, tandis que Hong Kong Gardens sert de la cuisine chinoise.",
+  "Pour une fin de journée plus animée, The Three Speed est un pub servant des burgers, et See-Scape est répertorié comme bar.",
+  "Vérifiez les horaires d'ouverture des musées et du zoo avant de partir, car ils ne figurent pas dans les informations dont nous disposons."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : en janvier et en février, les températures maximales moyennes restent proches de zéro, voire négatives.",
+  "Négliger la pluie au printemps et en été : avril compte 13 jours de pluie et juillet également 13.",
+  "Sous-estimer le budget : les prix sont environ 9 % plus élevés qu'en France selon l'indice fourni.",
+  "Organiser toute la journée autour d'un seul type d'établissement : entre cafés, pubs, restauration rapide et restaurants du monde, les options sont variées et se complètent bien.",
+  "Compter sur des horaires sans les vérifier : les informations d'ouverture ne figurent pas dans les faits disponibles."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes vont de 18,1 °C à 26,2 °C, ce qui rend la visite plus confortable. Juillet est le mois le plus chaud (26,2 °C), mais aussi l'un des plus pluvieux en nombre de jours, avec 13 jours de pluie. Septembre se distingue avec une maximale moyenne de 22 °C et 64 mm de pluie, un total parmi les plus faibles de l'année.",
+ "un_jour": [
+  "Matin : un café à Coffee Tree Roastery ou à Golden Gecko Coffee.",
+  "Fin de matinée : visite du High Park Zoo.",
+  "Déjeuner : Marusya's Kitchen pour la cuisine ukrainienne, ou Hong Kong Gardens pour la cuisine chinoise.",
+  "Après-midi : Museum of Contemporary Art, puis Gallery House.",
+  "Soirée : dîner au The Three Speed, ou verre au See-Scape."
+ ],
+ "trois_jours": [
+  "jour 1 : café du matin, puis visite du Museum of Contemporary Art et de Gallery House ; dîner à La Capricciosa.",
+  "jour 2 : visite du High Park Zoo et de Lambton House ; déjeuner chez Burrito Boyz ; dîner chez Momiji Sushi.",
+  "jour 3 : petit-déjeuner à Creme de la Creme Cafe, puis dîner au Bukhara Grill ou au Hua Hin Thai Food ; fin de soirée au See-Scape ou au The Three Speed."
+ ],
+ "pour_qui": "Le voyageur curieux de culture de quartier, qui aime alterner les cafés, les musées à taille humaine et une cuisine très variée.",
+ "date": "2026-12-09T23:01:16Z",
+ "modele": "claude-haiku-5-5"
+}

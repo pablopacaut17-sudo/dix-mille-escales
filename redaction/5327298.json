@@ -1,0 +1,40 @@
+{
+ "accroche": "Bell est une ville de 36 205 habitants du comté de Los Angeles, fondée en 1913, qui se découvre au fil de ses nombreux parcs et de ses petites adresses locales. Idéale pour qui préfère la vie de quartier californienne aux itinéraires balisés.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, de Salt Lake Park à Riverfront Park en passant par Lugo Park, ce qui permet de multiplier les pauses en plein air.",
+  "Le GrowGood Urban Farm offre une escale inattendue pour qui s'intéresse à l'agriculture urbaine.",
+  "Le South Gate Museum & Art Gallery et la maison familiale du chimiste Dr. Glenn T. Seaborg, toutes deux classées comme musées, donnent un aperçu de l'histoire et de la culture locales.",
+  "Les adresses de restauration sont suffisamment diversifiées, de la cuisine mexicaine de Tacos El Gavilan aux cafés de Tierra Mia Coffee, pour varier les repas."
+ ],
+ "conseils": [
+  "Pour un repas mexicain plus authentique que les grandes chaînes, privilégiez Tacos El Gavilan, seul restaurant mexicain à table de la liste, ou El Pollo Loco pour un format plus rapide.",
+  "Pour un petit-déjeuner plus copieux, IHOP propose des pancakes, une option pratique avant de partir explorer les parcs.",
+  "Tierra Mia Coffee est une bonne option pour une pause café plus locale que les enseignes habituelles.",
+  "Les parcs étant nombreux et répartis sur le territoire, mieux vaut choisir quelques lieux par demi-journée plutôt que de tenter de tous les voir.",
+  "Les prix sont environ 30 % plus élevés qu'en France selon les données disponibles, ce qui est à prendre en compte dans votre budget.",
+  "Vérifiez les horaires des musées et de la ferme urbaine avant de vous déplacer, ces informations ne figurant pas dans les données à notre disposition.",
+  "Emportez de l'eau et une protection solaire si vous visitez en été, quand les températures maximales moyennes dépassent 30 °C."
+ ],
+ "a_eviter": [
+  "Visiter en plein après-midi d'été sans protection, alors que les maximales moyennes de juillet et août atteignent environ 31 à 32 °C.",
+  "S'en tenir aux chaînes de restauration rapide : la ville compte de nombreux McDonald's et Starbucks, mais aussi des adresses locales à découvrir.",
+  "Vouloir tout voir en une seule journée : la densité de parcs demande de choisir.",
+  "Oublier de vérifier les horaires des musées et de la ferme avant de vous y rendre."
+ ],
+ "quand_partir": "De mai à septembre, les pluies sont rares, avec seulement 1 à 2 jours pluvieux par mois, ce qui favorise les visites en plein air. Juillet et août sont les mois les plus chauds, avec des maximales moyennes proches de 31 à 32 °C. Les mois d'hiver, de décembre à mars, sont plus humides, avec jusqu'à 134 mm de pluie en décembre.",
+ "un_jour": [
+  "Commencer la journée par un café à Tierra Mia Coffee ou un petit-déjeuner à l'IHOP.",
+  "Se promener à Riverfront Park, puis visiter Salt Lake Park ou Lugo Park.",
+  "Découvrir le South Gate Museum & Art Gallery.",
+  "Passer l'après-midi au GrowGood Urban Farm.",
+  "Terminer par un dîner chez Tacos El Gavilan."
+ ],
+ "trois_jours": [
+  "Jour 1 : Matinée au Riverfront Park, puis Salt Lake Park. Déjeuner chez Tacos El Gavilan. Après-midi au Lugo Park et au Veterans Park.",
+  "Jour 2 : Visite du South Gate Museum & Art Gallery le matin, puis de la maison du Dr. Glenn T. Seaborg. Pause café à Tierra Mia Coffee. Fin d'après-midi au Marlow Park.",
+  "Jour 3 : Matinée au GrowGood Urban Farm. Déjeuner dans une adresse de votre choix parmi les restaurants de la liste. Après-midi au Pixley Park ou au Treder Park avant de repartir."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie de quartier, amateur de parcs, de petits musées et d'agriculture urbaine, qui accepte de sortir des sentiers les plus fréquentés de Californie.",
+ "date": "2026-12-09T15:58:46Z",
+ "modele": "claude-haiku-5-5"
+}

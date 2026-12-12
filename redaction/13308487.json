@@ -1,0 +1,41 @@
+{
+ "accroche": "Bandariba est une petite ville de Curaçao, qui compte un peu plus de 20 000 habitants. Un séjour calme, sous un climat chaud presque toute l'année, à un coût légèrement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 20 800 habitants, on s'y déplace sans la densité d'une grande agglomération.",
+  "Des températures moyennes maximales qui restent entre 26,7 °C et 29,1 °C tout au long de l'année, sans grand contraste saisonnier.",
+  "Un niveau de prix d'environ 9 % inférieur à celui de la France, selon l'indice disponible.",
+  "Une période sèche bien marquée : en mars et en avril, les précipitations moyennes restent inférieures à 15 mm par mois."
+ ],
+ "conseils": [
+  "Les informations dont je dispose ne citent ni sites, ni hébergements, ni horaires : vérifiez-les auprès d'un office de tourisme ou sur place avant le départ.",
+  "Le coût de la vie est un peu plus bas qu'en France, mais l'écart reste modeste : établissez un budget réaliste plutôt que de vous fier à l'impression générale.",
+  "Pour la pluie, évitez si possible octobre à décembre, les mois les plus arrosés, novembre atteignant en moyenne 117 mm.",
+  "Les activités en extérieur se font plus confortablement tôt le matin, car les températures moyennes maximales sont élevées toute l'année, et culminent en septembre à 29,1 °C.",
+  "Dans une petite ville, les commerces et services peuvent avoir des horaires plus restreints : renseignez-vous avant de planifier une sortie ou un achat.",
+  "Prévoyez une protection solaire, un chapeau et de l'eau pour vos journées de marche.",
+  "Ne vous fiez pas à une seule source pour vos déplacements : comparez les informations sur les liaisons avant de partir.",
+  "Si vous voyagez en dehors de la saison sèche, gardez une alternative à l'extérieur pour les moments de forte pluie."
+ ],
+ "a_eviter": [
+  "Partir en novembre sans prévoir de journées de pluie : c'est le mois le plus arrosé de l'année.",
+  "Planifier des promenades en plein après-midi, surtout en septembre, le mois le plus chaud.",
+  "Compter sur des services ouverts tard le soir ou le dimanche sans l'avoir vérifié.",
+  "Construire un programme trop rigide : sans repères précis sur les lieux, gardez une marge pour vous adapter sur place."
+ ],
+ "quand_partir": "Mars et avril sont les mois les plus secs, avec 10 mm et 13 mm de pluie en moyenne, et des maximales autour de 27 °C. Octobre à décembre sont les plus arrosés, novembre atteignant 117 mm en moyenne. Les écarts de température restent faibles, entre 26,7 °C en février et 29,1 °C en septembre.",
+ "un_jour": [
+  "Matin : une promenade dans la ville, en profitant de la fraîcheur relative avant que la chaleur ne monte.",
+  "Fin de matinée : repérer les commerces et services utiles, en vérifiant leurs horaires sur place.",
+  "Midi : pause à l'ombre pendant les heures les plus chaudes de la journée.",
+  "Après-midi : activité plus calme, par exemple un temps de lecture ou de repos à l'hébergement.",
+  "Fin de journée : sortie à la tombée du jour, pour profiter de la douceur du soir."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et repérage du quartier, avec vérification des horaires des services essentiels.",
+  "jour 2 : promenades à pied le matin, après-midi à l'ombre, puis une sortie en fin de journée.",
+  "jour 3 : journée plus libre, à organiser selon la météo du moment, en gardant une alternative en cas de pluie."
+ ],
+ "pour_qui": "Le voyageur qui recherche le calme d'une petite ville, qui aime flâner à son rythme et qui accepte de vérifier lui-même les informations pratiques sur place.",
+ "date": "2026-12-09T23:35:25Z",
+ "modele": "claude-haiku-5-5"
+}

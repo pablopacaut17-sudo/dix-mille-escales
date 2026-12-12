@@ -1,0 +1,40 @@
+{
+ "accroche": "Helao Nafidi est une petite ville namibienne d'environ 23 000 habitants, fondée en 2004. Elle se découvre à pied, au rythme d'un climat chaud presque toute l'année et de saisons sèches et humides bien marquées.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 23 000 habitants, on peut en parcourir l'essentiel sans se perdre dans une grande agglomération.",
+  "Une ville relativement jeune, fondée en 2004, qui permet de voir une création urbaine récente en Namibie.",
+  "Des prix plus abordables qu'en France : le niveau de prix y est d'environ 53 % de celui de la France, d'après nos indicateurs.",
+  "Une saison sèche bien définie, de juin à août, pendant laquelle il ne tombe pratiquement pas de pluie et où les températures sont plus douces."
+ ],
+ "conseils": [
+  "Sortez tôt le matin ou en fin d'après-midi : d'octobre à décembre, les températures maximales moyennes dépassent 34 °C.",
+  "Emportez de l'eau et une protection solaire : les maximales moyennes restent supérieures à 26 °C tout au long de l'année.",
+  "Consultez les normales de pluie avant de partir : de janvier à mars, les cumuls mensuels dépassent 100 mm.",
+  "Pour vos repas, les deux adresses citées dans nos relevés sont le KFC et le North-Way Restaurant. Vérifiez leurs horaires sur place, car nos données ne les indiquent pas.",
+  "Prévoyez un budget modéré, les prix étant en moyenne nettement inférieurs à ceux de la France.",
+  "Renseignez-vous avant votre arrivée sur les moyens de paiement acceptés, afin d'éviter les mauvaises surprises en caisse.",
+  "Pour les sorties en extérieur, privilégiez mai et la période de juin à août, avec très peu de pluie.",
+  "Comme la ville est de taille modeste, préparez à l'avance votre itinéraire et vos déplacements plutôt que de tout improviser."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies, de janvier à mars, quand les cumuls mensuels dépassent 100 mm.",
+  "Sortir en milieu de journée sans protection : en octobre, la température maximale moyenne atteint 36,4 °C.",
+  "Compter sur des horaires ou des tarifs précis sans les vérifier : nos données ne les donnent pas.",
+  "Supposer une offre de restauration étendue : seules deux adresses figurent dans nos relevés, prévoyez de vous renseigner sur place."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus secs, sans pluie dans les normales, avec des maximales moyennes autour de 27 °C, les plus fraîches de l'année. Octobre et novembre sont les plus chauds, avec 36,4 °C et 35,1 °C en moyenne. Janvier à mars concentrent les pluies, avec plus de 100 mm par mois.",
+ "un_jour": [
+  "Matin : promenez-vous à pied dans la ville pendant la relative fraîcheur du début de journée.",
+  "Midi : déjeunez au North-Way Restaurant, puis faites une pause à l'ombre pendant les heures les plus chaudes.",
+  "Après-midi : passez au KFC pour une pause plus rapide, si vous souhaitez une option simple.",
+  "Fin de journée : reprenez la marche à la fraîcheur du soir, en vérifiant sur place les horaires de fermeture."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte de la ville à pied le matin, déjeuner au North-Way Restaurant, repos pendant les heures les plus chaudes.",
+  "jour 2 : Journée plus calme, consacrée à la vie quotidienne de la ville et à un dîner au KFC ou au North-Way, selon vos envies.",
+  "jour 3 : Dernière matinée pour revenir dans les rues qui vous ont plu, puis préparation du départ en tenant compte des horaires vérifiés sur place."
+ ],
+ "pour_qui": "Ce guide s'adresse au voyageur autonome, curieux des petites villes, qui accepte de préparer lui-même son itinéraire faute d'une offre touristique détaillée dans nos données.",
+ "date": "2026-12-09T22:41:40Z",
+ "modele": "claude-haiku-5-5"
+}

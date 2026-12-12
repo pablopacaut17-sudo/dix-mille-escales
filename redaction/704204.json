@@ -1,0 +1,13 @@
+{
+ "statut": "refus",
+ "motif": "Je ne peux pas rédiger ce guide de voyage. Les faits fournis décrivent une ville où les combats se poursuivent depuis mai 2022 : prise par les forces séparatistes, seconde bataille de Lyman en septembre 2022, et absence de sécurité établie pour des visiteurs. Un guide qui inciterait à s'y rendre serait dangereux pour le lecteur.",
+ "incoherence_des_faits": "La population est indiquée à 20 066 habitants dans un champ et à 1 600 habitants en 2026 dans un autre. Ces chiffres ne peuvent pas être utilisés sans vérification.",
+ "avant_tout_projet_de_voyage": "Consulter les conseils aux voyageurs publiés par le ministère des Affaires étrangères de votre pays, qui évaluent en continu les risques dans la région.",
+ "alternatives_possibles": [
+  "Rédiger un article historique sur Lyman (fondation en 1667, rattachement au chemin de fer en 1911, nom soviétique de Krasny Lyman de 1925 à 2015), sans conseils de visite.",
+  "Rédiger un guide de voyage pour une ville d'Ukraine ou d'ailleurs dont la situation sécuritaire permet un séjour, à partir de faits vérifiés.",
+  "Préparer une fiche sur la situation humanitaire ou sur les sources fiables d'information sur le conflit."
+ ],
+ "date": "2026-12-10T03:33:12Z",
+ "modele": "claude-haiku-5-5"
+}

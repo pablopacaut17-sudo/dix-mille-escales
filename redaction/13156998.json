@@ -1,0 +1,41 @@
+{
+ "accroche": "Bhati est un établissement humain de l'Inde d'environ 18 900 habitants, une ville de taille modeste. Les informations disponibles sur elle sont peu détaillées, mais le climat et le niveau des prix permettent déjà de préparer un séjour.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec un rythme de vie différent de celui des grandes agglomérations indiennes.",
+  "Des prix qui, selon l'indicateur disponible, se situent autour de 30 % du niveau français.",
+  "Une saison sèche et relativement douce de novembre à février, avec des maxima entre 18,7 °C et 27 °C.",
+  "Une occasion d'observer le quotidien d'une localité indienne loin des itinéraires les plus fréquentés."
+ ],
+ "conseils": [
+  "Les horaires, adresses et moyens de transport ne figurent pas dans les données disponibles : vérifiez-les auprès de votre hébergement ou sur place avant de partir.",
+  "Privilégiez la période de novembre à février, quand les températures sont les plus supportables.",
+  "De mars à juin, emportez des vêtements légers, un chapeau et de l'eau, les maxima dépassant 30 °C et atteignant 38 °C en mai.",
+  "De juillet à septembre, prévoyez un imperméable ou un parapluie : la saison des pluies apporte jusqu'à 258 mm de pluie en juillet.",
+  "Pendant les mois chauds, organisez vos sorties tôt le matin et en fin de journée.",
+  "Avec des prix modérés, gardez tout de même de la monnaie locale, plus pratique que la carte dans les petits commerces en général.",
+  "Apprenez quelques formules de politesse en hindi, qui seront appréciées dans une ville de cette taille.",
+  "Demandez à votre hébergement de vous aider pour les déplacements locaux, car ces informations manquent dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Planifier un programme d'extérieur en plein après-midi d'avril à juin, quand les températures dépassent régulièrement 37 °C.",
+  "Voyager en juillet ou en août sans prévoir des journées couvertes, car les pluies y sont très abondantes.",
+  "Se fier uniquement à ce guide pour les horaires, adresses ou tarifs, qui ne sont pas renseignés ici.",
+  "Arriver sans réservation d'hébergement, les informations sur l'offre locale étant insuffisantes pour anticiper."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus agréables, avec peu de pluie (entre 4 et 31 mm par mois) et des maxima compris entre 18,7 °C et 27 °C. Mars et octobre restent plus chauds, avec des maxima autour de 31 °C, sans être extrêmes. Entre avril et juin, les températures maximales dépassent 37 °C, et la mousson de juillet à septembre apporte les pluies les plus fortes.",
+ "un_jour": [
+  "Matin : sortez tôt à pied depuis votre hébergement pour explorer le quartier avant que la chaleur ne s'installe.",
+  "Fin de matinée : prenez le temps d'observer la vie locale et d'échanger avec les habitants, en demandant votre itinéraire à votre hôte.",
+  "Midi : faites une pause à l'ombre et déjeunez dans un établissement recommandé sur place.",
+  "Après-midi : rentrez vous reposer au frais pendant les heures les plus chaudes.",
+  "Fin de journée : ressortez une fois la température descendue pour une promenade tranquille."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement et découverte à pied du quartier environnant, en fin de journée pour profiter de la fraîcheur.",
+  "jour 2 : journée d'exploration plus large de la ville, en partant tôt le matin et en vous renseignant sur les transports locaux auprès de votre hôte.",
+  "jour 3 : temps libre pour revenir sur les endroits qui vous ont plu, achats de proximité et départ."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, à l'aise dans des environnements peu touristiques, qui s'organise lui-même et voyage de préférence entre novembre et février.",
+ "date": "2026-12-10T00:35:36Z",
+ "modele": "claude-haiku-5-5"
+}

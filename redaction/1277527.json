@@ -1,0 +1,41 @@
+{
+ "accroche": "Balotra est une ville indienne d'environ 74 500 habitants, où l'on avance à un rythme simple, loin des grands circuits. Entre deux parcs et quelques haltes gourmandes, on y prend le temps d'observer la vie locale.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 74 500 habitants, où l'on se déplace sans la cohue des grandes métropoles.",
+  "Deux espaces verts à découvrir : Court Park et City Park.",
+  "Des adresses simples pour manger sur le pouce : Arora Namkeen en restauration rapide, et Amul Ice Cream pour une pause glacée.",
+  "Des prix nettement plus bas qu'en France : l'indice disponible situe le niveau des prix à environ 30 % de celui de la France.",
+  "Un hiver doux, avec des températures maximales entre 24,5 °C et 28,5 °C de décembre à février."
+ ],
+ "conseils": [
+  "Visez la saison fraîche : de novembre à février, les maximales restent autour de 25 à 30 °C, ce qui rend les promenades en plein air agréables.",
+  "Pour les balades dans les parcs, privilégiez les premières heures de la journée, lorsque la chaleur est encore modérée.",
+  "Avec des prix environ trois fois inférieurs à ceux de la France, le budget se tient facilement, y compris pour manger plusieurs fois par jour.",
+  "Gardez une pause glacée chez Amul Ice Cream pour la fin d'une balade sous le soleil.",
+  "Arora Namkeen est une halte rapide et pratique, idéale entre deux visites.",
+  "Si vous voyagez pendant la mousson, gardez de la souplesse dans votre programme : juillet et août dépassent chacun 100 mm de pluie.",
+  "Vérifiez les horaires d'ouverture des parcs et des restaurants sur place, les données disponibles ne les précisent pas.",
+  "Renseignez-vous localement sur les moyens de transport avant d'arriver, car ils ne figurent pas dans les informations dont nous disposons."
+ ],
+ "a_eviter": [
+  "Visiter en mai ou en juin sans précaution : les maximales dépassent 40 °C, avec 42,2 °C en mai.",
+  "Planifier de longues sorties en plein air en milieu de journée pendant la saison chaude d'avril à juin.",
+  "Venir pendant la mousson sans plan B, car juillet et août concentrent les plus fortes pluies de l'année.",
+  "Compter sur des horaires précis sans les vérifier, car ils ne sont pas connus à partir des faits disponibles."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus doux, avec des maximales entre 24,5 °C et 30,7 °C et des pluies faibles, de 2 à 4 mm en moyenne. D'avril à juin, les maximales dépassent 39 °C, ce qui rend les longues sorties éprouvantes. Juillet et août, avec plus de 100 mm de pluie chacun, correspondent à la mousson.",
+ "un_jour": [
+  "Matin : promenade à Court Park, à l'heure où la chaleur reste supportable.",
+  "Midi : déjeuner rapide chez Arora Namkeen.",
+  "Après-midi : détente dans City Park, à l'ombre si possible.",
+  "Fin de journée : pause glacée chez Amul Ice Cream avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de Court Park le matin, puis déjeuner rapide chez Arora Namkeen et première balade à pied pour prendre le rythme de la ville.",
+  "jour 2 : matinée à City Park, puis temps libre pour flâner et observer le quotidien local, en gardant les heures chaudes pour le repos.",
+  "jour 3 : retour sur les adresses appréciées, Arora Namkeen et Amul Ice Cream, puis temps libre pour compléter la visite selon vos centres d'intérêt."
+ ],
+ "pour_qui": "Ce voyageur curieux et patient, qui aime les villes à taille humaine, les balades simples, les petites haltes gourmandes et les budgets maîtrisés.",
+ "date": "2026-12-09T10:41:23Z",
+ "modele": "claude-haiku-5-5"
+}

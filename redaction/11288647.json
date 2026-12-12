@@ -1,0 +1,42 @@
+{
+ "avertissement": "Vérification nécessaire avant publication : la plupart des lieux listés (Museo Egizio, Armeria Reale, Galleria Sabauda, Palazzo Carignano, Museo Pietro Micca, Fondazione Merz, etc.) sont situés à Turin, et non à San Donato. Le nom de la ville et la population (32 586 habitants) ne correspondent pas à ces lieux. Il faut confirmer la ville visée avant d'utiliser ce texte.",
+ "accroche": "Ce guide repose sur une sélection de musées, de galeries et d'adresses de restauration, avec des températures contrastées selon les saisons. Les conseils qui suivent se limitent aux faits fournis.",
+ "pourquoi": [
+  "La liste de musées est variée : égyptologie avec le Museo Egizio, histoire avec le Museo nazionale del Risorgimento italiano, art ancien avec la Galleria Sabauda et art oriental avec le MAO.",
+  "Plusieurs lieux se concentrent autour du Palazzo Carignano, ce qui permet d'enchaîner les visites sans longs trajets.",
+  "Le Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà offre un parcours sur l'histoire contemporaine.",
+  "Les musées consacrés au cinéma, à la radio et à la télévision, ainsi que la Fondazione Merz et le Museo Ettore Fico, conviennent à qui s'intéresse à l'art contemporain et aux médias.",
+  "Le niveau des prix est d'environ 10 % inférieur à celui de la France, selon les données fournies."
+ ],
+ "conseils": [
+  "Commencez par le Museo Egizio et la Galleria Sabauda, qui figurent parmi les lieux les plus complets de la liste, puis répartissez les autres visites selon vos centres d'intérêt.",
+  "Réservez une journée pour le Palazzo Carignano : il est répertorié à la fois comme musée et comme site à voir, et il abrite le Museo nazionale del Risorgimento italiano.",
+  "Pour les repas, privilégiez les restaurants listés comme régionaux, comme Il Barbabuc ou Goustò, si vous voulez goûter la cuisine locale.",
+  "Pour un déjeuner rapide entre deux visites, Via Baltea - Laboratori di Barriera (italienne, café) et Soup & Go (soupes) sont de bons choix.",
+  "Les restaurants de pizza ne manquent pas : Il Convivio del Queendici, Le Rondini, Il Picchio et Sfashion Cafè figurent dans la sélection.",
+  "Pour un dîner plus soigné, Bistrot Carlo e Camillo (italienne, méditerranéenne) et Ristorante Carignano (européenne, italienne) sont listés.",
+  "Si vous cherchez une cuisine différente, Kirkuk Kaffé (turque) et Da Demir (kebab) proposent des options hors de la cuisine italienne.",
+  "Vérifiez les horaires d'ouverture des musées avant votre départ, car ils ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Enchaîner plusieurs grands musées le même jour : la liste est longue, et une visite trop dense fatigue vite.",
+  "Se limiter aux fast-foods : la sélection compte de nombreux restaurants italiens, régionaux et de pizzerias.",
+  "Visiter en plein mois de novembre sans prévoir de parapluie, car c'est le mois le plus pluvieux avec 105 mm de pluie en moyenne.",
+  "Sous-estimer les écarts de température entre l'hiver et l'été lors de la préparation de vos bagages."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril-mai et septembre-octobre, avec des maximales comprises entre 15 et 22 °C environ. Juillet et août sont les mois les plus chauds, avec des maximales autour de 27 °C, et janvier-février les plus frais, avec des maximales d'environ 5 à 7 °C. Les pluies sont les plus abondantes en novembre (105 mm) et en mai (93 mm), tandis que janvier est le mois le plus sec (37 mm).",
+ "un_jour": [
+  "Matin : visite du Museo Egizio, puis de la Galleria Sabauda.",
+  "Midi : déjeuner à Via Baltea - Laboratori di Barriera (italienne, café).",
+  "Après-midi : visite du Palazzo Carignano et du Museo nazionale del Risorgimento italiano.",
+  "Soir : dîner au Ristorante Carignano ou à Il Barbabuc."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Museo Egizio et de la Galleria Sabauda le matin, déjeuner à Via Baltea - Laboratori di Barriera, puis après-midi au Palazzo Carignano et dîner à Il Barbabuc.",
+  "Jour 2 : matinée au Museo nazionale del Risorgimento italiano et au Museo Pietro Micca, déjeuner à Soup & Go, puis après-midi au MAO Museo di Arte Orientale et dîner à Bistrot Carlo e Camillo.",
+  "Jour 3 : visite du Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà le matin, puis Fondazione Merz ou Museo Ettore Fico l'après-midi, avec un dîner à Goustò."
+ ],
+ "pour_qui": "Ce programme convient surtout aux voyageurs curieux d'histoire, d'archéologie et d'art, qui aiment passer plusieurs heures dans les musées et goûter une cuisine régionale.",
+ "date": "2026-12-09T16:44:01Z",
+ "modele": "claude-haiku-5-5"
+}

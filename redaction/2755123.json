@@ -1,0 +1,42 @@
+{
+ "accroche": "Groot IJsselmonde se découvre à pied, entre parcs, jardins et lieux de mémoire de la Seconde Guerre mondiale. Une ville de 28 120 habitants où l'on prend le temps de flâner et de goûter une cuisine venue de plusieurs horizons.",
+ "pourquoi": [
+  "Les parcs sont nombreux, du Reyerpark au Donckse Bos, en passant par le Spinozapark, le Kooiwalbos et le Park van Morgen, pour marcher et souffler entre deux visites.",
+  "Les monuments de mémoire sont nombreux, du Verzetsmonument de Barendrecht au Lancaster-monument, et donnent à la visite une dimension historique sobre.",
+  "Plusieurs jardins sont à découvrir, comme la Natuurstad, la Lombatuin ou l'Educatieve Tuin Kruisherenstraat, pour qui s'intéresse à la nature en ville.",
+  "La cuisine est variée : surinamaise, indonésienne, japonaise, turque ou italienne, avec des adresses très différentes les unes des autres.",
+  "Le Maaskijker, classé comme belvédère, offre un point de vue pour une pause contemplative."
+ ],
+ "conseils": [
+  "Les lieux sont dispersés sur le territoire : groupez vos visites par secteur et prévoyez un moyen de déplacement confortable, à pied ou à vélo, pour passer d'un parc à l'autre.",
+  "Les horaires et les jours d'ouverture des musées, des zoos et des galeries ne figurent pas dans nos données : vérifiez-les sur place ou auprès de chaque lieu avant de vous déplacer.",
+  "Pour un déjeuner rapide, la Croissanterie Reijerwaard propose des sandwichs, et les deux glaciers IJssalon Hemels et De IJssalon servent aussi des sandwichs et des cakes.",
+  "Pour un repas plus posé, Roti Time (cuisine surinamaise), Mountain Spring Sushi King ou Ningyo Cuisine (sushis japonais) sont de bons choix.",
+  "Les amateurs de cuisine asiatique peuvent comparer le Jumbo Indonesch Chinees Restaurant, qui propose cuisine chinoise et indonésienne, et De Oude Plek, qui sert de la cuisine chinoise.",
+  "Les noms néerlandais des monuments sont souvent très explicites : Verzetsmonument (monument de la Résistance) et Bevrijdingsmonument (monument de la Libération) vous aideront à vous repérer.",
+  "Selon l'indice fourni, les prix sont d'environ 10 % plus élevés qu'en France (indice de 1,102) : prévoyez votre budget en conséquence.",
+  "Le Ristorante PaPi propose de la pizza italienne, et plusieurs enseignes de pizza sont présentes dans la liste, mais celle-ci ne précise pas leurs horaires : renseignez-vous avant de vous y rendre."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires des musées, zoos et galeries : ces informations manquent dans nos données et une fermeture imprévue ferait perdre une demi-journée.",
+  "Réduire la visite à la restauration rapide : la liste compte de nombreuses enseignes de poulet et de pizza, alors que des tables plus variées existent.",
+  "Sous-estimer le coût de la vie : l'indice de prix est supérieur à celui de la France, et un budget trop serré vous limiterait dans vos choix.",
+  "Aborder les monuments de guerre comme de simples curiosités : ce sont des lieux de mémoire, qui méritent calme et respect.",
+  "Planifier trop de lieux dans une même journée : la répartition sur le territoire rend les déplacements plus longs qu'il n'y paraît."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 5,6 °C en janvier à 21,4 °C en août. Avril, mai et juin, avec des maxima entre 12,6 °C et 19,1 °C et des pluies modérées (38 à 62 mm), offrent un bon équilibre pour les parcs et les promenades. Les normales fournies ne précisent pas le nombre de jours de pluie, mais août (87 mm) et décembre (85 mm) sont les mois les plus arrosés.",
+ "un_jour": [
+  "Matin : commencez par le Maaskijker pour le panorama, puis promenez-vous dans le Reyerpark.",
+  "Midi : déjeunez à la Croissanterie Reijerwaard pour un sandwich, ou chez Roti Time pour une cuisine surinamaise.",
+  "Après-midi : visitez la Museumwoning de Kiefhoek et De Speelfabriek, deux musées, en vérifiant leurs horaires au préalable.",
+  "Fin de journée : finissez au Spinozapark ou au Kooiwalbos, puis prenez une glace à De IJssalon."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et panorama. Matin au Maaskijker, puis Donckse Bos, De Twee Heuvels et Kooiwalbos. Dîner au Ristorante PaPi.",
+  "jour 2 : mémoire de la guerre. Parcours entre le Bevrijdingsmonument Vreewijk, le Monument 1940 - 1945, le Jos Brink, le Verzetsmonument Barendrecht, le Lancaster-monument, le Tweede Wereld Oorlog kruis et la Yarden Gedenkpark. Dîner à Ningyo Cuisine.",
+  "jour 3 : musées et jardins. Museumwoning de Kiefhoek, De Speelfabriek et la galerie Anna-Maria de Groot, puis la Natuurstad, la Lombatuin et l'Educatieve Tuin Kruisherenstraat. Déjeuner chez Roti Time, glace à De IJssalon."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de nature urbaine, qui aime marcher entre parcs et jardins et découvrir une cuisine venue de plusieurs continents.",
+ "date": "2026-12-09T17:53:05Z",
+ "modele": "claude-haiku-5-5"
+}

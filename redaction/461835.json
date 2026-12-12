@@ -1,0 +1,41 @@
+{
+ "accroche": "Zyablikovo, ville russe d'environ 129 000 habitants, se découvre surtout à pied et à table, entre un mémorial et une carte de restaurants très variée, de la pizzeria au restaurant géorgien. C'est une étape pour qui aime observer le quotidien d'une ville de taille moyenne plutôt que d'enchaîner les monuments.",
+ "pourquoi": [
+  "Le mémorial aux participants de la Grande Guerre patriotique, offert par des descendants reconnaissants, est le lieu à visiter identifié dans nos données.",
+  "La carte des restaurants couvre des cuisines très différentes : géorgienne, turque, italienne, méditerranéenne, asiatique et russe locale.",
+  "Les prix sont nettement plus bas qu'en France, avec un indice d'environ 0,46 par rapport au niveau français.",
+  "Les cafés et les glaciers offrent des pauses simples entre deux visites, dans une ambiance de quartier."
+ ],
+ "conseils": [
+  "Commencez votre parcours par le mémorial, seul lieu de visite recensé dans nos données.",
+  "Pour un repas rapide, les enseignes de burgers, de pizza, de kebab et de shawarma sont nombreuses, comme Шаверма Просто Вася.",
+  "Pour une table plus posée, Мясо & Рыба propose cuisine européenne, poisson et cuisine méditerranéenne, et Веста une cuisine régionale.",
+  "Чайхона Ялла est pratique si vous voulez un lieu polyvalent : café, kebab, pizza, cuisine géorgienne et turque.",
+  "Pour un café, Здрасте et Surf Coffee figurent parmi les adresses répertoriées.",
+  "Pour goûter la cuisine russe du pays, Цоколь est présenté comme une adresse locale de type diner.",
+  "Certaines enseignes apparaissent deux fois dans nos données (Вкусно — и точка, Burger King, Додо Пицца) : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Pour le dessert, Baskin-Robbins propose des glaces, et Beer & Burger est répertorié comme bar."
+ ],
+ "a_eviter": [
+  "Ne pas venir en hiver sans vêtements chauds : de décembre à février, les températures maximales restent négatives.",
+  "Ne pas compter sur un programme de visites riche : nos données ne recensent qu'un seul lieu à voir, prévoyez le reste sur place.",
+  "Ne pas oublier un imperméable en juillet, mois le plus pluvieux avec 74 mm sur 12 jours de pluie, ni en octobre (70 mm).",
+  "Ne pas se fier aveuglément aux adresses en double dans la liste : vérifiez-les avant de partir.",
+  "Ne pas supposer que tous les établissements ouvrent aux mêmes heures : nos données ne donnent aucun horaire, renseignez-vous sur place."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales dépassent 17 °C, et atteignent 23 à 26 °C de juin à août. Juillet est le mois le plus arrosé, avec 74 mm de pluie, il faut donc prévoir un imperméable. De décembre à février, les maximales restent comprises entre -2,6 et -4,1 °C.",
+ "un_jour": [
+  "Matinée : visite du mémorial aux participants de la Grande Guerre patriotique, premier arrêt du parcours.",
+  "Déjeuner : Веста pour la cuisine régionale, ou Мясо & Рыба pour le poisson.",
+  "Après-midi : pause café chez Здрасте ou Surf Coffee.",
+  "Fin de journée : dîner chez Чайхана Чай Хаус (géorgien, kebab) ou chez Manana (pizza, géorgien)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du mémorial aux participants de la Grande Guerre patriotique, puis déjeuner chez Веста et café chez Здрасте.",
+  "Jour 2 : déjeuner chez Мясо & Рыба, découverte de la cuisine russe chez Цоколь, dîner chez Орхан (café, kebab, géorgien).",
+  "Jour 3 : repas rapide chez Шаверма Просто Вася, pause chez Baskin-Robbins, dîner chez Чайхона Ялла, avant un verre chez Beer & Burger."
+ ],
+ "pour_qui": "Ce voyage convient au voyageur curieux du quotidien d'une ville russe ordinaire, qui aime manger dans des adresses variées et ne cherche pas une longue liste de monuments.",
+ "date": "2026-12-09T09:02:34Z",
+ "modele": "claude-haiku-5-5"
+}

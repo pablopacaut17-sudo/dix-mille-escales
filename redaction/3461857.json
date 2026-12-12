@@ -1,0 +1,42 @@
+{
+ "accroche": "Guaratuba est une ville brésilienne de l'État du Paraná, d'environ 34 100 habitants, où la mer, un chapelet de petites places et plusieurs sommets se partagent les journées. On y vient pour flâner à un rythme local, entre fruits de mer, cuisine régionale et glaces.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on passe facilement de la mer aux places et aux collines.",
+  "Une cuisine régionale et des fruits de mer, avec des adresses allant du restaurant régional à la pizzeria.",
+  "Plusieurs sommets à gravir, dont le Morro do Pinto et le Morro do Cristo, ainsi que le monument du Cristo Redentor.",
+  "Des prix sensiblement inférieurs à ceux de la France, selon l'indice fourni (0,597).",
+  "Un réseau de petites places, comme la Praça dos Namorados ou la Praça do Pescador, pour des pauses tranquilles."
+ ],
+ "conseils": [
+  "Les pluies sont concentrées : prévoyez un imperméable en décembre et en janvier, les mois les plus arrosés.",
+  "Pour les sommets, partez tôt le matin ou en fin de journée, quand la chaleur est plus supportable.",
+  "Les places de la ville servent de lieux de vie : la Praça do Pescador et la Praça dos Namorados sont de bonnes haltes entre deux visites.",
+  "Les horaires des restaurants et des glaciers ne figurent pas dans nos données : vérifiez-les avant de vous déplacer.",
+  "Pour les fruits de mer et la cuisine régionale, le Restaurante Deck est une bonne adresse à retenir.",
+  "Pour une envie de bar, le Píer 3 figure parmi les options de la ville.",
+  "Le Restaurante Fafá couvre à la fois la cuisine japonaise, régionale et le pastel, pratique si les envies du groupe diffèrent.",
+  "Pour une pause sucrée, comparez les glaciers Extra Açaí, Bapka Sorvetes et Vêneto Gelato.",
+  "Pour un repas rapide, la Lanchonete e Pastelaria 3 Irmãos ou Subway font l'affaire."
+ ],
+ "a_eviter": [
+  "Venir en janvier sans protection : c'est le mois le plus pluvieux (248 mm), avec des maximales autour de 27 °C.",
+  "Prévoir l'ascension des sommets en pleine saison des pluies : de décembre à mars, chaque mois dépasse 160 mm de pluie.",
+  "Compter sur la fraîcheur en juillet sans vêtement chaud : la maximale moyenne descend à 20 °C.",
+  "Partir sans vérifier les horaires des restaurants et des glaciers, qui ne sont pas fournis ici."
+ ],
+ "quand_partir": "Les maximales moyennes vont d'environ 20 °C en juillet à 27 °C en janvier et février, les mois de juin à août étant les plus frais. Les pluies sont les plus faibles en août (79 mm) et les plus fortes en janvier (248 mm). Pour un compromis entre douceur et pluviosité modérée, avril et mai sont des mois intermédiaires, avec environ 113 à 114 mm de pluie.",
+ "un_jour": [
+  "Matin : gravir le Morro do Espia Barco ou le Morro do Pinto, de préférence tôt pour profiter de la fraîcheur.",
+  "Midi : déjeuner au Restaurante Deck, pour la cuisine régionale et les fruits de mer.",
+  "Après-midi : flâner à la Praça dos Namorados, puis à la Praça do Pescador.",
+  "Fin de journée : une glace chez Vêneto Gelato ou Bapka Sorvetes."
+ ],
+ "trois_jours": [
+  "jour 1 : gravir le Morro do Espia Barco ou le Morro do Pinto, puis flâner à la Praça dos Namorados et dîner au Restaurante Cavalo Marinho.",
+  "jour 2 : découvrir la Ponte da Vitória, la Praça da Paz et la Praça do Pescador, avant une pause au Píer 3 et un dîner au Rancho do Miro, fish and chips.",
+  "jour 3 : monter au Morro do Cristo et visiter le Cristo Redentor, puis passer par la Praça Memórias Caiçaras, déjeuner au Restaurante Fafá et finir par une glace chez Extra Açaí."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher jusqu'aux sommets, flâner sur les places et goûter la cuisine régionale à prix modérés.",
+ "date": "2026-12-09T16:24:25Z",
+ "modele": "claude-haiku-5-5"
+}

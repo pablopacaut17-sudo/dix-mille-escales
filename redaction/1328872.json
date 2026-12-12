@@ -1,0 +1,42 @@
+{
+ "accroche": "Ann est une ville birmane d'environ 120 000 habitants, que nos sources documentent peu. Elle s'adresse surtout au voyageur qui accepte de la découvrir sans itinéraire tout tracé.",
+ "pourquoi": [
+  "Une ville de taille humaine, d'environ 120 000 habitants, où l'on peut se déplacer sans se perdre dans une grande agglomération.",
+  "Des températures maximales qui restent entre 27 et 34 °C toute l'année, pour une ville chaude en permanence.",
+  "Un niveau de prix d'environ la moitié de celui de la France, selon nos données, ce qui permet de garder un budget modéré.",
+  "Une saison sèche bien marquée de novembre à mars, avec des cumuls de pluie très faibles pendant ces mois.",
+  "Un restaurant recommandé figure dans nos sources, ce qui offre une première adresse pour découvrir la cuisine sur place."
+ ],
+ "conseils": [
+  "Nos sources ne donnent pas de nom ni d'adresse vérifiés pour le restaurant recommandé : demandez-le à votre hébergement ou sur place avant de vous y rendre.",
+  "De juin à septembre, les pluies sont abondantes (jusqu'à 492 mm en juillet) : prévoyez un parapluie ou un imperméable léger.",
+  "Les maximales dépassent 27 °C en toute saison ; privilégiez des vêtements légers, amples et couvrants.",
+  "Pour les sorties à pied, optez pour le matin ou la fin de journée, quand la chaleur est moins forte.",
+  "Le niveau des prix étant environ la moitié de celui de la France, un budget modéré est envisageable, mais vérifiez les tarifs affichés avant de payer.",
+  "Ne comptez pas uniquement sur la carte bancaire : prévoyez une somme en espèces pour les dépenses courantes.",
+  "Les mois de novembre à mars, où les pluies sont très faibles, offrent les meilleures conditions pour marcher et visiter en extérieur.",
+  "Renseignez-vous sur les formalités d'entrée au Myanmar auprès de l'ambassade ou d'un service consulaire avant le départ.",
+  "Gardez de la souplesse dans votre programme : notre documentation sur les lieux à visiter est limitée, donc inspirez-vous des conseils locaux."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies (juin à septembre) sans équipement adapté, car les cumuls mensuels dépassent souvent 200 mm.",
+  "Planifier des marches en plein après-midi, alors que les températures restent élevées toute l'année.",
+  "Vous fier à des adresses ou horaires non vérifiés : nos sources ne les confirment pas.",
+  "Partir sans liquide, en comptant uniquement sur les paiements par carte."
+ ],
+ "quand_partir": "Les mois de novembre à mars sont les plus secs, avec entre 2 et 16 mm de pluie par mois, et des maximales entre 27,6 et 32,7 °C. Avril et mai sont plus chauds (jusqu'à 33,5 °C en avril) et les pluies reprennent dès mai. Juin à septembre concentrent l'essentiel des précipitations, avec un pic à 492 mm en juillet.",
+ "un_jour": [
+  "Matinée : partir tôt pour marcher dans la ville avant la chaleur de la journée.",
+  "Midi : déjeuner au restaurant recommandé dans nos sources, en confirmant son nom et son adresse sur place.",
+  "Après-midi : faire une pause à l'ombre ou à l'intérieur, les températures maximales dépassant souvent 27 °C.",
+  "Fin de journée : reprendre une promenade à pied, quand l'air est plus doux."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, premier repérage à pied tôt le matin, puis installation à l'ombre pendant les heures chaudes.",
+  "jour 2 : déjeuner au restaurant recommandé dans nos sources, puis balade libre l'après-midi, en gardant un parapluie à portée de main si vous êtes en saison des pluies.",
+  "jour 3 : matinée libre pour revenir sur un quartier apprécié, puis départ."
+ ],
+ "pour_qui": "Le voyageur autonome et patient, curieux d'une ville peu documentée, qui accepte de vérifier lui-même adresses et horaires et de s'adapter au climat.",
+ "date": "2026-12-09T09:12:49Z",
+ "modele": "claude-haiku-5-5"
+}

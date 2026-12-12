@@ -1,0 +1,43 @@
+{
+ "accroche": "Líšeň est un quartier tranquille où les collines boisées, les anciennes carrières et les ruines de châteaux se trouvent à deux pas des habitations. On y découvre une Tchéquie plus intime, loin des itinéraires touristiques habituels.",
+ "pourquoi": [
+  "Les anciennes carrières, comme le Lom Hády et l'Etážový lom, offrent des vues dégagées et des paysages très différents des collines voisines.",
+  "Les ruines du hrad Horákov et de la Zašívárna et le site archéologique de Staré Zámky racontent l'histoire longue et discrète de la région.",
+  "Les réserves naturelles, notamment Hádecká planinka, Stránská skála et Bílá hora, se prêtent à de longues marches à travers la nature.",
+  "Avec deux zoos, le Lamacentrum Hády et le Slepičky z Rokle, la ville convient bien aux familles avec de jeunes enfants.",
+  "Le niveau des prix est environ 22 % inférieur à celui de la France, ce qui rend les repas et les pauses café plus abordables."
+ ],
+ "conseils": [
+  "Commencez par le Lom Hády : c'est l'un des belvédères les plus accessibles, et il permet de prendre la mesure du quartier avant de partir explorer les autres sites.",
+  "Pour une vue d'ensemble, combinez le belvédère du Pálavské náměstí avec celui des Vinohrady Révová, situés dans des directions différentes.",
+  "La Líšeňská rokle et le parc Bzzzukot sont idéaux pour une promenade légère entre deux visites plus exigeantes.",
+  "Les sommets Stránská skála, Bílá hora et Židenický kopec se font plus agréablement au printemps ou en automne, quand la végétation est en mouvement et la chaleur modérée.",
+  "Si vous aimez les vieux ouvrages militaires, le Bunkr et la visite de l'ensemble du Lom Hády se complètent bien.",
+  "Pour un repas régional, les adresses de Šnyt Pálavanka, de Potrefená husa, de Vinárna pod Radnicí ou de Hospůdka U Kola vous feront goûter la cuisine locale.",
+  "Pour une pause sucrée ou un café, la Zmrzlinová kavárna et le Lom Kafe, tous deux situés près des sites naturels, sont pratiques.",
+  "Le Muzeum MHD plaira aux amateurs de transports en commun, et le château Zámek Belcrediho ajoute une touche plus patrimoniale à la journée.",
+  "Prévoyez une veste imperméable en été : juin, juillet et août sont les mois les plus arrosés."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud : janvier affiche une température maximale moyenne proche de 1 °C, ce qui rend les sommets et les ruines peu agréables.",
+  "Partir en juillet sans prévoir de pauses à l'ombre : c'est le mois le plus chaud, avec une moyenne maximale de 27,5 °C.",
+  "Sous-estimer la pluie d'été : entre mai et août, les totaux mensuels dépassent 64 mm, ce qui peut transformer les sentiers des carrières en parcours glissants.",
+  "Traverser les réserves naturelles sans respecter le balisage ni les consignes locales : elles sont protégées et fragiles.",
+  "Vouloir tout voir en une journée : la liste des sites est longue, et plusieurs se trouvent à des altitudes et dans des quartiers différents."
+ ],
+ "quand_partir": "Les mois les plus agréables sont généralement ceux de transition, de mai à juin et de septembre à début octobre, quand les températures maximales vont de 14 à 25 °C environ. L'été est chaud (près de 27 °C en juillet et août) et plus pluvieux, tandis que l'hiver reste froid, avec des maximales autour de 1 à 3 °C de décembre à février.",
+ "un_jour": [
+  "Matin : montée vers le Lom Hády, puis visite du belvédère et du Lamacentrum Hády (Zoo) si vous aimez les animaux.",
+  "Midi : déjeuner régional à Šnyt Pálavanka ou à Potrefená husa.",
+  "Après-midi : marche jusqu'au Pálavské náměstí pour la vue, puis passage par la Líšeňská rokle.",
+  "Fin de journée : pause au Lom Kafe ou à la Zmrzlinová kavárna avant le retour."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte des carrières et des belvédères, avec le Lom Hády, l'Etážový lom, le Pálavské náměstí et les Vinohrady Révová, puis dîner à Vinárna pod Radnicí.",
+  "Jour 2 : Nature et patrimoine, avec les réserves Stránská skála et Bílá hora, la visite du hrad Horákov et du site archéologique de Staré Zámky, et le château Zámek Belcrediho.",
+  "Jour 3 : Familles et loisirs, avec le Slepičky z Rokle, le parc Bzzzukot, la zahrada Orlovny et le Muzeum MHD, avant de clore par un repas à Soyshi ou à Hospůdka U Kola."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux randonneurs curieux, aux familles qui recherchent des sites de plein air et aux voyageurs qui aiment les ruines, les anciennes carrières et les pubs de quartier.",
+ "date": "2026-12-09T22:02:36Z",
+ "modele": "claude-haiku-5-5"
+}

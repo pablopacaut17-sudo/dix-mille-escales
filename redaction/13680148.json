@@ -1,0 +1,43 @@
+{
+ "accroche": "Port-Saïd se découvre à pied, entre monuments, parcs et cafés où l'on prend le temps de s'asseoir. Ville de bord de mer, elle offre des soirées agréables quand la chaleur retombe.",
+ "pourquoi": [
+  "L'obélisque de Port-Fouad (مسلة بورفؤاد) sert de point de repère pour s'orienter dans la ville.",
+  "Le Musée militaire de Port-Saïd et la mosquée Al-Tawfiqi (مسجد التوفيقي) offrent deux visites différentes, l'une historique, l'autre religieuse.",
+  "Les parcs, comme le Jardin de l'Espoir (حديقة الامل) et Al-Manshiya (المنشية), fournissent des pauses ombragées au cœur de la ville.",
+  "La scène des cafés, bars et restaurants est variée : pizzas, burgers, fruits de mer, jus de fruits pressés.",
+  "Le niveau de prix est nettement inférieur à celui de la France, à environ un cinquième selon les données disponibles, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Le niveau de prix est très bas par rapport à la France : un budget modeste suffit pour bien manger et se déplacer.",
+  "Les jus de fruits sont une bonne façon de se rafraîchir ; la liste mentionne notamment la presse معصرة عجوة.",
+  "En été, les maximales dépassent souvent 32 °C : sortez tôt le matin ou en fin d'après-midi et gardez les parcs pour les pauses de midi.",
+  "Certains noms de lieux n'apparaissent qu'en arabe : montrez le nom en arabe à un chauffeur ou à un passant pour vous faire comprendre.",
+  "Beetle Vintage et Elite apparaissent deux fois dans les sources : vérifiez l'adresse exacte sur place avant de vous déplacer.",
+  "Pour une pause sucrée ou un café prolongé, Gianola et Elite sont parmi les cafés cités.",
+  "Pour la pizza, Porto Pizza et Beg pizza sont deux adresses à comparer selon l'envie du moment.",
+  "Le bord de mer est accessible : le lieu listé comme شاطئ البحر (Bar) permet de profiter de la fin de journée face à l'eau.",
+  "Dans les lieux de culte, adoptez une tenue couvrante et respectueuse."
+ ],
+ "a_eviter": [
+  "Visiter les monuments en plein midi pendant les mois de juin à août, lorsque les températures atteignent 35 à 37 °C.",
+  "Partir sans vérifier les horaires d'ouverture sur place : les informations disponibles ne les précisent pas.",
+  "Confondre bars et cafés : la liste mélange les deux, choisissez selon l'ambiance recherchée.",
+  "Compter uniquement sur les parcs pour l'ombre en plein été : prévoyez aussi de l'eau et une pause en intérieur.",
+  "Vous fier à une seule adresse sans la confirmer, car plusieurs établissements sont cités sous des noms variables."
+ ],
+ "quand_partir": "Les mois de janvier, février, novembre et décembre, avec des maximales autour de 19 à 25 °C, sont les plus agréables pour marcher. De mai à septembre, les maximales dépassent 32 °C, avec un pic à 37,4 °C en juillet, et il pleut quasiment jamais. Octobre à avril offre le meilleur équilibre entre douceur et chaleur.",
+ "un_jour": [
+  "Matin : commencer par l'obélisque de Port-Fouad (مسلة بورفؤاد), puis visiter le Musée militaire de Port-Saïd.",
+  "Midi : déjeuner au restaurant de fruits de mer اسماك محسن -فرع الزهور, puis pause à l'ombre au Jardin de l'Espoir (حديقة الامل).",
+  "Fin d'après-midi : flâner dans le parc Al-Manshiya (المنشية), puis prendre un café à Gianola.",
+  "Soirée : terminer au bar Cecil ou dîner à Porto Pizza."
+ ],
+ "trois_jours": [
+  "Jour 1 : découvrir le centre avec la mémoire de la ville. Visitez le mémorial de la Direction du cadastre de Port-Saïd (مديرية المساحه ببورسعيد), puis l'obélisque de Port-Fouad, et terminez par le Musée militaire de Port-Saïd.",
+  "Jour 2 : consacrer la journée aux lieux de culte et aux parcs. Visitez la mosquée Al-Tawfiqi (مسجد التوفيقي), puis le Jardin de l'Espoir et Al-Manshiya, avec une pause café à Beetle Vintage ou Elite.",
+  "Jour 3 : profiter du bord de mer et des saveurs locales. Passez au jus de fruits معصرة عجوة, déjeunez au Buffalo Burger, puis rejoignez le شاطئ البحر en fin de journée, avant un dîner à Beg pizza."
+ ],
+ "pour_qui": "Le voyageur curieux de villes moins touristiques, qui aime flâner entre parcs, cafés et monuments, avec un budget modeste.",
+ "date": "2026-12-09T08:43:58Z",
+ "modele": "claude-haiku-5-5"
+}

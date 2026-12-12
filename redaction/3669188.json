@@ -1,0 +1,36 @@
+{
+ "accroche": "San Pablo est une petite ville colombienne d'environ 37 000 habitants, où les températures maximales restent proches de 30 °C toute l'année. Le niveau des prix y est, selon les indicateurs disponibles, à peu près la moitié de celui de la France.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 37 000 habitants, plus simple à découvrir à son rythme qu'une grande métropole.",
+  "Un budget contenu : le niveau des prix est d'environ 0,49 fois celui de la France, selon l'indicateur fourni.",
+  "Des températures stables au fil de l'année, entre 29 et 33 °C en moyenne maximale, sans saison froide.",
+  "Une période plus sèche de décembre à mars, où les cumuls de pluie restent faibles."
+ ],
+ "conseils": [
+  "Raisonner budget avec une référence proche de la moitié des prix français : l'indicateur fourni est une moyenne générale, non un tarif précis.",
+  "Emporter des vêtements légers et respirants, les maximales mensuelles tournant autour de 30 °C toute l'année.",
+  "Prévoir un imperméable ou un parapluie d'avril à novembre : chacun de ces mois compte au moins 17 jours de pluie selon les normales.",
+  "Garder de la souplesse dans le programme en juin et en octobre, les deux mois où les cumuls dépassent 200 mm.",
+  "Vérifier sur place les horaires, adresses et ouvertures, car les données disponibles ne les détaillent pas.",
+  "Consulter les conseils de voyage officiels de son pays avant le départ et s'informer des évolutions locales.",
+  "Profiter des mois les moins arrosés, de janvier à mars, pour organiser les sorties en extérieur."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans équipement adapté : juin, octobre et novembre cumulent respectivement plus de 200, 200 et 190 mm de pluie.",
+  "Sous-estimer la chaleur en saison sèche : même en janvier, février et mars, les maximales restent autour de 32 °C.",
+  "Budgéter uniquement à partir des prix français, alors que l'écart signalé est d'environ la moitié.",
+  "Se fier à des horaires ou adresses non vérifiés : les faits disponibles n'en contiennent pas et ils peuvent changer."
+ ],
+ "quand_partir": "De décembre à mars, les mois sont les moins arrosés, avec 14 à 22 mm de pluie en janvier, février et mars, et 3 à 7 jours pluvieux par mois (décembre est un peu plus humide, avec 35 mm). De avril à novembre, les pluies sont plus fréquentes, avec des pics en juin et en octobre. Les maximales mensuelles varient peu, entre 29 et 33 °C.",
+ "un_jour": [
+  "Les faits disponibles ne citent aucun lieu précis de San Pablo : aucun programme d'une journée ne peut être proposé sans inventer des étapes. Le plus fiable est de demander sur place à l'office de tourisme ou aux habitants les lieux à visiter."
+ ],
+ "trois_jours": [
+  "jour 1 : Les faits fournis ne mentionnent aucun lieu nommé. S'informer sur place des principaux sites et de leurs horaires avant de construire la journée.",
+  "jour 2 : Même limite : sans lieux vérifiés, prévoir une matinée de découverte à pied du centre, à confirmer sur place, et garder l'après-midi libre en cas de pluie, surtout en juin ou en octobre.",
+  "jour 3 : Réserver la dernière journée à une marge de sécurité pour les imprévus et les déplacements, en gardant à l'esprit qu'une ville de cette taille offre peut-être moins de services spécialisés que les grandes villes."
+ ],
+ "pour_qui": "Le voyageur qui recherche une ville colombienne calme, à petit budget, et qui accepte de construire lui-même son programme sur place.",
+ "date": "2026-12-09T15:49:10Z",
+ "modele": "claude-haiku-5-5"
+}

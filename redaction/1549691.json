@@ -1,0 +1,38 @@
+{
+ "accroche": "Tashan est une ville chinoise d'environ 59 000 habitants, aux saisons très marquées : étés chauds et pluvieux, hivers froids et secs. Les faits disponibles ne décrivent aucun site en particulier, alors ce guide s'appuie sur ce qui est vérifiable : le climat et le niveau des prix.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 59 000 habitants, qui offre un rythme plus calme qu'une grande métropole.",
+  "Un niveau de prix inférieur à celui de la France : l'indicateur fourni est de 0,617, soit environ 62 % du niveau français.",
+  "Des saisons contrastées, qui permettent de choisir son moment selon le confort recherché, entre chaleur humide de l'été et froid de l'hiver.",
+  "Des périodes intermédiaires, au printemps et à l'automne, où les températures maximales sont plus modérées qu'en été."
+ ],
+ "conseils": [
+  "Le ratio de prix de 0,617 est une moyenne par rapport à la France : prévoyez un budget en conséquence, puis vérifiez les tarifs réels sur place.",
+  "En juillet, le mois le plus arrosé avec 228 mm de pluie, emportez un équipement imperméable.",
+  "De décembre à février, les températures maximales moyennes vont de 4,6 à 8,3 °C : prévoyez des vêtements chauds.",
+  "De juin à août, les maximales moyennes sont comprises entre 30,8 et 32,3 °C : protection solaire et hydratation sont indispensables.",
+  "Pour les visites en extérieur, privilégiez avril-mai ou septembre-octobre, qui combinent températures plus douces et moins de pluie qu'en juillet.",
+  "Les faits disponibles ne citent aucun site, aucune adresse ni aucun horaire : consultez une source locale à jour avant de partir.",
+  "Les informations sur les transports ne figurent pas dans les faits fournis : renseignez-vous sur les déplacements avant votre arrivée.",
+  "Comparez les offres d'hébergement et de restauration sur place, car l'indicateur de prix ne donne qu'une tendance générale."
+ ],
+ "a_eviter": [
+  "Venir en juillet sans équipement imperméable, alors que les précipitations moyennes atteignent 228 mm.",
+  "Se fier uniquement à l'indicateur de prix comme à un tarif réel.",
+  "Arriver en hiver sans vêtements chauds, les maximales moyennes de janvier étant de 4,6 °C.",
+  "Construire un programme de visites sans avoir vérifié les lieux : aucun n'est documenté dans les faits fournis.",
+  "Sous-estimer l'écart de températures entre les saisons, qui atteint près de 28 °C entre janvier et juillet."
+ ],
+ "quand_partir": "Avril-mai et septembre-octobre offrent des maximales moyennes comprises entre 15,5 et 28,8 °C, avec des pluies plus modérées qu'en été. Juin à août sont les mois les plus chauds et les plus pluvieux, avec un pic de 228 mm en juillet. Décembre à février sont froids et peu arrosés, avec des maximales entre 4,6 et 8,3 °C.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu précis de Tashan : un programme d'une journée ne peut donc pas être proposé sans inventer. Consultez une source locale à jour pour choisir les étapes."
+ ],
+ "trois_jours": [
+  "jour 1 : programme non établi, faute de lieux documentés dans les faits fournis ; prévoyez de le construire à partir de sources locales récentes.",
+  "jour 2 : programme non établi ; si vous visitez en juillet, réservez les créneaux en extérieur aux moments sans pluie et gardez une option couverte.",
+  "jour 3 : programme non établi ; prévoyez une marge pour les déplacements, dont les informations ne figurent pas dans les faits fournis."
+ ],
+ "pour_qui": "Un voyageur autonome, à l'aise pour préparer lui-même ses visites à partir de sources locales, qui apprécie les villes de taille modeste et un budget inférieur à celui de la France.",
+ "date": "2026-12-09T11:40:22Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Karlsruhe est une ville née d'un plan tracé sur papier en 1715, dont les rues rayonnent autour d'un château comme les branches d'une étoile. Ses musées, ses parcs et ses quartiers plus anciens comme Durlach offrent une visite à la fois élégante et inattendue.",
+ "pourquoi": [
+  "Le plan urbain est unique : la ville a été créée ex nihilo autour d'un château sur le modèle de Versailles, et ses trente-deux rues rayonnent depuis le centre.",
+  "Les musées sont nombreux et variés, de l'art moderne au ZKM en passant par le Badisches Landesmuseum et la Kunstmuseum Karlsruhe.",
+  "L'architecture néoclassique de Friedrich Weinbrenner est encore visible, notamment la grande église évangélique en forme de temple antique et l'hôtel de ville sur la Marktplatz.",
+  "Les espaces verts sont généreux : la moitié nord du cercle autour du château a été transformée en parc, et le jardin botanique du KIT et le zoo complètent l'offre.",
+  "La ville est bordée par le Rhin et proche du nord de l'Alsace, ce qui permet d'élargir facilement le séjour."
+ ],
+ "conseils": [
+  "Montez à la tour du château (Schlossturm) : depuis le centre du cercle, on voit d'un seul regard les rues et allées du parc qui forment les rayons du plan.",
+  "Ne vous limitez pas au centre. Durlach et Mühlburg sont d'anciennes petites villes intégrées à Karlsruhe, et leur histoire est plus longue que celle du centre-ville.",
+  "Pour comprendre la logique de la ville, commencez par le parc du château, puis remontez vers la Via Triumphalis, l'axe dessiné par Weinbrenner.",
+  "Le ZKM regroupe plusieurs espaces (Lichthof 1+2 et Lichthof 8+9) : prévoyez du temps pour en voir au moins une partie, surtout si l'art contemporain vous intéresse.",
+  "Si vous voyagez avec des enfants, le zoo, le Tierpark Oberwald, l'Exotenhaus et la Schlossgartenbahn sont des options concrètes pour une demi-journée.",
+  "Pour les amateurs de sciences et de techniques, le Verkehrsmuseum et le Staatliches Museum für Naturkunde sont à inscrire dans le programme.",
+  "Côté table, Schwarzer Kater, Kaisergarten et Café Palaver proposent une cuisine régionale, tandis que Kippe 23 est un pub où l'on mange à la manière allemande.",
+  "Les prix sont légèrement supérieurs à ceux de la France (indice d'environ 1,05 par rapport à la France), prévoyez donc un budget un peu plus large que pour une ville française équivalente."
+ ],
+ "a_eviter": [
+  "Attendre une vieille ville médiévale : Karlsruhe est une ville relativement jeune, sans structure médiévale, contrairement à de nombreuses villes allemandes.",
+  "Passer à côté des quartiers périphériques, comme Durlach, Knielingen ou Rüppurr, qui portent une histoire bien plus ancienne que le centre.",
+  "Visiter les musées sans vérifier leurs horaires au préalable, car ceux-ci ne figurent pas dans les informations dont nous disposons.",
+  "Venir en hiver en attendant une météo clémente : les températures maximales de janvier et décembre restent autour de 4 °C en moyenne."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juillet (27,2 °C de maximales moyennes) et août (26,3 °C), tandis que janvier est le mois le plus froid (3,6 °C). Avril est le mois le plus sec (44 mm de pluie en moyenne), alors que mai est le plus arrosé (74 mm). Le printemps et le début de l'automne, avec des maximales autour de 16 à 21 °C, paraissent un bon compromis pour marcher dans les parcs.",
+ "un_jour": [
+  "Matin : visite du château et de la tour (Schlossturm) pour saisir le plan en éventail de la ville.",
+  "Midi : déjeuner à Café Palaver ou au Schwarzer Kater, pour goûter la cuisine régionale.",
+  "Après-midi : musées au choix, comme le Badisches Landesmuseum, la Kunstmuseum Karlsruhe ou le ZKM.",
+  "Fin de journée : promenade dans le parc du château, puis passage devant l'hôtel de ville et la grande église évangélique sur la Marktplatz."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre autour du château, avec la Schlossturm, le parc, la Via Triumphalis, la Marktplatz, l'hôtel de ville et la grande église évangélique.",
+  "Jour 2 : journée muséale avec le Badisches Landesmuseum, la Staatliche Kunsthalle Karlsruhe, le ZKM et le Museum für Literatur am Oberrhein, puis dîner à Kippe 23 ou au Vogelbräu Karlsruhe.",
+  "Jour 3 : pause nature avec le zoo de Karlsruhe ou le Botanischer Garten du KIT, puis excursion vers Durlach pour voir son château et son donjon, avant de terminer au Café Palaver ou à Kaisergarten."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux amateurs d'urbanisme, d'architecture néoclassique et de musées, qui apprécient les villes conçues de toutes pièces et les visites à rythme tranquille.",
+ "date": "2026-12-08T01:15:24Z",
+ "modele": "claude-haiku-5-5"
+}

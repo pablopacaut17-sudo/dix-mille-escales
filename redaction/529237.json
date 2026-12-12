@@ -1,0 +1,43 @@
+{
+ "accroche": "Marino est un district municipal du sud-est de Moscou, peuplé d'environ 243 000 habitants, où l'on combine des musées de village et de bourg fortifié, de vastes ensembles de parcs et un quartier résidentiel plus récent. Le secteur se prête bien à une découverte patiente, à pied puis en transport.",
+ "pourquoi": [
+  "Le district garde la trace d'une colonie ancienne : son nom est mentionné dans un recensement de 1644, et il a été rattaché à Moscou seulement en 1960.",
+  "La liste des lieux à voir est riche en musées de type domestique, comme la Усадьба коломенского крестьянина, la Усадьба кузнеца ou la Водяная мельница, qui donnent une idée concrète de la vie rurale d'autrefois.",
+  "Les ensembles de parcs, comme le Музей-заповедник «Коломенское» et le Дворцово-парковый ансамбль «Царицыно», permettent de longues promenades entre bâtiments anciens et espaces verts.",
+  "Plusieurs mémoriaux et musées liés à la Grande Guerre patriotique et à des figures soviétiques, comme la Дом-музей Героя Советского Союза Зайцева Ивана Петровича, offrent un regard sur l'histoire du XXe siècle.",
+  "Les prix paraissent modérés : l'indice fourni place le niveau des prix à environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Les lieux recensés pour ce secteur sont nombreux et parfois éloignés les uns des autres : groupez-les par thème (musées de la vie rurale, ensemble de Kolomenskoye, Tsaritsyno) plutôt que de les enchaîner au hasard.",
+  "Vérifiez l'emplacement exact et les horaires d'ouverture de chaque site avant de partir, car les faits disponibles ne les précisent pas.",
+  "Les complexes de plein air, comme les parcs et les forteresses, se visitent mieux par temps sec : prévoyez des chaussures confortables.",
+  "En hiver, les températures moyennes maximales restent négatives de décembre à février : prévoyez un manteau chaud, un bonnet et des gants.",
+  "Les mois de mai, juin et septembre offrent des températures plus douces que l'été et moins de jours de pluie que l'automne ou l'hiver, ce qui favorise les visites en extérieur.",
+  "La restauration rapide domine la liste disponible : les enseignes Вкусно — и точка, Бургер Кинг et Rostic's sont nombreuses, tandis que Веста (cuisine régionale) et Мясо & Рыба offrent une alternative plus posée.",
+  "Pour un déjeuner entre deux visites, Теремок (crêpes et cuisine russe) et Manana (géorgienne, pizza) figurent parmi les options sur place.",
+  "Un guide ou une application en russe sont utiles, car les noms des lieux et des restaurants sont donnés en cyrillique dans les sources disponibles."
+ ],
+ "a_eviter": [
+  "Organiser une journée en supposant que tous les sites sont à proximité immédiate : le district est vaste et la distance entre les lieux peut être importante.",
+  "Venir en hiver sans équipement adapté, alors que les températures moyennes maximales de décembre à février sont négatives.",
+  "Se limiter à la restauration rapide : la liste comporte des adresses plus posées, comme Веста, IL Патио ou Мясо & Рыба.",
+  "Partir en juillet ou en août sans prévoir de pluie : ce sont les mois les plus arrosés de l'année (74 mm en juillet, 12 jours de pluie), même si les températures sont les plus élevées.",
+  "Compter sur des horaires ou des tarifs précis : ces informations ne figurent pas dans les faits disponibles et doivent être vérifiées auprès de chaque site."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être mai, juin et septembre, avec des températures maximales moyennes entre 17 et 23 °C et une pluviométrie modérée. Septembre se distingue par 40 mm de pluie sur 8 jours seulement. Juillet est le mois le plus chaud (25,7 °C en moyenne maximale), mais aussi le plus humide, avec 74 mm sur 12 jours.",
+ "un_jour": [
+  "Matin : Музей-заповедник «Коломенское», pour parcourir l'ensemble de parc et ses bâtiments anciens.",
+  "Mi-journée : Водяная мельница, puis Голландский домик царя Петра I et Домик Петра Первого, qui évoquent la période de Pierre le Grand.",
+  "Déjeuner : Веста (cuisine régionale) ou Теремок (crêpes et cuisine russe).",
+  "Après-midi : Дворец царя Алексея Михайловича et Хлебный Дом, pour compléter la visite de l'ensemble.",
+  "Fin de journée : Усадьба коломенского крестьянина, si le temps le permet, pour clore la visite sur la vie paysanne."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte de l'ensemble de Kolomenskoye, avec le Музей-заповедник «Коломенское», le Дворец царя Алексея Михайловича, le Хлебный Дом, la Водяная мельница et les maisons de Pierre le Grand (Голландский домик царя Петра I, Домик Петра Первого). Déjeuner à Веста ou Теремок.",
+  "jour 2 : Visite des musées de la vie rurale et artisanale : Усадьба коломенского крестьянина, Усадьба кузнеца, Усадьба пасечника, Сытный двор et Соколиный двор, suivies du Дом-музей Героя Советского Союза Зайцева Ивана Петровича. Dîner à IL Патио (italien) ou Мясо & Рыба.",
+  "jour 3 : Journée consacrée à Tsaritsyno et à ses environs : Дворцово-парковый ансамбль «Царицыно», Большой Дворец, Le petit palais, puis le Ломаковский АвтоМотоМузей et le Музей РОСИЗО. Dernier repas à Manana (géorgienne, pizza)."
+ ],
+ "pour_qui": "Ce district convient surtout aux voyageurs curieux d'histoire locale et de musées de petite taille, qui aiment les longues promenades dans les parcs et ne craignent pas de se déplacer entre plusieurs sites.",
+ "date": "2026-12-09T07:26:25Z",
+ "modele": "claude-haiku-5-5"
+}

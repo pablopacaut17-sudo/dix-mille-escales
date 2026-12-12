@@ -1,0 +1,40 @@
+{
+ "accroche": "Mon Repos est une ville d'environ 56 000 habitants à Trinité-et-Tobago, où les températures maximales restent entre 28 et 31 °C toute l'année. Les faits dont nous disposons décrivent surtout le climat et les prix, et c'est sur cette base qu'il faut préparer le voyage.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 56 000 habitants, qui se découvre à un rythme posé.",
+  "Des températures maximales stables toute l'année, entre 28 et 31 °C, qui facilitent la préparation de la garde-robe et des journées.",
+  "Un niveau de prix d'environ deux tiers de celui de la France, ce qui allège sensiblement le budget quotidien.",
+  "Une période plus sèche de février à avril, où les précipitations mensuelles sont les plus faibles de l'année."
+ ],
+ "conseils": [
+  "Privilégiez février à avril pour vos sorties prolongées : les pluies mensuelles y sont les plus basses, entre 52 et 61 mm.",
+  "Organisez les activités extérieures le matin, car les maximales dépassent 28 °C presque toute l'année et l'après-midi est la partie la plus éprouvante.",
+  "Considérez l'indice de prix comme une moyenne : il vous donne un ordre de grandeur, mais les tarifs réels sont à vérifier sur place.",
+  "Emportez un équipement de pluie léger, car de juin à novembre les cumuls mensuels dépassent 140 mm et atteignent 222 mm en juin.",
+  "Choisissez un hébergement proche des lieux que vous voulez visiter pour limiter les trajets sous la chaleur et la pluie.",
+  "Demandez à votre hébergement les informations pratiques, car nos faits ne détaillent ni adresses, ni horaires, ni jours de fermeture.",
+  "Gardez de l'eau à portée de main : la chaleur est constante et les journées se sentent davantage en milieu de journée.",
+  "Prévoyez une marge de temps en saison humide, afin de pouvoir décaler une sortie si une averse arrive."
+ ],
+ "a_eviter": [
+  "Voyager en saison des pluies sans plan de repli : de juin à novembre, les cumuls mensuels restent élevés, entre 141 et 222 mm.",
+  "Sortir en milieu de journée sans protection solaire, alors que les températures maximales restent autour de 28 à 31 °C.",
+  "Se fier uniquement à l'écart de prix avec la France, qui est une moyenne et non un tarif.",
+  "Partir sans avoir vérifié les informations pratiques, nos sources ne donnant ni horaires ni adresses."
+ ],
+ "quand_partir": "Les normales favorisent la période de février à avril, avec les pluies mensuelles les plus faibles, entre 52 et 61 mm. De juin à novembre, les cumuls dépassent 140 mm chaque mois, avec un pic de 222 mm en juin, tandis que les températures restent proches de 29 °C.",
+ "un_jour": [
+  "Matinée : marchez dans la ville avant la chaleur de midi, lorsque les températures sont encore les plus douces de la journée.",
+  "Fin de matinée : repérez un commerce ou un marché de quartier pour vous faire une idée concrète des prix, qui sont d'environ deux tiers de ceux de la France.",
+  "Midi : déjeunez à l'ombre et faites une pause pendant les heures les plus chaudes.",
+  "Fin d'après-midi : reprenez une promenade avec un plan vérifié auprès de votre hébergement, et gardez un équipement de pluie si vous êtes en saison humide."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation dans un hébergement bien situé, puis découverte à pied du quartier en fin de journée, en évitant les heures les plus chaudes.",
+  "jour 2 : sorties extérieures le matin, avec une pause à l'ombre à midi, et pour l'après-midi des activités intérieures ou des échanges avec votre hébergement sur les adresses utiles.",
+  "jour 3 : journée souple, à organiser selon la météo du moment, avec une marge prévue si une averse survient en saison des pluies."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec une chaleur constante, qui prépare lui-même ses informations pratiques et apprécie un budget modéré.",
+ "date": "2026-12-09T11:53:43Z",
+ "modele": "claude-haiku-5-5"
+}

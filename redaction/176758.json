@@ -1,0 +1,40 @@
+{
+ "accroche": "Kaputa est une petite ville zambienne d'environ 35 663 habitants, où le rythme de l'année se lit surtout dans la pluie et la chaleur. Les données disponibles portent sur le climat et le niveau des prix, et ce guide s'en tient à elles, sans nommer de lieux que nous ne pouvons pas vérifier.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 35 663 habitants, où l'on peut se déplacer à un rythme calme.",
+  "Des prix nettement inférieurs à ceux de la France : le niveau général est d'environ 39 % du niveau français selon les données disponibles.",
+  "Une saison sèche bien marquée de mai à septembre, où la pluie reste faible, avec 12 mm au plus par mois.",
+  "Une saison des pluies très nette de novembre à avril, à laquelle il faut se préparer si l'on voyage pendant ces mois."
+ ],
+ "conseils": [
+  "De novembre à mars, chaque mois reçoit plus de 150 mm de pluie : prévoyez des chaussures qui supportent l'eau et des vêtements qui sèchent vite.",
+  "En septembre et octobre, les températures maximales dépassent 31 °C : les activités en extérieur se font plutôt tôt le matin ou en fin de journée.",
+  "De mai à septembre, la pluie est presque absente, ce qui rend les déplacements plus prévisibles.",
+  "Le niveau des prix étant environ 39 % de celui de la France, votre budget peut rester modeste, mais comparez les tarifs sur place, car les données ne donnent aucun montant précis.",
+  "En janvier et décembre, les maximales sont les plus basses de l'année, autour de 25 à 26 °C, ce qui rend les journées plus supportables en pleine saison des pluies.",
+  "Avril et octobre sont des mois de transition : avril reçoit encore 90 mm de pluie et octobre 52 mm, donc gardez un équipement léger et imperméable.",
+  "Les données disponibles ne précisent ni hébergements, ni horaires, ni adresses : renseignez-vous auprès de sources locales avant le départ.",
+  "Pour la chaleur des mois de septembre et octobre, prévoyez un chapeau, une bouteille d'eau et des vêtements légers."
+ ],
+ "a_eviter": [
+  "Venir en saison des pluies sans protection : chaque mois de novembre à avril reçoit au moins 90 mm de pluie.",
+  "Planifier de longues marches en plein après-midi en septembre et octobre, quand les maximales dépassent 31 °C.",
+  "Établir votre budget à partir des prix français : la moyenne n'est qu'environ 39 % du niveau français, mais elle ne dit rien des tarifs précis.",
+  "Partir sans vérifier les informations pratiques, car les faits disponibles ne couvrent ni transports, ni hébergements, ni horaires."
+ ],
+ "quand_partir": "Les mois les plus secs vont de mai à septembre, avec moins de 12 mm de pluie par mois, ce qui en fait la période la plus simple pour voyager. Les températures maximales y montent progressivement, jusqu'à 32 °C en septembre. Janvier et décembre sont les mois les plus frais, avec des maximales d'environ 25 à 26 °C, mais ils sont aussi très pluvieux.",
+ "un_jour": [
+  "Matin, avant la chaleur : sortir tôt pour les déplacements à pied, car les maximales de septembre et octobre dépassent 31 °C.",
+  "Milieu de journée : faire une pause à l'ombre pendant les heures les plus chaudes.",
+  "Début d'après-midi : reprendre les activités en extérieur, en gardant de l'eau à portée de main.",
+  "Fin d'après-midi : rentrer avant la tombée de la nuit, en vérifiant la météo du lendemain, car aucun lieu précis n'est documenté dans les faits fournis."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et repérage à pied du centre, en notant les prix pratiqués pour ajuster votre budget.",
+  "jour 2 : journée en extérieur tôt le matin, puis pause à l'ombre pendant les heures les plus chaudes.",
+  "jour 3 : dernières visites en fin de journée, en gardant une marge pour les imprévus liés à la météo, notamment en saison des pluies."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec l'imprévu et les informations limitées, qui cherche une ville modeste et peu coûteuse et sait adapter son programme au climat.",
+ "date": "2026-12-09T16:04:51Z",
+ "modele": "claude-haiku-5-5"
+}

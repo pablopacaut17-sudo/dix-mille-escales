@@ -1,0 +1,42 @@
+{
+ "accroche": "North Potomac est une census-designated place du comté de Montgomery, dans le Maryland. On y vient surtout pour le Glenstone Museum et pour une série de parcs locaux et de réserves naturelles.",
+ "pourquoi": [
+  "Le Glenstone Museum est le principal lieu de visite recensé dans la localité.",
+  "Les parcs Aberdeen, Dufief, Greenbriar et Big Pines offrent des espaces de promenade à l'échelle de la communauté.",
+  "La réserve naturelle de Muddy Branch Stream Valley Park permet de marcher le long d'une vallée de ruisseau.",
+  "Tobytown Neighborhood Park ajoute une étape plus locale à un programme de visite."
+ ],
+ "conseils": [
+  "Le niveau de prix est d'environ 1,3 fois celui de la France selon l'indice disponible : prévoyez votre budget en conséquence.",
+  "Vérifiez les horaires et les conditions de visite du Glenstone Museum avant de partir.",
+  "The Cafe in Glenstone permet de déjeuner sur place, sans quitter le site du musée.",
+  "Pour une cuisine thaïe, Bai Khao Thai est une option citée ; pour un repas rapide, Domino's propose de la pizza.",
+  "Les parcs sont de taille locale : regroupez-les dans une même demi-journée pour limiter les trajets.",
+  "En juillet, le mois le plus arrosé, comptez en moyenne 15 jours de pluie et 168 mm : un imperméable est indispensable.",
+  "Renseignez-vous sur les accès et le stationnement avant de vous rendre dans les parcs.",
+  "De décembre à février, les maximales moyennes restent entre 6 et 9 °C : prévoyez des couches chaudes."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur, avec des maximales moyennes proches de 31 °C en juillet.",
+  "Ignorer la pluie de mai à août, où l'on compte 12 à 15 jours pluvieux par mois.",
+  "Calquer votre budget sur les prix français, alors que le niveau indiqué est nettement plus élevé.",
+  "Arriver au musée sans avoir vérifié ses horaires.",
+  "Vous fier à une seule adresse pour tous vos repas : la liste de restaurants est courte."
+ ],
+ "quand_partir": "Octobre combine le moins de jours de pluie de l'année (7) avec une maximale moyenne de 20,3 °C et 77 mm de précipitations. Avril et septembre offrent aussi des températures agréables, de 19,6 °C et 26 °C en moyenne maximale. Janvier et février sont les mois les plus frais, avec des maximales autour de 6 à 9 °C.",
+ "un_jour": [
+  "Matinée au Glenstone Museum.",
+  "Déjeuner à The Cafe in Glenstone.",
+  "Après-midi de promenade à Muddy Branch Stream Valley Park.",
+  "Fin d'après-midi au Aberdeen Local Park.",
+  "Dîner à Bai Khao Thai."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Glenstone Museum, puis déjeuner à The Cafe in Glenstone.",
+  "jour 2 : promenade à Muddy Branch Stream Valley Park, puis Big Pines Local Park, et dîner à Bai Khao Thai.",
+  "jour 3 : parcours des parcs Aberdeen, Dufief, Greenbriar et Tobytown Neighborhood Park, avec une pause déjeuner chez Domino's si l'on souhaite un repas simple."
+ ],
+ "pour_qui": "Le voyageur qui souhaite associer une visite de musée à des promenades en nature, et qui aime prendre son temps sans chercher une ville très animée.",
+ "date": "2026-12-09T22:06:24Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Aurora est un quartier de Turin, au nord-ouest de l'Italie, où l'on trouve une densité remarquable de musées, de galeries et de petites adresses de restauration. Vous pouvez y consacrer un séjour entier aux collections, de l'égyptologie au cinéma, sans jamais quitter le quartier.",
+ "pourquoi": [
+  "La concentration de musées est l'atout principal : Aurora en compte plus de vingt, des collections égyptiennes du Museo Egizio aux instruments de la Armeria Reale.",
+  "Les thèmes sont très variés, ce qui permet de composer des journées contrastées entre histoire du Risorgimento, sciences naturelles, art oriental et cinéma.",
+  "Le Palazzo Carignano, à la fois musée et site à visiter, offre une bonne entrée dans l'histoire de la ville.",
+  "Les prix y sont légèrement inférieurs à ceux de la France, avec un indice de 0,901 par rapport à la France, ce qui rend le séjour un peu plus économique.",
+  "La carte de restauration propose des options variées, de la cuisine régionale piémontaise aux pizzerias et aux cafés de quartier."
+ ],
+ "conseils": [
+  "Choisissez deux ou trois musées par jour plutôt que davantage : le quartier en compte beaucoup, et la fatigue rend la visite moins agréable.",
+  "Le Palazzo Carignano figure à la fois comme musée et comme site à voir : prévoyez une seule visite pour ce lieu afin de ne pas l'inscrire deux fois sur votre programme.",
+  "Vérifiez les horaires et les jours d'ouverture de chaque musée avant de partir, car ils ne figurent pas dans les données dont nous disposons.",
+  "Le Museo Egizio et la Galleria Sabauda sont de bons choix pour une première journée, car ils rassemblent des collections majeures dans un parcours cohérent.",
+  "Pour un déjeuner entre deux visites, les cafés comme la Caffetteria Dejà Vu ou la Locanda Leggera conviennent bien à une pause courte.",
+  "Si vous recherchez une table plus soignée, le Ristorante Carignano et le Bistrot Carlo e Camillo proposent une cuisine italienne et méditerranéenne.",
+  "Pour goûter une cuisine régionale, Il Barbabuc et Сибирский proposent des plats de tradition régionale, avec une carte plus originale que les enseignes de restauration rapide.",
+  "Les musées du Risorgimento et de la Résistance se visitent bien ensemble, car ils s'inscrivent dans la même histoire contemporaine de l'Italie."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : avec plus de vingt lieux répertoriés, il vaut mieux accepter de laisser certains musées pour un prochain passage.",
+  "Se limiter à la restauration rapide : la liste comprend de nombreux burgers, mais les restaurants et cafés du quartier offrent une expérience plus riche.",
+  "Réserver ses visites sans vérifier les horaires, qui peuvent varier d'un musée à l'autre et que nous ne pouvons pas garantir ici.",
+  "Confondre Aurora avec une ville indépendante : il s'agit d'un quartier de Turin, et il est utile de le situer dans l'agglomération avant de préparer son itinéraire."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 5 °C en janvier à environ 27 °C en juillet, avec des mois de printemps et d'automne plus doux, autour de 15 à 22 °C. Les mois de mai et de novembre sont les plus pluvieux, avec respectivement 93 mm et 105 mm de pluie en moyenne, tandis que l'été est plus sec, avec environ 59 mm en juillet et août. Les mois d'avril, de mai, de juin et de septembre offrent un bon compromis entre douceur et précipitations modérées.",
+ "un_jour": [
+  "Matin : visite du Museo Egizio, l'une des collections les plus connues du quartier.",
+  "Midi : déjeuner à la Caffetteria Dejà Vu, un café qui permet une pause simple entre deux visites.",
+  "Début d'après-midi : visite de la Galleria Sabauda, pour compléter la matinée par la peinture.",
+  "Fin d'après-midi : découverte du Palazzo Carignano, site et musée à la fois.",
+  "Soirée : dîner au Bistrot Carlo e Camillo, une adresse italienne et méditerranéenne."
+ ],
+ "trois_jours": [
+  "Jour 1 : Museo Egizio le matin, puis Galleria Sabauda l'après-midi, et dîner au Ristorante Carignano.",
+  "Jour 2 : Museo nazionale del Risorgimento italiano et Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà, deux musées qui se complètent pour l'histoire contemporaine, suivis d'un déjeuner à Il Barbabuc, adresse de cuisine régionale.",
+  "Jour 3 : Musée national du cinéma, Museo della Radio e della Televisione et Museo del Fantastico e della Fantascienza, pour une journée consacrée aux médias et à l'imaginaire, avant un dernier repas à Il Convivio del Queendici, qui propose une cuisine pizza."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux qui aiment enchaîner les musées de thèmes différents et qui apprécient une cuisine simple et variée à prix raisonnables.",
+ "date": "2026-12-09T23:59:05Z",
+ "modele": "claude-haiku-5-5"
+}

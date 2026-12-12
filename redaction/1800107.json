@@ -1,0 +1,42 @@
+{
+ "accroche": "Nanding, ville chinoise d'un peu plus de 85 000 habitants, se découvre au fil de ses parcs et de ses tables locales. Son climat très contrasté, chaud et pluvieux l'été, froid l'hiver, marque nettement les saisons.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec 85 495 habitants, qui permet de se déplacer sans la densité des grandes métropoles.",
+  "Deux espaces à découvrir : le 青年公园 (parc) et le 山铝体育场, présenté comme parc dans les données.",
+  "Une cuisine variée, des nouilles chez 李先生 aux boulettes de bœuf et hotpot chez 老店牛肉丸子, en passant par les grillades de 南定烧烤城.",
+  "Des prix nettement inférieurs à ceux de la France : l'indice fourni est de 0,617, soit environ 60 % du niveau français.",
+  "Des saisons intermédiaires agréables selon les normales, avec des maxima de 19 à 27 °C au printemps et en automne."
+ ],
+ "conseils": [
+  "Privilégiez avril-mai ou septembre-octobre pour les sorties en plein air, quand les températures sont douces et les pluies modérées.",
+  "De décembre à février, les maxima moyens oscillent entre 1,6 et 5,3 °C : prévoyez des vêtements bien chauds.",
+  "En juin, juillet et août, les après-midi dépassent 29 °C en moyenne ; les promenades sont plus confortables tôt le matin ou en fin de journée.",
+  "Emportez un parapluie ou un imperméable en été : juillet (189 mm) et août (181 mm) sont les mois les plus arrosés.",
+  "Avec des prix environ 60 % en dessous du niveau français, le budget repas se tient facilement, y compris dans les restaurants locaux.",
+  "Pour un repas rapide et sans surprise, 肯德基 figure parmi les adresses retenues, mais les tables chinoises offrent davantage de découvertes.",
+  "Notez les noms des lieux en caractères chinois sur votre téléphone pour les montrer aux chauffeurs ou au personnel.",
+  "Les faits ne donnent pas d'horaires : vérifiez-les sur place avant de vous déplacer, surtout pour les équipements sportifs."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de quoi se protéger de la pluie, alors que juillet et août concentrent les plus fortes précipitations.",
+  "Espérer des températures douces en hiver : janvier affiche un maximum moyen de 1,6 °C.",
+  "Organiser toute la journée autour d'une seule visite : la liste de lieux étant courte, il vaut mieux alterner visites et temps libre.",
+  "Juger les prix à l'aune de la France : ils sont sensiblement plus bas, ce qui peut conduire à sous-estimer le budget ou à mal interpréter les tarifs.",
+  "Programmer des sorties en plein air lors des pics de pluie de l'été sans alternative prévue pour un repli."
+ ],
+ "quand_partir": "Les normales placent les mois les plus agréables en avril-mai et en septembre-octobre, avec des maxima entre 19 et 27 °C et des précipitations comprises entre 24 et 67 mm par mois. Juin à août sont chauds, avec des maxima autour de 29 à 31 °C, et très arrosés, de 90 à 189 mm par mois. Décembre à février sont les mois les plus froids, avec des maxima moyens entre 1,6 et 5,3 °C.",
+ "un_jour": [
+  "Matin : promenade au 青年公园, espace de détente à découvrir à son rythme.",
+  "Midi : déjeuner chez 李先生, restaurant chinois réputé pour ses nouilles.",
+  "Après-midi : visite du 山铝体育场, présenté comme parc dans les données.",
+  "Soir : dîner au 老店牛肉丸子 pour le hotpot, ou aux grillades de 南定烧烤城."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au 青年公园, déjeuner chez 李先生, après-midi au 山铝体育场 et retour tranquille en fin de journée.",
+  "Jour 2 : déjeuner au 老店牛肉丸子 pour le hotpot, pause simple chez 肯德基 si besoin, dîner de grillades à 南定烧烤城.",
+  "Jour 3 : journée souple, avec retour sur le parc ou le lieu préféré et temps libre pour flâner dans la ville, les données ne décrivant pas d'autres sites à visiter."
+ ],
+ "pour_qui": "Le voyageur curieux de vie quotidienne et de cuisine locale, qui aime composer lui-même son programme et profiter de prix modérés.",
+ "date": "2026-12-09T10:12:02Z",
+ "modele": "claude-haiku-5-5"
+}

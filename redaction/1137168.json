@@ -1,0 +1,40 @@
+{
+ "accroche": "Khanabad est une ville afghane d'environ 71 500 habitants, dont les faits disponibles ne décrivent ni sites ni activités touristiques. Ce texte se limite donc aux informations vérifiées : climat, prix relatifs et conditions de sécurité, qui pèsent lourdement sur tout projet de voyage.",
+ "pourquoi": [
+  "Les données disponibles documentent le climat, la population et le niveau de prix, mais aucun lieu de visite, de musée ou de site naturel.",
+  "Pour un voyageur qui s'intéresse à la vie quotidienne d'une ville de taille moyenne, la population de 71 531 habitants constitue un repère, mais elle ne suffit pas à décider d'un séjour.",
+  "Le niveau de prix est d'environ 22,5 % de celui de la France selon l'indicateur fourni, ce qui rend la vie sur place nettement moins coûteuse pour un voyageur européen.",
+  "Les écarts saisonniers sont marqués, avec des températures moyennes maximales qui vont d'environ 6 °C en janvier à environ 33 °C en juillet."
+ ],
+ "conseils": [
+  "Consultez avant tout les conseils aux voyageurs publiés par le ministère français de l'Europe et des Affaires étrangères, qui évaluent la situation sécuritaire de l'Afghanistan et déconseillent généralement les déplacements.",
+  "Vérifiez votre couverture d'assurance, en particulier l'exclusion éventuelle des zones à risque, et l'existence d'une assistance de rapatriement.",
+  "Ne voyagez pas sans contact local fiable et sans plan de sortie, car les informations de terrain sur la ville ne figurent pas dans les faits disponibles.",
+  "Les déplacements en dehors de la ville doivent être préparés avec le même soin : les faits ne décrivent pas les axes routiers ni les conditions de transport.",
+  "Prévoyez des espèces en quantité raisonnable et renseignez-vous en amont sur les moyens de paiement acceptés, les faits ne les précisant pas.",
+  "Pour un séjour, privilégiez les mois où les pluies sont faibles, de juin à septembre, qui sont aussi les plus chauds.",
+  "Emportez des vêtements adaptés à de fortes amplitudes thermiques, les écarts entre les mois froids et les mois chauds étant importants.",
+  "Informez vos proches de votre itinéraire et de vos horaires de contact, et convenez d'un point de retour précis."
+ ],
+ "a_eviter": [
+  "Voyager sans avoir consulté les recommandations officielles de sécurité du pays au moment du départ.",
+  "Se déplacer seul et sans information locale fiable, les faits fournis ne permettant pas de repérer des points d'appui sur place.",
+  "Planifier un séjour sans assurance adaptée ou sans moyen de rapatriement.",
+  "Se fier à des données anciennes sur la situation locale, qui peut évoluer rapidement."
+ ],
+ "quand_partir": "Les normales fournies montrent des pluies faibles de juin à septembre, avec un maximum d'environ 33 °C en juillet, puis une baisse progressive des températures. Les mois d'hiver, de décembre à février, sont plus froids avec des maximales autour de 6 à 9 °C et des pluies plus abondantes. Le choix de la saison dépend donc surtout de la tolérance à la chaleur ou au froid.",
+ "un_jour": [
+  "Matin : consulter les conseils aux voyageurs officiels et confirmer la situation sécuritaire du moment.",
+  "Mi-journée : vérifier avec un contact local ou un organisme spécialisé les conditions d'accès et de déplacement dans la ville.",
+  "Après-midi : selon les recommandations obtenues, limiter les déplacements aux trajets indispensables et les effectuer en journée.",
+  "Fin de journée : rentrer au point d'hébergement convenu et informer ses proches de sa position."
+ ],
+ "trois_jours": [
+  "jour 1 : préparation administrative, consultation des recommandations officielles, vérification de l'assurance et des conditions d'entrée dans le pays.",
+  "jour 2 : mise en place des contacts locaux, définition des déplacements autorisés et du plan de sortie, adaptation de la garde-robe au climat de la saison choisie.",
+  "jour 3 : réévaluation de la situation sécuritaire la veille du départ, confirmation des moyens de transport et du point de retour, et communication de l'itinéraire à ses proches."
+ ],
+ "pour_qui": "Ce texte s'adresse surtout à un voyageur expérimenté, déjà habitué aux zones à risque, qui dispose d'un réseau local et d'une préparation solide, plutôt qu'à un touriste en quête de visites.",
+ "date": "2026-12-09T10:50:01Z",
+ "modele": "claude-haiku-5-5"
+}

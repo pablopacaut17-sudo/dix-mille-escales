@@ -1,0 +1,42 @@
+{
+ "accroche": "Kunkujang, ville gambienne d'environ 20 000 habitants, se découvre au rythme de la journée, entre la réserve naturelle d'Abuko et la ferme MyFarm. C'est une étape calme, loin des circuits très balisés.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, où l'on peut prendre le temps de flâner.",
+  "La réserve naturelle d'Abuko, premier site à inscrire sur votre programme.",
+  "MyFarm, une halte qui sort des sentiers habituels du voyage.",
+  "Des prix nettement plus bas qu'en France : le niveau général est estimé à environ un tiers de celui de l'Hexagone.",
+  "Une saison sèche de décembre à mai, peu pluvieuse, qui se prête bien aux visites en plein air."
+ ],
+ "conseils": [
+  "Pour la réserve d'Abuko, prévoyez une tenue légère et de quoi vous protéger du soleil : les maximales moyennes dépassent 26 °C toute l'année.",
+  "Vérifiez les horaires d'ouverture de chaque site avant de partir, car nos informations ne les précisent pas.",
+  "Deux établissements Timeless portent le nom d'Abuko : l'un est classé restaurant, l'autre restauration rapide. Le Tabokoto relève de la restauration rapide.",
+  "Avec un niveau de prix aussi bas, le budget repas et déplacements reste modeste ; vérifiez toutefois sur place les moyens de paiement acceptés.",
+  "Pour vos déplacements entre les sites, renseignez-vous localement, les moyens de transport ne figurant pas dans nos informations.",
+  "Visez la saison sèche si vous comptez beaucoup marcher en nature : de juin à octobre, les pluies deviennent nettement plus abondantes.",
+  "Prévoyez une marge dans votre journée : avec peu de sites recensés, il est facile de finir la visite trop tôt et de manquer de temps pour les imprévus.",
+  "Respectez les consignes propres à la réserve naturelle : elles protègent la faune et la flore que vous venez observer."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans plan de repli : de juillet à septembre, les cumuls mensuels sont élevés, jusqu'à 290 mm en août.",
+  "Compter sur des horaires sans les vérifier au préalable.",
+  "Oublier la protection solaire, même en saison plus fraîche : les températures maximales restent au-dessus de 26 °C.",
+  "Attendre une offre urbaine très étoffée : nos informations ne recensent que quelques lieux à voir et trois adresses où manger.",
+  "Prévoir un programme trop serré, sans tenir compte des temps de déplacement entre les sites."
+ ],
+ "quand_partir": "La saison sèche, de décembre à mai, est la plus favorable, avec des pluies comprises entre 2 et 16 mm par mois et des maximales moyennes entre 26,3 et 28,1 °C. Novembre reste sec (6 mm) mais c'est le mois le plus chaud, avec 29,8 °C en moyenne maximale. De juillet à septembre, les pluies sont nettement plus abondantes.",
+ "un_jour": [
+  "Matin : visite de la réserve naturelle d'Abuko, de préférence tôt, pour profiter de la fraîcheur relative.",
+  "Midi : déjeuner au Timeless restaurant Abuko, classé restaurant dans nos informations.",
+  "Après-midi : découverte de la ferme MyFarm.",
+  "Fin de journée : pause rapide au Tabokoto si vous souhaitez prolonger la sortie."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée à la réserve naturelle d'Abuko, puis déjeuner au Timeless restaurant Abuko et après-midi libre pour vous reposer à l'ombre.",
+  "Jour 2 : visite de MyFarm dans la journée, avec une pause au Tabokoto selon l'envie.",
+  "Jour 3 : journée libre pour flâner dans la ville de Kunkujang et revenir sur une adresse appréciée parmi celles citées."
+ ],
+ "pour_qui": "Le voyageur curieux de nature et de vie locale, qui accepte une offre de sites limitée et apprécie une ville calme où le budget reste modeste.",
+ "date": "2026-12-10T00:01:22Z",
+ "modele": "claude-haiku-5-5"
+}

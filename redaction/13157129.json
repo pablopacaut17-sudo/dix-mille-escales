@@ -1,0 +1,42 @@
+{
+ "accroche": "Solsumba est une petite ville indienne d'environ 18 800 habitants, où les températures restent chaudes toute l'année. Les données disponibles sont peu nombreuses, mais elles suffisent à bien choisir la saison de votre visite.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 18 800 habitants, qui invite à la flânerie plutôt qu'à la course aux visites.",
+  "Un parc, l'Umargam Ground, qui constitue le lieu à voir recensé dans nos faits.",
+  "Des températures maximales qui se situent entre 25 et 30 °C au fil de l'année, sans grande variation.",
+  "Un niveau de prix d'environ 0,3 fois celui de la France, ce qui rend le séjour très économique.",
+  "Une longue saison sèche, de novembre à mai, pendant laquelle les précipitations mensuelles restent entre 1 et 12 mm."
+ ],
+ "conseils": [
+  "Vérifiez avant le départ les horaires d'ouverture de l'Umargam Ground, qui ne figurent pas dans les données dont nous disposons.",
+  "Privilégiez la période de novembre à mai : les pluies y sont faibles, alors que juin à septembre concentrent l'essentiel des précipitations.",
+  "Habillez-vous léger et couvrez-vous la tête, les maximales avoisinant 25 à 30 °C toute l'année.",
+  "Emportez crème solaire et eau, car la chaleur est constante et le soleil reste fort en journée.",
+  "Si vous venez entre juin et septembre, prévoyez un imperméable ou un parapluie et adaptez vos sorties aux périodes sans pluie.",
+  "Au parc, programmez vos visites tôt le matin ou en fin de journée, aux heures les moins chaudes.",
+  "Renseignez-vous sur l'hébergement et les transports avant de partir, car nos données ne les couvrent pas.",
+  "Prévoyez un budget modeste : le niveau des prix est environ trois fois inférieur à celui de la France.",
+  "Laissez du temps libre dans votre emploi du temps : avec un seul lieu recensé, la découverte de la ville se fait surtout au fil des rencontres et des rues."
+ ],
+ "a_eviter": [
+  "Venir en pleine mousson : de juin à septembre, les pluies mensuelles vont de 281 mm en septembre à 604 mm en juillet.",
+  "Sous-estimer la chaleur : les températures maximales ne descendent jamais sous 25 °C, même en hiver.",
+  "Partir sans rien vérifier : horaires, hébergement et transports ne figurent pas dans les données disponibles.",
+  "Construire un programme trop chargé : un seul lieu est recensé, mieux vaut prévoir des plages de temps libre."
+ ],
+ "quand_partir": "De novembre à mai, les précipitations restent faibles, entre 1 et 12 mm par mois, et les températures maximales oscillent entre 25 et 30 °C. Juin à septembre correspond à la mousson, avec des pluies pouvant atteindre 604 mm en juillet, tandis qu'octobre, avec 56 mm, marque une transition.",
+ "un_jour": [
+  "Matin : installation puis premier tour à pied pour prendre la mesure de la ville.",
+  "Fin de matinée : visite de l'Umargam Ground, le parc recensé comme lieu à voir.",
+  "Mi-journée : pause à l'ombre, la chaleur étant forte à cette heure.",
+  "Fin d'après-midi : retour au parc pour une promenade quand la température baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et visite de l'Umargam Ground, en privilégiant les heures fraîches.",
+  "jour 2 : journée de flânerie à pied dans la ville, à la découverte de la vie locale, sans programme figé, pour compenser le nombre limité de lieux recensés.",
+  "jour 3 : retour au parc tôt le matin, puis préparation du départ en tenant compte de la chaleur et, si besoin, de la saison des pluies."
+ ],
+ "pour_qui": "Ce voyageur curieux, à l'aise avec l'imprévu et la chaleur, qui recherche un séjour économique dans une petite ville peu documentée et s'accommode de préparer lui-même son itinéraire.",
+ "date": "2026-12-10T00:37:50Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Bagong Silangan, ville d'environ 107 000 habitants aux Philippines, se découvre à travers son réseau de parcs, des petits espaces de quartier aux réserves naturelles. C'est une étape pour qui souhaite voir le quotidien philippin et goûter une cuisine simple, à petit prix.",
+ "pourquoi": [
+  "Le nombre de parcs est remarquable, du Sugartowne Park au Serra Monte Park, et offre de nombreux endroits où marcher et se poser.",
+  "Le Jose C. de Venecia Jr. Museum et le Legislative Museum of the House of Representatives permettent d'approcher l'histoire locale et le fonctionnement de la vie politique du pays.",
+  "La La Mesa Watershed Reservation et le La Mesa Eco Park offrent un contact direct avec la nature, à l'écart du bruit de la ville.",
+  "Le Payatas Trashslide Memorial et le Licerio Gerónimo rappellent des pans de la mémoire locale, à découvrir avec respect.",
+  "Le niveau des prix est bas : l'indice est de 0,433 par rapport à la France, ce qui rend les repas et les cafés très accessibles."
+ ],
+ "conseils": [
+  "Les parcs sont nombreux et répartis dans toute la ville : regroupez-les par secteur pour éviter les allers-retours inutiles.",
+  "Les horaires des sites ne figurent pas dans nos relevés : vérifiez-les sur place avant de vous déplacer, notamment pour le Drilon Orchidarium et les Terrace Gardens.",
+  "Pour un repas de cuisine filipine, Medina's Canteen propose plusieurs spécialités, dont fruits de mer et poisson, tandis que C.A Lugawan sert une cuisine régionale.",
+  "Pour une pause sucrée, Macao Imperial Tea et Ettienitea sont tous deux spécialisés en thé et milk tea, et Love Desserts propose des desserts.",
+  "Les grandes chaînes comme Jollibee, Mang Inasal ou Andok's sont des repères faciles à trouver quand on veut manger vite.",
+  "Les mois de juillet à septembre sont très arrosés : glissez un imperméable dans votre sac et prévoyez une solution couverte pour le plan B.",
+  "En avril et mai, les températures maximales dépassent 33 °C : concentrez les visites en plein air tôt le matin ou en fin de journée.",
+  "Pour un café du matin, Swift Drip et Dunkin' Donuts constituent des options simples pour démarrer la journée."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en milieu de journée en avril ou mai, quand la chaleur est la plus forte.",
+  "Partir sans protection contre la pluie entre juillet et septembre, mois les plus humides de l'année.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, car ils ne sont pas connus ici.",
+  "S'attendre à une offre de restaurants très variée : la plupart des adresses relevées sont de la restauration rapide, des cafés ou des restaurants de cuisine filipine."
+ ],
+ "quand_partir": "Les mois de mars et février sont les plus secs, avec respectivement 39 mm et 60 mm de pluie, et des maximales autour de 31 à 32 °C. Avril et mai sont plus chauds, jusqu'à 33,9 °C, mais mai reçoit déjà 144 mm de pluie ; juillet et septembre sont les plus arrosés, avec plus de 380 mm.",
+ "un_jour": [
+  "Matin : visite du Jose C. de Venecia Jr. Museum.",
+  "Fin de matinée : promenade au Sugartowne Park ou au Phase G Park.",
+  "Midi : déjeuner à Medina's Canteen ou à C.A Lugawan.",
+  "Après-midi : découverte du Drilon Orchidarium, puis des Terrace Gardens.",
+  "Fin de journée : vue depuis le PCDF View Deck, avant un dessert à Love Desserts."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et cuisine locale. Visite du Jose C. de Venecia Jr. Museum et du Legislative Museum of the House of Representatives, déjeuner à Medina's Canteen, puis dîner à Divina's.",
+  "Jour 2 : nature. Départ matinal au Swift Drip, puis journée à la La Mesa Watershed Reservation et au La Mesa Eco Park, en prévoyant de quoi se protéger de la pluie.",
+  "Jour 3 : mémoire et parcs. Visite du Licerio Gerónimo et du Payatas Trashslide Memorial, promenade au Serra Monte Park, puis PCDF View Deck, Drilon Orchidarium et pause thé au Macao Imperial Tea."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien philippin, qui aime les parcs, les petits musées et la cuisine simple, et qui accepte de sortir des sentiers touristiques.",
+ "date": "2026-12-09T09:30:35Z",
+ "modele": "claude-haiku-5-5"
+}

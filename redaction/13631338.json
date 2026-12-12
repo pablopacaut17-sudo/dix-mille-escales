@@ -1,0 +1,42 @@
+{
+ "accroche": "Sahand est une ville iranienne d'environ 82 500 habitants, avec un réseau de parcs et une vie de quartier qui se prêtent bien à une découverte à pied. Le voyageur qui aime observer le quotidien d'une ville moyenne d'Iran y trouvera de quoi occuper plusieurs journées.",
+ "pourquoi": [
+  "Dix parcs sont recensés dans la ville, du parc Sahand (پارک سهند) au parc des Femmes (پارک بانوان), ce qui en fait une bonne base pour des promenades à pied entre deux visites.",
+  "Le parc Mehr (پارک مهر) et le parc Bostan (پارک بستان) offrent des espaces de détente qui permettent de voir comment les habitants occupent leur temps libre.",
+  "La cuisine locale est bien représentée, des grillades du restaurant Khatam (رستوران خاتم) aux cafés comme Sadaf (صدف), ce qui permet de varier les repas.",
+  "Sahand se visite hors des circuits touristiques les plus fréquentés, ce qui laisse place à des échanges simples et directs avec les habitants.",
+  "La ville connaît des contrastes saisonniers marqués : les hivers y sont froids et les étés chauds, ce qui donne à chaque saison son caractère."
+ ],
+ "conseils": [
+  "Les noms des lieux et des enseignes sont en persan : notez-les dans cette écriture ou montrez-les à votre hôtel ou à un habitant pour vous orienter.",
+  "Les dix parcs recensés se répartissent dans la ville ; mieux vaut en choisir deux ou trois par jour plutôt que de tenter de tous les voir.",
+  "Le restaurant Khatam (رستوران خاتم) est signalé pour ses kebabs, un bon point de départ si vous cherchez un repas simple et typique.",
+  "Pour un dîner plus animé, la maison Milani (بناب کبابی برادران میلانی) est répertoriée comme kebabi, et les restaurants de type salle de réception comme Valiasr (تالار ولیعصر) accueillent aussi des familles.",
+  "Le café de l'université (کافه دانشگاه) peut servir de pause entre deux visites, et le café Sadaf propose aussi pizzas et sandwichs si vous voulez changer de registre.",
+  "Pour un repas rapide ou à emporter, le restaurant Kando (رستوران وغذا خوری کندو) et le restaurant de la ville (رستوران شهر) figurent parmi les adresses citées.",
+  "Avant de partir, vérifiez les horaires d'ouverture sur place, car les informations dont nous disposons ne les précisent pas.",
+  "Les étés sont très chauds, avec des maxima moyens autour de 31 °C en juillet et août : prévoyez les visites en parc tôt le matin ou en fin de journée."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir d'horaires adaptés : les températures moyennes dépassent 31 °C en juillet et août, et les sorties en plein après-midi sont pénibles.",
+  "Oublier que l'hiver est froid : en janvier, la température maximale moyenne n'est que d'environ 1 °C, il faut donc des vêtements chauds.",
+  "Vouloir voir les dix parcs en une seule journée, ce qui conduit à une visite superficielle et fatigante.",
+  "Se fier uniquement à l'écriture latine pour s'orienter : beaucoup de noms sont en persan, et l'absence de traduction peut compliquer les repérages.",
+  "Prévoir des repas à heure fixe sans vérifier les horaires sur place, puisque nous ne disposons pas de ces informations."
+ ],
+ "quand_partir": "Les mois de septembre et octobre semblent les plus agréables, avec une température maximale moyenne de 25,6 °C en septembre et une pluviométrie faible (6 mm). Le printemps est plus humide, en particulier en avril avec 44 mm de pluie en moyenne. Les étés sont très chauds et secs, et les hivers froids, avec des maxima moyens proches de 1 °C en janvier.",
+ "un_jour": [
+  "Matin : promenade au parc Sahand (پارک سهند), puis un temps au parc Mehr (پارک مهر) pour voir la vie de quartier.",
+  "Midi : déjeuner au restaurant Khatam (رستوران خاتم), réputé pour ses kebabs.",
+  "Après-midi : visite du parc Bostan (پارک بستان), puis pause au café de l'université (کافه دانشگاه).",
+  "Soir : dîner à la maison Milani (بناب کبابی برادران میلانی)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs du centre, avec le parc Sahand (پارک سهند) et le parc Bostan (پارک بستان), suivie d'un dîner au restaurant Khatam (رستوران خاتم).",
+  "Jour 2 : parcours plus large dans les quartiers, avec les parcs Mehr (پارک مهر), Ski de la ville (پارک اسکو) et le parc de la mère (بوستان مادر), puis pause au café Sadaf (صدف).",
+  "Jour 3 : journée consacrée aux parcs Shahid Yari (پارک شهید یاری) et Shohada-ye Gomnam (پارک شهدای گمنام سهند), avec un repas au restaurant Kando (رستوران وغذا خوری کندو) et un dernier café à l'université (کافه دانشگاه)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux qui aime flâner dans les parcs et observer la vie quotidienne d'une ville iranienne moyenne, loin des circuits touristiques.",
+ "date": "2026-12-09T10:19:21Z",
+ "modele": "claude-haiku-5-5"
+}

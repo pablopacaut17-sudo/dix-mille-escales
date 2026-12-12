@@ -1,0 +1,41 @@
+{
+ "accroche": "Marina di Carrara est une ville côtière de Toscane qui se découvre surtout à pied ou à vélo, entre parcs, monuments et restaurants où l'on mange des fruits de mer comme des pizzas. Elle convient à ceux qui préfèrent les espaces verts et la vie locale aux grands sites touristiques.",
+ "pourquoi": [
+  "Les parcs y sont nombreux, de l'ex Colonia Olivetti au Parco Paradiso, ce qui permet de flâner sans programme serré.",
+  "Le Sanctuaire Pelagos, espace naturel protégé, offre un contraste avec la vie urbaine de la ville.",
+  "La Torre di Castruccio Castracani et les monuments dédiés à Carlo Fabbricotti, Giuseppe Mazzini ou Gaetano Bresci donnent un aperçu de l'histoire locale.",
+  "L'offre de restauration est variée, des restaurants de fruits de mer aux crêperies et pizzerias.",
+  "Les prix sont en moyenne d'environ 10 % inférieurs à ceux de la France, selon l'indice fourni."
+ ],
+ "conseils": [
+  "Prévoyez une journée sans voiture : la plupart des lieux cités sont des parcs et des monuments que l'on rejoint facilement à pied.",
+  "Le restaurant Ristorante Zena est spécialisé dans les fruits de mer, à réserver pour un repas plus soigné.",
+  "Pour un repas rapide, les pizzerias Bon Ton, da Doriano ou Alter Ego sont des options simples.",
+  "Les crêperies Creperia da Paolo et Creperia Piadineria Da Paolo proposent crêpes et piadine, pratiques pour une pause entre deux visites.",
+  "Alba Beach est une halte idéale pour une glace après une balade sur le front de mer.",
+  "Vérifiez les horaires des restaurants et des cafés sur place avant de vous déplacer, les informations disponibles ne les précisent pas.",
+  "Le Club Nautico et La Caravella sont à intégrer à une promenade près de la mer.",
+  "Les pinèdes et parcs de la ville sont agréables pour une pause à l'ombre pendant les journées les plus chaudes."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la ville se parcourt mieux sur deux ou trois jours, au rythme des parcs.",
+  "Venir en octobre ou novembre sans prévoir de la pluie, ces deux mois étant les plus arrosés de l'année.",
+  "Partir en plein mois d'août sans prévoir de pause à l'ombre, les températures moyennes maximales y dépassent 26 °C.",
+  "Compter sur des horaires d'ouverture sans les vérifier, notamment pour les monuments et les restaurants."
+ ],
+ "quand_partir": "Les mois de juin à septembre sont les plus agréables, avec des maximales moyennes entre 23,5 °C et 26,5 °C. Juillet est le mois le plus sec avec 34 mm de pluie en moyenne. Les mois d'octobre et novembre sont les plus pluvieux, avec respectivement 101 mm et 128 mm.",
+ "un_jour": [
+  "Matin : visite de la Torre di Castruccio Castracani, puis des monuments dédiés à Giuseppe Mazzini et Gaetano Bresci.",
+  "Midi : déjeuner au Ristorante Zena, spécialisé dans les fruits de mer.",
+  "Après-midi : promenade dans l'ex Colonia Olivetti et le Parco Paradiso.",
+  "Fin de journée : glace à Alba Beach, face à la mer."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et histoire, avec la Torre di Castruccio Castracani, les monuments à Carlo Fabbricotti, Giuseppe Mazzini et Gaetano Bresci, puis un dîner à la Trattoria Dei Platani.",
+  "jour 2 : parcs, avec l'ex Colonia Olivetti, le Parco Paradiso, le Parco Ugo La Malfa et le Parco del Partigiano, avec des pauses dans les crêperies de la ville.",
+  "jour 3 : nature et bord de mer, avec le Sanctuaire Pelagos, une halte au Club Nautico, un repas à La Caravella et une glace à Alba Beach."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs qui aiment les parcs, les balades tranquilles au bord de la mer et la cuisine italienne sans prétention.",
+ "date": "2026-12-09T21:52:08Z",
+ "modele": "claude-haiku-5-5"
+}

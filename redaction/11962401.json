@@ -1,0 +1,41 @@
+{
+ "accroche": "Cursino est un quartier du sud-est de São Paulo où le métro, un grand parc d'État et de nombreuses petites places de quartier offrent une vie locale loin du centre-ville. Une journée suffit pour y voir les jardins, les musées et quelques bonnes tables.",
+ "pourquoi": [
+  "Une partie du quartier est occupée par le parc d'État Fontes do Ipiranga, qui abrite le jardin zoologique et le jardin botanique.",
+  "Le quartier compte une quarantaine de places et parcs de proximité, comme la Praça dos Ipês, le Parque Linear da Vila Guarani ou le Bosque Vila Rizieri, pour une promenade tranquille.",
+  "Les musées sont variés : le Museu de Meteorologia, le Parque CienTec, le Museu Botânico Doutor João Barbosa Rodrigues et la Casa do Sítio da Ressaca.",
+  "Le district est desservi par la ligne 2 - Verte du métro, à la station Santos-Imigrantes, ce qui facilite les déplacements depuis le reste de la ville.",
+  "Les prix y sont plus bas qu'en France : le niveau des prix est d'environ 60 % de celui de la France, d'après l'indice fourni."
+ ],
+ "conseils": [
+  "Descendez à la station Santos-Imigrantes de la ligne 2 - Verte, qui est le point d'accès le plus direct au quartier.",
+  "Consacrez une matinée au parc d'État Fontes do Ipiranga, où se trouvent le jardin zoologique et le jardin botanique : c'est le cœur des visites du quartier.",
+  "Les sites de faune comme la préguiça-real et le tamanduá-bandeira figurent parmi les lieux à voir ; renseignez-vous sur place pour savoir où les observer.",
+  "Prévoyez le Parque CienTec ou le Museu de Meteorologia pour un après-midi plus calme, à l'abri de la chaleur des jardins.",
+  "Pour une pause sucrée, la Loulou Pâtisserie propose une cuisine française, et l'Original Sorveteria e Cafeteria est adaptée aux glaces et aux cafés.",
+  "Pour un repas copieux, le Fiorino propose un buffet avec grill et rodízio de pizzas le soir, tandis que la Pizzaria Charles offre une cuisine internationale.",
+  "Les amateurs de cuisine japonaise trouveront l'Imai Izakaya, le Sukiya Saúde (udon et ramen) et le Ramen K.",
+  "Les petites places du quartier se prêtent bien à une pause sur un banc entre deux visites ; choisissez-les selon votre itinéraire, plutôt que de tout viser en une fois."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : le parc d'État et les places sont éloignés les uns des autres et demandent du temps.",
+  "Venir en janvier, le mois le plus pluvieux avec 243 mm de pluie réparties sur 25 jours, sans prévoir un plan de repli en intérieur.",
+  "Négliger le métro en comptant sur des trajets rapides en surface : vérifiez votre itinéraire depuis la station Santos-Imigrantes.",
+  "Supposer que tous les lieux sont ouverts en permanence : vérifiez les horaires sur place avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois de mai à septembre sont les plus secs, avec moins de 40 mm de pluie mensuelle et moins de 8 jours de pluie, surtout en juin et juillet. Les températures maximales y sont plus douces, autour de 22 à 24 °C, alors que février et mars dépassent 27 °C. Les mois de janvier et de décembre sont les plus pluvieux, avec plus de 185 mm.",
+ "un_jour": [
+  "Matin : descendez à la station Santos-Imigrantes (ligne 2 - Verte) et rejoignez le parc d'État Fontes do Ipiranga.",
+  "Fin de matinée : visitez le jardin zoologique puis le jardin botanique, dans le parc.",
+  "Après-midi : passez au Museu Botânico Doutor João Barbosa Rodrigues, puis au Parque CienTec ou au Museu de Meteorologia.",
+  "Soir : dînez au Fiorino, ou à la Pizzaria Charles si vous préférez une cuisine plus simple."
+ ],
+ "trois_jours": [
+  "jour 1 : Rejoignez le quartier par la ligne 2 - Verte, station Santos-Imigrantes, puis consacrez la journée au parc d'État Fontes do Ipiranga, au jardin zoologique et au jardin botanique, avec un dîner au Fiorino.",
+  "jour 2 : Visitez le Museu Botânico Doutor João Barbosa Rodrigues, le Parque CienTec et le Museu de Meteorologia, puis déjeunez à l'Imai Izakaya ou au Ramen K.",
+  "jour 3 : Explorez les petites places du quartier, comme la Praça dos Ipês, le Parque Linear da Vila Guarani et le Bosque Vila Rizieri, avant une pause à la Loulou Pâtisserie ou à l'Original Sorveteria e Cafeteria."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de vie de quartier, aux amateurs de nature urbaine et de musées scientifiques, et à ceux qui souhaitent découvrir São Paulo hors des zones centrales.",
+ "date": "2026-12-09T09:35:58Z",
+ "modele": "claude-haiku-5-5"
+}

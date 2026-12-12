@@ -1,0 +1,42 @@
+{
+ "accroche": "Bade est un district de la municipalité spéciale de Taoyuan, au nord de Taïwan, qui se découvre au fil de ses parcs, de ses petits musées et de ses collines. C'est une ville à parcourir à rythme lent, en alternant promenades vertes, visites culturelles et bonnes tables de quartier.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, du parc de zones humides de Yuemei à la forêt de cyprès chauves (落羽松森林), en passant par le parc Yunnan Culture.",
+  "Les musées sont accessibles et d'échelles très différentes, de l'aquarium Youyou Fish Workshop (悠遊魚坊) au musée du chocolat (巧克力共和國) ou au musée des cinéma et de la lumière (桃園光影電影館).",
+  "Les collines offrent des points de vue, avec les sommets de Wutukushan (烏塗窟山) et de Niangzikengshan (娘子坑山) ainsi que plusieurs belvédères, dont celui de Zhongzhuang.",
+  "La cuisine locale est variée, entre nouilles au couteau,米粉, dumplings, petits-déjeuners et brunchs, ce qui permet de manger à toute heure sans difficulté.",
+  "Certains sites sont insolites, comme le labyrinthe de ruelles (迷宮巷), le mur peint de cent mètres (百米彩繪矮牆) ou la scène des lucioles (螢火蟲舞台)."
+ ],
+ "conseils": [
+  "Les parcs et les sites de plein air se prêtent mieux aux matinées et aux fins d'après-midi, surtout en été, lorsque les maximales dépassent 33 °C en juillet et août.",
+  "Prévoyez un parapluie ou un imperméable si vous venez entre mai et octobre, période où les pluies sont les plus abondantes, avec jusqu'à 261 mm en octobre.",
+  "Les noms des sites sont souvent donnés en chinois seulement sur les supports disponibles ; notez les caractères chinois avant de partir pour les montrer aux personnes que vous croiserez.",
+  "Pour les petits-déjeuners, plusieurs adresses sont spécialisées (五十巷麵店, 緣生緣早餐店, 晨間廚房) : commencez la journée là plutôt que dans une chaîne.",
+  "Pour une pause déjeuner ou dîner, les nouilles au couteau de 合浦刀切麵食 ou de 桃園大廟口切仔麵 sont des options simples et ancrées dans la vie locale.",
+  "Vérifiez les horaires d'ouverture des musées, de l'aquarium et des sites avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Pour les sommets, emportez de l'eau et prévoyez des chaussures adaptées au sentier, en particulier après la pluie.",
+  "Les belvédères, comme celui de Zhongzhuang, sont plus agréables au coucher du soleil, quand la chaleur baisse."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans prévoir d'alternative couverte, en particulier en octobre et en mai-juin.",
+  "Programmer les randonnées sur les sommets en milieu de journée en été, quand la chaleur est la plus forte.",
+  "Enchaîner trop de sites dans la même journée : la ville est éclatée entre parcs, musées et collines, et les trajets prennent du temps.",
+  "Se fier à une seule adresse pour manger : plusieurs établissements figurent dans nos données, mieux vaut en tester deux ou trois.",
+  "Arriver sans avoir vérifié les horaires des musées et de l'aquarium, qui peuvent limiter les visites."
+ ],
+ "quand_partir": "Le climat est doux en hiver, avec des maximales autour de 18 à 20 °C de décembre à février, pour des pluies modérées, de 50 à 89 mm par mois. Les mois les plus secs sont janvier et décembre, alors que les mois de mai à octobre sont chauds, avec des maximales de 28 à 33 °C et des pluies plus fréquentes. Le printemps et l'automne offrent un bon compromis, avec des températures autour de 23 à 26 °C en mars-avril et de 24 à 25 °C en novembre.",
+ "un_jour": [
+  "Matin : petit-déjeuner à 五十巷麵店 ou au 緣生緣早餐店, puis promenade au parc de zones humides de Yuemei (月眉人工濕地生態公園).",
+  "Midi : déjeuner de nouilles à 桃園大廟口切仔麵 ou à 合浦刀切麵食.",
+  "Après-midi : visite de l'aquarium 悠遊魚坊 ou du musée du chocolat 巧克力共和國, selon vos envies.",
+  "Fin d'après-midi : promenade dans la forêt de cyprès chauves (落羽松森林), puis dîner à 吸粉堂過橋米粉."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au parc de zones humides de Yuemei (月眉人工濕地生態公園) et au parc Yunnan Culture (雲南文化公園), déjeuner à 合浦刀切麵食, après-midi au musée des cinéma et de la lumière (桃園光影電影館) et au musée municipal d'art pour enfants (桃園市立兒童美術館).",
+  "Jour 2 : petit-déjeuner à 晨間廚房, puis visite de la forêt de cyprès chauves (落羽松森林) et du parc Ecological de Bapitang (八德埤塘自然生態公園). Après-midi au labyrinthe de ruelles (迷宮巷) et au mur peint de cent mètres (百米彩繪矮牆), dîner à 八方雲集.",
+  "Jour 3 : montée vers le sommet de Wutukushan (烏塗窟山) le matin, avant la chaleur. Déjeuner à 桃園大廟口切仔麵, puis aquarium 悠遊魚坊 et musée du chocolat 巧克力共和國 l'après-midi, avec un coucher du soleil au belvédère de Zhongzhuang (中庄調整池觀景平台)."
+ ],
+ "pour_qui": "Ce district convient surtout aux voyageurs curieux qui aiment flâner dans les parcs, visiter des musées de taille modeste et découvrir une vie de quartier loin des circuits touristiques classiques, en particulier les familles avec enfants et les amateurs de randonnée douce.",
+ "date": "2026-12-09T07:38:26Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Kyōtango est une ville de la préfecture de Kyoto, sur l'île de Honshū, née en 2004 de la fusion de six anciens bourgs. Elle se découvre au fil de ses parcs, de ses mémoriaux et de ses bars et restaurants, à un rythme local.",
+ "pourquoi": [
+  "Ville de taille modeste (environ 50 860 habitants) où l'on circule sans se perdre dans la foule des grandes métropoles.",
+  "Un paysage urbain rythmé par de nombreux parcs, du Kōen 峰山総合運動公園 aux petits espaces comme la 芝生広場 ou la 菅公園.",
+  "Une trace concrète de l'histoire locale : les vestiges du château de Mineyama (峰山城跡, 峰山城趾碑) et les monuments liés à la mémoire du séisme de 1927 à Tango.",
+  "Une scène de restauration variée, des ramen de な花な華 aux gyoza de 餃子の王将, en passant par les grillades de あじ冨 ou 直球.",
+  "Un coût de la vie inférieur à celui de la France, avec un niveau de prix estimé à environ 85 % du niveau français."
+ ],
+ "conseils": [
+  "Pour comprendre la ville, commencez par les sites de mémoire : la plupart des monuments listés sont de petite taille et se visitent en quelques minutes chacun.",
+  "Les noms des lieux sont souvent affichés uniquement en japonais ; repérez les caractères avant de partir, ou gardez une carte hors ligne avec les graphies originales.",
+  "Les vestiges du château de Mineyama se prêtent à une courte promenade combinée avec le parc voisin : la 峰山城跡 et la 峰山総合運動公園 ne sont pas loin l'une de l'autre dans la ville.",
+  "Pour un repas du soir, les grillades (あじ冨, 直球) et les ramen (味幸, な花な華) sont des choix sûrs et typiquement locaux.",
+  "Les bars sont nombreux dans les faits fournis (はるみ, 愛染, 伽羅, きらら, DOLL...) ; si vous prévoyez de sortir le soir, vérifiez à l'avance l'ouverture et les règles d'accès, qui ne figurent pas dans nos données.",
+  "Les parcs sont agréables à la fin de l'après-midi, en particulier au printemps ; prévoyez de l'eau et des vêtements adaptés à la saison.",
+  "Pour les déplacements entre quartiers et anciens bourgs, renseignez-vous sur place sur les transports, car ce guide ne détaille pas les lignes ni les horaires.",
+  "Le niveau de prix étant inférieur à celui de la France, un budget repas modéré permet de tester plusieurs adresses sur un même séjour."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les sites sont nombreux et dispersés entre plusieurs anciens bourgs.",
+  "Arriver sans nom écrit en japonais : sans les caractères, il est difficile de retrouver un restaurant ou un monument.",
+  "Se fier uniquement aux bars pour une soirée : la carte locale en comporte beaucoup, mais peu d'autres lieux de sortie sont cités dans nos faits.",
+  "Ignorer la saison des pluies : septembre est le mois le plus arrosé, avec environ 214 mm de précipitations en moyenne."
+ ],
+ "quand_partir": "Les mois de printemps, avril et mai, offrent des températures maximales modérées (de 15,7 °C à 20,5 °C) et des précipitations plus faibles, autour de 117 à 127 mm. L'été est chaud (jusqu'à 28,9 °C en août) et pluvieux, tandis que l'hiver reste frais, avec des maximales autour de 5 °C en janvier.",
+ "un_jour": [
+  "Matinée : découvrir les vestiges du château de Mineyama au 峰山城跡 et le mémorial 峰山城趾碑.",
+  "Midi : déjeuner à かどや ou かさい食堂, deux restaurants japonais.",
+  "Après-midi : flâner dans le parc 峰山総合運動公園, puis faire une halte à la 桜尾公園.",
+  "Soir : dîner au 餃子の王将 ou dans une grillade comme 直球, avant de finir dans l'un des bars comme 愛染 ou はるみ."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la ville haute avec les vestiges du château (峰山城跡, 峰山城趾碑), le 金刀比羅神社 et le 忠霊塔, puis déjeuner à みやび.",
+  "Jour 2 : parcours des parcs, du 紅葉ヶ丘運動場 à la 薬師ケ丘さくらの森公園, avec une pause à la 元町遊園地 et la 西山遊園地, puis dîner au 泰山.",
+  "Jour 3 : découverte des petits espaces de la ville, comme la 善明砦 et la 吉原山城 (二の丸広場, 三の丸広場), avant un dernier repas à 旬菜鮮肴 ふかたべ ou à な花な華."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de vie de quartier, qui aime flâner dans les parcs, goûter à la cuisine japonaise simple et prendre le temps de découvrir une ville moins fréquentée.",
+ "date": "2026-12-09T12:24:33Z",
+ "modele": "claude-haiku-5-5"
+}

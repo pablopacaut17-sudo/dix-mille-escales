@@ -1,0 +1,41 @@
+{
+ "accroche": "Béchar, chef-lieu de wilaya, est la plus grande ville du sud-ouest algérien, à environ 80 km de la frontière marocaine. Entre ksour, récits de sièges et cafés animés, elle se découvre à un rythme posé.",
+ "pourquoi": [
+  "Béchar est le chef-lieu de la wilaya et la plus grande ville du sud-ouest algérien, ce qui en fait un bon point d'observation de la vie régionale.",
+  "Son histoire est marquée par des expéditions ottomanes et marocaines, et par le siège de la forteresse de Zakour, dont la légende de la génisse nourrie de blé se raconte encore localement.",
+  "Le Ksar El Beidh rappelle l'installation de familles nomades des Aït Atta, qui ont fini par se fixer dans la région.",
+  "Les prix y sont nettement plus bas qu'en France, selon l'indice fourni (0,425 par rapport à la France), ce qui permet de voyager sans dépense excessive.",
+  "La ville se trouve à proximité de la frontière marocaine, à 80 km, ce qui en fait une étape possible pour qui circule dans le Sud-Ouest."
+ ],
+ "conseils": [
+  "Les cafés tiennent une place centrale dans la vie locale : le Café Ouasis, le Café Béchar, le Café El Djawhara ou encore Cordoba sont de bonnes adresses pour observer le quotidien.",
+  "Pour manger, Habibou, le Resto U, le Restaurant RITADJ ou la Pizzeria le berbère offrent des options variées pour un déjeuner ou un dîner simple.",
+  "Le Musée de Béchar et le Mémorial du martyr sont les deux lieux de visite identifiés; vérifiez leurs horaires sur place, les sources ne les précisent pas.",
+  "Le monument pigeon constitue un repère facile pour se situer dans la ville et organiser une promenade à pied.",
+  "Béchar est éloignée d'Alger de 1 150 km et de Tindouf de 852 km : prévoyez un temps de trajet important et renseignez-vous sur les moyens de transport avant de partir.",
+  "Avant votre visite, lisez l'histoire du siège de Zakour, qui donne une lecture précieuse du paysage et des récits locaux.",
+  "Si vous vous intéressez aux origines de la légende de la génisse, sachez que Gauthier Langlois la rattache à une légende connue à Tlemcen, elle-même liée à celle de Dame Carcas à Carcassonne.",
+  "Les habitants et les cafés sont le meilleur point d'entrée : demandez conseil sur place pour compléter les lieux cités ici."
+ ],
+ "a_eviter": [
+  "Visiter en plein midi d'été : les températures maximales atteignent 41 °C en août et 42,4 °C en juillet.",
+  "Confondre Béchar avec son ancien nom colonial, Colomb-Béchar, encore présent dans certains récits historiques.",
+  "Sous-estimer les distances : Alger est à 1 150 km et Tindouf à 852 km.",
+  "Partir sans itinéraire précis, car la liste des lieux à voir reste courte et demande d'aller à la rencontre des habitants."
+ ],
+ "quand_partir": "Les mois de mars et avril, avec des maximales autour de 24 °C à 28 °C et des pluies faibles, offrent des conditions agréables. Novembre reste également possible, avec 21,2 °C de maximale moyenne, mais il tombe davantage de pluie (18 mm). Juin à août dépassent 38 °C en moyenne, une chaleur à éviter pour la plupart des visites.",
+ "un_jour": [
+  "Matin : visite du Musée de Béchar.",
+  "Milieu de journée : arrêt au Mémorial du martyr.",
+  "Après-midi : promenade jusqu'au monument pigeon, pour se repérer dans la ville.",
+  "Fin de journée : café au Café Ouasis ou au Café Béchar, puis dîner à Habibou."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Musée de Béchar et du Mémorial du martyr, puis dîner au Restaurant RITADJ.",
+  "jour 2 : découverte du Ksar El Beidh et de l'histoire des tribus de la région, puis déjeuner à la Pizzeria le berbère ou au Resto U.",
+  "jour 3 : lecture du récit du siège de Zakour, passage au monument pigeon, et fin de séjour dans les cafés comme Cordoba, le Café soltane ou Le Bon Coin."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire régionale et de vie de quartier, qui accepte une ville peu touristique et une chaleur estivale extrême.",
+ "date": "2026-12-09T08:32:22Z",
+ "modele": "claude-haiku-5-5"
+}

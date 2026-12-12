@@ -1,0 +1,43 @@
+{
+ "accroche": "Kiến An est un district urbain de Haïphong, dans le delta du fleuve Rouge, où l'on vient à un rythme plus local qu'au centre-ville. Entre sommets, parcs, lieux de mémoire et cafés, c'est une bonne base pour découvrir le quotidien de la région.",
+ "pourquoi": [
+  "Les sommets de la ville, comme le Núi Cột Cờ, le Núi Cựu Viên et le Đồi Thiên Văn, offrent des promenades qui sortent du rythme urbain.",
+  "Le Đình Khúc Trì et le Đài thương binh liệt sĩ permettent de s'arrêter sur l'histoire locale dans un cadre calme.",
+  "Le Bao Tàng Quan Khu 3 est un musée à intégrer à une journée consacrée à la découverte de la ville.",
+  "Les parcs, dont la Công viên hồ Hạnh Phúc et le Vườn Hoa Chéo, se prêtent bien aux pauses entre deux visites.",
+  "Les prix y sont nettement plus bas qu'en France : d'après les données disponibles, le niveau général est d'environ 0,38 fois le niveau français."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer d'un sommet à l'autre en début de journée, avant que la chaleur ne devienne lourde.",
+  "Gardez de la place dans votre programme pour les cafés : la ville compte beaucoup d'adresses, du café traditionnel au bubble tea, comme Cosy cà phê 1985s, Trà Cúc Trang Tít ou Sky Coffee.",
+  "Pour un déjeuner ou un dîner local, le Phở bò Vũ Thành et le Bún cá cay 201 sont deux adresses simples et bien repérées dans les faits.",
+  "Les amateurs de grillades peuvent tester le Lẩu nướng H&K ou le Lẩu nướng Buffet 88, qui proposent du barbecue.",
+  "Pour une pause rapide, les Bánh rán bà Ninh et le Bún cá cay Cậu Đoành fonctionnent comme des adresses de restauration rapide.",
+  "Les parcs de la ville, comme le Vườn hoa Phù Liễn ou le Vườn hoa Trần Quốc Toản, sont de bons endroits pour une pause à l'ombre entre deux visites.",
+  "Vérifiez les horaires des sites directement sur place, car ceux-ci ne figurent pas dans les informations disponibles.",
+  "Pour les déplacements, prévoyez de rester sur des trajets courts et de regrouper les lieux par secteur afin de limiter les allers-retours."
+ ],
+ "a_eviter": [
+  "Visiter les sommets en milieu de journée pendant l'été, quand les températures restent autour de 30 °C.",
+  "Programmer vos sorties en juillet ou août sans prévoir d'abri, car ce sont les mois les plus arrosés de l'année.",
+  "Compter uniquement sur les grands restaurants : une bonne partie des adresses citées sont des cafés ou des stands de restauration rapide.",
+  "Négliger les lieux de mémoire, en les traitant comme de simples arrêts sur le chemin, alors qu'ils méritent un moment de calme.",
+  "Partir sans vérifier les horaires d'ouverture des musées et des mémoriaux, qui ne sont pas précisés dans les informations disponibles."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être de novembre à avril, quand les précipitations sont plus faibles (de 25 à 51 mm par mois) et les températures maximales plus modérées, entre environ 20 et 25 °C. La saison la plus humide court de mai à octobre, avec un pic en août à 338 mm de pluie pour une température maximale moyenne d'environ 30 °C.",
+ "un_jour": [
+  "Matin : montée au Đồi Thiên Văn, en profitant de la fraîcheur relative des premières heures.",
+  "Fin de matinée : visite du Bao Tàng Quan Khu 3.",
+  "Déjeuner au Phở bò Vũ Thành.",
+  "Après-midi : promenade dans la Công viên hồ Hạnh Phúc, puis pause au Vườn Hoa Chéo.",
+  "Fin de journée : café à Sky Coffee ou au Cosy cà phê 1985s."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourir les sommets, avec le Núi Cột Cờ, le Núi Cựu Viên et le Đồi Thiên Văn, puis dîner au Lẩu nướng H&K.",
+  "Jour 2 : consacrer la journée à l'histoire locale, avec le Đình Khúc Trì, le Đài thương binh liệt sĩ et le Bao Tàng Quan Khu 3, et déjeuner au Bún cá cay 201.",
+  "Jour 3 : flâner dans les parcs, avec le Vườn hoa Phù Liễn, le Vườn hoa Trần Quốc Toản et la Công viên hồ Hạnh Phúc, en terminant par une pause aux Bánh rán bà Ninh."
+ ],
+ "pour_qui": "Ce district conviendra surtout aux voyageurs curieux de la vie locale, qui aiment marcher, visiter des lieux de mémoire et alterner pauses café et repas simples.",
+ "date": "2026-12-09T09:14:47Z",
+ "modele": "claude-haiku-5-5"
+}

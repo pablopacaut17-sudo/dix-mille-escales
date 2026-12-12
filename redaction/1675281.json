@@ -1,0 +1,42 @@
+{
+ "accroche": "Xihu est une petite ville taïwanaise fondée en 1945 et peuplée d'environ 54 000 habitants. Entre ses nombreux parcs, son sentier d'arbres le long du Dongluo et ses tables de lamb hotpot, elle se découvre à pied, au rythme d'une vie locale.",
+ "pourquoi": [
+  "Le nombre de parcs : plus de vingt espaces verts sont recensés, du 溪湖中央公園 au 白鷺鷥公園, ce qui permet de varier les pauses tout au long de la journée.",
+  "Le 溪湖東螺溪畔臺灣欒樹步道, un sentier qui longe le cours d'eau du Dongluo et se parcourt tranquillement.",
+  "Le monument 磐石真知, consacré aux Olympiades internationales de sciences de la Terre de 2009, un détail inattendu pour une ville de cette taille.",
+  "Une scène culinaire variée, entre lamb hotpot, dumplings, sushis, pâtés de côtes de porc à la taïwanaise et bubble tea.",
+  "Une ville à taille humaine, où l'on peut passer d'un parc à une galerie d'art sans longs trajets."
+ ],
+ "conseils": [
+  "Notez sur une carte ou dans votre téléphone les noms des parcs que vous voulez voir, car ils sont nombreux et il est facile de s'éparpiller.",
+  "Les noms de lieux sont en caractères chinois : copiez-les ou faites-les écrire pour les montrer à un chauffeur ou à un passant.",
+  "Concentrez les promenades en extérieur le matin et en fin de journée, car les températures maximales dépassent souvent 28 °C de mai à octobre.",
+  "Pour le lamb hotpot, plusieurs adresses sont recensées (溪湖阿秀羊肉爐, 阿清羊肉爐, 溪湖阿讚) : comparez-les sur place et choisissez selon votre envie.",
+  "Les cafés et salons de thé sont nombreux, avec des enseignes comme 清心福全, 迷客夏 ou 茶的魔手, pratiques pour une pause entre deux visites.",
+  "Le 蒸汽火車展示館 est un musée à intégrer à votre parcours si vous vous intéressez au patrimoine ferroviaire.",
+  "Vérifiez les horaires d'ouverture des musées, galeries et restaurants avant de vous déplacer, car ces informations ne figurent pas dans nos relevés.",
+  "Prévoyez un parapluie en été, saison la plus arrosée, et des vêtements légers toute l'année."
+ ],
+ "a_eviter": [
+  "Venir en août sans prévoir de protection contre la pluie, mois où les précipitations moyennes atteignent 329 mm.",
+  "Programmer les promenades dans les parcs en plein après-midi d'été, lorsque la chaleur est la plus forte.",
+  "Visiter la ville sans noter les noms en chinois, ce qui complique les demandes d'itinéraire.",
+  "Compter sur une seule adresse pour le repas : les restaurants cités offrent une grande variété de cuisines.",
+  "Partir sans vérifier les horaires des galeries et musées, dont les informations ne sont pas disponibles ici."
+ ],
+ "quand_partir": "Les mois d'octobre à février sont les plus agréables : les précipitations y restent modérées (de 42 à 60 mm par mois) et les maximales vont de 21 à 28 °C. De juin à août, il pleut beaucoup plus (de 216 à 329 mm) et les températures maximales avoisinent 30 °C. Le printemps, en avril, offre aussi des températures douces avec des pluies encore modérées.",
+ "un_jour": [
+  "Matin : marche le long du 溪湖東螺溪畔臺灣欒樹步道, puis visite du monument 磐石真知.",
+  "Midi : déjeuner au 梁社漢排骨 ou au 溪湖阿秀羊肉爐.",
+  "Après-midi : visite du 蒸汽火車展示館, puis détente dans le 華中公園 ou le 風箏公園.",
+  "Fin de journée : pause bubble tea au 清心福全 avant un dîner au 溪湖阿讚."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le monument 磐石真知, le 蒸汽火車展示館 et les parcs 溪湖中央公園 et 富貴公園, puis dîner au 溪湖阿秀羊肉爐.",
+  "Jour 2 : journée art et nature avec le 溪湖東螺溪畔臺灣欒樹步道, la 二林東螺木棉花道, le 盟石尚藝術中心 et la 吉泥村美術教室, avec un déjeuner au 觀音齋.",
+  "Jour 3 : tour des parcs, dont le 溪湖軍機公園, le 奉天宮公园 et le 鳳山公園, avec un repas aux 爭鮮 (sushis) et une pause au 路易莎咖啡 ou au 星巴克."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de vie locale, qui aime marcher dans des parcs, découvrir des lieux peu touristiques et goûter une cuisine quotidienne variée.",
+ "date": "2026-12-09T12:05:57Z",
+ "modele": "claude-haiku-5-5"
+}

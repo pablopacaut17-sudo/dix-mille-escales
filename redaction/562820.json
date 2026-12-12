@@ -1,0 +1,41 @@
+{
+ "accroche": "Fili, quartier de Moscou né d'un village installé sur la Filka et connu dès 1454, conserve les traces de plusieurs époques : le conseil de guerre tenu par Koutouzov après Borodino, puis une usine d'avions devenue centre technique du cosmos. Pour qui aime voir l'histoire dans les bâtiments, c'est une étape inattendue loin des circuits habituels.",
+ "pourquoi": [
+  "Le quartier superpose plusieurs strates d'histoire, du village attesté au XVe siècle à son intégration à Moscou en 1935.",
+  "Le lieu est associé au conseil de guerre que le général Koutouzov y tint après la bataille de Borodino, et le musée-panorama consacré à cette bataille permet de la revivre.",
+  "L'histoire aéronautique y est concrète : l'usine implantée par Junkers en 1923, passée aux Soviétiques en mars 1927 sous la direction d'Andreï Tupolev, abrite aujourd'hui un centre technique du cosmos.",
+  "L'offre de restauration est variée, entre cafés, tables de fruits de mer, cuisine ouzbèke, vietnamienne ou méditerranéenne.",
+  "Le niveau des prix est indiqué à 0,46 fois celui de la France, ce qui rend les repas et les cafés abordables."
+ ],
+ "conseils": [
+  "Les horaires des musées et de la galerie ne figurent pas dans les données disponibles : vérifiez-les directement avant de vous déplacer.",
+  "Notez les noms des lieux en russe (Галерея XXI века, Музей-панорама «Бородинская битва») pour les retrouver sur une carte ou les montrer à un taxi.",
+  "Le centre d'orientation professionnelle du métro de Moscou est un lieu peu fréquenté par les visiteurs étrangers, à intégrer à votre parcours si la ville des transports vous intéresse.",
+  "Le musée-centre éducatif du MChS de Russie complète bien la visite des sites militaires et industriels du quartier.",
+  "Plusieurs cafés de chaîne sont présents (Skuratov Coffee, Stars Coffee, Coffee Bean, Cofix), pratiques pour une pause entre deux visites.",
+  "Pour un repas plus posé, Чёрное море et Atlantica sont spécialisés en fruits de mer, tandis que Гранд Урюк. Березка propose une cuisine ouzbèke.",
+  "Pho Ngon offre une option vietnamienne, et Воккер une restauration rapide à base de nouilles pour un déjeuner rapide.",
+  "Combinez les sites de Fili avec le reste de Moscou selon vos centres d'intérêt, le quartier étant intégré à la mégapole."
+ ],
+ "a_eviter": [
+  "Venir en décembre, janvier ou février sans vêtements chauds : les températures maximales moyennes y sont négatives.",
+  "Partir sans imperméable en octobre ou décembre, mois qui comptent 14 et 15 jours de pluie.",
+  "Imaginer un village isolé : Fili est un quartier de Moscou depuis 1935.",
+  "Arriver sans avoir noté les noms en russe, la plupart des enseignes et des lieux n'ayant pas d'équivalent français dans les données."
+ ],
+ "quand_partir": "Les normales favorisent septembre, qui affiche le total de pluie le plus faible (40 mm sur 8 jours pluvieux) avec des maximales moyennes de 17,4 °C, ainsi que mai et juin. Juillet est le mois le plus chaud (25,7 °C en moyenne des maximales) mais aussi le plus arrosé (74 mm). De décembre à février, les maximales moyennes restent négatives.",
+ "un_jour": [
+  "Matin : visite du Musée-panorama « Bataille de Borodino », pour situer le conseil de guerre de Koutouzov.",
+  "Midi : déjeuner au Гранд Урюк. Березка (cuisine ouzbèke) ou au Мясо & Рыба (poisson et cuisine méditerranéenne).",
+  "Après-midi : Galerie XXI века, puis Музей истории АО Государственного космического научно-производственного центра имени М.В. Хруничева, consacré à l'usine devenue centre spatial.",
+  "Fin de journée : pause dans l'un des cafés du quartier, comme Stars Coffee ou Prime."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Музей-панорама «Бородинская битва», puis visite du Музей истории АО Государственного космического научно-производственного центра имени М.В. Хруничева pour découvrir l'usine d'avions et son passage sous la direction d'Andreï Tupolev.",
+  "jour 2 : Галерея XXI века, puis Центр профориентации Московского метрополитена et Музейно-просветительский центр МЧС России, pour compléter la découverte des lieux institutionnels du quartier.",
+  "jour 3 : journée consacrée aux tables, avec Чёрное море ou Atlantica pour les fruits de mer, Pho Ngon pour la cuisine vietnamienne, et une pause à Coffee Bean, Boring Coffee ou Mendia."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire militaire et aéronautique, qui souhaite sortir des circuits classiques de Moscou et accepte un quartier plus discret.",
+ "date": "2026-12-09T10:26:10Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Iztacalco est l'une des seize divisions territoriales de Mexico, peuplée d'environ 384 000 habitants. On y trouve une succession de parcs, de jardins et de lieux de mémoire, loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Le territoire compte de nombreux espaces verts : parcs, jardins et viveros se succèdent, ce qui en fait un bon endroit pour respirer entre deux visites.",
+  "Les lieux de mémoire sont variés, du mémorial Miguel Hidalgo à l'Estatua ADN, en passant par l'Alberca Destruida.",
+  "Le Museo del Servicio de Transportes Eléctricos intéressera les passionnés d'histoire des transports urbains.",
+  "Selon l'indice fourni, le niveau de prix est d'environ 0,7 fois celui de la France, ce qui rend les pauses et les repas plus accessibles."
+ ],
+ "conseils": [
+  "Le Jardin Bahia apparaît à de très nombreuses reprises dans la liste des lieux recensés : c'est un bon point de repère pour organiser une après-midi dans les jardins.",
+  "Pour une pause café, Uautli (café, cake, chocolat) et La Cabaña (café, pain) figurent parmi les adresses recensées.",
+  "Pour un repas de cuisine mexicaine, El Rincón Mexica et Milena Restaurante Café sont des options bien identifiées.",
+  "La Pibil propose de la cuisine yucatèque, et El tesoro de Sonora se concentre sur la viande.",
+  "Pour un dessert, Amorês Churros & Waffles propose churros, waffles et crêpes.",
+  "Le lieu intitulé Metro figure dans la liste des musées : c'est une façon originale de combiner transport et découverte.",
+  "Les horaires et tarifs des lieux ne figurent pas dans nos données : vérifiez-les avant de partir.",
+  "Prévoyez de combiner les parcs Iztaccihuatl, Popular et Parque Pantitlán dans une même journée pour limiter les déplacements."
+ ],
+ "a_eviter": [
+  "Planifier vos promenades en plein air pendant la saison des pluies, de juin à septembre, avec plus de 190 mm de pluie par mois.",
+  "Sous-estimer les pluies d'octobre, qui atteignent 92 mm sur 12 jours en moyenne.",
+  "Multiplier les visites au Jardin Bahia sans vérifier les entrées : la liste en répète plusieurs fois le nom.",
+  "Attendre de ce guide des horaires ou des tarifs précis : ces informations ne sont pas disponibles."
+ ],
+ "quand_partir": "De novembre à mars, les pluies sont rares, avec 2 à 3 jours pluvieux par mois et des maximales autour de 22 à 25 °C. Avril est le mois le plus chaud (environ 28 °C) et ne reçoit encore que 19 mm de pluie. De juin à septembre, les précipitations deviennent abondantes et peu propices aux visites de parcs.",
+ "un_jour": [
+  "Matin : promenade au Parque Pantitlán ou au Parque John F. Kennedy.",
+  "Midi : déjeuner à La Pibil (cuisine yucatèque) ou à Milena Restaurante Café.",
+  "Après-midi : visite du Museo del Servicio de Transportes Eléctricos, puis du Jardin Bahia.",
+  "Fin de journée : passage au mémorial Miguel Hidalgo ou à l'Estatua ADN, puis dîner à El Rincón Mexica."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et nature avec le Parque Urbano Ecológico Iztacalco, le Parque Iztaccihuatl et le Parque Popular, en complétant par une pause à Uautli ou La Cabaña.",
+  "Jour 2 : mémoire et musées avec l'Alberca Destruida, l'Estatua ADN, le mémorial ADN, le Gran Roca Rey et le Museo del Servicio de Transportes Eléctricos, puis un repas à La Pibil.",
+  "Jour 3 : jardins et belvédère avec le Vivero Diverso, le Jardin Vegetal, la Jardinera, la Plantita et le belvédère Vida Natural, en terminant par la Gran Esfera et un dessert chez Amorês Churros & Waffles."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de vie locale, amateurs de parcs, de jardins et de petits musées, qui préfèrent flâner plutôt que cocher des monuments.",
+ "date": "2026-12-07T01:29:22Z",
+ "modele": "claude-haiku-5-5"
+}

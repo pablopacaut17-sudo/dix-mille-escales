@@ -1,0 +1,41 @@
+{
+ "accroche": "Noshiro est une ville de la préfecture d'Akita, sur la côte de la mer du Japon, où l'on circule au fil de parcs, de galeries et de mémoriaux. Elle se découvre sans hâte, à pied et à petit prix.",
+ "pourquoi": [
+  "Le réseau de parcs est dense, des grands espaces comme le parc Noshiro-kōen aux petits jardins de quartier comme le 花園児童公園.",
+  "La ville compte plusieurs petites galeries d'art, comme la 白神 Cafe & Gallery et l'Hamanasu Gallery (はまなす画廊), à découvrir en dehors des grands circuits.",
+  "Les mémoriaux, dont le monument aux victimes du tsunami lié au séisme de la mer du Japon centre et la stèle du niveau maximal des eaux, rappellent l'histoire récente du littoral.",
+  "L'offre de restauration est variée, des ramen aux restaurants de yakiniku, en passant par les sushis et les restaurants japonais traditionnels.",
+  "Le niveau des prix est un peu inférieur à celui de la France (environ 85 % des prix français), ce qui rend le séjour agréable pour un budget modéré."
+ ],
+ "conseils": [
+  "Le Hamanasu Lookout (はまなす展望台) offre un point de vue sur la ville, à intégrer à une promenade en fin de journée.",
+  "Le parc Energiam (エナジアムパーク) combine plusieurs usages, avec un espace de jeux et un lieu identifié comme musée dans les données disponibles ; renseignez-vous sur place pour les horaires.",
+  "Pour la Noshiro Tanabata Nebuflow (能代七夕 ねぶ流し), site culturel lié à la fête de Tanabata, vérifiez les dates de l'événement avant de planifier votre visite.",
+  "Les restaurants de ramen sont nombreux : 十八番, らぁめん元氣屋, ささがわ食堂 et 北海屋 sont parmi les adresses à tester pour comparer.",
+  "Pour un repas copieux à moindre coût, la chaîne 吉野家 propose des bols de bœuf, et 幸楽苑 des ramen, dans l'esprit des restaurations rapides japonaises.",
+  "Pour un barbecue coréen, la 焼肉大同門 能代店 est l'adresse la plus précise de la liste ; la 赤から propose aussi un barbecue.",
+  "Les sites de la ville se situent le long de la rivière Yoneshiro (米代川), dont la 米代川河川公園 est une promenade agréable pour se repérer.",
+  "Prévoyez de la marche : la plupart des lieux listés sont des parcs ou des équipements de quartier, à rejoindre facilement à pied ou à vélo."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires des galeries, musées et restaurants avant de partir, car ces informations ne sont pas dans les faits et peuvent varier.",
+  "Ne pas oublier que l'été est la saison la plus arrosée, avec 183 mm de pluie en juillet et 174 mm en août : prévoyez un parapluie et des solutions de repli couvertes.",
+  "Ne pas s'attendre à une vie nocturne développée : la liste disponible ne mentionne qu'un bar, la 酒食彩宴 粋.",
+  "Ne pas négliger la lecture des panneaux sur les mémoriaux, qui concernent des événements tragiques et méritent recueillement et respect."
+ ],
+ "quand_partir": "Les températures maximales moyennes varient de 1,7 °C en janvier à 26,8 °C en août, avec des hivers froids et des étés chauds. Mai et juin offrent des maximales modérées (17 à 21,5 °C), mais les pluies restent régulières, autour de 100 mm par mois, tandis que juillet et août sont les mois les plus humides.",
+ "un_jour": [
+  "Matinée au parc Noshiro-kōen (能代公園) puis au Ryokuchi-kōen (緑地公園), deux espaces verts pour se mettre en route.",
+  "Déjeuner à la 花ふじ (sushis) ou à la 味の店 宝むらん (japonaise) selon votre envie.",
+  "Après-midi à la 白神 Cafe & Gallery (Galerie) et à la はまなす画廊, deux lieux d'art à découvrir.",
+  "Fin de journée au Hamanasu Lookout (はまなす展望台), puis dîner à la 十八番 ou à la 北海屋 pour goûter aux ramen."
+ ],
+ "trois_jours": [
+  "jour 1 : balade dans les parcs de la ville, du 能代公園 au 米代川河川公園, en s'arrêtant au 大町児童公園 et au 栄町児童公園 pour découvrir les espaces de quartier.",
+  "jour 2 : visite des galeries et des mémoriaux, avec la 白神 Cafe & Gallery, la はまなす画廊, le monument aux victimes du tsunami et la stèle du niveau maximal des eaux, en prenant le temps de lire les inscriptions.",
+  "jour 3 : découverte du parc Energiam (エナジアムパーク), de la 中央近隣公園 et de la 河畔公園, suivie d'un dîner au 焼肉大同門 能代店 ou à la 赤から pour terminer le séjour."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, qui aiment flâner dans les parcs, découvrir des galeries modestes et goûter une cuisine locale sans dépenser beaucoup.",
+ "date": "2026-12-09T12:16:03Z",
+ "modele": "claude-haiku-5-5"
+}

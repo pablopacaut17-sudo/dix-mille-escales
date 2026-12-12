@@ -1,0 +1,42 @@
+{
+ "accroche": "Bandar Abbas est un port du golfe Persique, posé sur le détroit d'Ormuz, dont l'histoire traverse les comptoirs portugais, anglais et français. La ville se visite surtout en évitant la chaleur, au fil de ses parcs, de son bord de mer et de ses tables locales.",
+ "pourquoi": [
+  "Sa position sur le détroit d'Ormuz lui a donné un rôle stratégique depuis l'arrivée des Portugais, puis des Anglais et des Français.",
+  "Au XVIIe siècle, le port permettait aux Occidentaux de commercer directement avec la Perse, sans passer par l'intermédiaire russe.",
+  "On y retrouve la trace de la présence française, notamment la capture de la garnison en 1759 par les troupes de Charles Henri d'Estaing.",
+  "La culture locale est marquée par la communauté afro-iranienne, dont l'influence se remarque en particulier dans la musique.",
+  "La ville compte de nombreux espaces verts, parcs, jardins et bords de mer, qui offrent des pauses agréables loin de l'agitation du centre."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en persan : notez-les dans cette écriture pour pouvoir les montrer aux personnes que vous croiserez sur place.",
+  "Les parcs sont nombreux et petits : prévoyez de les enchaîner dans la même zone plutôt que de traverser la ville pour chacun.",
+  "Gardez les visites extérieures pour le matin ou la fin de journée, et réservez le milieu de la journée aux musées et aux cafés.",
+  "Le bord de mer est un lieu de détente : la plage Khajeh Ata et la plage « derrière la ville » se prêtent bien à une fin d'après-midi.",
+  "Pour le déjeuner, le restaurant régional Ash va Halim Piaz Dagh propose une cuisine locale, tandis que Restaurant Zarvan est cité pour ses fruits de mer.",
+  "Le Restaurant Soltan réunit grillades, kebabs, plats persans et fruits de mer, ce qui en fait une bonne option si vous voulez goûter à plusieurs styles dans le même endroit.",
+  "Pour une pause sucrée ou un café, plusieurs adresses sont signalées, comme Asal Bastani Esfahan (glacier) ou Café Mim.",
+  "Le Musée d'ethnologie du golfe Persique est le lieu idéal pour comprendre la région avant d'explorer la ville."
+ ],
+ "a_eviter": [
+  "Visiter les parcs ou les rues en plein été à midi, quand les maximales dépassent 35 °C de mai à septembre.",
+  "Confondre la ville actuelle avec la petite ville portuaire décrite au XVIIe siècle, dont les maisons étaient en partie bâties à même le bord de l'eau.",
+  "Ignorer les grandes marées sur le littoral : les anciennes maisons du bord de mer étaient baignées par le flux, et le rivage peut changer selon l'heure.",
+  "Compter sur des horaires ou des tarifs précis : ces informations ne sont pas disponibles ici et doivent être vérifiées sur place."
+ ],
+ "quand_partir": "Les normales indiquent des maximales d'environ 22 à 24 °C de décembre à février, qui remontent à 31 °C en avril, puis dépassent 35 °C de mai à septembre, avec 37,8 °C en juin et juillet. Les pluies sont les plus marquées en janvier (31 mm) et quasi absentes de juin à octobre (0 à 8 mm par mois). Novembre à mars paraît donc le plus confortable, tandis que l'été demande surtout de s'organiser autour de la chaleur.",
+ "un_jour": [
+  "Matin : visite du Musée d'ethnologie du golfe Persique (موزه مردم شناسی خلیج فارس).",
+  "Midi : déjeuner au restaurant régional Ash va Halim Piaz Dagh (آش و حلیم پیاز داغ).",
+  "Début d'après-midi : recueillement au Mémorial Golzar-e Shohada (گلزار شهداء), puis au Mémorial des martyrs inconnus de Bandar Abbas (شهدای گمنام بندرعباس).",
+  "Fin d'après-midi : promenade sur la plage Khajeh Ata (ساحل خواجه عطا).",
+  "Soir : dîner au Restaurant Zarvan (رستوران زرون), réputé pour ses fruits de mer."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et centre-ville. Commencer par le Musée d'ethnologie du golfe Persique, puis le Mémorial Golzar-e Shohada et le Mémorial des martyrs inconnus de Bandar Abbas, avant de passer par la place Meydan-e Shohada (میدان شهدا). Déjeuner au restaurant Ash va Halim Piaz Dagh et terminer par une pause au Café Mim.",
+  "Jour 2 : parcs et jardins. Enchaîner le Bagh-e Golha (باغ گلها) et le Boostan-e Golha (بوستان گلها), puis le belvédère Nim Dayereh (نیم دایره). L'après-midi, aller au parc de montagne Panjeh Ali (کوهستان پارک پنجه علی) et au parc Azadegan (پارک آزادگان). Dîner au Restaurant Soltan (رستوران سلطان).",
+  "Jour 3 : bord de mer et détente. Consacrer la matinée aux rivages de la ville, la plage derrière la ville (ساحل پشت شهر) et la plage Khajeh Ata (ساحل خواجه عطا). Passer l'après-midi au parc de l'aquarium (پارک آکواریوم), puis dîner au Restaurant Farmoos (رستوران فانوس) avant de quitter la ville."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire maritime et de cultures régionales, qui accepte la chaleur et aime flâner entre parcs, bord de mer et tables locales.",
+ "date": "2026-12-07T02:13:02Z",
+ "modele": "claude-haiku-5-5"
+}

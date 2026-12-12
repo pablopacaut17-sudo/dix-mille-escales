@@ -1,0 +1,43 @@
+{
+ "accroche": "Banbury-Don Mills, ville canadienne d'environ 27 700 habitants, se découvre surtout à pied ou à vélo, au fil de ses nombreux parcs et espaces verts. Entre jardins, sentiers de type greenbelt et monuments, c'est une escale calme, qui se prête à la flânerie et aux pauses gourmandes.",
+ "pourquoi": [
+  "Le nombre de parcs et d'espaces verts est remarquable : on en compte plus de vingt-cinq dans les lieux recensés, des petits parkettes de quartier aux grands greenbelts.",
+  "Les jardins offrent des escales variées, comme les Edwards Gardens ou l'Ijusha Garden, pour qui aime les plantes et les promenades tranquilles.",
+  "Le Musée Aga Khan permet de compléter une journée de découverte par une visite culturelle sans quitter la ville.",
+  "Les monuments commémoratifs, comme le Veteran's Cenotaph ou le Glendon Old Gate, invitent à une halte recueillie entre deux balades.",
+  "La variété de la restauration, des pho vietnamiens aux ramen japonais en passant par les pizzas italiennes et les kebabs persans, rend les repas faciles à diversifier."
+ ],
+ "conseils": [
+  "Prévoyez des chaussures confortables : la ville se visite surtout à pied, de parc en parc, et plusieurs espaces verts se succèdent d'un même quartier.",
+  "Les Tim Hortons sont très présents dans la liste des adresses utiles ; c'est une solution simple pour un café rapide entre deux visites.",
+  "Pour un repas plus soigné, les restaurants d'inspiration asiatique, comme Robo Sushi, Kinton Ramen ou Sushi by K, sont de bons choix.",
+  "Si vous cherchez une cuisine plus locale ou de grillades, The Keg et Jack Astor's figurent parmi les restaurants recensés.",
+  "Le niveau de prix est légèrement supérieur à celui de la France (indice d'environ 1,09) : comptez un budget un peu plus élevé pour les repas au restaurant.",
+  "Les noms de certains lieux apparaissent deux fois dans les données (Windfields Park, Rippleton Park) : vérifiez l'emplacement exact avant de partir pour éviter de vous tromper de parc.",
+  "Les parcs étant nombreux et dispersés, mieux vaut choisir deux ou trois secteurs par demi-journée plutôt que de tout vouloir voir.",
+  "Emportez de quoi vous couvrir une bonne partie de l'année : les hivers sont très froids et les températures maximales restent fraîches même au printemps et en automne."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en hiver sans équipement adapté : les températures maximales moyennes passent sous zéro de décembre à février.",
+  "Partir sans parapluie en juin, mois le plus pluvieux de l'année avec environ 97 mm de précipitations.",
+  "Tenter de tout enchaîner en une seule journée : les espaces verts sont éloignés les uns des autres et méritent du temps.",
+  "Ne pas prévoir de réservation pour les restaurants les plus prisés en période d'affluence, notamment en été.",
+  "Se fier uniquement à une liste de noms sans vérifier sur place les horaires et l'accès aux sites, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "L'été, de juin à août, offre les températures les plus douces, avec des maximales moyennes allant de 23,9 °C à 26,2 °C, mais aussi des pluies fréquentes en juin et juillet. Septembre se révèle un bon compromis : la température moyenne maximale reste autour de 22 °C et il pleut en moyenne 8 jours dans le mois, le nombre le plus bas de l'année. Les mois de janvier et février, aux maximales moyennes proches de zéro, sont à réserver aux voyageurs bien équipés.",
+ "un_jour": [
+  "Commencez le matin aux Edwards Gardens, parc et jardins à l'ambiance paisible, pour une première promenade.",
+  "Continuez vers le Musée Aga Khan pour une visite culturelle au cœur de la journée.",
+  "Faites une pause au Veteran's Cenotaph, monument commémoratif, avant de rejoindre le quartier pour le déjeuner.",
+  "Déjeunez chez Pho 88, restaurant vietnamien, ou chez Sushi by K pour une cuisine asiatique.",
+  "Terminez l'après-midi au Don-Leslie Park ou au Wynford Park, pour une balade tranquille en fin de journée."
+ ],
+ "trois_jours": [
+  "jour 1 : Matinée aux Edwards Gardens, puis déjeuner chez Pho 88. Après-midi dans les parcs du secteur (Mallow Park, Windfields Park) et dîner chez Kinton Ramen.",
+  "jour 2 : Visite du Musée Aga Khan le matin, suivie d'une promenade au Cassandra Greenbelt. Déjeuner chez Cucina Di Paisano et après-midi au Woodsworth Greenbelt, avant un dîner à The Keg.",
+  "jour 3 : Découverte des monuments (Veteran's Cenotaph, Glendon Old Gate) et du Gray Mill and Donalda Cattle Barn. Déjeuner chez Taftan Kebob, puis balade au Big Bear Park et fin de séjour à l'Ijusha Garden."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment les parcs, les jardins et les balades tranquilles, et qui apprécient de goûter à une cuisine variée au fil de leurs journées.",
+ "date": "2026-12-09T18:00:28Z",
+ "modele": "claude-haiku-5-5"
+}

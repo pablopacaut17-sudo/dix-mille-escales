@@ -1,0 +1,39 @@
+{
+ "accroche": "Nangli est une petite ville indienne d'environ 20 000 habitants, où les prix se situent à environ 0,3 fois le niveau français. Les données disponibles la décrivent surtout par son climat et une adresse de restauration, et invitent à préparer le voyage avec soin.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 20 000 habitants, loin de l'affluence des grandes métropoles indiennes.",
+  "Des prix nettement plus bas qu'en France : le niveau indiqué est d'environ 0,3 fois celui de la France.",
+  "Une carte variée pour une petite ville : le Laavista Cafe & Restaurant propose cuisines indienne, chinoise et italienne, pizzas, burgers et bubble tea.",
+  "Une saison sèche agréable de novembre à mars, avec des températures maximales modérées et peu de pluie en fin d'automne et en hiver."
+ ],
+ "conseils": [
+  "Visez la saison fraîche : de novembre à février, les maximales vont de 16,9 °C à 25,3 °C.",
+  "Évitez la mousson de juillet à août, où l'on compte jusqu'à 17 jours de pluie et près de 200 mm en juillet.",
+  "D'avril à juin, les maximales dépassent 34 °C et atteignent 39,1 °C en juin : prévoyez vos sorties tôt le matin ou en fin de journée.",
+  "Le Laavista Cafe & Restaurant apparaît sous deux fiches distinctes dans nos données ; vérifiez son nom exact auprès de l'établissement ou sur place avant de vous y rendre.",
+  "Les données ne donnent ni horaires ni tarifs précis : renseignez-vous localement avant de vous déplacer.",
+  "Les données ne recensent qu'une adresse de restauration : gardez une solution de repli pour les repas.",
+  "Avec des prix bas, un budget modeste suffit pour les repas, mais gardez une marge pour les imprévus."
+ ],
+ "a_eviter": [
+  "Venir pendant la mousson, de juillet à août, quand les pluies sont les plus fortes de l'année.",
+  "Sortir en plein après-midi d'avril à juin, quand les températures maximales dépassent 34 °C.",
+  "Partir sans avoir vérifié les horaires et les adresses, que les fiches disponibles ne donnent pas.",
+  "Compter sur une offre de restauration abondante sans avoir repéré une adresse à l'avance."
+ ],
+ "quand_partir": "Novembre à février sont les mois les plus favorables : les maximales vont de 16,9 °C en janvier à 25,3 °C en novembre, et décembre (7 mm) et novembre (14 mm) sont les plus secs. Mars reste correct, avec 27,9 °C et 33 mm de pluie, tandis que juillet et août, avec près de 200 mm et 177 mm, sont à éviter. D'avril à juin, la chaleur est forte, avec des maximales de 34 à 39 °C.",
+ "un_jour": [
+  "Matin : promenade dans la ville, de préférence en saison fraîche, de novembre à février.",
+  "Déjeuner au Laavista Cafe & Restaurant, dont la carte associe cuisines indienne, chinoise et italienne, avec des pizzas et des burgers.",
+  "Après-midi : pause café ou bubble tea dans le même établissement, qui propose aussi du thé.",
+  "Soir : dîner au Laavista Cafe & Restaurant, en choisissant parmi les plats italiens, français ou sandwichs selon votre envie."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et découverte de la ville à pied, en profitant du climat doux de novembre à février ; déjeuner au Laavista Cafe & Restaurant.",
+  "jour 2 : journée libre pour explorer à votre rythme ; les données ne recensent pas d'autres lieux, renseignez-vous donc sur place pour les sites et les horaires.",
+  "jour 3 : petit-déjeuner au Laavista Cafe & Restaurant, qui propose des breakfast selon les fiches, puis dernière balade et dîner avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux qui aime les petites villes calmes, sait improviser et voyage en saison fraîche avec un budget modeste.",
+ "date": "2026-12-09T23:46:11Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Novovladykino rassemble des musées variés, des jardins, une serre et un aquarium, à découvrir selon la saison. Les écarts de température entre l'hiver et l'été sont marqués, et mieux vaut les anticiper avant le départ.",
+ "pourquoi": [
+  "Les musées sont très variés : cryptographie, costume russe, jeux automatiques soviétiques, histoire de l'agronomie et de l'élevage équin.",
+  "Les espaces verts se prêtent à la promenade, avec le Jardin japonais, la Фондовая оранжерея du Jardin botanique principal et le Parc.",
+  "Le Москвариум et la Городская Ферма (Zoo) offrent des visites faciles à intégrer dans une journée avec des enfants.",
+  "Le niveau des prix est nettement inférieur à celui de la France : les données indiquent environ 46 % du niveau français.",
+  "L'offre de restauration est variée, des cafés aux restaurants japonais, géorgiens et russes."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements chauds de novembre à mars, car les températures maximales moyennes sont négatives de décembre à février.",
+  "Emportez un parapluie ou un imperméable : décembre compte en moyenne 15 jours de pluie, et juillet est le mois le plus arrosé avec 74 mm.",
+  "Vérifiez les horaires et les conditions d'accès de chaque musée avant de partir, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Regroupez les musées par thème sur une même demi-journée pour limiter les déplacements entre les sites.",
+  "Pour une pause déjeuner, Тануки propose une cuisine japonaise, et Золотая Роща une carte qui mêle plusieurs cuisines.",
+  "Les amateurs de café trouveront plusieurs adresses, comme Coffee Bean, Сильвестре ou Лиза, qui propose une cuisine régionale.",
+  "Avec un petit budget, les restaurations rapides et les pizzerias restent une option pratique, notamment à Pizza Heart ou à Пиццетория.",
+  "Les jardins et les pavillons en plein air se visitent mieux par temps sec : prévoyez une alternative intérieure pour les jours de pluie."
+ ],
+ "a_eviter": [
+  "Planifier les jardins et les visites en plein air en hiver, quand les maximales moyennes restent sous zéro de décembre à février.",
+  "Partir en juillet sans protection contre la pluie, puisque c'est le mois le plus arrosé de l'année.",
+  "Enchaîner tous les musées en une seule journée, ce qui rend la visite fatigante et superficielle.",
+  "Sous-estimer l'écart de températures entre janvier (environ -4 °C en maximale moyenne) et juillet (environ 26 °C).",
+  "Considérer la liste des restaurants comme exhaustive ou à jour : vérifiez les adresses avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des maximales moyennes comprises entre 17 et 23 °C, idéales pour les visites à pied. Septembre se distingue avec les précipitations les plus faibles de la saison, soit 40 mm sur 8 jours de pluie. L'hiver, de décembre à février, est nettement plus froid et plus difficile pour les sorties en extérieur.",
+ "un_jour": [
+  "Matin : promenade au Jardin japonais, puis visite de la Фондовая оранжерея du Jardin botanique principal.",
+  "Midi : déjeuner à Тануки pour la cuisine japonaise, ou à Золотая Роща pour une carte plus variée.",
+  "Début d'après-midi : visite du Музей криптографии, petit musée facile à intégrer dans l'itinéraire.",
+  "Fin d'après-midi : visite du Музей истории МСХА им. К.А. Тимирязева, consacré à l'histoire de l'agronomie.",
+  "Soirée : pause dans un café comme Coffee Bean ou Лав, restaurant de cuisine internationale."
+ ],
+ "trois_jours": [
+  "Jour 1 : nature et serres, avec le Jardin japonais, la Фондовая оранжерея et le Парк, en privilégiant les jours secs.",
+  "Jour 2 : musées, avec le Музей криптографии, le Почвенно-агрономический музей, le Музей русского костюма et le Музей советских игровых автоматов.",
+  "Jour 3 : famille et animaux, avec le Москвариум, la Городская Ферма (Zoo) et le Научно-художественный музей коневодства, puis un déjeuner à Pizza Heart ou Вкусно — и точка."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux de musées atypiques et de jardins, qui apprécient de découvrir une ville à un rythme tranquille et à petit budget.",
+ "date": "2026-12-09T12:30:07Z",
+ "modele": "claude-haiku-5-5"
+}

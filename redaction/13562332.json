@@ -1,0 +1,42 @@
+{
+ "accroche": "À Śródmieście, la journée peut commencer par une promenade au Ogród Botaniczny et se terminer à table devant une assiette de pierogi. Entre musées, galeries indépendantes et sorties au zoo, la ville se découvre à un rythme agréable et à petit budget.",
+ "pourquoi": [
+  "La liste de musées et de galeries est dense pour une ville de cette taille, des collections de sciences naturelles du Muzeum Przyrodnicze aux expositions du Muzeum Poczty i Telekomunikacji.",
+  "Les galeries contemporaines, comme Entropia, mia ou Galeria nr 22, sont de bons prétextes pour flâner et pousser la porte de lieux plus confidentiels.",
+  "Les amateurs de nature trouveront de quoi occuper une journée entre le ZOO Wrocław et l'Ogród Botaniczny.",
+  "La cuisine est variée : polonaise avec les pierogi de Pierogarnia Rynek 26, tchèque chez Česká, mais aussi thaïe, indienne ou cubaine.",
+  "Les prix sont nettement plus bas qu'en France, d'environ 30 % selon l'indice fourni, ce qui rend les repas et les visites très accessibles."
+ ],
+ "conseils": [
+  "Groupez vos visites par secteur pour limiter les allers-retours, en particulier entre musées et galeries.",
+  "Vérifiez les horaires et les jours de fermeture directement auprès de chaque lieu, car les petites galeries peuvent ouvrir sur des créneaux restreints.",
+  "Pour goûter la cuisine régionale, alternez les pierogi de Pierogarnia Rynek 26 avec un repas chez Bernard, qui propose aussi des plats polonais.",
+  "Pour un déjeuner rapide et économique, les restaurations rapides comme Abradable, Lubię To! ou Jak u Mamy sont de bons choix.",
+  "Pensez à Ha-Noi, Masala ou Misa Hindusa si vous cherchez une cuisine asiatique ou indienne après une journée de visites.",
+  "Le Green Caffè Nero est une pause pratique entre deux lieux de visite.",
+  "Prévoyez un vêtement imperméable : il pleut au moins 34 mm par mois toute l'année.",
+  "Le ZOO Wrocław et l'Ogród Botaniczny se prêtent surtout aux beaux jours, lorsque les températures dépassent régulièrement 14 °C."
+ ],
+ "a_eviter": [
+  "Prévoir des visites en plein air en hiver : en janvier, la température maximale moyenne n'atteint que 0,7 °C.",
+  "Sous-estimer la pluie de juillet, le mois le plus arrosé avec 84 mm.",
+  "Vouloir tout voir en une seule journée, la liste comptant plus de vingt-cinq lieux culturels.",
+  "Confondre les deux entrées Woo Thai, l'une en restauration rapide et l'autre en restaurant, avant de choisir où dîner.",
+  "Partir sans vérifier les horaires des galeries indépendantes, qui peuvent être moins ouvertes que les grands musées."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes vont de 19 à 26 °C, ce qui convient bien aux visites en extérieur comme l'Ogród Botaniczny ou le ZOO Wrocław. Juillet est le mois le plus pluvieux (84 mm), tandis que février est le plus sec (34 mm). En hiver, avec des maxima autour de 1 à 3 °C de décembre à février, mieux vaut privilégier les musées et les galeries.",
+ "un_jour": [
+  "Matin : promenade à l'Ogród Botaniczny, pour commencer la journée au calme.",
+  "Midi : déjeuner à la Pierogarnia Rynek 26, pour goûter les pierogi.",
+  "Après-midi : visite du Muzeum Pana Tadeusza, puis de l'Hydropolis.",
+  "Fin d'après-midi : passage à la galerie Entropia ou mia, avant un dîner chez Bernard."
+ ],
+ "trois_jours": [
+  "jour 1 : musées d'histoire et de sciences, avec le Muzeum Przyrodnicze, le Muzeum Etnograficzne et le Muzeum Historyczne i Muzeum Sztuki Medalierskiej, puis dîner à Česká.",
+  "jour 2 : nature et architecture, avec le ZOO Wrocław, le Pawilon Czterech Kopuł et la Hala Stulecia, puis dîner chez Ha-Noi.",
+  "jour 3 : galeries et curiosités, avec la BWA Wrocław Główny, la Galeria nr 22, Op Enheim, le Muzeum Iluzji et le Niewidzialny Dom, puis dîner à La Habana."
+ ],
+ "pour_qui": "Les voyageurs curieux de musées et d'art contemporain, qui aiment alterner visites culturelles et bonnes tables à petit budget.",
+ "date": "2026-12-09T09:44:38Z",
+ "modele": "claude-haiku-5-5"
+}

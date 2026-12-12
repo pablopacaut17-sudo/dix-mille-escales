@@ -1,0 +1,40 @@
+{
+ "accroche": "Orekhovo-Borisovo est une localité russe de 144 000 habitants, où l'on trouve une grande variété de cafés et de restaurants, des pizzerias aux cuisines géorgienne, turque et locale. Les prix y sont nettement plus bas qu'en France, ce qui permet de manger souvent et d'explorer les tables du quartier.",
+ "pourquoi": [
+  "Une vingtaine d'établissements de restauration sont recensés, entre cafés, restaurants et restauration rapide, ce qui donne une bonne matière pour une journée de dégustation.",
+  "La cuisine est variée : géorgienne à la Чайхона Ялла et chez Manana, turque et kebab, pizza, cuisine russe locale au Цоколь, ou poisson méditerranéen chez Мясо & Рыба.",
+  "Les prix sont environ 46 % de ceux pratiqués en France, selon les données disponibles, ce qui rend les repas et les pauses café particulièrement abordables.",
+  "La ville compte 144 000 habitants : on y voit une vie urbaine ordinaire, loin des circuits touristiques, ce qui plaira à qui veut observer le quotidien local."
+ ],
+ "conseils": [
+  "Les noms des établissements sont en cyrillique ; repérez-les à l'avance pour vous orienter sur place.",
+  "Pour un petit-déjeuner ou un café, Coffe Bay, Surf Coffee et Здрасте sont parmi les adresses de café proposées, tandis que Министерство Булок offre une autre option pour une pause sucrée.",
+  "Pour un déjeuner rapide, Шаверма Просто Вася (kebab) et Додо Пицца (pizza) répondent aux besoins sans longue attente.",
+  "Pour un repas plus posé, Веста propose une cuisine régionale, et Чайхана Чай Хаус une table géorgienne avec kebab.",
+  "Les chaînes Бургер Кинг et Додо Пицца apparaissent deux fois dans la liste de référence : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : demandez-les sur place ou consultez l'établissement avant de vous rendre dans un lieu précis.",
+  "Pour un dessert, Baskin-Robbins propose des glaces, idéal en fin d'après-midi lors des mois doux.",
+  "Le Beer & Burger est répertorié comme bar : c'est une option pour la soirée."
+ ],
+ "a_eviter": [
+  "Venir en attendant des monuments ou des sites touristiques : les données disponibles ne mentionnent que des lieux de restauration et de cafés.",
+  "Se fier à une adresse sans la vérifier, notamment pour les enseignes présentes en double dans la liste.",
+  "Sous-estimer le froid de l'hiver : de décembre à février, les températures maximales moyennes restent négatives.",
+  "Planifier un repas sans prévoir d'alternative si un établissement est fermé, car les horaires ne sont pas connus à partir des données."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes de 17 à 26 °C environ. Juillet est le mois le plus pluvieux de la belle saison (74 mm), tandis que septembre est le plus sec (40 mm). De décembre à février, les maximales restent négatives et les mois de novembre à janvier sont très pluvieux.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou café à Coffe Bay ou Surf Coffee.",
+  "Midi : déjeuner à Веста pour une cuisine régionale, ou à Цоколь pour la cuisine russe locale.",
+  "Après-midi : pause glace chez Baskin-Robbins, puis café ou pâtisserie au Министерство Булок.",
+  "Soir : dîner chez Мясо & Рыба pour le poisson, ou chez Manana pour pizza et cuisine géorgienne, puis verre au Beer & Burger."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des cafés du quartier, avec Здрасте, Coffe Bay et Министерство Булок, puis dîner à Чайхона Ялла.",
+  "Jour 2 : déjeuner à Веста, pause glace chez Baskin-Robbins, puis dîner chez Мясо & Рыба.",
+  "Jour 3 : repas rapides à Шаверма Просто Вася et Додо Пицца, puis dîner chez Орхан et verre au Beer & Burger."
+ ],
+ "pour_qui": "Le voyageur curieux de cuisine variée et de vie locale, qui cherche des repas bon marché et ne vient pas pour les monuments.",
+ "date": "2026-12-09T08:47:34Z",
+ "modele": "claude-haiku-5-5"
+}

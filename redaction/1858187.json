@@ -1,0 +1,42 @@
+{
+ "accroche": "Kurono est une petite ville japonaise d'environ 22 000 habitants, où l'on prend le temps de flâner entre parcs, petits musées et restaurants de quartier. Ses espaces verts nombreux et ses tables abordables en font une étape paisible, loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, du sentier forestier Kizuna no Mori à la roseraie Ōno-chō Bara Kōen, ce qui permet de passer des journées calmes en plein air.",
+  "Les deux musées de folklore local, le Ōno-chō Minzoku Shiryōkan et le Itonuki Minzoku Shiryōkan, donnent un aperçu concret de la vie de la localité.",
+  "Le choix de restaurants est large pour une ville de cette taille, des nouilles de la maison Aji no Daikichi aux sushis de Kaiten Sushi Marutada, en passant par les grillades de Yakiniku Daimon.",
+  "Les prix y sont sensiblement plus bas qu'en France, avec un indice de 0,847 par rapport au niveau français, ce qui rend le séjour confortable sans grand effort budgétaire.",
+  "La ville, fondée le 1er juillet 1889, se visite sans programme chargé : on peut alterner promenades, visites et pauses dans les cafés."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou à vélo entre les parcs : la plupart des lieux listés se succèdent dans un cadre résidentiel et tranquille.",
+  "Le sentier Kizuna no Mori se parcourt idéalement en matinée, avant la chaleur de l'été, les mois d'août étant les plus chauds de l'année.",
+  "Gardez un parapluie ou un imperméable en juillet, mois le plus arrosé avec environ 248 mm de pluie en moyenne.",
+  "Dans les restaurants, les spécialités de nouilles et de soba sont une bonne manière de découvrir la cuisine locale à petit prix, par exemple chez Mengui-ya ou Mendokoro Kudō.",
+  "Pour une pause entre deux visites, les cafés Ūokini, Nidozakura, Rah-vers et Kaki no Mi offrent des arrêts simples et agréables.",
+  "Le restaurant Yakiniku Daimon et la chaîne de poulet Bichō Kichijōya conviennent bien à un dîner plus animé après une journée de visites.",
+  "Dans les petites villes japonaises, prévoyez un peu d'espèces pour les petits établissements, et ne comptez pas sur une fréquentation touristique importante pour trouver de la place facilement.",
+  "Les cartes et les menus sont en japonais ; une application de traduction sur smartphone facilitera la commande dans les restaurants de quartier."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : la ville se découvre mieux en prenant le temps dans chaque parc et chaque musée.",
+  "Partir en plein été sans prévoir de pauses à l'ombre, alors que les températures maximales moyennes dépassent 28 °C de juin à août.",
+  "Oublier la saison des pluies : juin, juillet et septembre sont particulièrement humides, avec 185, 248 et 204 mm de précipitations moyennes.",
+  "Se fier uniquement aux paiements par carte dans les petites enseignes, et ne pas prévoir de liquide pour les repas simples."
+ ],
+ "quand_partir": "Les mois d'avril-mai et d'octobre-novembre offrent des températures maximales moyennes douces, entre 14 °C et 22 °C, et des précipitations modérées. Les mois les plus chauds, de juillet à août, atteignent des maximales autour de 28 à 29 °C avec des pluies abondantes, tandis que janvier et février sont les mois les plus frais, avec des maximales autour de 4 à 6 °C.",
+ "un_jour": [
+  "Matin : marche tranquille dans le sentier forestier 森林空間散策路・絆の森 (Parc), idéalement avant la chaleur.",
+  "Midi : déjeuner de nouilles à 味の大吉 (Restaurant, noodle).",
+  "Début d'après-midi : visite du 大野町民俗資料館 (Musée), puis promenade dans le 大野町バラ公園 (Parc).",
+  "Fin d'après-midi : pause café à ウォキニ (Café, café) ou à かきの実 (Café).",
+  "Soirée : dîner de grillades à 焼肉大門 (Restaurant, barbecue)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre en flânant, avec la visite du 糸貫民俗資料館 (Musée) et du 熊野公園 (Parc), puis un déjeuner à めん処工藤 (Restaurant, noodles, soba).",
+  "Jour 2 : journée de parcs, avec 大野町運動公園 (Parc), 石神公園 (Parc), 上高屋公園 (Parc) et 浅木公園 (Parc), en alternant les pauses dans les cafés 二度ザクラ (Café) et ラヴァー・ズ (Café).",
+  "Jour 3 : matinée au 森林空間散策路・絆の森 (Parc), puis 一色ほたる公園 (Parc) et 松山ふれあい公園 (Parc) avant un dernier dîner à 海転寿司丸忠 大野店 (Restaurant, sushis)."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie quotidienne japonaise, aux amateurs de promenades dans les parcs et de petits musées locaux, et à ceux qui recherchent un rythme calme avec des dépenses modérées.",
+ "date": "2026-12-09T23:04:14Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Le 2e arrondissement de Budapest occupe la rive occidentale du Danube, au nord-ouest de la ville, entre collines boisées et quartiers historiques. Ici, les musées, les caves et les cafés se succèdent à un rythme plus calme que dans le centre.",
+ "pourquoi": [
+  "Le quartier a des racines très anciennes : les environs de Pesthidegkút et de la gorge de Remete sont peuplés depuis l'époque néandertalienne, et les Romains ont fondé Aquincum au bord du Danube, dans les actuels quartiers de Felhévíz et Víziváros.",
+  "La densité de musées est remarquable, avec des thèmes très variés, de l'histoire à la médecine d'urgence en passant par la météorologie, la monnaie ou la photographie.",
+  "Les collines de Buda, longtemps terrain de chasse des rois de Hongrie, offrent une dimension de promenade et de nature à quelques minutes du centre.",
+  "Les caves et grottes, comme la Pál-völgyi-barlang et la Budai Vár-barlang, proposent une visite inhabituelle.",
+  "Le niveau de prix y est nettement plus bas qu'en France (indice d'environ 0,68 par rapport à la France), ce qui rend les repas et les cafés accessibles."
+ ],
+ "conseils": [
+  "Prévoyez deux ou trois musées par jour au maximum : la plupart méritent du temps, et l'enchaînement fatigue vite.",
+  "Les grottes sont fraîches toute l'année ; emportez un pull même en été.",
+  "Pour les déplacements, les collines imposent de la marche ou des montées : privilégiez des chaussures confortables.",
+  "Le Maison de la terreur et la Sziklakórház Atombunker Múzeum traitent de périodes sombres de l'histoire hongroise ; leur visite demande de la disponibilité d'esprit.",
+  "Dans les restaurants, les plats régionaux côtoient les enseignes internationales : goûtez le strudel à la Első Pesti Rétesház plutôt que de vous contenter d'un fast-food.",
+  "La Levél teaház et le Galéria 12 Kávézó et Borbár offrent des pauses agréables entre deux visites.",
+  "Les enseignes de burgers et de kebabs sont nombreuses et pratiques pour un repas rapide.",
+  "Vérifiez les horaires d'ouverture de chaque lieu avant de partir, car ils varient selon les établissements et les saisons.",
+  "Si vous aimez la musique, la Liszt Ferenc Emlékmúzeum és Kutatóközpont vaut une visite dédiée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : le quartier mérite de prendre le temps, entre musées, collines et pauses.",
+  "Venir en tenue légère pour les grottes, où la température reste basse.",
+  "Se limiter aux enseignes internationales alors que la cuisine régionale est accessible et bien représentée.",
+  "Négliger les visites plus sobres comme la Maison de la terreur ou les musées d'histoire, qui apportent beaucoup de contexte sur la ville."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures agréables, autour de 21 à 27 °C en moyenne maximale pour les deux premiers et environ 23 °C en septembre. Mai est toutefois le mois le plus arrosé (84 mm, 12 jours de pluie), alors que juillet et août sont les plus chauds, avec des maximales proches de 29 °C. Les mois d'hiver sont froids, avec des maximales autour de 5 °C en janvier et décembre.",
+ "un_jour": [
+  "Matinée : visite de la Budapesti Történeti Múzeum, pour replacer la ville dans son histoire longue.",
+  "Déjeuner : strudel et plats régionaux à la Első Pesti Rétesház.",
+  "Après-midi : descente dans la Pál-völgyi-barlang, puis promenade dans les collines environnantes.",
+  "Fin d'après-midi : pause au Galéria 12 Kávézó és Borbár ou à la Levél teaház.",
+  "Soirée : dîner au Szlovák Söröző és Étterem, pour une cuisine slovaque différente des plats hongrois habituels."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de l'histoire et des musées. Matinée à la Budapesti Történeti Múzeum, après-midi à la Magyar Nemzeti Galéria, puis dîner à l'Aranyhíd Étterem & Pub.",
+  "Jour 2 : sous-sol et mémoire de la ville. Visite de la Budai Vár-barlang, de la Sziklakórház Atombunker Múzeum et de la Maison de la terreur, avec une pause au Smúz Café ou au BITE bakery café.",
+  "Jour 3 : curiosités et musées spécialisés. Visite de la Földalatti Vasúti Múzeum, du Magyar Pénzmúzeum et de la Liszt Ferenc Emlékmúzeum, avant un dernier repas au Bestia ou à la Papírtigris Sushi & Wok Bár."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et de musées, qui apprécient les promenades en collines et une cuisine simple et abordable.",
+ "date": "2026-12-09T10:04:02Z",
+ "modele": "claude-haiku-5-5"
+}

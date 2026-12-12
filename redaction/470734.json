@@ -1,0 +1,44 @@
+{
+ "accroche": "Viatskie Poliany, ville de l'oblast de Kirov fondée au plus tard en 1596, est reliée à la ligne Moscou – Ekaterinbourg depuis 1915. Ses musées, ses monuments et ses mémoriaux racontent une histoire locale qui se découvre loin des itinéraires habituels.",
+ "pourquoi": [
+  "Une histoire documentée depuis 1596, que le Musée historique de la ville (Вятско-Полянский исторический музей) permet de suivre.",
+  "Une densité inhabituelle de monuments et de mémoriaux, dont plusieurs consacrés à la mémoire militaire et aux habitants de la région.",
+  "Une ville façonnée par le rail : la voie Moscou – Ekaterinbourg y passe depuis 1915, et une locomotive (Паровоз) est exposée parmi les mémoriaux.",
+  "Une offre de restauration variée, des restaurants aux cafés, en passant par les options halal, à des prix nettement inférieurs à ceux de la France.",
+  "Des lieux atypiques, comme la grotte de Mukhino (Мухинская пещера) ou le Parc de la Victoire (Парк Победы)."
+ ],
+ "conseils": [
+  "La plupart des noms sont donnés en cyrillique : notez-les en russe, ou gardez une capture d'écran, pour les montrer à vos interlocuteurs.",
+  "Plusieurs lieux sont des musées ou des maisons-musées, comme la « Maison des chapeaux » (Дом шляп) ou la maison-musée de G. S. Chpagine : repérez-les à l'avance sur une carte.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place ou auprès de chaque établissement avant de planifier vos visites.",
+  "Les mémoriaux de la ville sont nombreux et souvent respectés par les habitants : adoptez une attitude calme et discrète, notamment devant les monuments aux morts et les flammes commémoratives.",
+  "Le Parc de la Victoire et le square G. S. Chpagine sont deux espaces verts qui se prêtent bien à une pause entre deux visites.",
+  "Pour une pause sucrée, le glacier « Сияй » figure parmi les adresses recensées, tout comme plusieurs cafés (« Славянка », « Странник », « Gorod »).",
+  "Pour un repas halal, deux établissements sont signalés comme tels : « Ситора-халяль » et « Халяль шаурма ».",
+  "Le russe est la langue de la ville : une application de traduction, éventuellement téléchargée hors ligne, vous sera utile pour les menus et les panneaux.",
+  "Le niveau de prix est d'environ 46 % du niveau français selon l'indice disponible : votre budget quotidien peut donc rester modéré."
+ ],
+ "a_eviter": [
+  "Planifier vos visites sans avoir vérifié les horaires : ceux-ci ne sont pas connus à partir de nos données.",
+  "Venir en hiver sans équipement adapté : en janvier, la température maximale moyenne tombe à -11,1 °C.",
+  "Compter uniquement sur les noms latins : la plupart des panneaux et des fiches sont en cyrillique.",
+  "Sous-estimer la pluie en été : juillet est le mois le plus arrosé, avec 73 mm en moyenne.",
+  "Enchaîner tous les musées dans une même journée sans prévoir de pause, alors que la liste en compte une dizaine."
+ ],
+ "quand_partir": "Les mois les plus agréables sont de mai à septembre, avec des maxima moyens de 18 °C en mai, 21,2 °C en juin, 24,2 °C en juillet, 22,4 °C en août et 15,8 °C en septembre. Juillet reste le mois le plus pluvieux, avec 73 mm en moyenne. De novembre à mars, les températures maximales moyennes restent négatives, entre -2,2 °C et -11,1 °C.",
+ "un_jour": [
+  "Matin : visite du Musée historique de Viatskie Poliany (Вятско-Полянский исторический музей), puis de la « Maison des chapeaux » (Дом шляп).",
+  "Fin de matinée : découverte des monuments au centre, notamment le mémorial à Lénine (В. И. Ленин) et le monument « Слава труду ».",
+  "Déjeuner : une pause au café « Славянка » ou dans un restaurant de la liste, comme « Зори ».",
+  "Après-midi : promenade au Parc de la Victoire (Парк Победы) et au square G. S. Chpagine (Сквер имени Г.С. Шпагина).",
+  "Fin de journée : si le temps et le transport le permettent, excursion à la grotte de Mukhino (Мухинская пещера)."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et musées. Musée historique de Viatskie Poliany, Maison des chapeaux, maison-musée de G. S. Chpagine, puis le Musée d'art-exposition (Выставочный зал) si le temps le permet.",
+  "Jour 2 : mémoire et monuments. Mémorial « Слава героям-землякам », monument à la mitrailleuse PPSh (Памятник ППШ), Feu éternel (Вечный огонь), char T-55, camion ZiS-5V (ЗиС-5В), monument aux militaires de la marine fluviale (Памятник войнам-речникам) et mémorial aux liquidateurs de Tchernobyl.",
+  "Jour 3 : nature et détente. Grotte de Mukhino, Parc de la Victoire, square G. S. Chpagine et patinoire (Каток), avec une pause au glacier « Сияй » et un dîner dans l'un des restaurants de la liste."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de mémoire, qui aime découvrir la Russie provinciale à son rythme et s'intéresse aux musées, aux monuments et aux récits locaux.",
+ "date": "2026-12-09T15:25:57Z",
+ "modele": "claude-haiku-5-5"
+}

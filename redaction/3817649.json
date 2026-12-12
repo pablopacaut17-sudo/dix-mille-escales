@@ -1,0 +1,44 @@
+{
+ "accroche": "San Martín Cuautlalpan est une localité mexicaine d'environ 23 500 habitants, où les parcs, les places et les lieux sportifs structurent la vie de quartier. Les faits disponibles sont peu nombreux, mais ils dessinent une ville à taille humaine, à explorer à pied et à petite allure.",
+ "pourquoi": [
+  "Le village compte une vingtaine de lieux de promenade ou de détente recensés, des parcs et places aux espaces sportifs en plein air.",
+  "Plusieurs parcs portent des noms de phénomènes météorologiques (Relámpago, Granizo, Huracán, Tifón, Ciclón), ce qui rend la carte du village plus surprenante à parcourir.",
+  "Le Loma El Fresno, présenté comme un sommet, offre une montée simple au cœur d'une localité plutôt plate et résidentielle.",
+  "Le niveau des prix est indiqué à 0,701 de celui de la France, ce qui peut rendre un séjour plus économique, sous réserve de vérifier les tarifs sur place.",
+  "Le village se prête à une découverte calme, loin de l'affluence des destinations touristiques classiques."
+ ],
+ "conseils": [
+  "Avant de partir, repérez sur une carte les lieux listés : certains noms reviennent plusieurs fois dans les données (Parque Granizo, Parque Circuito del Sol), et il est prudent de vérifier qu'il s'agit bien d'entrées distinctes.",
+  "Commencez la journée tôt dans les parcs : c'est le meilleur moment pour marcher ou faire du sport avant la chaleur de l'après-midi.",
+  "Prévoyez de la crème solaire, un chapeau et de l'eau, les températures maximales mensuelles dépassent 22 °C toute l'année et atteignent environ 28 °C au printemps.",
+  "Si vous voyagez entre juin et septembre, emportez un imperméable ou un parapluie : ce sont les mois les plus arrosés, avec plus de vingt jours de pluie par mois.",
+  "Pour vous restaurer, les options recensées vont du café-restaurant à la pizzeria et au poulet frit ; pour un repas simple entre deux visites, El mini pan et Emmanuel conviennent bien.",
+  "Les horaires d'ouverture ne figurant pas dans les données disponibles, renseignez-vous sur place ou auprès de l'établissement avant de vous déplacer, notamment pour les restaurants et le bar.",
+  "Les prix étant à environ 70 % du niveau français d'après les données, gardez tout de même un budget de précaution pour les imprévus et les moyens de déplacement entre les quartiers.",
+  "Adressez-vous aux habitants pour trouver les lieux les plus fréquentés, les données disponibles ne donnant ni adresses précises ni informations détaillées sur chaque espace.",
+  "Pensez à vérifier les conditions d'accès des espaces sportifs (Unidad deportiva Cuatro Vientos, gymnase en plein air Granizo) avant de prévoir une activité."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans équipement adapté : entre juin et septembre, les précipitations sont très abondantes et fréquentes.",
+  "Planifier une visite sans vérifier les horaires des restaurants et du bar, qui ne figurent pas dans les données disponibles.",
+  "Sous-estimer la chaleur en milieu de journée, surtout au printemps, lorsque les maximales dépassent 28 °C.",
+  "Se fier à la seule liste de lieux sans la confronter à une carte à jour, car certains noms sont répétés et les données ne précisent pas leur emplacement exact.",
+  "S'attendre à une offre touristique structurée : les informations disponibles ne mentionnent ni hébergements, ni musées, ni services d'accueil."
+ ],
+ "quand_partir": "La meilleure période se situe entre novembre et avril, lorsque les pluies sont faibles (de 3 à 11 mm par mois) et que les températures restent autour de 22 à 28 °C. Les mois de juin à septembre sont les plus pluvieux, avec jusqu'à 252 mm et plus de 25 jours de pluie, ce qui limite fortement les promenades dans les parcs.",
+ "un_jour": [
+  "Matin : commencez par la Glorieta San Lorenzo, puis rejoignez la Plaza del Herrero pour une pause calme.",
+  "Fin de matinée : passez par l'Arco Hacienda San Juan, mémorial à découvrir avant le déjeuner.",
+  "Déjeuner : arrêtez-vous à El mini pan pour un sandwich et un café, ou à Emmanuel pour du poulet.",
+  "Après-midi : montez au Loma El Fresno, présenté comme le sommet du village, en prenant le temps de la marche.",
+  "Fin de journée : terminez à la Cervecería Las Miches, un bar, pour une boisson après la promenade."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre autour de la Glorieta San Lorenzo, de la Plaza del Herrero, de la Plaza de la Virgen et du Parque San Juan, avec un déjeuner à El mini pan.",
+  "Jour 2 : journée sportive et verte, entre l'Unidad deportiva Cuatro Vientos, le Parque Sor Juana Inés de la Cruz et le Parque San Jerónimo, avec une pause à Little Caesars pour une pizza.",
+  "Jour 3 : balade plus longue entre les parcs aux noms météorologiques (Relámpago, Ventísca, Huracán, Tifón) et le Gimnasio al aire libre Granizo, puis montée au Loma El Fresno et soirée à la Cervecería Las Miches."
+ ],
+ "pour_qui": "Ce village conviendra surtout aux voyageurs curieux, aimant marcher, faire du sport en plein air et découvrir une localité mexicaine loin des circuits touristiques habituels.",
+ "date": "2026-12-09T22:27:48Z",
+ "modele": "claude-haiku-5-5"
+}

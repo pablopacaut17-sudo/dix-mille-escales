@@ -1,0 +1,41 @@
+{
+ "accroche": "Lijun est une ville chinoise de taille modeste, d'environ 27 700 habitants, où les saisons sont très marquées : hivers froids et secs, étés chauds et pluvieux. Elle convient à qui aime découvrir une ville à taille humaine en prenant le temps.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 27 700 habitants, qui se découvre sans précipitation.",
+  "Des écarts de température importants entre l'hiver, avec des maximales moyennes d'environ 2 °C en janvier, et l'été, avec environ 33 °C en juillet.",
+  "Un coût de la vie nettement inférieur à celui de la France, le niveau des prix étant estimé à environ 62 % du niveau français.",
+  "Des mois intermédiaires, en mai et en octobre, aux températures plus douces et avec des pluies modérées."
+ ],
+ "conseils": [
+  "En hiver, prévoyez une veste bien chaude : en janvier et en décembre, les maximales moyennes restent proches de 2 à 3 °C.",
+  "En été, emportez des vêtements légers et un parapluie : juillet est très chaud et août est le mois le plus arrosé, avec environ 69 mm de pluie sur 7 jours.",
+  "Septembre est le mois où il pleut le plus souvent, avec 8 jours de pluie en moyenne ; prévoyez un plan B couvert pour vos journées.",
+  "Votre budget sera plus confortable que chez vous : les prix sont environ 38 % inférieurs à ceux de la France, ce qui se ressent sur les dépenses du quotidien.",
+  "Les informations dont je dispose ne décrivent ni sites précis ni adresses : avant le départ, vérifiez auprès de sources récentes les horaires, les accès et les lieux que vous souhaitez visiter.",
+  "Dans une ville de cette taille, notez en caractères chinois, ou gardez en photo sur votre téléphone, les noms et adresses des lieux que vous voulez atteindre.",
+  "En été, privilégiez les sorties tôt le matin, lorsque la chaleur n'est pas encore installée.",
+  "Consultez les prévisions quelques jours avant votre départ : les moyennes mensuelles ne rendent pas compte des variations d'une année à l'autre."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans protection contre la chaleur et sans équipement pour la pluie, car août concentre les précipitations.",
+  "Sous-estimer le froid de l'hiver et partir avec des vêtements légers en janvier ou en décembre.",
+  "Partir sans noms ni adresses notés en chinois, dans une ville où ces informations peuvent être moins faciles à trouver.",
+  "Se fier uniquement aux moyennes climatiques, qui lissent les variations réelles d'une année à l'autre.",
+  "Planifier des activités en plein air en septembre sans prévoir d'alternative, puisque c'est le mois où il pleut le plus souvent."
+ ],
+ "quand_partir": "Les normales climatiques favorisent la fin du printemps et le début de l'automne : en mai, la maximale moyenne atteint 26,9 °C pour 17 mm de pluie réparties sur 4 jours, et en octobre, 18 °C pour 23 mm sur 5 jours. Juin à août sont chauds et plus pluvieux, avec un pic en août, tandis que décembre à février sont très froids mais peu arrosés.",
+ "un_jour": [
+  "Matin : sortez tôt pour parcourir le centre à pied, avant que la chaleur ne s'installe si vous voyagez en été.",
+  "Midi : déjeunez dans un restaurant local, une occasion de goûter plusieurs plats à un prix inférieur à celui de la France.",
+  "Après-midi : consacrez-la aux lieux que vous aurez repérés au préalable, en gardant une marge pour les déplacements.",
+  "Fin de journée : profitez de la fraîcheur du soir pour une promenade tranquille dans la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, puis découverte du centre à pied pour prendre vos repères dans cette ville à taille humaine.",
+  "jour 2 : journée consacrée aux lieux que vous aurez choisis à l'avance, avec un plan B couvert en cas de pluie.",
+  "jour 3 : matinée libre pour une dernière promenade et les achats, puis départ."
+ ],
+ "pour_qui": "Le voyageur curieux et autonome, qui apprécie une ville à taille humaine, sait s'adapter à des climats contrastés et préfère préparer lui-même son itinéraire.",
+ "date": "2026-12-09T18:00:00Z",
+ "modele": "claude-haiku-5-5"
+}

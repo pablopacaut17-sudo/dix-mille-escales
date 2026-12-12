@@ -1,0 +1,41 @@
+{
+ "accroche": "Le massif Pivnichno-Brovarskyi, en Ukraine, compte environ 37 600 habitants et se visite au rythme d'un quartier, entre musées atypiques et adresses variées. Selon nos relevés, le niveau des prix y est d'environ 40 % de celui de la France.",
+ "pourquoi": [
+  "Deux musées au ton original, Україна в мініатюрі (Ukraine en miniature) et Музей непотрібних речей (musée des choses inutiles), sortent des circuits classiques.",
+  "La jetée de l'ancien port « Русанівські Сади » offre une pause au bord de l'eau, loin de l'agitation.",
+  "L'offre de restauration est variée : cafés, pubs, pizzerias, restaurants vietnamiens et grillades se côtoient.",
+  "Le coût de la vie est nettement plus bas qu'en France, ce qui rend les repas et les pauses café très abordables."
+ ],
+ "conseils": [
+  "Les lieux à voir sont peu nombreux dans nos données : combinez les deux musées et la jetée dans une même journée.",
+  "Pour un déjeuner rapide, Lviv Croissants propose sandwichs et Coffeeroom sandwichs et glaces.",
+  "Pour une table plus soignée, Хюґе, True Price, Япошка et Robin Hood sont classés comme restaurants, et Кітаіка propose une cuisine vietnamienne.",
+  "Pour une cuisine régionale, Alle Garage et На Підвіконні sont à retenir.",
+  "Pour un verre le soir, To Dublin est un pub, et Beerжа combine burgers, grillades et fish and chips.",
+  "Les cafés Галерея, TownCafe et BroBar conviennent aux pauses entre deux visites.",
+  "Les horaires et adresses ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, surtout pour les musées.",
+  "Les enseignes sont en cyrillique : une capture d'écran de la carte ou un traducteur facilitera la commande."
+ ],
+ "a_eviter": [
+  "Espérer une longue liste d'attractions : nos données ne recensent que trois lieux à voir, il faut donc accepter un séjour concentré.",
+  "Partir en plein hiver sans équipement chaud, car les maxima moyens de décembre à février restent négatifs.",
+  "Se limiter aux enseignes de restauration rapide alors que les cafés et restaurants offrent une vraie diversité.",
+  "Négliger de vérifier les horaires des musées et de la jetée, non précisés dans nos données."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maxima moyens compris entre 20,7 °C en septembre et 27,1 °C en juillet. Juin est le mois le plus pluvieux (73 mm), mais juillet et août restent chauds, avec des maxima autour de 27 °C. Avril et octobre restent frais, avec des maxima de 14,4 °C et 12,6 °C.",
+ "un_jour": [
+  "Matin : visite du musée Україна в мініатюрі (Ukraine en miniature).",
+  "Midi : déjeuner sur le pouce chez Lviv Croissants ou Coffeeroom.",
+  "Après-midi : découverte du Музей непотрібних речей (musée des choses inutiles).",
+  "Fin de journée : pause à la jetée de l'ancien port « Русанівські Сади ».",
+  "Soir : dîner chez Кітаіка ou verre au pub To Dublin."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du musée Україна в мініатюрі (Ukraine en miniature), déjeuner chez Хюґе, puis dîner chez True Price.",
+  "jour 2 : visite du Музей непотрібних речей (musée des choses inutiles), pause au café Галерея, puis dîner chez Beerжа.",
+  "jour 3 : fin d'après-midi à la jetée de l'ancien port « Русанівські Сади », déjeuner chez Alle Garage pour la cuisine régionale, puis pause café chez TownCafe avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de musées insolites, attiré par la diversité de la restauration et qui cherche un séjour calme et économique plutôt qu'une ville chargée de monuments.",
+ "date": "2026-12-09T15:44:32Z",
+ "modele": "claude-haiku-5-5"
+}

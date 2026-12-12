@@ -1,0 +1,42 @@
+{
+ "accroche": "San Jerónimo Cuatro Vientos est une localité mexicaine d'environ 36 800 habitants, dont le paysage urbain se déploie autour d'un réseau dense de parcs et d'espaces verts. C'est une étape pour flâner à son rythme, loin des grands sites touristiques.",
+ "pourquoi": [
+  "Les données recensent une quarantaine d'espaces verts, des parcs de quartier aux installations sportives, qui invitent à la promenade au fil de la journée.",
+  "Le Loma El Fresno, répertorié comme sommet, offre une sortie un peu plus active que la simple balade en parc.",
+  "Plusieurs parcs portent des noms de phénomènes météorologiques (Relámpago, Ventísca, Huracán, Tormenta, Niebla, Ciclón, Tifón), ce qui donne à la visite une cohérence originale.",
+  "Selon l'indice comparatif fourni, où la France sert de référence à 1, les prix s'établissent à 0,70 environ, ce qui rend le séjour accessible.",
+  "Les températures restent douces en hiver, avec une moyenne des maximales qui ne descend pas sous 22 °C même au mois le plus frais."
+ ],
+ "conseils": [
+  "Plusieurs noms se répètent dans les données (Parque Granizo apparaît à plusieurs reprises), et les fiches ne donnent ni adresse ni coordonnées : vérifiez l'emplacement exact de chaque parc avant de partir.",
+  "Aucun horaire n'est disponible pour les lieux recensés ; renseignez-vous sur place pour l'accès aux parcs et aux installations sportives.",
+  "De novembre à mars, les pluies sont rares (6 à 11 mm par mois) : c'est la période la plus agréable pour marcher longuement entre les espaces verts.",
+  "De juin à octobre, prévoyez un imperméable, car les pluies deviennent fréquentes et août est le mois le plus arrosé avec 252 mm sur 28 jours.",
+  "Pour un repas sur le pouce, El mini pan propose sandwichs et café, tandis qu'El Taquito correspond à un repas plus posé en restaurant.",
+  "Pour un poulet en restauration rapide, Emmanuel est répertorié ; McDonald's figure aussi dans les données si vous cherchez une option familière.",
+  "Cervecería Las Miches, classée comme bar, convient bien pour terminer la journée.",
+  "La plupart des noms de lieux étant en espagnol, quelques mots comme parque, plaza, loma, mirador ou gimnasio vous aideront à vous orienter."
+ ],
+ "a_eviter": [
+  "Se fier à une seule fiche pour organiser ses déplacements : les données ne contiennent ni adresses précises ni horaires, et plusieurs noms identiques peuvent désigner des lieux différents.",
+  "Venir en pleine saison des pluies sans équipement adapté, car juillet, août et septembre dépassent chacun 230 mm de pluie.",
+  "Prévoir uniquement des activités en extérieur en fin de journée d'été sans vérifier la météo locale, les averses étant fréquentes à cette période.",
+  "Négliger de demander sur place l'accès aux installations sportives, dont les conditions d'utilisation ne figurent pas dans les données."
+ ],
+ "quand_partir": "Les mois les plus secs vont de novembre à mars, avec entre 6 et 11 mm de pluie et 2 à 3 jours pluvieux par mois selon les normales. Décembre est le mois le plus frais (22 °C en moyenne pour les maximales), et mai le plus chaud (28,3 °C). Juin à octobre est la période la plus arrosée, avec un pic à 252 mm en août.",
+ "un_jour": [
+  "Matin : commencer par le Parque Colinas, puis rejoindre la Glorieta San Lorenzo.",
+  "Fin de matinée : découvrir l'Arco Hacienda San Juan, un mémorial, puis traverser la Plaza del Herrero.",
+  "Midi : déjeuner à El Taquito, ou à El mini pan pour une formule plus légère.",
+  "Après-midi : monter vers le Loma El Fresno, répertorié comme sommet.",
+  "Fin de journée : terminer au bar Cervecería Las Miches."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours dans les espaces verts du centre, avec la Plaza de la Virgen, le Parque San Juan, le Parque Recreativo el Mirador et l'Arco Hacienda San Juan.",
+  "jour 2 : journée sportive et panoramique, avec l'Unidad deportiva Cuatro Vientos, le Gimnasio al aire libre Granizo, le Parque Circuito del Sol et le Loma El Fresno, avec un déjeuner chez Emmanuel.",
+  "jour 3 : découverte des parcs aux noms de phénomènes météo, Parque Relámpago, Parque Ventísca, Parque Huracán, Parque Tifón, Parque Ciclón et Parque Niebla, puis le Parque Sor Juana Inés de la Cruz et le Parque San Jerónimo, avant une soirée à la Cervecería Las Miches."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie locale, qui aiment marcher, prendre leur temps et découvrir des espaces verts loin des circuits touristiques habituels.",
+ "date": "2026-12-09T15:52:58Z",
+ "modele": "claude-haiku-5-5"
+}

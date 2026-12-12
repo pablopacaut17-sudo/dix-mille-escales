@@ -1,0 +1,42 @@
+{
+ "accroche": "Dans la province du Gyeongsang du Nord, Cheongsong est un district d'un peu plus de 31 000 habitants, où deux sommets et deux parcs se trouvent à côté de cinq restaurants de poisson cru. C'est une destination discrète, pour qui préfère prendre son temps et sortir des circuits habituels.",
+ "pourquoi": [
+  "Deux sommets, 방광산 (Banggwangsan) et 별동산 (Byeoldongsan), offrent de quoi occuper une journée de marche.",
+  "Les parcs 소헌공원 (Sohon) et 약수공원 (Yaksu) se prêtent à une promenade plus calme entre deux visites.",
+  "Les restaurants de poisson cru (횟집) du district, comme 강구물회집 ou 시장횟집, permettent de goûter à la cuisine locale.",
+  "Selon les données disponibles, les prix sont à environ trois quarts du niveau français, ce qui rend le séjour plus léger pour le budget.",
+  "Le district est peu documenté en français, ce qui laisse une place à la découverte sur place."
+ ],
+ "conseils": [
+  "Notez les noms en coréen (소헌공원, 방광산, 별동산, 약수공원) : c'est le moyen le plus sûr de vous faire comprendre par un chauffeur de taxi ou un passant.",
+  "Gardez les noms des restaurants sous les yeux (강구물회집, 정수횟집, 시장횟집, 마라도횟집, 오대양횟집) pour comparer leurs cartes à votre arrivée.",
+  "Nos données ne donnent ni horaires ni réservations pour les restaurants : vérifiez-les sur place avant de vous déplacer.",
+  "Nos données ne détaillent pas les transports : renseignez-vous sur la desserte du district avant de partir.",
+  "Pour les sommets, privilégiez la matinée, plus fraîche que l'après-midi, surtout en été.",
+  "Emportez un parapluie si vous venez en été : juillet et août concentrent l'essentiel des pluies de l'année.",
+  "En hiver, prévoyez des vêtements chauds : les maxima moyens de janvier et février restent très bas.",
+  "Gardez un peu de temps libre dans votre programme : les lieux sont peu nombreux, et c'est justement ce qui fait leur charme."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie, alors que juillet (268 mm) et août (237 mm) sont les mois les plus arrosés.",
+  "Sous-estimer le froid de janvier et février, avec des maxima moyens de 0,9 °C et 4 °C.",
+  "Arriver sans les noms coréens des lieux et des restaurants, peu de supports en français existant pour s'orienter.",
+  "Organiser un déjeuner ou un dîner sur la base d'horaires supposés, sans les avoir vérifiés.",
+  "Prévoir un programme trop chargé : le district offre peu de lieux, et leur visite se fait sans précipitation."
+ ],
+ "quand_partir": "Avril-mai (maxima moyens de 16,8 °C puis 23 °C) et septembre-octobre (23,6 °C puis 18,1 °C) offrent des températures douces avec des pluies plus modérées qu'en été. Juillet et août sont les plus chauds (environ 28 °C) mais aussi les plus pluvieux, peu propices aux visites en plein air. Décembre à février est très froid, avec des maxima moyens entre 0,9 et 4 °C, mais les pluies y sont faibles.",
+ "un_jour": [
+  "Matin : promenade au 소헌공원 (Sohon), pour commencer la journée en douceur.",
+  "Midi : déjeuner dans l'un des restaurants de poisson cru, par exemple le 시장횟집.",
+  "Après-midi : ascension du 방광산 (Banggwangsan), à condition de disposer de bonnes chaussures.",
+  "Fin de journée : détente au 약수공원 (Yaksu)."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au 소헌공원 (Sohon), après-midi au 약수공원 (Yaksu), dîner au 강구물회집.",
+  "jour 2 : ascension matinale du 방광산 (Banggwangsan), déjeuner au 정수횟집, après-midi libre pour flâner.",
+  "jour 3 : visite du 별동산 (Byeoldongsan), puis dernier repas au 오대양횟집 ou au 마라도횟집."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes coréennes hors des circuits, qui aime la marche douce et la cuisine de poisson, et qui accepte de préparer lui-même ses déplacements.",
+ "date": "2026-12-09T17:01:49Z",
+ "modele": "claude-haiku-5-5"
+}

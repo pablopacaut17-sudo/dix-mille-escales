@@ -1,0 +1,42 @@
+{
+ "accroche": "Oława est une petite ville de Basse-Silésie, au sud-ouest de la Pologne, avec environ 33 000 habitants. Elle se visite au rythme tranquille des parcs, des musées et du château piast.",
+ "pourquoi": [
+  "Le Zamek Piastowski, le château piast, offre un point d'entrée historique clair pour découvrir la ville.",
+  "Les parcs se succèdent, du Park Miejski aux Planty Zamkowe en passant par plusieurs petits squares, ce qui permet de marcher sans presser le pas.",
+  "Le Muzeum Motoryzacji WENA et l'Oławska Izba Muzealna donnent deux regards complémentaires sur la ville, l'un sur l'automobile, l'autre sur l'histoire locale.",
+  "La Rezerva Zwierzyniec et la colline de Winna Góra permettent de sortir de la ville pour un moment plus calme et plus vert.",
+  "Les prix y sont nettement plus bas qu'en France, avec un niveau d'environ deux tiers de celui pratiqué chez nous, ce qui rend le séjour agréable pour un budget modéré."
+ ],
+ "conseils": [
+  "Commencez par le château piast : c'est le repère le plus évident pour vous orienter dans la ville.",
+  "Vérifiez les horaires des musées sur place ou auprès de l'office de tourisme avant de vous déplacer, car ils ne sont pas précisés dans les informations dont nous disposons.",
+  "Prévoyez une journée de marche légère : les parcs et les squares sont nombreux et assez proches les uns des autres.",
+  "Les mémoriaux de la ville, comme le Pręgierz ou le mémorial consacré aux Soldats maudits, méritent une pause sans précipitation, avec un guide ou une brochure si possible.",
+  "Pour déjeuner à la polonaise, tournez-vous vers Cebulka i Skwarek ou Jak u Mamy, qui proposent de la cuisine traditionnelle.",
+  "Si vous cherchez une pause sucrée ou un café, Familijna et le glacier Lody Granita sont des adresses simples et pratiques.",
+  "Pour un dîner plus soigné, Probus est la seule table de type fine dining de la liste ; réservez à l'avance pour être sûr d'avoir une place.",
+  "Les ruines de la Strzelnica se visitent avec prudence : restez sur les chemins existants et ne vous aventurez pas sur les structures instables."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver pour profiter des parcs : les températures maximales de janvier et février restent proches de zéro, et les espaces verts sont peu agréables à cette saison.",
+  "Sous-estimer la pluie en été : juillet et juin sont les mois les plus arrosés, avec respectivement environ 79 et 74 mm.",
+  "Arriver un dimanche ou un jour férié sans vérifier : les musées et certains lieux peuvent avoir des horaires réduits, et il vaut mieux le contrôler à l'avance.",
+  "Compter sur une offre gastronomique haut de gamme au quotidien : la plupart des adresses listées sont des restaurants simples, des snacks ou des cafés.",
+  "Oublier de prévoir les déplacements vers la Rezerva Zwierzyniec ou Winna Góra en dehors du centre : ces lieux demandent un peu plus d'organisation."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être avril-mai et septembre : les températures maximales vont de 14 à 20 °C, avec des précipitations modérées, comprises entre 38 et 56 mm. L'été est le plus chaud, avec des maximales autour de 26 °C, mais aussi les pluies les plus abondantes. L'hiver, avec des maximales proches de 0 à 3 °C, convient surtout aux visites de musées.",
+ "un_jour": [
+  "Matin : visite du Zamek Piastowski, le château piast, puis promenade dans le Park Miejski.",
+  "Mi-journée : pause déjeuner à Cebulka i Skwarek ou Jak u Mamy pour goûter la cuisine polonaise.",
+  "Début d'après-midi : visite de l'Oławska Izba Muzealna et du Centrum Sztuki.",
+  "Fin d'après-midi : flânerie dans les Planty Zamkowe, puis une pause glacée chez Lody Granita."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de l'histoire et des musées, avec le Zamek Piastowski, l'Oławska Izba Muzealna, le Muzeum Motoryzacji WENA et le Centrum Sztuki, puis dîner à Smaki Świata.",
+  "Jour 2 : journée verte entre le Park Miejski, les Planty Zamkowe, le Skwer Jana Pawła II et la Rezerva Zwierzyniec, avec une montée vers Winna Góra si le temps le permet.",
+  "Jour 3 : parcours des mémoriaux de la ville (Pomnik Jana Pawła II, Pomnik Losów Ojczyzny, Pręgierz, mémorial consacré aux Soldats maudits), visite des ruines de la Strzelnica, et dîner plus soigné à Probus."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de petites villes peu touristiques, qui aime alterner visites historiques, promenades dans les parcs et découverte de la cuisine locale, avec un budget modéré.",
+ "date": "2026-12-09T16:37:59Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Sion, chef-lieu du Valais, garde une Vieille-ville médiévale bien conservée, dominée par les châteaux de Valère et de Tourbillon. Son histoire, de l'oppidum celte aux remparts disparus, se lit à chaque coin de rue.",
+ "pourquoi": [
+  "La Vieille-ville est un bourg médiéval particulièrement bien conservé, où se trouvent l'hôtel de ville, la Maison Supersaxo et la cathédrale Notre-Dame du Glarier.",
+  "Les châteaux de Valère et de Tourbillon surplombent la ville et structurent le paysage urbain.",
+  "La ville a une histoire longue, de la nécropole néolithique du Petit-Chasseur aux luttes entre l'évêque et la Diète, qui siégeait aussi à Sion.",
+  "Les musées cantonaux (histoire, nature et art) y sont réunis, complétés par la Fondation Fellini pour le cinéma et le centre artistique de la Ferme-Asile.",
+  "Il reste des vestiges des anciens remparts, dont la Tour des Sorciers et la Tour de Guet, qui rappellent la ville fortifiée."
+ ],
+ "conseils": [
+  "Commencez par la Vieille-ville à pied : les bâtiments importants y sont proches les uns des autres, et l'ensemble se visite sans itinéraire compliqué.",
+  "Prévoyez de voir les deux collines séparément, car Valère et Tourbillon sont deux sites distincts qui se regardent de loin.",
+  "Les musées cantonaux sont regroupés en ville, mais vérifiez leurs horaires avant de partir, car ces informations ne figurent pas dans ce guide.",
+  "La Médiathèque Valais, installée dans le centre culturel des Arsenaux, est un bon endroit pour une pause au calme.",
+  "Pour un repas régional, le Coq en Pâte propose une cuisine à la fois régionale, française et grillades, et la Pinte Contheysanne se présente comme une adresse locale.",
+  "Pour une pause sucrée, Hasta Glaces est une adresse de glaces identifiée dans nos sources.",
+  "Le niveau des prix est environ 46 % supérieur à celui de la France selon l'indice retenu : prévoyez un budget en conséquence.",
+  "Le Théâtre de Valère et le Petithéâtre occupent la Place des Théâtres, sur la colline de Valère, ce qui en fait un lieu pratique pour une soirée après la visite."
+ ],
+ "a_eviter": [
+  "Visiter Sion en une demi-journée : les deux châteaux, la Vieille-ville et les musées demandent plus de temps.",
+  "Chercher les remparts complets : il n'en reste aujourd'hui que la Tour des Sorciers et la Tour de Guet.",
+  "Partir en comptant sur des prix bas : le niveau des prix est nettement supérieur à celui de la France.",
+  "Oublier de réserver une visite de la Maison Supersaxo ou de la cathédrale à l'avance sans avoir vérifié les conditions d'accès, qui ne figurent pas dans nos faits."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des températures maximales allant de environ -5,7 °C en janvier à 14,7 °C en juillet, avec un pic de pluie en mai (109 mm). Les mois de juin à août sont les plus doux, ce qui convient bien aux visites en extérieur autour des châteaux et des parcs. En hiver, les températures restent négatives sur plusieurs mois, ce qui demande un équipement adapté.",
+ "un_jour": [
+  "Matin : flânerie dans la Vieille-ville, à partir de la Tour des Sorciers et de l'hôtel de ville.",
+  "Midi : déjeuner au Coq en Pâte ou à la Pinte Contheysanne.",
+  "Après-midi : visite de la Maison Supersaxo puis de la cathédrale Notre-Dame du Glarier, en face de l'Évêché.",
+  "Fin d'après-midi : montée vers la basilique de Valère, qui surplombe la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : Vieille-ville et cœur historique, avec la Maison Supersaxo, l'hôtel de ville, la cathédrale Notre-Dame du Glarier, l'Évêché, l'église Saint-Théodule et la Tour des Sorciers.",
+  "Jour 2 : les deux collines, avec la basilique et le château de Valère, puis le château de Tourbillon, et la nécropole du Petit-Chasseur pour l'histoire plus ancienne.",
+  "Jour 3 : musées et culture, avec les musées cantonaux (histoire, nature, art), la Médiathèque Valais aux Arsenaux, la Ferme-Asile, la Fondation Fellini et une promenade au parc de la Planta."
+ ],
+ "pour_qui": "Ce voyage convient surtout aux amateurs d'histoire et de patrimoine médiéval, ainsi qu'aux passionnés de musées et d'art qui apprécient les villes compactes.",
+ "date": "2026-12-09T16:16:09Z",
+ "modele": "claude-haiku-5-5"
+}

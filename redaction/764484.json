@@ -1,0 +1,42 @@
+{
+ "accroche": "Mokotów est un arrondissement dense de Varsovie, où ambassades et entreprises étrangères côtoient de vastes parcs et espaces verts. Ayant bien survécu à la Seconde Guerre mondiale et à l'Insurrection de Varsovie, il offre un aperçu calme et varié de la capitale polonaise.",
+ "pourquoi": [
+  "Les musées y sont très variés, de la technique (Narodowe Muzeum Techniki) à l'informatique et aux jeux rétro (Warszawskie Muzeum Komputerów i Gier - Strefa Retro), en passant par le Musée Frédéric Chopin et le Musée national de Varsovie.",
+  "De larges zones sont réservées aux parcs, ce qui en fait un quartier agréable pour marcher et se poser entre deux visites, comme au Ogród Botaniczny.",
+  "Le quartier a traversé la Seconde Guerre mondiale et l'Insurrection de Varsovie beaucoup mieux que le reste de la ville, et son histoire s'en lit encore dans ses bâtiments.",
+  "Le Palais de Wilanów et le Palais de la Culture et de la Science sont deux sites à voir qui offrent des contrastes marqués dans l'architecture.",
+  "Les prix y sont sensiblement plus bas qu'en France : le niveau est d'environ 68 % de celui de la France, soit près d'un tiers de moins."
+ ],
+ "conseils": [
+  "Choisissez vos musées plutôt que de tous les viser : la liste est longue, et plusieurs thèmes (histoire du PRL, Musée Sue Ryder, Musée Andrzej Strug) demandent du temps pour être appréciés.",
+  "Pour une pause entre deux visites, Pianka et To My sont deux adresses commodes, l'une pour un repas sur le pouce, l'autre pour un café et de la pâtisserie.",
+  "Pour goûter la cuisine régionale polonaise, Bar Bambino et Bułkę przez Bibułkę proposent des plats locaux, le second étant aussi adapté au petit-déjeuner.",
+  "Le Cafe Przygoda Sala Zabaw Kawiarnia est une bonne option si vous voyagez avec des enfants : on y trouve glaces, desserts et une salle de jeux.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, en particulier pour les lieux plus petits ou spécialisés.",
+  "Les amateurs de tramways peuvent prévoir l'Izba Tradycji Tramwajów Warszawskich, et ceux qui s'intéressent aux lieux de mémoire peuvent associer le Mauzoleum Walki i Męczeństwa au Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL.",
+  "Si vous voulez voir les sites de la communauté juive, le Mi Polin Mezuzah Center figure dans la liste des lieux à visiter.",
+  "Emportez un parapluie si vous venez en été, car juillet et août sont les mois les plus pluvieux."
+ ],
+ "a_eviter": [
+  "Ne comptez pas visiter le Muzeum Legii Warszawa : il est actuellement en travaux.",
+  "Ne venez pas ici en pensant trouver un centre-ville touristique : Mokotów est avant tout un quartier résidentiel, diplomatique et vert, avec seulement une petite partie industrielle.",
+  "Évitez d'enchaîner plusieurs musées sans pause, au risque de ne rien retenir des derniers visités.",
+  "Ne prévoyez pas de sorties en plein air sans protection en juillet et en août, mois où les précipitations sont les plus fortes.",
+  "Ne vous fiez pas uniquement à la liste : plusieurs adresses de restauration apparaissent en double, comme Green Caffè Nero ou KFC, et il vaut mieux comparer avec une recherche à jour."
+ ],
+ "quand_partir": "Mai, juin et septembre sont les mois les plus agréables, avec des maximales autour de 19 à 24 °C et des précipitations plus modérées, notamment en septembre (43 mm sur 8 jours de pluie). Juillet et août sont chauds, avec des maximales d'environ 25 °C, mais ce sont aussi les mois les plus pluvieux, avec environ 90 mm de pluie. De novembre à février, les températures maximales restent autour de 3 à 7 °C.",
+ "un_jour": [
+  "Matinée au Ogród Botaniczny, pour profiter des espaces verts du quartier avant la foule.",
+  "Déjeuner à Bar Bambino, qui propose une cuisine régionale polonaise.",
+  "Après-midi au Musée Frédéric Chopin, puis au Narodowe Muzeum Techniki pour un contraste avec l'histoire et l'art.",
+  "Dîner à Pianka ou au Doppio, selon l'envie de pizza ou de cuisine italienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et grands sites. Ogród Botaniczny le matin, puis Palais de Wilanów l'après-midi, et dîner à La Fabbrica.",
+  "Jour 2 : musées d'art et d'histoire. Musée Frédéric Chopin, Muzeum Sztuki Nowoczesnej, Muzeum Historii Polskiego Ruchu Ludowego, puis une pause au To My.",
+  "Jour 3 : musées insolites et mémoire. Muzeum Neonów, Warszawskie Muzeum Komputerów i Gier, Mauzoleum Walki i Męczeństwa, puis une visite de l'Oficyna Ermitażu et un dîner à Amanti."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux de musées variés et d'histoire, qui apprécie les espaces verts, les visites à son rythme et une vie de quartier plus calme que le centre.",
+ "date": "2026-12-09T07:35:11Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Woburn est une communauté de Scarborough, en Ontario, où la vie de quartier se découvre surtout au fil de ses parcs. Entre ravins, petit musée et restaurants aux cuisines variées, on y prend le temps de flâner.",
+ "pourquoi": [
+  "Le secteur compte plus de trente parcs, du grand espace vert au simple parkette, ce qui permet de composer des promenades très différentes.",
+  "Le Scarborough Museum offre un point d'entrée pour approcher l'histoire du secteur.",
+  "Les ravins, comme Pringdale Ravine, invitent à marcher hors des rues principales.",
+  "La cuisine est variée, avec des restaurants caribéens, indiens, américains, des pubs et des grillades.",
+  "Le niveau de prix est proche de celui de la France, avec un indice de 1,09 par rapport à la France."
+ ],
+ "conseils": [
+  "Commencez par Lochleven Park, Densgrove Park ou Scarborough Village Park pour prendre le rythme du quartier.",
+  "Les parcs étant très nombreux, choisissez deux ou trois cibles par demi-journée plutôt que de tenter de tous les voir.",
+  "Pour une pause rapide entre deux visites, les chaînes comme Tim Hortons, McDonald's ou Subway sont bien présentes.",
+  "Le bubble tea se trouve chez CoCo Fresh Tea & Juice et Gong Cha, pratique pour se rafraîchir en été.",
+  "Pour une cuisine plus typée, The Roti Hut propose une cuisine caribéenne et Madras Centennial Cafe une cuisine indienne.",
+  "Pour un dîner plus posé, The Keg (grillades) ou Jack Astor's (cuisine américaine) constituent des options à considérer.",
+  "Vérifiez les horaires du musée et des restaurants avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Emportez un parapluie en avril, juillet et décembre, mois où il pleut en moyenne 13 jours.",
+  "Pour les balades dans les ravins, prévoyez des chaussures fermées et adaptées à la marche."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, tant les espaces verts sont nombreux.",
+  "Planifier de longues promenades en hiver, avec une température moyenne de -0,4 °C en janvier.",
+  "Compter sur un restaurant sans vérifier qu'il est ouvert, faute d'horaires dans nos informations.",
+  "Sous-estimer la pluie en juin, le mois le plus arrosé avec 97 mm en moyenne."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maximales moyennes autour de 26 °C, ce qui convient bien aux journées passées dans les parcs. Entre mai et septembre, les maximales moyennes dépassent 18 °C, alors qu'en octobre elles tombent à 15,8 °C. Juin est le mois le plus pluvieux avec 97 mm, tandis que novembre est le plus sec avec 51 mm.",
+ "un_jour": [
+  "Matin : promenade à Lochleven Park, puis à Densgrove Park.",
+  "Midi : pause au Stone Cottage Pub ou au The Roti Hut.",
+  "Après-midi : visite du Scarborough Museum.",
+  "Fin de journée : détour par Botany Hill Park, puis Tabor Hill Monument."
+ ],
+ "trois_jours": [
+  "jour 1 : Lochleven Park, Densgrove Park et Scarborough Village Park, avec un déjeuner au The Local Café & Restaurant.",
+  "jour 2 : Scarborough Museum, puis Pringdale Ravine et Knob Hill Park, avec un dîner chez The Keg.",
+  "jour 3 : Tabor Hill Monument, Botany Hill Park, Morningside Park et Thomson Memorial Park, avant une dernière pause chez CoCo Fresh Tea & Juice."
+ ],
+ "pour_qui": "Ce voyage plaira surtout aux amateurs de promenades en plein air et de parcs urbains, qui aiment découvrir un quartier de l'intérieur plutôt qu'enchaîner les monuments.",
+ "date": "2026-12-09T12:09:01Z",
+ "modele": "claude-haiku-5-5"
+}

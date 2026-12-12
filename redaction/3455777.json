@@ -1,0 +1,42 @@
+{
+ "accroche": "Ortigueira est une municipalité brésilienne de l'État du Paraná, d'environ 22 000 habitants. Les données disponibles sont succinctes, mais elles dessinent un cadre clair : un climat chaud, des pluies concentrées en été et un niveau de prix nettement plus modéré qu'en France.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 22 000 habitants, qui offre un aperçu de la vie quotidienne d'une municipalité brésilienne.",
+  "Un budget allégé : le niveau de prix est évalué à environ 60 % de celui de la France.",
+  "Des températures moyennes élevées toute l'année, avec des maximales mensuelles comprises entre 21 °C et 28,5 °C.",
+  "Une destination pour voyageurs qui préfèrent préparer eux-mêmes leur itinéraire, en s'appuyant sur des sources locales actualisées."
+ ],
+ "conseils": [
+  "Les informations dont nous disposons ne détaillent ni lieux à visiter, ni adresses, ni horaires : avant le départ, consultez la mairie ou un office de tourisme pour obtenir des renseignements à jour.",
+  "Pour le budget, l'indice fourni (environ 60 % du niveau français) donne une bonne base, mais gardez une marge pour les imprévus.",
+  "Janvier est le mois le plus arrosé, avec environ 195 mm de pluie en moyenne : prévoyez un imperméable et une solution de repli à l'intérieur.",
+  "De novembre à février, les maximales moyennes dépassent 27 °C : sortez tôt le matin ou en fin de journée pour les activités en extérieur.",
+  "En juin et juillet, les maximales moyennes descendent à environ 21 °C : une veste légère suffira pour la journée.",
+  "Août est le mois le plus sec, avec environ 74 mm de pluie en moyenne : c'est la période la plus favorable aux sorties en plein air.",
+  "Les chiffres sont des moyennes : une saison peut s'écarter nettement de la norme, donc vérifiez la météo quelques jours avant de partir.",
+  "Quelques mots de portugais faciliteront les échanges au quotidien."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les informations pratiques, car aucune adresse, aucun horaire ni aucun tarif ne figure dans les données disponibles.",
+  "Prévoir des sorties en extérieur en janvier sans plan B, les pluies y étant les plus abondantes.",
+  "Programmer des activités en plein après-midi en fin d'année, alors que les températures moyennes dépassent 27 °C.",
+  "Se fier aux moyennes mensuelles pour organiser une journée précise, les normales lissant les variations du temps.",
+  "Transposer mécaniquement les prix français sans tenir compte de l'écart de niveau de prix indiqué."
+ ],
+ "quand_partir": "Août est le mois le plus sec (environ 74 mm de pluie en moyenne) avec des maximales autour de 23,6 °C, ce qui en fait une période favorable. Juin et juillet sont les mois les plus frais, avec des maximales moyennes d'environ 21,4 °C et des pluies modérées. De novembre à février, les températures sont les plus élevées (environ 28 °C) et les pluies les plus abondantes, surtout en janvier.",
+ "un_jour": [
+  "Matin : parcourir le centre à pied tôt, avant la chaleur, en repérant les lieux indiqués par la mairie ou l'office de tourisme.",
+  "Midi : déjeuner dans un établissement local, le niveau de prix étant ici inférieur à celui de la France.",
+  "Début d'après-midi : faire une pause à l'intérieur si le temps se couvre, la pluie pouvant tomber brutalement en saison humide.",
+  "Fin d'après-midi : profiter d'une promenade dans la ville, quand la température baisse et que la lumière est plus douce.",
+  "Soirée : rentrer tôt pour se reposer, en gardant en tête l'horaire de départ du lendemain."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repérage du centre à pied, avec les conseils de l'office de tourisme ou de la mairie.",
+  "jour 2 : journée consacrée aux sorties en extérieur, idéalement au matin, en gardant une alternative en cas de pluie.",
+  "jour 3 : découverte de la vie quotidienne de la ville à un rythme tranquille, puis départ en vérifiant les horaires de transport à l'avance."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne d'une petite ville brésilienne, qui accepte de préparer son séjour lui-même et apprécie un budget modéré.",
+ "date": "2026-12-09T23:06:52Z",
+ "modele": "claude-haiku-5-5"
+}

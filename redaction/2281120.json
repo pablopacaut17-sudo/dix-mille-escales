@@ -1,0 +1,41 @@
+{
+ "accroche": "Tabou est une petite préfecture de l'ouest ivoirien, à une vingtaine de kilomètres de la frontière libérienne. Elle se découvre à un rythme lent, entre la vie de ville et la capitale du pays Krou.",
+ "pourquoi": [
+  "Tabou est la préfecture du département du même nom, dans la région du Bas-Sassandra, ce qui en fait un point d'ancrage naturel pour découvrir l'ouest du pays.",
+  "La ville est la capitale du pays Krou, un repère culturel qui donne du sens à une visite au-delà des seules distances.",
+  "Elle se trouve à seulement 20 kilomètres du Liberia, ce qui en fait une étape singulière pour qui s'intéresse aux échanges régionaux.",
+  "San-Pedro n'est qu'à 100 kilomètres, ce qui permet de combiner Tabou avec une découverte de cette autre ville de la région.",
+  "Le niveau des prix y est environ la moitié de celui de la France, d'après les données disponibles, ce qui rend le séjour accessible à un budget modeste."
+ ],
+ "conseils": [
+  "Abidjan est à 450 kilomètres : prévoyez une journée entière pour le trajet et ne prévoyez pas d'arrivée tardive sans marge.",
+  "Yamoussoukro se trouve à 537 kilomètres, un trajet à intégrer dans votre itinéraire si vous comptez visiter la capitale politique.",
+  "Pour rejoindre San-Pedro, comptez environ 100 kilomètres : c'est une distance raisonnable pour une excursion dans la journée.",
+  "Si vous visez le Liberia tout proche, renseignez-vous en amont sur les formalités frontalières, car la frontière n'est qu'à 20 kilomètres.",
+  "Le département compte environ 58 000 habitants et les sous-préfectures de Djouroutou et Olodio : pour sortir de la préfecture, l'idéal est de demander sur place les accès et les moyens de transport.",
+  "Pour manger, le maquis restaurant chez Valentin est l'adresse citée dans les repères disponibles : c'est un bon point de départ pour une pause locale.",
+  "Les températures maximales restent autour de 27 à 29 °C toute l'année : privilégiez les vêtements légers et respirants.",
+  "Emportez un équipement de pluie solide, car les pluies sont abondantes une bonne partie de l'année."
+ ],
+ "a_eviter": [
+  "Sous-estimer les distances : Abidjan est à 450 kilomètres, et le trajet demande une vraie organisation.",
+  "Visiter en pleine saison des pluies sans prévoir de plan B, notamment en juin où les précipitations moyennes atteignent 389 mm.",
+  "Partir sans liquidités ni repères sur place, faute de sources détaillées sur les services de la ville.",
+  "Traiter Tabou comme une étape express : la ville se découvre mieux en prenant le temps, plutôt qu'en la traversant."
+ ],
+ "quand_partir": "Les mois les moins arrosés sont janvier, décembre et février, avec des précipitations moyennes de 59, 67 et 87 mm. Les pluies sont les plus fortes en juin (389 mm) et de mai à octobre, mais les températures restent stables autour de 27 à 29 °C.",
+ "un_jour": [
+  "Matin : promenade dans la ville de Tabou, préfecture du département et capitale du pays Krou, pour prendre la mesure de son tissu urbain.",
+  "Midi : déjeuner au maquis restaurant chez Valentin, une adresse locale citée dans les repères disponibles.",
+  "Après-midi : découverte des sous-préfectures de Djouroutou et Olodio, en fonction des moyens de transport disponibles sur place.",
+  "Fin de journée : retour à Tabou, en gardant de la marge pour les trajets, car les distances sont longues dans la région."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée à Tabou, installation et promenade dans la ville, capitale du pays Krou, avec une première pause au maquis restaurant chez Valentin.",
+  "Jour 2 : excursion vers San-Pedro, située à 100 kilomètres, pour découvrir une autre ville de la région du Bas-Sassandra.",
+  "Jour 3 : journée consacrée à l'environnement proche, avec les sous-préfectures de Djouroutou et Olodio, puis retour à Tabou pour le départ, en tenant compte des 450 kilomètres qui séparent la ville d'Abidjan."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, prêt à sortir des circuits habituels, qui apprécie les petites villes, les trajets longs et les échanges simples sur place.",
+ "date": "2026-12-09T17:30:55Z",
+ "modele": "claude-haiku-5-5"
+}

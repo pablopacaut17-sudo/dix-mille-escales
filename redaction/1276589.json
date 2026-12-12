@@ -1,0 +1,40 @@
+{
+ "accroche": "Behror est une petite ville indienne d'environ 30 000 habitants, loin des grands axes touristiques. Ce qui suit s'appuie sur un jeu de données limité : il faudra compléter sur place et auprès des habitants.",
+ "pourquoi": [
+  "Behror offre un contact direct avec la vie d'une ville indienne de taille modeste, avec ses 29 531 habitants, loin de l'affluence des grandes destinations.",
+  "Le niveau des prix y est, selon les données disponibles, d'environ 30 % de celui de la France, ce qui rend un séjour prolongé plus accessible.",
+  "La saison fraîche, de novembre à février, offre des températures maximales autour de 22 à 28 °C, plus agréables pour marcher en ville.",
+  "La restauration rapide locale, avec les samosas et les adresses de type China Town, permet de goûter au quotidien sans grande dépense."
+ ],
+ "conseils": [
+  "Privilégiez la saison fraîche : de novembre à février, les maximales restent entre environ 22 et 28 °C, ce qui rend les déplacements à pied plus confortables.",
+  "Prévoyez un budget modeste : selon les données, les prix sont environ trois fois moins élevés qu'en France.",
+  "Pour manger, les deux adresses signalées dans les faits sont des restaurations rapides : China Town et les samosas. Commencez par elles pour découvrir la cuisine du lieu.",
+  "Gardez de la monnaie et des petites coupures pour les achats de rue, où les paiements en espèces sont vraisemblablement plus simples. Vérifiez-le sur place.",
+  "Évitez de vous fier à des itinéraires figés : les faits disponibles ne décrivent pas d'attractions précises, donc laissez de la place à l'exploration à pied.",
+  "Renseignez-vous localement sur les horaires des commerces et des transports, que les données ne précisent pas.",
+  "Emportez de l'eau et une protection solaire en toute saison : même en hiver, les après-midi restent chauds.",
+  "Demandez aux habitants leurs adresses favorites, car les informations disponibles sur la ville sont peu nombreuses et peuvent être incomplètes."
+ ],
+ "a_eviter": [
+  "Voyager en juillet ou août, quand les précipitations atteignent 157 mm puis 176 mm en moyenne, ce qui peut perturber les déplacements.",
+  "Sortir en milieu de journée en mai ou juin, lorsque les maximales moyennes dépassent 40 °C.",
+  "Compter sur une offre touristique structurée : les données ne mentionnent ni sites, ni hébergements, ni services dédiés aux visiteurs.",
+  "Croire que la ville se visite en une demi-journée sans prévoir de temps pour l'imprévu et les repas sur place."
+ ],
+ "quand_partir": "La période la plus confortable s'étend de novembre à février, avec des maximales moyennes de 21,7 à 28,2 °C et des pluies faibles, de 4 à 12 mm par mois. Les mois d'avril à juin sont très chauds, avec des maximales de 38 à 42 °C, tandis que juillet et août concentrent les pluies, avec 157 et 176 mm.",
+ "un_jour": [
+  "Matin : marcher dans la ville et observer la vie locale, en vous laissant guider par les rues, car les données ne décrivent pas de parcours précis.",
+  "Déjeuner : goûter des samosas dans l'une des adresses de restauration rapide citées dans les faits.",
+  "Après-midi : prendre une pause à l'ombre pendant les heures les plus chaudes, puis reprendre la promenade en fin de journée.",
+  "Soir : dîner à China Town, l'autre adresse de restauration rapide signalée dans les faits."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et première découverte à pied du centre, en repérant les rues et les lieux de restauration. Déjeuner aux samosas, dîner à China Town.",
+  "Jour 2 : journée d'observation de la vie quotidienne, en évitant les heures les plus chaudes. Les données ne précisant pas de sites, prévoyez des rencontres et des conversations avec les habitants.",
+  "Jour 3 : dernière matinée pour revenir vers les adresses appréciées et faire des achats, puis départ. Vérifiez à l'avance les horaires de transport, non renseignés dans les faits."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux et patient, qui recherche une ville indienne authentique et peu touristique, et qui accepte de construire lui-même son itinéraire.",
+ "date": "2026-12-09T17:29:53Z",
+ "modele": "claude-haiku-5-5"
+}

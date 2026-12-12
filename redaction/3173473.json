@@ -1,0 +1,42 @@
+{
+ "accroche": "Miano est un quartier populaire de Naples, qui forme avec Secondigliano et San Pietro a Patierno la Municipalità 7. On y trouve une grande variété de parcs, de jardins, de musées et de grottes, à découvrir au fil de la ville.",
+ "pourquoi": [
+  "Le quartier compte de nombreux parcs et jardins, du Parco 4 Aprile au Giardino Torre, qui invitent à flâner entre deux visites.",
+  "Le Museo Nazionale di Capodimonte, l'Orto Botanico di Napoli et le Museo di Paleobotanica ed Etnobotanica offrent des visites variées, des beaux-arts à la botanique.",
+  "Le MOSS Ecomuseo Scampia et le Giardino dei cinque continenti e della nonviolenza à Scampia permettent de découvrir un autre visage de Naples, loin des circuits les plus fréquentés.",
+  "Les grottes de Cava Utopia et Cava Aloschi, ainsi qu'une villa rustique romaine en ruines, ajoutent une dimension historique et géologique au séjour.",
+  "Les pizzerias, cafés et restaurants régionaux y sont nombreux, et les prix y sont, selon l'indice fourni, environ 10 % inférieurs à ceux de la France."
+ ],
+ "conseils": [
+  "Prévoyez deux ou trois lieux par journée plutôt que davantage : les parcs et les musées demandent du temps, et la liste est longue.",
+  "Pour les pauses, le Capodimonte Café et l'Antica Trattoria Da Rosetta offrent une cuisine régionale, à associer à une pizza dans l'une des nombreuses pizzerias du quartier.",
+  "Pour un repas à Scampia, le Chiku - Scampia propose une cuisine italienne, roumaine et internationale, ce qui en fait une option variée.",
+  "Les horaires, jours de fermeture et tarifs ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, notamment pour les musées et les grottes.",
+  "La Catacombe di San Gennaro apparaît deux fois dans notre liste (comme musée et comme site à voir) : il s'agit d'un même lieu, à ne pas compter comme deux visites.",
+  "Le Belvedere et le Parco dell'Osservatorio Astronomico di Capodimonte se prêtent bien à une fin d'après-midi, en combinant promenade et vue.",
+  "Pour une pause sucrée ou rapide, l'ora giusta propose desserts et crêpes, et les McDonald's du quartier restent une solution de dépannage.",
+  "Gardez une part de temps libre pour les parcs de quartier : ce sont souvent les moments les plus simples du séjour."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, en oubliant que les parcs et les musées demandent chacun du temps.",
+  "Compter deux visites distinctes pour la Catacombe di San Gennaro, qui figure deux fois dans la liste des lieux.",
+  "Venir en novembre sans prévoir la pluie : c'est le mois le plus arrosé, avec 208 mm de précipitations réparties sur 16 jours.",
+  "Partir sans avoir vérifié les horaires des musées, des grottes et des jardins, dont nous ne disposons pas ici.",
+  "Passer en plein été sans protection : en juillet et août, les températures maximales moyennes atteignent 30,9 °C."
+ ],
+ "quand_partir": "Les mois de mai et juin sont les plus agréables, avec des maximales moyennes de 22,2 °C en mai et 28,2 °C en juin, et peu de jours de pluie en juin (6 jours). Juillet est le mois le plus sec (23 mm sur 3 jours), mais aussi le plus chaud. Entre novembre et février, les maximales restent autour de 13 à 14 °C, avec des pluies plus fréquentes.",
+ "un_jour": [
+  "Le matin, visitez le Museo Nazionale di Capodimonte.",
+  "Poursuivez par une promenade dans le Parco dell'Osservatorio Astronomico di Capodimonte.",
+  "Faites une pause au Capodimonte Café, puis visitez le Museo dell'Osservatorio Astronomico.",
+  "En fin de journée, rejoignez le Belvedere pour profiter de la vue."
+ ],
+ "trois_jours": [
+  "Jour 1 : Capodimonte. Museo Nazionale di Capodimonte, Osservatorio Astronomico, Museo dell'Osservatorio Astronomico, Parco dell'Osservatorio Astronomico di Capodimonte, puis Belvedere en fin de journée, avec une pause au Capodimonte Café.",
+  "Jour 2 : Scampia. MOSS Ecomuseo Scampia, Il giardino dei cinque continenti e della nonviolenza a Scampia, déjeuner au Chiku - Scampia, puis le Parco Ciro Esposito et le Parco 4 Aprile.",
+  "Jour 3 : grottes et patrimoine. Villa rustica di epoca romana, Cava Utopia, Cava Aloschi, Orto Botanico di Napoli, et pour finir le Giardino Torre avec un repas à la Delizie Reali - Giardino Torre."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux de la vie de quartier, amateur de parcs, de musées et de découvertes en dehors des circuits habituels.",
+ "date": "2026-12-09T22:18:36Z",
+ "modele": "claude-haiku-5-5"
+}

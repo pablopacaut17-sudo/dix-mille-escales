@@ -1,0 +1,43 @@
+{
+ "accroche": "Smila doit son nom à une jeune fille anonyme, tuée en guidant l'armée de la Rus' de Kiev à l'arrière des envahisseurs de la Horde d'or, et ce récit imprègne encore la ville. Petite ville de l'oblast de Tcherkassy, elle se découvre au fil de ses mémoriaux, de son parc et de ses cafés.",
+ "pourquoi": [
+  "Le récit fondateur de la ville, celui de la « brave fille » dont le nom a été donné à la colonie, figure sur ses armoiries et donne le fil conducteur d'une visite.",
+  "L'histoire locale est longue : la localité est mentionnée pour la première fois au XVIe siècle, accueille en 1648-1654 le régiment de Cosaques de Tchyhyryne et reçoit le droit de Magdebourg en 1773.",
+  "Les mémoriaux sont nombreux et variés, du monument aux parachutistes au canon, en passant par l'obélisque et la stèle « Je t'aime Smila ».",
+  "Les prix sont nettement plus bas qu'en France, à environ 40 % du niveau français selon l'indice disponible, ce qui rend le séjour accessible.",
+  "Le musée régional d'histoire locale et le parc de culture et de loisirs offrent des pauses agréables entre deux visites."
+ ],
+ "conseils": [
+  "La plupart des enseignes et des noms de lieux sont en ukrainien, écrits en alphabet cyrillique : prenez le temps d'associer les lettres aux mots, ou gardez une copie des noms pour vous repérer.",
+  "Les noms des établissements de restauration, comme Атлантида, Тануки ou Маракана, sont à demander ou à lire tels quels sur place ; vérifiez les horaires avant de vous déplacer, car ils ne sont pas connus ici.",
+  "Les mémoriaux sont dispersés dans la ville : prévoyez de les relier à pied, en les associant à votre promenade plutôt qu'en une seule course.",
+  "La locomotive à vapeur Су-216-32 et le wagon-salon sont exposés comme mémoriaux ; ils rappellent que la ligne ouverte en 1876 a donné à la ville son essor.",
+  "Pour une pause en journée, les cafés sont nombreux, de Кава à Mr. Coffee en passant par Львівські круасани, une boulangerie-pâtisserie.",
+  "Pour le soir, Пиворама est un pub, une option simple après une journée de visite.",
+  "Avec un budget situé à environ 40 % du niveau français, vous pouvez multiplier les repas dans les cafés et restaurants sans compter.",
+  "Renseignez-vous sur la situation actuelle et les recommandations officielles aux voyageurs avant de partir, car elles évoluent."
+ ],
+ "a_eviter": [
+  "Vous présenter aux mémoriaux comme à de simples décors : plusieurs sont des lieux de sépulture ou de commémoration, comme le Братське захоронення, et demandent du respect.",
+  "Venir en plein hiver sans équipement adapté : en janvier, la température maximale moyenne tombe à -2,4 °C.",
+  "Organiser votre journée autour d'horaires supposés : ils ne sont pas précisés dans les informations disponibles, vérifiez-les sur place.",
+  "Ignorer les noms en ukrainien et vous retrouver perdu devant des enseignes que vous ne savez pas lire.",
+  "Limiter votre séjour à une seule visite : la ville se découvre mieux en combinant parc, musée et mémoriaux."
+ ],
+ "quand_partir": "Mai et septembre sont les mois les plus doux, avec des maximales moyennes d'environ 22 °C. Juillet et août sont les plus chauds (28,6 °C en moyenne maximale), tandis que juin est le mois le plus arrosé avec 70 mm de pluie. Les mois de décembre à février restent sous ou proche de zéro en températures maximales.",
+ "un_jour": [
+  "Matin : promenade dans le Смілянський міський парк культури і відпочинку, le parc de culture et de loisirs.",
+  "Fin de matinée : visite du Смілянський краєзнавчий музей, le musée régional d'histoire locale.",
+  "Midi : déjeuner au Тануки, restaurant de sushis, ou à Маракана.",
+  "Après-midi : parcours des mémoriaux, de la Стела « Я люблю Смілу » au Обеліск, en passant par la Гармата.",
+  "Soir : verre au Пиворама, un pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le parc de culture et de loisirs, le musée régional d'histoire locale et la stèle « Я люблю Смілу ». Déjeuner à Атлантида, restaurant de pizzas, et pause au café Кава.",
+  "Jour 2 : parcours des mémoriaux, du Пам'ятник воїнам десантникам au Меморіальний комплекс загиблим у Другій світовій війні, en passant par le Пам'ятник воїнам загиблим у Другій світовій війні, le Обеліск, le Пам'ятник на братській могилі, le Невідомим солдатам et le Меморіальний знак вільному козацтву. Dîner au Тануки.",
+  "Jour 3 : visite des pièces ferroviaires, la locomotive Паротяг Су-216-32 et le Вагон-салон, en lien avec la ligne ouverte en 1876. Pauses au Mr. Coffee et à la boulangerie Львівські круасани, dîner à ГрандПарк."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de mémoire, qui aime flâner entre monuments, parcs et cafés, et qui apprécie un budget modéré.",
+ "date": "2026-12-09T11:08:20Z",
+ "modele": "claude-haiku-5-5"
+}

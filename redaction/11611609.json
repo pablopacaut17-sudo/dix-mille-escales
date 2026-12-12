@@ -1,0 +1,42 @@
+{
+ "accroche": "Sagamihara, dans la préfecture de Kanagawa, déploie entre sommets boisés, lacs de retenue et vieux vestiges de château une campagne toute proche de la grande agglomération de Tokyo. C'est une ville à explorer à pied, en randonnée et au fil de petites tables locales.",
+ "pourquoi": [
+  "Les sommets sont nombreux et variés, de la colline de 高取山 au belvédère du 仏果山, avec des points de vue accessibles.",
+  "Les lacs de 津久井湖 et 城山湖 offrent des paysages calmes, bien différents de la ville elle-même.",
+  "Le site du 津久井城 réunit un château et plusieurs stèles commémoratives, à découvrir au fil d'une promenade.",
+  "Les musées locaux, comme le 愛川町郷土資料館 ou le 尾崎咢堂記念館, permettent de mieux comprendre la région.",
+  "Le niveau des prix est d'environ 85 % de celui de la France, ce qui laisse un budget confortable pour manger."
+ ],
+ "conseils": [
+  "Notez les noms de lieux en japonais (kanji) : une grande partie des sites et des restaurants n'a pas de traduction française, et l'écriture originale évite les confusions.",
+  "Un même nom peut désigner plusieurs lieux : 石老山 apparaît à la fois comme sommet et comme mémorial, et 城山 comme sommet, mémorial et site voisin de 津久井湖. Vérifiez la catégorie avant de partir.",
+  "Pour les sommets, prévoyez un itinéraire simple et une bouteille d'eau, en particulier entre juin et août où les températures moyennes maximales dépassent 24 °C.",
+  "Pour la lumière et les vues, les belvédères de 仏果山 et de 高取山 sont des étapes naturelles d'une journée de randonnée.",
+  "Les restaurants se répartissent entre tables japonaises (うかい鳥山, 桂川亭), ramen (口樂, 中華そば安至), nouilles (山の神, 山登) et cuisine régionale (丸太小屋レストラン びんずる). Mélangez-les au gré de vos journées.",
+  "Pour un repas rapide ou une pause café, ZEBRA 津久井本店 et Cafe Garachico sont des options simples dans la ville.",
+  "Pour un déjeuner après la randonnée, STUMP propose des grillades, tandis que ドリームファーム sert des pizzas à l'italienne.",
+  "Le 宮ヶ瀬ビジターセンター et le 清川村宮ヶ瀬湖水の郷交流館 peuvent servir de point de départ pour découvrir le secteur des lacs."
+ ],
+ "a_eviter": [
+  "Venir en août sans protection contre la chaleur : c'est le mois le plus chaud, avec une moyenne maximale de 29,9 °C.",
+  "Partir en septembre ou octobre sans parapluie : ce sont les mois les plus pluvieux, avec 215 mm et 222 mm de précipitations moyennes.",
+  "Confondre les sites homonymes, notamment 石老山 et 城山, qui figurent dans plusieurs catégories différentes.",
+  "Aborder la ville sans noms en japonais : la plupart des indications et des enseignes sont uniquement en japonais.",
+  "Prévoir une journée de sommets en plein hiver sans vêtements chauds : janvier affiche une moyenne maximale de 6,9 °C."
+ ],
+ "quand_partir": "Le printemps, d'avril à mai, est une bonne période, avec des maximales de 17,5 °C à 22,1 °C et des pluies modérées (129 à 142 mm). Novembre, avec 15,3 °C de moyenne maximale et 97 mm de pluie, est aussi agréable pour la randonnée. Évitez les mois de septembre et octobre si possible, les plus arrosés de l'année.",
+ "un_jour": [
+  "Matin : montée au 高取山 puis halte au belvédère de son sommet.",
+  "Midi : déjeuner à 丸太小屋レストラン びんずる, qui propose une cuisine régionale.",
+  "Après-midi : visite du 愛川町郷土資料館 ou du 尾崎咢堂記念館.",
+  "Fin de journée : détente au bord du 津久井湖 avant de dîner aux 口樂 ou 中華そば安至 pour des ramen."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du 津久井城 et de ses stèles commémoratives, suivie d'une visite du 津久井湖 et d'un dîner à うかい鳥山.",
+  "jour 2 : Randonnée vers le 仏果山 avec son belvédère, puis visite du 愛川町郷土資料館 et déjeuner à STUMP ou ドリームファーム.",
+  "jour 3 : Journée autour des lacs avec le 宮ヶ瀬ビジターセンター et le 清川村宮ヶ瀬湖水の郷交流館, avant un repas au 山の神 pour goûter ses nouilles houtou."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux randonneurs et aux voyageurs curieux de nature, de patrimoine local et de cuisine simple, qui apprécient les escapades hors de la grande ville.",
+ "date": "2026-12-05T04:03:51Z",
+ "modele": "claude-haiku-5-5"
+}

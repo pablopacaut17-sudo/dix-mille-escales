@@ -1,0 +1,41 @@
+{
+ "accroche": "Bom Retiro est un district du centre de São Paulo, à la fois commerçant, industriel et résidentiel, où le quotidien de la métropole se laisse observer de près. Entre musées, églises historiques et tables variées, c'est une base pratique pour découvrir la ville sans quitter les transports en commun.",
+ "pourquoi": [
+  "Le quartier concentre une grande densité de musées, des plus contemporains comme le Museu da Língua Portuguesa aux lieux consacrés à la mémoire, comme le Memorial da Resistência de São Paulo.",
+  "Il est bien relié au reste de la ville, avec les lignes 1-Bleue et 4-Jaune du métro, ViaQuatro, et les lignes 7-Rubi et 11-Corail de la CPTM.",
+  "On y voit une ville au travail : c'est une région essentiellement commerciale, avec des zones industrielles et résidentielles, loin de l'image d'un centre-ville figé.",
+  "La cuisine y est très variée, avec des restaurants japonais, libanais, vietnamiens, péruviens, coréens ou de cuisine baiana, à côté de cuisines brésiliennes et de grillades.",
+  "Selon les données disponibles, les prix y sont en moyenne environ 40 % plus bas qu'en France, ce qui rend les repas et les visites particulièrement accessibles."
+ ],
+ "conseils": [
+  "Pour aller d'un site à l'autre, privilégiez le métro et la CPTM : le quartier est bien desservi, et vous gagnerez du temps sur les trajets en voiture.",
+  "Réservez une demi-journée pour la Pinacoteca do Estado de São Paulo et son annexe, l'Estação Pinacoteca, qui permettent de combiner deux visites dans la même logique culturelle.",
+  "Le Museu da Língua Portuguesa et le Catavento Cultural e Educacional sont des étapes à planifier en famille ou avec des enfants, car ce sont des musées interactifs.",
+  "Pour le déjeuner, le Tabuleiro do Acarajé propose une cuisine baiana, et le Bar Guanabara est cité pour ses plats régionaux et ses desserts.",
+  "Pour une pause rafraîchissante, le Soroko, glacier du quartier, est une option simple entre deux visites.",
+  "Si vous aimez le petit-déjeuner ou le café de spécialité, le Bio Barista Cafés Especiais est indiqué pour bien commencer la journée.",
+  "Le Parque da Juventude offre un espace vert en plein milieu de la ville, idéal pour une pause entre deux musées.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, car ils peuvent varier selon les jours."
+ ],
+ "a_eviter": [
+  "Enchaîner trop de musées dans la même journée : certains lieux du quartier demandent du temps, mieux vaut en choisir deux ou trois par jour.",
+  "Se déplacer à pied entre des sites éloignés sans regarder le plan : le centre est vaste et les distances sous-estimées fatiguent vite.",
+  "Venir en pleine saison des pluies sans prévoir de solution de repli : en janvier, les précipitations atteignent en moyenne 243 mm sur environ 25 jours.",
+  "Négliger les lieux de cuisine plus simples : une partie de la vie du quartier se joue dans les bars, les snacks et les petites adresses de grillades."
+ ],
+ "quand_partir": "Les mois les plus secs vont de mai à septembre, avec des précipitations comprises entre 19 et 46 mm par mois et au plus 7 jours de pluie. Juin et juillet sont les plus frais, avec des maximales autour de 22 °C. De décembre à mars, il fait chaud (environ 27 °C) mais les pluies sont abondantes, surtout en janvier.",
+ "un_jour": [
+  "Matin : visite du Museu da Língua Portuguesa, puis du Catavento Cultural e Educacional, deux musées interactifs.",
+  "Midi : déjeuner au Tabuleiro do Acarajé ou au Bar Guanabara.",
+  "Début d'après-midi : visite de la Pinacoteca do Estado de São Paulo, avec éventuellement un passage par l'Estação Pinacoteca.",
+  "Fin d'après-midi : pause au Soroko, puis retour par la ligne 1-Bleue ou 4-Jaune du métro, ou par ViaQuatro."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la mémoire et des cultures. Matin au Memorial da Resistência de São Paulo, puis déjeuner au Restaurante Satori ou chez Raful. Après-midi au Museu das Favelas, avant une soirée au Bar dos Arcos.",
+  "Jour 2 : patrimoine et architecture. Visite de la Cathédrale métropolitaine de São Paulo, puis de l'Edifício Altino Arantes et de l'Edifício Martinelli. Déjeuner au Garzon 33 ou au Boi na Brasa. Après-midi au Museu Judaico de São Paulo et promenade par la Passarela Cultural.",
+  "Jour 3 : sciences, nature et gastronomie. Matin au Museu da Língua Portuguesa ou au Catavento, puis détente au Parque da Juventude. Déjeuner au Rinconcito Peruano ou à Miss Saigon, et fin de journée au Shopping Light ou au Bio Barista Cafés Especiais."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de culture urbaine et de musées, qui aiment combiner visites, cuisine variée et déplacements en transports en commun, et qui ne craignent pas une ville animée et commerçante.",
+ "date": "2026-12-09T16:31:48Z",
+ "modele": "claude-haiku-5-5"
+}

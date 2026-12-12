@@ -1,0 +1,40 @@
+{
+ "accroche": "Bramhapuri est une ville indienne d'environ 36 000 habitants, loin des grands circuits touristiques. Les informations disponibles suffisent à dessiner une halte simple, au rythme local.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 36 000 habitants, où l'on se déplace à un rythme calme.",
+  "Le Hutatma Smarak, un parc qui peut servir de point de départ à une première promenade.",
+  "Une sélection de restaurants variés, du restaurant de quartier à la restauration rapide, pour découvrir la table locale.",
+  "Des prix nettement inférieurs à ceux de la France : l'indicateur fourni situe le niveau général à environ 30 % de celui de la France."
+ ],
+ "conseils": [
+  "Visitez le Hutatma Smarak tôt le matin ou en fin de journée, surtout entre mars et mai, quand les températures maximales dépassent largement 37 °C.",
+  "De novembre à janvier, les températures sont douces (27 à 29 °C) et les pluies rares, ce qui facilite les déplacements à pied.",
+  "De juin à septembre, la pluie devient abondante (232 à 410 mm par mois) : prévoyez un imperméable et des trajets plus longs.",
+  "Emportez de l'eau pour les journées chaudes de la saison sèche, en particulier de mars à mai.",
+  "Les données ne précisent ni adresses ni horaires des établissements : vérifiez-les sur place ou auprès de votre hébergement avant de sortir.",
+  "Le faible niveau des prix permet de budgéter facilement ses repas, mais confirmez les montants avant de commander.",
+  "Le Golgappa, classé en restauration rapide, convient à une pause courte entre deux visites.",
+  "Variez les adresses pour vos repas : la liste combine restaurants, restauration rapide et un hôtel-restaurant."
+ ],
+ "a_eviter": [
+  "Planifier de longues sorties en plein après-midi entre avril et mai, lorsque les maximales atteignent 41,8 à 43,7 °C.",
+  "Voyager en juin, juillet, août ou septembre sans prévoir la pluie, qui est très abondante pendant ces mois.",
+  "Compter sur une offre touristique étoffée : les données ne recensent qu'un seul lieu à visiter.",
+  "Partir sans avoir vérifié les horaires et adresses des restaurants, qui ne figurent pas dans nos données."
+ ],
+ "quand_partir": "Les mois de novembre à janvier sont les plus confortables d'après les normales, avec des maximales entre 27 et 29 °C et 5 à 15 mm de pluie. Octobre reste doux (29,3 °C) mais reçoit encore 58 mm de pluie. Il vaut mieux éviter mars à mai, avec des maximales de 37,7 à 43,7 °C, ainsi que juin à septembre, saison des pluies.",
+ "un_jour": [
+  "Matinée : promenade au Hutatma Smarak, de préférence avant la chaleur si vous êtes en saison chaude.",
+  "Midi : déjeuner au Saoji Sharda Restaurant ou à l'Ujjwal Restaurant.",
+  "Après-midi : pause à l'Amul Real Chillout ou au Golgappa pour une collation.",
+  "Soir : dîner au Maharaja Bhojanalaya ou au Rishta Restaurant."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du Hutatma Smarak, déjeuner au Saoji Sharda Restaurant, dîner à l'Atithya Restaurant.",
+  "Jour 2 : faute d'autres lieux recensés, consacrez la journée à une seconde visite du parc et à la découverte des restaurants à votre rythme, par exemple le Jai Jalaram Hotel et le Rishta Restaurant.",
+  "Jour 3 : dernière promenade au Hutatma Smarak, puis repas au Maharaja Bhojanalaya avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime les petites villes hors des circuits habituels, prend son temps et sait se renseigner sur place.",
+ "date": "2026-12-09T16:00:58Z",
+ "modele": "claude-haiku-5-5"
+}

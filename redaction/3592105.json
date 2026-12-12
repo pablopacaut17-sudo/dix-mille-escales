@@ -1,0 +1,42 @@
+{
+ "accroche": "Nuevo San Carlos est une ville guatémaltèque d'environ 40 000 habitants, où les parcs et les monuments offrent une découverte posée. Les températures restent douces toute l'année, avec une saison des pluies marquée de mai à octobre.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 40 000 habitants, qui se découvre au fil de ses parcs et de ses monuments.",
+  "Des espaces verts variés, du Parque Municipal à l'Área Verde Campo de la Feria, pour se poser entre deux visites.",
+  "Plusieurs mémoriaux, dont le Monumento al Centenario, Los Tinajones et le buste de José Javier Morán, qui jalonnent la ville.",
+  "Un coût de la vie nettement plus bas qu'en France : le niveau des prix y est d'environ 57 % du niveau français.",
+  "Le Centro recreativo Ocosito, site à voir, qui complète la découverte des parcs."
+ ],
+ "conseils": [
+  "Les informations vérifiées sur la ville sont limitées : confirmez sur place les horaires et les accès des sites avant de vous y rendre.",
+  "Privilégiez les parcs et les sites de plein air en début de journée, avant les averses fréquentes de mai à octobre.",
+  "Emportez un imperméable ou un parapluie de mai à octobre, période où les pluies mensuelles dépassent 260 mm.",
+  "Les températures tournent autour de 28 à 31 °C toute l'année : prévoyez des vêtements légers, de l'eau et une protection solaire.",
+  "Le Parque Municipal et l'Área Verde Campo de la Feria méritent du temps libre, à regrouper dans une même demi-journée.",
+  "Regroupez les mémoriaux (Los Tinajones, Monumento al Centenario, Busto José Javier Morán) dans une même promenade pour gagner du temps.",
+  "Prévoyez de la monnaie locale pour vos dépenses courantes, les prix étant un peu plus de moitié moins élevés qu'en France.",
+  "Gardez une marge de temps dans votre programme, car les sites sont peu documentés et leurs conditions de visite peuvent varier."
+ ],
+ "a_eviter": [
+  "Visiter les sites de plein air en pleine saison des pluies sans prévoir d'abri ni de solution de repli.",
+  "Partir sans vérifier les horaires d'ouverture des sites, faute d'informations fiables disponibles ici.",
+  "Sous-estimer la chaleur de l'après-midi, les températures maximales atteignant 31 °C en avril.",
+  "Compter sur une offre touristique très structurée : l'essentiel de la découverte repose sur les parcs et les monuments."
+ ],
+ "quand_partir": "La saison sèche, de décembre à avril, est la plus favorable : les pluies y sont faibles, avec seulement 6 à 7 mm en janvier et février. De mai à octobre, les précipitations mensuelles sont élevées, jusqu'à 377 mm en septembre, tandis que les températures restent stables tout au long de l'année, entre 27 et 31 °C.",
+ "un_jour": [
+  "Matin : commencez par le Parque Municipal.",
+  "Mi-matinée : rendez-vous au Monumento al Centenario.",
+  "Midi : pause à l'Área Verde Campo de la Feria.",
+  "Après-midi : Los Tinajones, puis le Busto José Javier Morán.",
+  "Fin de journée : Centro recreativo Ocosito, si les horaires le permettent."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs, avec le Parque Municipal et l'Área Verde Campo de la Feria.",
+  "Jour 2 : parcours des mémoriaux, avec Los Tinajones, le Monumento al Centenario et le Busto José Javier Morán.",
+  "Jour 3 : Centro recreativo Ocosito, puis temps libre pour revenir dans les parcs au gré de vos envies."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie d'une ville de taille moyenne, qui aime flâner dans les parcs et lire la ville à travers ses monuments, et dont le budget bénéficie de prix nettement plus bas qu'en France.",
+ "date": "2026-12-09T15:25:40Z",
+ "modele": "claude-haiku-5-5"
+}

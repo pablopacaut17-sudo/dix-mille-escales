@@ -1,0 +1,43 @@
+{
+ "accroche": "Mayence, sur la rive gauche du Rhin face au confluent du Main, cumule une histoire romaine vieille de plus de deux mille ans et une tradition viticole qui la place en tête du commerce du vin en Allemagne. C'est aussi la ville natale de Johannes Gutenberg, et cela se sent dans ses musées.",
+ "pourquoi": [
+  "Mayence est une des plus anciennes fondations urbaines du sol allemand, fondée en 13/12 av. J.-C. comme site militaire, et ses vestiges romains sont présents dans plusieurs musées.",
+  "La ville est la première d'Allemagne pour le commerce du vin, et les vignobles de la Hesse rhénane l'entourent de collines où l'on peut déguster en toute saison.",
+  "Ville natale de Johannes Gutenberg, elle consacre à son inventeur un musée et une fête annuelle autour de la Saint-Jean.",
+  "Son passé d'archevêché et de résidence des princes-électeurs se lit dans son château, sa cathédrale et ses vieux bâtiments universitaires.",
+  "Son histoire française, de la république de 1793 au département du Mont-Tonnerre, lui donne une profondeur particulière pour un visiteur francophone."
+ ],
+ "conseils": [
+  "Pour goûter les vins locaux, privilégiez les Woistub et les Weinstub, ces restaurants typiquement mayençais à l'ambiance intime, où les spécialités régionales accompagnent les vins.",
+  "Le Rheinhessensilvaner et le Müller-Thurgau sont les plus légers et s'accordent bien avec la charcuterie, les asperges ou le poisson, tandis que le riesling convient à la choucroute, à la volaille ou au rôti.",
+  "Essayez le Handkäse avec musique, le Spundekäs ou les Mainzer Rippchen, des plats familiaux qui donnent une bonne idée de la cuisine locale.",
+  "Le Gutenberg-Museum et la Johannisnacht, qui se déroule autour du 24 juin dans la vieille ville, sont deux bonnes manières de comprendre le lien entre la ville et son imprimeur.",
+  "Les musées romains se visitent facilement en un seul parcours : le Museum Castellum, le Römisch-Germanisches Zentralmuseum et le Sanctuaire d'Isis et de Mater Magna offrent un bon aperçu de l'époque antique.",
+  "Le Hartenbergpark et le Botanischer Garten de l'université conviennent à une pause au calme entre deux visites.",
+  "Pour le carnaval, le défilé du Rosenmontag au début de l'année transforme la ville, avec ses bouffons et ses couleurs.",
+  "Le niveau des prix est un peu supérieur à celui de la France (indice d'environ 1,05), donc prévoyez un budget légèrement plus élevé qu'à Paris pour les repas et les visites."
+ ],
+ "a_eviter": [
+  "Visiter la ville sans réserver de place dans un Woistub ou un Weinstub en fin de semaine, ces petites adresses intimes se remplissent vite.",
+  "Ne vous limiter qu'au centre : les musées de l'université, le Holzturm et l'Alte Universität méritent qu'on s'y arrête.",
+  "Supposer que tous les musées et restaurants sont ouverts à toute heure : vérifiez les horaires sur place avant de vous déplacer.",
+  "Ignorer les vignobles : la Route des Weinterrasse et le Kostheimer Weinprobierstand permettent de voir et goûter les vins au plus près de leurs collines.",
+  "Confondre Mayence et Mainz à la lecture des plans ou des panneaux : il s'agit d'une même ville, avec les deux noms."
+ ],
+ "quand_partir": "D'après les normales climatiques, les températures maximales vont d'environ 3 °C en janvier à environ 26 °C en juillet, avec des températures plus douces de mai à septembre. Les mois les plus pluvieux sont mai (70 mm) et janvier, tandis qu'avril est le mois le moins arrosé (43 mm). Le printemps et l'été conviennent donc le mieux pour les promenades dans les vignobles et la vieille ville.",
+ "un_jour": [
+  "Matin : visite du Gutenberg-Museum, consacré à l'inventeur de l'imprimerie à caractères mobiles.",
+  "Midi : déjeuner dans un Woistub ou au Zum grünen Kakadu, avec une spécialité régionale.",
+  "Après-midi : parcours des musées romains, du Museum Castellum au Römisch-Germanisches Zentralmuseum, puis Sanctuaire d'Isis et de Mater Magna.",
+  "Fin d'après-midi : promenade jusqu'à l'Aussichtsturm am Mainhafen pour la vue sur le port.",
+  "Soir : dîner au Hafeneck ou au Krokodil, deux pubs proposant une cuisine régionale."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de la vieille ville, avec le Dom- und Diözesanmuseum, le Holzturm, l'Alte Universität et le Château des Princes-Électeurs, puis dîner dans un Weinstub.",
+  "jour 2 : journée consacrée à l'antiquité et à l'histoire, avec le Landesmuseum Mainz, le Römischer Ehrenbogen, le Museum Castellum et le Kupferberg-Museum, puis dégustation au Kostheimer Weinprobierstand.",
+  "jour 3 : pause nature et détente avec le Hartenbergpark, le Botanischer Garten et le Naturschaugarten Lindenmühle, suivis d'un déjeuner au Gasthof Grün ou à Am Holztor, et d'une halte au Café Hilda avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'histoire antique et moderne, de vin et de gastronomie régionale, qui aiment passer de musées en caves et en vignobles à un rythme tranquille.",
+ "date": "2026-12-09T07:33:05Z",
+ "modele": "claude-haiku-5-5"
+}

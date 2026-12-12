@@ -1,0 +1,41 @@
+{
+ "accroche": "Koudacht, ville de la province du Lorestan dans l'ouest de l'Iran, compte près de 90 000 habitants et offre un visage moins connu de l'Iran urbain. Ici, on découvre surtout un réseau de parcs de quartier, des lieux de mémoire et des cafés où la vie locale se déroule.",
+ "pourquoi": [
+  "Le nombre de parcs de quartier, dix sont recensés, permet de voir la ville au rythme de ses habitants plutôt qu'à celui des circuits touristiques.",
+  "Le Monument des Martyrs inconnus (مزار شهدای گمنام) est un lieu de mémoire qui donne un aperçu de l'histoire récente de la région.",
+  "Les cafés, comme le Café Papillon (کافه پاپیون) ou la Qahveh Khaneh (قهوه خانه, littéralement « maison de café »), sont des lieux simples où s'arrêter entre deux visites.",
+  "La ville se prête à une découverte à pied, sans programme chargé, pour qui aime flâner et observer le quotidien."
+ ],
+ "conseils": [
+  "Les données disponibles ne donnent ni adresses précises ni horaires d'ouverture : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer vers un lieu particulier.",
+  "Le nom persan est généralement affiché en écriture arabe ; apprendre à reconnaître les mots « Parc » (پارک, Park) et « Bustan » (بوستان, jardin) aide à repérer les espaces verts.",
+  "Les parcs sont plus agréables tôt le matin ou en fin d'après-midi, car les températures estivales peuvent être très élevées.",
+  "Prévoyez de l'eau, un chapeau et des vêtements légers en été, les températures moyennes maximales dépassant 37 °C de juin à août.",
+  "Pour un café, privilégiez les établissements locaux : la Qahveh Khaneh correspond à la tradition du café persan, plus proche de la vie de quartier.",
+  "Les lieux de mémoire demandent une tenue sobre et un comportement respectueux.",
+  "Le programme gagne à être construit par proximité géographique entre les parcs, afin de limiter les déplacements inutiles.",
+  "Dans la mesure où les informations sur la ville restent limitées, un court séjour de deux ou trois jours permet de faire le tour des lieux recensés sans précipitation."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de pauses à l'ombre : les mois de juin à août sont très chauds, avec des maximales moyennes autour de 37 à 40 °C.",
+  "Planifier la visite sans vérifier les horaires : ils ne figurent pas dans les données disponibles.",
+  "Se présenter au Monument des Martyrs inconnus sans tenue respectueuse ni attitude discrète.",
+  "Compter sur de nombreuses options de restauration : seules deux adresses sont recensées, il faut donc prévoir une marge de choix limitée."
+ ],
+ "quand_partir": "Les mois de mai et d'octobre offrent des températures plus clémentes, avec des maximales moyennes autour de 29 °C en mai et 27 °C en octobre, et peu de pluie en mai. L'hiver est frais, avec des maximales moyennes de 9 à 11 °C, et les pluies sont concentrées de janvier à avril puis de novembre à décembre. L'été, très chaud et presque sec, demande une organisation adaptée.",
+ "un_jour": [
+  "Matin : visite du Monument des Martyrs inconnus (مزار شهدای گمنام), pour commencer la journée par un lieu de mémoire.",
+  "Milieu de matinée : promenade au Parc Fadak (پارک فدک), à l'ombre des arbres si la journée s'annonce chaude.",
+  "Midi : pause au Café Papillon (کافه پاپیون) pour une boisson fraîche ou un café.",
+  "Après-midi : détente au Parc Shahid Beheshti (پارک شهید بهشتی), puis passage au Parc Quds (قدس).",
+  "Soir : dîner à la Qahveh Khaneh (قهوه خانه), pour finir la journée dans une ambiance de café traditionnel."
+ ],
+ "trois_jours": [
+  "Jour 1 : Monument des Martyrs inconnus (مزار شهدای گمنام) le matin, puis Parc Fadak (پارک فدک) l'après-midi, avec une pause au Café Papillon (کافه پاپیون).",
+  "Jour 2 : Parc Mehrgan (مهرگان پارک), Parc Shaghayegh (بوستان شقایق) et Parc Sadaf (بوستان صدف), en alternant promenade et pauses, avec un dîner à la Qahveh Khaneh (قهوه خانه).",
+  "Jour 3 : Parc Shahid Beheshti (پارک شهید بهشتی), Parc Quds (قدس), Parc Sahili (پارک ساحلی), Parc Shahrdar Delijani (پارک شهردار دلیجانی) et Parc Mohebin (پارک محبین), en fin de séjour, à votre rythme."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie quotidienne iranienne, qui apprécie la flânerie, les espaces verts et les rencontres simples, et qui accepte de préparer lui-même son itinéraire faute d'informations détaillées.",
+ "date": "2026-12-09T10:03:14Z",
+ "modele": "claude-haiku-5-5"
+}

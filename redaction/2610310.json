@@ -1,0 +1,44 @@
+{
+ "accroche": "Viby compte un peu plus de 31 000 habitants et se découvre à pied, entre parcs, sites archéologiques et petites adresses de quartier. C'est une ville où l'on prend le temps de flâner entre nature et histoire locale.",
+ "pourquoi": [
+  "Les parcs y sont nombreux, de Scienceparken à Eskelunden en passant par Sølyst, Holme Bypark ou Viby Park, pour des pauses vertes au fil de la journée.",
+  "Les sites archéologiques Raahøi, Tishøi et Sahrahøi rappellent une présence humaine ancienne sur ces collines.",
+  "La vie culturelle de proximité, avec la galerie Kunstnerværkstedet Barakken et le Viby Lokalhistoriske Arkiv, aide à comprendre l'histoire locale.",
+  "L'offre de restauration rapide est abondante : pizzerias, burgers, sushis, sandwichs, et une glace italienne chez Dolce Vita.",
+  "Les sommets modestes Bjerget et Grøfthøj se gravissent en peu de temps, pour une petite balade au calme."
+ ],
+ "conseils": [
+  "La liste compte une vingtaine de parcs : mieux vaut en choisir trois ou quatre et les enchaîner que vouloir tout voir en une fois.",
+  "Les sites archéologiques Raahøi, Tishøi et Sahrahøi se font à pied, donc prévoyez de bonnes chaussures.",
+  "Le Viby Lokalhistoriske Arkiv est le meilleur point de départ pour l'histoire du quartier, et le musée Spejdermuseet Århus intéressera les amateurs de scoutisme.",
+  "Pour un repas sans chichis, la plupart des adresses sont des restaurations rapides ; le Cafe Parasollen Viby offre une option plus posée.",
+  "Prévoyez un budget plus élevé qu'en France : selon l'indice fourni, les prix sont environ 1,21 fois ceux pratiqués en France.",
+  "Pour une pause sucrée, Dolce Vita propose des glaces, une halte simple entre deux visites.",
+  "Les lieux de mémoire Mindesten opført i forbindelse med Sognegården et Stilhedens Sprog se prêtent à une visite calme, loin de l'agitation.",
+  "Le Kunstnerværkstedet Barakken est un atelier-galerie : vérifiez ses horaires sur place, car ils ne figurent pas dans les informations disponibles.",
+  "Le jardin Forstbotanisk Have plaira aux amateurs de plantes et de promenades tranquilles.",
+  "Les pluies sont fréquentes toute l'année : emportez un vêtement imperméable et des couches chaudes, même en été."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner les 24 lieux recensés en une seule journée, ce qui fatigue sans permettre de rien savourer.",
+  "Compter sur un budget identique à celui de la France, alors que les prix sont environ 21 % plus élevés.",
+  "Partir en hiver sans équipement adapté : de janvier à février, les températures maximales tournent autour de 3 °C.",
+  "Se fier à des horaires supposés : confirmez-les auprès des lieux avant de vous déplacer.",
+  "Négliger la pluie d'août et d'octobre, qui sont parmi les mois les plus arrosés."
+ ],
+ "quand_partir": "Juin à août sont les mois les plus doux, avec des maxima de 18,5 à 20,7 °C, mais juillet et août sont aussi parmi les plus pluvieux (82 et 86 mm). Avril est le mois le plus sec (44 mm), avec des maxima de 10,5 °C. De novembre à mars, les températures maximales restent entre 2,7 et 7,4 °C : préférez alors des sorties courtes et des visites d'intérieur.",
+ "un_jour": [
+  "Matin : commencez par le parc Scienceparken, puis rejoignez Eskelunden pour une promenade plus longue.",
+  "Midi : faites une pause au Cafe Parasollen Viby.",
+  "Après-midi : visitez le Viby Lokalhistoriske Arkiv pour l'histoire du quartier, puis la galerie Kunstnerværkstedet Barakken (vérifiez ses horaires avant de partir).",
+  "Fin de journée : marchez jusqu'au site archéologique Raahøi, puis terminez par une glace chez Dolce Vita."
+ ],
+ "trois_jours": [
+  "Jour 1 : les parcs. Scienceparken, Eskelunden, Sølyst et Holme Bypark, avec une pause déjeuner au Cafe Parasollen Viby.",
+  "Jour 2 : l'histoire et les collines. Viby Lokalhistoriske Arkiv, Spejdermuseet Århus, les sites Raahøi, Tishøi et Sahrahøi, puis les sommets Bjerget et Grøfthøj.",
+  "Jour 3 : l'art, la mémoire et les jardins. Kunstnerværkstedet Barakken, les mémoriaux Stilhedens Sprog et Mindesten opført i forbindelse med Sognegården, le jardin Forstbotanisk Have, et un dîner dans l'une des pizzerias ou restaurants de la liste."
+ ],
+ "pour_qui": "Ce sera idéal pour le voyageur curieux de nature et d'histoire locale, qui aime marcher, s'arrêter dans les cafés et découvrir une ville à son rythme.",
+ "date": "2026-12-09T16:56:20Z",
+ "modele": "claude-haiku-5-5"
+}

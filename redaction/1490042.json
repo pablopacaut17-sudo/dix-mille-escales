@@ -1,0 +1,43 @@
+{
+ "accroche": "Tachtagol est une ancienne cité minière de l'oblast de Kemerovo, fondée en 1939 et devenue ville en 1963. Siège administratif du raïon et du parc national de la Chorie, elle se découvre à pied, entre musée, parcs et monuments.",
+ "pourquoi": [
+  "Ville née de l'exploitation minière, son histoire se lit dans ses parcs et ses monuments, en particulier dans les mémoriaux consacrés à l'époque soviétique.",
+  "Siège du parc national de la Chorie, elle peut servir de point de départ pour qui s'intéresse à la région.",
+  "Le musée de local lore (Краеведческий музей) permet de situer la ville dans son contexte avant de la parcourir.",
+  "Les cafés et les restaurations rapides y sont variés, et le niveau de prix est, selon les données, d'environ 46 % de celui de la France.",
+  "Sa taille modeste permet de voir l'essentiel en quelques jours sans se presser."
+ ],
+ "conseils": [
+  "Commencez par le musée de local lore (Краеведческий музей) : il donne des repères sur la fondation minière et l'histoire de la ville avant de partir à pied.",
+  "Les noms des lieux sont en cyrillique ; notez-les ou montrez-les à l'écrit pour demander votre chemin, car l'anglais est peu probable dans les échanges courants.",
+  "Prévoyez des vêtements très chauds si vous venez entre novembre et mars, les maximales moyennes restant négatives.",
+  "Les parcs sont des lieux de promenade au quotidien : profitez-en en été, quand les températures sont les plus douces.",
+  "Pour manger sur le pouce, les shawarma et les shashlyk sont les options les plus citées dans les lieux recensés.",
+  "Pour une pause plus posée, les cafés comme Кофейня Брауни, Доброе ou Детки offrent une alternative aux restaurations rapides.",
+  "Emportez un parapluie ou un imperméable en été : juillet et mai sont parmi les mois les plus arrosés.",
+  "Les chiffres de population varient d'une source à l'autre selon les années ; ne vous fiez pas à un seul chiffre si vous citez la ville."
+ ],
+ "a_eviter": [
+  "Attendre une ville touristique aménagée : les lieux recensés sont peu nombreux et restent modestes.",
+  "Sous-estimer le froid hivernal, avec une maximale moyenne de -12,9 °C en janvier.",
+  "Venir en été sans protection contre la pluie, juillet étant le mois le plus arrosé avec 100 mm en moyenne.",
+  "Partir sans vérifier sur place les horaires d'ouverture des musées, cafés et restaurants.",
+  "Ignorer les mémoriaux : ils sont nombreux pour une ville de cette taille et constituent l'essentiel de la visite."
+ ],
+ "quand_partir": "Les normales montrent un hiver très froid, avec des maximales moyennes négatives de novembre à mars. Juin à août sont les mois les plus doux, avec des maximales de 21 à 23 °C, mais aussi parmi les plus pluvieux. Mai et septembre offrent des maximales moyennes d'environ 15 °C, un bon compromis entre douceur et pluie modérée.",
+ "un_jour": [
+  "Matin : visite du musée de local lore (Краеведческий музей) pour comprendre l'histoire minière de la ville.",
+  "Late morning : promenade dans le parc Горняцкие горизонты, puis dans le parc Афганский.",
+  "Après-midi : circuit des mémoriaux, avec le monument au soldat (Памятник Солдату), celui du héros de l'Union soviétique Я.И.Баляев et celui de Иван Ярыгин, puis la statue de Lénine (В.И.Ленин).",
+  "Pause : un café comme Кофейня Брауни ou Доброе.",
+  "Dîner : un shashlyk (Шашлык) ou une шашлычная."
+ ],
+ "trois_jours": [
+  "Jour 1 : musée de local lore (Краеведческий музей), puis les parcs Горняцкие горизонты et Афганский parc, avec un café en fin de journée.",
+  "Jour 2 : circuit des mémoriaux, avec les monuments à Иван Ярыгин, au Soldat, à Я.И.Баляев et à Lénine, puis une pause à Детки ou Суши Панда.",
+  "Jour 3 : promenade dans le сквер им. А.Тунекова et le парк имени Баляева, puis repas dans une шаурменная ou une шашлычная avant de quitter la ville."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle et de l'époque soviétique, qui aime les petites villes peu touristiques et les promenades dans les parcs.",
+ "date": "2026-12-09T22:45:56Z",
+ "modele": "claude-haiku-5-5"
+}

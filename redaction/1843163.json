@@ -1,0 +1,43 @@
+{
+ "accroche": "Ganghwa-gun est un comté d'environ 25 500 habitants, où les remparts de 강화산성, les sites historiques et les belvédères se découvrent à pied. Une ville calme, à taille humaine, où l'on peut alterner visites, parcs et pauses café.",
+ "pourquoi": [
+  "Les remparts de 강화산성 se déclinent en plusieurs portes et tronçons, dont 강화산성 동문, 강화산성서문 et 강화산성남문, qui structurent bien une première journée de visite.",
+  "Les sites historiques sont nombreux et concentrés : 강화 고려궁지, 강화성당, 용흥궁 공원, 강화향교 et 충렬사 se visitent dans un même parcours.",
+  "Plusieurs sommets, dont 남산, 북산, 당산, 학무산 et 견자산, ainsi que le belvédère 강화환경지킴이, offrent des points de vue sur le territoire.",
+  "Les musées 곤충박물관 et 역사관 constituent des options utiles lorsque le temps se gâte.",
+  "Le niveau des prix est d'environ 0,75 par rapport à la France selon l'indice disponible, ce qui rend les repas et les cafés plus abordables."
+ ],
+ "conseils": [
+  "Les informations disponibles ne détaillent pas les transports : vérifiez en amont comment vous rendrez entre les différents sites, car les distances entre remparts, centre et sommets ne sont pas négligeables.",
+  "Organisez vos visites par secteurs : les portes et parcs des remparts d'un côté, les lieux du centre (고려궁지, 성당, 용흥궁 공원) de l'autre.",
+  "Pour une pause, les cafés ne manquent pas : Joe Coffee Lab, PALETTE, 엣홈카페, 맛나당, 봄뿌카페, 아뚜드스윗 et 모해카페 figurent parmi les adresses citées.",
+  "Pour un repas rapide, 서문김밥 (밤도깨비) et les enseignes de poulet comme 명성닭집 ou 멕시카나치킨 répondent à ce besoin.",
+  "Pour manger sur place, 강화국수, 생고기촌, 다와떡볶이 et 배관공 강화읍점 sont cités, tandis que 바른초밥 et MK스시 proposent des sushis.",
+  "En fin de journée, le bar 스트롱파이어 offre une alternative aux cafés.",
+  "Prévoyez des chaussures de marche si vous gravissez l'un des sommets ou si vous longez les remparts.",
+  "Les hivers sont froids (environ 1 °C de maximale en janvier) : prévoyez des couches superposées et un manteau bien isolant."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août sans protection contre la pluie, puisque ce sont les mois les plus arrosés (323 mm en juillet, 246 mm en août).",
+  "Sous-estimer le froid de décembre à février, où les températures maximales restent autour de 1 à 4 °C.",
+  "Vouloir tout voir en une seule journée : remparts, sommets, musées et sites archéologiques demandent plusieurs demi-journées.",
+  "Partir sans vérifier les horaires et jours d'ouverture des musées et sites, que les informations disponibles ne précisent pas.",
+  "Compter uniquement sur les sommets pour le panorama par temps couvert, car la pluviométrie élevée de l'été réduit souvent la visibilité."
+ ],
+ "quand_partir": "Les mois d'avril et de mai, avec des maximales de 11,5 °C à 16,9 °C et des pluies modérées, ainsi que octobre et novembre (18,2 °C puis 11,2 °C, 51 mm de pluie par mois) sont les plus favorables à la marche. Juillet et août, avec leurs maximales autour de 25 °C et plus de 240 mm de pluie, sont les mois les moins adaptés aux visites en plein air. Janvier et février, avec des maximales proches de 1 à 3 °C, demandent une bonne préparation.",
+ "un_jour": [
+  "Matin : commencer par la porte 강화산성 동문, puis longer les remparts vers 강화산성서문 et rejoindre le parc 강화산성서문공원.",
+  "Midi : déjeuner à 강화국수 ou à 생고기촌, selon l'envie.",
+  "Début d'après-midi : visiter 강화 고려궁지, puis 강화성당 et le parc 용흥궁 공원, tous situés dans le centre.",
+  "Fin d'après-midi : rejoindre 충렬사 et 강화향교, deux sites historiques à visiter avant la fermeture.",
+  "Soirée : prendre un verre au bar 스트롱파이어 ou une boisson au café 맛나당."
+ ],
+ "trois_jours": [
+  "jour 1 : parcourir les remparts (강화산성 동문, 강화산성서문, 강화산성남문), puis découvrir le centre avec 강화 고려궁지, 강화성당, 용흥궁 공원, 충렬사 et 강화향교, et terminer par un café à Joe Coffee Lab ou PALETTE.",
+  "jour 2 : monter au belvédère 강화군 남산 et au sommet 남산, puis rejoindre les sommets 북산, 당산, 학무산 et 견자산 selon votre énergie, avant de passer au parc 갑룡공원, au parc 체육공원 et au belvédère 강화환경지킴이.",
+  "jour 3 : visiter les musées 곤충박물관 et 역사관, puis les sites archéologiques 망해돈대, 옥창돈대, 연무당옛터 et 장무공 황형장군유적지, et conclure par un repas à MK스시 ou à 다와떡볶이."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de promenades à pied, qui aime les villes calmes, les remparts et les sites anciens, et qui apprécie les cafés de quartier et les repas simples.",
+ "date": "2026-12-09T18:41:29Z",
+ "modele": "claude-haiku-5-5"
+}

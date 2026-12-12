@@ -1,0 +1,42 @@
+{
+ "accroche": "Charef est une commune d'environ 27 700 habitants, dans la wilaya de Djelfa, en Algérie. Les informations vérifiées sur la ville sont peu nombreuses, mais elles suffisent à situer son climat, son coût de la vie et quelques adresses pour se restaurer.",
+ "pourquoi": [
+  "Une commune à taille humaine, d'environ 27 700 habitants, qui s'adresse à qui souhaite découvrir le quotidien d'une localité algérienne.",
+  "Un niveau de prix d'environ 0,425 fois le niveau français, ce qui rend le budget quotidien nettement plus léger qu'en France.",
+  "Une offre de restauration variée pour une ville de cette taille, de la pizzeria au fast food en passant par les cafés.",
+  "Des températures qui permettent de sortir en dehors de l'été, avec des maximales de 21 °C en avril et de 26 °C en mai."
+ ],
+ "conseils": [
+  "Les données disponibles ne donnent ni adresses précises ni horaires : renseignez-vous sur place avant de vous déplacer vers un établissement.",
+  "Avec un niveau de prix d'environ 0,425 fois celui de la France, votre budget sera plus léger, mais comparez tout de même les prix avant de commander.",
+  "Les Café des amis et Café Zahia sont des étapes simples pour une pause café au cours de la journée.",
+  "La Pizzeria Milano propose pizzas, cuisine régionale et sandwichs, ce qui permet à chacun de trouver son bonheur pour un repas sans surprise.",
+  "Le fast food sert de la cuisine régionale et des sandwichs, une option pratique quand on n'a pas le temps de s'attarder.",
+  "En juillet, la température maximale moyenne atteint 36,6 °C : sortez tôt le matin ou en fin de journée, et prévoyez de l'eau.",
+  "Avril et octobre sont les mois les plus arrosés, avec respectivement 38 mm et 42 mm de pluie : un vêtement imperméable léger sera utile.",
+  "En janvier, la température maximale moyenne n'est que de 10,5 °C : emportez une veste chaude."
+ ],
+ "a_eviter": [
+  "Organiser un programme chargé de visites : les faits disponibles ne mentionnent pas de sites à visiter.",
+  "Partir en plein été sans adapter ses horaires à la chaleur, la température maximale moyenne de juillet étant de 36,6 °C.",
+  "Compter sur des adresses ou des horaires précis sans les avoir vérifiés, ceux-ci n'étant pas renseignés ici.",
+  "Venir en octobre sans protection contre la pluie, ce mois étant le plus arrosé de l'année avec 42 mm.",
+  "Sous-estimer la fraîcheur de janvier, où la température maximale moyenne ne dépasse pas 10,5 °C."
+ ],
+ "quand_partir": "Les normales placent les mois les plus doux en mai (26 °C en moyenne maximale, 29 mm de pluie) et en septembre (28,9 °C, 35 mm). Juin à août sont très chauds, juillet étant le mois le plus sec avec 8 mm, tandis que décembre et janvier sont les plus frais, autour de 10 à 11 °C.",
+ "un_jour": [
+  "Commencer la matinée par un café au Café des amis ou au Café Zahia, pour une première pause dans la commune.",
+  "Marcher dans la commune pour observer le quotidien local, en évitant les heures les plus chaudes si l'on est là en été.",
+  "Déjeuner à la Pizzeria Milano, qui propose pizzas, cuisine régionale et sandwichs.",
+  "Faire une pause rapide au fast food si l'on souhaite un sandwich sans attendre.",
+  "Terminer la journée par un dernier café au Café Zahia ou au Café des amis."
+ ],
+ "trois_jours": [
+  "Jour 1 : prendre un premier café au Café des amis, puis s'installer et repérer les différents lieux de la commune avant de déjeuner à la Pizzeria Milano.",
+  "Jour 2 : commencer par un café au Café Zahia, puis profiter de la matinée pour se promener, avant de faire une pause au fast food pour un repas rapide.",
+  "Jour 3 : consacrer la journée à une promenade libre, en tenant compte de la météo, et revenir au Café des amis ou au Café Zahia pour un dernier moment avant le départ."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux de la vie locale, qui accepte de préparer son séjour lui-même faute d'informations touristiques détaillées sur la ville.",
+ "date": "2026-12-09T18:00:30Z",
+ "modele": "claude-haiku-5-5"
+}

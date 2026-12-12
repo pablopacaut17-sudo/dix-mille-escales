@@ -1,0 +1,40 @@
+{
+ "accroche": "Kidodi, ville tanzanienne d'environ 36 000 habitants, se découvre au rythme de son climat chaud toute l'année, avec une saison sèche nette et une saison des pluies abondante. Les informations vérifiées sur la ville sont peu nombreuses : ce guide se limite donc à ce qui peut être affirmé avec certitude.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 35 953 habitants, qui offre un contact plus direct avec le quotidien local qu'une grande métropole.",
+  "Un coût de la vie nettement inférieur à celui de la France, le niveau des prix s'établissant à environ 38 % de celui de l'Hexagone.",
+  "Un climat chaud à longueur d'année, avec des températures maximales moyennes comprises entre 24,7 °C et 31,3 °C selon les mois.",
+  "Une alternance marquée entre une saison sèche, de juin à septembre, et une saison humide, de janvier à avril, qui permet de choisir la période selon ses préférences."
+ ],
+ "conseils": [
+  "Le niveau des prix est d'environ 38 % de celui de la France, mais aucun tarif précis n'est connu ici : vérifiez les prix sur place avant tout achat ou réservation.",
+  "En saison chaude, octobre et novembre affichent des maximales moyennes proches de 31 °C : programmez les sorties physiques tôt le matin ou en fin d'après-midi.",
+  "Prévoyez une protection contre la pluie de janvier à avril, ainsi qu'en décembre, mois où les cumuls dépassent 150 mm.",
+  "Les moyens de transport et les hébergements ne figurant pas dans les données disponibles, renseignez-vous avant le départ sur les options existantes et réservez à l'avance si possible.",
+  "Emportez de l'eau, un chapeau et une crème solaire, la chaleur étant présente à chaque saison.",
+  "Renseignez-vous sur les modes de paiement acceptés localement, ce point n'étant pas documenté ici.",
+  "Quelques mots de swahili, la langue nationale, facilitent nettement les échanges et sont appréciés des habitants.",
+  "Demandez l'avis des habitants sur les adresses, horaires et lieux à voir aujourd'hui, car ces informations peuvent changer et ne sont pas vérifiées dans ce guide."
+ ],
+ "a_eviter": [
+  "Programmer une activité physique intense en plein midi en octobre ou novembre, quand les maximales moyennes atteignent 31 °C.",
+  "Venir en mars ou en avril sans prévoir la pluie, ces deux mois affichant respectivement 216 mm et 198 mm de précipitations.",
+  "Déduire les tarifs locaux de l'écart avec la France : le ratio de 38 % donne une tendance, non un prix.",
+  "Partir sans itinéraire vérifié, les données disponibles ne documentant ni sites précis ni horaires d'ouverture."
+ ],
+ "quand_partir": "La saison sèche va de juin à septembre, avec entre 8 et 18 mm de pluie par mois, et des maximales moyennes de 24,7 à 29,6 °C : c'est la période la plus confortable pour marcher. Mars et avril sont les mois les plus arrosés, avec 216 et 198 mm, et sont à éviter si la pluie vous gêne. Octobre et novembre sont les plus chauds, avec des maximales moyennes de 31,2 °C et 31,3 °C.",
+ "un_jour": [
+  "Matin : promenade à pied dans la ville, en profitant de la fraîcheur relative des premières heures.",
+  "Mi-journée : pause à l'ombre et hydratation, les températures étant élevées à cette période de l'année.",
+  "Début d'après-midi : échanges avec les habitants pour repérer ce qui est ouvert et ce qui mérite le détour, les lieux n'étant pas documentés dans ce guide.",
+  "Fin d'après-midi : seconde sortie légère, une fois la chaleur retombée, puis retour au logement avant la nuit."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, premier repérage à pied du centre-ville et prise de contact avec les habitants pour obtenir les bonnes adresses.",
+  "jour 2 : journée principale consacrée à la découverte de la ville, avec sorties tôt le matin et pause à l'ombre en milieu de journée.",
+  "jour 3 : matinée libre selon les suggestions recueillies sur place, puis temps calme avant le départ, en gardant une marge pour la pluie si la période est humide."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et à l'aise avec l'imprévu, qui cherche une ville tanzanienne peu documentée, à taille humaine, et un budget modéré.",
+ "date": "2026-12-09T16:01:57Z",
+ "modele": "claude-haiku-5-5"
+}

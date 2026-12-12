@@ -1,0 +1,40 @@
+{
+ "accroche": "Mai est une petite ville kényane d'environ 20 800 habitants, où la vie locale se découvre à pied et où les repas coûtent nettement moins cher qu'en France. Les informations disponibles sont modestes, mais elles suffisent à préparer une étape simple et agréable, à condition de bien choisir la saison.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 20 800 habitants, où l'on se repère facilement.",
+  "Une restauration variée, de la cuisine africaine au Ndonga Village à des cafés comme le Cafe Ubuntu, en passant par des établissements aux cadres différents.",
+  "Des prix nettement plus bas qu'en France : le niveau général est d'environ 0,44 fois celui de l'Hexagone.",
+  "Un climat chaud toute l'année, avec des températures maximales moyennes comprises entre 23 et 28 °C."
+ ],
+ "conseils": [
+  "Surveillez la saison des pluies : avril est le mois le plus arrosé (154 mm en moyenne, 26 jours de pluie), et novembre reste très humide (112 mm).",
+  "Privilégiez juin, juillet ou septembre pour les sorties en extérieur, ce sont les mois les moins arrosés, avec 20 à 26 mm de pluie.",
+  "Prévoyez des vêtements légers : les maximales moyennes ne descendent pas sous 23 °C, même en juillet, le mois le plus frais.",
+  "Votre budget restera modeste : avec un niveau de prix d'environ 0,44 fois celui de la France, les repas sur place pèsent peu dans le voyage.",
+  "Commencez par le Ndonga Village si vous voulez goûter la cuisine locale, c'est le seul établissement de la liste qui se présente comme africain.",
+  "Pour un repas plus long, le Georges Resort ou le Riba Springs sont des options à considérer.",
+  "Le Mount Longonot Transit Restaurant convient bien à une pause pendant un trajet.",
+  "Vérifiez les horaires sur place avant de vous déplacer : ils ne figurent pas dans les informations disponibles."
+ ],
+ "a_eviter": [
+  "Venir en avril sans plan B : c'est le mois le plus pluvieux, avec 26 jours de pluie en moyenne.",
+  "Arriver en fin d'année sans prévoir la pluie, car novembre compte 21 jours de pluie en moyenne.",
+  "Partir avec une valise trop chaude : les températures restent élevées toute l'année.",
+  "Compter sur des horaires ou des disponibilités sans les avoir vérifiés, faute de données précises sur ce point."
+ ],
+ "quand_partir": "Les mois les moins arrosés sont juin, juillet et septembre, avec 20 à 26 mm de pluie et des maximales moyennes de 23 à 26 °C, ce qui en fait des périodes agréables pour se promener. Janvier à mars restent relativement secs (31 à 45 mm), tandis qu'avril, avec 154 mm et 26 jours de pluie, est le mois le plus difficile. Mai, avec 96 mm, se situe dans une position intermédiaire.",
+ "un_jour": [
+  "Matin : pause café au Cafe Ubuntu pour prendre le rythme de la ville.",
+  "Midi : déjeuner de cuisine africaine au Ndonga Village.",
+  "Après-midi : balade libre dans la ville, à votre rythme.",
+  "Soir : dîner au Georges Resort ou au Riba Springs, pour un repas plus posé."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis premier repas au Ndonga Village.",
+  "Jour 2 : matinée au Cafe Ubuntu, balade dans la ville, puis dîner au Windy Ridge.",
+  "Jour 3 : déjeuner sur la route au Mount Longonot Transit Restaurant, puis dernier repas au VIP NEST LOUNGE avant le départ."
+ ],
+ "pour_qui": "Le voyageur autonome, à budget modéré, qui aime flâner dans une petite ville, découvrir la restauration locale et adapter son séjour au climat.",
+ "date": "2026-12-09T23:35:56Z",
+ "modele": "claude-haiku-5-5"
+}

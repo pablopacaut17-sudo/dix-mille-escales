@@ -1,0 +1,42 @@
+{
+ "accroche": "Heqian est une petite ville chinoise d'environ 20 600 habitants, loin des grands circuits touristiques. Elle convient à qui aime découvrir un quotidien local, à son rythme, avec un budget modéré.",
+ "pourquoi": [
+  "La taille de la ville, environ 20 600 habitants, permet de s'y repérer rapidement et de sortir des itinéraires habituels.",
+  "Les prix y sont nettement plus bas qu'en France, avec un niveau d'environ 62 % de celui-ci selon l'indice disponible.",
+  "Le climat est très marqué par les saisons : étés chauds et pluvieux, hivers secs et frais.",
+  "Les mois de mars à mai et de octobre à novembre offrent des températures plus douces que l'été, avec des conditions souvent plus agréables pour marcher.",
+  "Pour un voyageur qui veut voir une ville chinoise sans la foule des grandes métropoles, Heqian offre un cadre plus calme."
+ ],
+ "conseils": [
+  "Les informations disponibles ne détaillent ni sites, ni hébergements, ni transports : renseignez-vous sur place ou auprès de votre hébergement avant de partir.",
+  "Le niveau des prix étant bas, prévoyez un budget inférieur à celui que vous connaissez en France, mais vérifiez les tarifs avant chaque achat important.",
+  "Dans une ville de cette taille, une application de traduction et une adresse écrite en caractères chinois sont très utiles pour les taxis et les commerces.",
+  "Emportez un vêtement imperméable de mai à septembre : c'est la période où les précipitations sont les plus fortes, avec un pic en juin.",
+  "Pendant l'été, les températures maximales dépassent souvent 28 °C de juin à août, prévoyez donc des vêtements légers et de quoi vous protéger du soleil.",
+  "En hiver, de décembre à février, les pluies sont faibles mais les journées restent fraîches, avec des maximales autour de 9 à 12 °C : une bonne veste reste nécessaire.",
+  "Privilégiez les sorties à pied le matin, avant la chaleur de l'après-midi en été, et gardez les après-midi pour le repos.",
+  "Pensez à consulter les prévisions quelques jours avant le départ, car les épisodes de pluie peuvent être intenses en saison humide."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans préparation : les maximales avoisinent 30 °C en juillet et les pluies restent abondantes.",
+  "Partir sans enregistrer à l'avance les coordonnées de votre hébergement et les adresses importantes en caractères chinois.",
+  "Compter sur l'anglais pour se faire comprendre : dans une petite ville, il faut prévoir des solutions de communication hors ligne.",
+  "Oublier les pluies de septembre : c'est l'un des mois les plus arrosés de l'année, avec environ 170 mm."
+ ],
+ "quand_partir": "Les mois les plus doux et relativement secs sont en avril, mai et octobre, avec des maximales entre 21 et 26 °C environ. L'été, de juin à août, est le plus chaud et le plus pluvieux, avec des maximales autour de 28 à 31 °C et jusqu'à 190 mm de pluie en juin. L'hiver, de décembre à février, est sec mais frais, avec des maximales entre 9 et 12 °C.",
+ "un_jour": [
+  "Matin : commencer par une promenade à pied dans le centre-ville pour se repérer et observer la vie locale.",
+  "Milieu de matinée : entrer dans quelques commerces de quartier et marchés pour découvrir les produits et les prix sur place.",
+  "Midi : déjeuner dans un petit restaurant fréquenté par les habitants, plutôt que dans un lieu destiné aux touristes.",
+  "Après-midi : flâner dans les rues calmes, en évitant les heures les plus chaudes si vous êtes en été.",
+  "Fin de journée : terminer par une marche tranquille avant de rentrer à votre hébergement."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre-ville pour vous orienter et repérer les transports disponibles.",
+  "Jour 2 : journée consacrée aux quartiers et aux marchés, avec des pauses aux heures chaudes si la saison s'y prête.",
+  "Jour 3 : journée plus libre, à adapter à la météo : sorties à pied si le temps est sec, activités en intérieur si la pluie est forte, puis départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, qui aime flâner, découvrir le quotidien d'une ville de taille moyenne et s'organiser sans itinéraire tout tracé.",
+ "date": "2026-12-09T23:40:50Z",
+ "modele": "claude-haiku-5-5"
+}

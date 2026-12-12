@@ -1,0 +1,43 @@
+{
+ "accroche": "Fondée en 1680, New Springville rassemble ruines anciennes, musées variés et réserves naturelles, dans une ville d'environ 20 756 habitants. On peut y composer une journée entre histoire locale, sentiers et points de vue sans suivre un parcours trop serré.",
+ "pourquoi": [
+  "L'histoire y est visible sur le terrain, avec des ruines comme Historic Stone Chimney, Heyerdahl Ruins ou Barn Foundation, dans une ville fondée en 1680.",
+  "Les réserves naturelles sont nombreuses, de Saw Mill Creek Wetland à William T Davis Wildlife Refuge en passant par Zuckermann Natural Resource Area.",
+  "Les musées sont d'esprit très différent, du Jacques Marchais Museum of Tibetan Art au Transportation Museum, en passant par le Historical Museum.",
+  "Paulo's Peak est un belvédère qui offre une pause en hauteur au milieu des parcs.",
+  "Historic Richmond Town, classé parmi les parcs, permet de découvrir l'histoire locale en plein air."
+ ],
+ "conseils": [
+  "Regroupez vos visites par type de lieu : les ruines, les musées et les réserves naturelles ne demandent pas le même rythme, et il vaut mieux les enchaîner par catégorie.",
+  "Prévoyez de bonnes chaussures de marche, car l'essentiel de l'offre repose sur les sentiers des réserves, des zones humides et des parcs.",
+  "Vérifiez les horaires et les conditions d'accès avant de partir : les informations disponibles ne les précisent pas, et les sites historiques peuvent être fermés certains jours.",
+  "Budgétez vos repas en conséquence : le niveau des prix est un peu plus de 30 % supérieur à celui de la France.",
+  "Pour un repas rapide, les enseignes sont nombreuses, comme Five Guys, Jersey Mike's, Subway ou Popeyes.",
+  "Pour un repas assis, La Piazza Pizzeria & Restaurant, Jade Island (cuisine chinoise) ou Miller's Ale House offrent des options différentes.",
+  "Pour une pause café ou une glace, Tim Hortons, Starbucks, Cold Stone Creamery et Baskin-Robbins sont à votre disposition.",
+  "Emportez un vêtement de pluie : les précipitations sont réparties sur toute l'année, entre 80 et 117 mm par mois selon les normales.",
+  "Les familles peuvent inclure Jennifer's Playground et le Carousel for All Children dans leur parcours, sans trop de déplacements entre les deux."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir d'eau et d'ombre, car juillet affiche une température maximale moyenne de 29,4 °C.",
+  "Sous-estimer le budget, les prix étant nettement au-dessus de ceux pratiqués en France.",
+  "Négliger la pluie dans votre planning, surtout en juin, juillet et décembre, où les normales dépassent 115 mm.",
+  "Partir sans vérifier les horaires des musées et des sites historiques, dont les informations ne figurent pas ici.",
+  "Enchaîner les visites sans pause, alors que les ruines et les musées se découvrent mieux à un rythme calme."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 2,7 °C en janvier à 29,4 °C en juillet, ce qui rend l'été chaud et l'hiver froid. Mai, septembre et octobre, avec des maxima de 20,8 °C, 25,4 °C et 18,3 °C, offrent des journées plus tempérées pour marcher dans les réserves. Ces mois restent cependant pluvieux, avec environ 98 à 113 mm de pluie par mois.",
+ "un_jour": [
+  "Commencez par le Carousel for All Children, puis rejoignez le Transportation Museum.",
+  "Déjeunez à La Piazza Pizzeria & Restaurant ou chez Jade Island.",
+  "Dans l'après-midi, explorez Saw Mill Creek Wetland puis Zuckermann Natural Resource Area.",
+  "Terminez au Paulo's Peak, belvédère, pour une vue d'ensemble sur la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : Historic Richmond Town, Historical Museum et Carriage Manufactory (Ruines), avant un dîner rapide chez Five Guys.",
+  "jour 2 : Westwood Park, William T Davis Wildlife Refuge, Neck Creek Preserve et Greenbelt Native Plant Center, pour une journée tournée vers la nature et la flore locale.",
+  "jour 3 : Jacques Marchais Museum of Tibetan Art, Heyerdahl Ruins et Buck's Hollow, puis Paulo's Peak en fin d'après-midi, avant de dîner chez Miller's Ale House."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de nature tranquille, qui aime alterner visites de ruines, sentiers et petits musées.",
+ "date": "2026-12-09T23:37:42Z",
+ "modele": "claude-haiku-5-5"
+}

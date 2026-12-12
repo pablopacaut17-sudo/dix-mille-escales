@@ -1,0 +1,41 @@
+{
+ "accroche": "Northwest One est une ville américaine d'environ 23 000 habitants, où les étés sont chauds et pluvieux et les hivers frais. Les faits disponibles ne décrivent ni ses quartiers ni ses lieux, alors ce guide se limite à ce qu'on peut vraiment en dire.",
+ "pourquoi": [
+  "Pour découvrir une ville américaine de taille modeste, loin des grands axes touristiques, selon les données de population fournies.",
+  "Pour voyager en été si vous acceptez la chaleur et les pluies, les mois de juillet et août étant les plus chauds de l'année.",
+  "Pour profiter d'un climat plus doux en mi-saison, avec des températures maximales de 19 à 26 °C d'avril à septembre.",
+  "Pour une escapade hivernale modérée : les températures maximales restent autour de 6 à 9 °C en janvier et février, sans froid extrême indiqué dans les données."
+ ],
+ "conseils": [
+  "Prévoyez un budget plus élevé qu'en France : l'indicateur de niveau des prix fourni est de 1,306 par rapport à la France, soit environ 30 % de plus.",
+  "Emportez un vêtement imperméable, surtout entre mai et septembre : ces mois comptent entre 11 et 15 jours de pluie par mois.",
+  "Pour limiter les risques de pluie, visez octobre : c'est le mois le moins pluvieux en jours (7 jours) selon les normales fournies.",
+  "En juillet, la journée peut dépasser 31 °C en moyenne : sortez tôt le matin et gardez l'après-midi pour l'intérieur ou l'ombre.",
+  "En hiver, les maximales moyennes descendent à environ 6 °C en janvier : habillez-vous en couches pour passer d'un lieu chauffé à l'extérieur.",
+  "Les faits dont nous disposons ne donnent ni adresses, ni horaires, ni tarifs de lieux précis : vérifiez-les auprès d'un office de tourisme local avant de partir.",
+  "Renseignez-vous sur les déplacements sur place avant votre arrivée, car les données fournies ne décrivent pas les transports.",
+  "Avant publication, vérifiez l'identité de la localité : le nom et la population fournis ne correspondent pas à une source de référence que nous pouvons confirmer ici."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou en août sans prévoir de protection contre la chaleur et la pluie, qui sont les mois les plus chauds et les plus arrosés.",
+  "Partir sans budget ajusté : les prix sont environ 30 % plus élevés qu'en France selon l'indicateur fourni.",
+  "Sous-estimer la pluie de mai à septembre, période où elle tombe entre 11 et 15 jours par mois.",
+  "Se fier à un itinéraire sans l'avoir vérifié sur place, faute d'adresses et d'horaires dans les faits disponibles."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être avril-mai et septembre-octobre, avec des maximales entre 19 et 26 °C. Octobre combine une température de 20 °C et le plus faible nombre de jours de pluie (7). Juillet est le mois le plus chaud (31,4 °C) et le plus pluvieux (168 mm).",
+ "un_jour": [
+  "Matin : tôt, avant la chaleur, faites un premier tour à pied de la localité, en privilégiant les mois de mi-saison.",
+  "Milieu de matinée : repérez un point d'accueil ou un office de tourisme pour obtenir les adresses et horaires actuels, que les faits ne fournissent pas.",
+  "Midi : déjeunez sur place en tenant compte du niveau de prix, environ 30 % supérieur à la France.",
+  "Après-midi : gardez un créneau souple, car la pluie peut survenir, notamment de mai à septembre.",
+  "Fin de journée : profitez d'une sortie tranquille, en veillant à vous couvrir si la température baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repérage à pied de la ville, en prévoyant des vêtements imperméables.",
+  "jour 2 : journée consacrée à la découverte de la ville et à des démarches pratiques (transports, horaires, réservations), à faire auprès des sources locales.",
+  "jour 3 : temps libre pour une dernière sortie ou un retour sur les lieux appréciés, puis départ en tenant compte des conditions météo annoncées."
+ ],
+ "pour_qui": "Le voyageur patient et autonome, qui aime découvrir une ville américaine de taille modeste à son rythme, accepte un budget plus élevé et prépare lui-même ses adresses et horaires.",
+ "date": "2026-12-09T22:30:23Z",
+ "modele": "claude-haiku-5-5"
+}
