@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 4.4654,
+ "depense_cumulee": 4.9155,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -254,15 +254,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-12",
+   "reponses": 81,
+   "dont_visiteurs": 0,
+   "jetons_entree": 42151,
+   "jetons_sortie": 81595,
+   "cout_estime": 0.4501,
+   "detail": {
+    "questions_proposees": 81,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 20,
+    "impossibles": 1,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 13,
+ "rubrique_suivante": 27,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-11",
- "total_reponses": 730,
- "dernier_fichier": "qr-2026-12-11.json",
+ "maj": "2026-12-12",
+ "total_reponses": 811,
+ "dernier_fichier": "qr-2026-12-12.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -545,6 +563,37 @@
   "Pollution de l'air",
   "Héliport",
   "Vol stationnaire",
-  "Autorotation"
+  "Autorotation",
+  "Convention de Chicago",
+  "Aéroport",
+  "Aérogare",
+  "Sûreté aéroportuaire",
+  "Aéroport de Francfort-sur-le-Main",
+  "Aéroport international Kai Tak",
+  "Aéroport international de Paro",
+  "Aéroport de Saint-Barthélemy-Rémy-de-Haenen",
+  "Aéroport international de Tokyo-Haneda",
+  "Aéroport international de Narita",
+  "Aéroport de Singapour-Changi",
+  "Aéroport international Hamad",
+  "Aéroport international de Denver",
+  "Iliouchine Il-76",
+  "Convention de Varsovie",
+  "Aileron (aéronautique)",
+  "Portance (aérodynamique)",
+  "Breitling Orbiter 3",
+  "Bertrand Piccard",
+  "Alitalia",
+  "Swissair",
+  "Sabena",
+  "Iberia Líneas Aéreas de España",
+  "Fuselage",
+  "Météorologie aéronautique",
+  "Orage",
+  "Vent",
+  "Radar météorologique",
+  "Radionavigation",
+  "Roland Garros",
+  "Dieudonné Costes"
  ]
 }
