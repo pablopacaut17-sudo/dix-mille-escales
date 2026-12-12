@@ -1,0 +1,2450 @@
+{
+ "alertes_total": 87,
+ "totaux": {
+  "populations": 85,
+  "questions": 2
+ },
+ "masques_auto": {
+  "doublons": 20,
+  "populations": 3209,
+  "textes": 538,
+  "encyclopedie_mauvais_element": 224,
+  "encyclopedie": 39,
+  "encyclopedie_sans_article": 639,
+  "histoires_dates": 76,
+  "histoires_chiffres": 334,
+  "histoires_biographies": 207,
+  "liens_casses": 1,
+  "pratique": 6,
+  "formalites": 23,
+  "liens_mal_formes": 2032,
+  "lieux_trop_loin": 11
+ },
+ "alertes_masquees_total": 7359,
+ "alertes_brutes": {
+  "doublons": 20,
+  "populations": 3294,
+  "textes": 538,
+  "encyclopedie_mauvais_element": 224,
+  "encyclopedie": 39,
+  "encyclopedie_sans_article": 639,
+  "histoires_dates": 76,
+  "histoires_chiffres": 334,
+  "histoires_biographies": 207,
+  "liens_casses": 1,
+  "pratique": 6,
+  "formalites": 23,
+  "liens_mal_formes": 2032,
+  "lieux_trop_loin": 11,
+  "questions": 2
+ },
+ "verifies": {
+  "villes": 69441,
+  "climat": 69441,
+  "meteo": 3109,
+  "change": 29,
+  "feries": 4743,
+  "encyclopedie": 63483,
+  "histoires": 242517,
+  "liens": 1061711,
+  "pratique": 260,
+  "formalites": 199,
+  "reponses": 2,
+  "fichiers_lieux": 88009,
+  "lieux": 20748458,
+  "questions": 58
+ },
+ "alertes": {
+  "doublons": [
+   {
+    "objet": "Paris 13 Gobelins (FR)",
+    "detail": "même arrondissement que « Paris 13e Arrondissement » : paris-13-gobelins-fr et paris-13e-arrondissement-fr (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Paris 11e Arrondissement (FR)",
+    "detail": "même arrondissement que « Paris 11 Popincourt » : paris-11e-arrondissement-fr et paris-11-popincourt-fr (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Paris 12e Arrondissement (FR)",
+    "detail": "même arrondissement que « Paris 12 Reuilly » : paris-12e-arrondissement-fr et paris-12-reuilly-fr (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Paris 10 Entrepôt (FR)",
+    "detail": "même arrondissement que « Paris 10e Arrondissement » : paris-10-entrepot-fr et paris-10e-arrondissement-fr (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Benito Juárez (MX)",
+    "detail": "deux fiches à moins de 3 km : benito-juarez-mx et benito-juarez-mx-3827406 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Anthony (US)",
+    "detail": "deux fiches à moins de 3 km : anthony-us-5516368 et anthony-us (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Panauti (NP)",
+    "detail": "deux fiches à moins de 3 km : panauti-np et panauti-np-1282950 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Kentron (AM)",
+    "detail": "deux fiches à moins de 3 km : kentron-am-7670941 et kentron-am (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Marhamat (UZ)",
+    "detail": "deux fiches à moins de 3 km : marhamat-uz et marhamat-uz-1513241 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Yehud-Monosson (IL)",
+    "detail": "deux fiches à moins de 3 km : yehud-monosson-il et yehud-monosson-il-293207 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Kāshān (IR)",
+    "detail": "deux fiches à moins de 3 km : kashan-ir-6861211 et kashan-ir (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Banga (PH)",
+    "detail": "deux fiches à moins de 3 km : banga-ph et banga-ph-1727400 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Villa Union (MX)",
+    "detail": "deux fiches à moins de 3 km : villa-union-mx-3980123 et villa-union-mx-3980122 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Cañete (CL)",
+    "detail": "deux fiches à moins de 3 km : canete-cl et canete-cl-3896924 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Chevy Chase (US)",
+    "detail": "deux fiches à moins de 3 km : chevy-chase-us-4351335 et chevy-chase-us (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Bristol (US)",
+    "detail": "deux fiches à moins de 3 km : bristol-us-4748993 et bristol-us-4608657 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Älajärvi (FI)",
+    "detail": "deux fiches à moins de 3 km : alajarvi-fi et alajarvi-fi-661576 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Texarkana (US)",
+    "detail": "deux fiches à moins de 3 km : texarkana-us et texarkana-us-4133367 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Manali (IN)",
+    "detail": "deux fiches à moins de 3 km : manali-in et manali-in-1263967 (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   },
+   {
+    "objet": "Ngama (TD)",
+    "detail": "deux fiches à moins de 3 km : ngama-td-2427036 et ngama-td (fiche secondaire retirée de la recherche, avec renvoi : réparé par build.py)"
+   }
+  ],
+  "populations": [
+   {
+    "objet": "Bagnolet (FR)",
+    "detail": "ville 43 086 (2023) contre 33 504 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Kabinda (CD)",
+    "detail": "ville 572 000 (2023) contre 219 396 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Mbuji-Mayi (CD)",
+    "detail": "ville 2 892 000 (2023) contre 2 101 332 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Girón (CO)",
+    "detail": "ville 230 (2024) contre 108 466 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Boundiali (CI)",
+    "detail": "ville 92 792 (2021) contre 51 803 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Dongning (CN)",
+    "detail": "ville 195 489 (2020) contre 61 440 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Hato Mayor del Rey (DO)",
+    "detail": "ville 61 517 (2010) contre 35 999 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Sant Antoni de Portmany (ES)",
+    "detail": "ville 29 132 (2025) contre 21 852 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Pechersk (UA)",
+    "detail": "ville 240 000 (sans date) contre 100 900 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Lengshuijiang (CN)",
+    "detail": "ville 329 912 (2020) contre 198 299 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Gelibolu (TR)",
+    "detail": "ville 44 174 (2024) contre 25 178 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Zuwarah (LY)",
+    "detail": "ville 80 310 (2004) contre 33 887 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Makurdi (NG)",
+    "detail": "ville 517 342 (2020) contre 390 000 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Al Qunayţirah (SY)",
+    "detail": "ville 153 (2004) contre 36 143 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Duitama (CO)",
+    "detail": "ville 132 894 (2024) contre 92 040 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Rugao (CN)",
+    "detail": "ville 1 238 448 (2020) contre 257 400 pour GeoNames : écartée"
+   },
+   {
+    "objet": "San Luis (AR)",
+    "detail": "ville 206 921 (2022) contre 169 947 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ban Phai (TH)",
+    "detail": "ville 101 110 (2014) contre 35 583 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Yaypan (UZ)",
+    "detail": "population de la ville datée de 1989"
+   },
+   {
+    "objet": "Dawukou (CN)",
+    "detail": "ville 298 292 (2020) contre 131 880 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Samannūd (EG)",
+    "detail": "ville 410 388 (2020) contre 87 921 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ząbki (PL)",
+    "detail": "ville 43 740 (2021) contre 23 473 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Bel Air South (US)",
+    "detail": "ville 57 648 (2020) contre 47 709 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Liangping (CN)",
+    "detail": "ville 645 315 (2020) contre 137 620 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Gafargaon (BD)",
+    "detail": "ville 463 253 (2022) contre 34 177 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ponta Delgada (PT)",
+    "detail": "ville 71 695 (2025) contre 20 056 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Samara (ET)",
+    "detail": "ville 3 687 (2011) contre 50 000 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Kilifi (KE)",
+    "detail": "ville 122 899 (2009) contre 74 270 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ponorogo (ID)",
+    "detail": "ville 949 320 (2020) contre 79 026 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Bayaguana (DO)",
+    "detail": "ville 31 889 (2010) contre 21 055 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Hacıqabul (AZ)",
+    "detail": "population de la ville datée de 1989"
+   },
+   {
+    "objet": "Tamboril (DO)",
+    "detail": "ville 51 695 (2010) contre 23 304 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Melipilla (CL)",
+    "detail": "ville 108 540 (2020) contre 63 100 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Tongchuan (CN)",
+    "detail": "ville 698 322 (2020) contre 417 740 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Vsevolozhsk (RU)",
+    "detail": "ville 78 011 (2024) contre 48 224 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Fengrun (CN)",
+    "detail": "ville 800 740 (2020) contre 65 150 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Xinyang (CN)",
+    "detail": "ville 6 234 401 (2020) contre 1 416 800 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Piaseczno (PL)",
+    "detail": "ville 51 945 (2021) contre 36 278 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Gongzhuling (CN)",
+    "detail": "ville 862 313 (2020) contre 180 700 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Kushtia (BD)",
+    "detail": "ville 2 149 692 (2022) contre 135 724 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ḩamāh (SY)",
+    "detail": "ville 696 863 (2009) contre 460 602 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Lingayen (PH)",
+    "detail": "ville 108 510 (2024) contre 56 580 pour GeoNames : écartée"
+   },
+   {
+    "objet": "San Carlos de Bariloche (AR)",
+    "detail": "ville 136 381 (2022) contre 95 394 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Djemmal (TN)",
+    "detail": "ville 70 587 (sans date) contre 55 285 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Greenford (GB)",
+    "detail": "ville 46 787 (2011) contre 38 000 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Diu (IN)",
+    "detail": "ville 52 074 (sans date) contre 23 991 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Puerto Cabello (VE)",
+    "detail": "ville 209 080 (2011) contre 174 000 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Sangarédi (GN)",
+    "detail": "ville 121 990 (2025) contre 54 824 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Niablé (CI)",
+    "detail": "ville 57 081 (2021) contre 20 422 pour GeoNames : écartée"
+   },
+   {
+    "objet": "San Sebastián de los Reyes (ES)",
+    "detail": "ville 96 992 (2025) contre 75 912 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Rawson (AR)",
+    "detail": "ville 38 652 (2022) contre 26 335 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Kogon Shahri (UZ)",
+    "detail": "ville 86 745 (2009) contre 62 300 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ban Phaeo (TH)",
+    "detail": "ville 96 001 (2014) contre 41 904 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Ursus (PL)",
+    "detail": "ville 66 684 (2021) contre 47 285 pour GeoNames : écartée"
+   },
+   {
+    "objet": "To‘rqao‘rg‘on (UZ)",
+    "detail": "population de la ville datée de 1989"
+   },
+   {
+    "objet": "Tres Cantos (ES)",
+    "detail": "ville 54 592 (2025) contre 41 896 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Dumaguete (PH)",
+    "detail": "ville 142 171 (2024) contre 113 541 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Diriamba (NI)",
+    "detail": "ville 65 709 (2024) contre 35 008 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Klang (MY)",
+    "detail": "ville 878 000 (2010) contre 240 016 pour GeoNames : écartée"
+   },
+   {
+    "objet": "Wūdān (CN)",
+    "detail": "ville 333 970 (2020) contre 138 695 pour GeoNames : écartée"
+   }
+  ],
+  "textes": [
+   {
+    "objet": "Bunia (CD)",
+    "detail": "résumé Wikipédia vide (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "El Menzel (MA)",
+    "detail": "résumé Wikipédia vide (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "Tuttle (US)",
+    "detail": "résumé Wikipédia vide (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "Montevista (PH)",
+    "detail": "résumé Wikipédia vide (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "Hammamet (DZ)",
+    "detail": "résumé Wikipédia vide (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "Cripplegate (Q1619586)",
+    "detail": "histoire coupée : « …ité de Londres\n\n Portail de Londres   Portail du Royaume-Uni » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Jurerê (Q2131086)",
+    "detail": "histoire coupée : « ….\n\n Portail de l’océan Atlantique   Portail de Florianópolis » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Porta Gaza (Q28000586)",
+    "detail": "histoire coupée : « …architecture et de l’urbanisme   Portail de l'Émilie-Romagne » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Jardin de la Nouvelle-France (Q3162286)",
+    "detail": "histoire coupée : « … Vallée-Suisse, est un square du 8e arrondissement de Paris, » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Mont Barker (Australie-Méridionale) (Q3321686)",
+    "detail": "histoire coupée : « … Portail de la montagne   Portail de l’Australie-Méridionale » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Mont Majura (Q492286)",
+    "detail": "histoire coupée : « …montagne   Portail du Territoire de la capitale australienne » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Église Notre-Dame-de-l'Assomption de Belváros (Q792586)",
+    "detail": "histoire coupée : « …e chrétienne   Portail de Budapest   Portail du catholicisme » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Ancienne synagogue de Kőbánya (Q922186)",
+    "detail": "histoire coupée : « …denki temploma).\n\n Portail de Budapest   Portail du judaïsme » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Balloërveld (Q933986)",
+    "detail": "histoire coupée : « … population s'élevait à 21 habitants.\n\n Portail des Pays-Bas » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Praça da Sé (Q3401486)",
+    "detail": "histoire coupée : « …rtail de l’architecture et de l’urbanisme   Portail de Bahia » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Fort de Santa Luzia (Q10283905)",
+    "detail": "histoire coupée : « …le 30 juin 2012. Il est classé Monument national depuis 1940 » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Parc national de Brioni (Q525105)",
+    "detail": "histoire coupée : « … des côtes occidentales de l'Istrie. Il a été fondé en 1983, » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Phare Kiama (Q6403705)",
+    "detail": "histoire coupée : « …er maritime de Kiama qui est une des attractions de la ville » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Parc national Charles Darwin (Q1063366)",
+    "detail": "histoire coupée : « …tival).\nSes coordonnées sont : 12° 27′ 03″ S, 130° 52′ 24″ E » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Château de Blanquefort (Q2968566)",
+    "detail": "histoire coupée : « …ntenant il est l'une des plus belles ruines. »\n\n— Léo Drouyn » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Grandes halles de Klauzál tér (Q3115166)",
+    "detail": "histoire coupée : « …il de Budapest   Portail de l’architecture et de l’urbanisme » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Maison des Jésuites de Sillery (Q3279866)",
+    "detail": "histoire coupée : « …XVIIIe siècle. Il fait partie du site patrimonial de Sillery » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Château de Kohneh Zendeh Jan (Q42616266)",
+    "detail": "histoire coupée : « …chmar, en Iran, Il a été construit à l'époque Ier millénaire » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Musée historique de la ville de Tottori (Q4707166)",
+    "detail": "histoire coupée : « …ori, au Japon, en 2000 est consacré à l'histoire de la ville » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Château de Courvalain (Q2969066)",
+    "detail": "histoire coupée : « …émy.\n\n Portail de la Sarthe   Portail des châteaux de France » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Estuaire de Milford Haven (Q166885)",
+    "detail": "histoire coupée : « … Haven, érigée sur sa rive nord.\n\n Portail du pays de Galles » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Nueva Pompeya (Q2004385)",
+    "detail": "histoire coupée : « …partie du sud-est de Buenos Aires.\n\n Portail de Buenos Aires » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Parc olympique Komazawa (Q2021485)",
+    "detail": "histoire coupée : « …urts de tennis\nun skate-park\nun stade de football\nun gymnase » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Belvédère du Chemin-Qui-Marche (Q2895185)",
+    "detail": "histoire coupée : « …é inauguré par le maire Gérald Tremblay le 17 septembre 2012 » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Église Saint-Ladislas de Kőbánya (Q651985)",
+    "detail": "histoire coupée : « …udapest   Portail du catholicisme   Portail de l’Art nouveau » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Carré d'art (Q1045385)",
+    "detail": "histoire coupée : « …l’anniversaire est bien lancé, in Objectif Gard, 10 mai 2023 » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Centre historique de Cracovie (Q136785685)",
+    "detail": "histoire coupée : « …storique de Cracovie se compose de quatre anciens quartiers: » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Pierre de Livingstone et Stanley (Q1402785)",
+    "detail": "histoire coupée : « …explorateurs du 25 au 27 novembre 1871.\n\n Portail du Burundi » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Bennett Park (Q2729185)",
+    "detail": "histoire coupée : « …icularité.\n\n Portail de New York   Portail des espaces verts » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Raj Ghat (Q1210083)",
+    "detail": "histoire coupée : « …urées par Gandhi.\n\n Portail de l’histoire   Portail de Delhi » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Fort du Mont-Bart (Q1987483)",
+    "detail": "histoire coupée : « …eurs marocains ; elle est positionnée au-dessus du mont Bart » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Mémorial australien de la guerre (Q782783)",
+    "detail": "histoire coupée : « …ière Guerre mondiale ainsi que de la Seconde Guerre mondiale » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Collines Quantock (Q1471502)",
+    "detail": "histoire coupée : « …gleterre.\n\n Portail de la montagne   Portail de l’Angleterre » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Spinaceto (Q3493502)",
+    "detail": "histoire coupée : « …igné par le code 12.g, qui compte en 2010 : 25 669 habitants » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Monument à Cuauhtémoc (Q6023002)",
+    "detail": "histoire coupée : « …Porfirio Diaz.\n\n Portail de Mexico   Portail de la sculpture » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "John Adams Birthplace (Q6218202)",
+    "detail": "histoire coupée : « …st inscrite au Registre national des lieux historiques depui » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Musée des transports (Boston) (Q6492002)",
+    "detail": "histoire coupée : « …tail des transports   Portail des musées   Portail de Boston » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Mémorial de Sơn Mỹ (Q6983802)",
+    "detail": "histoire coupée : « …êmes de la tuerie.\n\n Portail des musées   Portail du Vietnam » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Parc d'État de Susquehannock (Q3364102)",
+    "detail": "histoire coupée : « …de la Pennsylvanie   Portail de la conservation de la nature » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Csajkovszkij park (Q21512399)",
+    "detail": "histoire coupée : « …e Budapest, dans le quartier d'Óhegy. \n\n Portail de Budapest » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Musée du monastère de Prévéli (Q6941099)",
+    "detail": "histoire coupée : « …ail du monachisme   Portail des musées   Portail de la Crète » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Parc de Ferry Point (Q5445499)",
+    "detail": "histoire coupée : « …ecreation.\n\n Portail de New York   Portail des espaces verts » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Canal de Sault-Sainte-Marie (Q7427399)",
+    "detail": "histoire coupée : « …onnu formellement lieu historique national du Canada en 1987 » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Zoo de Gizeh (Q2509245)",
+    "detail": "histoire coupée : « … fabriqué par la société de construction de Levallois-Perret » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Golfe d'Ancône (Q3773145)",
+    "detail": "histoire coupée : « …e d'Ancône.\n\n Portail de la géographie   Portail des Marches » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Tour de Capigliolo (Q7826845)",
+    "detail": "histoire coupée : « …ituée dans la commune de  Casaglione, dans en  Corse-du-Sud, » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Cueva del Viento (Q1143245)",
+    "detail": "histoire coupée : « …rents niveaux et passages. Le réseau atteint 18500 m en 2021 » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Château de Couffoulens (Q2969045)",
+    "detail": "histoire coupée : « …age de Couffoulens, dans le département de l'Aude, en France » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "KRK Ouralets (Q1718945)",
+    "detail": "histoire coupée : « …anisme   Portail du hockey sur glace   Portail de la Sibérie » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Panorama de la Crucifixion du Christ à Altötting (Q76626984)",
+    "detail": "histoire coupée : « …el et la rotonde qui l’héberge, situé à Altötting en Bavière » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Terreiro de Jesus (Q3401484)",
+    "detail": "histoire coupée : « …rtail de l’architecture et de l’urbanisme   Portail de Bahia » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Château de Saint-Jean (Q3663082)",
+    "detail": "histoire coupée : « …il des musées   Portail des monuments classés au Royaume-Uni » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Plage du Bourg de Sainte-Anne (Q49322682)",
+    "detail": "histoire coupée : « …'est.\n\n Portail de la Guadeloupe   Portail du monde maritime » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Tombe du Soldat inconnu (Syrie) (Q2898923)",
+    "detail": "histoire coupée : « …Syrie   Portail de l’histoire militaire   Portail de la mort » (réparée par build.py : portails retirés, phrase terminée)"
+   },
+   {
+    "objet": "Népliget (Q1221287)",
+    "detail": "histoire coupée : « …otocyclettes et de voitures de course.\n\n Portail de Budapest » (réparée par build.py : portails retirés, phrase terminée)"
+   }
+  ],
+  "encyclopedie_mauvais_element": [
+   {
+    "objet": "Wayao (CN)",
+    "detail": "élément Wikidata Q16690623 : « gare ferroviaire de Xinyi, République populaire de Chine »"
+   },
+   {
+    "objet": "Sāragaon (IN)",
+    "detail": "élément Wikidata Q64682800 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Vincent Square (GB)",
+    "detail": "élément Wikidata Q747772 : « place de Londres, Royaume-Uni »"
+   },
+   {
+    "objet": "Lohiān (IN)",
+    "detail": "élément Wikidata Q63357473 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Saidāpur (IN)",
+    "detail": "élément Wikidata Q31737265 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Rittenhouse (US)",
+    "detail": "élément Wikidata Q7336808 : « parc à Philadelphie aux États-Unis »"
+   },
+   {
+    "objet": "Charhi (IN)",
+    "detail": "élément Wikidata Q55607030 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Nakamatsu (JP)",
+    "detail": "élément Wikidata Q17229474 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "Bissamcuttack (IN)",
+    "detail": "élément Wikidata Q63371488 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Togōchi (JP)",
+    "detail": "élément Wikidata Q7813254 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "Sathorn (TH)",
+    "detail": "élément Wikidata Q1015926 : « rue à Bang Rak, Thaïlande »"
+   },
+   {
+    "objet": "Kamalnagar (IN)",
+    "detail": "élément Wikidata Q63356361 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Gamhāria (IN)",
+    "detail": "élément Wikidata Q63370301 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Pont Rouge (CA)",
+    "detail": "élément Wikidata Q22549714 : « pont couvert à Sainte-Jeanne-d'Arc (Québec, Canada) »"
+   },
+   {
+    "objet": "Horomui (JP)",
+    "detail": "élément Wikidata Q872850 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "General Daniel Cerri (AR)",
+    "detail": "élément Wikidata Q5556394 : « gare ferroviaire argentine »"
+   },
+   {
+    "objet": "Berkeley Heights (US)",
+    "detail": "élément Wikidata Q4892027 : « gare ferroviaire américaine »"
+   },
+   {
+    "objet": "Dalhousie (CA)",
+    "detail": "élément Wikidata Q3791265 : « gare ferroviaire canadienne »"
+   },
+   {
+    "objet": "Merta Road (IN)",
+    "detail": "élément Wikidata Q39049095 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Ilchester (US)",
+    "detail": "élément Wikidata Q3796339 : « gare ferroviaire américaine »"
+   },
+   {
+    "objet": "Tiruverumbūr (IN)",
+    "detail": "élément Wikidata Q63355599 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Chhāpi (IN)",
+    "detail": "élément Wikidata Q31291905 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Teck Whye (SG)",
+    "detail": "élément Wikidata Q7692709 : « gare ferroviaire de Singapour »"
+   },
+   {
+    "objet": "Khariar Road (IN)",
+    "detail": "élément Wikidata Q63371664 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Ŭndŏk (KP)",
+    "detail": "élément Wikidata Q16173500 : « gare ferroviaire en Corée du Nord »"
+   },
+   {
+    "objet": "Takkolam (IN)",
+    "detail": "élément Wikidata Q63357167 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Klyavlino (RU)",
+    "detail": "élément Wikidata Q4224531 : « gare ferroviaire russe »"
+   },
+   {
+    "objet": "Dornheim (DE)",
+    "detail": "élément Wikidata Q115126111 : « gare ferroviaire allemande »"
+   },
+   {
+    "objet": "Neuenhaus (DE)",
+    "detail": "élément Wikidata Q66023294 : « gare ferroviaire allemande »"
+   },
+   {
+    "objet": "Abbey Road (GB)",
+    "detail": "élément Wikidata Q479469 : « rue de Londres au Royaume-Uni »"
+   },
+   {
+    "objet": "Malesherbes (FR)",
+    "detail": "élément Wikidata Q2615431 : « gare ferroviaire française »"
+   },
+   {
+    "objet": "Narkher (IN)",
+    "detail": "élément Wikidata Q63371832 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Neersen (DE)",
+    "detail": "élément Wikidata Q2181338 : « gare ferroviaire allemande »"
+   },
+   {
+    "objet": "Milavittan (IN)",
+    "detail": "élément Wikidata Q63358125 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Khalāri (IN)",
+    "detail": "élément Wikidata Q63370475 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Salzbergen (DE)",
+    "detail": "élément Wikidata Q7406984 : « gare ferroviaire allemande »"
+   },
+   {
+    "objet": "Chik Bānavar (IN)",
+    "detail": "élément Wikidata Q63355771 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "General Alvear (AR)",
+    "detail": "élément Wikidata Q5842401 : « gare ferroviaire argentine »"
+   },
+   {
+    "objet": "Imagane (JP)",
+    "detail": "élément Wikidata Q11377455 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "Bacheli (IN)",
+    "detail": "élément Wikidata Q25549044 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Nakaiburi (JP)",
+    "detail": "élément Wikidata Q3525399 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "Port Haney (CA)",
+    "detail": "élément Wikidata Q7230661 : « gare ferroviaire canadienne »"
+   },
+   {
+    "objet": "Tikkotti (IN)",
+    "detail": "élément Wikidata Q63357655 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Kulbakyne (UA)",
+    "detail": "élément Wikidata Q16704047 : « gare ferroviaire ukrainienne »"
+   },
+   {
+    "objet": "Maocun (CN)",
+    "detail": "élément Wikidata Q17066642 : « gare ferroviaire en République populaire de Chine »"
+   },
+   {
+    "objet": "Tu Bông (VN)",
+    "detail": "élément Wikidata Q60367261 : « gare ferroviaire vietnamienne »"
+   },
+   {
+    "objet": "Bareta (IN)",
+    "detail": "élément Wikidata Q25549186 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Buldern (DE)",
+    "detail": "élément Wikidata Q116024917 : « gare ferroviaire allemande »"
+   },
+   {
+    "objet": "Baddowāl (IN)",
+    "detail": "élément Wikidata Q63355978 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Ayodhyāpattanam (IN)",
+    "detail": "élément Wikidata Q63371900 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Rangapahār (IN)",
+    "detail": "élément Wikidata Q84585466 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Hiragi (JP)",
+    "detail": "élément Wikidata Q11483042 : « gare ferroviaire japonaise »"
+   },
+   {
+    "objet": "Jagiroad (IN)",
+    "detail": "élément Wikidata Q31297029 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Yenugonda (IN)",
+    "detail": "élément Wikidata Q63371340 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Lāwa Sardārgarh (IN)",
+    "detail": "élément Wikidata Q63358093 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Lonand (IN)",
+    "detail": "élément Wikidata Q63355235 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Maijdi (BD)",
+    "detail": "élément Wikidata Q60454841 : « gare ferroviaire bangladaise »"
+   },
+   {
+    "objet": "Mūllānpur (IN)",
+    "detail": "élément Wikidata Q63356727 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Pālaiyam (IN)",
+    "detail": "élément Wikidata Q55628428 : « gare ferroviaire indienne »"
+   },
+   {
+    "objet": "Vaithīsvarankoil (IN)",
+    "detail": "élément Wikidata Q63355645 : « gare ferroviaire indienne »"
+   }
+  ],
+  "encyclopedie": [
+   {
+    "objet": "Calle Blancos (CR)",
+    "detail": "altitude impossible pour une ville : 83829 m"
+   },
+   {
+    "objet": "Cholpon-Ata (KG)",
+    "detail": "altitude impossible pour une ville : 5359 m"
+   },
+   {
+    "objet": "Linden (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Al-Khārijah (EG)",
+    "detail": "superficie impossible : 440098.0 km²"
+   },
+   {
+    "objet": "Blaine (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Maplewood (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Fairfield (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Terny (UA)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Muchkapskiy (RU)",
+    "detail": "superficie impossible : -111.0 km²"
+   },
+   {
+    "objet": "North Ridgeville (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Nagqu (CN)",
+    "detail": "superficie impossible : 450537.0 km²"
+   },
+   {
+    "objet": "Rocky Mount (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Chitral (PK)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Slavyansk-na-Kubani (RU)",
+    "detail": "superficie impossible : -43.5 km²"
+   },
+   {
+    "objet": "Red Chute (US)",
+    "detail": "altitude impossible pour une ville : 6492 m"
+   },
+   {
+    "objet": "Muhanga (RW)",
+    "detail": "altitude impossible pour une ville : 5945 m"
+   },
+   {
+    "objet": "Concord (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Leme (BR)",
+    "detail": "superficie impossible : 402871.0 km²"
+   },
+   {
+    "objet": "Franklin (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Saco (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Gare (FR)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Deer Park (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Sunāmganj (BD)",
+    "detail": "superficie impossible : 931246.0 km²"
+   },
+   {
+    "objet": "Svyatoshyn (UA)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "North Royalton (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Pirojpur (BD)",
+    "detail": "superficie impossible : 315752.0 km²"
+   },
+   {
+    "objet": "Agawam (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Tutong (BN)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Dearborn Heights (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Tabount (MA)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Gitarama (RW)",
+    "detail": "altitude impossible pour une ville : 5945 m"
+   },
+   {
+    "objet": "Belousovo (RU)",
+    "detail": "superficie impossible : -1196.0 km²"
+   },
+   {
+    "objet": "Başkale (TR)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "La Rinconada (PE)",
+    "detail": "altitude impossible pour une ville : 5300 m"
+   },
+   {
+    "objet": "Cité Soleil (HT)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Fairborn (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Dehaq (IR)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "South Portland (US)",
+    "detail": "superficie impossible : 0.0 km²"
+   },
+   {
+    "objet": "Nandi Hills (KE)",
+    "detail": "altitude impossible pour une ville : 6716 m"
+   }
+  ],
+  "encyclopedie_sans_article": [
+   {
+    "objet": "Puyang (CN)",
+    "detail": "3 590 000 habitants  élément Wikidata Q14267291 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Tangshan (CN)",
+    "detail": "3 372 102 habitants  élément Wikidata Q28795216 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Ordos (CN)",
+    "detail": "2 153 638 habitants  élément Wikidata Q28826399 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Al Mawşil al Jadīdah (IQ)",
+    "detail": "2 065 597 habitants  élément Wikidata Q26840649 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kallakurichi (IN)",
+    "detail": "1 682 687 habitants  élément Wikidata Q2308206 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Suzhou (CN)",
+    "detail": "1 647 642 habitants  élément Wikidata Q28795183 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Cần Thơ (VN)",
+    "detail": "1 507 187 habitants  élément Wikidata Q11840144 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Guankou (CN)",
+    "detail": "1 380 000 habitants  élément Wikidata Q10893880 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Najafgarh (IN)",
+    "detail": "1 365 000 habitants  élément Wikidata Q6959903 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Pimpri (IN)",
+    "detail": "1 284 606 habitants  élément Wikidata Q11941642 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Budta (PH)",
+    "detail": "1 273 715 habitants  élément Wikidata Q31515760 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Port-au-Prince (HT)",
+    "detail": "1 234 742 habitants  élément Wikidata Q33707894 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Gustavo Adolfo Madero (MX)",
+    "detail": "1 185 772 habitants  élément Wikidata Q20144006 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Malingao (PH)",
+    "detail": "1 121 974 habitants  élément Wikidata Q31812179 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Teni (IN)",
+    "detail": "1 034 724 habitants  élément Wikidata Q26780094 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "1 000 000 habitants  élément Wikidata Q26793755 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Dongying (CN)",
+    "detail": "998 968 habitants  élément Wikidata Q14748782 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Sulţānah (SA)",
+    "detail": "946 697 habitants  élément Wikidata Q7636782 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Mulenvos (AO)",
+    "detail": "882 014 habitants  élément Wikidata Q135250830 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Wanxian (CN)",
+    "detail": "859 662 habitants  élément Wikidata Q9378711 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kanayannur (IN)",
+    "detail": "851 406 habitants  élément Wikidata Q6360857 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kampung Baru Subang (MY)",
+    "detail": "833 571 habitants  élément Wikidata Q33450445 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Bhayandar (IN)",
+    "detail": "809 378 habitants  élément Wikidata Q4901615 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Narela (IN)",
+    "detail": "800 000 habitants  élément Wikidata Q6965751 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kikolo (AO)",
+    "detail": "728 205 habitants  élément Wikidata Q18469021 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Maianga (AO)",
+    "detail": "727 681 habitants  élément Wikidata Q985130 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Aihara (JP)",
+    "detail": "725 493 habitants  élément Wikidata Q11581923 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Santo Domingo Oeste (DO)",
+    "detail": "701 269 habitants  élément Wikidata Q3949488 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Changzhi (CN)",
+    "detail": "699 514 habitants  élément Wikidata Q28804534 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Changsha (CN)",
+    "detail": "688 242 habitants  élément Wikidata Q14372478 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Hlaingthaya (MM)",
+    "detail": "687 867 habitants  élément Wikidata Q5873484 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "E’zhou (CN)",
+    "detail": "668 727 habitants  élément Wikidata Q31855131 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Madīnat an Naşr (EG)",
+    "detail": "668 413 habitants  élément Wikidata Q1309979 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Camama (AO)",
+    "detail": "667 094 habitants  élément Wikidata Q9675019 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Jājmau (IN)",
+    "detail": "652 831 habitants  élément Wikidata Q6124373 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Calumbo (AO)",
+    "detail": "652 270 habitants  élément Wikidata Q9674755 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Hoji ya Henda (AO)",
+    "detail": "642 050 habitants  élément Wikidata Q31075278 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "New South Memphis (US)",
+    "detail": "641 608 habitants  élément Wikidata Q49005943 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Panshan (CN)",
+    "detail": "625 040 habitants  élément Wikidata Q28804890 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Borivli (IN)",
+    "detail": "609 617 habitants  élément Wikidata Q4945504 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Bukit Rahman Putra (MY)",
+    "detail": "607 000 habitants  élément Wikidata Q4986949 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Jhang Sadr (PK)",
+    "detail": "606 533 habitants  élément Wikidata Q6190853 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Pallabi (BD)",
+    "detail": "597 574 habitants  élément Wikidata Q87790875 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Pelentong (MY)",
+    "detail": "583 640 habitants  élément Wikidata Q7204554 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Iskandar Puteri (MY)",
+    "detail": "575 977 habitants  élément Wikidata Q4650216 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Ajegunle (NG)",
+    "detail": "550 000 habitants  élément Wikidata Q4699703 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kota Kuala Muda (MY)",
+    "detail": "544 984 habitants  élément Wikidata Q6433806 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Pasir Gudang (MY)",
+    "detail": "534 659 habitants  élément Wikidata Q1018693 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Mukim Pulai (MY)",
+    "detail": "505 661 habitants  élément Wikidata Q61085248 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Karol Bāgh (IN)",
+    "detail": "505 241 habitants  élément Wikidata Q13641055 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kota Damansara (MY)",
+    "detail": "500 000 habitants  élément Wikidata Q6433791 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Talatona (AO)",
+    "detail": "500 000 habitants  élément Wikidata Q60999936 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Hecun (CN)",
+    "detail": "494 412 habitants  élément Wikidata Q28798588 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Jardim Presidente Dutra (BR)",
+    "detail": "465 467 habitants  élément Wikidata Q63256640 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Ikare (NG)",
+    "detail": "465 000 habitants  élément Wikidata Q3320803 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kira (UG)",
+    "detail": "462 900 habitants  élément Wikidata Q966819 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Mansilingan (PH)",
+    "detail": "454 150 habitants  élément Wikidata Q31812266 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Kahama (TZ)",
+    "detail": "453 654 habitants  élément Wikidata Q6346798 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Buenaventura (CO)",
+    "detail": "432 385 habitants  élément Wikidata Q23696464 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   },
+   {
+    "objet": "Tando Bago (PK)",
+    "detail": "426 535 habitants  élément Wikidata Q7682466 sans article Wikipédia en français (rien de cet élément n'est affiché : masqué par build.py)"
+   }
+  ],
+  "histoires_dates": [
+   {
+    "objet": "Sam'al (Q1039186)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Philippéion (Q3396766)",
+    "detail": "creation = 338 alors que le texte dit « 338 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Atlit Yam (Q2896085)",
+    "detail": "creation dans le futur : 6900"
+   },
+   {
+    "objet": "Ours noir d'Amérique (Q122783)",
+    "detail": "debut dans le futur : 2600"
+   },
+   {
+    "objet": "Temples mégalithiques de Malte (Q753383)",
+    "detail": "creation dans le futur : 3600"
+   },
+   {
+    "objet": "Qumrân (Q223399)",
+    "detail": "creation = 104 alors que le texte dit « 104 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Ur (Mésopotamie) (Q5699)",
+    "detail": "creation dans le futur : 3800"
+   },
+   {
+    "objet": "Léonidaion (Q3271682)",
+    "detail": "creation = 330 alors que le texte dit « 330 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q1673859 (Q1673859)",
+    "detail": "creation dans le futur : 6980"
+   },
+   {
+    "objet": "Mammouth laineux (Q3699044)",
+    "detail": "debut dans le futur : 4000"
+   },
+   {
+    "objet": "Pont d'Aël (Q844246)",
+    "detail": "creation = 3 alors que le texte dit « 3 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q880846 (Q880846)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Ebla (Q5743)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Megiddo (Q208379)",
+    "detail": "creation = 7000 alors que le texte dit « 7000 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Troie (Q22647)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Yack (Q26547)",
+    "detail": "debut dans le futur : 5000"
+   },
+   {
+    "objet": "Mont Kaimon (Q713847)",
+    "detail": "creation dans le futur : 2400"
+   },
+   {
+    "objet": "Grotte Franchthi (Q1441331)",
+    "detail": "creation dans le futur : 3800"
+   },
+   {
+    "objet": "Abu Salabikh (Q195128)",
+    "detail": "creation dans le futur : 3400"
+   },
+   {
+    "objet": "Temple de Cérès (Paestum) (Q3983228)",
+    "detail": "creation = 500 alors que le texte dit « 500 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q4221865 (Q4221865)",
+    "detail": "creation dans le futur : 8000"
+   },
+   {
+    "objet": "IIIe dynastie égyptienne (Q220276)",
+    "detail": "creation dans le futur : 2686"
+   },
+   {
+    "objet": "Q1440021 (Q1440021)",
+    "detail": "creation dans le futur : 2750"
+   },
+   {
+    "objet": "Pyramide rhomboïdale (Q459608)",
+    "detail": "creation dans le futur : 2700"
+   },
+   {
+    "objet": "Forum de César (Q856968)",
+    "detail": "creation = 46 alors que le texte dit « 46 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Lycée (école philosophique) (Q1160664)",
+    "detail": "creation = 335 alors que le texte dit « 335 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Piédestal d'Agrippa (Q16327864)",
+    "detail": "creation = 178 alors que le texte dit « 178 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q6517664 (Q6517664)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Tapir (Q128001)",
+    "detail": "debut dans le futur : 5500"
+   },
+   {
+    "objet": "Pyramide d'Ounas (Q1478801)",
+    "detail": "creation dans le futur : 2360"
+   },
+   {
+    "objet": "Vinča-Belo brdo (Q3560333)",
+    "detail": "creation dans le futur : 5700"
+   },
+   {
+    "objet": "Ara Pacis (Q623612)",
+    "detail": "creation = 9 alors que le texte dit « 9 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Bab edh-Dhra (Q797529)",
+    "detail": "creation dans le futur : 3500"
+   },
+   {
+    "objet": "Q1780329 (Q1780329)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Cromlech de Guadalperal (Q20170929)",
+    "detail": "creation dans le futur : 4000"
+   },
+   {
+    "objet": "Temple de Xrobb l-Għaġin (Q20949769)",
+    "detail": "creation dans le futur : 4000"
+   },
+   {
+    "objet": "Géoglyphes de Nazca (Q2620036)",
+    "detail": "creation = 200 alors que le texte dit « 200 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Silbury Hill (Q225896)",
+    "detail": "creation dans le futur : 2390"
+   },
+   {
+    "objet": "Ġgantija (Q216862)",
+    "detail": "creation dans le futur : 3600"
+   },
+   {
+    "objet": "Condor des Andes (Q170598)",
+    "detail": "debut dans le futur : 2600"
+   },
+   {
+    "objet": "Complexe funéraire de Djéser (Q192418)",
+    "detail": "creation dans le futur : 2640"
+   },
+   {
+    "objet": "Etna (Q16990)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Q106987190 (Q106987190)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Brú na Bóinne (Q339489)",
+    "detail": "creation dans le futur : 3500"
+   },
+   {
+    "objet": "Musée d'Ennigaldi-Nanna (Q3014063)",
+    "detail": "creation = 530 alors que le texte dit « 530 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Basilique Æmilia (Q522924)",
+    "detail": "creation = 179 alors que le texte dit « 179 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q7494260 (Q7494260)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Théâtre de Pompée (Q944814)",
+    "detail": "creation = 55 alors que le texte dit « 55 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Q1784571 (Q1784571)",
+    "detail": "creation dans le futur : 3500"
+   },
+   {
+    "objet": "Q85783961 (Q85783961)",
+    "detail": "creation dans le futur : 3000"
+   },
+   {
+    "objet": "Grotte d'Altamira (Q133575)",
+    "detail": "creation dans le futur : 3500"
+   },
+   {
+    "objet": "Gilgal I (Q5561775)",
+    "detail": "creation dans le futur : 9300"
+   },
+   {
+    "objet": "Kish (Mésopotamie) (Q132272)",
+    "detail": "creation dans le futur : 3100"
+   },
+   {
+    "objet": "Orang-outan de Bornéo (Q599672)",
+    "detail": "debut dans le futur : 4000"
+   },
+   {
+    "objet": "Temple de Vénus Genitrix (Q2459870)",
+    "detail": "creation = 46 alors que le texte dit « 46 av. J.-C. » (signe moins rétabli par build.py)"
+   },
+   {
+    "objet": "Pyramide de Khéops (Q37200)",
+    "detail": "creation dans le futur : 2560"
+   },
+   {
+    "objet": "Pyramide rouge (Q135332)",
+    "detail": "creation dans le futur : 2590"
+   },
+   {
+    "objet": "Qatna (Q630734)",
+    "detail": "creation dans le futur : 3300"
+   },
+   {
+    "objet": "Anshan (Élam) (Q569107)",
+    "detail": "creation dans le futur : 4000"
+   },
+   {
+    "objet": "Pedrafita do Casal (Q25509639)",
+    "detail": "creation dans le futur : 3500"
+   }
+  ],
+  "histoires_chiffres": [
+   {
+    "objet": "Q131287786 (Q131287786)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q133543186 (Q133543186)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874786 (Q134874786)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874805 (Q134874805)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874766 (Q134874766)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874866 (Q134874866)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q111737685 (Q111737685)",
+    "detail": "hauteur impossible : 0.37"
+   },
+   {
+    "objet": "Q133542785 (Q133542785)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "U Thant Island (Q933185)",
+    "detail": "visiteurs_an impossible : 0"
+   },
+   {
+    "objet": "Q134874785 (Q134874785)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142370385 (Q142370385)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q123687883 (Q123687883)",
+    "detail": "hauteur impossible : 0.47"
+   },
+   {
+    "objet": "Q142259283 (Q142259283)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q55197083 (Q55197083)",
+    "detail": "visiteurs_an impossible : 0"
+   },
+   {
+    "objet": "Q134874783 (Q134874783)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q133760202 (Q133760202)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q55375602 (Q55375602)",
+    "detail": "visiteurs_an impossible : 0"
+   },
+   {
+    "objet": "Q69570802 (Q69570802)",
+    "detail": "hauteur impossible : 0.0"
+   },
+   {
+    "objet": "Q134874802 (Q134874802)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q106136899 (Q106136899)",
+    "detail": "hauteur impossible : 25800.0"
+   },
+   {
+    "objet": "Q110824899 (Q110824899)",
+    "detail": "hauteur impossible : 0.45"
+   },
+   {
+    "objet": "Stonewall National Monument (Q24799699)",
+    "detail": "visiteurs_an impossible : 0"
+   },
+   {
+    "objet": "Q69570799 (Q69570799)",
+    "detail": "hauteur impossible : 0.0"
+   },
+   {
+    "objet": "Q134874799 (Q134874799)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q60677745 (Q60677745)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874745 (Q134874745)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142308845 (Q142308845)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Golfe du Bengale (Q38684)",
+    "detail": "superficie impossible : 2172000000000.0"
+   },
+   {
+    "objet": "Q134874784 (Q134874784)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142347084 (Q142347084)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q133752582 (Q133752582)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874782 (Q134874782)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q61409523 (Q61409523)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874823 (Q134874823)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874787 (Q134874787)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q106568506 (Q106568506)",
+    "detail": "superficie impossible : 0.0"
+   },
+   {
+    "objet": "Q123052306 (Q123052306)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874806 (Q134874806)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142319906 (Q142319906)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Place de la Liberté (Taipei) (Q6541958)",
+    "detail": "superficie impossible : 25000000000000.0"
+   },
+   {
+    "objet": "Q106599158 (Q106599158)",
+    "detail": "hauteur impossible : 0.32"
+   },
+   {
+    "objet": "Q12757258 (Q12757258)",
+    "detail": "superficie impossible : 0.0"
+   },
+   {
+    "objet": "Q5526958 (Q5526958)",
+    "detail": "superficie impossible : 0.0"
+   },
+   {
+    "objet": "Q134874758 (Q134874758)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874858 (Q134874858)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q106569859 (Q106569859)",
+    "detail": "superficie impossible : 0.0"
+   },
+   {
+    "objet": "Q134874759 (Q134874759)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874859 (Q134874859)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142347059 (Q142347059)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q133816744 (Q133816744)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874844 (Q134874844)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q106568951 (Q106568951)",
+    "detail": "superficie impossible : 0.0"
+   },
+   {
+    "objet": "Q134874751 (Q134874751)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874851 (Q134874851)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q61054646 (Q61054646)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874746 (Q134874746)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142319846 (Q142319846)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q134874846 (Q134874846)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q140306143 (Q140306143)",
+    "detail": "hauteur impossible : 0.1"
+   },
+   {
+    "objet": "Q142259343 (Q142259343)",
+    "detail": "hauteur impossible : 0.1"
+   }
+  ],
+  "histoires_biographies": [
+   {
+    "objet": "Henri Rousseau (Q156386)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Henrik Wergeland (Q351705)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Bjørnstjerne Bjørnson (Q46405)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Wilhelm Emmanuel von Ketteler (Q626805)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Simón Bolívar (Q8605)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Alexandre de Serpa Pinto (Q921705)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Santiago Casares Quiroga (Q186666)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Alejo Carpentier (Q216466)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "José Martí (Q103285)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Charles Aznavour (Q1785)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Vissarion Belinski (Q192885)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Eivind Berggrav (Q255085)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Joseíto Fernández (Q3079985)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Józef Piłsudski (Q885)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jean Bosco (Q146183)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Anne Frank (Q4583)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Tenji (empereur) (Q314802)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "John A. Macdonald (Q128702)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Armand Jean du Plessis de Richelieu (Q26702)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Zog Ier (Q60699)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Stephen Boyd (Q683299)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "François Athanase Charette de La Contrie (Q1292599)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Muslim Magomayev (Q558799)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Roh Moo-hyun (Q14345)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Elefthérios Venizélos (Q205545)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Gaspard de Bernard de Marigny (Q1344045)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ferdinand Augustin Hallerstein (Q11884)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Toto Bissainthe (Q2188782)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Miguel de Cervantes (Q5682)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Constantin Rokossovski (Q40482)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Enrique Angelelli (Q372423)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Vital Alsar (Q7936723)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Petko Slaveykov (Q1256887)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Edvard Munch (Q41406)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Billy Bishop (Q2035406)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Taras Chevtchenko (Q134958)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Eloy Alfaro (Q378158)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jacques Demy (Q312258)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Heorhiy Kirpa (Q1349059)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ignacio Piñeiro (Q3099359)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jean de Cronstadt (Q561659)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jan Arnošt Smoler (Q65559)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Rubén González (pianiste) (Q458251)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Johann Gottfried Seume (Q77451)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ja'far al-Sâdiq (Q170046)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "George Henry Lewes (Q1275943)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ismaïl ben Chérif (Q276938)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Juan Bautista Alberdi (Q722738)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Salvatore Quasimodo (Q83038)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jean-Jacques Laffont (Q1005479)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Tadeusz Kościuszko (Q191479)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Pascal Laporte (Q3367479)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ferdinand Verbiest (Q378277)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Wincenty Witos (Q540177)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Georges Enesco (Q77177)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Jawaharlal Nehru (Q1047)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Franco Battiato (Q25147)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Ebrahim Raïssi (Q5947347)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Stepan Makarov (Q315847)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   },
+   {
+    "objet": "Rûmî (Q43347)",
+    "detail": "biographie d'une personne prise pour l'histoire d'un lieu (écartée par build.py)"
+   }
+  ],
+  "liens_casses": [
+   {
+    "objet": "113610 liens",
+    "detail": "liens morts masqués sur le site (ex. http://www.rbge.org.uk/the-gardens/edinburgh/visitor-information, code 404)"
+   }
+  ],
+  "pratique": [
+   {
+    "objet": "AQ",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "BV",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "HM",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "AN",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "GS",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   },
+   {
+    "objet": "IO",
+    "detail": "aucun type de prise électrique connu (rien n'est affiché : masqué)"
+   }
+  ],
+  "formalites": [
+   {
+    "objet": "AS",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "AW",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "AX",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "BM",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "BQ",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "CK",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "CW",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "EH",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "FO",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "GG",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "GI",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "GL",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "GU",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "IM",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "JE",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "KY",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "MP",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "PR",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "SH",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "SX",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "TC",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "VG",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   },
+   {
+    "objet": "VI",
+    "detail": "absent de la source : règles du pays de rattachement ou renvoi aux Conseils aux voyageurs (réparé par build.py)"
+   }
+  ],
+  "liens_mal_formes": [
+   {
+    "objet": "Banyoles (ES)",
+    "detail": "« Alberg de Banyoles » : adresse web « info@albergdebanyoles.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Nookat (KG)",
+    "detail": "« 777 Кафе » : adresse web « KAFE777S » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Cerro (CU)",
+    "detail": "« CJLdelivery » : adresse web « http://www.Instagram.con/CJL Delivery » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Cerro (CU)",
+    "detail": "« Casa Verde » : adresse web « WWW. casaverde-havanna-kuba.de » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Cerro (CU)",
+    "detail": "« Casa YUBANA » : adresse web « http://www.Casa Yubana La Habana Cuba » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Cerro (CU)",
+    "detail": "« Mercedes y Rolando » : adresse web « http://www.tripavisor.es Hospedaje Mercedes & Rolando » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Masindi (UG)",
+    "detail": "« Tot Guest House » : adresse web « http://www tot.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Torzhok (RU)",
+    "detail": "« Зыбучие пески » : adresse web « зыбучиепески.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Kotel’niki (RU)",
+    "detail": "« CornerPub » : adresse web « https://www. instagram.com/corner.dzr » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Kotel’niki (RU)",
+    "detail": "« Дом суши и пиццы » : adresse web « дом-суши.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Blécherette (CH)",
+    "detail": "« Mounira par Man'ouchy » : adresse web « https:\\\\www.mounira.ch » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Gol’yanovo (RU)",
+    "detail": "« Унаги » : adresse web « унаги.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Bombay (IN)",
+    "detail": "« The Dream Cafe » : adresse web « the dream cafe.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Bombay (IN)",
+    "detail": "« vidhi' » : adresse web « https:\\\\vidhi'.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Bombay (IN)",
+    "detail": "« cafe coffee » : adresse web « coffee » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Katmandou (NP)",
+    "detail": "« Un Dia Blanco Eco Guest House » : adresse web « Look in booking.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Katmandou (NP)",
+    "detail": "« Loving heart » : adresse web « http://Check deze geweldige plek op HappyCow! https://www.happycow.net/reviews/l » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "« chocolate caffe » : adresse web « hejdhfdguh/fd/kli » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "« Red Coffee Shop » : adresse web « https//redcoffee.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "« Good Luck Snacks » : adresse web « 097663 13281 » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "« choclate caffe » : adresse web « http//www.com caffe » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Shivaji Nagar (IN)",
+    "detail": "« yuvi and akaza » : adresse web « yuvikolarresto@gmail.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zürich (Kreis 7) / Witikon (CH)",
+    "detail": "« Dr. med. R. Müller » : adresse web « https://0443800555 » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Posorja (EC)",
+    "detail": "« comid manabita » : adresse web « no tine » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zagoryanskiy (RU)",
+    "detail": "« Щёлковская районная больница №2 » : adresse web « щрб2.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Cincinnati (US)",
+    "detail": "« 12th St. Pilates » : adresse web « https://12thstreetpilates » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Sapporo (JP)",
+    "detail": "« ピーナッツ薬局 » : adresse web « do=2016&chosano=1&kikancd=7013009310 » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Stonehouse (GB)",
+    "detail": "« SIX Bath Road » : adresse web « sixbathroadtakeaway » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Oberwil (CH)",
+    "detail": "« Traube » : adresse web « www-Restaurant Zur » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Tula (RU)",
+    "detail": "« Квалитет » : adresse web « стоматология-квалитет.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Tula (RU)",
+    "detail": "« Три Толстяка » : adresse web « 3толстяка71.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Tula (RU)",
+    "detail": "« Федерация регби Тульской области » : adresse web « http://\nhttps://m.vk.com/rugbytula71 » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Figueres (ES)",
+    "detail": "« Hotel Figueres Parc » : adresse web « Hotel Figueres Parc » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Therwil (CH)",
+    "detail": "« Traube » : adresse web « www-Restaurant Zur » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Basavilbaso (AR)",
+    "detail": "« El Almacén de Hilda » : adresse web « @elalmacendehilda » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Saint-Pierre-du-Mont (FR)",
+    "detail": "« Chez Fabien Bar à fromages » : adresse web « lacremeriedefabien@outlook.fr » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zhulebino (RU)",
+    "detail": "« Дом суши и пиццы » : adresse web « дом-суши.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zhulebino (RU)",
+    "detail": "« Поликлиника №224 » : adresse web « http:// https://share.google/c3u51ylTYRmXsbMas » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zürich (Kreis 11) (CH)",
+    "detail": "« Pathologie Institut Enge » : adresse web « zytologie@patho.ch » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Coburg (DE)",
+    "detail": "« Toilettes publiques » : adresse web « http://gis.coburg.de/MedienExtern/Dokumente/Barrierefreiheit/Stadthaus.jpg\" Barr » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Prilly (CH)",
+    "detail": "« Mounira par Man'ouchy » : adresse web « https:\\\\www.mounira.ch » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Genève (CH)",
+    "detail": "« Impact Hub, Maison de l'Avenir » : adresse web « https://geneva.impacthub.net, https://evenements.geneve.ch/maisondelavenir/ » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Renens (CH)",
+    "detail": "« Mounira par Man'ouchy » : adresse web « https:\\\\www.mounira.ch » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Nagornyy (RU)",
+    "detail": "« Улыбка столицы » : adresse web « улыбкастолицы.рф » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Moabit (DE)",
+    "detail": "« Mav Blueberry Cafe » : adresse web « https://www.bluberi.de/  :führt nur zu lieferando » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Nishina (JP)",
+    "detail": "« 堂ヶ島ニュー銀水 » : adresse web « https://www.dougashima-newginsui.jp/\t,https://www.dougashima-newginsui.jp/en/ » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Milford (US)",
+    "detail": "« Milano's Pizza » : adresse web « heziobrz@gmail.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Milford (US)",
+    "detail": "« Fitlab » : adresse web « customerservice@fitlab.bz » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Tortosa (ES)",
+    "detail": "« Castell d'Amposta » : adresse web « http://www.castillosnet.org/espana/informacion.php?ref=T-CAS-103&seo=Castillo de » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Grassau (DE)",
+    "detail": "« Hochfelln » : adresse web « hhttps://www.hochfellnseilbahn.de/ » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Trat (TH)",
+    "detail": "« เช้าเส้นเย็นเต็ก » : adresse web « n_emt12@hotmail.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Traunstein (DE)",
+    "detail": "« Hochfelln » : adresse web « hhttps://www.hochfellnseilbahn.de/ » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Babati (TZ)",
+    "detail": "« Mwananchi health centre » : adresse web « http://www mwananchi.com » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Zschopau (DE)",
+    "detail": "« Kreiskrankenhaus Zschopau » : adresse web « Erzgebirgsklinikum gGmbH » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Mount Airy (US)",
+    "detail": "« Biscuitville » : adresse web « https://biscuitville » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Sari (IR)",
+    "detail": "« ساندویچ سرد تپل و مپل » : adresse web « @topolmopol.sari » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Sari (IR)",
+    "detail": "« باشگاه بدنسازی تهمتن » : adresse web « https://@tahamtan_sari » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Beskidzkie (PL)",
+    "detail": "« Barometr » : adresse web « http://www.barometrcoffeeandbar.pl www.coffeespeciality.pl » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Bielsko-Biala (PL)",
+    "detail": "« Barometr » : adresse web « http://www.barometrcoffeeandbar.pl www.coffeespeciality.pl » (lien masqué par build.py)"
+   },
+   {
+    "objet": "Tra Que Vegetable Village (VN)",
+    "detail": "« An Bang beach village » : adresse web « http://www anbangbeachvillage.com » (lien masqué par build.py)"
+   }
+  ],
+  "lieux_trop_loin": [
+   {
+    "objet": "New York (US)",
+    "detail": "« Long Path » à 160 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Abou Dabi (AE)",
+    "detail": "« Golfe Persique » à 408 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Lima (PE)",
+    "detail": "« Qhapaq Ñan » à 484 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Saint-Pétersbourg (RU)",
+    "detail": "« Golfe de Finlande » à 220 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Vienne (AT)",
+    "detail": "« Nationalpark Donau-Auen » à 27 km du centre (rayon 7.7 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Vienne (AT)",
+    "detail": "« Nordalpenweg 01 » à 261 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Vienne (AT)",
+    "detail": "« Zentralalpenweg 02 » à 247 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Vienne (AT)",
+    "detail": "« Jakobsweg Österreich » à 251 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Vienne (AT)",
+    "detail": "« Cesta hrdinov SNP » à 228 km du centre (rayon 50 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Le Cap (ZA)",
+    "detail": "« Cape Floral Region Protected Areas » à 323 km du centre (rayon 11.2 km ; écarté par build.py)"
+   },
+   {
+    "objet": "Pékin (CN)",
+    "detail": "« Grande Muraille » à 877 km du centre (rayon 50 km ; écarté par build.py)"
+   }
+  ],
+  "questions": [
+   {
+    "objet": "quel temps faisait-il à New York le 1er décembre 2026 ?",
+    "detail": "réponse sans « 1er décembre 2026 / °C » : New York · États-Unis Lecture des archives météo…"
+   },
+   {
+    "objet": "séismes à Tokyo",
+    "detail": "réponse sans « USGS / Tokyo » : New York · États-Unis Le temps à New York le 1er décembre 2026 : Température : 5 à 9 °C Pas de pluie Archives du guide, relevés gardés depuis le 1er janvier 202"
+   }
+  ]
+ },
+ "taux_change": {
+  "USD": 1.082,
+  "JPY": 174.42,
+  "CZK": 24.495,
+  "DKK": 7.4751,
+  "GBP": 0.83505,
+  "HUF": 368.43,
+  "PLN": 4.4675,
+  "RON": 5.3491,
+  "SEK": 11.2785,
+  "CHF": 0.9297,
+  "ISK": 136.8,
+  "NOK": 10.726,
+  "TRY": 55.4064,
+  "AUD": 1.6561,
+  "BRL": 6.2078,
+  "CAD": 1.5524,
+  "CNY": 7.2284,
+  "HKD": 8.4751,
+  "IDR": 19898.95,
+  "ILS": 3.5935,
+  "INR": 100.004,
+  "KRW": 1434.19,
+  "MXN": 21.5423,
+  "MYR": 4.5152,
+  "NZD": 2.0065,
+  "PHP": 69.292,
+  "SGD": 1.4024,
+  "THB": 36.745,
+  "ZAR": 18.9058
+ },
+ "etat": "ok",
+ "dernier_passage": "2026-12-12T14:53:54Z"
+}
