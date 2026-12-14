@@ -117,6 +117,60 @@
     return texte;
   }
 
+  // Ciel de nuit (14/12/2026) : phases de la lune, calcul astronomique dans le navigateur (Meeus, chap. 49 ; à quelques minutes près), 0 octet de données
+  function phaseLune(k) {  // k entier : nouvelle lune ; k + 0,5 : pleine lune → jour julien (UTC à une minute près)
+    var R = Math.PI / 180, T = k / 1236.85, E = 1 - 0.002516 * T;
+    var M = (2.5534 + 29.1053567 * k) * R, Mp = (201.5643 + 385.81693528 * k) * R, F = (160.7108 + 390.67050284 * k) * R, Om = (124.7746 - 1.56375588 * k) * R;
+    var pl = k % 1 !== 0, s = Math.sin;
+    return 2451550.09766 + 29.530588861 * k + 0.00015437 * T * T
+      + (pl ? -0.40614 : -0.4072) * s(Mp) + (pl ? 0.17302 : 0.17241) * E * s(M) + (pl ? 0.01614 : 0.01608) * s(2 * Mp) + (pl ? 0.01043 : 0.01039) * s(2 * F)
+      + (pl ? 0.00734 : 0.00739) * E * s(Mp - M) - (pl ? 0.00515 : 0.00514) * E * s(Mp + M) + (pl ? 0.00209 : 0.00208) * E * E * s(2 * M)
+      - 0.00111 * s(Mp - 2 * F) - 0.00057 * s(Mp + 2 * F) + 0.00056 * E * s(2 * Mp + M) - 0.00042 * s(3 * Mp) - 0.00017 * s(Om) - 0.0008 / 864;  // dernière constante : ΔT ≈ 70 s
+  }
+  function luneQ(q0) {  // question sur la lune ou le ciel de nuit (avant les lieux : un bar « La Pleine Lune » ne doit pas voler la réponse)
+    var q = ' ' + norm(q0) + ' ';
+    return /( lunes? |pleine lune|nouvelle lune|lunaire|sans lune|nuit noire|ciel noir|voir les etoiles|observer (les etoiles|le ciel)|etoiles? filantes?|perseides?|geminides?|voie lactee)/.test(q) && !/lune de miel/.test(q);
+  }
+  function lune(d, mois, q) {
+    var jd = function (t) { return t / 864e5 + 2440587.5; }, ms = function (j) { return (j - 2440587.5) * 864e5; };
+    var jq = (q || '').match(/\b(1er|[0-9]{1,2}) (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)\b/);
+    var jour = jq ? (jq[1] === '1er' ? 1 : +jq[1]) : 0, n0 = new Date();
+    if (jq) mois = MOIS.indexOf(jq[2]);
+    if (/(perseide|etoiles? filantes?)/.test(q || '') && mois < 0) { mois = 7; jour = 12; }
+    if (/geminide/.test(q || '') && mois < 0) { mois = 11; jour = 14; }
+    if (jour > 31) jour = 0;
+    var an = mois < 0 ? n0.getFullYear() : n0.getFullYear() + (mois < n0.getMonth() || (mois === n0.getMonth() && jour && jour < n0.getDate()) ? 1 : 0);
+    var date = function (j, h) { return new Intl.DateTimeFormat('fr-FR', h ? { timeZone: d.fuseau, weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' } : { timeZone: d.fuseau, weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(ms(j))); };
+    var t = mois < 0 ? Date.now() : Date.UTC(an, mois, jour || 1, 22) - d.lon / 15 * 36e5;  // vers 22 h, heure solaire locale
+    var k = Math.floor((jd(t) - 2451550.09766) / 29.530588861) - 1;
+    while (phaseLune(k + 1) <= jd(t)) k++;
+    var nl = phaseLune(k), pl = phaseLune(k + 0.5), nl2 = phaseLune(k + 1), pl2 = phaseLune(k + 1.5), j = jd(t);
+    var fr = (j - nl) / (nl2 - nl), ecl = Math.round((1 - Math.cos(2 * Math.PI * fr)) / 2 * 100);
+    var nom = j - nl < 1 || nl2 - j < 1 ? 'nouvelle lune (invisible)' : Math.abs(j - pl) < 1 ? 'pleine lune' : fr < 0.23 ? 'premier croissant' : fr < 0.27 ? 'premier quartier' : j < pl ? 'gibbeuse croissante' : fr < 0.73 ? 'gibbeuse décroissante' : fr < 0.77 ? 'dernier quartier' : 'dernier croissant';
+    var dit = mois < 0 ? 'En ce moment' : jour ? 'Le ' + (jour === 1 ? '1er' : jour) + ' ' + MOIS_AFF[mois] + ' ' + an + ' au soir' : 'Début ' + MOIS_AFF[mois] + ' ' + an;
+    var texte = dit + ' ' + aV(d.nom) + ', la lune est <b>' + nom + '</b>, éclairée à ' + ecl + ' %.';
+    if (mois > -1 && !jour) {  // « pleine lune en août » : toutes les phases du mois cité
+      var pls = [], nls = [];
+      for (var i = -1; i < 3; i++) {
+        var a1 = phaseLune(k + i + 0.5), a2 = phaseLune(k + i);
+        [[a1, pls], [a2, nls]].forEach(function (x) { var dd = new Date(ms(x[0]) + 0); var mm = +new Intl.DateTimeFormat('en-US', { timeZone: d.fuseau, month: 'numeric' }).format(dd) - 1; if (mm === mois && x[1].indexOf(x[0]) < 0) x[1].push(x[0]); });
+      }
+      texte = 'En ' + MOIS_AFF[mois] + ' ' + an + ' ' + aV(d.nom) + ' : pleine lune ' + (pls.length ? pls.map(function (x) { return 'le <b>' + date(x, 1) + '</b>'; }).join(' et ') : 'aucune ce mois-là')
+        + ' ; nouvelle lune ' + (nls.length ? nls.map(function (x) { return 'le <b>' + date(x, 1) + '</b>'; }).join(' et ') : 'aucune ce mois-là') + ' (heure locale).';
+    } else {
+      var proPl = pl > j ? pl : pl2;
+      texte += ' Prochaine pleine lune : <b>' + date(proPl, 1) + '</b> ; prochaine nouvelle lune : <b>' + date(nl2, 1) + '</b> (heure locale).';
+    }
+    if (/(sans lune|nuit noire|ciel noir|etoile|perseide|geminide|voie lactee|astro|observer le ciel)/.test(q || '')) {
+      var noire = ecl <= 25 ? 'C’est une bonne période : la lune gêne peu l’observation des étoiles.' : ecl >= 75 ? 'La lune, très éclairée, illumine le ciel une grande partie de la nuit : période peu favorable aux étoiles.' : 'La lune éclaire une partie de la nuit.';
+      texte += ' ' + noire + ' Nuits les plus noires : autour de la nouvelle lune du <b>' + date(mois > -1 && j - nl < nl2 - j ? nl : nl2) + '</b> (de 3 jours avant à 3 jours après), loin des lumières de la ville.';
+      if (/perseide/.test(q || '')) texte += ' Les Perséides culminent vers le 12-13 août.';
+      if (/geminide/.test(q || '')) texte += ' Les Géminides culminent vers le 13-14 décembre.';
+    }
+    if (/(lever de la lune|coucher de la lune|lune se leve|lune se couche)/.test(q || '')) texte += ' Les heures de lever et de coucher de la lune ne sont pas encore calculées par le guide.';
+    return texte + ' <span class="note">Calcul astronomique (à quelques minutes près).</span>';
+  }
+
   function heure(d) {
     var now = new Date(), h = new Intl.DateTimeFormat('fr-FR', { timeZone: d.fuseau, weekday: 'long', hour: '2-digit', minute: '2-digit' }).format(now);
     function t(z) { var o = {}; new Intl.DateTimeFormat('en-US', { timeZone: z, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(now).forEach(function (x) { o[x.type] = x.value; }); return Date.UTC(+o.year, +o.month - 1, +o.day, +o.hour % 24, +o.minute); }
@@ -865,6 +919,7 @@
     var q = ' ' + norm(q0) + ' ', a = function (re) { return re.test(q); };
     var m = moisCite(q.trim());
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
+    if (luneQ(q)) return lune(d, m, q);
     if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit|heure doree|golden hour|heure bleue|blue hour)/)) return soleil(d, m, q);
     if (a(/(robinet|potable|moustique|piqure|tenue|vetement|pourboire|marchand|taxi|tuk|rickshaw|mendi|voler|vol a la tire|pickpocket|femme seule|enfant|bebe|handicap|animal|chien|chat|drone|alcool|ramadan|religieu|temple|mosquee|eglise|photo)/)) return null;
     // D'où viennent les visiteurs (Eurostat, 05/12/2026) : chiffres de la région ou du pays, jamais présentés comme ceux de la ville
@@ -1348,6 +1403,7 @@
           if (!d) { rep.innerHTML = '<p class="q-vide">Impossible de charger la fiche de cette ville pour le moment.</p>'; return; }
           var tete = '<div class="q-ville">' + E(d.nom) + ' · ' + E(d.pays) + '</div><div class="q-texte">';
           chargerLieux(slug).then(function (L) {
+            if (luneQ(q)) { var nq = ' ' + norm(q) + ' '; rep.innerHTML = tete + lune(d, moisCite(nq.trim()), nq) + boutonIA(q, d, 1) + '</div>'; return; }  // ciel de nuit (14/12/2026)
             var f = lieuCite(q, L, d.nom);
             var pg = programme(q, d, L);
             if (pg) { rep.innerHTML = tete + pg + boutonIA(q, d, 1) + '</div>'; return; }

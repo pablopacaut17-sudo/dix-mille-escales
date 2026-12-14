@@ -421,5 +421,27 @@
    "14 juillet",
    "Nice"
   ]
+ },
+ {
+  "q": "pleine lune en août à Paris",
+  "contient": [
+   "Paris",
+   "pleine lune le",
+   "août"
+  ]
+ },
+ {
+  "q": "nuit sans lune pour voir les étoiles à Lisbonne",
+  "contient": [
+   "Lisbonne",
+   "Nuits les plus noires",
+   "nouvelle lune"
+  ]
+ },
+ {
+  "q": "lune de miel à Lisbonne",
+  "interdit": [
+   "éclairée à"
+  ]
  }
 ]

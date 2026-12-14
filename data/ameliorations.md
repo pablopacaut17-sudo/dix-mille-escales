@@ -2,6 +2,11 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 14 décembre 2026 au soir (relance de 20 h demandée par Pablo)
+- Rien de nouveau depuis la séance de 19 h 21 : 0 signalement, 0 réponse à vérifier, 0 sans réponse, aucune issue « Question », aucun robot en échec.
+- Chantier du jour (Regard du voyageur) : ciel de nuit dans la boîte à questions : « phase de la lune à X le 14 juillet », « pleine lune en août à X », « nuit sans lune pour voir les étoiles à X », « Perséides / Géminides à X ». Calcul astronomique dans le navigateur (Meeus, chap. 49, à quelques minutes près ; heure locale de la ville), 0 octet de données. La question passe avant les lieux (un bar « La Pleine Lune » ne vole pas la réponse) ; « lune de miel » exclue. 3 questions fixes ajoutées au testeur. Idée nouvelle notée : lever et coucher de la lune.
+- Tests : node --check de tous les scripts ; phases vérifiées sous Node (pleine lune du 24/12/2026 à 02 h 29 à Paris, nouvelle lune du 02/08/2027, jour de l’éclipse totale de Soleil).
+
 ## 14 décembre 2026 (tâche un jour sur deux)
 - Urgences : aucune (rapport du matin n° 33 « tout va bien », aucun workflow en échec). Taille du site : 143 Mo sur 1 024 Mo.
 - Erreurs (robot testeur, issue 30, et 3 questions sans réponse) : « hauteur de Rio Star à Rio de Janeiro » et « Bouddha de Hyderabad » ne trouvaient pas le lieu. Cause : les autres noms des aéroports venus de Wikidata contiennent la ville desservie en capitales (« RIO DE JANEIRO », « HYDERABAD ») ; ce faux lieu battait le vrai puis était écarté, sans repli. Corrigé à la source (build.py : autres noms tout en capitales de plus de 4 lettres ignorés, 2 721 concernés, codes OACI gardés) et dans questions.js (un lieu qui ne porte que le nom de la ville citée est ignoré). 2 questions fixes ajoutées au testeur.
