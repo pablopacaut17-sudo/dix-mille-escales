@@ -2,6 +2,14 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 14 décembre 2026 (tâche un jour sur deux)
+- Urgences : aucune (rapport du matin n° 33 « tout va bien », aucun workflow en échec). Taille du site : 143 Mo sur 1 024 Mo.
+- Erreurs (robot testeur, issue 30, et 3 questions sans réponse) : « hauteur de Rio Star à Rio de Janeiro » et « Bouddha de Hyderabad » ne trouvaient pas le lieu. Cause : les autres noms des aéroports venus de Wikidata contiennent la ville desservie en capitales (« RIO DE JANEIRO », « HYDERABAD ») ; ce faux lieu battait le vrai puis était écarté, sans repli. Corrigé à la source (build.py : autres noms tout en capitales de plus de 4 lettres ignorés, 2 721 concernés, codes OACI gardés) et dans questions.js (un lieu qui ne porte que le nom de la ville citée est ignoré). 2 questions fixes ajoutées au testeur.
+- Robot de contrôle : fausse alerte « Quel temps faisait-il à Paris le 4 décembre » (il lisait le message d'attente « Lecture des archives météo… »). robot_controle.py et tests/testeur.py attendent désormais une réponse finie et stable.
+- Questions : aucune issue « Question », 0 à vérifier ; 7 « sans_reponse » traitées (3 hauteurs ci-dessus ; popularité, catastrophes, tsunamis, changement d'heure du 09/12 : posées avant le premier passage des robots, aujourd'hui couvertes par le testeur).
+- Chantier du jour (Regard du voyageur) : « heure dorée / heure bleue / coucher du soleil à X le 14 juillet » (jour précis, calcul dans le navigateur, 0 octet). Idée nouvelle notée : ciel de nuit (phases de la lune). Natural Earth (parcs) reste le prochain chantier « Nouvelles sources ».
+- Tests : robot_controle --demo, node --check, calcul du soleil vérifié sous Node (Nice le 14 juillet : 06:02 / 21:12).
+
 ## 9 décembre 2026 (séance « Confort de lecture », demande de Pablo du 08/12)
 - Audit sous Chromium (390 px et 1280 px) sur un rendu local (build --limite 50 avec données de démo ; github.io n'est pas joignable depuis la tâche) : accueil, recherche, boîte à questions, fiche complète (Tokyo), fiche légère (Hefei), Lisbonne (page à la main), État des robots, Destinations. Aucune erreur JavaScript ; aucun débordement horizontal ; tableaux des fiches déjà dans des cadres défilants ; images avec texte alternatif et chargées à la demande.
 - Accueil : la liste des 69 000 villes (carte et recherche) était écrite DANS la page : 1 545 Ko (≈ 705 Ko compressés) à télécharger avant tout. Elle part dans static/accueil.json (chargé juste après l'affichage, avec 2 nouvelles tentatives et un message si échec ; thème choisi appliqué tout de suite). Page d'accueil : 1 545 Ko → 49 Ko (≈ 16 Ko compressés) ; sur une 4G lente simulée (1,6 Mbit/s), le texte et la boîte à questions sont là aussitôt (premier affichage 0,3 s), la carte et la recherche suivent. Aucune donnée en moins.

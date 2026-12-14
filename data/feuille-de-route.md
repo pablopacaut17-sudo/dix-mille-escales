@@ -56,8 +56,10 @@ Chaque matin, la tâche Amélioration se met à la place d'un touriste (famille,
 - [ ] Sécurité au quotidien : pharmacies de garde non disponibles en données ouvertes partout ; à vérifier pays par pays.
 - [ ] Événements datés (concerts, marchés de Noël) : chercher une source ouverte fiable.
 - [x] (fait le 05/12/2026 soir : questions.js derniersJours) Randonneurs et cyclistes (idée du 05/12/2026, 3e passage) : « a-t-il plu ces derniers jours à X ? » (sentiers boueux, rivières hautes) en cumulant les 3 à 7 derniers jours des archives météo ; même lecture que « quel temps faisait-il le 3 décembre », 0 octet de plus.
-- [ ] Photographes et lève-tôt (idée du 05/12/2026, 2e passage) : « heure dorée / lever et coucher du soleil à X le 14 juillet » calculés dans le navigateur (formules astronomiques, coordonnées et fuseau de la fiche) ; 0 octet de données.
+- [x] *(fait le 14/12/2026 : soleil() de questions.js, jour précis « le 14 juillet », heure dorée et heure bleue, 0 octet)* Photographes et lève-tôt (idée du 05/12/2026, 2e passage) : « heure dorée / lever et coucher du soleil à X le 14 juillet » calculés dans le navigateur (formules astronomiques, coordonnées et fuseau de la fiche) ; 0 octet de données.
 - [ ] Voyager avec son chien (idée du 05/12/2026) : OpenStreetMap renseigne les parcs à chiens (leisure=dog_park) et les lieux qui acceptent les animaux (dog=yes / pets=yes, surtout hôtels et restaurants en Europe) ; à collecter dans robot_osm.py et robot_lieux.py (champ court) puis « hôtel acceptant les chiens à X », « parc à chiens à X ».
+
+- [ ] Ciel de nuit (idée du 14/12/2026) : « phase de la lune à X le 14 juillet », « pleine lune en août », « nuit sans lune pour voir les étoiles » : calcul astronomique dans le navigateur comme le soleil (0 octet) ; utile aux photographes de nuit, campeurs et amateurs d’étoiles filantes (Perséides 12-13 août).
 
 ## Fait
 - [x] 27/11 : comparaison de deux villes (distance, durée de vol, décalage, climat), soleil pour un mois donné, question à voix haute, bouton « Signaler une erreur », sauvegarde hebdomadaire des données (Release GitHub), robots Noms et Chiffres, testeur de questions.
