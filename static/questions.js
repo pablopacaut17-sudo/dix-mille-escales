@@ -127,6 +127,28 @@
       + (pl ? 0.00734 : 0.00739) * E * s(Mp - M) - (pl ? 0.00515 : 0.00514) * E * s(Mp + M) + (pl ? 0.00209 : 0.00208) * E * E * s(2 * M)
       - 0.00111 * s(Mp - 2 * F) - 0.00057 * s(Mp + 2 * F) + 0.00056 * E * s(2 * Mp + M) - 0.00042 * s(3 * Mp) - 0.00017 * s(Om) - 0.0008 / 864;  // dernière constante : ΔT ≈ 70 s
   }
+  function leverLune(d, an, mois, jour) {  // heures locales de lever et de coucher de la lune ce jour-là (position simplifiée, à quelques minutes près)
+    var R = Math.PI / 180, fmt = function (t) { return new Intl.DateTimeFormat('fr-FR', { timeZone: d.fuseau, hour: '2-digit', minute: '2-digit' }).format(new Date(t)); };
+    var jourL = function (t) { return +new Intl.DateTimeFormat('en-US', { timeZone: d.fuseau, day: 'numeric' }).format(new Date(t)); };
+    var haut = function (t) {
+      var j = t / 864e5 + 2440587.5 - 2451545, L = (218.316 + 13.176396 * j) * R, M = (134.963 + 13.064993 * j) * R, F = (93.272 + 13.22935 * j) * R;
+      var l = L + 6.289 * R * Math.sin(M), b = 5.128 * R * Math.sin(F), e = 23.4397 * R;
+      var ra = Math.atan2(Math.sin(l) * Math.cos(e) - Math.tan(b) * Math.sin(e), Math.cos(l)), dec = Math.asin(Math.sin(b) * Math.cos(e) + Math.cos(b) * Math.sin(e) * Math.sin(l));
+      var H = (280.16 + 360.9856235 * j) * R + d.lon * R - ra;
+      return Math.asin(Math.sin(d.lat * R) * Math.sin(dec) + Math.cos(d.lat * R) * Math.cos(dec) * Math.cos(H)) / R - 0.133;
+    };
+    var res = { lever: '', coucher: '', haut: false }, pas = 6e5, t0 = Date.UTC(an, mois, jour) - d.lon / 15 * 36e5 - 4 * 36e5, h0 = haut(t0);
+    for (var t = t0 + pas; t <= t0 + 32 * 36e5; t += pas) {
+      var h1 = haut(t);
+      if ((h0 < 0) !== (h1 < 0)) {
+        var tx = t - pas + pas * h0 / (h0 - h1);
+        if (jourL(tx) === jour) { if (h1 >= 0 && !res.lever) res.lever = fmt(tx); if (h1 < 0 && !res.coucher) res.coucher = fmt(tx); }
+      }
+      if (jourL(t) === jour && h1 >= 0) res.haut = true;
+      h0 = h1;
+    }
+    return res;
+  }
   function luneQ(q0) {  // question sur la lune ou le ciel de nuit (avant les lieux : un bar « La Pleine Lune » ne doit pas voler la réponse)
     var q = ' ' + norm(q0) + ' ';
     return /( lunes? |pleine lune|nouvelle lune|lunaire|sans lune|nuit noire|ciel noir|voir les etoiles|observer (les etoiles|le ciel)|etoiles? filantes?|perseides?|geminides?|voie lactee)/.test(q) && !/lune de miel/.test(q);
@@ -167,7 +189,11 @@
       if (/perseide/.test(q || '')) texte += ' Les Perséides culminent vers le 12-13 août.';
       if (/geminide/.test(q || '')) texte += ' Les Géminides culminent vers le 13-14 décembre.';
     }
-    if (/(lever de la lune|coucher de la lune|lune se leve|lune se couche)/.test(q || '')) texte += ' Les heures de lever et de coucher de la lune ne sont pas encore calculées par le guide.';
+    if (/( lev(e|er|ent)? | couch(e|er|ent)? |heure de la lune|moonrise|moonset)/.test(' ' + (q || '') + ' ')) {  // « lever de la lune », « à quelle heure se couche la lune »
+      var jl = mois < 0 ? new Intl.DateTimeFormat('en-CA', { timeZone: d.fuseau, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()).split('-').map(Number) : [an, mois + 1, jour || 15];
+      var lc = leverLune(d, jl[0], jl[1] - 1, jl[2]), qd = mois < 0 ? 'Aujourd’hui' : 'Le ' + (jl[2] === 1 ? '1er' : jl[2]) + ' ' + MOIS_AFF[jl[1] - 1] + ' ' + jl[0];
+      texte = qd + ' ' + aV(d.nom) + ', ' + (lc.lever || lc.coucher ? 'la lune ' + [lc.lever ? 'se lève vers <b>' + lc.lever + '</b>' : '', lc.coucher ? 'se couche vers <b>' + lc.coucher + '</b>' : ''].filter(Boolean).join(' et ') + ' (heure locale)' + (!lc.lever ? ' ; elle ne se lève pas ce jour-là' : !lc.coucher ? ' ; elle ne se couche pas ce jour-là' : '') : lc.haut ? 'la lune reste au-dessus de l’horizon toute la journée' : 'la lune reste sous l’horizon toute la journée') + '. ' + texte;
+    }
     return texte + ' <span class="note">Calcul astronomique (à quelques minutes près).</span>';
   }
 
@@ -1034,6 +1060,15 @@
       if (!top.length) top = [ix.reduce(function (x, y) { return mo[y] > mo[x] ? y : x; }, 0)];
       return '<b>' + nb(CQ.cyclones_n) + ' tempête' + (CQ.cyclones_n > 1 ? 's' : '') + ' tropicale' + (CQ.cyclones_n > 1 ? 's' : '') + '</b> ' + (CQ.cyclones_n > 1 ? 'sont passées' : 'est passée') + ' à moins de 150 km ' + deV(d.nom) + ' depuis 1980' + (CQ.ouragans_n ? ', dont ' + nb(CQ.ouragans_n) + ' à la force d’un ouragan, typhon ou cyclone' : '') + '. Saison des cyclones : <b>' + top.map(function (i) { return MLq[i]; }).join(', ') + '</b>. Les plus violentes :'
         + liste(CQ.cyclones, function (x) { return '<b>' + E(x[1] || 'sans nom') + '</b> (' + x[0].slice(8, 10) + '/' + x[0].slice(5, 7) + '/' + x[0].slice(0, 4) + ') : ' + x[2] + ' km/h, à ' + x[3] + ' km'; }) + 'Source : trajectoires IBTrACS de la NOAA (domaine public).' + lien(d, 'tsunamis-cyclones', 'Voir la fiche');
+    }
+    // Parcs nationaux (Wikidata, CC0), 14/12/2026 : « parcs nationaux près de Grenoble », « y a-t-il un parc national autour de X »
+    if (a(/(parcs? nationa|parcs? naturels? nationa|national parks?)/)) {
+      if (!d.parcs) return manque(d, 'les parcs nationaux proches');
+      var PC = d.parcs;
+      if (!PC.length) return 'Aucun parc national recensé dont le centre est à moins de 100 km ' + deV(d.nom) + ' (Wikidata, CC0). Les parcs naturels régionaux et les réserves ne sont pas encore dans le guide.';
+      return (PC.length > 1 ? '<b>' + PC.length + ' parcs nationaux</b> dont le centre est à moins de 100 km ' : 'Un parc national dont le centre est à moins de 100 km ') + deV(d.nom) + ' :' + liste(PC, function (x) {
+        return '<b>' + E(x[0]) + '</b> : centre à ' + x[1] + ' km' + (x[2] ? ', ' + (x[2] >= 100 ? nb(x[2]) : String(x[2]).replace('.', ',')) + ' km²' : '') + (x[3] ? ', créé en ' + x[3] : '') + (x[4] ? ', catégorie UICN ' + x[4] : '');
+      }) + 'Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central du parc.' + lien(d, 'parcs', 'Voir la fiche');
     }
     // Séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
     if (a(/(seisme|tremblement|sismi|volcan|eruption)/)) {

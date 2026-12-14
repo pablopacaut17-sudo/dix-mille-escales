@@ -443,5 +443,35 @@
   "interdit": [
    "éclairée à"
   ]
+ },
+ {
+  "q": "parcs nationaux près de Grenoble",
+  "contient": [
+   "Grenoble",
+   "Écrins|Vanoise|parcs nationaux"
+  ],
+  "interdit": [
+   "Impossible de charger"
+  ]
+ },
+ {
+  "q": "y a-t-il un parc national autour de Nairobi ?",
+  "contient": [
+   "Nairobi",
+   "parc national|parcs nationaux|Parc national"
+  ],
+  "interdit": [
+   "Impossible de charger"
+  ]
+ },
+ {
+  "q": "à quelle heure se lève la lune à Marseille ?",
+  "contient": [
+   "Marseille",
+   "la lune se lève vers|la lune se couche vers|reste au-dessus|reste sous"
+  ],
+  "interdit": [
+   "ne sont pas encore calculées"
+  ]
  }
 ]
