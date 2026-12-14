@@ -81,7 +81,7 @@ def poser_dme(page, q):
     while time.time() - t0 < 25:
         page.wait_for_timeout(700)
         txt = page.inner_text(".q-rep")
-        if txt.strip() and "Je cherche" not in txt:
+        if txt.strip() and "Je cherche" not in txt and not txt.strip().endswith("…"):  # « Lecture des archives météo… » = attente
             page.wait_for_timeout(1500)  # mémoire de l'IA, compléments
             return page.inner_text(".q-rep")
     return page.inner_text(".q-rep")

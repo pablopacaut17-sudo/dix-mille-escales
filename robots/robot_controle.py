@@ -459,12 +459,15 @@ def controler_questions(R, site, fichier):
             R.vu("questions")
             try:
                 page.fill(".q-input", t["q"]); page.press(".q-input", "Enter")
-                txt = ""
-                for _ in range(40):
+                txt, avant = "", None
+                # attendre une réponse finie et stable : les messages d'attente (« Lecture des archives météo… »)
+                # ne sont pas la réponse (fausse alerte « Quel temps faisait-il à Paris le 4 décembre », 14/12/2026)
+                for _ in range(50):
                     page.wait_for_timeout(400)
                     txt = " ".join(page.inner_text(".q-rep").split())
-                    if txt and "Je cherche" not in txt:
+                    if txt and "Je cherche" not in txt and not txt.endswith("…") and txt == avant:
                         break
+                    avant = txt
             except Exception as e:
                 R.alerte("questions", t["q"], f"la boîte ne répond pas : {e}"[:200]); continue
             # comparaison sans espaces (y compris insécables) : « 24,1m » attendu = « 24,1 m » affiché (fausse alerte SuperSplash, 05/12/2026)
