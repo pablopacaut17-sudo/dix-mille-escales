@@ -401,5 +401,25 @@
    "NOAA",
    "Lisbonne"
   ]
+ },
+ {
+  "q": "Quelle est la hauteur de Rio Star à Rio de Janeiro ?",
+  "contient": [
+   "88 m"
+  ]
+ },
+ {
+  "q": "Quelle est la hauteur de Bouddha de Hyderabad à Hyderabad ?",
+  "contient": [
+   "18 m"
+  ]
+ },
+ {
+  "q": "heure dorée à Nice le 14 juillet",
+  "contient": [
+   "Heure dorée",
+   "14 juillet",
+   "Nice"
+  ]
  }
 ]

@@ -906,7 +906,11 @@ def index_celebres(ctx):
     # qui n'ont pas encore leur histoire, sous leur nom et leurs autres noms français
     for x_ in chiffres.values():
         mesures = compact(x_["m"])
-        for nom in [x_["t"]] + x_.get("a", []):
+        # autres noms tout en capitales de plus de 4 lettres (« RIO DE JANEIRO », « HYDERABAD ») : ce sont les villes
+        # desservies par les aéroports, pas des noms du lieu ; ils volaient la réponse à « hauteur de Rio Star à
+        # Rio de Janeiro » ou « Bouddha de Hyderabad » (robot testeur, 05, 10 et 12/12/2026). Les codes OACI restent.
+        autres = [a for a in x_.get("a", []) if not (a.isupper() and len(a.replace(" ", "")) > 4)]
+        for nom in [x_["t"]] + autres:
             n = unicodedata.normalize("NFKD", nom).encode("ascii", "ignore").decode().lower()
             mots = [m for m in re.sub(r"[^a-z0-9]+", " ", n).split() if m not in MOTS_LIEN]
             if mots and len("".join(mots)) >= 4:

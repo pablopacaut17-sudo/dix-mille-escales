@@ -84,11 +84,16 @@
   function liste(l, f) { return '<ul>' + l.map(function (x) { return '<li>' + f(x) + '</li>'; }).join('') + '</ul>'; }
   function manque(d, quoi) { return 'Les robots n’ont pas encore collecté ' + quoi + ' pour ' + E(d.nom) + '. Ils passent régulièrement : revenez bientôt.' + lien(d); }
 
-  function soleil(d, mois) {
+  function soleil(d, mois, q) {
     var quand = Date.now(), dit = 'Aujourd’hui';
+    // jour précis : « coucher du soleil à Nice le 14 juillet » (calcul dans le navigateur, 0 octet de données, 14/12/2026)
+    var jq = (q || '').match(/\b(1er|[0-9]{1,2}) (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)\b/);
+    var jour = jq ? (jq[1] === '1er' ? 1 : +jq[1]) : 15;
+    if (jq) mois = MOIS.indexOf(jq[2]);
+    if (jour < 1 || jour > 31) jour = 15;
     if (mois > -1) {  // « lever du soleil à Reykjavik en juin » : le 15 du mois cité (à venir)
-      var n0 = new Date(), an = n0.getFullYear() + (mois < n0.getMonth() ? 1 : 0);
-      quand = Date.UTC(an, mois, 15, 12); dit = 'Le 15 ' + MOIS_AFF[mois];
+      var n0 = new Date(), an = n0.getFullYear() + (mois < n0.getMonth() || (mois === n0.getMonth() && jq && jour < n0.getDate()) ? 1 : 0);
+      quand = Date.UTC(an, mois, jour, 12); dit = 'Le ' + (jour === 1 ? '1er' : jour) + ' ' + MOIS_AFF[mois];
     }
     var R = Math.PI / 180, jd = quand / 864e5 + 2440587.5, n = Math.round(jd - 2451545 - 0.0009 + d.lon / 360), Js = n + 0.0009 - d.lon / 360;
     var M = (357.5291 + 0.98560028 * Js) % 360, C = 1.9148 * Math.sin(M * R) + 0.02 * Math.sin(2 * M * R) + 0.0003 * Math.sin(3 * M * R);
@@ -99,7 +104,17 @@
     if (cw > 1) return (mois > -1 ? 'En ' + MOIS_AFF[mois] + ', le' : 'Le') + ' soleil ne se lève pas ' + (mois > -1 ? '' : 'en ce moment ') + aV(d.nom) + ' (nuit polaire).';
     var w = Math.acos(cw) / R, f = function (j) { return new Intl.DateTimeFormat('fr-FR', { timeZone: d.fuseau, hour: '2-digit', minute: '2-digit' }).format(new Date((j - 2440587.5) * 864e5)); };
     var duree = w / 180 * 24;
-    return dit + ' ' + aV(d.nom) + ', le soleil se lève vers <b>' + f(Jt - w / 360) + '</b> et se couche vers <b>' + f(Jt + w / 360) + '</b> (heure locale), soit environ ' + Math.floor(duree) + ' h ' + String(Math.round(duree % 1 * 60)).padStart(2, '0') + ' de jour.';
+    var texte = dit + ' ' + aV(d.nom) + ', le soleil se lève vers <b>' + f(Jt - w / 360) + '</b> et se couche vers <b>' + f(Jt + w / 360) + '</b> (heure locale), soit environ ' + Math.floor(duree) + ' h ' + String(Math.round(duree % 1 * 60)).padStart(2, '0') + ' de jour.';
+    // heure dorée (soleil sous 6° au-dessus de l'horizon) et heure bleue (entre 4° et 6° sous l'horizon), pour les photographes
+    var angle = function (h) { var c = (Math.sin(h * R) - Math.sin(d.lat * R) * sd) / (Math.cos(d.lat * R) * cd); return c < -1 || c > 1 ? null : Math.acos(c) / R; };
+    var w6 = angle(6), wb = angle(-4), wb2 = angle(-6);
+    if (/(heure doree|golden hour|heure bleue|blue hour|lumiere|photograph)/.test(q || '')) {
+      texte += w6 != null ? ' <b>Heure dorée</b> : de ' + f(Jt - w / 360) + ' à ' + f(Jt - w6 / 360) + ' le matin, de ' + f(Jt + w6 / 360) + ' à ' + f(Jt + w / 360) + ' le soir.'
+        : ' Le soleil reste bas toute la journée : lumière dorée presque continue.';
+      if (wb != null && wb2 != null) texte += ' <b>Heure bleue</b> : de ' + f(Jt - wb2 / 360) + ' à ' + f(Jt - wb / 360) + ' le matin, de ' + f(Jt + wb / 360) + ' à ' + f(Jt + wb2 / 360) + ' le soir.';
+      texte += ' <span class="note">Calcul astronomique (à quelques minutes près ; relief et météo non pris en compte).</span>';
+    }
+    return texte;
   }
 
   function heure(d) {
@@ -147,8 +162,11 @@
   var celebresCache = {};
   var GENERIQUES = { avenue: 1, rue: 1, boulevard: 1, place: 1, quai: 1, parc: 1, jardin: 1, jardins: 1, square: 1, cours: 1, esplanade: 1 };
   function motsLieu(t) { return norm(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(function (m) { return m && !LIENS[m]; }); }
-  function chercherCelebre(q) {
+  function chercherCelebre(q, vc) {
     var mq = motsLieu(q), present = {};
+    // un « lieu » qui ne porte que le nom de la ville citée (autre nom d'un aéroport : « RIO DE JANEIRO ») n'est pas
+    // le lieu demandé : « hauteur de Rio Star à Rio de Janeiro » (robot testeur, 12/12/2026)
+    var nomVille = vc ? motsLieu(vc[0]).join(' ') : '';
     mq.forEach(function (m) { present[m] = 1; present[m.replace(/s$/, '')] = 1; });
     // mots de 2 lettres compris (« Sa Perda Pinta », « El Capitan ») : l'index est rangé par le début du premier mot
     var cles = mq.filter(function (m) { return m.length >= 2; }).map(function (m) { return m.slice(0, 2); })
@@ -166,6 +184,7 @@
           if (mt.length > 2 && mt.indexOf('notre') > 0 && !present.notre) mt = mt.filter(function (m) { return m !== 'notre' && m !== 'dame'; });
           if (mt.length > 2 && mt[mt.length - 1] === 'etoile' && !present.etoile) mt = mt.slice(0, -1);  // « Arc de triomphe » = celui de l'Étoile
           if (!mt.length) return;
+          if (nomVille && motsLieu(x[0]).join(' ') === nomVille) return;
           if (!mt.every(function (m) { return present[m] || present[m.replace(/s$/, '')]; })) return;
           // les mots du lieu doivent venir dans le même ordre que dans la question (au plus 2 mots intercalés) :
           // « Penshaw Monument à Washington » n'est pas le « Washington Monument »
@@ -846,7 +865,7 @@
     var q = ' ' + norm(q0) + ' ', a = function (re) { return re.test(q); };
     var m = moisCite(q.trim());
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
-    if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit)/)) return soleil(d, m);
+    if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit|heure doree|golden hour|heure bleue|blue hour)/)) return soleil(d, m, q);
     if (a(/(robinet|potable|moustique|piqure|tenue|vetement|pourboire|marchand|taxi|tuk|rickshaw|mendi|voler|vol a la tire|pickpocket|femme seule|enfant|bebe|handicap|animal|chien|chat|drone|alcool|ramadan|religieu|temple|mosquee|eglise|photo)/)) return null;
     // D'où viennent les visiteurs (Eurostat, 05/12/2026) : chiffres de la région ou du pays, jamais présentés comme ceux de la ville
     if (a(/(d ou viennent|d ou vient|origine des (touristes|visiteurs|voyageurs)|nationalite des (touristes|visiteurs)|(touristes|visiteurs|voyageurs) etrangers|clientele etrangere|part des etrangers|combien d etrangers|beaucoup d etrangers|beaucoup de touristes (francais|etrangers|allemands|anglais|britanniques|belges))/)) {
@@ -1291,7 +1310,7 @@
       rep.innerHTML = '<div aria-label="Je cherche…" role="status"><span class="sk l"></span><span class="sk c"></span><span class="sk b"></span></div>';
       chargerIndex(function (err) {
         if (err) { rep.innerHTML = '<p class="q-vide">La recherche est indisponible pour le moment. Réessayez dans un instant.</p>'; return; }
-        chercherCelebre(q).catch(function () { return null; }).then(function (cel) {
+        chercherCelebre(q, trouverVille(q)).catch(function () { return null; }).then(function (cel) {
         var vc = trouverVille(q);
         var ch = chiffreDemande(q);
         // un lieu d'un seul mot courant situé dans une autre ville que celle de la question n'est pas la réponse :
