@@ -134,6 +134,16 @@
       if (RQ.eruptions) hq += '<p>' + nb(RQ.eruptions_n) + ' éruption' + (RQ.eruptions_n > 1 ? 's' : '') + ' significative' + (RQ.eruptions_n > 1 ? 's' : '') + ' (victimes, dégâts ou forte explosivité) à moins de 150 km' + (RQ.eruptions_n > 1 ? ', les plus récentes' : '') + ' :</p><ul>' + RQ.eruptions.map(function (x) { return '<li>' + dNcei(x[0]) + ' : ' + E(x[1]) + ' (' + x[2] + ' km)' + (x[3] != null ? ', indice d’explosivité ' + x[3] : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : '') + '</li>'; }).join('') + '</ul>';
       h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). ' + (RQ.meurtriers ? 'Séismes meurtriers : base des séismes significatifs de la NOAA NCEI (domaine public). ' : '') + (RQ.eruptions ? 'Éruptions : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public). ' : '') + 'Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
     }
+    // Parcs nationaux (Wikidata, CC0), 14/12/2026 : même rendu que parcs_html() de build.py
+    if (d.parcs && d.parcs.length) {
+      h += sec('parcs', 'Parcs nationaux', '<p class="lead">Parc' + (d.parcs.length > 1 ? 's nationaux' : ' national') + ' dont le centre est à moins de 100 km :</p><ul>' + d.parcs.map(function (x) {
+        var det = ['centre à ' + x[1] + ' km'];
+        if (x[2]) det.push((x[2] >= 100 ? nb(x[2]) : String(x[2]).replace('.', ',')) + ' km²');
+        if (x[3]) det.push('créé en ' + x[3]);
+        if (x[4]) det.push('catégorie UICN ' + x[4]);
+        return '<li><b>' + (x[5] ? '<a href="https://fr.wikipedia.org/wiki/' + encodeURIComponent(x[5].replace(/ /g, '_')) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a>' : E(x[0])) + '</b> : ' + det.join(', ') + '</li>';
+      }).join('') + '</ul><p class="note">Source : Wikidata (CC0), parcs nationaux ; distance à vol d’oiseau jusqu’au point central du parc. Demandez par exemple « parcs nationaux près de ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+    }
     // Tsunamis (NOAA NCEI) et cyclones (NOAA IBTrACS), domaine public, 08/12/2026 au soir : même rendu que tsunamis_cyclones_html() de build.py
     if (d.risques && (d.risques.tsunamis || d.risques.cyclones)) {
       var TC = d.risques, ht = '', ML = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];

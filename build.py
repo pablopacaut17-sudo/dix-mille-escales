@@ -13,6 +13,7 @@ Variable facultative : SITE_URL (ex. https://dixmilleescales.fr) pour le plan du
 """
 import argparse, gzip, html, json, math, os, re, shutil, sys
 from datetime import date, datetime, timedelta, timezone
+from urllib.parse import quote as quote_url
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 DATA, SITE = os.path.join(RACINE, "data"), os.path.join(RACINE, "site")
@@ -1105,11 +1106,60 @@ def archives_risques():
                     grille_m.setdefault((math.floor(x[3]), math.floor(x[4])), []).append(x)
     except (OSError, ValueError, TypeError, IndexError):
         pass
-    return {"s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v, "e": grille_e, "t": grille_t, "c": grille_c,
+    grille_p, n_p = {}, 0  # parcs nationaux (robot_parcs.py, Wikidata CC0), 14/12/2026
+    try:
+        with gzip.open(os.path.join(DONNEES, "archives", "parcs", "parcs.json.gz"), "rt", encoding="utf-8") as f:
+            for x in (json.load(f).get("parcs") or {}).values():
+                grille_p.setdefault((math.floor(x["lat"]), math.floor(x["lon"])), []).append(x)
+                n_p += 1
+    except (OSError, ValueError, TypeError, KeyError):
+        pass
+    return {"p": grille_p, "n_p": n_p, "s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v, "e": grille_e, "t": grille_t, "c": grille_c,
             "tempetes": tempetes, "n_e": n_e, "n_t": n_t, "n_c": n_c, "m": grille_m, "n_m": n_m}
 
 
 TSUNAMI_KM, CYCLONE_KM = 50, 150
+PARC_KM = 100  # parcs nationaux dont le centre est à moins de PARC_KM km de la ville
+
+
+def parcs_ville(v, ctx):
+    """Parcs nationaux proches (robot_parcs.py, Wikidata CC0) : [[nom, km, km², année, catégorie UICN, article fr], …],
+    les plus proches d'abord (6 au plus), ou []."""
+    r = ctx.get("risques") or {}
+    if not r.get("n_p"):
+        return []
+    p, res = (v["lat"], v["lon"]), []
+    for x in _autour(r["p"], v["lat"], v["lon"], PARC_KM):
+        d = dist(p, (x["lat"], x["lon"]))
+        if d <= PARC_KM:
+            res.append([x["nom"], round(d), x.get("km2"), x.get("an"), x.get("uicn"), x.get("wiki")])
+    vus, out = set(), []
+    for x in sorted(res, key=lambda x: x[1]):
+        if x[0] not in vus:
+            vus.add(x[0])
+            out.append(x)
+    return out[:6]
+
+
+def parcs_html(nom, parcs):
+    """Section « Parcs nationaux » (même rendu que fiche.js)."""
+    if not parcs:
+        return ""
+    li = []
+    for x in parcs:
+        n = (f'<a href="https://fr.wikipedia.org/wiki/{quote_url(x[5].replace(" ", "_"))}" target="_blank" rel="noopener">{E(x[0])}</a>'
+             if x[5] else E(x[0]))
+        det = [f"centre à {x[1]} km"]
+        if x[2]:
+            det.append(f"{nombre(x[2]) if x[2] >= 100 else str(x[2]).replace('.', ',')} km²")
+        if x[3]:
+            det.append(f"créé en {x[3]}")
+        if x[4]:
+            det.append(f"catégorie UICN {x[4]}")
+        li.append(f"<li><b>{n}</b> : {', '.join(det)}</li>")
+    return (f'<section class="block" id="parcs"><h2>Parcs nationaux</h2><p class="lead">Parc{"s" if len(parcs) > 1 else ""} national{"aux" if len(parcs) > 1 else ""} '
+            f'dont le centre est à moins de {PARC_KM} km :</p><ul>' + "".join(li) + '</ul><p class="note">Source : Wikidata (CC0), parcs nationaux ; '
+            'distance à vol d’oiseau jusqu’au point central du parc. Demandez par exemple « parcs nationaux près de ' + E(nom) + ' » dans la boîte à questions.</p></section>')
 
 
 def date_ncei_fr(d):
@@ -2054,6 +2104,9 @@ def page_ville(v, ctx):
     rq_ = risques_ville(v, ctx)  # séismes (USGS) et volcans (Wikidata), 08/12/2026
     if rq_:
         corps.append(risques_html(v["nom"], rq_))
+    pc_ = parcs_ville(v, ctx)  # parcs nationaux (Wikidata), 14/12/2026
+    if pc_:
+        corps.append(parcs_html(v["nom"], pc_))
     gd_ = ctx.get("gdacs", {}).get(pays.get("iso3", ""))  # alertes GDACS du pays, 08/12/2026
     if gd_:
         corps.append(gdacs_html(nom_pays, gd_))
@@ -2391,6 +2444,9 @@ def page_ville(v, ctx):
     rq_ = risques_ville(v, ctx)
     if rq_:
         donnees["risques"] = rq_  # séismes et volcans proches (fiche.js, boîte à questions), 08/12/2026
+    pc_ = parcs_ville(v, ctx)
+    if pc_ or (ctx.get("risques") or {}).get("n_p"):
+        donnees["parcs"] = pc_  # [] = aucun parc proche (liste lue) ; absent = liste pas encore lue  # parcs nationaux proches (fiche.js, boîte à questions), 14/12/2026
     if ctx.get("gdacs", {}).get(pays.get("iso3", "")):
         donnees["catastrophes"] = ctx["gdacs"][pays["iso3"]]
     if ctx.get("mer", {}).get(str(v["id"])):
@@ -3185,6 +3241,8 @@ def main():
     ctx["risques"] = archives_risques()  # séismes (USGS, domaine public) et volcans (Wikidata, CC0), 08/12/2026
     ctx["compteur"]["archives"]["seismes"], ctx["compteur"]["archives"]["volcans"] = ctx["risques"]["n_s"], ctx["risques"]["n_v"]
     ctx["compteur"]["informations"] += 5 * ctx["risques"]["n_s"] + 4 * ctx["risques"]["n_v"]
+    ctx["compteur"]["archives"]["parcs"] = ctx["risques"]["n_p"]  # parcs nationaux (Wikidata), 14/12/2026
+    ctx["compteur"]["informations"] += 5 * ctx["risques"]["n_p"]
     # éruptions, tsunamis et cyclones (NOAA NCEI, domaine public), 08/12/2026 au soir
     ctx["compteur"]["archives"]["eruptions"], ctx["compteur"]["archives"]["tsunamis"], ctx["compteur"]["archives"]["cyclones"] = ctx["risques"]["n_e"], ctx["risques"]["n_t"], ctx["risques"]["n_c"]
     ctx["compteur"]["informations"] += 6 * ctx["risques"]["n_e"] + 6 * ctx["risques"]["n_t"] + 20 * ctx["risques"]["n_c"]
@@ -3407,6 +3465,7 @@ def main():
                ("NOAA NCEI, éruptions volcaniques significatives", "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search", "Éruptions datées près de chaque ville", "Domaine public"),
                ("NOAA NCEI, base mondiale des tsunamis historiques", "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-search", "Tsunamis observés sur les côtes proches", "Domaine public"),
                ("NOAA IBTrACS (trajectoires des cyclones tropicaux)", "https://www.ncei.noaa.gov/products/international-best-track-archive", "Cyclones passés près de chaque ville depuis 1980, saison des cyclones", "Domaine public"),
+               ("Wikidata (parcs nationaux)", "https://www.wikidata.org/wiki/Q46169", "Parcs nationaux proches de chaque ville", "CC0"),
                ("Wikidata (volcans du Global Volcanism Program)", "https://www.wikidata.org/wiki/Property:P1886", "Volcans actifs proches de chaque ville", "CC0"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
@@ -3445,7 +3504,7 @@ def main():
                     with open(os.path.join(dl, fn), encoding="utf-8") as f:
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
-            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
+            "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "parcs": "Parcs nationaux (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
             "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
     lignes = ""
     for k, n in noms.items():
@@ -3486,6 +3545,8 @@ def main():
         larch += f'<tr><td>Cyclones tropicaux (NOAA IBTrACS)</td><td>{nombre(ar["cyclones"])} tempêtes depuis 1980, jamais retirées</td><td>{nombre(20 * ar["cyclones"])}</td><td>fiche, section Tsunamis et cyclones ; « cyclones à La Réunion »</td></tr>'
     if ar.get("volcans"):
         larch += f'<tr><td>Volcans actifs (Wikidata)</td><td>{nombre(ar["volcans"])} volcans, jamais retirés</td><td>{nombre(4 * ar["volcans"])}</td><td>fiche, section Séismes et volcans ; « volcans près de Naples »</td></tr>'
+    if ar.get("parcs"):
+        larch += f'<tr><td>Parcs nationaux (Wikidata)</td><td>{nombre(ar["parcs"])} parcs, jamais retirés</td><td>{nombre(5 * ar["parcs"])}</td><td>fiche, section Parcs nationaux ; « parcs nationaux près de Grenoble »</td></tr>'
     if ar.get("feries_jours"):
         larch += f'<tr><td>Jours fériés de chaque pays (Nager.Date)</td><td>depuis {ar.get("feries_depuis")}, années passées et à venir</td><td>{nombre(2 * ar["feries_jours"])}</td><td>« jours fériés en France en 2015 »</td></tr>'
     if ar.get("fetes_suivis"):
