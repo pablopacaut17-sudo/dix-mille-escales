@@ -23,7 +23,8 @@ import controles_commun as cc
 TEL = {"viewport": {"width": 390, "height": 844}, "is_mobile": True, "has_touch": True, "device_scale_factor": 2,
        "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Mobile Safari/537.36 robot-controle"}
 PC = {"viewport": {"width": 1280, "height": 900}, "user_agent": "Mozilla/5.0 (X11; Linux x86_64) Chrome/126 Safari/537.36 robot-controle"}
-IGNORER_CONSOLE = re.compile(r"favicon|Failed to load resource.*(openfreemap|tile|wikimedia|commons|googletagmanager)|ERR_BLOCKED|net::ERR_ABORTED|Service ?Worker|sw\.js|"
+# « Failed to load resource … 4xx » : déjà noté avec son adresse dans « Fichier introuvable » (15/12/2026, évite les doublons sans adresse)
+IGNORER_CONSOLE = re.compile(r"favicon|Failed to load resource: the server responded with a status of 4\d\d|Failed to load resource.*(openfreemap|tile|wikimedia|commons|googletagmanager)|ERR_BLOCKED|net::ERR_ABORTED|Service ?Worker|sw\.js|"
                              r"third-party cookie|Permissions policy|DecompressionStream", re.I)
 IGNORER_REQ = re.compile(r"openfreemap|tile|wikimedia|commons\.|unpkg|jsdelivr|fonts\.g|basemaps|arcgis|openstreetmap|open-meteo|google", re.I)
 VUS_LIENS = {}
@@ -31,6 +32,10 @@ VUS_LIENS = {}
 
 # ------------------------------------------------------------------ outils navigateur
 JS_ETAT = """() => {
+  // 15/12/2026 : les rubriques des onglets ont « content-visibility:auto » ; hors écran, leur texte n'est pas rendu et innerText
+  // les voyait vides (231 fausses alertes « Bloc vide » au premier passage) et y ratait les undefined / NaN. On force leur rendu.
+  if (!document.getElementById('robot-cv')) { const st = document.createElement('style'); st.id = 'robot-cv';
+    st.textContent = '.og-panel > section, .og-panneau > section{content-visibility:visible!important}'; document.head.appendChild(st); }
   const vis = e => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
   const vides = [];
   document.querySelectorAll('section.block, .og-panneau > section, .q-rep, .o-res').forEach(s => {
@@ -100,7 +105,8 @@ def visiter(R, ctx, url, ou, mobile, ville=None, budget=110):
     page.on("pageerror", lambda e: console.append("Erreur JavaScript : " + str(e)[:200]))
     page.on("console", lambda m: console.append("Console : " + m.text[:200]) if m.type == "error" and not IGNORER_CONSOLE.search(m.text) else None)
     page.on("response", lambda r: req_ko.append(f"{r.status} {r.url}") if r.status >= 400 and not IGNORER_REQ.search(r.url) and "favicon" not in r.url else None)
-    page.on("dialog", lambda d: d.dismiss())
+    DIALOGUES = [0]  # 15/12/2026 : une fenêtre de saisie (ex. « Signaler une erreur ») est une vraie réaction du bouton
+    page.on("dialog", lambda d: (DIALOGUES.__setitem__(0, DIALOGUES[0] + 1), d.dismiss()))
     appareil = "téléphone" if mobile else "ordinateur"
     ou = f"{ou} [{appareil}]"
     try:
@@ -129,6 +135,17 @@ def visiter(R, ctx, url, ou, mobile, ville=None, budget=110):
     if e["charge"]:
         page.wait_for_timeout(8000)
         e = etat(page)
+        if e["charge"]:
+            # 15/12/2026 : « Itinéraires » et « Autour de moi » ne se chargent qu'une fois à l'écran (IntersectionObserver) :
+            # on fait défiler jusqu'à chaque squelette restant avant de conclure (16 fausses alertes au premier passage).
+            try:
+                for _ in range(3):
+                    if not page.evaluate("() => { const s = [...document.querySelectorAll('.sk')].find(e => e.getBoundingClientRect().height > 0); if (s) s.scrollIntoView({block: 'center'}); return !!s; }"):
+                        break
+                    page.wait_for_timeout(6000)
+            except Exception:
+                pass
+            e = etat(page)
         if e["charge"]:
             R.probleme("a_corriger", "Chargement qui ne finit pas", ou, f"encore affiché après 20 s : {', '.join(e['charge'][:3])}")
     verifier_etat(R, ou, e, mobile)
@@ -233,12 +250,12 @@ def visiter(R, ctx, url, ou, mobile, ville=None, budget=110):
                 if b.get_attribute("type") == "submit" or b.is_disabled() or b.evaluate("e => !!e.closest('.og-tabs, #autour-moi, form')"):
                     continue
                 nom = (b.inner_text() or b.get_attribute("aria-label") or "?").strip()[:40]
-                avant, url_avant, pages_avant = mutations(page), page.url, len(ctx.pages)
+                avant, url_avant, pages_avant, dial_avant = mutations(page), page.url, len(ctx.pages), DIALOGUES[0]
                 b.scroll_into_view_if_needed(timeout=2000)
                 b.click(timeout=3000)
                 page.wait_for_timeout(900)
                 essais += 1
-                if mutations(page) == avant and page.url == url_avant and len(ctx.pages) == pages_avant:
+                if mutations(page) == avant and page.url == url_avant and len(ctx.pages) == pages_avant and DIALOGUES[0] == dial_avant:
                     R.probleme("a_surveiller", "Bouton qui ne fait rien", ou, f"« {nom} » touché : rien ne change sur la page")
                 for p in ctx.pages[pages_avant:]:
                     p.close()
@@ -380,7 +397,8 @@ DEMO = {"index.html": """<!doctype html><html><head><meta name=viewport content=
 <details><summary>Repliable vide</summary></details>
 <button id="mort">Bouton mort</button>
 <button onclick="document.getElementById('ok').textContent='fait'">Bouton vivant</button><p id="ok"></p>
-<a href="absent.html">lien cassé</a><script>undefinedFunction();</script></main></body></html>"""}
+<a href="absent.html">lien cassé</a><script>undefinedFunction();</script>
+<div class="og-panel" style="margin-top:4000px"><section class="block" style="content-visibility:auto;contain-intrinsic-size:auto 600px"><h2>Loin en bas</h2><p>Monnaie : [object Object]</p></section></div></main></body></html>"""}
 
 
 def demo():
@@ -401,7 +419,8 @@ def demo():
     verifier_liens(R)
     h.shutdown()
     attendus = ["Bloc vide", "Texte « NaN » affiché", "Texte « undefined » affiché", "Débordement sur téléphone (390 px)", "Onglet qui ne s'ouvre pas",
-                "Section repliable vide", "Bouton qui ne fait rien", "Lien cassé (404)", "Erreur JavaScript ou console"]
+                "Section repliable vide", "Bouton qui ne fait rien", "Lien cassé (404)", "Erreur JavaScript ou console",
+                "Texte « [object Object] » affiché"]  # rubrique hors écran en content-visibility:auto (15/12/2026)
     trouves = {p["categorie"] for p in R.problemes}
     for a in attendus:
         print(("✅ " if a in trouves else "❌ ") + a)
@@ -418,6 +437,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--villes", type=int, default=8)
+    ap.add_argument("--duree-max", type=float, default=38, help="minutes : au-delà, le robot s'arrête et écrit son rapport")
     ap.add_argument("--en-plus", default="", help="adresses de fiches à visiter en plus (paris-fr,lisbonne-pt)")
     a = ap.parse_args()
     if a.demo:
@@ -432,22 +452,39 @@ def main():
     pages = [("", "Accueil"), ("pays/", "Destinations"), ("outils/", "Outils"), ("premier-voyage/", "Premier voyage"),
              ("carnet/", "Mon carnet"), ("preparer/", "Préparer son départ")]
     pages = pages[:2] + [pages[2 + h % 4]] + [(f"pays/{c.lower()}/", f"Pays : {P[c]['nom']}") for c in pays if c in P][:1]
+    fin = time.time() + a.duree_max * 60
+    vues = []
     with sync_playwright() as pw:
         nav = pw.chromium.launch()
         for mobile, reglages in ((True, TEL), (False, PC)):
+            if time.time() > fin:
+                break
             ctx = nav.new_context(**reglages, locale="fr-FR")
             for chemin, nom in pages:
                 visiter(R, ctx, cc.SITE + chemin, nom, mobile, budget=70)
             tester_boite(R, ctx, mobile)
             tester_outils(R, ctx, mobile)
+            try:  # 15/12/2026 : recherche universelle (robots/explorateur_recherche.py) — accueil et icône « Chercher » d'une fiche
+                import explorateur_recherche as rch
+                rch.tester_recherche(R, ctx, mobile)
+                if villes:
+                    rch.tester_icone(R, ctx, mobile, f"{cc.SITE}villes/{villes[0]['slug']}/", villes[0]["nom"])
+            except Exception as x:
+                R.probleme("a_surveiller", "Volet recherche impossible à essayer", f"Recherche [{'téléphone' if mobile else 'ordinateur'}]", str(x)[:150])
             ctx.close()
             for v in villes:
+                if time.time() > fin:
+                    R.notes.append(f"Durée maximale atteinte : {v['nom']} et les suivantes non visitées sur {'téléphone' if mobile else 'ordinateur'}.")
+                    break
+                if v["slug"] not in vues:
+                    vues.append(v["slug"])
                 ctx = nav.new_context(**reglages, locale="fr-FR", geolocation={"latitude": v["lat"], "longitude": v["lon"]}, permissions=["geolocation"])
                 taille = cc.taille(v)
-                visiter(R, ctx, f"{cc.SITE}villes/{v['slug']}/", f"{v['nom']} ({P.get(v['pays'], {}).get('nom', v['pays'])}, {taille})", mobile, ville=v)
+                visiter(R, ctx, f"{cc.SITE}villes/{v['slug']}/", f"{v['nom']} ({P.get(v['pays'], {}).get('nom', v['pays'])}, {taille})", mobile, ville=v, budget=80)
+                print(f"{time.strftime('%H:%M:%S')} {v['nom']} [{'téléphone' if mobile else 'ordinateur'}] : {len(R.problemes)} problème(s) au total", flush=True)
                 ctx.close()
         nav.close()
-    R.villes = [v["slug"] for v in villes]
+    R.villes = vues
     verifier_liens(R)
     R.notes.append("Position simulée au centre de chaque ville pour « Autour de moi ». Les tuiles de carte et sites extérieurs ne comptent pas comme erreurs.")
     cc.enregistrer(R)

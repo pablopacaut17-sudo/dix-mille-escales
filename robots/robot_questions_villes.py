@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Robot Questions-réponses (contrôle automatique, 15/12/2026) : pour un échantillon tournant de villes (grandes, moyennes,
-petites, tous les continents), il pose une vingtaine de questions de voyageur dans la boîte à questions de la fiche,
+petites, tous les continents), il pose 35 questions de voyageur dans la boîte à questions de la fiche,
 sur le site EN LIGNE, comme sur un téléphone : que faire en 1, 2, 3 jours, incontournables, où manger, spécialités,
 météo d'un mois, budget, transports, quartiers, sécurité, autour de mon hôtel, visa, monnaie, langue, aéroport, heure,
 habitants, quand partir, jours fériés, prises, urgences.
@@ -32,7 +32,26 @@ QUESTIONS = [("1j", "Que faire en 1 jour à {v} ?", "ville"), ("2j", "Que faire 
              ("langue", "Quelle langue parle-t-on à {v} ?", "pays"), ("aeroport", "Quel est l'aéroport le plus proche de {v} ?", "ville"),
              ("heure", "Quelle heure est-il à {v} ?", "ville"), ("habitants", "Combien d'habitants à {v} ?", "ville"),
              ("quand", "Quand partir à {v} ?", "ville"), ("feries", "Quels sont les jours fériés à {v} ?", "pays"),
-             ("prises", "Quelles prises électriques à {v} ?", "pays"), ("urgences", "Quel numéro d'urgence à {v} ?", "pays")]
+             ("prises", "Quelles prises électriques à {v} ?", "pays"), ("urgences", "Quel numéro d'urgence à {v} ?", "pays"),
+             # 15/12/2026 (2e séance) : 13 questions de plus, dont les nouveautés « itinéraires, autour de l'hébergement, manger »
+             ("demi", "Que faire en une demi-journée à {v} ?", "ville"), ("voir", "Que voir à {v} ?", "ville"),
+             ("pluie", "Que faire à {v} quand il pleut ?", "ville"), ("enfants", "Que faire avec des enfants à {v} ?", "ville"),
+             ("soir", "Que faire le soir à {v} ?", "ville"), ("balade", "Où se promener à {v} ?", "ville"),
+             ("plats", "Que manger à {v} ?", "pays"), ("distance", "Quelle distance entre Paris et {v} ?", "ville"),
+             ("decalage", "Quel décalage horaire avec {v} ?", "ville"), ("pres", "Quelles villes visiter près de {v} ?", "ville"),
+             ("pourboire", "Faut-il laisser un pourboire à {v} ?", "pays"), ("eau", "Peut-on boire l'eau du robinet à {v} ?", "pays"),
+             ("depuis-hotel", "Itinéraire d'une journée depuis mon hôtel à {v}", "ville")]
+PARIS = (48.8566, 2.3522)
+# 15/12/2026 : villes témoins (chantier « Urgent : itinéraires ») — deux par passage, à tour de rôle : un itinéraire de 2 jours
+# doit citer au moins 2 de ces lieux connus (un motif par lieu, écrit comme cc.norm : sans accents, majuscules ni traits d’union).
+TEMOINS = {"prague-cz": ["horloge", "chateau|hrad", "pont charles|karluv", "saint guy|vit"],
+           "paris-fr": ["eiffel", "louvre", "notre dame", "arc de triomphe", "sacre c|montmartre"],
+           "rome-it": ["colisee|colosseo", "vatican|saint pierre", "trevi", "pantheon", "forum"],
+           "kyoto-jp": ["kinkaku", "fushimi", "kiyomizu", "ginkaku", "arashiyama"],
+           "barcelone-es": ["sagrada", "guell", "batllo", "pedrera|mila", "rambla"],
+           "londres-gb": ["tower|tour de londres", "british museum", "westminster|big ben", "buckingham", "national gallery"],
+           "istanbul-tr": ["sainte sophie|ayasofya|hagia", "mosquee bleue|sultan ahmet", "topkapi", "grand bazar|kapali", "basilique|citerne"],
+           "lisbonne-pt": ["belem", "jeronimos", "alfama", "sao jorge|saint georges", "commerce"]}
 VIDE = re.compile(r"je n.ai pas (trouvé|compris)|je ne sais pas|aucune (réponse|information)|pas encore disponible|reformulez", re.I)
 
 
@@ -62,11 +81,15 @@ def verifier(R, v, d, pays, cle, q, rep, portee, mois):
     if cle in ("1j", "2j", "3j", "incont"):
         if cle in ("2j", "3j") and not re.search(r"jour", r, re.I):
             R.probleme("a_surveiller", "Itinéraire sans découpage par jour", ou, f"« {q} » → « {r[:160]} »")
-        musees = len(re.findall(r"musée|museum|museo|galerie|gallery", r, re.I))
-        lieux = max(1, len(re.findall(r" · |•|\n|; ", rep)) + 1)
+        # 15/12/2026 : on compte les ÉTAPES (une ligne = une étape) qui sont des musées, et non chaque mot « musée » de la réponse
+        # (avant : « 18 musées sur ≈ 16 étapes » à Melbourne et Manhattan, à cause des descriptions et des liens).
+        etapes = [l for l in re.split(r"\n| · |•", rep) if 4 <= len(l.strip()) <= 220]
+        musees = sum(1 for l in etapes if re.search(r"musée|museum|museo|galerie|gallery", l, re.I))
+        lieux = max(1, len(etapes))
         if musees >= 5 and musees / lieux > 0.6:
             R.probleme("a_corriger", "Itinéraire monotone (presque que des musées)", ou, f"« {q} » : {musees} musées sur ≈ {lieux} étapes")
-        loin = [nombre_fr(x) for x in re.findall(r"(\d+(?:[,.]\d)?)\s*km", r)]
+        # « Villes proches : X (163 km) » en fin de réponse est une information, pas une étape (15/12/2026, An Nuhūd)
+        loin = [nombre_fr(x) for x in re.findall(r"(\d+(?:[,.]\d)?)\s*km", re.split(r"Villes proches", r)[0])]
         if loin and max(loin) > 60 and cle != "incont":
             R.probleme("a_surveiller", "Lieu cité loin de la ville", ou, f"« {q} » : une étape à {max(loin):g} km")
     if cle == "hotel":
@@ -99,6 +122,21 @@ def verifier(R, v, d, pays, cle, q, rep, portee, mois):
         a0 = d["aeroports"][0]
         if not any((a.get("code") or "@@") in r or cc.norm(a.get("nom", ""))[:12] in cc.norm(r) for a in d["aeroports"][:3]):
             R.probleme("a_corriger", "Réponse fausse : aéroport", ou, f"la fiche donne {a0.get('code')} {a0.get('nom')} → « {r[:160]} »")
+    if cle == "2j" and v.get("slug") in TEMOINS:
+        attendus = TEMOINS[v["slug"]]
+        trouves = [m for m in attendus if re.search(m, cc.norm(r))]
+        if len(trouves) < 2:
+            R.probleme("a_corriger", "Itinéraire qui oublie les incontournables (ville témoin)", ou,
+                       f"« {q} » ne cite que {len(trouves)} des lieux attendus ({', '.join(m.split('|')[0] for m in attendus)}) → « {r[:160]} »")
+    if cle == "distance" and v.get("lat") is not None:
+        vrai = cc.km(PARIS[0], PARIS[1], v["lat"], v["lon"])
+        kms = [nombre_fr(x) for x in re.findall(r"(\d{1,3}(?:[\s \xa0]\d{3})+|\d+)\s*km", r)]
+        if vrai and not kms:
+            R.probleme("a_corriger", "Distance sans kilomètres", ou, f"« {q} » → « {r[:160]} »")
+        elif vrai and vrai > 30 and not any(abs(k - vrai) <= max(50, 0.25 * vrai) for k in kms):
+            R.probleme("grave", "Réponse fausse : distance depuis Paris", ou, f"à vol d'oiseau ≈ {vrai:,.0f} km, réponse {kms[:3]} → « {r[:140]} »".replace(",", " "))
+    if cle in ("demi", "voir", "depuis-hotel", "pres") and VIDE.search(r[:200]):
+        R.probleme("a_corriger", "Réponse vide ou évasive", ou, f"« {q} » → « {r[:160]} »")
     if cle == "budget" and not re.search(r"€|euro|\d", r):
         R.probleme("a_corriger", "Budget sans montant", ou, f"« {r[:160]} »")
     if cle == "quand" and not any(m_ in r.lower() for m_ in MOIS):
@@ -129,7 +167,7 @@ def generiques(R, reponses):
         if len(t) > 60:
             par_q.setdefault(cle, {}).setdefault(t, set()).add((nom, pays))
     for cle, d in par_q.items():
-        if cle in ("visa", "monnaie", "langue", "prises", "urgences", "feries", "securite", "heure", "specialites"):
+        if cle in ("visa", "monnaie", "langue", "prises", "urgences", "feries", "securite", "heure", "specialites", "plats", "pourboire", "eau", "decalage"):
             continue
         for t, villes in d.items():
             if len(villes) >= 3 and len({p for _, p in villes}) >= 2:
@@ -139,7 +177,7 @@ def generiques(R, reponses):
 
 def demo():
     R = cc.Rapport("questions", "Questions-réponses (démo)")
-    v = {"nom": "Lyon", "slug": "lyon-fr", "pays": "FR", "population": 520000, "alts": []}
+    v = {"nom": "Lyon", "slug": "lyon-fr", "pays": "FR", "population": 520000, "alts": [], "lat": 45.76, "lon": 4.84}
     pays = {"nom": "France", "monnaie": "EUR", "monnaie_nom": "euro", "langues": ["français"]}
     d = {"nom": "Lyon", "climat": [{"tmax": 10 + i, "tmin": 2 + i} for i in range(12)], "aeroports": [{"code": "LYS", "nom": "Lyon Saint-Exupéry"}]}
     cas = [("monnaie", "Quelle monnaie ?", "À Lyon, on paie en dollars américains (USD).", "pays"),
@@ -149,14 +187,17 @@ def demo():
            ("manger", "Où manger ?", "Les meilleures adresses de Marseille : bouillabaisse sur le Vieux-Port.", "ville"),
            ("langue", "Langue ?", "À Lyon on parle undefined.", "pays"),
            ("aeroport", "Aéroport ?", "L'aéroport le plus proche de Lyon est Genève (GVA).", "ville"),
-           ("2j", "2 jours ?", "", "ville")]
+           ("2j", "2 jours ?", "", "ville"), ("distance", "Distance ?", "Entre Paris et Lyon : 1 950 km à vol d'oiseau.", "ville")]
     for cle, q, r, portee in cas:
         verifier(R, v, d, pays, cle, q, r, portee, 3)
+    verifier(R, {**v, "slug": "prague-cz", "nom": "Prague"}, {"nom": "Prague"}, pays, "2j", "2 jours à Prague ?",
+             "Prague en 2 jours. Jour 1 : musée national, café Louvre (rue Národní), parc Letná. Jour 2 : zoo, centre commercial.", "ville", 3)
     rep = {(f"v{i}", p, n, "manger"): f"À {n}, essayez les restaurants du centre et les marchés locaux, ouverts tous les jours de la semaine." for i, (n, p) in enumerate([("Lyon", "FR"), ("Rome", "IT"), ("Oslo", "NO")])}
     generiques(R, rep)
     attendus = ["Réponse fausse : monnaie", "Réponse fausse : nombre d'habitants", "Réponse fausse : températures du mois",
                 "Itinéraire monotone (presque que des musées)", "Réponse qui ne parle pas de la ville demandée", "Réponse avec « undefined »",
-                "Réponse fausse : aéroport", "Pas de réponse", "Réponse générique (identique d'une ville à l'autre)"]
+                "Réponse fausse : aéroport", "Pas de réponse", "Réponse générique (identique d'une ville à l'autre)",
+                "Réponse fausse : distance depuis Paris", "Itinéraire qui oublie les incontournables (ville témoin)"]
     trouves = {p["categorie"] for p in R.problemes}
     for a in attendus:
         print(("✅ " if a in trouves else "❌ ") + a)
@@ -176,7 +217,10 @@ def main():
     from playwright.sync_api import sync_playwright
     V, P = cc.villes_et_pays()
     idx = {v["slug"]: v for v in V}
-    villes = [idx[s] for s in a.en_plus.split(",") if s in idx] + cc.echantillon(a.villes, "questions", V=V, P=P)
+    jour_t = int(time.time() // 10800)  # un nouveau couple de villes témoins à chaque passage (toutes les 3 h)
+    temoins = [sorted(TEMOINS)[(2 * jour_t + i) % len(TEMOINS)] for i in range(2)]
+    villes = [idx[s] for s in a.en_plus.split(",") + temoins if s in idx] + cc.echantillon(a.villes, "questions", V=V, P=P)
+    villes = list({v["slug"]: v for v in villes}.values())
     with ThreadPoolExecutor(6) as ex:
         donnees = dict(ex.map(lambda v: (v["slug"], lire_fiche(v["slug"])), villes))
     R = cc.Rapport("questions", "Questions-réponses par ville")

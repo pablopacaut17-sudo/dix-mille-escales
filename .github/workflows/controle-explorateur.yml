@@ -1,7 +1,8 @@
 name: "Robot de contrôle : explorateur du site (téléphone et ordinateur)"
 
 # 15/12/2026 (Pablo : « il faut absolument créer plusieurs robots qui contrôlent comment se porte le site ») :
-# ce robot visite le site en ligne sur téléphone (390 px) et ordinateur, clique chaque onglet, section repliable, carte, « Autour de moi », bouton et lien ; échantillon tournant de fiches.
+# ce robot visite le site en ligne sur téléphone (390 px) et ordinateur, clique chaque onglet, section repliable, carte, « Autour de moi », bouton et lien ; échantillon tournant de fiches ;
+# recherche universelle (8 recherches témoins tournantes, première suggestion ouverte, icône « Chercher » d'une fiche).
 # Rythme : toutes les 3 h, à :37. Gratuit, sans IA ni appel payant. Rapport lisible : branche « controles », dossier controles/explorateur/
 # (dernier.md + un rapport daté par passage, historique gardé) ; problèmes graves dans controles/graves.json (lu par la
 # veille) ; issue GitHub « Robot de contrôle : … » ouverte s'il y a quelque chose à corriger, fermée quand tout va bien.
@@ -31,7 +32,7 @@ jobs:
       - name: Navigateur
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium
       - name: Essai du robot sur un jeu fabriqué (chaque contrôle doit trouver son erreur)
-        run: python3 robots/robot_explorateur.py --demo
+        run: python3 robots/robot_explorateur.py --demo && python3 robots/explorateur_recherche.py --demo
       - name: Contrôler le site
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

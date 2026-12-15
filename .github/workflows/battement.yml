@@ -51,8 +51,8 @@ jobs:
                       v = 3600 / len(mi.split(','))
                   elif h == '*':
                       v = 3600
-                  elif h.startswith('*/'):
-                      v = int(h[2:]) * 3600
+                  elif '/' in h:  # « */3 » et aussi « 1-23/3 » (15/12/2026 : lu avant comme « une fois par jour », robot Questions jamais relancé)
+                      v = int(h.split('/')[1]) * 3600
                   elif ',' in h:
                       v = 86400 / len(h.split(','))
                   elif js != '*' or jm != '*':

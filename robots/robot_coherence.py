@@ -100,8 +100,13 @@ def controler_liste(R, V, P):
         slugs[v.get("slug")] = v.get("nom")
         cle = (cc.norm(v.get("nom")), v.get("pays"))
         for w in par_cle.get(cle, []):
-            if cc.km(v["lat"], v["lon"], w["lat"], w["lon"]) < 3:
-                R.probleme("a_surveiller", "Doublon probable", ou, f"même nom et à {cc.km(v['lat'], v['lon'], w['lat'], w['lon']):.1f} km de {w['slug']} ({w.get('population')} hab.)")
+            k = cc.km(v["lat"], v["lon"], w["lat"], w["lon"])
+            # 15/12/2026 : à moins de 3 km, build.py (doublons_villes) fait déjà de la moins peuplée une fiche secondaire avec renvoi :
+            # simple compte dans les notes (16 fausses alertes au premier passage). Entre 3 et 6 km, rien n'est fait : à regarder.
+            if k < 3:
+                R.compter("doublons déjà renvoyés par build.py")
+            elif k < 6 and (v.get("population") or 0) > 0 and (w.get("population") or 0) > 0:
+                R.probleme("a_surveiller", "Doublon probable", ou, f"même nom et à {k:.1f} km de {w['slug']} ({w.get('population')} hab.) : non traité par build.py (seuil 3 km)")
         par_cle.setdefault(cle, []).append(v)
         p = P.get(v.get("pays"))
         if not p:
@@ -289,6 +294,7 @@ def controler_fiche(R, v, d, P, index_noms):
 def demo():
     V = [{"nom": "Testville", "slug": "testville-fr", "pays": "FR", "lat": 45.0, "lon": 5.0, "population": 50000, "fuseau": "Europe/Paris", "alts": []},
          {"nom": "Testville", "slug": "testville-fr", "pays": "FR", "lat": 45.01, "lon": 5.0, "population": 0, "fuseau": "America/Lima", "alts": []},
+         {"nom": "Testville", "slug": "testville-fr-2", "pays": "FR", "lat": 45.04, "lon": 5.0, "population": 900, "fuseau": "Europe/Paris", "alts": []},
          {"nom": "Sudville", "slug": "sudville-ar", "pays": "AR", "lat": -40.0, "lon": -64.0, "population": 99_000_000, "fuseau": "America/Argentina/Buenos_Aires", "alts": []}]
     P = {"FR": {"nom": "France", "continent": "EU", "monnaie": "USD", "langues": ["français"], "indicatif": "+33"},
          "AR": {"nom": "Argentine", "continent": "SA", "monnaie": "ARS", "langues": ["espagnol"], "indicatif": "+54"}}

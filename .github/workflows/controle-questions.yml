@@ -1,7 +1,7 @@
 name: "Robot de contrôle : questions-réponses par ville"
 
 # 15/12/2026 (Pablo : « il faut absolument créer plusieurs robots qui contrôlent comment se porte le site ») :
-# ce robot pose 22 questions de voyageur dans la boîte à questions de chaque ville de l'échantillon et vérifie que la réponse existe, parle de la ville, est précise et juste.
+# ce robot pose 35 questions de voyageur (dont demi-journée, pluie, enfants, soirée, distance depuis Paris, itinéraire depuis l’hôtel) dans la boîte à questions de chaque ville de l'échantillon et vérifie que la réponse existe, parle de la ville, est précise et juste.
 # Rythme : toutes les 3 h, à :13. Gratuit, sans IA ni appel payant. Rapport lisible : branche « controles », dossier controles/questions/
 # (dernier.md + un rapport daté par passage, historique gardé) ; problèmes graves dans controles/graves.json (lu par la
 # veille) ; issue GitHub « Robot de contrôle : … » ouverte s'il y a quelque chose à corriger, fermée quand tout va bien.
