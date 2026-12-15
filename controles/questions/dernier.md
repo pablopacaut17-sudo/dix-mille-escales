@@ -1,45 +1,36 @@
-# Questions-réponses par ville — 15/12/2026 05:52 UTC
+# Questions-réponses par ville — 15/12/2026 16:05 UTC
 
 Durée : 6 min. Vérifié : 220 questions posées.
 
-Villes contrôlées : pindobacu-br, minhang-cn, budapest-hu, douera-dz, newcastle-au, melbourne-au, jalna-in, manhattan-us, rubtsovsk-ru, parafield-gardens-au
+Villes contrôlées : jepelacio-pe, an-nuhud-sd, sokoto-ng, brooklyn-us, apron-pronou-ci, linkoping-se, townsville-au, nederland-us, camacari-br, qingpu-cn
 
-## 🟠 À corriger (23)
+## 🟠 À corriger (9)
 
-### Réponse fausse : aéroport (9)
-- **Minhang (Chine, grande)** : la fiche donne SHA Shanghai Hongqiao International Airport → « Minhang · Chine Gares ferroviaires : 莘庄, 0,6 km du centre 李家塘, 1,8 km du centre 春申, 3,9 km du centre 上海南, 7 km du centre Gares routières : 北场停车场, 3,7 km du cent »
-- **Budapest (Hongrie, grande)** : la fiche donne BUD Budapest Liszt Ferenc International Airport → « Rákoshegy Aéroport de Budapest : fréquentation : 17 574 413 voyageurs par an (2024). Ouvrir la fiche de Rákoshegy · Article Wikipédia D’après Wikidata et Wikipé »
-- **Douéra (Algérie, petite)** : la fiche donne ALG Houari Boumediene Airport → « Douera · Algérie Gares routières : Gare Routiére Douéra, 0,6 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
-- **Newcastle (Australie, moyenne)** : la fiche donne NTL Newcastle Airport → « Medowie Aéroport de Newcastle : fréquentation : 1 200 119 voyageurs par an (2024). Ouvrir la fiche de Medowie · Article Wikipédia D’après Wikidata et Wikipédia. »
-- **Melbourne (Australie, grande)** : la fiche donne MEL Melbourne Airport → « Melbourne · Australie Gares ferroviaires : Melbourne Central, 0,4 km du centre Town Hall, 0,5 km du centre Flinders Street, 0,6 km du centre State Library, 0,6  »
-- **Jālna (Inde, moyenne)** : la fiche donne IXU Aurangabad Airport → « Jalna · Inde Gares ferroviaires : Jalna, 1,1 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
-- **Manhattan (États-Unis, grande)** : la fiche donne LGA LaGuardia Airport → « Manhattan · États-Unis Gares ferroviaires : Harlem–125th Street, 3,3 km du centre Grand Central Terminal, 3,4 km du centre Grand Central Terminal, 3,5 km du cen »
-- **Rubtsovsk (Russie, moyenne)** : la fiche donne PLX Semei International Airport → « Roubtsovsk · Russie Gares ferroviaires : Рубцовск, 0,3 km du centre Gares routières : Рубцовск, 0,2 km du centre Остановка "Садовод" - Вокзал Огороды, 0,4 km du »
-- **Parafield Gardens (Australie, petite)** : la fiche donne ADL Adelaide International Airport → « Parafield Gardens · Australie Gares ferroviaires : Parafield Gardens, 1,5 km du centre Parafield, 1,8 km du centre Greenfields, 1,9 km du centre Chidda, 2,6 km  »
+### Réponse fausse : aéroport (5)
+- **Sokoto (Nigeria, grande)** : la fiche donne SKO Sadiq Abubakar III International Airport → « Sokoto · Nigeria Gares routières : Sokoto Main Garage, 1,9 km du centre Cross Country Motor Park, 3,1 km du centre Voir les accès Pas la réponse attendue ? ✨ De »
+- **Brooklyn (États-Unis, grande)** : la fiche donne JFK John F. Kennedy International Airport → « Brooklyn · États-Unis Gares ferroviaires : Nostrand Avenue, 3,1 km du centre Atlantic Terminal, 4,5 km du centre East New York, 4,8 km du centre Fulton Street,  »
+- **Linköping (Suède, moyenne)** : la fiche donne LPI Linköping City Airport → « Linköping · Suède Gares ferroviaires : Linköping C, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
+- **Camaçari (Brésil, moyenne)** : la fiche donne SSA Deputado Luiz Eduardo Magalhães International Airport → « Camaçari · Brésil Gares routières : Rodoviária de Camaçari, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
+- **Qingpu (Chine, grande)** : la fiche donne SHA Shanghai Hongqiao International Airport → « Qingpu · Chine Gares routières : 盈港客运站, 3 km du centre 汇金路公交枢纽, 3,6 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
 
-### Réponse qui ne parle pas de la ville demandée (7)
-- **Pindobaçu (Brésil, petite)** : « Où manger à Pindobaçu ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »
-- **Pindobaçu (Brésil, petite)** : « Que faire, manger et commerces dans un rayon de 1 km autour du centre de Pindobaçu » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »
-- **Pindobaçu (Brésil, petite)** : « Quelle langue parle-t-on à Pindobaçu ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »
-- **Douéra (Algérie, petite)** : « Où manger à Douéra ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »
-- **Douéra (Algérie, petite)** : « Que faire, manger et commerces dans un rayon de 1 km autour du centre de Douéra » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »
-- **Rubtsovsk (Russie, moyenne)** : « Où manger à Rubtsovsk ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »
-- **Rubtsovsk (Russie, moyenne)** : « Que faire, manger et commerces dans un rayon de 1 km autour du centre de Rubtsovsk » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »
-
-### Itinéraire monotone (presque que des musées) (3)
-- **Budapest (Hongrie, grande)** : « Quels sont les incontournables de Budapest ? » : 10 musées sur ≈ 16 étapes
-- **Melbourne (Australie, grande)** : « Quels sont les incontournables de Melbourne ? » : 18 musées sur ≈ 16 étapes
-- **Manhattan (États-Unis, grande)** : « Quels sont les incontournables de Manhattan ? » : 18 musées sur ≈ 16 étapes
-
-### Réponse générique (identique d'une ville à l'autre) (2)
-- **question « manger »** : même réponse pour Douéra, Pindobaçu, Rubtsovsk : « munger inde ou manger et boire a munger  adresse recensee mc olive restaurant cuisine pizza burgers chinoise voir toutes les adresses pas la reponse a »
-- **question « hotel »** : même réponse pour Douéra, Pindobaçu, Rubtsovsk : « munger inde dans un rayon de  km autour du centre de munger a vol doiseau aucune adresse recensee dans ce rayon pour le moment essayez un rayon plus g »
-
-### Pas de réponse (1)
-- **Pindobaçu (Brésil, petite)** : « Que faire en 1 jour à Pindobaçu ? » : rien
+### Réponse qui ne parle pas de la ville demandée (3)
+- **Jepelacio (Pérou, petite)** : « Quelle langue parle-t-on à Jepelacio ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »
+- **Jepelacio (Pérou, petite)** : « Combien d'habitants à Jepelacio ? » → « Vieux-Habitants · Guadeloupe Vieux-Habitants compte 7 077 habitants (2023) ; elle se classe 53 337ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »
+- **Nederland (États-Unis, petite)** : « Quelle langue parle-t-on à Nederland ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »
 
 ### Réponse fausse : langue (1)
-- **Pindobaçu (Brésil, petite)** : « Quelle langue parle-t-on à Pindobaçu ? » devrait citer portugais → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »
+- **Nederland (États-Unis, petite)** : « Quelle langue parle-t-on à Nederland ? » devrait citer anglais → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »
+
+## 🟡 À surveiller (5)
+
+### Lieu cité loin de la ville (3)
+- **An Nuhūd (Soudan, moyenne)** : « Que faire en 1 jour à An Nuhūd ? » : une étape à 163 km
+- **An Nuhūd (Soudan, moyenne)** : « Que faire en 2 jours à An Nuhūd ? » : une étape à 163 km
+- **An Nuhūd (Soudan, moyenne)** : « Que visiter en 3 jours à An Nuhūd ? » : une étape à 163 km
+
+### « Quand partir » sans mois (2)
+- **Apron-Pronou (Côte d’Ivoire, petite)** : « Apron-Pronou · Côte d’Ivoire Aucun mois n’est à la fois tempéré et sec à Apron-Pronou. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA  »
+- **Nederland (États-Unis, petite)** : « Nederland · États-Unis Aucun mois n’est à la fois tempéré et sec à Nederland. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler  »
 
 ## Notes
 

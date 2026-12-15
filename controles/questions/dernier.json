@@ -1,166 +1,112 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-15T05:52:28Z",
+ "date": "2026-12-15T16:05:52Z",
  "verifie": {
   "questions posées": 220
  },
  "villes": [
-  "pindobacu-br",
-  "minhang-cn",
-  "budapest-hu",
-  "douera-dz",
-  "newcastle-au",
-  "melbourne-au",
-  "jalna-in",
-  "manhattan-us",
-  "rubtsovsk-ru",
-  "parafield-gardens-au"
+  "jepelacio-pe",
+  "an-nuhud-sd",
+  "sokoto-ng",
+  "brooklyn-us",
+  "apron-pronou-ci",
+  "linkoping-se",
+  "townsville-au",
+  "nederland-us",
+  "camacari-br",
+  "qingpu-cn"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Pindobaçu (Brésil, petite)",
-   "detail": "« Que faire en 1 jour à Pindobaçu ? » : rien"
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Jepelacio (Pérou, petite)",
+   "detail": "« Quelle langue parle-t-on à Jepelacio ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Pindobaçu (Brésil, petite)",
-   "detail": "« Où manger à Pindobaçu ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »"
+   "ou": "Jepelacio (Pérou, petite)",
+   "detail": "« Combien d'habitants à Jepelacio ? » → « Vieux-Habitants · Guadeloupe Vieux-Habitants compte 7 077 habitants (2023) ; elle se classe 53 337ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Lieu cité loin de la ville",
+   "ou": "An Nuhūd (Soudan, moyenne)",
+   "detail": "« Que faire en 1 jour à An Nuhūd ? » : une étape à 163 km"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Lieu cité loin de la ville",
+   "ou": "An Nuhūd (Soudan, moyenne)",
+   "detail": "« Que faire en 2 jours à An Nuhūd ? » : une étape à 163 km"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Lieu cité loin de la ville",
+   "ou": "An Nuhūd (Soudan, moyenne)",
+   "detail": "« Que visiter en 3 jours à An Nuhūd ? » : une étape à 163 km"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Sokoto (Nigeria, grande)",
+   "detail": "la fiche donne SKO Sadiq Abubakar III International Airport → « Sokoto · Nigeria Gares routières : Sokoto Main Garage, 1,9 km du centre Cross Country Motor Park, 3,1 km du centre Voir les accès Pas la réponse attendue ? ✨ De »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Brooklyn (États-Unis, grande)",
+   "detail": "la fiche donne JFK John F. Kennedy International Airport → « Brooklyn · États-Unis Gares ferroviaires : Nostrand Avenue, 3,1 km du centre Atlantic Terminal, 4,5 km du centre East New York, 4,8 km du centre Fulton Street,  »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite)",
+   "detail": "« Apron-Pronou · Côte d’Ivoire Aucun mois n’est à la fois tempéré et sec à Apron-Pronou. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Linköping (Suède, moyenne)",
+   "detail": "la fiche donne LPI Linköping City Airport → « Linköping · Suède Gares ferroviaires : Linköping C, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Pindobaçu (Brésil, petite)",
-   "detail": "« Que faire, manger et commerces dans un rayon de 1 km autour du centre de Pindobaçu » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Pindobaçu (Brésil, petite)",
-   "detail": "« Quelle langue parle-t-on à Pindobaçu ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
+   "ou": "Nederland (États-Unis, petite)",
+   "detail": "« Quelle langue parle-t-on à Nederland ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : langue",
-   "ou": "Pindobaçu (Brésil, petite)",
-   "detail": "« Quelle langue parle-t-on à Pindobaçu ? » devrait citer portugais → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »"
+   "ou": "Nederland (États-Unis, petite)",
+   "detail": "« Quelle langue parle-t-on à Nederland ? » devrait citer anglais → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "Nederland (États-Unis, petite)",
+   "detail": "« Nederland · États-Unis Aucun mois n’est à la fois tempéré et sec à Nederland. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Minhang (Chine, grande)",
-   "detail": "la fiche donne SHA Shanghai Hongqiao International Airport → « Minhang · Chine Gares ferroviaires : 莘庄, 0,6 km du centre 李家塘, 1,8 km du centre 春申, 3,9 km du centre 上海南, 7 km du centre Gares routières : 北场停车场, 3,7 km du cent »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Itinéraire monotone (presque que des musées)",
-   "ou": "Budapest (Hongrie, grande)",
-   "detail": "« Quels sont les incontournables de Budapest ? » : 10 musées sur ≈ 16 étapes"
+   "ou": "Camaçari (Brésil, moyenne)",
+   "detail": "la fiche donne SSA Deputado Luiz Eduardo Magalhães International Airport → « Camaçari · Brésil Gares routières : Rodoviária de Camaçari, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Budapest (Hongrie, grande)",
-   "detail": "la fiche donne BUD Budapest Liszt Ferenc International Airport → « Rákoshegy Aéroport de Budapest : fréquentation : 17 574 413 voyageurs par an (2024). Ouvrir la fiche de Rákoshegy · Article Wikipédia D’après Wikidata et Wikipé »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Douéra (Algérie, petite)",
-   "detail": "« Où manger à Douéra ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Douéra (Algérie, petite)",
-   "detail": "« Que faire, manger et commerces dans un rayon de 1 km autour du centre de Douéra » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Douéra (Algérie, petite)",
-   "detail": "la fiche donne ALG Houari Boumediene Airport → « Douera · Algérie Gares routières : Gare Routiére Douéra, 0,6 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Newcastle (Australie, moyenne)",
-   "detail": "la fiche donne NTL Newcastle Airport → « Medowie Aéroport de Newcastle : fréquentation : 1 200 119 voyageurs par an (2024). Ouvrir la fiche de Medowie · Article Wikipédia D’après Wikidata et Wikipédia. »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Itinéraire monotone (presque que des musées)",
-   "ou": "Melbourne (Australie, grande)",
-   "detail": "« Quels sont les incontournables de Melbourne ? » : 18 musées sur ≈ 16 étapes"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Melbourne (Australie, grande)",
-   "detail": "la fiche donne MEL Melbourne Airport → « Melbourne · Australie Gares ferroviaires : Melbourne Central, 0,4 km du centre Town Hall, 0,5 km du centre Flinders Street, 0,6 km du centre State Library, 0,6  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Jālna (Inde, moyenne)",
-   "detail": "la fiche donne IXU Aurangabad Airport → « Jalna · Inde Gares ferroviaires : Jalna, 1,1 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Itinéraire monotone (presque que des musées)",
-   "ou": "Manhattan (États-Unis, grande)",
-   "detail": "« Quels sont les incontournables de Manhattan ? » : 18 musées sur ≈ 16 étapes"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Manhattan (États-Unis, grande)",
-   "detail": "la fiche donne LGA LaGuardia Airport → « Manhattan · États-Unis Gares ferroviaires : Harlem–125th Street, 3,3 km du centre Grand Central Terminal, 3,4 km du centre Grand Central Terminal, 3,5 km du cen »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Rubtsovsk (Russie, moyenne)",
-   "detail": "« Où manger à Rubtsovsk ? » → « Munger · Inde Où manger et boire à Munger (1 adresse recensée) : MC Olive, restaurant, cuisine pizza, burgers, chinoise Voir toutes les adresses Pas la réponse attendue ? ✨ Demande »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Rubtsovsk (Russie, moyenne)",
-   "detail": "« Que faire, manger et commerces dans un rayon de 1 km autour du centre de Rubtsovsk » → « Munger · Inde Dans un rayon de 1 km autour du centre de Munger (à vol d’oiseau) : Aucune adresse recensée dans ce rayon pour le moment. Essayez un rayon plus grand (« dans un rayon »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Rubtsovsk (Russie, moyenne)",
-   "detail": "la fiche donne PLX Semei International Airport → « Roubtsovsk · Russie Gares ferroviaires : Рубцовск, 0,3 km du centre Gares routières : Рубцовск, 0,2 km du centre Остановка \"Садовод\" - Вокзал Огороды, 0,4 km du »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Parafield Gardens (Australie, petite)",
-   "detail": "la fiche donne ADL Adelaide International Airport → « Parafield Gardens · Australie Gares ferroviaires : Parafield Gardens, 1,5 km du centre Parafield, 1,8 km du centre Greenfields, 1,9 km du centre Chidda, 2,6 km  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse générique (identique d'une ville à l'autre)",
-   "ou": "question « manger »",
-   "detail": "même réponse pour Douéra, Pindobaçu, Rubtsovsk : « munger inde ou manger et boire a munger  adresse recensee mc olive restaurant cuisine pizza burgers chinoise voir toutes les adresses pas la reponse a »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse générique (identique d'une ville à l'autre)",
-   "ou": "question « hotel »",
-   "detail": "même réponse pour Douéra, Pindobaçu, Rubtsovsk : « munger inde dans un rayon de  km autour du centre de munger a vol doiseau aucune adresse recensee dans ce rayon pour le moment essayez un rayon plus g »"
+   "ou": "Qingpu (Chine, grande)",
+   "detail": "la fiche donne SHA Shanghai Hongqiao International Airport → « Qingpu · Chine Gares routières : 盈港客运站, 3 km du centre 汇金路公交枢纽, 3,6 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 23,
-  "a_surveiller": 0
+  "a_corriger": 9,
+  "a_surveiller": 5
  }
 }
