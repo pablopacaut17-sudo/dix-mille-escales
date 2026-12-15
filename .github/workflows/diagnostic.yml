@@ -29,14 +29,11 @@ jobs:
               for x in (r or [])[:45]:
                   print("  ", x[0], x[1], "n=", x[4], x[5], "|", x[6], "| km", round(((x[2]-v["lat"])**2 + ((x[3]-v["lon"])*0.75)**2) ** 0.5 * 111, 1))
               time.sleep(3)
-          import robot_specialites as S
-          t = time.time(); loc = S.locales("Q746549")
-          print("== spécialités locales (plats)", None if loc is None else len(loc), "en", round(time.time() - t), "s")
-          for q, e in list((loc or {}).items())[:15]: print("  ", e["nom"], e["origines"][:2])
           import robot_parcs as P
           t = time.time(); a = P.interroger_autres()
           print("== parcs régionaux et réserves", None if a is None else len(a), "en", round(time.time() - t), "s")
-          for q, e in list((a or {}).items())[:10]: print("  ", e)
+          import collections; print("  ", collections.Counter(e.get("g") for e in (a or {}).values()))
+          for q, e in [x for x in (a or {}).items() if x[1].get("g") == "regional"][:12] + list((a or {}).items())[:6]: print("  ", e)
           PY
           cd ../diag && cat res.txt
           git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag

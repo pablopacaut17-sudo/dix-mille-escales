@@ -18,7 +18,7 @@ Lecture sur le site : build.py (parcs_ville) → section « Parcs nationaux » d
   python3 robots/robot_parcs.py --dossier <archives>
   python3 robots/robot_parcs.py --dossier <archives> --demo
 """
-import argparse, gzip, json, os, random, re, urllib.parse
+import argparse, time, gzip, json, os, random, re, urllib.parse
 from datetime import datetime, timedelta, timezone
 import commun as c
 
@@ -37,9 +37,16 @@ REQUETE = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art WHERE {
 # Arènes d'Arles sortaient « parcs régionaux ») : la classe est désormais trouvée par son libellé français exact.
 # Parcs naturels régionaux et réserves naturelles (15/12/2026 au soir, idée du 14/12) : mêmes champs, avec au moins un
 # article dans une Wikipédia (les petites réserves sans article ne sont pas des buts de sortie). Gardés dans « autres ».
+# Deux requêtes (la requête unique expirait après 360 s au diagnostic) : réserves naturelles (Q179049 et ses sous-classes),
+# puis parcs naturels régionaux (classe trouvée d'abord par son libellé, instances directes seulement).
+AUTRES_CLASSES = {
+    "reserve": """VALUES (?classe ?g) { (wd:Q179049 "reserve") }
+  { ?p wdt:P31 ?classe } UNION { ?p wdt:P31 ?t . ?t wdt:P279 ?classe }""",
+    "regional": """{ SELECT ?classe WHERE { ?classe rdfs:label "parc naturel régional"@fr . } } BIND("regional" AS ?g)
+  ?p wdt:P31 ?classe .""",
+}
 AUTRES = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art ?g WHERE {
-  { ?classe rdfs:label "parc naturel régional"@fr . BIND("regional" AS ?g) } UNION { VALUES ?classe { wd:Q179049 } BIND("reserve" AS ?g) }
-  { ?p wdt:P31 ?classe } UNION { ?p wdt:P31 ?t . ?t wdt:P279 ?classe }
+  %s
   ?p wdt:P625 ?c ; wikibase:sitelinks ?sl . FILTER(?sl >= 1)
   FILTER NOT EXISTS { ?p wdt:P576 [] }
   OPTIONAL { ?p p:P2046/psn:P2046/wikibase:quantityAmount ?aire }
@@ -90,13 +97,23 @@ def lire(bindings):
 
 
 def interroger_autres():
-    brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": AUTRES, "format": "json"}), delai=30, timeout=300)
-    if not brut:
-        return None
-    try:
-        return lire(json.loads(brut)["results"]["bindings"])
-    except (ValueError, KeyError):
-        return None
+    res, ok = {}, 0
+    for g, partie in AUTRES_CLASSES.items():
+        brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": AUTRES % partie, "format": "json"}), delai=30, timeout=300)
+        if not brut:
+            print(f"Parcs « {g} » : Wikidata n'a pas répondu.")
+            continue
+        try:
+            r = lire(json.loads(brut)["results"]["bindings"])
+        except (ValueError, KeyError):
+            continue
+        ok += 1
+        print(f"Parcs « {g} » : {len(r)} relevés.")
+        for q, e in r.items():
+            if q not in res or g == "regional":
+                res[q] = e
+        time.sleep(5)
+    return res if ok else None
 
 
 def interroger():
