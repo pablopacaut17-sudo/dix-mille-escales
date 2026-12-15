@@ -5,12 +5,13 @@
 
 
 ## [ ] **Urgent** : recherche universelle — demande de Pablo du 14/12
-Fait le 15/12 (matin) : static/recherche.js derrière l'icône « Chercher », la recherche de l'accueil, les boîtes à questions, la recherche dans la fiche et les filtres (voir le journal). Reste :
+Fait le 15/12 (matin, poussé l'après-midi) : static/recherche.js derrière l'icône « Chercher », la recherche de l'accueil, les boîtes à questions, la recherche dans la fiche et les filtres (voir le journal). Reste :
 - [ ] Vérifier sur le site EN LIGNE (github.io n'était pas joignable depuis la tâche) : premier passage du robot de contrôle avec tests/recherches.json (24 recherches témoins) et des 4 nouvelles questions fixes.
 - [ ] Lieux célèbres dans les suggestions : vérifier en ligne (l'index static/celebres/ était vide dans le rendu de test) que « tour Eiffel », « Colisée », « Sagrada » proposent bien le lieu.
 - [ ] Plats : la liste fixe compte ≈ 110 plats ; au-delà, « Dans les textes du guide ». Idée : indexer aussi la cuisine (champ « cuisine ») des restaurants des lieux, par ville.
-- [ ] Questions générales sans ville (« comment éviter le décalage horaire ? », « que mettre dans sa valise ? ») : réponses rédigées à ajouter dans static/reponses.json ou renvoi vers premier-voyage/ et preparer/ ; aujourd'hui elles partent vers « Demander à l'IA ».
-- [ ] Pages Pays : rubriques ancrées (« Japon › Visa » ouvre la page du pays, pas encore la rubrique visa précise).
+- [x] Questions générales sans ville : renvoi vers premier-voyage/, preparer/, assurance/ (fait le 15/12 après-midi). Reste : réponses rédigées courtes dans static/reponses.json pour les plus fréquentes (décalage horaire, liquides en cabine, eSIM).
+- [x] Pages Pays : ancres #pays-visa, #pays-monnaie, #pays-securite, #pays-langue (fait le 15/12 après-midi).
+- [ ] Fiches : vérifier en ligne que « Ville › Où manger / Où dormir » ouvre bien l'onglet sur les grandes fiches (les fiches de test sans lieux n'ont pas ces onglets).
 - [ ] Cotes & Routes : même recherche universelle (autre dépôt, non touché ici).
 
 ## [ ] **Urgent** : itinéraires, cartes, rayon autour de l'hébergement, manger — demande de Pablo du 14/12
