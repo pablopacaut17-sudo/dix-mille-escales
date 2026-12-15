@@ -25,12 +25,13 @@ import robot_lieux as L
 INDEX = "https://download.geofabrik.de/index-v1-nogeom.json"
 COMPOSITES = {"alps", "britain-and-ireland", "dach", "us-midwest", "us-northeast", "us-pacific", "us-south", "us-west"}
 FREQUENCE_JOURS = 7
-VERSION_FILTRES = 6  # 6 (01/12/2026) : bornes de recharge, coworking, Wi-Fi ; 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
+VERSION_FILTRES = 7  # 7 (15/12/2026) : édifices religieux, ponts, places, tours, palais, remparts notables (itinéraires) ; 6 (01/12/2026) : bornes de recharge, coworking, Wi-Fi ; 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
 TRAVAIL = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "osm")
 FILTRES = [
     "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal,bicycle_rental",
     "nwr/tourism=hotel,hostel,guest_house,museum,attraction,viewpoint,gallery,zoo,aquarium,theme_park,camp_site",
-    "nwr/historic=monument,castle,memorial,ruins,archaeological_site,fort,monastery,city_gate",
+    "nwr/historic=monument,castle,memorial,ruins,archaeological_site,fort,monastery,city_gate,church,cathedral,chapel,tower,palace,manor,city_wall,aqueduct,bridge",
+    "nwr/amenity=place_of_worship", "nwr/man_made=bridge", "nwr/place=square",  # gardés seulement si notables (robot_lieux.NOTABLES_SEULS)
     "nwr/leisure=park,garden,nature_reserve,water_park,marina,golf_course,swimming_area,beach_resort,ice_rink,horse_riding,sports_centre,fitness_centre,swimming_pool,stadium,playground",
     "nwr/sport=climbing", "nwr/place=suburb,neighbourhood,quarter",
     "nwr/shop=books,wine,deli,bakery,pastry,craft,art,antiques,gift,chocolate,sports,outdoor,bicycle",

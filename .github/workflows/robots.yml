@@ -78,6 +78,7 @@ jobs:
           python3 robots/robot_langues.py || true
           python3 robots/robot_avis.py || true
           pip install xlrd && python3 robots/robot_agglomerations.py || true
+          python3 robots/robot_specialites.py || true  # plats et boissons de chaque pays (Wikidata CC0), une fois par semaine (15/12/2026)
       - name: Météo et qualité de l'air
         continue-on-error: true
         run: python3 robots/robot_meteo.py
@@ -89,7 +90,7 @@ jobs:
           cout.json cout_series.json meteo aeroports.json.gz aeroports_meta.json journal/change.json journal/feries.json
           journal/securite.json journal/formalites.json journal/cout.json journal/meteo.json journal/aeroports.json
           urgences.json journal/urgences.json conseils journal/conseils.json pratique.json journal/pratique.json langues.json journal/langues.json avis.json journal/avis.json
-          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json
+          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json specialites.json journal/specialites.json
 
   encyclopedie:
     needs: villes

@@ -81,8 +81,15 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "toilets": ("Toilettes publiques", "pratique"), "drinking_water": ("Eau potable", "pratique"),
         "charging_station": ("Borne de recharge", "pratique"), "coworking_space": ("Espace de coworking", "pratique"),
         "coworking": ("Espace de coworking", "pratique"),
+        # Édifices religieux, ponts, places, tours, palais, remparts (14/12/2026, demande de Pablo : « à Prague, que des
+        # musées ») : gardés seulement s'ils ont une fiche Wikidata ou une protection patrimoniale (voir NOTABLES_SEULS)
+        "place_of_worship": ("Lieu de culte", "voir"), "church": ("Église", "voir"), "cathedral": ("Église", "voir"),
+        "chapel": ("Église", "voir"), "bridge": ("Pont", "voir"), "square": ("Place", "voir"), "tower": ("Tour", "voir"),
+        "palace": ("Château", "voir"), "manor": ("Château", "voir"), "city_wall": ("Remparts", "voir"), "aqueduct": ("Monument", "voir"),
         "station": ("Gare ou station", "bouger"), "bus_station": ("Gare routière", "bouger"), "ferry_terminal": ("Terminal de ferry", "bouger")}
-CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport", "office")
+CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport", "office", "man_made")
+NOTABLES_SEULS = {"place_of_worship", "church", "cathedral", "chapel", "bridge", "square", "tower", "palace", "manor", "city_wall", "aqueduct"}
+MEMOIRE_MINEURE = {"stolperstein", "plaque", "blue_plaque", "stone", "war_memorial_plaque"}  # pavés et plaques : pas une visite
 DIRECTIONS = ["au nord", "au nord-est", "à l’est", "au sud-est", "au sud", "au sud-ouest", "à l’ouest", "au nord-ouest"]
 CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poisson", "italian": "italienne",
             "pizza": "pizza", "burger": "burgers", "japanese": "japonaise", "sushi": "sushis", "chinese": "chinoise",
@@ -198,6 +205,10 @@ def normaliser(el, date, v=None, alentours=False):
         return None
     if t.get("access") in ("private", "no", "customers") and cle in ("swimming_pool", "sports_centre", "fitness_centre", "climbing", "stadium", "playground"):
         return None  # piscines d'hôtel ou privées, clubs fermés : inutiles au voyageur
+    if cle in NOTABLES_SEULS and not (t.get("wikidata") or t.get("heritage") or (cle == "place_of_worship" and t.get("historic"))):
+        return None  # des centaines de milliers d'églises, ponts et places ordinaires : seuls les notables sont des visites
+    if cle == "memorial" and t.get("memorial") in MEMOIRE_MINEURE and not t.get("wikidata"):
+        return None
     type_, rubrique = TYPE[cle]
     if cle == "station":  # distinguer les vraies gares des stations de métro et de tram
         st_ = t.get("station", "")
