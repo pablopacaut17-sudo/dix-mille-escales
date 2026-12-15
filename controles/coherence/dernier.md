@@ -1,10 +1,15 @@
-# Cohérence des données — 15/12/2026 05:52 UTC
+# Cohérence des données — 15/12/2026 13:27 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8395 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7510 distances de lieux.
 
-Villes contrôlées : pindobacu-br, minhang-cn, budapest-hu, douera-dz, newcastle-au, melbourne-au, jalna-in, manhattan-us, rubtsovsk-ru, parafield-gardens-au, rosario-ar, akhnur-in, caracas-ve, marcory-ci, aba-ng, benito-juarez-mx-3827406, pfronten-de, san-juan-tehuixtitlan-mx, fresia-cl, alep-sy, milan-it, mangochi-mw, north-shore-nz, adelaide-au, ise-jp, brooklyn-us, brent-gb, willoughby-au, rio-pequeno-br, yengitam-cn, guarulhos-br, mossamedes-ao, kaduna-ng, kingston-jm, audley-gb, hidden-valley-us, frecheirinha-br, gujranwala-pk, madrid-es, budadiri-ug, port-moresby-pg, sydney-au, khuraybat-as-suq-jo, ciudad-juarez-mx, tekstilshchiki-ru, mongmong-toto-maite-village-gu, imperatriz-br, quvasoy-uz, guayaquil-ec, chakwama-ng, khartoum-sd, vancouver-ca, achkhoy-martan-ru, flat-rock-us, iepe-br, suwon-kr, moscou-ru, mbandjok-cm, bendigo-au, brisbane-au, warangal-in, monterrey-mx, lipetsk-ru, collingwood-park-au, cuzco-pe, san-tin-hk-1818992, cali-co, nguru-ng, rabat-ma, xochimilco-mx, tona-es, mattapan-us, mucurici-br, jining-cn, nizhniy-novgorod-ru, patani-ng, wellington-nz, perth-au, iruma-jp, santiago-de-los-caballeros-do …
+Villes contrôlées : carneirinho-br, thornlands-au, san-pedro-garza-garcia-mx, saint-petersbourg-ru, ottawa-ca, rishra-in, dombivali-in, omdurman-sd, chiclayo-pe, campinas-br, harsewinkel-de, pujali-in, zagazig-eg, auckland-nz, mandurah-au, maltby-us, brasov-ro, petite-ile-re, duaca-ve, cairns-north-au, la-ceiba-hn, barcelone-es, gustavo-adolfo-madero-mx, jianshui-cn, patna-in, nairobi-ke, francisco-morato-br, medellin-co, wolfen-de, mahmutlar-tr, banfora-bf, sydney-au, gold-coast-au, river-falls-us, gillingham-gb, tsumeb-na, quixere-br, vallee-des-colons-nc, sainte-foy-ca, kazan-ru, port-au-prince-ht, bahcelievler-tr, liaocheng-cn, kananga-cd, manacapuru-br, barranquilla-co, garrucha-es, poranki-in, sapele-ng, adelaide-au, cairns-au, san-jose-pinula-gt, amsterdam-zuid-nl, amoriakro-ci, subtanjalla-pe, auburn-au, gloucester-ca, oslo-no, toronto-ca, bhadrak-in, hong-kong-hk, soweto-za, camacari-br, arequipa-pe, soignies-be, coronon-ph, ressano-garcia-mz, melbourne-au, hobart-au, london-us-4298960, chamartin-es, zaliohouan-ci, catemu-cl, pakuranga-nz, new-south-memphis-us, voronezh-ru, san-diego-us, yuanlin-tw, zhu-cheng-city-cn, kakamega-ke …
 
-## 🟡 À surveiller (17)
+## 🟠 À corriger (1)
+
+### Texte rédigé qui parle d'une autre ville (1)
+- **Quận Năm (VN, quan-nam-vn)** : l'accroche ne cite pas Quận Năm : « Au cœur de Hô Chi Minh-Ville, le 5e arrondissement, connu sous le nom de Cholon, est un quartier chinois où l'on flâne entre cafés, restaurants et sites d'histo… »
+
+## 🟡 À surveiller (20)
 
 ### Doublon probable (16)
 - **Benito Juarez (MX, benito-juarez-mx-3827406)** : même nom et à 2.9 km de benito-juarez-mx (385439 hab.)
@@ -24,8 +29,15 @@ Villes contrôlées : pindobacu-br, minhang-cn, budapest-hu, douera-dz, newcastl
 - **Villa Union (MX, villa-union-mx-3980123)** : même nom et à 1.1 km de villa-union-mx-3980122 (5350 hab.)
 - **Manali (IN, manali-in)** : même nom et à 2.1 km de manali-in-1263967 (8096 hab.)
 
-### Texte qui ne cite pas la ville (1)
-- **6th of October City (EG, 6th-of-october-city-eg)** : resume : « La Ville du 6 octobre (en arabe : السادس من أكتوبر El Sādis Min Uktōber ou plus simplement ستة أكتوبر Seta Uktober) est une ville d'Égypte, … »
+### Texte qui ne cite pas la ville (2)
+- **Zaouiet Azmour (TN, zaouiet-azmour-tn)** : resume : « Azmour (arabe : أزمور) est une ville tunisienne située dans la péninsule du cap Bon, à une centaine de kilomètres de Tunis. La ville est dél… »
+- **Shu (KZ, shu-kz)** : resume : « Chou (en kazakh : Шу, en russe : Шу), connue jusqu'en 1992 sous le nom de Tchou (en russe : Чу), est une localité de l’oblys de Djamboul au … »
+
+### Adresse d'une autre ville (code postal d'un autre département) (1)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+
+### Lieu très loin de la ville (1)
+- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
