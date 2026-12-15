@@ -125,17 +125,18 @@
 
   /* 4. Itinéraires : k = 0,5 / 1 / 2 / 3 jours ; 6 étapes par jour (3 le matin, 3 l'après-midi) */
   var PLAFOND_JOUR = { musee: 2, eglise: 2, chateau: 2, monument: 3, place: 2, pont: 1, rue: 1, quartier: 1, vue: 1, parc: 1, marche: 1, sortie: 1, nature: 1, plage: 1, memorial: 0 };
-  function ordonner(etapes) {  // ordre qui fait le moins marcher (plus proche voisin depuis chaque départ possible)
-    if (etapes.length < 3) return etapes.slice();
+  function ordonner(etapes, depart) {  // ordre qui fait le moins marcher (plus proche voisin depuis chaque départ possible, ou depuis l'hébergement)
+    if (etapes.length < 2 || (etapes.length < 3 && !depart)) return etapes.slice();
     var mieux = null, lg = 1e9;
-    etapes.forEach(function (dep) {
+    var departs = depart ? [etapes.slice().sort(function (a, b) { return km(depart, a) - km(depart, b); })[0]] : etapes;
+    departs.forEach(function (dep) {
       var reste = etapes.filter(function (x) { return x !== dep; }), o = [dep], t = 0;
       while (reste.length) { var der = o[o.length - 1], im = 0; reste.forEach(function (f, i) { if (km(der, f) < km(der, reste[im])) im = i; }); t += km(der, reste[im]); o.push(reste.splice(im, 1)[0]); }
       if (t < lg) { lg = t; mieux = o; }
     });
     return mieux;
   }
-  function composer(d, L, k) {
+  function composer(d, L, k, depart) {
     var cand = candidats(d, L), nj = Math.max(1, Math.ceil(k)), parJour = k < 1 ? 3 : 6;
     var plafondTotal = {}; Object.keys(PLAFOND_JOUR).forEach(function (x) { plafondTotal[x] = Math.max(1, Math.ceil(PLAFOND_JOUR[x] * Math.max(k, 0.5) * (k < 1 ? 1 : 1))); });
     if (k < 1) plafondTotal.musee = 1;
@@ -161,7 +162,7 @@
     var soirs = (L || []).filter(function (f) { return f.rubrique === 'manger' && /^(Bar|Pub)$/.test(f.type) && f.lat != null; });
     var plan = { k: k, jours: [] };
     jours.forEach(function (j, i) {
-      var e = ordonner(j.e), m = k < 1 ? e.length : Math.ceil(e.length / 2);
+      var e = ordonner(j.e, depart), m = k < 1 ? e.length : Math.ceil(e.length / 2);
       var matin = e.slice(0, m), apm = e.slice(m);
       // au plus 1 musée par demi-journée : échange avec l'étape la plus proche de l'autre moitié
       [[matin, apm], [apm, matin]].forEach(function (p) {
@@ -171,7 +172,7 @@
           if (y) { p[0][p[0].indexOf(x)] = y; p[1][p[1].indexOf(y)] = x; }
         }
       });
-      matin = ordonner(matin); apm = apm.length ? ordonner(apm) : apm;
+      matin = ordonner(matin, depart); apm = apm.length ? ordonner(apm) : apm;
       if (apm.length && matin.length && km(matin[matin.length - 1], apm[apm.length - 1]) < km(matin[matin.length - 1], apm[0])) apm.reverse();
       var midi = matin[matin.length - 1], dernier = (apm.length ? apm[apm.length - 1] : midi);
       var dej = k < 1 ? null : restoPres(midi, restos, pris, d), diner = k < 1 ? null : restoPres(dernier, restos, pris, d);
@@ -214,6 +215,17 @@
     rue: 'Défi : levez les yeux : enseignes anciennes, balcons, dates sur les façades.', plage: 'Défi : trouvez le plus beau coquillage (et laissez-le sur place).',
     nature: 'Défi : écoutez une minute en silence : combien de sons différents ?', sortie: 'Défi : notez votre moment préféré de la visite.', memorial: 'Un moment de recueillement.'
   };
+  /* Horaires OpenStreetMap en français (« Mo-Su 09:00-17:00 » → « lun.-dim. 9 h-17 h ») ; le reste est laissé tel quel */
+  var JOURS = { Mo: 'lun.', Tu: 'mar.', We: 'mer.', Th: 'jeu.', Fr: 'ven.', Sa: 'sam.', Su: 'dim.', PH: 'jours fériés' };
+  var MOIS = { Jan: 'janv.', Feb: 'févr.', Mar: 'mars', Apr: 'avr.', May: 'mai', Jun: 'juin', Jul: 'juil.', Aug: 'août', Sep: 'sept.', Oct: 'oct.', Nov: 'nov.', Dec: 'déc.' };
+  function heures(h) {
+    h = String(h || '').trim();
+    if (/^24\/7$/.test(h)) return 'tous les jours, 24 h sur 24';
+    return h.replace(/\b(Mo|Tu|We|Th|Fr|Sa|Su|PH)\b/g, function (x) { return JOURS[x]; }).replace(/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/g, function (x) { return MOIS[x]; })
+      .replace(/\b0?(\d{1,2}):(\d{2})\b/g, function (x, a, b) { return +a + ' h' + (b === '00' ? '' : ' ' + b); }).replace(/\boff\b|\bclosed\b/g, 'fermé')
+      .replace(/24\/7/g, '24 h sur 24').replace(/\s*;\s*/g, ' ; ').replace(/,(?=\S)/g, ', ');
+  }
+  V.heures = heures;
   function anecdote(f) {
     var t = (f.histoire && f.histoire.t) || f.wikivoyage || '';
     t = String(t).replace(/\s+/g, ' ').trim();
@@ -231,7 +243,7 @@
     var k = famille(f), fa = FAM[k] || FAM.monument, a = anecdote(f), id = f.id || ('n:' + norm(f.nom));
     return '<li class="dv-e' + (fait[id] ? ' dv-ok' : '') + '"><label><input type="checkbox" data-dv-fait="' + E(id) + '"' + (fait[id] ? ' checked' : '') + '> <span class="dv-n">' + n + '</span> <b>' + E(f.nom) + '</b></label>'
       + '<span class="dv-t">' + fa[1] + ' ' + E(f._q ? fa[0] : (f.type && f.type !== 'Site à voir' && f.type !== 'Quartier' ? f.type : fa[0])) + ((f.patrimoine_mondial || f.wikidata) ? ' · ★' : '') + (f.payant === 'non' ? ' · gratuit' : f.payant === 'oui' ? ' · payant' : '') + '</span>'
-      + (f.horaires ? '<span class="dv-h">🕒 ' + E(f.horaires) + '</span>' : '')
+      + (f.horaires ? '<span class="dv-h">🕒 ' + E(heures(f.horaires)) + '</span>' : '')
       + (a ? '<span class="dv-a">« ' + E(a) + ' »</span>' : '') + '<span class="dv-d">' + (DEFIS[k] || '') + '</span></li>';
   }
   function marche(a, b) { var x = km(a, b); return '<li class="dv-m">🚶 ' + duree(minutes(x)) + ' à pied (' + dist(x) + ')' + (x > 2.5 ? ' · ou transports en commun' : '') + '</li>'; }
@@ -244,8 +256,8 @@
     var o = pts[0], z = pts[pts.length - 1], w = pts.slice(1, -1).slice(0, 8);
     return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=' + o.lat + ',' + o.lon + '&destination=' + z.lat + ',' + z.lon + (w.length ? '&waypoints=' + encodeURIComponent(w.map(function (p) { return p.lat + ',' + p.lon; }).join('|')) : '');
   }
-  function rendrePlan(d, L, k) {
-    var plan = composer(d, L, k), id = 'dv' + (++idSeq), fait = lireStock(cleFait(d));
+  function rendrePlan(d, L, k, depart) {
+    var plan = composer(d, L, k, depart), id = 'dv' + (++idSeq), fait = lireStock(cleFait(d));
     if (!plan || !plan.jours.length || plan.jours[0].matin.length < 2) return { id: id, html: petiteVille(d, L) };
     var h = '', tout = [];
     plan.jours.forEach(function (j, i) {
@@ -254,6 +266,7 @@
       h += '<div class="dv-jour"><h4>' + (k < 1 ? 'Une demi-journée' : 'Jour ' + (i + 1)) + (j.titre ? ' · ' + E(j.titre) : '') + '</h4>'
         + '<p class="dv-meta">' + e.length + ' étapes · ' + dist(j.km) + ' à pied, ≈ ' + duree(minutes(j.km)) + ' de marche' + (j.km > 6 ? ' (prenez un ticket de transport à la journée)' : '') + '</p><ol class="dv-l">';
       h += '<li class="dv-mo">' + (k < 1 ? '☀️ Le parcours' : '☀️ Matin') + '</li>';
+      if (depart) h += '<li class="dv-r">🏨 <b>Départ</b> : ' + E(depart.nom === 'votre position' ? 'votre position' : depart.nom === 'le point choisi' ? 'votre hébergement (point choisi sur la carte)' : depart.nom) + '</li>' + marche(depart, j.matin[0]);
       j.matin.forEach(function (f, x) { if (x) h += marche(j.matin[x - 1], f); h += ligneEtape(f, ++n, d, fait); });
       if (k >= 1) {
         h += '<li class="dv-mo">🥗 Midi</li>' + (j.dej ? resto(j.dej, 'Déjeuner', d) : '<li class="dv-r">🍽 Pique-nique ou en-cas près de « ' + E(j.matin[j.matin.length - 1].nom) + ' » (pas de restaurant recensé à moins d’1 km).</li>');
@@ -269,7 +282,7 @@
     });
     var faits = tout.filter(function (f) { return fait[f.id || ('n:' + norm(f.nom))]; }).length;
     var tete = '<p class="dv-prog" data-total="' + tout.length + '">' + (faits ? '✅ ' + faits + ' / ' + tout.length + ' étapes faites' : 'Cochez les étapes au fil de la visite : elles restent sur votre appareil.') + '</p>';
-    V.plans[id] = { d: d, L: L, plan: plan, k: k };
+    V.plans[id] = { d: d, L: L, plan: plan, k: k, depart: depart };
     return { id: id, html: tete + h + '<p class="dv-act"><button type="button" class="dv-b" data-dv="partager">🔗 Partager l’itinéraire</button></p>'
       + '<p class="note">Itinéraire calculé à partir des lieux de la fiche : les plus connus d’abord (patrimoine mondial, Wikidata, Wikivoyage), un mélange de monuments, places, églises, parcs, points de vue et musées (au plus un musée par demi-journée), regroupés pour marcher le moins possible. Distances à vol d’oiseau corrigées des détours ; ★ = incontournable. Vérifiez les horaires avant de partir. Données © contributeurs OpenStreetMap (ODbL), Wikidata (CC0).</p>' };
   }
@@ -290,10 +303,10 @@
   }
 
   /* API pour la boîte à questions et les fiches */
-  V.itineraire = function (d, L, k) {
+  V.itineraire = function (d, L, k, depart) {
     V.ctx[d.slug] = V.ctx[d.slug] || {}; V.ctx[d.slug].d = d; V.ctx[d.slug].L = L;
-    var r = rendrePlan(d, L, k);
-    return '<div class="dmev" id="' + r.id + '" data-slug="' + E(d.slug) + '">' + onglets(k) + '<div class="dv-corps">' + r.html + '</div></div>';
+    var r = rendrePlan(d, L, k, depart);
+    return '<div class="dmev" id="' + r.id + '" data-slug="' + E(d.slug) + '"' + (depart ? ' data-depart="' + E(JSON.stringify(depart)) + '"' : '') + '>' + onglets(k) + '<div class="dv-corps">' + r.html + '</div></div>';
   };
   function onglets(k) {
     return '<div class="dv-tabs" role="group" aria-label="Durée de la visite">' + DUREES.map(function (x) { return '<button type="button" data-dv="duree" data-k="' + x[0] + '"' + (x[0] === k ? ' aria-pressed="true"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>';
@@ -384,7 +397,7 @@
       }).join('') + '</ul></details>';
     });
     res.innerHTML = '<p>Autour ' + (pt.nom === 'votre position' ? 'de <b>votre position</b>' : pt.nom === 'le centre' ? 'du <b>centre</b>' : pt.nom === 'le point choisi' ? 'du <b>point choisi sur la carte</b>' : 'de <b>' + E(pt.nom) + '</b>') + ', dans un rayon de <b>' + dist(r) + '</b> (à pied, ≈ ' + duree(minutes(r)) + ') :</p>'
-      + (h || '<p>Rien de recensé dans ce rayon : élargissez-le (2 km ou 5 km).</p>') + '<p class="dv-act"><button type="button" class="dv-b" data-dv="carte-autour">🗺 Voir sur la carte</button></p>';
+      + (h || '<p>Rien de recensé dans ce rayon : élargissez-le (2 km ou 5 km).</p>') + '<p class="dv-act"><button type="button" class="dv-b" data-dv="carte-autour">🗺 Voir sur la carte</button> <button type="button" class="dv-b" data-dv="itin-depuis">🚶 Itinéraire d’une journée depuis ce point</button></p><div class="dv-itin"></div>';
     el._tous = tous;
     var cz = el.querySelector('.dv-carte'); if (cz && !cz.hidden) carteAutour(el);
   }
@@ -446,7 +459,8 @@
     duree: function (el, b) {
       var c = V.ctx[el.getAttribute('data-slug')] || {}, k = +b.getAttribute('data-k');
       if (!c.d) return;
-      var r = rendrePlan(c.d, c.L, k);
+      var dep = null; try { dep = JSON.parse(el.getAttribute('data-depart') || 'null'); } catch (e) {}
+      var r = rendrePlan(c.d, c.L, k, dep);
       if (el.id && V.plans[el.id]) delete V.plans[el.id];
       el.id = r.id; V.plans[r.id] = V.plans[r.id] || null;
       el.querySelector('.dv-corps').innerHTML = r.html;
@@ -485,7 +499,12 @@
       if (!h) { el.querySelector('.dv-res').innerHTML = '<p>Je ne trouve pas « ' + E(el.querySelector('.dv-hotel').value) + ' » parmi les ' + (c.L || []).filter(function (f) { return f.rubrique === 'dormir'; }).length + ' hébergements de la fiche. Touchez « Choisir sur la carte » pour placer votre logement (un appartement ou un BnB n’y figure pas toujours).</p>'; return; }
       el._pt = { lat: h[0].lat, lon: h[0].lon, nom: h[0].nom }; afficherAutour(el);
     },
-    'carte-autour': function (el) { carteAutour(el); }
+    'carte-autour': function (el) { carteAutour(el); },
+    'itin-depuis': function (el) {  // la visite commence (et chaque journée repart) de l'hébergement ou de la position
+      var c = V.ctx[el.getAttribute('data-slug')], z = el.querySelector('.dv-itin'); if (!c || !el._pt || !z) return;
+      z.innerHTML = V.itineraire(c.d, c.L, 1, { lat: el._pt.lat, lon: el._pt.lon, nom: el._pt.nom });
+      z.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   };
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest && ev.target.closest('[data-dv]'); if (!b) return;
