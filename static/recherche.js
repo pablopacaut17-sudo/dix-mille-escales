@@ -55,7 +55,9 @@
     [/(langue|parler|mots utiles|lexique)/, 'pratique', 'langue', 'Langue'],
     [/(ferie|fete|festival|evenement|agenda)/, 'faire', 'fetes', 'Fêtes et agenda'],
     [/(sante|vaccin|hopital|urgence)/, 'pratique', 'sante', 'Santé et urgences'],
-    [/(histoire|fonde|ancien|histor)/, 'plus', 'histoire', 'Histoire']
+    [/(histoire|fonde|ancien|histor)/, 'plus', 'histoire', 'Histoire'],
+    [/(vegan|vegetarien|vegetarienne|veggie|chien|animaux|pas cher|petit budget|bon marche)/, 'manger', 'voyageurs', 'Végétariens, chiens et petit budget'],
+    [/(parc naturel|parcs naturels|reserve naturelle|reserves naturelles|parc national|parcs nationaux)/, 'autour', 'parcs-regionaux', 'Parcs et réserves naturelles']
   ];
   // Rubriques présentes sur les pages Pays (ancres posées par build.py, 15/12/2026)
   var PAYS_ANC = { formalites: 'pays-visa', budget: 'pays-monnaie', securite: 'pays-securite', langue: 'pays-langue' };
@@ -182,6 +184,14 @@
         }
       });
     }
+    // 15/12/2026 : le nom d'une ville seul (« Londres ») propose aussi ses rubriques les plus demandées (« Londres › Budget »)
+    var rubVille = [];  // affichées APRÈS la ville elle-même (la première suggestion reste la fiche, touche Entrée)
+    if (vc && !rub.length && !question && norm(vc.n) === (mots_.join(' ') || n)) {
+      [['faire', 'itineraires', 'Que voir, itinéraires'], ['manger', 'manger', 'Où manger'], ['meteo', 'quand-partir', 'Météo et quand partir'],
+        ['pratique', 'budget', 'Budget et monnaie'], ['pratique', 'arriver', 'Depuis l’aéroport']].forEach(function (r) {
+        rubVille.push({ t: 'lien', href: root + 'villes/' + vc.s + '/#' + r[1], label: vc.n + ' › ' + r[2], sub: vc.p, onglet: r[0] });
+      });
+    }
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
     var vl = [], tq = mots_.join(' ') || n;
@@ -196,6 +206,7 @@
       }
     } else if (vc && !rub.length) vl = [vc];
     add('Villes', vl.slice(0, question ? 2 : 6).map(function (v) { return { t: 'lien', href: root + 'villes/' + v.s + '/', label: (v.faute ? 'Vouliez-vous dire ' : '') + v.n, sub: v.p }; }));
+    if (rubVille.length) add('Rubriques de ' + vc.n, rubVille);
     // 4. Pays
     var pl = [];
     if (tq.length >= 3) pays.forEach(function (p) { if (pl.length < 3 && (p.k.indexOf(tq) === 0 || p.k.indexOf('| ' + tq) > -1 || p.k.indexOf(' ' + tq) > -1)) pl.push(p); });

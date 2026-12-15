@@ -15,10 +15,10 @@
     plus: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'
   };
   var ONGLETS = [
-    { id: 'faire', nom: 'À faire', long: 'À voir et à faire : incontournables, itinéraires, carte', secs: ['itineraires', 'voir', 'guide-voir', 'faire', 'guide-faire', 'activites', 'galerie', 'photos-ville', 'carte-lieux', 'patrimoine', 'essentiels', 'lieux', 'agenda', 'fetes', 'acheter', 'guide-acheter', 'shopping'] },
-    { id: 'manger', nom: 'Manger', long: 'Manger et sortir', secs: ['manger', 'guide-manger', 'sortir', 'guide-sortir', 'gastronomie', 'donnees-robots'] },
+    { id: 'faire', nom: 'À faire', long: 'À voir et à faire : incontournables, itinéraires, carte', secs: ['itineraires', 'voir', 'fetes', 'agenda', 'guide-voir', 'faire', 'guide-faire', 'activites', 'galerie', 'photos-ville', 'carte-lieux', 'patrimoine', 'essentiels', 'lieux', 'acheter', 'guide-acheter', 'shopping'] },
+    { id: 'manger', nom: 'Manger', long: 'Manger et sortir', secs: ['manger', 'guide-manger', 'voyageurs', 'sortir', 'guide-sortir', 'gastronomie', 'donnees-robots'] },
     { id: 'dormir', nom: 'Dormir', long: 'Dormir : quartiers et hébergements', secs: ['quartiers', 'guide-loger', 'dormir'] },
-    { id: 'autour', nom: 'Autour', long: 'Autour de moi et aux alentours', secs: ['autour-moi', 'alentours', 'guide-environs', 'plages', 'parcs', 'proches'] },
+    { id: 'autour', nom: 'Autour', long: 'Autour de moi et aux alentours', secs: ['autour-moi', 'alentours', 'guide-environs', 'plages', 'parcs', 'parcs-regionaux', 'proches'] },
     { id: 'pratique', nom: 'Pratique', long: 'Pratique : transports, argent, visa, sécurité, langue', secs: ['guide-aller', 'arriver', 'formalites', 'budget', 'guide-circuler', 'bouger', 'transports-communs', 'conseils', 'conseils-ville', 'securite', 'guide-securite', 'arnaques', 'sante', 'guide-sante', 'urgences', 'langue', 'guide-communiquer', 'guide-respecter', 'pratique', 'lexique', 'feries', 'facts', 'change-histoire', 'office-tourisme', 'reseaux'] },
     { id: 'meteo', nom: 'Météo', long: 'Météo, climat et archives', secs: ['meteo', 'quand-partir', 'climat', 'meteo-passee', 'mer'] },
     { id: 'plus', nom: 'Plus', long: 'Comprendre la ville : histoire, chiffres, archives', secs: ['en-bref', 'essentiel', 'avis', 'guide-comprendre', 'initie', 'profils', 'faq', 'histoire', 'culture', 'inspirations', 'geographie', 'economie', 'sport', 'transports', 'personnalites', 'jumelages', 'savoir', 'porto', 'quiz', 'popularite', 'visiteurs', 'population-histoire', 'seismes-volcans', 'tsunamis-cyclones', 'catastrophes', 'changements', 'avis-lecteurs', 'wikivoyage-autre'] }
@@ -26,9 +26,9 @@
   var ANCIENS = { essentiel: 'plus', visiter: 'faire', adresses: 'manger', culture: 'plus' };  // anciens liens #onglet-…
   // Liens de la recherche universelle (#manger, #quartiers…) quand la fiche n'a pas cette rubrique précise (15/12/2026)
   var VOISINES = { quartiers: ['dormir'], dormir: ['quartiers'], securite: ['arnaques', 'conseils'], arriver: ['guide-aller', 'transports-communs', 'bouger'],
-    plages: ['alentours', 'proches'], 'carte-lieux': ['itineraires', 'lieux', 'voir'], fetes: ['feries'], histoire: ['en-bref'], manger: ['adresses'],
+    plages: ['alentours', 'proches'], 'parcs-regionaux': ['parcs', 'alentours'], voyageurs: ['manger', 'dormir'], 'carte-lieux': ['itineraires', 'lieux', 'voir'], fetes: ['feries'], histoire: ['en-bref'], manger: ['adresses'],
     'autour-moi': ['alentours', 'proches'], langue: ['conseils'], sante: ['conseils'], itineraires: ['voir', 'lieux'] };
-  var ONGLET_DE = { manger: 'manger', quartiers: 'dormir', dormir: 'dormir', itineraires: 'faire', 'carte-lieux': 'faire', fetes: 'faire', plages: 'autour',
+  var ONGLET_DE = { voyageurs: 'manger', 'parcs-regionaux': 'autour', manger: 'manger', quartiers: 'dormir', dormir: 'dormir', itineraires: 'faire', 'carte-lieux': 'faire', fetes: 'faire', plages: 'autour',
     'autour-moi': 'autour', formalites: 'pratique', budget: 'pratique', securite: 'pratique', arriver: 'pratique', langue: 'pratique', sante: 'pratique',
     'quand-partir': 'meteo', meteo: 'meteo', histoire: 'plus' };
   var RUBRIQUE_ONGLET = { voir: 'faire', faire: 'faire', alentours: 'autour', manger: 'manger', dormir: 'dormir', acheter: 'faire' };
@@ -96,6 +96,9 @@
 .og-tab[aria-selected="true"] svg{stroke:var(--sea)}\
 .og-tab .og-n{display:none}\
 .og-resume{margin:1rem 0 0}\
+.og-raccourcis{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .8rem}\
+.og-racc{font:inherit;font-size:.9rem;min-height:40px;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}\
+.og-racc:hover,.og-racc:focus-visible{border-color:var(--sea)}\
 .og-intro{font-size:1.06rem;line-height:1.6;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\
 .og-intro-plus{all:unset;cursor:pointer;font-family:var(--display,system-ui);font-weight:600;color:var(--sea);font-size:.95rem;display:inline-block;padding:.55rem 0;min-height:44px;box-sizing:border-box}\
 .og-resume .og-apercu{margin:.4rem 0 .8rem}\
@@ -267,6 +270,13 @@
     if (intro) { introZone.innerHTML = '<p class="og-intro">' + E(intro) + '</p>' + (document.getElementById('en-bref') ? '<button type="button" class="og-intro-plus" data-aller="en-bref">Lire la suite</button>' : ''); document.body.classList.add('og-a-intro'); }
     var ap = apercu(d, root);
     if (ap) { var g = ap.querySelector('.og-apercu'); resume.appendChild(g); if (g.children.length > 6) { var tt = document.createElement('button'); tt.type = 'button'; tt.className = 'og-tout og-apercu-plus'; tt.textContent = 'Voir les ' + g.children.length + ' chiffres clés'; tt.addEventListener('click', function () { g.classList.add('tout'); tt.remove(); }); resume.appendChild(tt); } }
+    // Raccourcis directs (15/12/2026, mesure des 15 besoins : aéroport, météo d'un mois, fériés, villes proches, archives météo
+    // et fêtes demandaient 4 à 5 touchers) : un toucher ouvre l'onglet et déplie la rubrique.
+    var RACC = [['arriver', '✈️ Depuis l’aéroport', ['guide-aller', 'transports-communs']], ['climat', '🌦️ Météo par mois', ['quand-partir', 'meteo']],
+      ['fetes', '🎉 Fêtes', ['agenda']], ['feries', '📅 Jours fériés', []], ['proches', '📍 Villes proches', ['alentours']], ['meteo-passee', '🗄️ Archives météo', []], ['securite', '🛡️ Sécurité', ['conseils', 'conseils-ville']], ['langue', '🗣️ Langue', []],
+      ['parcs', '🏞️ Parcs', ['parcs-regionaux']]];
+    var rh = RACC.map(function (r) { var id = [r[0]].concat(r[2]).filter(function (x) { return document.getElementById(x); })[0]; return id ? '<button type="button" class="og-racc" data-aller="' + id + '">' + r[1] + '</button>' : ''; }).join('');
+    if (rh) { var rz = document.createElement('nav'); rz.className = 'og-raccourcis'; rz.setAttribute('aria-label', 'Raccourcis'); rz.innerHTML = rh; resume.appendChild(rz); }
     var barre = document.createElement('div'); barre.className = 'og-barre';
     barre.innerHTML = '<div class="og-ligne"><div class="og-tabs" role="tablist" aria-label="Rubriques de la fiche"></div>'
       + '<div class="og-cherche" role="search"><label for="og-q" style="position:absolute;left:-9999px">Chercher dans cette fiche</label>'
@@ -368,6 +378,12 @@
         var y = cible.getBoundingClientRect().top + window.scrollY - barre.offsetHeight - (haut ? haut.offsetHeight : 0) - 12;
         window.scrollTo({ top: y, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
         if (eclat) { cible.classList.remove('og-eclat'); void cible.offsetWidth; cible.classList.add('og-eclat'); }
+        // 15/12/2026 : les rubriques en content-visibility:auto prennent leur vraie hauteur pendant le défilement ; la cible
+        // (raccourcis « Jours fériés », « Sécurité »…) arrivait alors hors de l'écran : on recale une ou deux fois.
+        [700, 1400].forEach(function (t) { setTimeout(function () {
+          var d = cible.getBoundingClientRect().top - barre.offsetHeight - (haut ? haut.offsetHeight : 0) - 12;
+          if (Math.abs(d) > 40) window.scrollBy({ top: d, behavior: 'auto' });
+        }, t); });
       }, 30);
     }
     function ongletDe2(el) { return ongletContenant(el); }
