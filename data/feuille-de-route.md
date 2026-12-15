@@ -20,7 +20,8 @@ midi, soir, minutes de marche, carte Leaflet + OSM, cases « fait », partage ; 
 nom de l'hôtel, 500 m à 5 km ; où manger + spécialités ; petites villes : balade + alentours + villes proches), branché dans la
 boîte à questions et en tête des onglets « À faire » et « Autour » ; build.py garde les lieux à voir par notoriété ;
 robot_specialites.py ; robot_osm VERSION_FILTRES 7 (églises, ponts, places notables). Relance de 6 h 45 : robot Notoriété, itinéraire
-d'une journée depuis l'hébergement, horaires en français. Reste (séances Amélioration du lundi et du jeudi, dans l'ordre) :
+d'une journée depuis l'hébergement, horaires en français. Séance du soir (15/12) : ouvert/fermé maintenant, stations entre étapes éloignées,
+étapes voisines réunies, versions pluie et enfants. Reste (séances Amélioration du lundi et du jeudi, dans l'ordre) :
 - [ ] Vérifier EN LIGNE après la publication (Prague, Paris, Kyoto, Sarlat, Biarritz) : « que faire en 2 jours à Prague » (doit
   donner Horloge, Château, Pont Charles, Cathédrale Saint-Guy…), carte qui s'ouvre (jsdelivr + tile.openstreetmap.org), aucune erreur console.
 - [ ] Lancer le groupe « base » (Run workflow, groupes = base) puis vérifier journal/specialites.json (donnees-base) : attendu ≈ 150 pays ;
@@ -31,10 +32,19 @@ d'une journée depuis l'hébergement, horaires en français. Reste (séances Am�
   Wikivoyage « Manger » de la ville (textes.json.gz) ; mettre en avant les restaurants dont la cuisine est celle d'un plat cité.
 - [ ] Rues et promenades célèbres (highway=pedestrian avec wikidata, regroupées par identifiant Wikidata : une rue = plusieurs tronçons).
 - [ ] Après le retraitement OSM (≈ 1 semaine) : vérifier que Staroměstské náměstí, Karlův most, Týn apparaissent dans lieux.json.gz de Prague.
-- [x] Horaires des étapes en français (fait le 15/12). Reste : dire « ouvert maintenant / fermé » à côté (ouvertMaintenant() de questions.js).
-- [ ] Villes étalées (Kyoto 10 km le jour 1, Biarritz 7 km) : proposer le transport (métro, bus) entre deux secteurs, limiter un jour à 4 km si possible.
+- [x] Horaires des étapes en français + « ouvert / fermé en ce moment » à l'heure de la ville (fait le 15/12 au soir, visite.js ouvert()). Reste : horaires
+  OSM complexes (« PH off », « sunrise-sunset », semaines) non lus : rien n'est affiché pour eux.
+- [x] Villes étalées (fait le 15/12 au soir) : station de métro / tram / gare la plus proche de chaque étape quand le trajet dépasse 2 km ; une journée
+  dans un secteur (5 km / 3 km). Reste : les bus (arrêts non collectés par robot_osm : highway=bus_stop serait trop lourd ; garder seulement
+  les arrêts nommés près des lieux à voir ?) ; Kyoto garde 9-11 km par jour parce que ses incontournables sont loin les uns des autres.
+- [x] Étapes à moins de 100 m réunies (« Sur place aussi : … ») et palais urbains sans notoriété rétrogradés (15/12 au soir). Reste : Kinkaku-ji et
+  « Pavillon d'Or » (même lieu, 150 m, deux objets Wikidata) encore deux étapes : réunir aussi par « partie de » (Wikidata P361) dans robot_notoriete.py.
 - [x] Itinéraire depuis l'hébergement (fait le 15/12 : bouton « Itinéraire d'une journée depuis ce point » dans « Autour de moi »).
-- [ ] Variantes « par mauvais temps » (musées, cafés, marchés couverts) et « avec enfants » (parcs, aires de jeux, zoo) en onglets de l'itinéraire.
+- [x] Variantes « ☔ S'il pleut » et « 🧒 Avec des enfants » en boutons de l'itinéraire + questions (fait le 15/12 au soir). Reste : vérifier EN LIGNE
+  « que faire à Prague s'il pleut ? » et « itinéraire d'une journée à Prague avec des enfants » (tests/questions.json) ; ajouter ces deux
+  questions au robot Questions-réponses (robots/robot_questions_villes.py) ; version « le soir » (bars, belvédères éclairés, spectacles).
+- [ ] Kyoto « 2 jours » : Fushimi Inari-taisha absent de lieux.json.gz (à vérifier dans le filtre OSM : sanctuaire shinto en multipolygone ?) ;
+  Kiyomizu-dera et Ginkaku-ji sans « n » (robot Notoriété : vérifier qu'il passe aussi sur les lieux du Japon).
 - [ ] Lisbonne et fiches rédigées à la main : vérifier que la section « Itinéraires et incontournables » apparaît (besoin de donnees.json.gz).
 - [ ] Questions de « tests/questions.json » (7 nouvelles) : vérifier qu'elles passent au robot testeur du lendemain.
 
