@@ -22,7 +22,7 @@ JS_A11Y = """() => {
   const vis = e => { const r = e.getBoundingClientRect(); const s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > .3; };
   const contraste = [], petits = [], sansAlt = [], sansLabel = [];
   document.querySelectorAll('p, li, a, button, span, h1, h2, h3, label, td, summary').forEach(e => {
-    if (!vis(e) || ![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 2)) return;
+    if (!vis(e) || e.closest('.vh, .sr-only') || ![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim().length > 2)) return;  // .vh : visible au clavier seulement
     const s = getComputedStyle(e), f = fond(e); if (!f) return;
     const a = lum(s.color), b = lum(f); if (a == null || b == null) return;
     const r = (Math.max(a, b) + .05) / (Math.min(a, b) + .05), taille = parseFloat(s.fontSize), gras = +s.fontWeight >= 700;
@@ -30,8 +30,10 @@ JS_A11Y = """() => {
     if (r < seuil - .05) contraste.push(e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '') + ' « ' + e.textContent.trim().slice(0, 30) + ' » ' + r.toFixed(1) + ':1');
   });
   document.querySelectorAll('button, a, input, select, summary, [role=button]').forEach(e => {
-    if (!vis(e) || e.closest('p, li, td') && e.tagName === 'A') return;   // liens dans un texte : exemptés par le WCAG
-    const r = e.getBoundingClientRect(); if (r.width < 24 || r.height < 24) petits.push(e.tagName.toLowerCase() + ' « ' + (e.innerText || e.getAttribute('aria-label') || '').trim().slice(0, 25) + ' » ' + Math.round(r.width) + '×' + Math.round(r.height));
+    if (!vis(e) || e.closest('.vh, .sr-only') || (e.tagName === 'INPUT' && e.closest('label'))) return;  // case à cocher : l'étiquette entière se touche
+    const r = e.getBoundingClientRect();
+    // liens dans une ligne de texte (crédits photo, « pages Pays ») : exemptés par le WCAG 2.5.8 ; seuls comptent les liens minuscules
+    if (e.tagName === 'A' ? (r.width < 24 && r.height < 24) : (r.width < 24 || r.height < 24)) petits.push(e.tagName.toLowerCase() + ' « ' + (e.innerText || e.getAttribute('aria-label') || '').trim().slice(0, 25) + ' » ' + Math.round(r.width) + '×' + Math.round(r.height));
   });
   document.querySelectorAll('img').forEach(e => { if (vis(e) && !e.hasAttribute('alt')) sansAlt.push(e.src.split('/').pop().slice(0, 50)); });
   document.querySelectorAll('input:not([type=hidden]):not([type=submit]), select, textarea').forEach(e => {

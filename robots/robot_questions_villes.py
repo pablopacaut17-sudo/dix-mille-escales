@@ -167,7 +167,7 @@ def generiques(R, reponses):
         if len(t) > 60:
             par_q.setdefault(cle, {}).setdefault(t, set()).add((nom, pays))
     for cle, d in par_q.items():
-        if cle in ("visa", "monnaie", "langue", "prises", "urgences", "feries", "securite", "heure", "specialites", "plats", "pourboire", "eau", "decalage"):
+        if cle in ("visa", "monnaie", "langue", "prises", "urgences", "feries", "securite", "heure", "specialites", "plats", "pourboire", "eau", "decalage", "distance"):  # « distance » : même phrase type, chiffres propres à chaque ville
             continue
         for t, villes in d.items():
             if len(villes) >= 3 and len({p for _, p in villes}) >= 2:

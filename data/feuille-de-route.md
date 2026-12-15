@@ -73,6 +73,13 @@ Rapports : branche `controles`, dossier `controles/<robot>/` (dernier.md + un fi
   itinéraire depuis l'hôtel) + **2 villes témoins par passage** (Prague, Paris, Rome, Kyoto, Barcelone, Londres, Istanbul, Lisbonne) dont
   l'itinéraire de 2 jours doit citer au moins 2 vrais incontournables. Explorateur : nouveau volet **robots/explorateur_recherche.py**
   (recherche universelle tapée comme un visiteur, 8 recherches témoins tournantes, première suggestion ouverte, icône « Chercher » d'une fiche).
+- [x] Régression rétablie (15/12, 16 h 50) : la fusion 213f501 (recherche universelle) avait écrasé 36dcb50 (questions.js) et 683c523
+  (style.css, robot_vitesse.py). **Règle pour toutes les séances : après un rebase avec conflits sur questions.js / style.css, vérifier
+  que les lignes ajoutées par les commits des autres séances sont toujours là** (git show <commit> -- <fichier>).
+- [ ] Questions-réponses, 2e passage : Kyoto « 2 jours » ne cite qu'un incontournable sur 5 (Kinkaku-ji, Fushimi Inari, Kiyomizu-dera,
+  Ginkaku-ji, Arashiyama) : voir le retraitement OSM et le robot Notoriété ; Peshawar « 1 jour » sans réponse (délai ?) ; villes jumelles de
+  part et d'autre d'une frontière d'État (Kansas City KS/MO, Texarkana TX/AR, Bristol TN/VA, Bluefield WV/VA) prises pour des doublons par
+  build.py (seuil 3 km, même nom) : il faudrait la région GeoNames (admin1) dans villes.json pour les distinguer.
 - [ ] À traiter (pas sûr de corriger automatiquement) : contraste 4,4:1 et pages Outils / Planificateur à 5,3 Mo (robot Vitesse : à revoir
   APRÈS la publication du 15/12 16 h, le gris assombri n'était pas encore en ligne) ; liens de crédit photo de 17 px de haut (« auteur · CC BY-SA »,
   agrandir la zone touchable à 24 px) ; case à cocher 13 px du planificateur ; Sokoto 3,1 Mo (photos) ; São Paulo : marché « Antigo Mercado »

@@ -41,7 +41,9 @@ JS_ETAT = """() => {
   document.querySelectorAll('section.block, .og-panneau > section, .q-rep, .o-res').forEach(s => {
     if (!vis(s)) return;
     const t = s.innerText.replace(s.querySelector('h2,h3') ? s.querySelector('h2,h3').innerText : '', '').trim();
-    if (t.length < 8 && !s.querySelector('img,canvas,svg,iframe,input,select,button') && !s.matches('.q-rep,.o-res')) vides.push((s.id ? '#' + s.id : s.className) + ' « ' + (s.querySelector('h2,h3') || {innerText: ''}).innerText.slice(0, 60) + ' »');
+    // rubrique repliée en accordéon (« og-replie », onglet « Plus » sur téléphone) : seul le titre se voit, on juge le contenu caché
+    const tc = (s.textContent || '').replace(s.querySelector('h2,h3') ? s.querySelector('h2,h3').textContent : '', '').trim();
+    if (t.length < 8 && tc.length < 8 && !s.querySelector('img,canvas,svg,iframe,input,select,button') && !s.matches('.q-rep,.o-res')) vides.push((s.id ? '#' + s.id : s.className) + ' « ' + (s.querySelector('h2,h3') || {innerText: ''}).innerText.slice(0, 60) + ' »');
   });
   const charge = [];
   document.querySelectorAll('body *').forEach(e => {
@@ -391,6 +393,7 @@ def verifier_liens(R, max_liens=250):
 # ------------------------------------------------------------------ démo
 DEMO = {"index.html": """<!doctype html><html><head><meta name=viewport content="width=device-width"></head><body><main><h1>Essai</h1>
 <section class="block" id="vide"><h2>Rubrique sans rien</h2></section>
+<div class="og-panel"><section class="block og-replie" id="repliee"><h2>Rubrique repliée</h2><p style="display:none">Contenu bien présent mais replié</p></section></div>
 <section class="block"><h2>Prix</h2><p>Budget : NaN € par jour, quartier undefined</p></section>
 <div style="width:900px">trop large</div>
 <div class="og-tabs"><button class="og-tab" aria-selected="true">Un</button><button class="og-tab" aria-selected="false">Deux</button></div>
