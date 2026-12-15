@@ -82,12 +82,14 @@ def main():
             echecs += 1
             if echecs >= 5:
                 break
+            time.sleep(60 * echecs)  # 15/12/2026 : après une erreur 429, ralentir au lieu d'abandonner le passage
             continue
+        echecs = 0
         for q, n in r.items():
             noto[q] = [n, jour]
         faits += len(r)
         if not a.demo:
-            time.sleep(1)
+            time.sleep(2)
     doc["source"] = "Wikidata (CC0) : nombre de Wikipédia consacrant un article au lieu"
     doc["maj"] = c.horodatage()
     c.ecrire("notoriete.json", doc, compact=True)

@@ -24,7 +24,9 @@ FICHIERS_CONFIG = ("villes.json", "pays.json")
 
 def _chemin(nom):
     return os.path.join(CONFIG if nom in FICHIERS_CONFIG else DATA, nom)
-USER_AGENT = "DixMilleEscales/1.0 (+https://github.com/ ; robots du guide)"
+# 15/12/2026 (soir) : User-Agent avec l'adresse du dépôt et un contact, comme l'exige la règle des services Wikimedia
+# (robot Notoriété à 0 relevé : erreurs 429 en série sur l'API de Wikidata avec l'ancien User-Agent anonyme).
+USER_AGENT = "DixMilleEscales/1.1 (https://github.com/pablopacaut17-sudo/dix-mille-escales; pablopacaut17-sudo@users.noreply.github.com) robots-du-guide"
 
 
 def maintenant():
@@ -102,6 +104,13 @@ def http(url, donnees=None, essais=3, delai=30, timeout=120):
             if e.code in (400, 404):
                 return None  # inutile de réessayer
             print(f"    essai {n}/{essais} : erreur {e.code}", file=sys.stderr)
+            if e.code in (429, 503):  # 15/12/2026 : le service demande d'attendre (Retry-After) : on obéit, au plus 5 min
+                try:
+                    attente = min(300, int(e.headers.get("Retry-After") or 0))
+                except (TypeError, ValueError):
+                    attente = 0
+                if attente:
+                    time.sleep(attente)
         except Exception as e:
             print(f"    essai {n}/{essais} : {e}", file=sys.stderr)
         time.sleep(delai * n)

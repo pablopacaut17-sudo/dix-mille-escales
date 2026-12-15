@@ -34,6 +34,12 @@ window.DME = (function () {
       return monde;
     });
   }
+  /* Taux de change seuls (15/12/2026) : le convertisseur de la page Outils ne télécharge plus toutes les villes */
+  function chargerChange() {
+    if (monde) return Promise.resolve(monde);
+    return fetch(root + 'static/change.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function () { return chargerMonde(); });
+  }
   function chargerIndex() {
     if (index) return Promise.resolve(index);
     return fetch(root + 'static/index.json').then(function (r) { return r.json(); }).then(function (d) {
@@ -139,7 +145,7 @@ window.DME = (function () {
       'Inscrivez-vous sur le service Ariane du ministère des Affaires étrangères.', 'Trousse de premiers soins et médicaments habituels.');
     return L;
   }
-  return { root: root, MOIS: MOIS, E: E, nb: nb, norm: norm, dist: dist, lireJson: lireJson, chargerMonde: chargerMonde, chargerIndex: chargerIndex,
+  return { root: root, MOIS: MOIS, E: E, nb: nb, norm: norm, dist: dist, lireJson: lireJson, chargerMonde: chargerMonde, chargerChange: chargerChange, chargerIndex: chargerIndex,
     choixVille: choixVille, trajet: trajet, duree: duree, climat: climat, carnet: carnet, garder: garder, carnetVille: carnetVille,
     preparation: preparation, ville: function (s) { return parSlug && parSlug[s]; } };
 })();

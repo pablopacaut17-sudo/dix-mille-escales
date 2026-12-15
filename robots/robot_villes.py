@@ -50,7 +50,7 @@ def lire_geonames(brut):
         if pop < POPULATION_MINI and gid not in PHARES:
             continue
         villes.append({"id": gid, "nom_local": x[1], "pays": x[8], "lat": round(float(x[4]), 4), "lon": round(float(x[5]), 4),
-                       "population": pop, "fuseau": x[17],
+                       "population": pop, "fuseau": x[17], "admin1": x[10] or "",  # région GeoNames (15/12/2026 : villes jumelles KS/MO)
                        "alts_brut": [n for n in x[3].split(",") if n and latin.match(n) and len(n) < 28]})
     return villes
 
@@ -79,7 +79,8 @@ def construire(villes, anciennes):
             alts = [v["nom_local"]] + alts
         alts = ALTS_EN_PLUS.get(v["id"], []) + alts
         sortie.append({"id": v["id"], "nom": nom, "nom_local": v["nom_local"], "pays": v["pays"], "lat": v["lat"], "lon": v["lon"],
-                       "population": v["population"], "fuseau": v["fuseau"], "niveau": niveau, "slug": slug, "alts": alts})
+                       "population": v["population"], "fuseau": v["fuseau"], "niveau": niveau, "slug": slug, "alts": alts,
+                       **({"admin1": v["admin1"]} if v.get("admin1") else {})})
     for x in EXTRAS:
         if not any(v["slug"] == x["slug"] for v in sortie):
             sortie.append(x)

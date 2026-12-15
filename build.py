@@ -128,7 +128,14 @@ def doublons_villes(villes):
             if w.get("doublon_de"):
                 continue
             for p_ in l[:i]:
-                if not p_.get("doublon_de") and dist((w["lat"], w["lon"]), (p_["lat"], p_["lon"])) < seuil:
+                # 15/12/2026 (robot Cohérence) : région GeoNames (admin1, robot_villes) : deux villes jumelles de part et
+                # d'autre d'une frontière d'État (Kansas City KS/MO, Texarkana, Bristol TN/VA, Bluefield) ne sont pas des
+                # doublons ; dans la même région, deux entrées du même nom sont fusionnées jusqu'à 6 km (La Ceiba, Ezhou).
+                r1, r2 = w.get("admin1"), p_.get("admin1")
+                if r1 and r2 and r1 != r2:
+                    continue
+                s_ = 6 if (r1 and r1 == r2 and cle_[0] == "n") else seuil
+                if not p_.get("doublon_de") and dist((w["lat"], w["lon"]), (p_["lat"], p_["lon"])) < s_:
                     w["doublon_de"] = (p_["slug"], p_["nom"])
                     n += 1
                     break
@@ -3470,6 +3477,10 @@ def main():
                           "urgences": [x["numero"] + (" (" + ", ".join(x["services"]) + ")" if x["services"] else "") for x in ctx["urgences"].get(cc, [])]}
     ecrire_gz("static/monde.json.gz", {"date": ctx["date_txt"], "villes": ctx["monde"], "pays": monde_pays,
                                        "change": ctx["change"].get("taux", {}), "change_date": ctx["change"].get("jour_bce", "")})
+    # 15/12/2026 (robot Vitesse : pages Outils et Planificateur à 5,3 Mo sur téléphone) : le convertisseur ne lit plus que les
+    # taux de change (quelques Ko) au lieu de monde.json.gz (toutes les villes), chargé seulement quand un outil en a besoin.
+    ecrire("static/change.json", json.dumps({"change": ctx["change"].get("taux", {}), "change_date": ctx["change"].get("jour_bce", "")},
+                                            ensure_ascii=False, separators=(",", ":")))
     outils(ctx)
 
     # Compteur de données

@@ -7,7 +7,7 @@
     SEK: 'couronne suédoise', NOK: 'couronne norvégienne', DKK: 'couronne danoise', PLN: 'zloty polonais', CZK: 'couronne tchèque', HUF: 'forint hongrois',
     RON: 'leu roumain', KRW: 'won sud-coréen', SGD: 'dollar de Singapour', HKD: 'dollar de Hong Kong', NZD: 'dollar néo-zélandais', IDR: 'roupie indonésienne',
     MYR: 'ringgit malaisien', PHP: 'peso philippin', ILS: 'shekel israélien', ISK: 'couronne islandaise', BGN: 'lev bulgare' };
-  D.chargerMonde().then(function (M) {
+  (D.chargerChange || D.chargerMonde)().then(function (M) {
     var t = Object.assign({ EUR: 1 }, M.change), codes = Object.keys(t).sort();
     var opt = codes.map(function (c) { return '<option value="' + c + '">' + c + (NOMS[c] ? ' – ' + NOMS[c] : c === 'EUR' ? ' – euro' : '') + '</option>'; }).join('');
     f.querySelector('#conv-de').innerHTML = opt; f.querySelector('#conv-vers').innerHTML = opt;

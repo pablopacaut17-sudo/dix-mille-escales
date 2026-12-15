@@ -103,7 +103,10 @@ def controler_liste(R, V, P):
             k = cc.km(v["lat"], v["lon"], w["lat"], w["lon"])
             # 15/12/2026 : à moins de 3 km, build.py (doublons_villes) fait déjà de la moins peuplée une fiche secondaire avec renvoi :
             # simple compte dans les notes (16 fausses alertes au premier passage). Entre 3 et 6 km, rien n'est fait : à regarder.
-            if k < 3:
+            r1, r2 = v.get("admin1"), w.get("admin1")  # 15/12/2026 : région GeoNames (robot_villes) quand elle est connue
+            if r1 and r2 and r1 != r2:
+                R.compter("villes jumelles de part et d'autre d'une limite de région (pas des doublons)")
+            elif k < 3 or (k < 6 and r1 and r1 == r2):
                 R.compter("doublons déjà renvoyés par build.py")
             elif k < 6 and (v.get("population") or 0) > 0 and (w.get("population") or 0) > 0:
                 R.probleme("a_surveiller", "Doublon probable", ou, f"même nom et à {k:.1f} km de {w['slug']} ({w.get('population')} hab.) : non traité par build.py (seuil 3 km)")

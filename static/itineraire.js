@@ -19,7 +19,7 @@
     }).join('') : '<li class="o-vide">Ajoutez au moins deux villes.</li>';
     ul.querySelectorAll('button').forEach(function (b) { b.onclick = function () { choisies.splice(+b.getAttribute('data-i'), 1); afficherChoix(); }; });
   }
-  D.choixVille(f.querySelector('#itin-q'), function (slug) { if (choisies.indexOf(slug) < 0 && choisies.length < 15) choisies.push(slug); afficherChoix(); });
+  D.choixVille(f.querySelector('#itin-q'), function (slug) { if (choisies.indexOf(slug) < 0 && choisies.length < 15) choisies.push(slug); D.chargerMonde().then(afficherChoix, afficherChoix); afficherChoix(); });
   f.querySelector('#itin-depart').onchange = afficherChoix;
 
   function ordonner(vs, fixe) {
@@ -156,6 +156,9 @@
   f.addEventListener('submit', function (e) { e.preventDefault(); calculer(etatForm()); });
 
   // Reprise : lien partagé, ou villes ajoutées depuis les fiches (« Ajouter à un itinéraire »)
+  // 15/12/2026 (robot Vitesse, 5,3 Mo) : toutes les villes ne sont téléchargées que s'il y a quelque chose à reprendre
+  var h0 = new URLSearchParams(location.hash.slice(1)), c0 = D.carnet();
+  if (!h0.get('v') && !(c0.brouillon && c0.brouillon.length)) { afficherChoix(); return; }
   D.chargerMonde().then(function () {
     var h = new URLSearchParams(location.hash.slice(1));
     if (h.get('v')) {
