@@ -3,9 +3,20 @@
  "traitees": [
   "|Fréquentation gare de Lyon"
  ],
- "sans_reponse": [],
+ "sans_reponse": [
+  {
+   "q": "lune de miel à Lisbonne",
+   "slug": "lisbonne-pt",
+   "d": "2026-12-14"
+  },
+  {
+   "q": "lune de miel à Lisbonne",
+   "slug": "lisbonne-pt",
+   "d": "2026-12-15"
+  }
+ ],
  "signalements": [],
- "maj": "2026-12-13T21:57:07Z",
+ "maj": "2026-12-15T02:11:53Z",
  "sans_reponse_traites": [
   [
    "",
