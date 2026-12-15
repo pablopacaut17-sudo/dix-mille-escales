@@ -1,28 +1,24 @@
-# Cohérence des données — 15/12/2026 16:04 UTC
+# Cohérence des données — 15/12/2026 16:20 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8525 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7918 distances de lieux.
 
-Villes contrôlées : jepelacio-pe, an-nuhud-sd, ibadan-ng, calgary-ca, apron-pronou-ci, linkoping-se, townsville-au, nederland-us, ribeirao-das-neves-br, qingpu-cn, brisbane-au, rialto-us, bang-bon-th, lima-pe, ponte-de-lima-pt, varsovie-pl, sylvania-au, periyanegamam-in, mimoso-do-sul-br, catchiungo-ao, niamey-ne, guadalajara-mx, arochukwu-ng, obolon-ua, wollongong-au, hueytamalco-mx, senador-canedo-br, peshawar-pk, perth-au, san-nicolas-de-los-garza-mx, atasehir-tr, cordoba-ar, zwolen-pl, chelyabinsk-ru, batemans-bay-au, kurayoshi-jp, pocoes-br, girga-eg, luanda-ao, merida-mx, dannhauser-za, biaoeka-pl, hamilton-nz, moraine-us, passos-br, quetta-pk, sydney-au, allentown-us, bacolod-city-ph, callao-pe, viktring-at, munich-de, waiuku-nz, kanjiramkulam-in, oliveira-dos-brejinhos-br, tanga-tz, n-djamena-td, philadelphie-us, awlad-saqr-eg, stoke-on-trent-gb, hobart-au, cojumatlan-de-regules-mx, paco-do-lumiar-br, gazipur-bd, adelaide-au, chiquimula-gt, mueang-nonthaburi-th, manaus-br, someren-nl, prague-cz, grange-au, kondichettippatti-in, nova-veneza-br-3456109, bishoftu-et, gqeberha-za, santiago-de-queretaro-mx, lakhdaria-dz, nimes-fr, dunedin-nz, san-gaspar-tlahuelilpan-mx …
+Villes contrôlées : manoel-emidio-br, beira-mz, monrovia-lr, brooklyn-us, kounahiri-ci, madrid-centro-es, townsville-au, elizabethtown-us, tubarao-br, baotou-cn, brisbane-au, matanzas-cu, malayer-ir, lima-pe, shamkhal-termen-ru, saint-petersbourg-ru, kallaroo-au, manyue-cn, pilao-arcado-br, chitato-ao, abobo-ci, calgary-ca, midrand-za, riga-lv, wollongong-au, fairfield-us-4834157, caucaia-br, yiwu-cn, perth-au, portmore-jm, raurkela-industrial-township-in, cordoba-ar, liffre-fr, varsovie-pl, maudsland-au, bakhtiarpur-in, jatoba-br, bata-gq, abuja-ng, mexicali-mx, ain-sefra-dz, ternopil-ua, hamilton-nz, swissvale-us, san-fernando-de-apure-ve, gwangju-kr, sydney-au, tri-cities-us, bunkyo-jp, sao-paulo-br, gataia-ro, sofia-bg, takanini-nz, lar-in, guamare-br, koumassi-ci, antananarivo-mg, la-havane-cu, zeale-ci, reggio-calabria-it, hobart-au, south-monroe-us, riohacha-co, makkah-sa, adelaide-au, bushwick-us, ungaran-id, callao-pe, begijnendijk-be, oslo-no, palm-beach-au, al-qaim-iq, bragado-ar, nsukka-ng, harare-zw, toronto-ca, apprompron-ci, orsha-by, dunedin-nz, quiroga-mx …
 
-## 🟡 À surveiller (17)
+## 🟡 À surveiller (11)
 
-### Doublon probable (16)
-- **Benito Juarez (MX, benito-juarez-mx-3827406)** : même nom et à 2.9 km de benito-juarez-mx (385439 hab.)
-- **Kāshān (IR, kashan-ir-6861211)** : même nom et à 2.4 km de kashan-ir (304487 hab.)
-- **Kentron (AM, kentron-am-7670941)** : même nom et à 0.1 km de kentron-am (1144700 hab.)
-- **Bañga (PH, banga-ph-1727400)** : même nom et à 0.3 km de banga-ph (91536 hab.)
-- **Texarkana (US, texarkana-us-4133367)** : même nom et à 2.1 km de texarkana-us (37280 hab.)
-- **Panauti̇̄ (NP, panauti-np-1282950)** : même nom et à 0.6 km de panauti-np (46595 hab.)
-- **Yehud Monosson (IL, yehud-monosson-il-293207)** : même nom et à 0.9 km de yehud-monosson-il (29312 hab.)
-- **Cañete (CL, canete-cl-3896924)** : même nom et à 1.1 km de canete-cl (31805 hab.)
-- **Bristol (US, bristol-us-4748993)** : même nom et à 0.2 km de bristol-us-4608657 (26666 hab.)
-- **Ngama (TD, ngama-td-2427036)** : même nom et à 0.9 km de ngama-td (13087 hab.)
-- **Marhamat (UZ, marhamat-uz-1513241)** : même nom et à 2.7 km de marhamat-uz (14646 hab.)
-- **Chevy Chase (US, chevy-chase-us-4351335)** : même nom et à 2.6 km de chevy-chase-us (9545 hab.)
-- **Alajärvi (FI, alajarvi-fi-661576)** : même nom et à 0.1 km de alajarvi-fi (10308 hab.)
-- **Anthony (US, anthony-us-5516368)** : même nom et à 0.5 km de anthony-us (9293 hab.)
-- **Villa Union (MX, villa-union-mx-3980123)** : même nom et à 1.1 km de villa-union-mx-3980122 (5350 hab.)
-- **Manali (IN, manali-in)** : même nom et à 2.1 km de manali-in-1263967 (8096 hab.)
+### Doublon probable (7)
+- **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
+- **Ezhou (CN, ezhou-cn-1811619)** : même nom et à 5.1 km de ezhou-cn (668727 hab.) : non traité par build.py (seuil 3 km)
+- **Kansas City (US, kansas-city-us-4273837)** : même nom et à 4.5 km de kansas-city-us (475378 hab.) : non traité par build.py (seuil 3 km)
+- **Ābyek (IR, abyek-ir-144794)** : même nom et à 3.4 km de abyek-ir (60107 hab.) : non traité par build.py (seuil 3 km)
+- **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
+- **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
+- **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
+
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris 12 Reuilly (FR, paris-12-reuilly-fr)** : manger « Chez Marwan » : code postal 94200 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
 
 ### Lieu très loin de la ville (1)
 - **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
