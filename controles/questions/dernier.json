@@ -1,112 +1,150 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-15T16:05:52Z",
+ "date": "2026-12-15T16:20:37Z",
  "verifie": {
-  "questions posées": 220
+  "questions posées": 420
  },
  "villes": [
-  "jepelacio-pe",
-  "an-nuhud-sd",
-  "sokoto-ng",
-  "brooklyn-us",
-  "apron-pronou-ci",
-  "linkoping-se",
-  "townsville-au",
-  "nederland-us",
-  "camacari-br",
-  "qingpu-cn"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "mimoso-do-sul-br",
+  "catchiungo-ao",
+  "ibadan-ng",
+  "calgary-ca",
+  "arochukwu-ng",
+  "obolon-ua",
+  "wollongong-au",
+  "hueytamalco-mx",
+  "ribeirao-das-neves-br",
+  "peshawar-pk"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Jepelacio (Pérou, petite)",
-   "detail": "« Quelle langue parle-t-on à Jepelacio ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Jepelacio (Pérou, petite)",
-   "detail": "« Combien d'habitants à Jepelacio ? » → « Vieux-Habitants · Guadeloupe Vieux-Habitants compte 7 077 habitants (2023) ; elle se classe 53 337ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Lieu cité loin de la ville",
-   "ou": "An Nuhūd (Soudan, moyenne)",
-   "detail": "« Que faire en 1 jour à An Nuhūd ? » : une étape à 163 km"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Lieu cité loin de la ville",
-   "ou": "An Nuhūd (Soudan, moyenne)",
-   "detail": "« Que faire en 2 jours à An Nuhūd ? » : une étape à 163 km"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Lieu cité loin de la ville",
-   "ou": "An Nuhūd (Soudan, moyenne)",
-   "detail": "« Que visiter en 3 jours à An Nuhūd ? » : une étape à 163 km"
+   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
+   "ou": "Kyoto (Japon, grande)",
+   "detail": "« Que faire en 2 jours à Kyoto ? » ne cite que 1 des lieux attendus (kinkaku, fushimi, kiyomizu, ginkaku, arashiyama) → « Kyoto · Japon ½ journée 1 jour 2 jours 3 jours Cochez les étapes au fil de la visite : elles restent sur votre appareil. Jour 1 · autour de 中御門横町 6 étapes · 10  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Sokoto (Nigeria, grande)",
-   "detail": "la fiche donne SKO Sadiq Abubakar III International Airport → « Sokoto · Nigeria Gares routières : Sokoto Main Garage, 1,9 km du centre Cross Country Motor Park, 3,1 km du centre Voir les accès Pas la réponse attendue ? ✨ De »"
+   "ou": "Kyoto (Japon, grande)",
+   "detail": "la fiche donne ITM Osaka Itami International Airport → « Kyoto · Japon Gares ferroviaires : 二条, 1,6 km du centre 神宮丸太町, 1,7 km du centre 大宮, 2 km du centre 出町柳, 2 km du centre Gares routières : 北大路バスターミナル, 2,7 km du c »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Brooklyn (États-Unis, grande)",
-   "detail": "la fiche donne JFK John F. Kennedy International Airport → « Brooklyn · États-Unis Gares ferroviaires : Nostrand Avenue, 3,1 km du centre Atlantic Terminal, 4,5 km du centre East New York, 4,8 km du centre Fulton Street,  »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "« Quand partir » sans mois",
-   "ou": "Apron-Pronou (Côte d’Ivoire, petite)",
-   "detail": "« Apron-Pronou · Côte d’Ivoire Aucun mois n’est à la fois tempéré et sec à Apron-Pronou. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA  »"
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "la fiche donne LIS Lisbon Humberto Delgado Airport → « Lisbonne · Portugal Gares ferroviaires : Lisboa - Rossio, 1,4 km du centre Campolide, 1,8 km du centre Campolide-A, 1,8 km du centre Cais do Sodré, 2,2 km du ce »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Linköping (Suède, moyenne)",
-   "detail": "la fiche donne LPI Linköping City Airport → « Linköping · Suède Gares ferroviaires : Linköping C, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+   "ou": "Mimoso do Sul (Brésil, petite)",
+   "detail": "la fiche donne CAW Bartolomeu Lisandro Airport → « Mimoso do Sul · Brésil Gares routières : Terminal Rodoviário Antônio Nassur, 0,2 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signale »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Catchiungo (Angola, moyenne)",
+   "detail": "la fiche donne NOV Albano Machado Airport → « Katchiungo · Angola Gares ferroviaires : Cachiungo, 0,4 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Ibadan (Nigeria, grande)",
+   "detail": "la fiche donne IBA Ibadan Airport → « Ibadan Aéroport d'Ibadan : fréquentation : 8 434 voyageurs par an (2018). Ouvrir la fiche d’Ibadan · Article Wikipédia D’après Wikidata et Wikipédia. Pas la rép »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Calgary (Canada, grande)",
+   "detail": "la fiche donne YYC Calgary International Airport → « Huntington Hills Aéroport de Calgary : fréquentation : 18 803 183 voyageurs par an (2025). Ouvrir la fiche d’Huntington Hills · Article Wikipédia D’après Wikida »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Nederland (États-Unis, petite)",
-   "detail": "« Quelle langue parle-t-on à Nederland ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
+   "ou": "Arochukwu (Nigeria, petite)",
+   "detail": "« Quelle langue parle-t-on à Arochukwu ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : langue",
-   "ou": "Nederland (États-Unis, petite)",
-   "detail": "« Quelle langue parle-t-on à Nederland ? » devrait citer anglais → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »"
+   "ou": "Arochukwu (Nigeria, petite)",
+   "detail": "« Quelle langue parle-t-on à Arochukwu ? » devrait citer anglais, yoruba → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langu »"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "« Quand partir » sans mois",
-   "ou": "Nederland (États-Unis, petite)",
-   "detail": "« Nederland · États-Unis Aucun mois n’est à la fois tempéré et sec à Nederland. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler  »"
+   "ou": "Arochukwu (Nigeria, petite)",
+   "detail": "« Arochukwu · Nigeria Aucun mois n’est à la fois tempéré et sec à Arochukwu. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler une »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Arochukwu (Nigeria, petite)",
+   "detail": "« Peut-on boire l'eau du robinet à Arochukwu ? » → « Eau Claire · États-Unis Voici ce que disent nos sources : Manger ou boire des aliments ou de l'eau insalubres, ou se baigner dans de l'eau contaminée peut vous rendre malade pendan »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Camaçari (Brésil, moyenne)",
-   "detail": "la fiche donne SSA Deputado Luiz Eduardo Magalhães International Airport → « Camaçari · Brésil Gares routières : Rodoviária de Camaçari, 0,7 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+   "ou": "Obolon (Ukraine, moyenne)",
+   "detail": "la fiche donne GME Gomel Airport → « Obolon · Ukraine Gares ferroviaires : Почайна, 3,2 km du centre Gares routières : Дачне товариство \"Чорнобилець\", 3,9 km du centre Автостанція \"Полісся\" (АС-2), »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Qingpu (Chine, grande)",
-   "detail": "la fiche donne SHA Shanghai Hongqiao International Airport → « Qingpu · Chine Gares routières : 盈港客运站, 3 km du centre 汇金路公交枢纽, 3,6 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+   "ou": "Wollongong (Australie, moyenne)",
+   "detail": "la fiche donne SYD Sydney Kingsford Smith International Airport → « Wollongong · Australie Gares ferroviaires : Wollongong, 0,6 km du centre North Wollongong, 1,3 km du centre Coniston, 1,7 km du centre Fairy Meadow, 3,2 km du c »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Hueytamalco (Mexique, petite)",
+   "detail": "« Que faire, manger et commerces dans un rayon de 1 km autour du centre de Hueytamalco » → « Rayón · Mexique 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Rayon : 500 m 1 km 2 km 5 km Autour du centre, dans un rayon de 1 km (à pied, ≈ 17 min) »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Hueytamalco (Mexique, petite)",
+   "detail": "« Quelle langue parle-t-on à Hueytamalco ? » → « Langue · Honduras Langue(s) officielle(s) ou principale(s) du pays (Honduras) : espagnol. Selon la région, on n’y parle pas forcément toutes ces langues à Langue. Pas la réponse at »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Hueytamalco (Mexique, petite)",
+   "detail": "« Combien d'habitants à Hueytamalco ? » → « Vieux-Habitants · Guadeloupe Vieux-Habitants compte 7 077 habitants (2023) ; elle se classe 53 337ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Hueytamalco (Mexique, petite)",
+   "detail": "« Peut-on boire l'eau du robinet à Hueytamalco ? » → « Eau Claire · États-Unis Voici ce que disent nos sources : Manger ou boire des aliments ou de l'eau insalubres, ou se baigner dans de l'eau contaminée peut vous rendre malade pendan »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Pas de réponse",
+   "ou": "Peshawar (Pakistan, grande)",
+   "detail": "« Que faire en 1 jour à Peshawar ? » : rien"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Peshawar (Pakistan, grande)",
+   "detail": "la fiche donne PEW Bacha Khan International Airport → « Peshawar · Pakistan Gares ferroviaires : پشاور شہر, 1,4 km du centre پشاور چھاؤنی, 2,7 km du centre نصرپور, 9,2 km du centre Gares routières : ملک سعد شہید, 0,8 »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse générique (identique d'une ville à l'autre)",
+   "ou": "question « distance »",
+   "detail": "même réponse pour Lisbonne, Mimoso do Sul, Ribeirão das Neves : « paris  distance a vol doiseau entre paris et    km en avion un vol direct dure environ  h  estimation a  km h de moyenne la duree reelle depend de la  »"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 9,
-  "a_surveiller": 5
+  "a_corriger": 19,
+  "a_surveiller": 1
  }
 }
