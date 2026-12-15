@@ -42,8 +42,10 @@ d'une journée depuis l'hébergement, horaires en français. Séance du soir (15
 - [x] Itinéraire depuis l'hébergement (fait le 15/12 : bouton « Itinéraire d'une journée depuis ce point » dans « Autour de moi »).
 - [x] Variantes « ☔ S'il pleut » et « 🧒 Avec des enfants » en boutons de l'itinéraire + questions (fait le 15/12 au soir). Reste : vérifier EN LIGNE
   « que faire à Prague s'il pleut ? » et « itinéraire d'une journée à Prague avec des enfants » (tests/questions.json) ; ajouter ces deux
-  questions au robot Questions-réponses (robots/robot_questions_villes.py) ; version « le soir » (bars, belvédères éclairés, spectacles).
-- [ ] Kyoto « 2 jours » : Fushimi Inari-taisha absent de lieux.json.gz (à vérifier dans le filtre OSM : sanctuaire shinto en multipolygone ?) ;
+  questions au robot Questions-réponses (robots/robot_questions_villes.py). Version « 🌙 Le soir » et filtre « Ouvert en ce moment seulement »
+  faits le 15/12 (relance de 19 h 30) : à vérifier en ligne avec « que faire ce soir à Prague ? ».
+- [ ] Kyoto « 2 jours » : Fushimi Inari-taisha absent de lieux.json.gz : à ≈ 6,2 km du centre, il dépasse le rayon des lieux « voir » (rayon_km
+  du fichier) ; pour les villes « phare », garder dans « voir » les lieux patrimoine mondial ou très connus (n ≥ 20) jusqu'à 10 km (build.py / robot_osm) ;
   Kiyomizu-dera et Ginkaku-ji sans « n » (robot Notoriété : vérifier qu'il passe aussi sur les lieux du Japon).
 - [ ] Lisbonne et fiches rédigées à la main : vérifier que la section « Itinéraires et incontournables » apparaît (besoin de donnees.json.gz).
 - [ ] Questions de « tests/questions.json » (7 nouvelles) : vérifier qu'elles passent au robot testeur du lendemain.
