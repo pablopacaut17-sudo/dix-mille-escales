@@ -1073,7 +1073,9 @@ def _lieux_ville(chemins):
         # Lieux trop loin de la ville (même règle que robot_controle : golfes, longs sentiers, point mal placé) : écartés
         r_, ra_ = d.get("rayon_km") or 10, d.get("rayon_alentours_km") or 50
         d["lieux"] = [x for x in d.get("lieux", []) if not isinstance(x.get("distance_km"), (int, float))
-                      or x["distance_km"] <= (ra_ * 3 if x.get("rubrique") == "alentours" else r_ * 2 + 10)]
+                      or x["distance_km"] <= (ra_ * 3 if x.get("rubrique") == "alentours"
+                                              else r_ + 5 if x.get("rubrique") in ("manger", "acheter", "dormir")  # 15/12/2026 : marché à 43 km de São Paulo (robot Cohérence)
+                                              else r_ * 2 + 10)]
         for x in d.get("lieux", []):
             s_ = reparer_site(x.get("site"))
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):

@@ -134,6 +134,10 @@ def tester_icone(R, ctx, mobile, url_fiche, nom):
             if loc.count() and loc.first.is_visible():
                 bouton = loc.first
                 break
+        if bouton is None and page.locator("#q").count() and page.locator("#q").first.is_visible():
+            # 15/12/2026 : sur ordinateur, le champ de recherche est affiché directement dans l'en-tête (pas d'icône à toucher) :
+            # ce n'était pas un défaut (fausse alerte « icône introuvable » sur Poções) ; on vérifie le champ lui-même.
+            bouton = page.locator("#q").first
         if bouton is None:
             R.probleme("a_surveiller", "Icône « Chercher » introuvable", ou, "ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête")
             return

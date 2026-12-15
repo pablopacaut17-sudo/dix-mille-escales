@@ -126,7 +126,9 @@
     var gardes = [];
     res.forEach(function (f) {
       var g = null;
-      for (var i = 0; i < gardes.length && !g; i++) if (!gardes[i]._q && !f._q && km(gardes[i], f) < 0.1) g = gardes[i];
+      // 15/12/2026 (Grand chantier) : jusqu'à 200 m pour deux lieux de même famille (Kinkaku-ji et « Pavillon d'Or » à 150 m,
+      // deux objets Wikidata pour un même temple ; deux églises d'une même place)
+      for (var i = 0; i < gardes.length && !g; i++) if (!gardes[i]._q && !f._q && (km(gardes[i], f) < 0.1 || (km(gardes[i], f) < 0.2 && (famille(gardes[i]) === famille(f) || ((gardes[i].n || 0) >= 20 && !((f.n || 0) >= 12)))))) g = gardes[i];
       if (g) { if (f._note >= 22 && famille(f) !== 'memorial' && (g._aussi = g._aussi || []).length < 3) g._aussi.push(f.nom); return; }
       gardes.push(f);
     });

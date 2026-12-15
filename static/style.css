@@ -157,6 +157,7 @@ td.num{font-weight:600;white-space:nowrap}
 .o-choix li{font-family:var(--display);font-size:.92rem;padding:.3rem .5rem .3rem .8rem;border-radius:999px;background:var(--soft);display:flex;align-items:center;gap:.3rem}
 .o-choix button{all:unset;cursor:pointer;padding:0 .35rem;color:var(--muted)}
 .o-coche{font-family:var(--display);font-size:.92rem;margin-right:1rem;display:inline-flex;gap:.35rem;align-items:center}
+.o-coche input,.o-cases input,#itin-depart{width:24px;min-width:24px;height:24px;flex:none;margin:0;accent-color:var(--sea)}  /* cases du planificateur à 24 px au doigt (robot Vitesse, 15/12/2026) */
 .o-envies{border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;margin:.8rem 0}
 .o-envies legend{font-family:var(--display);font-size:.85rem;color:var(--muted)}
 .o-go{font-family:var(--display);font-weight:600;font-size:1.05rem;padding:.8rem 1.4rem;border-radius:12px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin-top:.6rem}
