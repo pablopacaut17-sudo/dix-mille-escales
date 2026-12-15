@@ -593,5 +593,16 @@
    "autour de 中",
    "autour de 元"
   ]
+ },
+ {
+  "q": "Que faire ce soir à Prague ?",
+  "contient": [
+   "Une soirée",
+   "Dîner|Un verre",
+   "Pont|Petřín|Horloge|Place"
+  ],
+  "interdit": [
+   "Musée national"
+  ]
  }
 ]
