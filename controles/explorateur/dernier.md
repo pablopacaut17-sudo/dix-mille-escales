@@ -1,21 +1,16 @@
-# Explorateur du site (téléphone et ordinateur) — 15/12/2026 16:42 UTC
+# Explorateur du site (téléphone et ordinateur) — 15/12/2026 21:34 UTC
 
-Durée : 19 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 196 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 1 icônes « Chercher » touchées, 102 onglets cliqués, 250 liens internes vérifiés.
+Durée : 19 min. Vérifié : 24 pages visitées, 12 sections repliables ouvertes, 197 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : pocoes-br, girga-eg, niamey-ne, mexicali-mx, dannhauser-za, biaoeka-pl, hamilton-nz, moraine-us
+Villes contrôlées : belem-br, sidi-slimane-ma, santana-do-mundau-br, geelong-au, katmandou-np, shubra-al-khaymah-eg, lille-fr, maragheh-ir
 
-## 🟠 À corriger (2)
+## 🟠 À corriger (4)
 
-### Erreur JavaScript ou console (1)
-- **Accueil [téléphone]** : Console : Failed to load resource: the server responded with a status of 503 ()
-
-### Fichier introuvable (requête en échec) (1)
-- **Accueil [téléphone]** : 503 https://pablopacaut17-sudo.github.io/dix-mille-escales/static/celebres/vo.json.gz
-
-## 🟡 À surveiller (1)
-
-### Icône « Chercher » introuvable (1)
-- **Icône « Chercher » sur la fiche Poções [ordinateur]** : ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête
+### Bloc vide (4)
+- **Belém (Brésil, grande) [téléphone]** : onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »
+- **Geelong (Australie, moyenne) [téléphone]** : onglet « Plus » : #jumelages « Villes jumelées »
+- **Belém (Brésil, grande) [ordinateur]** : onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »
+- **Geelong (Australie, moyenne) [ordinateur]** : onglet « Plus » : #jumelages « Villes jumelées »
 
 ## Notes
 

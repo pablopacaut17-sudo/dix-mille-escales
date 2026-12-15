@@ -1,53 +1,59 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-15T16:42:52Z",
+ "date": "2026-12-15T21:34:18Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 196,
+  "sections repliables ouvertes": 12,
+  "boutons touchés": 197,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
-  "icônes « Chercher » touchées": 1,
-  "onglets cliqués": 102,
+  "icônes « Chercher » touchées": 2,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "pocoes-br",
-  "girga-eg",
-  "niamey-ne",
-  "mexicali-mx",
-  "dannhauser-za",
-  "biaoeka-pl",
-  "hamilton-nz",
-  "moraine-us"
+  "belem-br",
+  "sidi-slimane-ma",
+  "santana-do-mundau-br",
+  "geelong-au",
+  "katmandou-np",
+  "shubra-al-khaymah-eg",
+  "lille-fr",
+  "maragheh-ir"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
+   "categorie": "Bloc vide",
+   "ou": "Belém (Brésil, grande) [téléphone]",
+   "detail": "onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "503 https://pablopacaut17-sudo.github.io/dix-mille-escales/static/celebres/vo.json.gz"
+   "categorie": "Bloc vide",
+   "ou": "Geelong (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #jumelages « Villes jumelées »"
   },
   {
-   "gravite": "a_surveiller",
-   "categorie": "Icône « Chercher » introuvable",
-   "ou": "Icône « Chercher » sur la fiche Poções [ordinateur]",
-   "detail": "ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête"
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Belém (Brésil, grande) [ordinateur]",
+   "detail": "onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Geelong (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #jumelages « Villes jumelées »"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 1
+  "a_corriger": 4,
+  "a_surveiller": 0
  }
 }
