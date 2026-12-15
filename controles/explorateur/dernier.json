@@ -1,853 +1,679 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-15T13:28:18Z",
+ "date": "2026-12-15T16:05:28Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 196,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 193,
   "questions de l'accueil": 4,
   "outils essayés": 8,
-  "onglets cliqués": 108,
+  "onglets cliqués": 102,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "carneirinho-br",
-  "thornlands-au",
-  "san-pedro-garza-garcia-mx",
-  "saint-petersbourg-ru",
-  "ottawa-ca",
-  "rishra-in",
-  "dombivali-in",
-  "omdurman-sd"
+  "jepelacio-pe",
+  "an-nuhud-sd",
+  "sokoto-ng",
+  "brooklyn-us",
+  "apron-pronou-ci",
+  "linkoping-se",
+  "townsville-au",
+  "nederland-us"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Pratique » : #conseils «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Pratique » : #arnaques «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Pratique » : #sante «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Pratique » : #langue «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "onglet « Plus » : #avis-lecteurs « Avis des lecteurs »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Carneirinho (Brésil, petite) [téléphone]",
-   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "#faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "#acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Autour » : #parcs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : #budget «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : #transports-communs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : #arnaques «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Plus » : #catastrophes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "onglet « Plus » : #avis-lecteurs «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Thornlands (Australie, petite) [téléphone]",
+   "ou": "Jepelacio (Pérou, petite) [téléphone]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Autour » : #alentours «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Autour » : #parcs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
    "detail": "onglet « Autour » : #proches «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #conseils «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #sante «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #langue «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #feries «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #avis-lecteurs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "An Nuhūd (Soudan, moyenne) [téléphone]",
+   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Chargement qui ne finit pas",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "#essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "#fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "#acheter «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « À faire » : #essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « À faire » : #fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « À faire » : #acheter «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « Autour » : #proches «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
    "detail": "onglet « Pratique » : #bouger «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : #transports-communs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
    "detail": "onglet « Pratique » : #conseils «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « Pratique » : #conseils-ville «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
    "detail": "onglet « Pratique » : #arnaques «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #popularite « Popularité »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
    "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
   },
   {
    "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « Plus » : #avis-lecteurs « Avis des lecteurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
+   "detail": "onglet « Plus » : #wikivoyage-autre «  »"
+  },
+  {
+   "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [téléphone]",
+   "ou": "Sokoto (Nigeria, grande) [téléphone]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "#guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "#patrimoine «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "#essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "#fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « À faire » : #guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « À faire » : #patrimoine «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « À faire » : #essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « À faire » : #fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Manger » : #guide-manger «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Autour » : #guide-environs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Autour » : #proches «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #budget «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #guide-circuler «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #sante «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Météo » : #meteo-passee «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Plus » : #guide-comprendre «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Plus » : #histoire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Plus » : #geographie «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "onglet « Plus » : #economie «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Saint-Pétersbourg (Russie, grande) [téléphone]",
-   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "#guide-voir «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "#guide-faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "#fetes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « À faire » : #guide-voir «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « À faire » : #guide-faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « À faire » : #fetes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « Manger » : #guide-manger «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « Manger » : #guide-sortir «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « Autour » : #alentours «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « Autour » : #guide-environs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Pratique » : #formalites «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Pratique » : #budget «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Pratique » : #guide-circuler «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Pratique » : #transports-communs «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Plus » : #histoire «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Plus » : #culture «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Plus » : #geographie «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "onglet « Plus » : #economie «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Ottawa (Canada, grande) [téléphone]",
+   "ou": "Brooklyn (États-Unis, grande) [téléphone]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "#faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "#acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : #formalites «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : #budget «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
    "detail": "onglet « Pratique » : #conseils «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
    "detail": "onglet « Pratique » : #arnaques «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones «  »"
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
+   "detail": "onglet « Pratique » : #sante «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #catastrophes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #avis-lecteurs «  »"
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
+   "detail": "onglet « Pratique » : #feries «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Rishra (Inde, moyenne) [téléphone]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [téléphone]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "#faire «  »"
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "#guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "#patrimoine «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "#essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "#acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Autour » : #alentours «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Autour » : #parcs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #budget «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #transports-communs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #arnaques «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Plus » : #popularite « Popularité »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Plus » : #seismes-volcans « Séismes et volcans »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Dombivali (Inde, grande) [téléphone]",
-   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "#fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « À faire » : #guide-voir «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « À faire » : #patrimoine «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « À faire » : #essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « À faire » : #fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Manger » : #guide-manger «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Autour » : #guide-environs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Autour » : #parcs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « Autour » : #proches «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : #budget «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #bouger «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : #transports-communs «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : #conseils «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #popularite « Popularité »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #population-histoire « La population au fil du temps »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Linköping (Suède, moyenne) [téléphone]",
+   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Chargement qui ne finit pas",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "#essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "#fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « À faire » : #essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « À faire » : #fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Autour » : #parcs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Autour » : #proches «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #budget «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #bouger «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #transports-communs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : #conseils «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #geographie «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #economie «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #transports «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : #jumelages «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Townsville (Australie, moyenne) [téléphone]",
+   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Chargement qui ne finit pas",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "#faire «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "#essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « À faire » : #faire «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « À faire » : #essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Autour » : #proches «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : #conseils «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : #arnaques «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : #sante «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
    "detail": "onglet « Pratique » : #langue «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "onglet « Plus » : #sport «  »"
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "onglet « Plus » : #popularite «  »"
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Plus » : #population-histoire « La population au fil du temps »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "onglet « Plus » : #population-histoire «  »"
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
-   "detail": "onglet « Plus » : #seismes-volcans «  »"
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Omdurman (Soudan, grande) [téléphone]",
+   "ou": "Nederland (États-Unis, petite) [téléphone]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
@@ -858,855 +684,669 @@
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "onglet « À faire » : #essentiels « Plages, marchés, randonnées, sport, quartiers et commodités »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "onglet « Pratique » : #conseils « Conseils officiels aux voyageurs »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "onglet « Pratique » : #arnaques « Arnaques signalées dans le pays »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "onglet « Pratique » : #sante « Santé et urgences »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "onglet « Pratique » : #langue « Quelques mots utiles en portugais »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #avis-lecteurs « Avis des lecteurs »"
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #langue « Quelques mots utiles en espagnol »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Carneirinho (Brésil, petite) [ordinateur]",
+   "ou": "Jepelacio (Pérou, petite) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "#acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Pratique » : #transports-communs « Transports en commun »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
    "detail": "onglet « Pratique » : #conseils « Conseils officiels aux voyageurs »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Pratique » : #arnaques « Arnaques signalées dans le pays »"
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #sante « Santé et urgences »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Pratique » : #langue «  »"
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #langue « Quelques mots utiles en arabe »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
-   "detail": "onglet « Plus » : #avis-lecteurs « Avis des lecteurs »"
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #feries « Jours fériés à venir »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Thornlands (Australie, petite) [ordinateur]",
+   "ou": "An Nuhūd (Soudan, moyenne) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "#essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "#fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "#acheter «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "onglet « À faire » : #essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Autour » : #parcs «  »"
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « À faire » : #fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Autour » : #proches «  »"
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « À faire » : #acheter «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "onglet « Pratique » : #bouger « Gares et stations »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #transports-communs « Transports en commun »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "onglet « Pratique » : #conseils « Conseils officiels aux voyageurs »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #arnaques « Arnaques signalées dans le pays »"
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Sokoto »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #popularite « Popularité »"
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « Pratique » : #arnaques «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
   },
   {
    "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « Plus » : #avis-lecteurs « Avis des lecteurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
+   "detail": "onglet « Plus » : #wikivoyage-autre « Sokoto sur Wikivoyage en anglais »"
+  },
+  {
+   "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "San Pedro Garza García (Mexique, moyenne) [ordinateur]",
+   "ou": "Sokoto (Nigeria, grande) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "#guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "#patrimoine «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "#essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "#fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « À faire » : #guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #patrimoine «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « À faire » : #essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « À faire » : #fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #guide-environs «  »"
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
+   "detail": "onglet « Pratique » : #formalites «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #guide-circuler «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #sante «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #langue «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #guide-comprendre «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #histoire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #geographie «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #economie «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Saint-Pétersbourg (Russie, grande) [ordinateur]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "#guide-voir «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "#guide-faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "#fetes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #guide-voir «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #guide-faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #fetes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #guide-environs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Pratique » : #budget «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Pratique » : #guide-circuler «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Pratique » : #transports-communs «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #guide-securite «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Plus » : #culture «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Plus » : #geographie «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "onglet « Plus » : #economie «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #transports «  »"
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
+   "detail": "onglet « Plus » : #sport «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ottawa (Canada, grande) [ordinateur]",
+   "ou": "Brooklyn (États-Unis, grande) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+   "categorie": "Bloc vide",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #conseils « Conseils officiels aux voyageurs »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "#essentiels «  »"
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #arnaques « Arnaques signalées dans le pays »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "#acheter «  »"
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #sante « Santé et urgences »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #arnaques «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #langue «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Pratique » : #change-histoire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #catastrophes «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #avis-lecteurs «  »"
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #feries « Jours fériés à venir »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Rishra (Inde, moyenne) [ordinateur]",
+   "ou": "Apron-Pronou (Côte d’Ivoire, petite) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Chargement qui ne finit pas",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "encore affiché après 20 s : sk l, sk c, sk b"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "#faire «  »"
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "#guide-voir «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "#patrimoine «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "#essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "#acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #faire «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « À faire » : #acheter «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #alentours «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #parcs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Autour » : #proches «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #transports-communs «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #conseils «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #arnaques «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #langue «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #popularite « Popularité »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #seismes-volcans « Séismes et volcans »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Dombivali (Inde, grande) [ordinateur]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Chargement qui ne finit pas",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
-   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
-   "detail": "#essentiels «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "#fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « À faire » : #guide-voir «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « À faire » : #patrimoine «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « À faire » : #essentiels «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « À faire » : #fetes «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « Autour » : #parcs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « Autour » : #proches «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #bouger «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « Pratique » : #transports-communs «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « Pratique » : #conseils «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « Pratique » : #langue «  »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #feries «  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #sport « Sport »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « Plus » : #popularite « Popularité »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "onglet « Plus » : #population-histoire « La population au fil du temps »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Bloc vide",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
-   "detail": "onglet « Plus » : #seismes-volcans « Séismes et volcans »"
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Erreur JavaScript ou console",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
    "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
   },
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Omdurman (Soudan, grande) [ordinateur]",
+   "ou": "Linköping (Suède, moyenne) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Chargement qui ne finit pas",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "#essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "#fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « À faire » : #essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « À faire » : #fetes «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Autour » : #proches «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #bouger «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #transports-communs «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #conseils «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Pratique » : #arnaques «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #economie « Économie »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #transports « Transports »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #jumelages « Villes jumelées »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "onglet « Plus » : #popularite « Popularité »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Townsville (Australie, moyenne) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Chargement qui ne finit pas",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "encore affiché après 20 s : sk l, sk c, sk b"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "#essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « À faire » : #faire «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « À faire » : #essentiels «  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #conseils « Conseils officiels aux voyageurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #arnaques « Arnaques signalées dans le pays »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #sante « Santé et urgences »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Pratique » : #langue « Quelques mots utiles en anglais »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Plus » : #visiteurs « D’où viennent les visiteurs »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Plus » : #population-histoire « La population au fil du temps »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Plus » : #tsunamis-cyclones « Tsunamis et cyclones »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Bloc vide",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "onglet « Plus » : #catastrophes « Catastrophes naturelles »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "Console : Failed to load resource: the server responded with a status of 404 ()"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
+   "detail": "Erreur JavaScript : Failed to execute 'writeText' on 'Clipboard': Write permission denied."
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Nederland (États-Unis, petite) [ordinateur]",
    "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/specialites.json.gz"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 279,
+  "a_corriger": 219,
   "a_surveiller": 1
  }
 }
