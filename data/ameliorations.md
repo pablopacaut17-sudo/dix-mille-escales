@@ -24,6 +24,9 @@ Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en h
 - Données : build.py notoriete() (ordre des lieux à voir gardés et affichés), 25 lieux à voir au lieu de 15 pour les petites villes ;
   robot_specialites.py (Wikidata CC0, groupe base, hebdomadaire) → specialites.json.gz ; robot_osm VERSION_FILTRES 7 : lieux de culte, ponts,
   places, tours, palais, remparts notables (Wikidata ou protection), plaques et pavés sans Wikidata écartés.
+- Relance de 6 h 45 (séance unique du jour) : robot_notoriete.py (nombre de Wikipédia de chaque lieu, Wikidata CC0, lots de 50, 30 000 par
+  passage, historique notoriete.json) lu par build.py (champ « n ») ; « Itinéraire d'une journée depuis ce point » dans « Autour de moi »
+  (départ et retour à l'hébergement ou à la position) ; horaires des étapes en français. Rejeu Chromium : 13 questions, 7 cas fixes OK, 0 erreur JS.
 - Tests : build --limite 12 (démo + vraies données des 6 villes), node --check, robot_specialites --demo, normaliser() sur cas fabriqués,
   Chromium 390 px et 1280 px : 13 questions, 7 cas tests/questions.json OK, carte et marqueurs, aucune erreur JavaScript, pas de défilement horizontal.
 
