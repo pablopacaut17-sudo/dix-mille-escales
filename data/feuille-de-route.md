@@ -44,8 +44,8 @@ le sommaire https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/control
 puis les 🟠 à corriger, et noter ce qui a été fait dans data/ameliorations.md. Issues « Robot de contrôle : … » (étiquette robot-controle).
 | Robot | Fichier | Rythme | Ce qu'il vérifie |
 |---|---|---|---|
-| Explorateur | controle-explorateur.yml, robots/robot_explorateur.py | toutes les 3 h (:37) | téléphone 390 px ET ordinateur : accueil, destinations, outils (itinéraire, où partir, comparer, trajets), une page pays, 8 fiches tournantes ; chaque onglet, section repliable, carte interactive, « Autour de moi » (position simulée), bouton (qui ne fait rien ?), lien interne (404) ; erreurs JavaScript, blocs vides, chargements sans fin, undefined / NaN / null / [object Object], débordement sur téléphone |
-| Questions-réponses | controle-questions.yml, robots/robot_questions_villes.py | toutes les 3 h (:13) | 22 questions de voyageur × 10 villes tournantes (≈ 1 700 par jour) : itinéraires 1/2/3 jours (variés, pas que des musées, étapes proches), incontournables, manger, spécialités, météo d'un mois (comparée au climat de la fiche), budget, transports, quartiers, sécurité, autour de l'hôtel, visa, monnaie, langue, aéroport, heure, habitants, quand partir, fériés, prises, urgences ; réponse qui ne parle pas de la ville, réponse générique |
+| Explorateur | controle-explorateur.yml, robots/robot_explorateur.py | toutes les 3 h (:37) | téléphone 390 px ET ordinateur : accueil, destinations, outils (itinéraire, où partir, comparer, trajets), une page pays, 8 fiches tournantes ; chaque onglet, section repliable, carte interactive, « Autour de moi » (position simulée), bouton (qui ne fait rien ?), lien interne (404) ; erreurs JavaScript, blocs vides, chargements sans fin, undefined / NaN / null / [object Object], débordement sur téléphone ; recherche universelle (robots/explorateur_recherche.py) |
+| Questions-réponses | controle-questions.yml, robots/robot_questions_villes.py | toutes les 3 h (:13) | 35 questions de voyageur × (10 villes tournantes + 2 villes témoins) (≈ 3 300 par jour) : itinéraires 1/2/3 jours (variés, pas que des musées, étapes proches), incontournables, manger, spécialités, météo d'un mois (comparée au climat de la fiche), budget, transports, quartiers, sécurité, autour de l'hôtel, visa, monnaie, langue, aéroport, heure, habitants, quand partir, fériés, prises, urgences ; réponse qui ne parle pas de la ville, réponse générique |
 | Cohérence des données | controle-coherence.yml, robots/robot_coherence.py | toutes les 4 h (:52) | 69 441 villes : populations, doublons, adresses de pages en double, fuseau / pays, monnaie-langue-indicatif (table de référence) ; ≈ 250 fiches tournantes : mêmes valeurs que la liste, distance à Paris, distances et directions des lieux recalculées, villes proches, aéroports, climat (bornes, été du bon côté), météo passée, codes postaux d'un autre département, textes qui parlent d'une autre ville |
 | Vitesse et accessibilité | controle-vitesse.yml, robots/robot_vitesse.py | 5 h 26 et 17 h 26 UTC | poids et temps de chargement sur téléphone, contraste WCAG, boutons < 24 px, images sans alt, champs sans étiquette |
 Rapports : branche `controles`, dossier `controles/<robot>/` (dernier.md + un fichier daté par passage, 200 gardés), `controles/couverture.json`
@@ -56,6 +56,30 @@ Rapports : branche `controles`, dossier `controles/<robot>/` (dernier.md + un fi
   `robots` dont `graves` n'est pas vide et dont `date` a moins de 8 h, ajouter à G :
   `{'depot': 'dix-mille-escales', 'robot': 'Contrôle ' + nom + ' : ' + graves[0]['categorie'] + ' (' + graves[0]['ou'] + ')', 'depuis': date, 'echecs': len(graves), 'lien': rapport}`.
   Ajouter aussi une alerte si `graves.json` a plus de 12 h (robots de contrôle arrêtés).
+- [x] **Relecture des premiers passages (15/12, 16 h UTC)** : 279 « à corriger » de l'Explorateur triés. Fausses alertes réglées DANS les
+  robots (commentaire daté à chaque fois) : 231 « blocs vides » (rubriques des onglets en `content-visibility:auto` : hors écran, innerText
+  est vide — le robot force maintenant leur rendu, et voit donc aussi les undefined / NaN qui s'y cacheraient), 16 « chargements sans fin »
+  (Itinéraires et Autour de moi ne se chargent qu'à l'écran : le robot y fait défiler avant de conclure), « Signaler une erreur » qui « ne
+  fait rien » (il ouvre une fenêtre de saisie), 404 en double sans adresse dans la console, 16 doublons du robot Cohérence déjà renvoyés par
+  build.py (seuil 3 km), « 18 musées sur ≈ 16 étapes » (comptage par étape). Vrais problèmes corrigés : specialites.json.gz introuvable
+  (404 sur CHAQUE fiche) — build.py l'écrit toujours et robot_specialites.py découpe sa requête Wikidata (erreur 500 = délai dépassé) ;
+  boutons « Partager » (en-tête de fiche et itinéraires) muets quand le navigateur refuse le presse-papiers ; le battement lisait
+  « 13 1-23/3 * * * » comme « une fois par jour » (robot Questions jamais relancé en 10 h) ; alentours des petites villes limités à 80 km ;
+  « Quand partir ? » sans mois idéal : les 3 mois les moins pluvieux. Langue / aéroport / habitants (Langue, Honduras ; Vieux-Habitants,
+  Guadeloupe) : corrigé dans questions.js le 15/12 à 6 h mais PAS ENCORE EN LIGNE à 16 h (publication bloquée derrière les longs jobs « lieux ») :
+  à revérifier dans le rapport Questions-réponses suivant.
+- [x] Robots renforcés (15/12, 16 h) : Questions-réponses passe de 22 à **35 questions** par ville (demi-journée, que voir, pluie, enfants,
+  soir, promenade, que manger, distance depuis Paris recalculée à vol d'oiseau, décalage horaire, villes proches, pourboire, eau du robinet,
+  itinéraire depuis l'hôtel) + **2 villes témoins par passage** (Prague, Paris, Rome, Kyoto, Barcelone, Londres, Istanbul, Lisbonne) dont
+  l'itinéraire de 2 jours doit citer au moins 2 vrais incontournables. Explorateur : nouveau volet **robots/explorateur_recherche.py**
+  (recherche universelle tapée comme un visiteur, 8 recherches témoins tournantes, première suggestion ouverte, icône « Chercher » d'une fiche).
+- [ ] À traiter (pas sûr de corriger automatiquement) : contraste 4,4:1 et pages Outils / Planificateur à 5,3 Mo (robot Vitesse : à revoir
+  APRÈS la publication du 15/12 16 h, le gris assombri n'était pas encore en ligne) ; liens de crédit photo de 17 px de haut (« auteur · CC BY-SA »,
+  agrandir la zone touchable à 24 px) ; case à cocher 13 px du planificateur ; Sokoto 3,1 Mo (photos) ; São Paulo : marché « Antigo Mercado »
+  à 43 km (dans la tolérance de build.py pour une grande ville : rayon × 2 + 10, à resserrer pour les rubriques marchés / manger ?) ;
+  doublons de même nom entre 3 et 6 km (nouveau signalement « à surveiller » du robot Cohérence).
+- [ ] Spécialités : vérifier après le prochain groupe « base » que journal/specialites.json (donnees-base) est « ok » avec ≈ 150 pays (requête
+  découpée le 15/12) ; sinon passer le seuil de sitelinks de 4 à 6.
 - [ ] Premier passage (15/12, vers 6 h UTC) : lire les quatre rapports et les issues ouvertes, traiter les 🔴 puis les 🟠 ; régler les
   seuils des robots s'ils signalent à tort (un faux signalement = une ligne de commentaire dans le robot, pas une suppression du contrôle).
 - [ ] Cohérence (passage local du 15/12 sur 300 fiches) : 16 doublons probables GeoNames (Kentron AM à 0,1 km, Alajärvi FI, Bristol US,
