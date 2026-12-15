@@ -4,6 +4,28 @@
 > **RÈGLE PERMANENTE (Pablo, 08/12/2026) : toute donnée du site doit être LISIBLE ET TROUVABLE** : affichée sur la fiche de la ville (ou une page dédiée) et accessible par la recherche ou la boîte à questions (ex. « séismes près de Lisbonne », « quel temps faisait-il à Lyon le 3 mai 2010 »). Chaque séance vérifie que ce qu'elle ajoute se trouve ainsi, sinon elle ajoute la question ou le lien.
 
 
+## [ ] **Urgent** : itinéraires, cartes, rayon autour de l'hébergement, manger — demande de Pablo du 14/12
+Fait le 15/12 (séance 1) : static/visite.js (incontournables variés par notoriété, itinéraires ½ j / 1 / 2 / 3 jours à pied avec
+midi, soir, minutes de marche, carte Leaflet + OSM, cases « fait », partage ; « Autour de moi » position / point sur la carte /
+nom de l'hôtel, 500 m à 5 km ; où manger + spécialités ; petites villes : balade + alentours + villes proches), branché dans la
+boîte à questions et en tête des onglets « À faire » et « Autour » ; build.py garde les lieux à voir par notoriété ;
+robot_specialites.py ; robot_osm VERSION_FILTRES 7 (églises, ponts, places notables). Reste (séance 2 du 15/12 à 10 h 13, puis Amélioration) :
+- [ ] Vérifier EN LIGNE après la publication (Prague, Paris, Kyoto, Sarlat, Biarritz) : « que faire en 2 jours à Prague » (doit
+  donner Horloge, Château, Pont Charles, Cathédrale Saint-Guy…), carte qui s'ouvre (jsdelivr + tile.openstreetmap.org), aucune erreur console.
+- [ ] Lancer le groupe « base » (Run workflow, groupes = base) puis vérifier journal/specialites.json (donnees-base) : attendu ≈ 150 pays ;
+  si la requête « plats » (P31/P279* Q746549) expire, la découper (une requête par continent ou seuil de sitelinks plus haut).
+- [ ] Robot Notoriété : nombre de Wikipédia (sitelinks) des lieux qui ont un identifiant Wikidata (API wbgetentities, 50 par
+  requête, par lots chaque nuit, historique gardé) → champ « n » des lieux (déjà lu par build.py notoriete() et visite.js note()).
+- [ ] Spécialités régionales ou de la ville (Wikidata P1071 lieu d'origine / P131) en plus du pays ; plats signalés par le texte
+  Wikivoyage « Manger » de la ville (textes.json.gz) ; mettre en avant les restaurants dont la cuisine est celle d'un plat cité.
+- [ ] Rues et promenades célèbres (highway=pedestrian avec wikidata, regroupées par identifiant Wikidata : une rue = plusieurs tronçons).
+- [ ] Après le retraitement OSM (≈ 1 semaine) : vérifier que Staroměstské náměstí, Karlův most, Týn apparaissent dans lieux.json.gz de Prague.
+- [ ] Horaires OSM affichés bruts dans les étapes (« Mo-Su 09:00-17:00 ») : réutiliser heuresFr() de questions.js ; dire « ouvert maintenant ».
+- [ ] Villes étalées (Kyoto 10 km le jour 1, Biarritz 7 km) : proposer le transport (métro, bus) entre deux secteurs, limiter un jour à 4 km si possible.
+- [ ] Itinéraire depuis l'hébergement : partir du point choisi dans « Autour de moi » ; idée « par mauvais temps » (musées, cafés) et « avec enfants ».
+- [ ] Lisbonne et fiches rédigées à la main : vérifier que la section « Itinéraires et incontournables » apparaît (besoin de donnees.json.gz).
+- [ ] Questions de « tests/questions.json » (7 nouvelles) : vérifier qu'elles passent au robot testeur du lendemain.
+
 ## [ ] **Contrôles automatiques — À LIRE EN PRIORITÉ par chaque séance Amélioration** (demande de Pablo du 14/12 à 20 h 12)
 Quatre robots gratuits vérifient le site EN LIGNE en continu (créés le 15/12, sans IA ni appel payant). **Avant toute autre chose, ouvrir
 le sommaire https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/README.md**, corriger à la source les 🔴 graves

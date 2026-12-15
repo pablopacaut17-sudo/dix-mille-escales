@@ -2,6 +2,31 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 15 décembre 2026 (séance 1 sur 2, chantier PRIORITAIRE « itinéraires, cartes, autour de l'hébergement, manger », demande de Pablo du 14/12 à 20 h 09)
+- Diagnostic (vraies données de Prague, Paris, Kyoto, Annecy, Sarlat, Biarritz lues sur espace2/espace3 ; rendu local, Chromium 390 px) :
+  « que faire en 2 jours à Prague » donnait Central Gallery, DOX, Chlupáčovo muzeum, Czech Beer Museum… Causes : (1) build.py gardait et
+  montrait les lieux « les plus renseignés » (nombre de champs OSM : horaires, site, téléphone), donc d'abord les musées ; (2) programme()
+  reprenait cet ordre ; (3) les églises, ponts et places ne sont pas collectés par robot_osm (Pont Charles et Horloge n'existent que par
+  leur étiquette « attraction ») ; (4) 260 « Mémorial » sur 600 lieux à voir à Prague = pavés de mémoire ; (5) petites villes : 15 lieux à voir au plus.
+- AVANT (Prague, 2 jours) : 8 étapes, 7 musées et une galerie. APRÈS : Jour 1 « autour de Vieille Ville » Musée national, Palais Kounický,
+  Horloge astronomique, déjeuner au Café U Týna (cuisine régionale, 100 m), Pont Charles, Château, Cathédrale Saint-Guy, dîner et un verre ;
+  Jour 2 « autour de Malá Strana » Hôtel de ville, Klementinum, Mur Lennon, Tour de Petřín, Monastère de Strahov… (2 musées sur 12 étapes).
+  Incontournables : Horloge, Château, Cathédrale Saint-Guy, Pont Charles, Musée national, Mur Lennon, Petřín, Strahov.
+- Nouveau static/visite.js (chargé à la demande, ≈ 40 Ko) : familles de lieux (type puis nom dans la langue du pays), note de notoriété,
+  itinéraires ½ j / 1 / 2 / 3 jours (germes éloignés, regroupement à pied, ordre qui fait le moins marcher, au plus 1 musée par demi-journée),
+  midi / soir avec restaurants proches (cuisine locale d'abord) et un verre, minutes de marche, carte Leaflet + tuiles OSM au clic (étapes
+  numérotées, tracé), lien « Ouvrir dans mon application de cartes », cases « fait » (localStorage), défis et anecdotes, partage ;
+  « Autour de moi » (position, point touché sur la carte, nom de l'hôtel cherché dans la fiche ; 500 m, 1, 2, 5 km ; rien d'envoyé à un tiers) ;
+  où manger (spécialités, cuisine locale, restaurants, marchés, cafés, bars) ; petites villes : balade + alentours + villes proches.
+- Branché : boîte à questions (« que faire en 2 jours / une journée / une demi-journée », « incontournables », « que voir / que faire »,
+  « où manger », « spécialités à goûter », « autour de mon hôtel / BnB / de moi ») ; fiches : « Itinéraires et incontournables » en tête de
+  « À faire », nouveau « Autour de moi » en tête de « Autour ». Bug corrigé au passage : « Où manger à Biarritz » ouvrait Munger (Inde).
+- Données : build.py notoriete() (ordre des lieux à voir gardés et affichés), 25 lieux à voir au lieu de 15 pour les petites villes ;
+  robot_specialites.py (Wikidata CC0, groupe base, hebdomadaire) → specialites.json.gz ; robot_osm VERSION_FILTRES 7 : lieux de culte, ponts,
+  places, tours, palais, remparts notables (Wikidata ou protection), plaques et pavés sans Wikidata écartés.
+- Tests : build --limite 12 (démo + vraies données des 6 villes), node --check, robot_specialites --demo, normaliser() sur cas fabriqués,
+  Chromium 390 px et 1280 px : 13 questions, 7 cas tests/questions.json OK, carte et marqueurs, aucune erreur JavaScript, pas de défilement horizontal.
+
 ## 15 décembre 2026 (matin, chantier PRIORITAIRE « contrôles automatiques », demande de Pablo du 14/12 à 20 h 12)
 - Quatre robots de contrôle gratuits (Python, sans IA ni appel payant), chacun avec un essai `--demo` (pages ou données fabriquées avec des défauts : chaque contrôle doit trouver le sien, vérifié avant chaque passage), programmés à des minutes décalées et relançables (surveillés par le battement) :
   - **Explorateur** (controle-explorateur.yml, toutes les 3 h) : Chromium sur téléphone 390 px et sur ordinateur ; accueil, destinations, outils (itinéraire Lyon → Marseille → Nice, où partir, comparer, trajets), une page pays et 8 fiches tournantes ; clique chaque onglet, section repliable, carte interactive, « Autour de moi » (position simulée au centre de la ville), boutons et liens internes ; relève erreurs JavaScript, requêtes en échec, fiches qui ne s'ouvrent pas, blocs vides, chargements sans fin, undefined / NaN / null / [object Object], débordement horizontal.
