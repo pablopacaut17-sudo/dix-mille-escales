@@ -1,10 +1,10 @@
-# Cohérence des données — 15/12/2026 16:20 UTC
+# Cohérence des données — 15/12/2026 21:33 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7918 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8129 distances de lieux.
 
-Villes contrôlées : manoel-emidio-br, beira-mz, monrovia-lr, brooklyn-us, kounahiri-ci, madrid-centro-es, townsville-au, elizabethtown-us, tubarao-br, baotou-cn, brisbane-au, matanzas-cu, malayer-ir, lima-pe, shamkhal-termen-ru, saint-petersbourg-ru, kallaroo-au, manyue-cn, pilao-arcado-br, chitato-ao, abobo-ci, calgary-ca, midrand-za, riga-lv, wollongong-au, fairfield-us-4834157, caucaia-br, yiwu-cn, perth-au, portmore-jm, raurkela-industrial-township-in, cordoba-ar, liffre-fr, varsovie-pl, maudsland-au, bakhtiarpur-in, jatoba-br, bata-gq, abuja-ng, mexicali-mx, ain-sefra-dz, ternopil-ua, hamilton-nz, swissvale-us, san-fernando-de-apure-ve, gwangju-kr, sydney-au, tri-cities-us, bunkyo-jp, sao-paulo-br, gataia-ro, sofia-bg, takanini-nz, lar-in, guamare-br, koumassi-ci, antananarivo-mg, la-havane-cu, zeale-ci, reggio-calabria-it, hobart-au, south-monroe-us, riohacha-co, makkah-sa, adelaide-au, bushwick-us, ungaran-id, callao-pe, begijnendijk-be, oslo-no, palm-beach-au, al-qaim-iq, bragado-ar, nsukka-ng, harare-zw, toronto-ca, apprompron-ci, orsha-by, dunedin-nz, quiroga-mx …
+Villes contrôlées : belem-br, sidi-slimane-ma, santana-do-mundau-br, geelong-au, katmandou-np, nouakchott-mr, lille-fr, maragheh-ir, marsabit-ke, koln-de, point-vernon-au, managua-ni, san-simon-ph, badenstedt-de, tijuana-mx, riacho-fundo-ii-br, greenville-us-4695066, adelaide-au, curitiba-br, divo-ci, san-juan-pe, port-moresby-pg, bien-hoa-vn, yaounde-cm, arhus-dk, qom-ir, xilembene-mz, novosibirsk-ru, ferntree-gully-au, tepic-mx, kharkhari-in, chesma-ru, la-havane-cu, aparecida-de-goiania-br, morris-park-us, perth-au, la-paz-bo, athlone-za, monte-alegre-do-piaui-br, city-of-port-phillip-au, teni-in, giza-eg, novomoskovsk-ru, gumi-kr, igbeti-ng, moscou-ru, harris-park-au, elgin-us, haboro-jp, reigate-gb, gustavo-adolfo-madero-mx, santa-anita-los-ficus-pe, tobarito-mx, melbourne-au, guarulhos-br, surulere-ng, llanquihue-cl, manukau-city-nz, fuzhou-cn, le-cap-za, bergen-no, shangluo-cn, belleville-ci-12688221, chelyabinsk-ru, salisbury-east-au, pembroke-pines-us, darya-khan-marri-pk, sharhorod-ua, santiago-de-los-caballeros-do, los-puertos-de-altagracia-ve, bridgeton-us-4378391, auckland-nz, arequipa-pe, gombe-ng, sepetiba-br, wollongong-au, yichang-cn, pikine-sn, nou-barris-es, mingaladon-mm …
 
-## 🟡 À surveiller (11)
+## 🟡 À surveiller (7)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -14,14 +14,6 @@ Villes contrôlées : manoel-emidio-br, beira-mz, monrovia-lr, brooklyn-us, koun
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
-
-### Adresse d'une autre ville (code postal d'un autre département) (3)
-- **Paris 12 Reuilly (FR, paris-12-reuilly-fr)** : manger « Chez Marwan » : code postal 94200 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
-
-### Lieu très loin de la ville (1)
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
