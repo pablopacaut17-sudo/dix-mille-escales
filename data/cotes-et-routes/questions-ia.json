@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 5.8262,
+ "depense_cumulee": 6.2848,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -308,15 +308,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-15",
+   "reponses": 62,
+   "dont_visiteurs": 0,
+   "jetons_entree": 50780,
+   "jetons_sortie": 81572,
+   "cout_estime": 0.4586,
+   "detail": {
+    "questions_proposees": 63,
+    "trop_courtes": 0,
+    "militaire": 1,
+    "doublons": 0,
+    "sans_article": 29,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 17,
+ "rubrique_suivante": 44,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-14",
- "total_reponses": 933,
- "dernier_fichier": "qr-2026-12-14.json",
+ "maj": "2026-12-15",
+ "total_reponses": 995,
+ "dernier_fichier": "qr-2026-12-15.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -688,6 +706,33 @@
   "Aéroport de Madère",
   "Aéroport international de Dubaï",
   "FedEx",
-  "United Parcel Service"
+  "United Parcel Service",
+  "Bec de bord d'attaque",
+  "Saab Double Eagle",
+  "Airbus A320neo",
+  "Bombardier Aéronautique",
+  "Cessna",
+  "Piper Aircraft",
+  "Cathay Pacific",
+  "METAR",
+  "Navigation inertielle",
+  "Loxodromie",
+  "Élisa Deroche",
+  "Lockheed L-1011 TriStar",
+  "Parapente",
+  "Hélium",
+  "Zeppelin NT",
+  "Taxe de solidarité sur les billets d'avion",
+  "Cumulus",
+  "Cirrus",
+  "Tropopause",
+  "Parhélie",
+  "Pollution lumineuse",
+  "Certificat de navigabilité",
+  "Aéroport de Nice-Côte d'Azur",
+  "Musée de l'Air et de l'Espace",
+  "Droit aérien",
+  "Carte d'embarquement",
+  "Billet d'avion"
  ]
 }
