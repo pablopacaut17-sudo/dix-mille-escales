@@ -1,0 +1,38 @@
+name: "Robot de contrôle : vitesse et accessibilité"
+
+# 15/12/2026 (Pablo : « il faut absolument créer plusieurs robots qui contrôlent comment se porte le site ») :
+# ce robot mesure le poids et le temps de chargement des pages sur téléphone, le contraste des textes, la taille des boutons, les images et champs sans étiquette.
+# Rythme : deux fois par jour (5 h 26 et 17 h 26 UTC). Gratuit, sans IA ni appel payant. Rapport lisible : branche « controles », dossier controles/vitesse/
+# (dernier.md + un rapport daté par passage, historique gardé) ; problèmes graves dans controles/graves.json (lu par la
+# veille) ; issue GitHub « Robot de contrôle : … » ouverte s'il y a quelque chose à corriger, fermée quand tout va bien.
+# Surveillé par le battement (battement.yml) : « schedule » + « workflow_dispatch ».
+
+on:
+  schedule:
+    - cron: "26 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      villes: { description: "Taille de l'échantillon", required: false, default: "6" }
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: { group: controle-vitesse, cancel-in-progress: false }
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Navigateur
+        run: pip install -q playwright && python3 -m playwright install --with-deps chromium
+      - name: Essai du robot sur un jeu fabriqué (chaque contrôle doit trouver son erreur)
+        run: python3 robots/robot_vitesse.py --demo
+      - name: Contrôler le site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 robots/robot_vitesse.py --villes ${{ inputs.villes || 6 }}

@@ -1,0 +1,38 @@
+name: "Robot de contrôle : explorateur du site (téléphone et ordinateur)"
+
+# 15/12/2026 (Pablo : « il faut absolument créer plusieurs robots qui contrôlent comment se porte le site ») :
+# ce robot visite le site en ligne sur téléphone (390 px) et ordinateur, clique chaque onglet, section repliable, carte, « Autour de moi », bouton et lien ; échantillon tournant de fiches.
+# Rythme : toutes les 3 h, à :37. Gratuit, sans IA ni appel payant. Rapport lisible : branche « controles », dossier controles/explorateur/
+# (dernier.md + un rapport daté par passage, historique gardé) ; problèmes graves dans controles/graves.json (lu par la
+# veille) ; issue GitHub « Robot de contrôle : … » ouverte s'il y a quelque chose à corriger, fermée quand tout va bien.
+# Surveillé par le battement (battement.yml) : « schedule » + « workflow_dispatch ».
+
+on:
+  schedule:
+    - cron: "37 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      villes: { description: "Taille de l'échantillon", required: false, default: "8" }
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: { group: controle-explorateur, cancel-in-progress: false }
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Navigateur
+        run: pip install -q playwright && python3 -m playwright install --with-deps chromium
+      - name: Essai du robot sur un jeu fabriqué (chaque contrôle doit trouver son erreur)
+        run: python3 robots/robot_explorateur.py --demo
+      - name: Contrôler le site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 robots/robot_explorateur.py --villes ${{ inputs.villes || 8 }}
