@@ -80,7 +80,7 @@ thead th{font-weight:600;color:var(--muted);font-size:.84rem}
 .hero-photo{margin:1.4rem 0 0;border-radius:16px;overflow:hidden;background:var(--soft);position:relative}
 .hero-photo img{display:block;width:100%;height:clamp(220px,42vw,480px);object-fit:cover}
 .hero-photo figcaption{position:absolute;right:.6rem;bottom:.5rem;font-family:var(--display);font-size:.72rem;background:rgba(18,49,59,.72);color:#fff;padding:.15rem .5rem;border-radius:6px;max-width:80%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hero-photo figcaption a{color:#fff}
+.hero-photo figcaption a{color:#fff;display:inline-block;min-height:24px;line-height:24px}  /* crédit photo touchable au doigt (24 px, robot Vitesse, 15/12/2026) */
 .blason{height:.8em;width:auto;vertical-align:-.05em;margin-right:.18em}
 .sommaire{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:2rem}
 .sommaire a{font-family:var(--display);font-size:.88rem;padding:.3rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none}
@@ -222,7 +222,7 @@ td.num{font-weight:600;white-space:nowrap}
 .galerie figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .galerie img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .galerie figcaption{padding:.5rem .7rem;font-family:var(--display);font-size:.85rem}
-.galerie figcaption a{font-size:.72rem;color:var(--muted)}
+.galerie figcaption a{font-size:.72rem;color:var(--muted);display:inline-block;min-height:24px;line-height:24px}
 .carac{font-family:var(--display);font-size:.84rem;color:var(--sea)}
 .histoire{margin:.3rem 0}.histoire summary{cursor:pointer;font-family:var(--display);font-size:.86rem;color:var(--sea)}
 .histoire p{font-size:.9rem;margin:.3rem 0}

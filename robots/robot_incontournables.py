@@ -99,11 +99,29 @@ def exclu(cl):
     return bool(EXCLUS.search(GARDES.sub(" ", cl)))
 
 
+# Diagnostic du 15/12/2026 depuis GitHub (Prague, Kyoto) : sans liste positive, des États historiques (Tchécoslovaquie,
+# royaume de Bohême), régions (Bohême-Centrale), événements (fusillade, insurrection, championnats), métros et entreprises
+# passaient. Désormais : exclus d'office ci-dessous, et il faut une classe de visite (TYPES) ou de bâtiment.
+EVENEMENTS = re.compile(
+    r"(état historique|historical (country|state)|ancien pays|royaume|kingdom|duché|duchy|empire|protectorat|république|republic|"
+    r"état satellite|kraj|canton|bourg|oblast|métro|metro\b|subway|underground|opération|rébellion|révolte|insurrection|guerre|"
+    r"\bwar\b|coup d'état|incendie|meurtre|fusillade|shooting|attaque|saison sportive|championnat|championship|tournoi|"
+    r"procession|mouvement|movement|patrimoine culturel|développeur|developer|studio|maison de disques|label|"
+    r"série|groupe de musique|band\b|festival|matsuri)", re.I)
+VISITE = re.compile("|".join(m for m, _ in TYPES) + r"|attraction touristique|tourist attraction|bâtiment|building|édifice|"
+                    r"structure|complexe|maison|house|villa|manoir|site\b|ensemble architectural|vestige|grotte|cave|cascade|"
+                    r"waterfall|lac\b|lake|île|island|volcan|volcano|gratte-ciel|skyscraper|planétarium|observatoire", re.I)
+
+
 def garde(classes):
-    """Vrai si le lieu est une visite : aucune classe exclue, ou au moins une classe de visite sûre."""
+    """Vrai si le lieu est une visite : une classe de visite sûre, ou une classe de visite / de bâtiment sans classe exclue."""
     if not classes:
         return False
-    return any(SURS.search(x) for x in classes) or not any(exclu(x) for x in classes)
+    if any(SURS.search(x) for x in classes):
+        return True
+    if any(exclu(x) or EVENEMENTS.search(x) for x in classes):
+        return False
+    return any(VISITE.search(x) for x in classes)
 
 
 def type_de(classes):

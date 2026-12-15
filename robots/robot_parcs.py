@@ -33,10 +33,12 @@ REQUETE = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art WHERE {
   OPTIONAL { ?art schema:about ?p ; schema:isPartOf <https://fr.wikipedia.org/> }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }"""
+# 15/12/2026, diagnostic depuis GitHub : Q174782 est la « place » (square), pas le parc naturel régional (Place de la Concorde et
+# Arènes d'Arles sortaient « parcs régionaux ») : la classe est désormais trouvée par son libellé français exact.
 # Parcs naturels régionaux et réserves naturelles (15/12/2026 au soir, idée du 14/12) : mêmes champs, avec au moins un
 # article dans une Wikipédia (les petites réserves sans article ne sont pas des buts de sortie). Gardés dans « autres ».
 AUTRES = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art ?g WHERE {
-  VALUES (?classe ?g) { (wd:Q174782 "regional") (wd:Q179049 "reserve") }
+  { ?classe rdfs:label "parc naturel régional"@fr . BIND("regional" AS ?g) } UNION { VALUES ?classe { wd:Q179049 } BIND("reserve" AS ?g) }
   { ?p wdt:P31 ?classe } UNION { ?p wdt:P31 ?t . ?t wdt:P279 ?classe }
   ?p wdt:P625 ?c ; wikibase:sitelinks ?sl . FILTER(?sl >= 1)
   FILTER NOT EXISTS { ?p wdt:P576 [] }

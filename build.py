@@ -1182,6 +1182,8 @@ def specialites_locales(v):
         SPEC_LOCALES = {}
         for q, e in ((lire("specialites.json", {}) or {}).get("locales") or {}).items():
             for lieu, la, lo, aire in e.get("origines") or []:
+                if aire > 50000:
+                    continue  # Belgique, Maghreb, Québec… : un pays ou une grande région, déjà couverts par les spécialités du pays
                 SPEC_LOCALES.setdefault((int(la // 1), int(lo // 1)), []).append((la, lo, aire, lieu, q, e))
         print(f"Spécialités régionales : {sum(len(x) for x in SPEC_LOCALES.values())} lieux d'origine.")
     if not SPEC_LOCALES:
@@ -1195,7 +1197,7 @@ def specialites_locales(v):
                     continue
                 d_ = dist((v["lat"], v["lon"]), (la, lo))
                 ville_ = 0 < aire < 2000
-                if d_ <= (30 if ville_ or not aire else 150):
+                if d_ <= (30 if ville_ else 15 if not aire else 150):  # superficie inconnue (« Chine », « Europe centrale ») : 15 km seulement
                     vus.add(q)
                     res.append((0 if ville_ and d_ <= 30 else 1, -(e.get("n") or 0), {"nom": e["nom"], "lieu": lieu,
                                 **({"desc": e["desc"]} if e.get("desc") else {}), **({"ici": 1} if ville_ and d_ <= 15 else {})}))
