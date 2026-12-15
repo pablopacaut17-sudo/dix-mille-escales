@@ -89,7 +89,8 @@ def construire(villes, anciennes):
 # Langues : GeoNames liste les langues parlées, même très minoritaires (Qatar « arabe, espagnol », Argentine « espagnol,
 # anglais, italien »), et l'Afrique du Sud y perdait l'anglais. On prend les langues officielles du CLDR (Unicode),
 # complétées à la main là où le CLDR n'en garde qu'une sur plusieurs (chasseur d'erreurs, 28/11/2026).
-LANGUES_MAIN = {"ZA": ["anglais", "zoulou", "xhosa", "afrikaans"], "MA": ["arabe", "amazighe"], "DZ": ["arabe", "amazighe"]}
+LANGUES_MAIN = {"ZA": ["anglais", "zoulou", "xhosa", "afrikaans"], "MA": ["arabe", "amazighe"], "DZ": ["arabe", "amazighe"],
+                "NZ": ["anglais", "maori"]}  # 15/12/2026 (robot Cohérence) : le CLDR ne garde que le maori, l'anglais est la langue de fait
 
 
 def langues_officielles(cc, fr):
