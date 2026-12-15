@@ -977,8 +977,25 @@ def finir_phrase(t):
     m = re.match(r"^(.*[.!?»])\s+[^.!?»]*$", t, re.S)
     return m.group(1) if m and len(m.group(1)) >= 80 else t + "."
 
+NOTORIETE = None  # {Q: [nombre de Wikipédia, date]} : robot_notoriete.py (15/12/2026)
+
+
 def lieux_ville(chemins):
     """Lit et fusionne les fichiers de lieux d'une ville (plusieurs robots ou régions peuvent l'avoir servie)."""
+    global NOTORIETE
+    if NOTORIETE is None:
+        NOTORIETE = (lire("notoriete.json", {}) or {}).get("lieux") or {}
+        print(f"Notoriété des lieux (nombre de Wikipédia) : {len(NOTORIETE)} identifiants.")
+    res = _lieux_ville(chemins)
+    if res and NOTORIETE:
+        for x in res.get("lieux", []):
+            n_ = NOTORIETE.get(x.get("wikidata") or "")
+            if n_ and n_[0]:
+                x["n"] = n_[0]
+    return res
+
+
+def _lieux_ville(chemins):
     if not chemins:
         return None
     res = None
