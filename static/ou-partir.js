@@ -22,6 +22,7 @@
         if (env === 'ski' && !v.ski) return false;
         if (env === 'culture' && v.culture < 5) return false;
         if (env === 'nature' && v.nature < 3) return false;
+        if (env === 'gastronomie' && (v.manger || 0) < 150) return false;
         if (budget === 'petit' && !(p.cout && p.cout < 0.6)) return false;
         if (budget === 'moyen' && !(p.cout && p.cout < 0.9)) return false;
         if (sansVisa) { var vi = (p.visa || {})['Passeport français'] || ''; if (!/Sans visa|Libre circulation|Ressortissants/.test(vi)) return false; }
@@ -48,4 +49,11 @@
     }).catch(function () { res.innerHTML = '<p class="o-alerte">Les données n’ont pas pu être chargées.</p>'; });
   }
   f.addEventListener('submit', chercher);
+  // Liens directs depuis l'accueil (« Par envie », « Où partir ce mois-ci ? ») : ?envie=plage&mois=6&budget=petit&visa=1&taille=grandes&auto=1
+  try {
+    var P = new URLSearchParams(location.search), regler = function (id, v) { var el = f.querySelector(id); if (el && v != null && [].some.call(el.options || [], function (o) { return o.value === v; })) el.value = v; };
+    regler('#op-envie', P.get('envie')); regler('#op-mois', P.get('mois')); regler('#op-budget', P.get('budget')); regler('#op-taille', P.get('taille')); regler('#op-cont', P.get('cont'));
+    if (P.get('visa') === '1') f.querySelector('#op-visa').checked = true;
+    if (P.get('auto') === '1') chercher();
+  } catch (e) {}
 })();

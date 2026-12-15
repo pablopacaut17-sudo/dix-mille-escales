@@ -160,6 +160,35 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
 .sk{display:block;height:14px;margin:10px 0;border-radius:12px;background:linear-gradient(90deg,var(--soft,#E2ECE9) 0,var(--surface,#fff) 50%,var(--soft,#E2ECE9) 100%);background-size:200% 100%;animation:sk 1.2s infinite linear}.sk.l{width:60%}.sk.c{width:85%}.sk.b{height:90px}
 @media (prefers-reduced-motion:reduce){.sk{animation:none}}
 
+/* ===== Raccourcis et envies (15/12/2026) ===== */
+.raccourcis{max-width:620px;margin-top:1rem}
+.rc-titre{font-family:var(--display);font-size:.85rem;font-weight:600;color:var(--muted);margin:.7rem 0 .35rem;text-transform:uppercase;letter-spacing:.04em}
+.rc-villes{display:flex;flex-wrap:wrap;gap:.45rem}
+.rc-villes:empty{display:none}
+.rc-villes a,.rc-villes button{font-family:var(--display);font-size:.95rem;font-weight:600;padding:.5rem .95rem;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;cursor:pointer}
+.rc-villes a:hover,.rc-villes button:hover{border-color:var(--sea)}
+.rc-villes small{font-weight:400;color:var(--muted);margin-left:.35rem}
+.envies{margin-top:2rem}
+.envies h2{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.025em;margin:0 0 .8rem}
+.env-grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem}
+.env-grille a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;text-decoration:none;color:var(--ink);min-height:44px}
+.env-grille a:hover{border-color:var(--sea)}
+.env-grille span{font-size:1.5rem;line-height:1}
+.env-grille b{display:block;font-family:var(--display);font-size:1.05rem;margin-top:.3rem}
+.env-grille small{display:block;font-family:var(--display);font-size:.88rem;color:var(--muted);line-height:1.35}
+@media (min-width:1050px){#carte.hero>.raccourcis{grid-column:1}#carte.hero>.questions{grid-row:1 / span 4}#carte.hero>.envies{grid-column:1 / -1}}
+@media (max-width:700px){
+  .hero{padding-top:1.2rem}
+  .hero h1{font-size:clamp(2rem,9.5vw,2.6rem);line-height:1}
+  .hero .sub{font-size:1rem;margin-top:.6rem}
+  .finder{margin-top:1rem}
+  .finder input{font-size:1.1rem;min-height:56px}
+  .rc-villes.defile{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-1.25rem;padding-right:1.25rem}
+  .rc-villes.defile::-webkit-scrollbar{display:none}
+  .rc-villes a,.rc-villes button{flex:0 0 auto}
+  .env-grille{grid-template-columns:1fr 1fr}
+}
+
 /* ===== Confort de lecture sur téléphone (09/12/2026) =====
    Textes secondaires à 14 px au moins, cibles tactiles de 44 px (boutons, pastilles, sommaires, liens de liste),
    interlignage plus aéré. « html body » passe devant les styles ajoutés ensuite par les scripts (onglets.js). */
@@ -202,6 +231,14 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
       <p class="hint" id="hint">Une ville (Lisbonne, Osaka, Tombouctou…) ou directement une question (« Quand partir à Bali ? »).</p>
     </div>
 
+    <!-- 15/12/2026 : raccourcis sous la recherche (demande de Pablo : trouver en quelques secondes) -->
+    <div class="raccourcis" id="raccourcis">
+      <p class="rc-titre">Populaires</p>
+      <div class="rc-villes defile"><a href="villes/paris-fr/">Paris</a><a href="villes/lisbonne-pt/">Lisbonne</a><a href="villes/rome-it/">Rome</a><a href="villes/barcelone-es/">Barcelone</a><a href="villes/londres-gb/">Londres</a><a href="villes/prague-cz/">Prague</a><a href="villes/amsterdam-nl/">Amsterdam</a><a href="villes/marrakech-ma/">Marrakech</a><a href="villes/new-york-us/">New York</a><a href="villes/tokyo-jp/">Tokyo</a></div>
+      <p class="rc-titre">Près de vous et du moment</p>
+      <div class="rc-villes"><button type="button" id="rc-proche">📍 Villes près de moi</button><a id="rc-moment" href="ou-partir/?auto=1">☀️ Où partir ce mois-ci ?</a></div>
+      <div class="rc-villes" id="rc-proches" aria-live="polite"></div>
+    </div>
     <section class="questions" id="questions" aria-labelledby="q-titre">
       <h2 id="q-titre">Posez une question sur n’importe quelle ville</h2>
       <form class="q-form" onsubmit="return false"><label for="question" class="vh">Votre question</label>
@@ -210,6 +247,19 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
       <div class="q-sugg"></div><div class="q-rep" aria-live="polite"></div>
     </section>
 
+    <section class="envies" id="envies" aria-labelledby="env-titre">
+      <h2 id="env-titre">Par envie</h2>
+      <div class="env-grille">
+        <a href="ou-partir/?envie=culture&amp;taille=grandes&amp;auto=1"><span aria-hidden="true">🏛️</span><b>City-break</b><small>grandes villes et monuments</small></a>
+        <a href="ou-partir/?envie=plage&amp;auto=1"><span aria-hidden="true">🏖️</span><b>Plage</b><small>soleil et bord de mer</small></a>
+        <a href="ou-partir/?envie=nature&amp;auto=1"><span aria-hidden="true">🌲</span><b>Nature</b><small>parcs et grands espaces</small></a>
+        <a href="ou-partir/?envie=gastronomie&amp;auto=1"><span aria-hidden="true">🍽️</span><b>Gastronomie</b><small>les villes où l’on mange bien</small></a>
+        <a href="ou-partir/?envie=culture&amp;auto=1"><span aria-hidden="true">🎭</span><b>Culture</b><small>musées et patrimoine</small></a>
+        <a href="ou-partir/?envie=ski&amp;auto=1"><span aria-hidden="true">⛷️</span><b>Montagne et ski</b><small>stations et altitude</small></a>
+        <a href="ou-partir/?budget=petit&amp;auto=1"><span aria-hidden="true">💶</span><b>Petit budget</b><small>bien moins cher que la France</small></a>
+        <a href="ou-partir/?visa=1&amp;auto=1"><span aria-hidden="true">🛂</span><b>Sans visa</b><small>passeport français</small></a>
+      </div>
+    </section>
     <div class="compteur" aria-label="Compteur de données">
       <p class="cpt-n"><span id="cpt" data-total="__INFOS__">__INFOS__</span></p>
       <p class="cpt-l">informations dans le guide, mises à jour chaque nuit par nos robots</p>
@@ -432,6 +482,24 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
   if(matchMedia('(prefers-reduced-motion:reduce)').matches||!n){el.textContent=f.format(n);return;}
   var t0=null;function pas(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-p,3);el.textContent=f.format(Math.round(n*e));if(p<1)requestAnimationFrame(pas);}
   el.textContent='0';requestAnimationFrame(pas);})();
+</script>
+<script>
+(function(){
+  var MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],m=new Date().getMonth();
+  var mo=document.getElementById('rc-moment');if(mo){mo.textContent='☀️ Où partir en '+MOIS[m]+' ?';mo.href='ou-partir/?mois='+m+'&auto=1';}
+  var b=document.getElementById('rc-proche'),z=document.getElementById('rc-proches');if(!b||!z||!navigator.geolocation){if(b)b.remove();return;}
+  function km(a,b,c,d){var r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2);return 12742*Math.asin(Math.sqrt(x*x+Math.cos(a*r)*Math.cos(c*r)*y*y));}
+  b.addEventListener('click',function(){
+    z.innerHTML='<span class="sk l" style="width:240px"></span>';
+    navigator.geolocation.getCurrentPosition(function(p){
+      fetch('static/accueil.json?v=__DATAV__').then(function(r){return r.json();}).then(function(J){
+        var la=p.coords.latitude,lo=p.coords.longitude;
+        var l=(J.c||[]).filter(function(v){return v[4]>=50000;}).map(function(v){return [km(la,lo,v[2],v[3]),v];}).sort(function(a,b){return a[0]-b[0];}).slice(0,8);
+        z.innerHTML=l.map(function(x){return '<a href="villes/'+x[1][8]+'/">'+x[1][0].replace(/</g,'&lt;')+'<small>'+Math.round(x[0])+' km</small></a>';}).join('');
+      }).catch(function(){z.innerHTML='<small>Liste des villes indisponible, réessayez.</small>';});
+    },function(){z.innerHTML='<small>Position refusée ou indisponible : cherchez votre ville ci-dessus.</small>';},{timeout:10000,maximumAge:600000});
+  });
+})();
 </script>
 <script src="static/questions.js"></script>
 <script src="static/langue.js"></script>
