@@ -57,7 +57,10 @@ def classes_regionales():
         res = json.loads(brut or "{}").get("search") or []
     except ValueError:
         return []
-    return [x["id"] for x in res if (x.get("label") or "").strip().lower() == "parc naturel régional"]
+    ids = [x["id"] for x in res if (x.get("label") or "").strip().lower() in ("parc naturel régional", "parcs naturels régionaux")]
+    if not ids:  # libellé un peu différent : premier résultat dont le libellé ou la description parle de parc naturel régional
+        ids = [x["id"] for x in res if "parc naturel régional" in ((x.get("label") or "") + " " + (x.get("description") or "")).lower()][:1]
+    return ids
 AUTRES = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art ?g WHERE {
   %s
   ?p wdt:P625 ?c ; wikibase:sitelinks ?sl . FILTER(?sl >= 1)
