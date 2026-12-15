@@ -4,6 +4,30 @@
 > **RÈGLE PERMANENTE (Pablo, 08/12/2026) : toute donnée du site doit être LISIBLE ET TROUVABLE** : affichée sur la fiche de la ville (ou une page dédiée) et accessible par la recherche ou la boîte à questions (ex. « séismes près de Lisbonne », « quel temps faisait-il à Lyon le 3 mai 2010 »). Chaque séance vérifie que ce qu'elle ajoute se trouve ainsi, sinon elle ajoute la question ou le lien.
 
 
+## [ ] **Contrôles automatiques — À LIRE EN PRIORITÉ par chaque séance Amélioration** (demande de Pablo du 14/12 à 20 h 12)
+Quatre robots gratuits vérifient le site EN LIGNE en continu (créés le 15/12, sans IA ni appel payant). **Avant toute autre chose, ouvrir
+le sommaire https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/README.md**, corriger à la source les 🔴 graves
+puis les 🟠 à corriger, et noter ce qui a été fait dans data/ameliorations.md. Issues « Robot de contrôle : … » (étiquette robot-controle).
+| Robot | Fichier | Rythme | Ce qu'il vérifie |
+|---|---|---|---|
+| Explorateur | controle-explorateur.yml, robots/robot_explorateur.py | toutes les 3 h (:37) | téléphone 390 px ET ordinateur : accueil, destinations, outils (itinéraire, où partir, comparer, trajets), une page pays, 8 fiches tournantes ; chaque onglet, section repliable, carte interactive, « Autour de moi » (position simulée), bouton (qui ne fait rien ?), lien interne (404) ; erreurs JavaScript, blocs vides, chargements sans fin, undefined / NaN / null / [object Object], débordement sur téléphone |
+| Questions-réponses | controle-questions.yml, robots/robot_questions_villes.py | toutes les 3 h (:13) | 22 questions de voyageur × 10 villes tournantes (≈ 1 700 par jour) : itinéraires 1/2/3 jours (variés, pas que des musées, étapes proches), incontournables, manger, spécialités, météo d'un mois (comparée au climat de la fiche), budget, transports, quartiers, sécurité, autour de l'hôtel, visa, monnaie, langue, aéroport, heure, habitants, quand partir, fériés, prises, urgences ; réponse qui ne parle pas de la ville, réponse générique |
+| Cohérence des données | controle-coherence.yml, robots/robot_coherence.py | toutes les 4 h (:52) | 69 441 villes : populations, doublons, adresses de pages en double, fuseau / pays, monnaie-langue-indicatif (table de référence) ; ≈ 250 fiches tournantes : mêmes valeurs que la liste, distance à Paris, distances et directions des lieux recalculées, villes proches, aéroports, climat (bornes, été du bon côté), météo passée, codes postaux d'un autre département, textes qui parlent d'une autre ville |
+| Vitesse et accessibilité | controle-vitesse.yml, robots/robot_vitesse.py | 5 h 26 et 17 h 26 UTC | poids et temps de chargement sur téléphone, contraste WCAG, boutons < 24 px, images sans alt, champs sans étiquette |
+Rapports : branche `controles`, dossier `controles/<robot>/` (dernier.md + un fichier daté par passage, 200 gardés), `controles/couverture.json`
+(villes déjà vues : la rotation prend d'abord les autres), `controles/graves.json` (pannes graves, tous robots). Chaque robot a `--demo`.
+- [ ] **Veille de Cotes & Routes** (à faire par une séance qui travaille sur cotes-et-routes, ce dépôt-ci n'y touche pas) : dans
+  `.github/workflows/veille.yml`, après le contrôle de la fiche de Chalon-sur-Saône, lire
+  `https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/controles/controles/graves.json` et, pour chaque robot de
+  `robots` dont `graves` n'est pas vide et dont `date` a moins de 8 h, ajouter à G :
+  `{'depot': 'dix-mille-escales', 'robot': 'Contrôle ' + nom + ' : ' + graves[0]['categorie'] + ' (' + graves[0]['ou'] + ')', 'depuis': date, 'echecs': len(graves), 'lien': rapport}`.
+  Ajouter aussi une alerte si `graves.json` a plus de 12 h (robots de contrôle arrêtés).
+- [ ] Premier passage (15/12, vers 6 h UTC) : lire les quatre rapports et les issues ouvertes, traiter les 🔴 puis les 🟠 ; régler les
+  seuils des robots s'ils signalent à tort (un faux signalement = une ligne de commentaire dans le robot, pas une suppression du contrôle).
+- [ ] Cohérence (passage local du 15/12 sur 300 fiches) : 16 doublons probables GeoNames (Kentron AM à 0,1 km, Alajärvi FI, Bristol US,
+  Bañga PH…) à fusionner dans robot_villes.py ; codes postaux d'un autre département (ibis et ibis Styles de Chalon-sur-Saône en 77100
+  au lieu de 71100 : code postal faux dans OpenStreetMap, à corriger dans data/corrections.json ou à la source OSM).
+
 ## [ ] **Urgent** : design et navigation — demande de Pablo du 14/12
 Fait le 15/12 (nuit) : fiches en 7 onglets fixes avec résumé et chiffres clés, « Autour de moi », rubriques repliables ; accueil avec villes populaires, près de moi, du moment et entrées par envie (voir le journal). Reste :
 - [ ] Vérifier sur le site EN LIGNE, sur un vrai téléphone (Prague, Paris, une petite ville) : barre d'onglets visible dès l'arrivée, aucun saut de mise en page, photo réelle (hauteur 180 px).
