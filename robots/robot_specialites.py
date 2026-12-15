@@ -32,12 +32,27 @@ GENRES = {"plats": ("Q746549", 4), "boissons": ("Q40050", 4)}
 FREQUENCE_JOURS = 7
 
 
-def interroger(classe, seuil):
-    brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": REQUETE % (classe, seuil), "format": "json"}), delai=60, timeout=300)
-    if not brut:
+CLASSES = "SELECT DISTINCT ?t WHERE { ?t wdt:P279* wd:%s }"
+PAR_LOT = """SELECT ?p ?cc ?pLabel ?desc ?sl WHERE {
+  VALUES ?t { %s }
+  ?p wdt:P31 ?t ; wikibase:sitelinks ?sl .
+  FILTER(?sl >= %d)
+  ?p wdt:P495 ?pays . ?pays wdt:P297 ?cc .
+  OPTIONAL { ?p schema:description ?desc FILTER(LANG(?desc) = "fr") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}"""
+
+
+def _sparql(q, timeout=300):
+    brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": q, "format": "json"}), delai=60, timeout=timeout)
+    try:
+        return json.loads(brut)["results"]["bindings"] if brut else None
+    except (ValueError, KeyError):
         return None
-    res = {}
-    for b in json.loads(brut)["results"]["bindings"]:
+
+
+def _lire(bindings, res):
+    for b in bindings:
         q = b["p"]["value"].rsplit("/", 1)[-1]
         nom = b.get("pLabel", {}).get("value", "")
         if not nom or nom == q:
@@ -46,7 +61,29 @@ def interroger(classe, seuil):
         e = res.setdefault(cc, {}).setdefault(q, {"nom": nom, "n": int(float(b["sl"]["value"]))})
         if b.get("desc"):
             e["desc"] = b["desc"]["value"][:140]
-    return res
+
+
+def interroger(classe, seuil):
+    """15/12/2026 : la requête d'un seul bloc (P31/P279*) dépassait le temps de Wikidata (erreur 500, trouvé par le robot
+    Explorateur : specialites.json.gz introuvable). On lit d'abord les sous-classes, puis les plats par lots de 250 classes."""
+    b = _sparql(REQUETE % (classe, seuil), timeout=120)
+    if b:
+        res = {}
+        _lire(b, res)
+        return res
+    cl = _sparql(CLASSES % classe)
+    if not cl:
+        return None
+    classes = sorted({x["t"]["value"].rsplit("/", 1)[-1] for x in cl})
+    print(f"  {len(classes)} sous-classes de {classe}, lecture par lots")
+    res, ok = {}, 0
+    for i in range(0, len(classes), 250):
+        lot = _sparql(PAR_LOT % (" ".join("wd:" + q for q in classes[i:i + 250]), seuil))
+        if lot is not None:
+            ok += 1
+            _lire(lot, res)
+        time.sleep(3)
+    return res if ok else None
 
 
 def demo():

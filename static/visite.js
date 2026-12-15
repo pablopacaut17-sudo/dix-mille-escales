@@ -294,7 +294,8 @@
       o.forEach(function (f, i) { if (i) h += marche(o[i - 1], f); h += ligneEtape(f, i + 1, d, lireStock(cleFait(d))); });
       h += '</ol>';
     } else h += '<p>Le guide ne recense pas encore de monument ni de musée dans ' + E(d.nom) + ' même. Flânez dans le centre, puis partez à la découverte des alentours :</p>';
-    var al = (d.alentours || []).filter(function (x) { return x.type !== 'Sentier de randonnée'; }).slice(0, 6);
+    // 15/12/2026 (robot Questions-réponses) : « une demi-journée ou une journée » : pas au-delà de 80 km (An Nuhūd proposait 163 km)
+    var al = (d.alentours || []).filter(function (x) { return x.type !== 'Sentier de randonnée' && !(x.km > 80); }).slice(0, 6);
     if (al.length) h += '<p><b>Aux alentours</b> (une demi-journée ou une journée) :</p><ul>' + al.map(function (x) { return '<li><b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + ', ' + virg(x.km) + ' km ' + E(x.direction || '') + (x.patrimoine_mondial ? ' · patrimoine mondial' : '') + '</li>'; }).join('') + '</ul>';
     var pr = (d.proches || []).slice(0, 5);
     if (pr.length) h += '<p><b>Villes proches</b> : ' + pr.map(function (p) { return '<a href="' + root + 'villes/' + E(p.slug) + '/">' + E(p.nom) + '</a> (' + p.km + ' km)'; }).join(', ') + '.</p>';
@@ -474,7 +475,7 @@
       var url = new URL(root + 'villes/' + p.d.slug + '/', location.href).href;
       t += '\n\n' + url + '#itineraires';
       if (navigator.share) navigator.share({ title: 'Itinéraire ' + aV(p.d.nom), text: t }).catch(function () {});
-      else if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { el.querySelector('[data-dv="partager"]').textContent = '✓ Copié : collez-le dans un message'; });
+      else (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { el.querySelector('[data-dv="partager"]').textContent = '✓ Copié : collez-le dans un message'; }, function () { window.prompt('Copiez cet itinéraire :', t.replace(/\n+/g, ' | ')); });
     },
     'autour-ouvrir': function (el, b) {
       var c = V.ctx[el.getAttribute('data-slug')]; if (!c) return;

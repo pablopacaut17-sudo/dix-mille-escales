@@ -43,7 +43,8 @@
     b.addEventListener('click', function () {
       var titre = document.title.split(' – ')[0];
       if (navigator.share) navigator.share({ title: titre, url: location.href.split('#')[0] }).catch(function () {});
-      else if (navigator.clipboard) navigator.clipboard.writeText(location.href.split('#')[0]).then(function () { b.textContent = 'Lien copié'; setTimeout(function () { b.textContent = 'Partager'; }, 2000); });
+      // 15/12/2026 (robot Explorateur) : si le navigateur refuse le presse-papiers, on affiche l'adresse au lieu d'une erreur silencieuse
+      else (navigator.clipboard ? navigator.clipboard.writeText(location.href.split('#')[0]) : Promise.reject()).then(function () { b.textContent = 'Lien copié'; setTimeout(function () { b.textContent = 'Partager'; }, 2000); }, function () { window.prompt('Copiez ce lien :', location.href.split('#')[0]); });
     });
     actions.appendChild(b);
   }

@@ -526,8 +526,8 @@ def specialites_site():
                 e[genre] = [{"nom": x["nom"], **({"desc": x["desc"]} if x.get("desc") else {})} for x in l]
         if e:
             res[cc] = e
-    if res:
-        ecrire_gz("specialites.json.gz", res)
+    # 15/12/2026 (robot Explorateur : 404 sur chaque fiche tant que robot_specialites n'a rien rapporté) : fichier toujours écrit, même vide
+    ecrire_gz("specialites.json.gz", res)
     print(f"Spécialités à goûter : {len(res)} pays.")
 
 

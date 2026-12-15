@@ -1133,10 +1133,17 @@
         + liste(S, function (i) { var c = d.climat[i]; return '<b>' + MOIS_AFF[i] + '</b> : ' + Math.round(c.tmax) + ' °C l’après-midi, ' + Math.round(c.tmin) + ' °C la nuit, ' + c.pluie_mm + ' mm de pluie'; })
         + lien(d, 'quand-partir', 'Voir le climat mois par mois');
     }
+    // 15/12/2026 (robot Questions-réponses : « quand partir » sans aucun mois pour les climats tropicaux) : les 3 mois les moins pluvieux
+    function moinsPluvieux(d) {
+      if (!Array.isArray(d.climat) || d.climat.length !== 12) return '';
+      var o = d.climat.map(function (c, i) { return [c && typeof c.pluie_mm === 'number' ? c.pluie_mm : 1e9, i]; }).sort(function (x, y) { return x[0] - y[0]; }).slice(0, 3);
+      if (o[0][0] >= 1e9) return '';
+      return 'Les mois les moins pluvieux : <b>' + o.sort(function (x, y) { return x[1] - y[1]; }).map(function (x) { return MOIS_AFF[x[1]] + ' (' + Math.round(x[0]) + ' mm)'; }).join(', ') + '</b>. ';
+    }
     if (m > -1 || a(/(quand partir|quand aller|meilleure periode|meilleur moment|meilleure saison|saison|climat|quel mois)/)) {
       if (!d.climat) return manque(d, 'le climat');
       if (m > -1) return climatMois(d, m) + lien(d, 'quand-partir', 'Voir le climat mois par mois');
-      return (d.meilleurs_mois && d.meilleurs_mois.length ? 'Les mois les plus agréables pour visiter ' + E(d.nom) + ' : <b>' + d.meilleurs_mois.join(', ') + '</b>. ' : 'Aucun mois n’est à la fois tempéré et sec ' + aV(d.nom) + '. ')
+      return (d.meilleurs_mois && d.meilleurs_mois.length ? 'Les mois les plus agréables pour visiter ' + E(d.nom) + ' : <b>' + d.meilleurs_mois.join(', ') + '</b>. ' : 'Aucun mois n’est à la fois tempéré et sec ' + aV(d.nom) + '. ' + moinsPluvieux(d))
         + (d.avis && d.avis.quand_partir ? E(d.avis.quand_partir) : '') + lien(d, 'quand-partir', 'Voir le climat mois par mois');
     }
     if (a(/(meteo|quel temps|temps fait|il fait|pleu|pluie|temperature|chaud|froid|neige|demain|cette semaine)/)) {
