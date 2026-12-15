@@ -22,13 +22,6 @@ jobs:
           mkdir -p diag
           cd robots && DME_DONNEES=/tmp/d python3 - > ../diag/res.txt 2>&1 <<'PY' || true
           import json, time
-          import robot_incontournables as R
-          for nom, v in (("Prague", {"lon": 14.42076, "lat": 50.08804}), ("Kyoto", {"lon": 135.75385, "lat": 35.02107}), ("Sarlat", {"lon": 1.2167, "lat": 44.8897})):
-              t = time.time(); r = R.interroger(v, "phare" if nom != "Sarlat" else "autre")
-              print("==", nom, None if r is None else len(r), "lieux en", round(time.time() - t, 1), "s")
-              for x in (r or [])[:45]:
-                  print("  ", x[0], x[1], "n=", x[4], x[5], "|", x[6], "| km", round(((x[2]-v["lat"])**2 + ((x[3]-v["lon"])*0.75)**2) ** 0.5 * 111, 1))
-              time.sleep(3)
           import robot_parcs as P
           t = time.time(); a = P.interroger_autres()
           print("== parcs régionaux et réserves", None if a is None else len(a), "en", round(time.time() - t), "s")

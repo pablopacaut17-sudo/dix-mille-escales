@@ -245,6 +245,9 @@
   var GENERIQUES = { avenue: 1, rue: 1, boulevard: 1, place: 1, quai: 1, parc: 1, jardin: 1, jardins: 1, square: 1, cours: 1, esplanade: 1 };
   function motsLieu(t) { return norm(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(function (m) { return m && !LIENS[m]; }); }
   function chercherCelebre(q, vc) {
+    // 15/12/2026 (robot Questions-réponses : Katmandou, Lille) : « quel est l'aéroport / la gare la plus proche de X ? » demande
+    // les accès de la ville, pas la fiche « Aéroport de Katmandou » (lieu célèbre rattaché à Madhyapur Thimi)
+    if (/(aeroports?|gares?) (le |la )?plus proches?|plus proches? (aeroports?|gares?)|quels? (est |sont )?(l |les )?(aeroports?|gares?) (de|pour|a|d|desserv)/.test(' ' + norm(q).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ') + ' ')) return Promise.resolve(null);
     var mq = motsLieu(q), present = {};
     // un « lieu » qui ne porte que le nom de la ville citée (autre nom d'un aéroport : « RIO DE JANEIRO ») n'est pas
     // le lieu demandé : « hauteur de Rio Star à Rio de Janeiro » (robot testeur, 12/12/2026)

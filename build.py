@@ -2574,7 +2574,7 @@ def page_ville(v, ctx):
             corps.append(f'<section class="block" id="guide-{cle}"><h2>{E(titre_g.format(ville=v["nom"]))}</h2>{texte_html(gs[cle]["texte"], 3)}</section>')
 
     cv = ctx["conseils"].get(v["pays"])
-    cite = extraits_ville(cv, [v["nom"], v["nom_local"]] + v["alts"][:2]) if cv else []
+    cite = [x for x in (extraits_ville(cv, [v["nom"], v["nom_local"]] + v["alts"][:2]) if cv else []) if x and len(re.sub(r"[\s.,;:·–-]+", "", x)) > 1]  # lignes vides (Belém, 15/12/2026)
     if cv:
         zones = [t for g, t in cv["sections"].get("avertissements", []) if g == "t"][1:]
         corps.append(f'<section class="block" id="conseils"><h2>Conseils officiels aux voyageurs</h2>'
@@ -2667,8 +2667,9 @@ def page_ville(v, ctx):
                        for x in enc["personnalites"])
         corps.append(f'<section class="block" id="personnalites"><h2>Ils sont nés à {E(v["nom"])}</h2><ul class="persons">{pers}</ul>'
                      '<p class="note">Classées par notoriété internationale (nombre d’articles Wikipédia).</p></section>')
+    enc["jumelages"] = [x for x in (enc.get("jumelages") or []) if x and len(re.sub(r"[\s.,;:·–-]+", "", x)) > 1]  # lignes vides (Geelong, 15/12/2026)
     if enc.get("jumelages"):
-        corps.append(f'<section class="block" id="jumelages"><h2>Villes jumelées</h2><p class="lead">{E(", ".join(enc["jumelages"]))}.</p></section>')
+        corps.append(f'<section class="block" id="jumelages"><h2>Villes jumelées</h2><p class="lead">{E(v["nom"])} est jumelée avec : {E(", ".join(enc["jumelages"]))}.</p></section>')
 
     # Jours fériés à venir
     if feries:

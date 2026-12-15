@@ -42,9 +42,22 @@ REQUETE = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art WHERE {
 AUTRES_CLASSES = {
     "reserve": """VALUES (?classe ?g) { (wd:Q179049 "reserve") }
   { ?p wdt:P31 ?classe } UNION { ?p wdt:P31 ?t . ?t wdt:P279 ?classe }""",
-    "regional": """{ SELECT ?classe WHERE { ?classe rdfs:label "parc naturel régional"@fr . } } BIND("regional" AS ?g)
+    "regional": """VALUES ?classe { %s } BIND("regional" AS ?g)
   ?p wdt:P31 ?classe .""",
 }
+API = "https://www.wikidata.org/w/api.php"
+
+
+def classes_regionales():
+    """Identifiant(s) Wikidata de la classe « parc naturel régional » (recherche par libellé exact via l'API, rapide ; la
+    même recherche en SPARQL expirait au diagnostic du 15/12/2026)."""
+    brut = c.http(API + "?" + urllib.parse.urlencode({"action": "wbsearchentities", "search": "parc naturel régional", "language": "fr",
+                                                       "type": "item", "limit": 10, "format": "json"}), delai=10, timeout=60)
+    try:
+        res = json.loads(brut or "{}").get("search") or []
+    except ValueError:
+        return []
+    return [x["id"] for x in res if (x.get("label") or "").strip().lower() == "parc naturel régional"]
 AUTRES = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art ?g WHERE {
   %s
   ?p wdt:P625 ?c ; wikibase:sitelinks ?sl . FILTER(?sl >= 1)
@@ -99,6 +112,12 @@ def lire(bindings):
 def interroger_autres():
     res, ok = {}, 0
     for g, partie in AUTRES_CLASSES.items():
+        if g == "regional":
+            ids = classes_regionales()
+            print(f"Classe « parc naturel régional » : {ids or 'introuvable'}")
+            if not ids:
+                continue
+            partie = partie % " ".join("wd:" + q for q in ids)
         brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": AUTRES % partie, "format": "json"}), delai=30, timeout=300)
         if not brut:
             print(f"Parcs « {g} » : Wikidata n'a pas répondu.")
