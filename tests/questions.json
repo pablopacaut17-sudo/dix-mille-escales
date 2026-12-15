@@ -561,5 +561,37 @@
    "Lisbonne",
    "avril"
   ]
+ },
+ {
+  "q": "Que faire à Prague s'il pleut ?",
+  "contient": [
+   "S’il pleut",
+   "Matin",
+   "Musée|musée"
+  ],
+  "interdit": [
+   "Parc et jardin",
+   "Point de vue"
+  ]
+ },
+ {
+  "q": "Itinéraire d'une journée à Prague avec des enfants",
+  "contient": [
+   "avec des enfants",
+   "Jour 1|Matin"
+  ]
+ },
+ {
+  "q": "Que faire en 2 jours à Kyoto ?",
+  "contient": [
+   "Jour 1",
+   "Jour 2",
+   "Château de Nijō|Kinkaku|Kiyomizu|Palais impérial"
+  ],
+  "interdit": [
+   "autour de 上",
+   "autour de 中",
+   "autour de 元"
+  ]
  }
 ]

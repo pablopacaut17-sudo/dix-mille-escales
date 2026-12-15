@@ -82,6 +82,9 @@
     if (f.histoire && f.histoire.t) s += 6;
     if (!FRANCO[d.cc] && /^(Cathédrale|Château|Pont|Place|Horloge|Mur|Musée|Palais|Tour|Église|Basilique|Jardin|Vieille|Porte|Quartier|Rue|Colline|Fontaine|Statue|Monastère|Synagogue|Mosquée|Temple|Cimetière|Marché)\b|\b(de la|du|des)\b/.test(f.nom || '')) s += 15;
     if (f.horaires) s += 2;
+    // 15/12/2026 (soir) : les palais urbains sans notoriété mesurée (Kaunický palác, Palais Buquoy… à Prague, il y en a des
+    // dizaines avec une fiche Wikidata) ne passent plus devant les vrais incontournables ; le robot Notoriété (champ n) tranche.
+    if (k === 'chateau' && !f.patrimoine_mondial && !(f.n >= 12) && /(pal[aá]c|palais|palazz|palacio|palau|palast|pałac|palat)/i.test(f.nom || '')) s -= 14;
     var c = d.lat != null && f.lat != null ? km(d, f) : (f.distance_km || 0);
     f._dc = c;
     s -= 4 * Math.max(0, c - 2);
@@ -100,15 +103,38 @@
       if (vus[n]) return; vus[n] = 1; res.push(f);
     }
     (L || []).forEach(function (f) {
-      if (f.rubrique === 'voir' || (f.rubrique === 'acheter' && f.type === 'Marché') || (f.rubrique === 'faire' && /^(Plage|Plage aménagée)$/.test(f.type))) ajoute(f);
+      if (f.rubrique === 'voir' || (f.rubrique === 'acheter' && f.type === 'Marché') || (f.rubrique === 'faire' && /^(Plage|Plage aménagée|Zoo|Aquarium|Parc d’attractions|Parc aquatique)$/.test(f.type))) ajoute(f);
     });
-    (d.quartiers || []).slice(0, 12).forEach(function (q) { ajoute({ nom: q.nom, type: 'Quartier', lat: q.lat, lon: q.lon, _q: 1 }); });
+    // Quartiers : seulement ceux dont le nom s'écrit en lettres latines (à Kyoto, les « quartiers » OSM sont des pâtés de
+    // maisons, 丁子風呂町… : ni une visite ni un repère lisible pour un lecteur francophone)
+    (d.quartiers || []).slice(0, 12).forEach(function (q) { if (latin(q.nom)) ajoute({ nom: q.nom, type: 'Quartier', lat: q.lat, lon: q.lon, _q: 1 }); });
     (d.marches || []).forEach(function (m) { ajoute({ nom: m.nom, type: 'Marché', lat: m.lat, lon: m.lon }); });
     var rayon = { phare: 8, intermediaire: 6 }[d.niveau] || 5;
     res = res.filter(function (f) { note(f, d); return f._dc <= rayon && f._note > -10; });
     res.sort(function (a, b) { return b._note - a._note; });
-    (V.ctx[cle] = V.ctx[cle] || {}).cand = res;
-    return res;
+    // Un seul arrêt pour des lieux à moins de 100 m l'un de l'autre (Horloge astronomique et Hôtel de Ville de la Vieille Ville
+    // à 27 m, Château de Prague et Cathédrale Saint-Guy à 90 m) : le plus connu garde l'étape, les autres sont « sur place aussi ».
+    var gardes = [];
+    res.forEach(function (f) {
+      var g = null;
+      for (var i = 0; i < gardes.length && !g; i++) if (!gardes[i]._q && !f._q && km(gardes[i], f) < 0.1) g = gardes[i];
+      if (g) { if (f._note >= 22 && famille(f) !== 'memorial' && (g._aussi = g._aussi || []).length < 3) g._aussi.push(f.nom); return; }
+      gardes.push(f);
+    });
+    (V.ctx[cle] = V.ctx[cle] || {}).cand = gardes;
+    return gardes;
+  }
+  function latin(t) { return /[A-Za-zÀ-ɏ]{3}/.test(t || ''); }
+  /* Thèmes de l'itinéraire : « s'il pleut » (lieux couverts) et « avec des enfants » (sorties, parcs, moins d'étapes) */
+  var THEMES = {
+    pluie: { nom: '☔ S’il pleut', garde: /^(musee|eglise|chateau|monument|marche|sortie|memorial)$/, bonus: { musee: 30, eglise: 12, chateau: 12, sortie: 18, marche: 8 }, plafond: { musee: 3, eglise: 2, chateau: 2, monument: 2, marche: 1, sortie: 2, memorial: 0 } },
+    enfants: { nom: '🧒 Avec des enfants', garde: /^(sortie|parc|plage|vue|chateau|place|pont|monument|nature|marche|musee|quartier)$/, bonus: { sortie: 45, parc: 28, plage: 22, nature: 15, vue: 12, chateau: 10, musee: -6 }, plafond: { sortie: 2, parc: 2, plage: 1, nature: 1, vue: 1, chateau: 1, place: 1, pont: 1, monument: 1, marche: 1, musee: 1, quartier: 1 } }
+  };
+  function candidatsTheme(d, L, theme) {
+    var c = candidats(d, L), T = THEMES[theme];
+    if (!T) return c;
+    return c.filter(function (f) { return T.garde.test(famille(f)) && !(theme === 'pluie' && f.type === 'Zoo'); })
+      .map(function (f) { return [f, f._note + (T.bonus[famille(f)] || 0)]; }).sort(function (a, b) { return b[1] - a[1]; }).map(function (x) { return x[0]; });
   }
   V.candidats = candidats;
 
@@ -136,10 +162,11 @@
     });
     return mieux;
   }
-  function composer(d, L, k, depart) {
-    var cand = candidats(d, L), nj = Math.max(1, Math.ceil(k)), parJour = k < 1 ? 3 : 6;
-    var plafondTotal = {}; Object.keys(PLAFOND_JOUR).forEach(function (x) { plafondTotal[x] = Math.max(1, Math.ceil(PLAFOND_JOUR[x] * Math.max(k, 0.5) * (k < 1 ? 1 : 1))); });
-    if (k < 1) plafondTotal.musee = 1;
+  function composer(d, L, k, depart, theme) {
+    var T = THEMES[theme], PJ = T ? T.plafond : PLAFOND_JOUR;
+    var cand = candidatsTheme(d, L, theme), nj = Math.max(1, Math.ceil(k)), parJour = k < 1 ? 3 : (theme === 'enfants' ? 4 : 6);
+    var plafondTotal = {}; Object.keys(PJ).forEach(function (x) { plafondTotal[x] = PJ[x] ? Math.max(1, Math.ceil(PJ[x] * Math.max(k, 0.5))) : 0; });
+    if (k < 1 && theme !== 'pluie') plafondTotal.musee = 1;
     var pool = melanger(cand, nj * parJour + 4, plafondTotal);
     if (!pool.length) return null;
     nj = Math.max(1, Math.min(nj, Math.ceil(pool.length / 3)));
@@ -148,16 +175,30 @@
     pool.forEach(function (f) { if (germes.length < nj && germes.every(function (g) { return km(g, f) > 1.2; })) germes.push(f); });
     pool.forEach(function (f) { if (germes.length < nj && germes.indexOf(f) < 0) germes.push(f); });
     var jours = germes.map(function (g) { var c = {}; c[famille(g)] = 1; return { e: [g], c: c }; });
+    // 15/12/2026 (soir) : une journée reste dans un secteur : au plus 3 km du lieu qui ouvre la journée (5 km dans les très
+    // grandes villes, où les incontournables sont loin les uns des autres : Kyoto) ; les trajets de plus de 2 km proposent
+    // la station de métro, de tram ou la gare la plus proche (marche()).
+    var rj = d.niveau === 'phare' ? 5 : 3;
     pool.forEach(function (f) {
       if (germes.indexOf(f) > -1) return;
       var best = null, dm = 1e9, kf = famille(f);
       jours.forEach(function (j) {
-        if (j.e.length >= parJour || (j.c[kf] || 0) >= (k < 1 && kf === 'musee' ? 1 : PLAFOND_JOUR[kf] || 1)) return;
+        if (j.e.length >= parJour || (j.c[kf] || 0) >= (k < 1 && kf === 'musee' && theme !== 'pluie' ? 1 : PJ[kf] || 1) || km(j.e[0], f) > rj) return;
         var dd = Math.min.apply(null, j.e.map(function (x) { return km(x, f); }));
         if (dd < dm) { dm = dd; best = j; }
       });
       if (best && dm < 3.5) { best.e.push(f); best.c[kf] = (best.c[kf] || 0) + 1; }
     });
+    // journées trop courtes après ce resserrement : on complète avec les lieux suivants du même secteur
+    cand.forEach(function (f) {
+      if (pool.indexOf(f) > -1 || famille(f) === 'memorial') return;
+      var kf = famille(f);
+      jours.forEach(function (j) {
+        if (f._pris || j.e.length >= Math.min(parJour, 5) || (j.c[kf] || 0) >= (PJ[kf] || 1) || km(j.e[0], f) > rj * 0.7) return;
+        if (Math.min.apply(null, j.e.map(function (x) { return km(x, f); })) < 1.2) { j.e.push(f); j.c[kf] = (j.c[kf] || 0) + 1; f._pris = 1; }
+      });
+    });
+    cand.forEach(function (f) { delete f._pris; });
     var restos = (L || []).filter(function (f) { return f.rubrique === 'manger' && f.lat != null; }), pris = {};
     var soirs = (L || []).filter(function (f) { return f.rubrique === 'manger' && /^(Bar|Pub)$/.test(f.type) && f.lat != null; });
     var plan = { k: k, jours: [] };
@@ -165,7 +206,7 @@
       var e = ordonner(j.e, depart), m = k < 1 ? e.length : Math.ceil(e.length / 2);
       var matin = e.slice(0, m), apm = e.slice(m);
       // au plus 1 musée par demi-journée : échange avec l'étape la plus proche de l'autre moitié
-      [[matin, apm], [apm, matin]].forEach(function (p) {
+      if (theme !== 'pluie') [[matin, apm], [apm, matin]].forEach(function (p) {
         var mus = p[0].filter(function (f) { return famille(f) === 'musee'; });
         if (mus.length > 1 && !p[1].some(function (f) { return famille(f) === 'musee'; })) {
           var x = mus[1], y = p[1].slice().sort(function (a, b) { return km(a, x) - km(b, x); })[0];
@@ -178,9 +219,19 @@
       var dej = k < 1 ? null : restoPres(midi, restos, pris, d), diner = k < 1 ? null : restoPres(dernier, restos, pris, d);
       var verre = null, dv = 1e9; soirs.forEach(function (b) { var x = km(dernier, b); if (!pris[b.nom] && x < dv && x < 0.9) { dv = x; verre = b; } });
       if (verre) pris[verre.nom] = 1;
+      if (theme === 'enfants') verre = null;
       var tous = matin.concat(apm), lg = 0; for (var t = 1; t < tous.length; t++) lg += km(tous[t - 1], tous[t]);
-      plan.jours.push({ matin: matin, apm: apm, dej: dej, diner: diner, verre: verre, km: lg, titre: titreJour(tous, d, i) });
+      // pauses selon le thème : aire de jeux et glace (enfants), café au chaud (pluie), toujours à moins de 600 m
+      var pauses = [];
+      function proche(p, test, max) { var b = null, db = max || 0.6; (L || []).forEach(function (f) { if (f.lat == null || pris[f.nom] || !test(f)) return; var x = km(p, f); if (x < db) { db = x; b = f; } }); if (b) { pris[b.nom] = 1; b._dp = db; } return b; }
+      if (theme === 'enfants') {
+        var aj = proche(midi, function (f) { return f.type === 'Aire de jeux'; }); if (aj) pauses.push(['🛝', 'Aire de jeux après le déjeuner', aj]);
+        var gl = proche(dernier, function (f) { return f.type === 'Glacier'; }); if (gl) pauses.push(['🍦', 'Une glace en fin de journée', gl]);
+      }
+      if (theme === 'pluie' && apm.length) { var cf = proche(apm[0], function (f) { return f.rubrique === 'manger' && f.type === 'Café'; }, 0.5); if (cf) pauses.push(['☕', 'Pause au chaud', cf]); }
+      plan.jours.push({ matin: matin, apm: apm, dej: dej, diner: diner, verre: verre, km: lg, titre: titreJour(tous, d, i), pauses: pauses });
     });
+    plan.theme = theme || '';
     return plan;
   }
   V.composer = composer;
@@ -201,7 +252,7 @@
   function titreJour(e, d, i) {  // « Jour 1 · autour de Malá Strana » : quartier le plus proche du centre de la journée
     if (!e.length || !(d.quartiers || []).length) return '';
     var c = { lat: e.reduce(function (s, f) { return s + f.lat; }, 0) / e.length, lon: e.reduce(function (s, f) { return s + f.lon; }, 0) / e.length }, q = null, dq = 1e9;
-    d.quartiers.forEach(function (x) { if (x.lat != null) { var y = km(c, x); if (y < dq) { dq = y; q = x; } } });
+    d.quartiers.forEach(function (x) { if (x.lat != null && latin(x.nom)) { var y = km(c, x); if (y < dq) { dq = y; q = x; } } });
     return q && dq < 1.5 ? 'autour de ' + q.nom : '';
   }
 
@@ -226,6 +277,34 @@
       .replace(/24\/7/g, '24 h sur 24').replace(/\s*;\s*/g, ' ; ').replace(/,(?=\S)/g, ', ');
   }
   V.heures = heures;
+  /* « Ouvert en ce moment » à l'heure de la ville (fuseau de la fiche) : seulement pour les horaires OpenStreetMap simples
+     (« Mo-Fr 09:00-17:00; Sa 10:00-14:00 », « Nov-Mar … », « 24/7 », « off ») ; sinon rien plutôt qu'une erreur. */
+  var JN = { Mo: 1, Tu: 2, We: 3, Th: 4, Fr: 5, Sa: 6, Su: 0 }, MN = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+  function maintenant(fuseau) {
+    try {
+      var p = {}; new Intl.DateTimeFormat('en-GB', { timeZone: fuseau || undefined, weekday: 'short', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).forEach(function (x) { p[x.type] = x.value; });
+      return { j: JN[p.weekday.slice(0, 2)], m: MN[p.month], mn: (+p.hour) * 60 + (+p.minute) };
+    } catch (e) { return null; }
+  }
+  function dansPlage(v, a, b, n) { return a <= b ? v >= a && v <= b : v >= a || v <= b; }  // plages qui passent par dimanche ou décembre
+  function ouvert(h, fuseau) {
+    h = String(h || '').trim(); if (!h) return null;
+    if (h === '24/7') return true;
+    var t = maintenant(fuseau); if (!t || t.j == null) return null;
+    var res = null, sur = true;
+    h.split(/\s*;\s*/).forEach(function (r) {
+      if (!r || !sur) return;
+      var m = r.match(/^(?:((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)(?:-(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec))?)\s+)?((?:(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)(?:,(?:Mo|Tu|We|Th|Fr|Sa|Su)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?)*)?\s*(off|closed|(?:\d{1,2}:\d{2}-\d{1,2}:\d{2})(?:,\s*\d{1,2}:\d{2}-\d{1,2}:\d{2})*)$/);
+      if (!m) { sur = false; return; }
+      if (m[1]) { var mm = m[1].split('-'); if (!dansPlage(t.m, MN[mm[0]], MN[mm[1] || mm[0]])) return; }
+      if (m[2] && !m[2].split(',').some(function (g) { var x = g.split('-'); return dansPlage(t.j, JN[x[0]], JN[x[1] || x[0]]); })) return;
+      if (/^(off|closed)$/.test(m[3])) { res = false; return; }
+      res = m[3].split(/,\s*/).some(function (pl) { var x = pl.match(/(\d+):(\d+)-(\d+):(\d+)/), a = +x[1] * 60 + +x[2], b = +x[3] * 60 + +x[4]; return b <= a ? t.mn >= a || t.mn < b : t.mn >= a && t.mn < b; });
+    });
+    if (!sur) return null;
+    return res === null ? false : res;  // aucune règle pour aujourd'hui : fermé
+  }
+  V.ouvert = ouvert;
   function anecdote(f) {
     var t = (f.histoire && f.histoire.t) || f.wikivoyage || '';
     t = String(t).replace(/\s+/g, ' ').trim();
@@ -243,10 +322,20 @@
     var k = famille(f), fa = FAM[k] || FAM.monument, a = anecdote(f), id = f.id || ('n:' + norm(f.nom));
     return '<li class="dv-e' + (fait[id] ? ' dv-ok' : '') + '"><label><input type="checkbox" data-dv-fait="' + E(id) + '"' + (fait[id] ? ' checked' : '') + '> <span class="dv-n">' + n + '</span> <b>' + E(f.nom) + '</b></label>'
       + '<span class="dv-t">' + fa[1] + ' ' + E(f._q ? fa[0] : (f.type && f.type !== 'Site à voir' && f.type !== 'Quartier' ? f.type : fa[0])) + ((f.patrimoine_mondial || f.wikidata) ? ' · ★' : '') + (f.payant === 'non' ? ' · gratuit' : f.payant === 'oui' ? ' · payant' : '') + '</span>'
-      + (f.horaires ? '<span class="dv-h">🕒 ' + E(heures(f.horaires)) + '</span>' : '')
-      + (a ? '<span class="dv-a">« ' + E(a) + ' »</span>' : '') + '<span class="dv-d">' + (DEFIS[k] || '') + '</span></li>';
+      + (f._aussi ? '<span class="dv-t">📍 Sur place aussi : ' + E(f._aussi.join(', ')) + '</span>' : '')
+      + (f.horaires ? '<span class="dv-h">🕒 ' + E(heures(f.horaires)) + etatOuvert(f, d) + '</span>' : '')
+      + (a ?'<span class="dv-a">« ' + E(a) + ' »</span>' : '') + '<span class="dv-d">' + (DEFIS[k] || '') + '</span></li>';
   }
-  function marche(a, b) { var x = km(a, b); return '<li class="dv-m">🚶 ' + duree(minutes(x)) + ' à pied (' + dist(x) + ')' + (x > 2.5 ? ' · ou transports en commun' : '') + '</li>'; }
+  function etatOuvert(f, d) { var o = ouvert(f.horaires, d.fuseau); return o === true ? ' <b class="dv-ouv">· ouvert en ce moment</b>' : o === false ? ' <b class="dv-ferme">· fermé en ce moment</b>' : ''; }
+  /* Entre deux étapes éloignées (plus de 2 km) : la station de métro, de tram ou la gare la plus proche de chaque étape
+     (lieux « Se déplacer » de la fiche, OpenStreetMap), pour prendre les transports au lieu de marcher une heure. */
+  var stations = [];
+  function station(p) { var b = null, db = 0.8; stations.forEach(function (s) { var x = km(p, s); if (x < db) { db = x; b = s; } }); return b ? [b, db] : null; }
+  function marche(a, b) {
+    var x = km(a, b), sa = x > 2 ? station(a) : null, sb = sa ? station(b) : null;
+    if (sa && sb && sa[0] !== sb[0]) return '<li class="dv-m">🚇 ' + dist(x) + ' : prenez les transports, de <b>' + E(sa[0].nom) + '</b> (' + E(sa[0].type.toLowerCase()) + ', ' + dist(sa[1]) + ') à <b>' + E(sb[0].nom) + '</b> (' + dist(sb[1]) + ' de l’étape) · ou ' + duree(minutes(x)) + ' à pied</li>';
+    return '<li class="dv-m">🚶 ' + duree(minutes(x)) + ' à pied (' + dist(x) + ')' + (x > 2.5 ? ' · ou transports en commun' : '') + '</li>';
+  }
   function resto(r, quand, d) {
     if (!r) return '';
     return '<li class="dv-r">🍽 <b>' + quand + '</b> : ' + E(r.nom) + ' <span class="dv-t">' + E((r.type || '').toLowerCase()) + (r.cuisine ? ', cuisine ' + E(r.cuisine) : '') + (local(r, d) ? ' · cuisine locale' : '') + ' · ' + dist(r._dp || 0) + '</span></li>';
@@ -256,8 +345,14 @@
     var o = pts[0], z = pts[pts.length - 1], w = pts.slice(1, -1).slice(0, 8);
     return 'https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=' + o.lat + ',' + o.lon + '&destination=' + z.lat + ',' + z.lon + (w.length ? '&waypoints=' + encodeURIComponent(w.map(function (p) { return p.lat + ',' + p.lon; }).join('|')) : '');
   }
-  function rendrePlan(d, L, k, depart) {
-    var plan = composer(d, L, k, depart), id = 'dv' + (++idSeq), fait = lireStock(cleFait(d));
+  function rendrePlan(d, L, k, depart, theme) {
+    stations = (L || []).filter(function (f) { return f.rubrique === 'bouger' && f.lat != null && /^(Station de métro|Station de tram|Gare ferroviaire)$/.test(f.type); });
+    var plan = composer(d, L, k, depart, theme), id = 'dv' + (++idSeq), fait = lireStock(cleFait(d));
+    if (theme && (!plan || !plan.jours.length || plan.jours[0].matin.length < 2)) {  // thème sans assez de lieux : itinéraire classique, avec un mot
+      var r0 = rendrePlan(d, L, k, depart, '');
+      r0.html = '<p class="dv-astuce">' + (theme === 'pluie' ? 'Pas assez de lieux couverts recensés (musées, églises, marchés) pour une journée de pluie : voici l’itinéraire habituel.' : 'Pas assez de sorties pour enfants recensées (zoo, parcs, aires de jeux) : voici l’itinéraire habituel.') + '</p>' + r0.html;
+      return r0;
+    }
     if (!plan || !plan.jours.length || plan.jours[0].matin.length < 2) return { id: id, html: petiteVille(d, L) };
     var h = '', tout = [];
     plan.jours.forEach(function (j, i) {
@@ -276,15 +371,17 @@
         }
         h += '<li class="dv-mo">🌙 Soir</li>' + (j.diner ? resto(j.diner, 'Dîner', d) : '') + (j.verre ? '<li class="dv-r">🍷 <b>Un verre</b> : ' + E(j.verre.nom) + ' <span class="dv-t">' + E(j.verre.type.toLowerCase()) + '</span></li>' : '')
           + (!j.diner && !j.verre ? '<li class="dv-r">Retour vers le centre ; demandez « où manger » pour une adresse proche.</li>' : '');
+        if ((j.pauses || []).length) h += '<li class="dv-mo">✨ Pauses</li>' + j.pauses.map(function (p) { return '<li class="dv-r">' + p[0] + ' <b>' + p[1] + '</b> : ' + E(p[2].nom) + ' <span class="dv-t">' + dist(p[2]._dp || 0) + '</span></li>'; }).join('');
         if (j.dej) pts.splice(j.matin.length, 0, j.dej);
       }
       h += '</ol><p class="dv-act"><button type="button" class="dv-b" data-dv="carte" data-j="' + i + '">🗺 Voir sur la carte</button> <a class="dv-b" href="' + E(lienCartes(e)) + '" target="_blank" rel="noopener">📱 Ouvrir dans mon application de cartes</a></p><div class="dv-carte" data-j="' + i + '" hidden></div></div>';
     });
     var faits = tout.filter(function (f) { return fait[f.id || ('n:' + norm(f.nom))]; }).length;
     var tete = '<p class="dv-prog" data-total="' + tout.length + '">' + (faits ? '✅ ' + faits + ' / ' + tout.length + ' étapes faites' : 'Cochez les étapes au fil de la visite : elles restent sur votre appareil.') + '</p>';
-    V.plans[id] = { d: d, L: L, plan: plan, k: k, depart: depart };
+    V.plans[id] = { d: d, L: L, plan: plan, k: k, depart: depart, theme: theme || '' };
+    if (theme) tete = '<p class="dv-astuce">' + (theme === 'pluie' ? '☔ Version « s’il pleut » : lieux couverts (musées, églises, palais, marchés), trajets courts et une pause au café.' : '🧒 Version « avec des enfants » : 4 étapes par jour, zoo, parcs, points de vue, une aire de jeux et une glace quand il y en a à côté.') + '</p>' + tete;
     return { id: id, html: tete + h + '<p class="dv-act"><button type="button" class="dv-b" data-dv="partager">🔗 Partager l’itinéraire</button></p>'
-      + '<p class="note">Itinéraire calculé à partir des lieux de la fiche : les plus connus d’abord (patrimoine mondial, Wikidata, Wikivoyage), un mélange de monuments, places, églises, parcs, points de vue et musées (au plus un musée par demi-journée), regroupés pour marcher le moins possible. Distances à vol d’oiseau corrigées des détours ; ★ = incontournable. Vérifiez les horaires avant de partir. Données © contributeurs OpenStreetMap (ODbL), Wikidata (CC0).</p>' };
+      + '<p class="note">Itinéraire calculé à partir des lieux de la fiche : les plus connus d’abord (patrimoine mondial, Wikidata, Wikivoyage), ' + (theme === 'pluie' ? 'des lieux couverts (musées, églises, palais, marchés)' : theme === 'enfants' ? 'des sorties qui plaisent aux enfants (zoo, parcs, points de vue, châteaux)' : 'un mélange de monuments, places, églises, parcs, points de vue et musées (au plus un musée par demi-journée)') + ', regroupés pour marcher le moins possible. Distances à vol d’oiseau corrigées des détours ; ★ = incontournable. Vérifiez les horaires avant de partir. Données © contributeurs OpenStreetMap (ODbL), Wikidata (CC0).</p>' };
   }
   function petiteVille(d, L) {  // peu de lieux : balade courte + alentours + villes proches, jamais de réponse vide
     var cand = candidats(d, L), h = '';
@@ -304,13 +401,15 @@
   }
 
   /* API pour la boîte à questions et les fiches */
-  V.itineraire = function (d, L, k, depart) {
+  V.itineraire = function (d, L, k, depart, theme) {
     V.ctx[d.slug] = V.ctx[d.slug] || {}; V.ctx[d.slug].d = d; V.ctx[d.slug].L = L;
-    var r = rendrePlan(d, L, k, depart);
-    return '<div class="dmev" id="' + r.id + '" data-slug="' + E(d.slug) + '"' + (depart ? ' data-depart="' + E(JSON.stringify(depart)) + '"' : '') + '>' + onglets(k) + '<div class="dv-corps">' + r.html + '</div></div>';
+    theme = THEMES[theme] ? theme : '';
+    var r = rendrePlan(d, L, k, depart, theme);
+    return '<div class="dmev" id="' + r.id + '" data-slug="' + E(d.slug) + '" data-k="' + k + '" data-theme="' + theme + '"' + (depart ? ' data-depart="' + E(JSON.stringify(depart)) + '"' : '') + '>' + onglets(k, theme) + '<div class="dv-corps">' + r.html + '</div></div>';
   };
-  function onglets(k) {
-    return '<div class="dv-tabs" role="group" aria-label="Durée de la visite">' + DUREES.map(function (x) { return '<button type="button" data-dv="duree" data-k="' + x[0] + '"' + (x[0] === k ? ' aria-pressed="true"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>';
+  function onglets(k, theme) {
+    return '<div class="dv-tabs" role="group" aria-label="Durée de la visite">' + DUREES.map(function (x) { return '<button type="button" data-dv="duree" data-k="' + x[0] + '"' + (x[0] === k ? ' aria-pressed="true"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>'
+      + '<div class="dv-tabs dv-themes" role="group" aria-label="Version de l’itinéraire">' + [['', '🗺 Classique']].concat(Object.keys(THEMES).map(function (t) { return [t, THEMES[t].nom]; })).map(function (x) { return '<button type="button" data-dv="theme" data-t="' + x[0] + '"' + (x[0] === (theme || '') ? ' aria-pressed="true"' : '') + '>' + x[1] + '</button>'; }).join('') + '</div>';
   }
   V.incontournables = function (d, L, n, kDefaut) {
     var cand = candidats(d, L), top = melanger(cand, n || 10), fait = lireStock(cleFait(d));
@@ -458,19 +557,25 @@
   /* 10. Actions (délégation : fonctionne aussi quand la réponse est recopiée ailleurs dans la page) */
   var actions = {
     duree: function (el, b) {
-      var c = V.ctx[el.getAttribute('data-slug')] || {}, k = +b.getAttribute('data-k');
+      var c = V.ctx[el.getAttribute('data-slug')] || {}, k = +b.getAttribute('data-k'), th = el.getAttribute('data-theme') || '';
       if (!c.d) return;
       var dep = null; try { dep = JSON.parse(el.getAttribute('data-depart') || 'null'); } catch (e) {}
-      var r = rendrePlan(c.d, c.L, k, dep);
+      var r = rendrePlan(c.d, c.L, k, dep, th);
       if (el.id && V.plans[el.id]) delete V.plans[el.id];
-      el.id = r.id; V.plans[r.id] = V.plans[r.id] || null;
+      el.id = r.id; V.plans[r.id] = V.plans[r.id] || null; el.setAttribute('data-k', k);
       el.querySelector('.dv-corps').innerHTML = r.html;
-      el.querySelectorAll('.dv-tabs button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      el.querySelectorAll('.dv-tabs:not(.dv-themes) button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    },
+    theme: function (el, b) {  // ☔ s'il pleut, 🧒 avec des enfants : même durée, autre choix de lieux
+      el.setAttribute('data-theme', b.getAttribute('data-t') || '');
+      el.querySelectorAll('.dv-themes button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      var kb = el.querySelector('.dv-tabs:not(.dv-themes) button[aria-pressed="true"]') || el.querySelector('.dv-tabs:not(.dv-themes) button[data-k="1"]');
+      if (kb) actions.duree(el, kb);
     },
     carte: function (el, b) { cartePlan(el, +b.getAttribute('data-j')); },
     partager: function (el) {
       var p = V.plans[el.id]; if (!p) return;
-      var t = 'Itinéraire ' + (p.k < 1 ? 'd’une demi-journée' : 'de ' + p.k + ' jour' + (p.k > 1 ? 's' : '')) + ' ' + aV(p.d.nom) + ' (Dix Mille Escales)\n';
+      var t = (p.theme === 'pluie' ? '☔ ' : p.theme === 'enfants' ? '🧒 ' : '') + 'Itinéraire ' + (p.k < 1 ? 'd’une demi-journée' : 'de ' + p.k + ' jour' + (p.k > 1 ? 's' : '')) + ' ' + aV(p.d.nom) + ' (Dix Mille Escales)\n';
       p.plan.jours.forEach(function (j, i) { t += (p.k >= 1 ? '\nJour ' + (i + 1) + ' : ' : '\n') + j.matin.concat(j.apm).map(function (f) { return f.nom; }).join(' → ') + (j.dej ? ' (déjeuner : ' + j.dej.nom + ')' : ''); });
       var url = new URL(root + 'villes/' + p.d.slug + '/', location.href).href;
       t += '\n\n' + url + '#itineraires';
@@ -535,6 +640,6 @@
     + '.dmev .dv-tabs button[aria-pressed=true],.dmev .dv-p{background:var(--ink,#222);color:var(--bg,#fff)}.dmev .dv-act{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:.5rem 0}'
     + '.dmev .dv-carte{width:100%;border-radius:12px;overflow:hidden;margin:.4rem 0;border:1px solid var(--line,#ddd)}.dmev .dv-hotel,.dmev .dv-rayon{font:inherit;min-height:40px;padding:.3rem .6rem;border-radius:10px;border:1px solid var(--line,#ccc);max-width:100%}'
     + '.dmev .dv-ar{padding-left:1.1rem}.dmev .dv-ar li{margin:.25rem 0}.dmev details{margin:.3rem 0}.dmev summary{cursor:pointer;min-height:36px;display:list-item}.dmev .dv-prog{font-weight:600}'
-    + '.dv-pin span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:#fff;font:700 13px system-ui;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}.dmev .dv-astuce{background:rgba(46,109,180,.1);padding:.4rem .6rem;border-radius:8px}';
+    + '.dv-pin span{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;color:#fff;font:700 13px system-ui;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}.dmev .dv-astuce{background:rgba(46,109,180,.1);padding:.4rem .6rem;border-radius:8px}.dmev .dv-ouv{color:#1F7A3A;font-weight:600}.dmev .dv-ferme{color:#A3333D;font-weight:600}.dmev .dv-themes button{font-size:.88rem}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 })();

@@ -869,8 +869,12 @@
       if (/ (moi|ici|je suis|ma position) /.test(n)) return { m: 'autour', o: { km: rk, geo: true, quoi: quoi } };
       return { m: 'autour', o: { km: rk, quoi: quoi, point: f ? { lat: f.lat, lon: f.lon, nom: f.nom } : null } };
     }
-    if (/ (demi journee|demie journee|une matinee|un apres midi|quelques heures|[1-4] ?h(eures?)?|deux heures|trois heures) /.test(n) && verbe) return { m: 'itin', k: 0.5 };
-    if (k) return { m: 'itin', k: k };
+    // 15/12/2026 (soir) : versions « s'il pleut » (lieux couverts) et « avec des enfants » de l'itinéraire (static/visite.js)
+    var th = / (pleut|pleuvoir|pluie|pluvieux|pluvieuse|mauvais temps|temps gris|averses?) /.test(n) ? 'pluie' : / (enfants?|en famille|famille|kids|bambins?) /.test(n) ? 'enfants' : '';
+    if (/ (demi journee|demie journee|une matinee|un apres midi|quelques heures|[1-4] ?h(eures?)?|deux heures|trois heures) /.test(n) && verbe) return { m: 'itin', k: 0.5, t: th };
+    if (k) return { m: 'itin', k: k, t: th };
+    if (th === 'pluie' && / (que faire|quoi faire|on fait quoi|que visiter|quoi visiter|que voir|occuper|activites?|itineraire|programme|visites?) /.test(n) && !/ (va t il|fera t il|prevision|demain|hier|derniers jours|en (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)) /.test(n)) return { m: 'itin', k: 1, t: 'pluie' };
+    if (th === 'enfants' && / (itineraire|programme|parcours|circuit|journee) /.test(n) && verbe) return { m: 'itin', k: 1, t: 'enfants' };
     if (/ (itineraire|parcours|circuit|balade|programme|aujourd hui|ce week end) /.test(n) && verbe && !/ (velo|voiture|route|randonnee|train) /.test(n)) return { m: 'itin', k: / week end /.test(n) ? 2 : 1 };
     if (/ (crepes?|pizzas?|sushis?|burgers?|kebabs?|tapas|ramen|vegan|vegetarien|halal|casher|kasher|sans gluten|ouverts?|wifi|wi fi|terrasse|fauteuil|enfants?|prix|coute|cher) /.test(n)) return null;
     if (/ (specialites?|plats? (typiques?|locaux|locales?|traditionnels?|du pays)|que manger|quoi manger|gouter|cuisine (locale|typique|traditionnelle)|gastronomie|manger local|manger typique) /.test(n)) return { m: 'manger', spec: 1 };
@@ -1484,7 +1488,7 @@
             var repVisite = function (vq) {  // réponse composée par static/visite.js (chargé à la demande)
               rep.innerHTML = tete + '<div aria-label="Je compose…" role="status"><span class="sk l"></span><span class="sk c"></span><span class="sk b"></span></div></div>';
               visite().then(function (V) {
-                return vq.m === 'manger' ? V.specialites().then(function (sp) { return V.manger(d, L, sp, vq.spec); }) : vq.m === 'itin' ? V.itineraire(d, L, vq.k)
+                return vq.m === 'manger' ? V.specialites().then(function (sp) { return V.manger(d, L, sp, vq.spec); }) : vq.m === 'itin' ? V.itineraire(d, L, vq.k, null, vq.t)
                   : vq.m === 'autour' ? V.autour(d, L, vq.o) : V.incontournables(d, L, 10);
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
