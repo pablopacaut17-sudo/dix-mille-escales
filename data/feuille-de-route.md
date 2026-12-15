@@ -4,6 +4,15 @@
 > **RÈGLE PERMANENTE (Pablo, 08/12/2026) : toute donnée du site doit être LISIBLE ET TROUVABLE** : affichée sur la fiche de la ville (ou une page dédiée) et accessible par la recherche ou la boîte à questions (ex. « séismes près de Lisbonne », « quel temps faisait-il à Lyon le 3 mai 2010 »). Chaque séance vérifie que ce qu'elle ajoute se trouve ainsi, sinon elle ajoute la question ou le lien.
 
 
+## [ ] **Urgent** : design et navigation — demande de Pablo du 14/12
+Fait le 15/12 (nuit) : fiches en 7 onglets fixes avec résumé et chiffres clés, « Autour de moi », rubriques repliables ; accueil avec villes populaires, près de moi, du moment et entrées par envie (voir le journal). Reste :
+- [ ] Vérifier sur le site EN LIGNE, sur un vrai téléphone (Prague, Paris, une petite ville) : barre d'onglets visible dès l'arrivée, aucun saut de mise en page, photo réelle (hauteur 180 px).
+- [ ] Lisbonne (page rédigée à la main) : décor du haut (carte du monde, vignette) avant les onglets sur téléphone → barre à ≈ 1 700 px ; pas de boîte à questions donc pas de bloc « Autour de moi ».
+- [ ] Besoins encore à 4-5 touchers (aéroport, météo en avril, fériés, villes proches, archives météo) : raccourcis directs dans le résumé (« Depuis l'aéroport », « Météo par mois ») ou ouvrir la rubrique visée par la pastille sans toucher de plus.
+- [ ] « Fêtes » (fêtes et agenda) encore loin dans « À faire » sur les fiches légères : la remonter ou l'afficher aussi dans « Météo » (quand partir).
+- [ ] Pages Pays, outils, carnet : même logique (résumé + sections repliables) ; recherche de l'en-tête : proposer les rubriques (« Londres › Budget ») dans les suggestions.
+- [ ] Rejouer la mesure des 15 besoins (script de la séance : Playwright, 390 px) après chaque grosse modification de la fiche.
+
 ## [ ] **NOUVELLES SOURCES GRATUITES (demande de Pablo du 08/12/2026 au soir : « trouve toutes les sources et inclus-les »)**
 Pour chacune : robot (schedule + workflow_dispatch, battement), historique gardé, affichage lisible sur les fiches, crédit et licence affichés. Vérifier la licence avant d'intégrer ; si une source n'est pas libre ou exige une clé/inscription, la noter « écartée » avec la raison. Ne pas dépasser le quota gratuit d'Open-Meteo (déjà plein).
 - [x] Séismes notables près de chaque ville depuis 1900 (USGS, domaine public). *Fait le 08/12/2026 : robot_seismes.py (workflow Archives), M6+ depuis 1900 puis M4,5+ des 45 derniers jours, catalogue gardé sur la branche archives (seismes/) ; section « Séismes et volcans » des fiches (300 km) ; « séismes à X ».*
