@@ -8,7 +8,7 @@
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026
+  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   var index = null, noms = null, paysNoms = null, cache = {};
 
@@ -851,6 +851,32 @@
     }
     return '';
   }
+  /* Itinéraires, incontournables, où manger, autour de mon hébergement (demande de Pablo du 14/12/2026 : « à Prague, que des
+     musées ») : static/visite.js, chargé à la première question de ce genre ; programme() reste la solution de secours. */
+  var visiteP = null;
+  function visite() {
+    if (window.DMEV) return Promise.resolve(window.DMEV);
+    if (!visiteP) visiteP = new Promise(function (ok, ko) { var s = document.createElement('script'); s.src = root + 'static/visite.js'; s.onload = function () { ok(window.DMEV); }; s.onerror = function () { visiteP = null; ko(new Error('visite')); }; document.head.appendChild(s); });
+    return visiteP;
+  }
+  function visiteQ(q, rk, f) {
+    var n = ' ' + norm(q) + ' ', k = joursDemandes(q);
+    var verbe = / (faire|visiter|voir|programme|itineraire|passer|decouvrir|balade|parcours|circuit|propose|proposer|organiser) /.test(n);
+    if (rk) {
+      var quoi = / (manger|restaurants?|resto|dejeuner|diner|boire|bars?|cafes?) /.test(n) ? 'manger' : / (commerces?|magasins?|courses|boulangeries?|marches?|supermarches?) /.test(n) ? 'acheter' : / (voir|visiter|monuments?) /.test(n) ? 'voir' : '';
+      if (/ (moi|ici|je suis|ma position) /.test(n)) return { m: 'autour', o: { km: rk, geo: true, quoi: quoi } };
+      return { m: 'autour', o: { km: rk, quoi: quoi, point: f ? { lat: f.lat, lon: f.lon, nom: f.nom } : null } };
+    }
+    if (/ (demi journee|demie journee|une matinee|un apres midi|quelques heures|[1-4] ?h(eures?)?|deux heures|trois heures) /.test(n) && verbe) return { m: 'itin', k: 0.5 };
+    if (k) return { m: 'itin', k: k };
+    if (/ (itineraire|parcours|circuit|balade|programme|aujourd hui|ce week end) /.test(n) && verbe && !/ (velo|voiture|route|randonnee|train) /.test(n)) return { m: 'itin', k: / week end /.test(n) ? 2 : 1 };
+    if (/ (crepes?|pizzas?|sushis?|burgers?|kebabs?|tapas|ramen|vegan|vegetarien|halal|casher|kasher|sans gluten|ouverts?|wifi|wi fi|terrasse|fauteuil|enfants?|prix|coute|cher) /.test(n)) return null;
+    if (/ (specialites?|plats? (typiques?|locaux|locales?|traditionnels?|du pays)|que manger|quoi manger|gouter|cuisine (locale|typique|traditionnelle)|gastronomie|manger local|manger typique) /.test(n)) return { m: 'manger', spec: 1 };
+    if (/ (ou manger|manger|restaurants?|resto|ou dejeuner|ou diner|ou boire un verre|bons? restos?) /.test(n)) return { m: 'manger' };
+    if (/ (autour|alentours?|environs|excursions?|enfants?|famille|gratuits?|pluie|soir|nuit|sport|plages?|ski|randonn|velo|shopping) /.test(n)) return null;
+    if (/ (incontournables?|a ne pas manquer|immanquables?|que voir|quoi voir|a voir|que visiter|quoi visiter|lieux? (a voir|interessants?|a visiter)|meilleurs? (endroits|sites|lieux|choses)|que faire|quoi faire|on fait quoi|sais pas quoi faire|a faire|top \d+|monuments?|visiter) /.test(n)) return { m: 'inc' };
+    return null;
+  }
   /* « Que faire en 2 jours à Lisbonne ? » : programme jour par jour à partir des lieux à voir de la fiche,
      regroupés par proximité (un quartier par jour), avec une adresse pour manger près de chaque étape. Rien n'est stocké. */
   var NB_JOURS = { un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5 };
@@ -1384,7 +1410,7 @@
     }
     var villePage = b.getAttribute('data-ville') || '';
     var exemples = villePage
-      ? ['Faut-il un visa ?', 'Quel temps fait-il cette semaine ?', 'Quand partir ?', 'Combien coûte un repas ?', 'Que voir ?', 'Que faire en 2 jours ?', 'Où manger ?', 'Que faire aux alentours ?', 'Quelle heure est-il là-bas ?', 'Est-ce dangereux ?', 'Quelle langue parle-t-on ?', 'Quelle est son histoire ?', 'Qui est né ici ?']
+      ? ['Faut-il un visa ?', 'Quel temps fait-il cette semaine ?', 'Quand partir ?', 'Combien coûte un repas ?', 'Les incontournables ?', 'Que faire en 2 jours ?', 'Que faire autour de mon hôtel ?', 'Spécialités à goûter ?', 'Où manger ?', 'Que faire aux alentours ?', 'Quelle heure est-il là-bas ?', 'Est-ce dangereux ?', 'Quelle langue parle-t-on ?', 'Quelle est son histoire ?', 'Qui est né ici ?']
       : ['Faut-il un visa pour Tokyo ?', 'Quel temps fait-il à New York ?', 'Quand partir à Marrakech ?', 'Combien coûte un repas à Lisbonne ?', 'Que voir à Rome ?', 'Que faire en 2 jours à Lisbonne ?', 'Quelle heure est-il à Sydney ?', 'Que faire autour de Barcelone ?', 'Quelle monnaie au Caire ?', 'Qui est né à Vienne ?', 'Quelle est l’histoire de Kyoto ?', 'Où dormir à Prague ?', 'Quel temps en avril à Bangkok ?'];
     sugg.innerHTML = exemples.map(function (e) { return '<button type="button">' + E(e) + '</button>'; }).join('');
     sugg.querySelectorAll('button').forEach(function (bt) { bt.addEventListener('click', function () { input.value = bt.textContent; demander(); }); });
@@ -1440,8 +1466,16 @@
           chargerLieux(slug).then(function (L) {
             if (luneQ(q)) { var nq = ' ' + norm(q) + ' '; rep.innerHTML = tete + lune(d, moisCite(nq.trim()), nq) + boutonIA(q, d, 1) + '</div>'; return; }  // ciel de nuit (14/12/2026)
             var f = lieuCite(q, L, d.nom);
-            var pg = programme(q, d, L);
-            if (pg) { rep.innerHTML = tete + pg + boutonIA(q, d, 1) + '</div>'; return; }
+            var repVisite = function (vq) {  // réponse composée par static/visite.js (chargé à la demande)
+              rep.innerHTML = tete + '<div aria-label="Je compose…" role="status"><span class="sk l"></span><span class="sk c"></span><span class="sk b"></span></div></div>';
+              visite().then(function (V) {
+                return vq.m === 'manger' ? V.specialites().then(function (sp) { return V.manger(d, L, sp, vq.spec); }) : vq.m === 'itin' ? V.itineraire(d, L, vq.k)
+                  : vq.m === 'autour' ? V.autour(d, L, vq.o) : V.incontournables(d, L, 10);
+              }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
+                .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
+            };
+            var vq0 = visiteQ(q, null, null);
+            if (vq0 && vq0.m === 'itin') { repVisite(vq0); return; }
             var dj = derniersJours(q, d);  // « a-t-il plu ces derniers jours ? » (randonneurs, 05/12/2026) : archives de la fiche, 0 octet de plus
             if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
             var cp = changeQ(q);
@@ -1459,6 +1493,10 @@
             var ov = ouvertQ(q, d, L, f);
             if (ov) { rep.innerHTML = tete + ov + boutonIA(q, d, 1) + '</div>'; return; }
             var rk = rayonQ(q);
+            if (rk && !(f && / (ouvert|horaires?) /.test(' ' + norm(q) + ' '))) {  // autour de moi / de mon hébergement : rayon, carte, distances à pied
+              var gen0 = f && /^(the |l |le |la )?(hotel|hostel|auberge|appartement|gare|centre)( (hotel|hostel))?$/.test(norm(f.nom).trim());
+              repVisite(visiteQ(q, rk, gen0 ? null : f)); return;
+            }
             if (rk && / (moi|ici|je suis|ou je suis|ma position) /.test(' ' + norm(q) + ' ') && navigator.geolocation) {
               rep.innerHTML = tete + '<p>Recherche de votre position…</p></div>';
               navigator.geolocation.getCurrentPosition(function (p) {
@@ -1483,6 +1521,8 @@
               var zp = rep.querySelector('.q-plage'); if (zp) plageDirect(f, d).then(function (h) { zp.innerHTML = h; });
               return;
             }
+            var vq = !ch ? visiteQ(q, null, null) : null;
+            if (vq) { repVisite(vq); return; }
             var nl = ch ? nomApresChiffre(q, d) : '';
             if (nl) { rep.innerHTML = tete + pasLeChiffre(ch, nl) + boutonIA(q, d) + '</div>'; memoireIA(rep, q, d); return; }
             var r_ = repondre(q, d);

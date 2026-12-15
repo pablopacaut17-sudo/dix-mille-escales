@@ -443,6 +443,39 @@ def note_fr(x):
     return str(round(x, 1)).replace(".", ",")
 
 
+# Notoriété d'un lieu à voir (demande de Pablo du 14/12/2026 : « à Prague, que des musées ») : les lieux gardés et montrés
+# d'abord ne sont plus les fiches OpenStreetMap les plus remplies (souvent des musées, avec horaires et site), mais les plus
+# connus : patrimoine mondial, fiche Wikidata, nombre de Wikipédia (« n », robot Notoriété), citation Wikivoyage, nom
+# traduit en français ; plaques et pavés de mémoire sans fiche Wikidata en dernier. Même logique que static/visite.js.
+TYPES_BAS = {"Galerie": -18, "Musée": -6, "Mémorial": -30}
+
+
+def notoriete(f):
+    s = 60 * bool(f.get("patrimoine_mondial")) + 25 * bool(f.get("wikidata")) + 25 * bool(f.get("wikivoyage"))
+    s += min(45, (f.get("n") or 0) * 0.9) + 6 * bool((f.get("histoire") or {}).get("t"))
+    s += TYPES_BAS.get(f.get("type"), 0) + (12 if f.get("type") == "Galerie" and f.get("wikidata") else 0)
+    s -= 4 * max(0, (f.get("distance_km") or 0) - 2)
+    return s
+
+
+def specialites_site():
+    """Spécialités à goûter (robot_specialites.py, Wikidata CC0) : les 12 plats et 6 boissons les plus connus de chaque pays,
+    dans specialites.json.gz (≈ 100 Ko), chargé à la demande par static/visite.js (« que manger à X », onglet Manger)."""
+    doc = lire("specialites.json", {}) or {}
+    res = {}
+    for cc, g in (doc.get("pays") or {}).items():
+        e = {}
+        for genre, n in (("plats", 12), ("boissons", 6)):
+            l = sorted((g.get(genre) or {}).values(), key=lambda x: (-(x.get("n") or 0), x.get("nom", "")))[:n]
+            if l:
+                e[genre] = [{"nom": x["nom"], **({"desc": x["desc"]} if x.get("desc") else {})} for x in l]
+        if e:
+            res[cc] = e
+    if res:
+        ecrire_gz("specialites.json.gz", res)
+    print(f"Spécialités à goûter : {len(res)} pays.")
+
+
 def liste_lieux(rub, items, niveau="phare"):
     # Repères : lieux célèbres, puis recommandés par Wikivoyage, puis notés par les lecteurs, puis les fiches les plus complètes
     items = sorted(items, key=lambda f: (not (f.get("wikidata") or f.get("patrimoine_mondial")), not f.get("wikivoyage"),
@@ -2409,7 +2442,7 @@ def page_ville(v, ctx):
     def top(rub, n):
         return [{"nom": f["nom"], "type": f["type"], **({"cuisine": f["cuisine"]} if f.get("cuisine") else {}),
                  **({"adresse": f["adresse"]} if f.get("adresse") else {})}
-                for f in sorted([f for f in lieux if f["rubrique"] == rub], key=lambda f: (-f["infos"], f["nom"]))[:n]]
+                for f in sorted([f for f in lieux if f["rubrique"] == rub], key=lambda f: (-(notoriete(f) if rub == "voir" else 0), -f["infos"], f["nom"]))[:n]]
     donnees = {"nom": v["nom"], "slug": v["slug"], "gid": v["id"], "cc": v["pays"], "pays": nom_pays, "population": v["population"], "rang": v["rang"],
                "pop": populations(v, enc),
                "niveau": v["niveau"], "fuseau": v["fuseau"], "lat": v["lat"], "lon": v["lon"], "distance_paris": round(d_paris),
@@ -2533,17 +2566,18 @@ def page_ville(v, ctx):
     ecrire_gz(f"villes/{v['slug']}/donnees.json.gz", donnees)
     if tous:
         cles = ("nom", "type", "rubrique", "adresse", "horaires", "cuisine", "etoiles", "payant", "site", "telephone",
-                "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "urgences",
+                "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "n", "urgences",
                 "wikivoyage", "histoire", "avis_moy", "avis_n", "avis")
-        export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -f["infos"], f["nom"]))]
+        export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -(notoriete(f) if f["rubrique"] == "voir" else 0), -f["infos"], f["nom"]))]
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)
+        plafond_voir = {"phare": 600, "intermediaire": 80, "autre": 25}[v["niveau"]]  # lieux à voir : de quoi composer 2 à 3 jours d'itinéraires (14/12/2026)
         gardes = {}
         # Les adresses de sport (magasins, salles, piscines, vélos) ont leur propre quota de 30 : elles ne chassent pas les autres
         # et les aires de jeux (pour les familles) un quota de 10 (29/11/2026)
         sport_ = set(essentiels.get("_types_sport", ()))
         def quota_(f):
             t_ = f.get("type")
-            return ("sport", max(plafond, 30)) if t_ in sport_ else ("jeux", 10) if t_ == "Aire de jeux" else (f["rubrique"], plafond)
+            return ("sport", max(plafond, 30)) if t_ in sport_ else ("jeux", 10) if t_ == "Aire de jeux" else (f["rubrique"], plafond_voir if f["rubrique"] == "voir" else plafond)
         export = [f for f in export if gardes.setdefault(quota_(f)[0], []).append(1) or len(gardes[quota_(f)[0]]) <= quota_(f)[1]]
         ecrire_gz(f"villes/{v['slug']}/lieux.json.gz", {"date": rubs["date"], "rayon_km": rubs.get("rayon_km"),
                                                          "rayon_alentours_km": rubs.get("rayon_alentours_km"), "lieux": export})
@@ -3609,6 +3643,7 @@ def main():
     rattacher_celebres_proches(ctx, villes)
     index_celebres(ctx)
     VILLES_ALLEGER[:] = villes
+    specialites_site()
     preparer_espace2(cpt)
     taille = taille_site()
     print(f"Taille du site : {taille / 1024 / 1024:.0f} Mo sur 1 024 Mo autorisés par GitHub Pages.")

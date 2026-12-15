@@ -473,5 +473,65 @@
   "interdit": [
    "ne sont pas encore calculées"
   ]
+ },
+ {
+  "q": "Que faire en 2 jours à Prague ?",
+  "contient": [
+   "Jour 1",
+   "Jour 2",
+   "Déjeuner",
+   "Voir sur la carte",
+   "Château|Pont|Cathédrale|Horloge"
+  ],
+  "interdit": [
+   "Central Gallery",
+   "Czech Beer Museum"
+  ]
+ },
+ {
+  "q": "Que faire en une journée à Prague ?",
+  "contient": [
+   "Matin",
+   "Après-midi",
+   "Soir",
+   "à pied"
+  ]
+ },
+ {
+  "q": "Les incontournables de Prague",
+  "contient": [
+   "incontournables",
+   "Château|Pont|Horloge|Cathédrale"
+  ],
+  "interdit": [
+   "Central Gallery"
+  ]
+ },
+ {
+  "q": "Que faire en une demi-journée à Prague ?",
+  "contient": [
+   "demi-journée",
+   "à pied"
+  ]
+ },
+ {
+  "q": "Que manger à Prague ?",
+  "contient": [
+   "Spécialités|Cuisine locale|spécialités"
+  ]
+ },
+ {
+  "q": "Que faire autour de mon hôtel à Prague ?",
+  "contient": [
+   "Ma position",
+   "Rayon",
+   "à pied"
+  ]
+ },
+ {
+  "q": "Que faire en 2 jours à Sarlat-la-Canéda ?",
+  "contient": [
+   "Sarlat"
+  ]
  }
 ]

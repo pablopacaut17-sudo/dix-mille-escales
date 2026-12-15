@@ -204,33 +204,41 @@
     var t = document.querySelector('.hero .tagline'); return t ? t.textContent.trim() : '';
   }
 
-  function autourMoi(nomVille) {  // « Autour de moi » : position, hôtel ou adresse, rayon ; répond avec la boîte à questions
-    var s = document.createElement('section'); s.id = 'autour-moi'; s.className = 'block';
-    s.innerHTML = '<h2>Autour de moi</h2><p class="og-titre">Restaurants, commerces et choses à faire à pied, avec les minutes de marche.</p>'
-      + '<form class="am-form" onsubmit="return false"><label for="am-q" class="vh">Votre hôtel ou une adresse</label>'
-      + '<input id="am-q" type="text" autocomplete="off" placeholder="Nom de votre hôtel ou adresse">'
-      + '<label for="am-r" class="vh">Rayon</label><select id="am-r"><option value="500 m">500 m</option><option value="1 km" selected>1 km</option><option value="2 km">2 km</option></select>'
-      + '<button type="submit">Chercher</button></form>'
-      + '<p style="margin:.2rem 0"><button type="button" class="am-geo">📍 Autour de ma position</button> <button type="button" class="am-centre" style="background:var(--surface);color:var(--ink);border:1px solid var(--line)">Autour du centre</button></p>'
-      + '<div class="am-rep" aria-live="polite"></div>';
-    var boite = document.getElementById('questions'), rep = s.querySelector('.am-rep');
-    function poser(q) {
-      var inp = boite && boite.querySelector('.q-input'), f = boite && boite.querySelector('.q-form'), r = boite && boite.querySelector('.q-rep');
-      if (!inp || !f || !r) { rep.innerHTML = '<p>La recherche autour d’un lieu n’est pas disponible sur cette page.</p>'; return; }
-      inp.value = q; rep.innerHTML = '<span class="sk l"></span><span class="sk c"></span><span class="sk b"></span>';
-      var copier = function () { rep.innerHTML = r.innerHTML; };
-      var mo = new MutationObserver(copier); mo.observe(r, { childList: true, subtree: true, characterData: true });
-      setTimeout(function () { mo.disconnect(); copier(); }, 20000);
-      if (f.requestSubmit) f.requestSubmit(); else f.dispatchEvent(new Event('submit', { cancelable: true }));
-    }
-    var rayon = function () { return s.querySelector('#am-r').value; };
-    s.querySelector('form').addEventListener('submit', function () {
-      var v = s.querySelector('#am-q').value.trim();
-      poser(v ? 'Que faire, manger et commerces dans un rayon de ' + rayon() + ' autour de l’hôtel ' + v + ' à ' + nomVille : 'Que faire, manger et commerces dans un rayon de ' + rayon() + ' autour du centre de ' + nomVille);
+  /* Itinéraires, incontournables et « Autour de moi » (demande de Pablo du 14/12/2026) : static/visite.js, chargé seulement
+     quand la rubrique apparaît à l'écran, avec les lieux de la fiche (lieux.json.gz). */
+  var visiteP = null;
+  function visite(root) {
+    if (window.DMEV) return Promise.resolve(window.DMEV);
+    if (!visiteP) visiteP = new Promise(function (ok, ko) { var s = document.createElement('script'); s.src = root + 'static/visite.js'; s.onload = function () { ok(window.DMEV); }; s.onerror = function () { visiteP = null; ko(new Error('visite')); }; document.head.appendChild(s); });
+    return visiteP;
+  }
+  var lieuxV = null;
+  function lieuxVille(root, slug) {
+    if (!lieuxV) lieuxV = lireJson(root + 'villes/' + slug + '/lieux.json.gz').then(function (x) { return x.lieux || []; }).catch(function () { return []; });
+    return lieuxV;
+  }
+  function quandVisible(el, fn) {
+    if (!('IntersectionObserver' in window)) { fn(); return; }
+    var io = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { io.disconnect(); fn(); } }, { rootMargin: '200px' });
+    io.observe(el);
+  }
+  function sectionVisite(id, titre, sous, d, root, rendre) {
+    var s = document.createElement('section'); s.id = id; s.className = 'block';
+    s.innerHTML = '<h2>' + titre + '</h2><p class="og-titre">' + sous + '</p><div class="dv-zone"><span class="sk l"></span><span class="sk c"></span><span class="sk b"></span></div>';
+    var slug = location.pathname.replace(/\/index\.html$/, '').replace(/\/$/, '').split('/').pop();
+    quandVisible(s, function () {
+      Promise.all([visite(root), lieuxVille(root, slug)]).then(function (r) { s.querySelector('.dv-zone').innerHTML = rendre(r[0], r[1]); })
+        .catch(function () { s.querySelector('.dv-zone').innerHTML = '<p>Cette rubrique n’a pas pu être chargée (connexion ?). Réessayez en rechargeant la page.</p>'; });
     });
-    s.querySelector('.am-geo').addEventListener('click', function () { poser('Que faire, manger et commerces dans un rayon de ' + rayon() + ' autour de moi à ' + nomVille); });
-    s.querySelector('.am-centre').addEventListener('click', function () { poser('Que faire, manger et commerces dans un rayon de ' + rayon() + ' autour du centre de ' + nomVille); });
     return s;
+  }
+  function itineraires(d, root) {
+    return sectionVisite('itineraires', 'Itinéraires et incontournables', 'Les lieux à ne pas manquer, puis un parcours à pied pour ½ journée, 1, 2 ou 3 jours, avec carte, pause repas et idée de soirée.', d, root,
+      function (V, L) { return V.incontournables(d, L, 10, 1); });
+  }
+  function autourMoi(d, root) {  // « Autour de moi » : position, point sur la carte ou hébergement, rayon 500 m à 5 km
+    return sectionVisite('autour-moi', 'Autour de moi', 'Ce qu’il y a à voir, à manger et à acheter à pied autour de vous ou de votre hébergement, avec les minutes de marche.', d, root,
+      function (V, L) { return V.autour(d, L, {}); });
   }
 
   function construire(d) {
@@ -282,7 +290,10 @@
     // Chiffres clés repris en tête de « Pratique » (monnaie, langue, sécurité, visa… en un coup d'œil)
     if (ap) { var pb = document.createElement('div'); pb.id = 'pratique-bref'; pb.className = 'og-apercu tout'; pb.innerHTML = resume.querySelector('.og-apercu').innerHTML.replace(/ id="cle-[^"]*"/g, ''); panels.pratique.insertBefore(pb, panels.pratique.querySelector('.og-sous').nextSibling); }
     // « Autour de moi » en tête de son onglet (s'appuie sur la boîte à questions de la fiche)
-    if (bq) panels.autour.insertBefore(autourMoi(nomVille), panels.autour.querySelector('.og-sous').nextSibling);
+    if (d && d.slug && d.lat != null) {
+      panels.autour.insertBefore(autourMoi(d, root), panels.autour.querySelector('.og-sous').nextSibling);
+      panels.faire.insertBefore(itineraires(d, root), panels.faire.querySelector('.og-sous').nextSibling);
+    }
     // Les autres chiffres clés (sécurité, monnaie, langue…) restent aussi dans « Pratique »
     // Onglets vides retirés, sous-sommaire, sections repliables
     var actifs = ONGLETS.filter(function (o) { return panels[o.id].querySelectorAll(':scope > section').length; });
