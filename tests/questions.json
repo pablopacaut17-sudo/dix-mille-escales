@@ -533,5 +533,33 @@
   "contient": [
    "Sarlat"
   ]
+ },
+ {
+  "q": "Où manger à Londres ?",
+  "contient": [
+   "Londres"
+  ],
+  "interdit": [
+   "Munger"
+  ]
+ },
+ {
+  "q": "Faut-il un visa pour le Japon ?",
+  "contient": [
+   "Passeport français"
+  ]
+ },
+ {
+  "q": "Quelle monnaie au Maroc ?",
+  "contient": [
+   "on paie en"
+  ]
+ },
+ {
+  "q": "Quel temps à Lisbonne en avril ?",
+  "contient": [
+   "Lisbonne",
+   "avril"
+  ]
  }
 ]

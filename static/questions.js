@@ -2,14 +2,16 @@
    Comprend une question en français sur n'importe quelle ville du guide, trouve la ville citée
    (ou celle de la page), charge le fichier donnees.json de sa fiche et répond. Sans IA, sans frais. */
 (function () {
-  var boites = document.querySelectorAll('.questions');
-  if (!boites.length) return;
+  var boites = document.querySelectorAll('.questions');  // 15/12/2026 : plus de sortie anticipée, la recherche universelle ouvre une boîte à la demande
   var root = document.body.getAttribute('data-root') || '';
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
+  // mots courants qui sont aussi d'autres noms de villes (« Manger » = Munger, Inde) : jamais pris seuls pour une ville
+  // (« Où manger ? » sur la fiche de Londres répondait pour Munger, recherche universelle, 15/12/2026)
+  ('manger dormir boire sortir visiter voyager loger acheter nager marcher').split(' ').forEach(function (m) { vide[m] = 1; });
   var index = null, noms = null, paysNoms = null, cache = {};
 
   function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`\-|?!.,;:()«»"]/g, ' ').replace(/\s+/g, ' ').trim(); }
@@ -1390,7 +1392,8 @@
       + lien(d, '', 'Ouvrir la fiche complète') + ' <span class="q-infos">' + nb(d.infos) + ' informations dans cette fiche.</span>';
   }
 
-  boites.forEach(function (b) {
+  function initBoite(b) {
+    if (b.dataset.qInit) return; b.dataset.qInit = '1';
     var input = b.querySelector('.q-input'), rep = b.querySelector('.q-rep'), form = b.querySelector('.q-form'), sugg = b.querySelector('.q-sugg');
     // Question à voix haute (téléphones et navigateurs qui le permettent)
     var Reco = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -1454,7 +1457,12 @@
             var rg = reponseLecteur(q, { slug: v ? v[1] : '' }, liste || []);
             if (rg) { rep.innerHTML = '<div class="q-texte"><p>' + E(rg.r).replace(/\n/g, '<br>') + '</p><p class="note">Réponse vérifiée le ' + E(rg.date || '') + (rg.source ? ' · source : ' + E(rg.source) : '') + '.</p>' + boutonIA(q, {}, 1) + '</div>'; return; }
             if (ch && ld) rep.innerHTML = pasLeChiffre(ch, ld) + boutonIA(q, {});
-            else rep.innerHTML = '<p class="q-vide">De quelle ville parlez-vous ? Ajoutez son nom à la question, par exemple « Quel temps fait-il à Lisbonne ? ».</p>' + boutonIA(q, {});
+            else {
+              // 15/12/2026 (recherche universelle) : question générale de voyage (valise, décalage horaire, carte bancaire…) → pages du guide
+              var cs = window.DME_conseilsPour ? window.DME_conseilsPour(q) : '';
+              if (cs) rep.innerHTML = '<div class="q-texte"><p>Le guide en parle ici :</p>' + cs + '<p class="note">Pour une ville précise, ajoutez son nom à la question (« Quel budget pour Lisbonne ? »).</p>' + boutonIA(q, {}, 1) + '</div>';
+              else rep.innerHTML = '<p class="q-vide">De quelle ville parlez-vous ? Ajoutez son nom à la question, par exemple « Quel temps fait-il à Lisbonne ? ».</p>' + boutonIA(q, {});
+            }
             memoireIA(rep, q, {});
           });
           return;
@@ -1540,5 +1548,7 @@
     }
     form.addEventListener('submit', function (e) { e.preventDefault(); demander(); });
     input.addEventListener('focus', function () { chargerIndex(function () {}); }, { once: true });
-  });
+  }
+  boites.forEach(initBoite);
+  window.DME_initQuestions = initBoite;  // panneau de question de la recherche universelle (static/recherche.js)
 })();

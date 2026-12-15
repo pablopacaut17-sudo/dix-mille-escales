@@ -305,7 +305,7 @@ def tetes(root, titre, description, image=None):
 def page(root, titre, description, corps, recherche=True, image=None):
     """Gabarit commun à toutes les pages générées. root = chemin relatif vers la racine du site."""
     rech = ('<form class="search" role="search" onsubmit="return false"><label for="q" class="vh">Chercher une ville</label>'
-            '<input id="q" type="search" autocomplete="off" placeholder="Chercher une ville">'
+            '<input id="q" type="search" autocomplete="off" placeholder="Ville, pays, lieu, question…">'
             '<ul id="results"></ul></form>') if recherche else ""
     return f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
@@ -319,10 +319,10 @@ def page(root, titre, description, corps, recherche=True, image=None):
 <button type="button" class="theme-btn" id="theme-btn" aria-label="Changer le thème d’affichage">Thème : auto</button></div></header>
 <main class="wrap" id="contenu">{corps}</main>
 <footer class="foot" id="pied"><div class="in">{PROMO_VOISIN}<p class="foot-note"><span data-compteur>…</span> informations · mis à jour le <span data-maj>…</span> · <a href="{root}mentions-legales/">Mentions légales</a></p></div></footer>
-<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script><script src="{root}static/questions.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script></body></html>"""
+<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script><script src="{root}static/questions.js"></script><script src="{root}static/recherche.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script></body></html>"""
 
 
-SCRIPTS = ("app.js", "fiche.js", "questions.js", "lieux.js", "onglets.js", "carte.js", "carnet.js", "nav.js", "langue.js")
+SCRIPTS = ("app.js", "fiche.js", "questions.js", "recherche.js", "lieux.js", "onglets.js", "carte.js", "carnet.js", "nav.js", "langue.js")
 
 
 def page_legere(root, titre, description, corps, image=None):
@@ -334,6 +334,61 @@ def page_legere(root, titre, description, corps, image=None):
             + (f'<meta property="og:image" content="{E(image)}">' if image else "")  # le reste (icônes) est ajouté par static/leger.js : pages légères
             + f'<link rel="stylesheet" href="{root}static/style.css"></head>'
             f'<body data-root="{root}"><main class="wrap" id="contenu">{corps}</main><script src="{root}static/leger.js"></script></body></html>')
+
+
+# Recherche universelle (demande de Pablo du 14/12/2026 : « une réponse à n'importe quoi ») : static/recherche.json
+# (pays et leurs autres noms) et static/mots/xx.json.gz (index plein texte léger des textes rédigés : pour chaque mot,
+# les 10 villes les plus peuplées dont la fiche le mentionne, par leur rang dans static/index.json). Chargés à la demande.
+AUTRES_NOMS_PAYS = {"GB": ["Angleterre", "Grande-Bretagne", "Écosse", "Pays de Galles", "UK"], "US": ["USA", "Amérique", "Etats-Unis d'Amérique"],
+                    "NL": ["Hollande"], "CZ": ["République tchèque"], "KR": ["Corée"], "AE": ["Dubaï émirats", "Emirats"], "RU": ["Russie"],
+                    "MM": ["Birmanie"], "CI": ["Côte d'Ivoire"], "VN": ["Vietnam", "Viet Nam"], "CD": ["RDC"], "LK": ["Ceylan"], "MK": ["Macédoine"]}
+MOTS_VIDES_TEXTE = set("""avec dans pour plus sont cette elle elles leur leurs nous vous mais comme tout tous toute toutes aussi bien encore
+entre depuis sans sous chez donc alors avant apres pendant tres peut etre fait faire font sera seront avoir etait ainsi autre autres
+quelques plusieurs chaque meme celle celui ceux dont lors vers selon notamment souvent environ moins deja ville villes votre vos
+prevoyez pensez quand partir habitants habitant centre lieu lieux site sites peuvent permet offre propose proposent""".split())
+
+
+def index_recherche(villes_idx, pays):
+    import unicodedata
+    def n_(t):
+        t = unicodedata.normalize("NFKD", str(t)).encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", t)
+    codes = {v["pays"] for v in villes_idx}
+    lp = []
+    for cc, p_ in sorted(pays.items()):
+        if cc not in codes or not p_.get("nom"):
+            continue
+        alts = [x for x in [p_.get("nom_en")] + AUTRES_NOMS_PAYS.get(cc, []) if x and x != p_["nom"]]
+        lp.append([cc.lower(), p_["nom"], alts, p_.get("capitale", "")])
+    ecrire("static/recherche.json", json.dumps({"pays": lp}, ensure_ascii=False, separators=(",", ":")))
+
+    def textes(x):
+        if isinstance(x, str):
+            yield x
+        elif isinstance(x, dict):
+            for y in x.values():
+                yield from textes(y)
+        elif isinstance(x, list):
+            for y in x:
+                yield from textes(y)
+    post, lus = {}, 0
+    for pos, v in enumerate(villes_idx):
+        red = lire(f"redaction/{v['id']}.json")
+        if not red:
+            continue
+        lus += 1
+        nomv = set(n_(v["nom"]).split())
+        for w in set(re.findall(r"[a-z]{4,}", n_(" ".join(textes(red))))) - MOTS_VIDES_TEXTE - nomv:
+            post.setdefault(w, []).append(pos)
+    paquets = {}
+    for w, l in post.items():
+        if len(l) > max(300, lus // 12):  # mot trop courant : il ne distingue aucune ville
+            continue
+        l.sort(key=lambda i: -(villes_idx[i].get("population") or 0))
+        paquets.setdefault(w[:2], {})[w] = l[:10]
+    for cle, d in paquets.items():
+        ecrire_gz(f"static/mots/{cle}.json.gz", d)
+    print(f"Recherche universelle : {len(lp)} pays, {sum(len(d) for d in paquets.values())} mots indexés dans {lus} textes rédigés ({len(paquets)} fichiers).")
 
 
 def script_leger():
@@ -3357,6 +3412,7 @@ def main():
               "|".join(v["alts"]) if (v["population"] >= 30000 or v["niveau"] != "autre") else "|".join(v["alts"][:1]),
               1 if v["niveau"] == "phare" else 0] for v in villes if not v.get("doublon_de")]
     ecrire("static/index.json", json.dumps(index, ensure_ascii=False, separators=(",", ":")))
+    index_recherche([v for v in villes if not v.get("doublon_de")], pays)
     # Lien vers l'autre site : pour chaque aéroport, la ville la plus proche (Cotes & Routes l'affiche sur la fiche de l'aéroport)
     par_code = {}
     for v in villes:
@@ -3471,7 +3527,10 @@ def main():
             faits.append(("Sécurité", f'{alerte["niveau"]} sur 4, {NIVEAU_ALERTE[alerte["niveau"]][0].lower()}'))
         if cout:
             faits.append(("Niveau des prix", f'{round(cout["indice"] * 100)} % de la France'))
-        dl = "".join(f"<div><dt>{E(k)}</dt><dd>{E(x)}</dd></div>" for k, x in faits if x)
+        # 15/12/2026 : ancres pour la recherche universelle (« visa Japon » → #pays-visa, « monnaie au Maroc » → #pays-monnaie)
+        ancres = {"Capitale": "pays-capitale", "Langues": "pays-langue", "Monnaie": "pays-monnaie", "Visa (passeport français)": "pays-visa",
+                  "Sécurité": "pays-securite", "Niveau des prix": "pays-prix", "Indicatif": "pays-indicatif"}
+        dl = "".join(f'<div{f" id={chr(34)}{ancres[k]}{chr(34)}" if k in ancres else ""}><dt>{E(k)}</dt><dd>{E(x)}</dd></div>' for k, x in faits if x)
         lien = lambda w: f'<a href="../../villes/{w["slug"]}/">{E(w["nom"])}<span>{nombre(w["population"])} hab.</span></a>'
         corps = (f'<section class="hero"><p class="crumbs"><a href="../../">Accueil</a> › <a href="../#{pz.get("continent", "")}">{E(CONTINENTS.get(pz.get("continent", ""), ""))}</a></p>'
                  f'<h1 class="city">{E(nomp)}</h1><p class="tagline">{nombre(len(lv))} villes de plus de 5 000 habitants dans le guide.</p></section>'

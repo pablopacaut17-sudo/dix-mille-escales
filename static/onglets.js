@@ -24,6 +24,13 @@
     { id: 'plus', nom: 'Plus', long: 'Comprendre la ville : histoire, chiffres, archives', secs: ['en-bref', 'essentiel', 'avis', 'guide-comprendre', 'initie', 'profils', 'faq', 'histoire', 'culture', 'inspirations', 'geographie', 'economie', 'sport', 'transports', 'personnalites', 'jumelages', 'savoir', 'porto', 'quiz', 'popularite', 'visiteurs', 'population-histoire', 'seismes-volcans', 'tsunamis-cyclones', 'catastrophes', 'changements', 'avis-lecteurs', 'wikivoyage-autre'] }
   ];
   var ANCIENS = { essentiel: 'plus', visiter: 'faire', adresses: 'manger', culture: 'plus' };  // anciens liens #onglet-…
+  // Liens de la recherche universelle (#manger, #quartiers…) quand la fiche n'a pas cette rubrique précise (15/12/2026)
+  var VOISINES = { quartiers: ['dormir'], dormir: ['quartiers'], securite: ['arnaques', 'conseils'], arriver: ['guide-aller', 'transports-communs', 'bouger'],
+    plages: ['alentours', 'proches'], 'carte-lieux': ['itineraires', 'lieux', 'voir'], fetes: ['feries'], histoire: ['en-bref'], manger: ['adresses'],
+    'autour-moi': ['alentours', 'proches'], langue: ['conseils'], sante: ['conseils'], itineraires: ['voir', 'lieux'] };
+  var ONGLET_DE = { manger: 'manger', quartiers: 'dormir', dormir: 'dormir', itineraires: 'faire', 'carte-lieux': 'faire', fetes: 'faire', plages: 'autour',
+    'autour-moi': 'autour', formalites: 'pratique', budget: 'pratique', securite: 'pratique', arriver: 'pratique', langue: 'pratique', sante: 'pratique',
+    'quand-partir': 'meteo', meteo: 'meteo', histoire: 'plus' };
   var RUBRIQUE_ONGLET = { voir: 'faire', faire: 'faire', alentours: 'autour', manger: 'manger', dormir: 'dormir', acheter: 'faire' };
   var NOMS_RUB = { voir: 'À voir', faire: 'Activité', alentours: 'Aux alentours', manger: 'Manger et boire', dormir: 'Dormir', acheter: 'Acheter', bouger: 'Se déplacer' };
   var fait = false;
@@ -370,6 +377,11 @@
       if (id.indexOf('onglet-') === 0) { var oid = id.slice(7); oid = panels[oid] ? oid : ANCIENS[oid]; if (oid && panels[oid] && actifs.some(function (o) { return o.id === oid; })) { ouvrir(oid, false); return true; } }
       var el = document.getElementById(id);
       if (el && boite.contains(el)) { aller(el, eclat); return true; }
+      // 15/12/2026 (recherche universelle) : rubrique absente de cette fiche → rubrique voisine, sinon le bon onglet
+      var alt = (VOISINES[id] || []).map(function (x) { return document.getElementById(x); }).filter(function (x) { return x && boite.contains(x); })[0];
+      if (alt) { aller(alt, eclat); return true; }
+      var oo = ONGLET_DE[id];
+      if (oo && panels[oo] && actifs.some(function (o) { return o.id === oo; })) { ouvrir(oo, false); return true; }
       return false;
     }
     document.addEventListener('click', function (e) {
@@ -413,6 +425,10 @@
       });
       res.innerHTML = html + '<div id="og-lieux"></div>' || '';
       res.hidden = false;
+      if (window.DME_chercherPartout) {  // recherche universelle (15/12/2026) : rien n'est jamais sans issue
+        res.insertAdjacentHTML('beforeend', '<button type="button" class="og-partout">🔎 « ' + E(q.value.trim()) + ' » ailleurs : tout le guide, ou poser la question</button>');
+        res.querySelector('.og-partout').addEventListener('click', function () { var v = q.value.trim(); res.hidden = true; if (/\?$/.test(v) || v.split(/\s+/).length >= 3) window.DME_poser(v); else window.DME_chercherPartout(v); });
+      }
       res.querySelectorAll('button[data-i]').forEach(function (b) { b.addEventListener('click', function () { var x = trouves[+b.getAttribute('data-i')]; res.hidden = true; aller(x.el, true); }); });
       chargerLieux().then(function (L) {
         if (norm(q.value.trim()) !== t) return;

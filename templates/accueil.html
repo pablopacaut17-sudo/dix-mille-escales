@@ -209,6 +209,25 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
   html body .prose,html body .lead,html body .q-texte{max-width:none}
   html body :is(td,th){padding-top:.6rem;padding-bottom:.6rem}
 }
+/* Recherche universelle (static/recherche.js, 15/12/2026) : résultats groupés par type, panneau de question, « Chercher partout » */
+#results,.rch-liste{max-height:min(70vh,560px);overflow-y:auto;overscroll-behavior:contain}
+#results li.rch-g,.rch-liste li.rch-g{display:block;font-family:var(--display);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:.55rem .8rem .15rem;cursor:default;background:none}
+#results li a,.rch-liste li a{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:.5rem .75rem;border-radius:8px;color:var(--ink);text-decoration:none;font-family:var(--display);font-size:.97rem;line-height:1.3;min-height:40px;justify-content:center}
+#results li a span,.rch-liste li a span{color:var(--muted);font-size:.84rem;white-space:normal}
+#results li a:hover,#results li a[aria-selected="true"],.rch-liste li a:hover,.rch-liste li a[aria-selected="true"]{background:var(--soft)}
+.finder li{display:block;padding:0}.finder li:hover{background:none}
+.rch-liste{position:absolute;z-index:40;left:0;right:0;top:calc(100% + 4px);list-style:none;margin:0;padding:.3rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(18,49,59,.18)}
+.rch-liste:empty{display:none}
+.rch-panneau{position:fixed;inset:0;z-index:200;background:rgba(10,25,30,.45);display:none;align-items:flex-start;justify-content:center;padding:64px 12px 24px;overflow-y:auto}
+.rch-panneau.ouvert{display:flex}
+.rch-in{position:relative;width:100%;max-width:760px}
+.rch-in .q-sugg{display:none}.rch-in .questions{margin:0;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.rch-fermer{position:absolute;right:10px;top:10px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);color:var(--ink);font-size:1.1rem;cursor:pointer}
+.rch-ailleurs{margin:.35rem 0 .2rem}
+.rch-ailleurs:empty{display:none}
+.rch-ailleurs button{font-family:var(--display);font-size:.9rem;padding:.4rem .8rem;min-height:40px;border-radius:999px;border:1px dashed var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.og-partout{display:block;width:100%;margin-top:.4rem}
+@media (max-width:640px){.rch-panneau{padding:56px 8px 16px}.rch-liste{position:static;margin-top:.4rem;box-shadow:none}}
 </style>
 </head>
 <body>
@@ -225,10 +244,10 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
     <h1>Toutes les villes du monde. Un guide pour chacune.</h1>
     <p class="sub">Des métropoles aux villes que personne ne raconte : où aller, quoi voir, combien ça coûte, quand partir. Vérifié en continu.</p>
     <div class="finder" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-owns="results" id="finder">
-      <label for="q" class="vh">Chercher une ville</label>
+      <label for="q" class="vh">Chercher une ville, un pays, un lieu ou poser une question</label>
       <input id="q" type="search" autocomplete="off" placeholder="Où voulez-vous aller ?" aria-autocomplete="list" aria-controls="results">
       <ul id="results" role="listbox"></ul>
-      <p class="hint" id="hint">Une ville (Lisbonne, Osaka, Tombouctou…) ou directement une question (« Quand partir à Bali ? »).</p>
+      <p class="hint" id="hint">Une ville, un pays, un monument, un plat, un code d’aéroport ou directement une question (« Que faire à Prague en 2 jours ? »).</p>
     </div>
 
     <!-- 15/12/2026 : raccourcis sous la recherche (demande de Pablo : trouver en quelques secondes) -->
@@ -417,37 +436,7 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
     if(scroll)card.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'});
   }
 
-  /* ---- recherche ---- */
-  var q=document.getElementById('q'),res=document.getElementById('results'),finder=document.getElementById('finder'),hits=[],act=-1;
-  function search(){var t=norm(q.value).trim();hits=[];act=-1;
-    if(t.length<2){res.innerHTML='';finder.setAttribute('aria-expanded','false');return;}
-    for(var i=0;i<C.length&&hits.length<40;i++){var c=C[i],k=c.key;if(k.indexOf(t)===0||k.indexOf(' '+t)>-1)hits.push(c);}
-    hits.sort(function(a,b){var pa=norm(a.name).indexOf(t)===0?0:1,pb=norm(b.name).indexOf(t)===0?0:1;return pa-pb||(b.full-a.full)||(b.ph-a.ph)||b.pop-a.pop;});
-    if(hits.length<8){chargerIdx(function(){var t2=norm(q.value).trim();if(t2!==t)return;var plus=[];for(var j=0;j<IDX.length&&plus.length<30;j++){var c=IDX[j];if(c.key.indexOf(t)===0||c.key.indexOf(' '+t)>-1)plus.push(c);}
-      plus.sort(function(a,b){return b.pop-a.pop;});var n=hits.length;hits=hits.concat(plus.slice(0,8-n));afficher();});}
-    hits=hits.slice(0,8);
-    afficher();
-  }
-  /* Une seule case pour tout : une ville ouvre sa fiche, une question part vers la boîte à questions */
-  function qa(){var v=q.value.trim(),t=norm(v);return !!document.getElementById('question')&&(/\?$/.test(v)||t.split(/\s+/).filter(Boolean).length>=3||/^(quel|quelle|quels|quelles|comment|combien|pourquoi|ou |faut|est ce|distance|meteo|que |qui |quand )/.test(t));}
-  function qaFort(){var v=q.value.trim(),t=norm(v);return /\?$/.test(v)||/^(quel|quelle|quels|quelles|comment|combien|pourquoi|ou |faut|est ce|distance|meteo|que |qui |quand )/.test(t)||t.split(/\s+/).filter(Boolean).length>=5;}
-  function poser(){var i=document.getElementById('question');if(!i)return;i.value=q.value.trim();res.innerHTML='';finder.setAttribute('aria-expanded','false');var f=i.form||i.closest('form');if(f&&f.requestSubmit)f.requestSubmit();setTimeout(function(){var r=document.querySelector('.q-rep');(r&&r.textContent.trim()?r:i).scrollIntoView({behavior:'smooth',block:'start'});},700);}
-  function afficher(){
-    if(qa()){var esc=q.value.trim().replace(/[<>&"]/g,'');res.innerHTML='<li role="option" id="optq" data-q="1"><b>💬 Poser la question : « '+esc+' »</b><span>Réponse tout de suite, à partir des fiches du guide</span></li>'+(/\?$/.test(q.value.trim())?'':hits.map(function(c,i){return '<li role="option" id="opt'+i+'" aria-selected="false" data-i="'+i+'"><b>'+c.name+'</b><span>'+(c.page?c.pays:country(c.cc))+' · '+fmtN.format(c.pop)+' hab.</span></li>';}).join(''));
-      finder.setAttribute('aria-expanded','true');
-      var lq=res.querySelector('li[data-q]');lq.addEventListener('mousedown',function(e){e.preventDefault();poser();});
-      res.querySelectorAll('li[data-i]').forEach(function(li){li.addEventListener('mousedown',function(e){e.preventDefault();pick(+li.getAttribute('data-i'));});});
-      return;}
-    res.innerHTML=hits.length?hits.map(function(c,i){return '<li role="option" id="opt'+i+'" aria-selected="false" data-i="'+i+'"><b>'+c.name+(c.full?'<span class="tag full">Fiche complète</span>':c.ph?'<span class="tag phare">Phare</span>':'')+'</b><span>'+(c.page?c.pays:country(c.cc))+' · '+fmtN.format(c.pop)+' hab.</span></li>';}).join(''):'<li aria-disabled="true"><span>Aucune ville du guide ne correspond. Vérifiez l’orthographe ou essayez le nom local.</span></li>';
-    finder.setAttribute('aria-expanded','true');
-    res.querySelectorAll('li[data-i]').forEach(function(li){li.addEventListener('mousedown',function(e){e.preventDefault();pick(+li.getAttribute('data-i'));});});
-  }
-  function pick(i){var c=hits[i];if(!c)return;if(c.page){location.href='villes/'+c.slug+'/';return;}q.value=c.name;res.innerHTML='';finder.setAttribute('aria-expanded','false');select(c,true);}
-  var IDX=null;function chargerIdx(cb){if(IDX)return cb();fetch('static/index.json').then(function(r){return r.json();}).then(function(d){var vus={};C.forEach(function(c){vus[c.slug]=1;});IDX=d.filter(function(r){return !vus[r[1]];}).map(function(r){return {name:r[0],slug:r[1],pays:r[2],pop:r[3],key:norm(r[0]+' '+(r[4]||'').split('|').join(' ')),page:true};});cb();}).catch(function(){IDX=[];cb();});}
-  function mark(){res.querySelectorAll('li[data-i]').forEach(function(li,i){li.setAttribute('aria-selected',i===act?'true':'false');});q.setAttribute('aria-activedescendant',act>-1?'opt'+act:'');}
-  q.addEventListener('input',search);
-  q.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){act=Math.min(hits.length-1,act+1);mark();e.preventDefault();}else if(e.key==='ArrowUp'){act=Math.max(0,act-1);mark();e.preventDefault();}else if(e.key==='Enter'){e.preventDefault();if(act<0&&(qaFort()||!hits.length))poser();else pick(act>-1?act:0);}else if(e.key==='Escape'){res.innerHTML='';}});
-  q.addEventListener('blur',function(){setTimeout(function(){res.innerHTML='';},150);});
+  /* ---- recherche : static/recherche.js (recherche universelle, 15/12/2026 : villes, pays, lieux, plats, aéroports, questions) ---- */
 
   /* ---- chiffres ---- */
   var nC={},nCont={};C.forEach(function(c){nC[c.cc]=1;nCont[CONT[c.cc]]=1;});
@@ -468,7 +457,6 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
 
   resize(); applyTheme();
   var dep=C.filter(function(c){return c.name==='Paris';})[0]; if(dep)select(dep,false);
-  if(q.value.trim())search();
   }
   var essais=0;
   function charger(){fetch('static/accueil.json?v=__DATAV__').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(demarrer).catch(function(){
@@ -502,6 +490,7 @@ h2.sec{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,4vw,2.7
 })();
 </script>
 <script src="static/questions.js"></script>
+<script src="static/recherche.js"></script>
 <script src="static/langue.js"></script>
 <nav class="barre-bas" aria-label="Navigation rapide">
 <a href="./" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</a>

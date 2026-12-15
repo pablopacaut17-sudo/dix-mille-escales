@@ -4,6 +4,15 @@
 > **RÈGLE PERMANENTE (Pablo, 08/12/2026) : toute donnée du site doit être LISIBLE ET TROUVABLE** : affichée sur la fiche de la ville (ou une page dédiée) et accessible par la recherche ou la boîte à questions (ex. « séismes près de Lisbonne », « quel temps faisait-il à Lyon le 3 mai 2010 »). Chaque séance vérifie que ce qu'elle ajoute se trouve ainsi, sinon elle ajoute la question ou le lien.
 
 
+## [ ] **Urgent** : recherche universelle — demande de Pablo du 14/12
+Fait le 15/12 (matin) : static/recherche.js derrière l'icône « Chercher », la recherche de l'accueil, les boîtes à questions, la recherche dans la fiche et les filtres (voir le journal). Reste :
+- [ ] Vérifier sur le site EN LIGNE (github.io n'était pas joignable depuis la tâche) : premier passage du robot de contrôle avec tests/recherches.json (24 recherches témoins) et des 4 nouvelles questions fixes.
+- [ ] Lieux célèbres dans les suggestions : vérifier en ligne (l'index static/celebres/ était vide dans le rendu de test) que « tour Eiffel », « Colisée », « Sagrada » proposent bien le lieu.
+- [ ] Plats : la liste fixe compte ≈ 110 plats ; au-delà, « Dans les textes du guide ». Idée : indexer aussi la cuisine (champ « cuisine ») des restaurants des lieux, par ville.
+- [ ] Questions générales sans ville (« comment éviter le décalage horaire ? », « que mettre dans sa valise ? ») : réponses rédigées à ajouter dans static/reponses.json ou renvoi vers premier-voyage/ et preparer/ ; aujourd'hui elles partent vers « Demander à l'IA ».
+- [ ] Pages Pays : rubriques ancrées (« Japon › Visa » ouvre la page du pays, pas encore la rubrique visa précise).
+- [ ] Cotes & Routes : même recherche universelle (autre dépôt, non touché ici).
+
 ## [ ] **Urgent** : itinéraires, cartes, rayon autour de l'hébergement, manger — demande de Pablo du 14/12
 Fait le 15/12 (séance 1) : static/visite.js (incontournables variés par notoriété, itinéraires ½ j / 1 / 2 / 3 jours à pied avec
 midi, soir, minutes de marche, carte Leaflet + OSM, cases « fait », partage ; « Autour de moi » position / point sur la carte /

@@ -481,6 +481,40 @@ def controler_questions(R, site, fichier):
         nav.close()
 
 
+def controler_recherches(R, site, fichier):
+    """Recherches témoins (15/12/2026) : la recherche universelle de l'accueil (champ #q) doit proposer la bonne
+    suggestion pour une ville mal écrite, un pays, un code d'aéroport, un plat, un mois, une question courante…"""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        R.alerte("recherches", "Playwright", "non installé : recherches témoins non faites"); return
+    tests = lire_json(fichier) or []
+    with sync_playwright() as p:
+        nav = p.chromium.launch()
+        page = nav.new_page(viewport={"width": 390, "height": 844})
+        try:
+            page.goto(site, wait_until="load", timeout=60000)
+        except Exception as e:
+            R.alerte("recherches", site, f"site injoignable : {e}"[:200]); nav.close(); return
+        for t in tests:
+            R.vu("recherches")
+            try:
+                page.fill("#q", ""); page.type("#q", t["q"], delay=5)
+                txt = ""
+                for _ in range(24):  # suggestions finies : deux lectures identiques de suite
+                    page.wait_for_timeout(300)
+                    n = " ".join(page.inner_text("#results").split())
+                    if n and n == txt:
+                        break
+                    txt = n
+            except Exception as e:
+                R.alerte("recherches", t["q"], f"la recherche ne répond pas : {e}"[:200]); continue
+            manque = [x for x in t.get("contient", []) if not any(o in txt for o in x.split("|"))]
+            if manque:
+                R.alerte("recherches", t["q"], f"suggestions sans « {' / '.join(manque)} » : {txt[:160]}")
+        nav.close()
+
+
 # ---------------------------------------------------------------- prises, tension, formalités (29/11/2026)
 FRANCE_OM = {"FR", "GF", "GP", "MQ", "RE", "YT", "BL", "MF", "PM", "NC", "PF", "WF", "TF"}  # build.py : « territoire français »
 
@@ -585,6 +619,7 @@ def main():
               ("lieux", lambda: controler_lieux(R, V, os.path.join(base, "lieux"), a.duree_max))]
     if a.site:
         etapes.append(("questions", lambda: controler_questions(R, a.site, os.path.join(c.RACINE, "tests", "questions.json"))))
+        etapes.append(("recherches", lambda: controler_recherches(R, a.site, os.path.join(c.RACINE, "tests", "recherches.json"))))
     for nom, f in etapes:
         t0 = time.monotonic()
         try:
