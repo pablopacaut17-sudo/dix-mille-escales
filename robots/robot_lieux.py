@@ -30,12 +30,15 @@ CIBLES = {
     "railway": ("station", None),
     "tourism": ("hotel|hostel|guest_house|museum|attraction|viewpoint|gallery|zoo|aquarium", None),
     "historic": ("monument|castle|memorial|ruins|archaeological_site|fort", None),
-    "leisure": ("park|garden|nature_reserve|sports_centre|fitness_centre|swimming_pool|stadium|playground", None),
+    "leisure": ("park|garden|nature_reserve|sports_centre|fitness_centre|swimming_pool|stadium|playground|dog_park", None),  # dog_park : 15/12/2026
     "sport": ("climbing", None),  # murs et salles d’escalade
     "shop": ("books|wine|deli|bakery|pastry|craft|art|antiques|gift|chocolate|sports|outdoor|bicycle", None),
     "place": ("suburb|neighbourhood|quarter", None),  # quartiers : nom + coordonnées seulement (compacts)
     "route": ("hiking", None),  # sentiers de randonnée qui passent par la ville (même sans fiche Wikidata)
 }
+# Rues et promenades piétonnes célèbres (15/12/2026) : seulement celles qui ont une fiche Wikidata (requête à part, ci-dessous)
+PIETONNES = 'way["highway"="pedestrian"]["name"]["wikidata"]'
+
 # Activités, cherchées dans le cercle urbain et aux alentours
 ACTIVITES = {
     "leisure": "water_park|marina|golf_course|swimming_area|beach_resort|ice_rink|horse_riding",
@@ -86,9 +89,10 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "place_of_worship": ("Lieu de culte", "voir"), "church": ("Église", "voir"), "cathedral": ("Église", "voir"),
         "chapel": ("Église", "voir"), "bridge": ("Pont", "voir"), "square": ("Place", "voir"), "tower": ("Tour", "voir"),
         "palace": ("Château", "voir"), "manor": ("Château", "voir"), "city_wall": ("Remparts", "voir"), "aqueduct": ("Monument", "voir"),
+        "pedestrian": ("Rue", "voir"), "dog_park": ("Parc à chiens", "faire"),  # 15/12/2026 : rues piétonnes célèbres, voyager avec son chien
         "station": ("Gare ou station", "bouger"), "bus_station": ("Gare routière", "bouger"), "ferry_terminal": ("Terminal de ferry", "bouger")}
-CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport", "office", "man_made")
-NOTABLES_SEULS = {"place_of_worship", "church", "cathedral", "chapel", "bridge", "square", "tower", "palace", "manor", "city_wall", "aqueduct"}
+CLES = ("amenity", "tourism", "historic", "leisure", "shop", "natural", "landuse", "boundary", "route", "railway", "place", "sport", "office", "man_made", "highway")
+NOTABLES_SEULS = {"place_of_worship", "church", "cathedral", "chapel", "bridge", "square", "tower", "palace", "manor", "city_wall", "aqueduct", "pedestrian"}
 MEMOIRE_MINEURE = {"stolperstein", "plaque", "blue_plaque", "stone", "war_memorial_plaque"}  # pavés et plaques : pas une visite
 DIRECTIONS = ["au nord", "au nord-est", "à l’est", "au sud-est", "au sud", "au sud-ouest", "à l’ouest", "au nord-ouest"]
 CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poisson", "italian": "italienne",
@@ -102,7 +106,7 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
-          "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant")
+          "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant", "vege", "chiens")
 COMMODITES = {"toilets", "drinking_water", "charging_station"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
 # Prises des bornes de recharge (clés socket:* d'OpenStreetMap) → noms courants
 PRISES = {"type2_combo": "CCS", "type2": "Type 2", "chademo": "CHAdeMO", "tesla_supercharger": "Tesla", "type1_combo": "CCS1",
@@ -144,6 +148,7 @@ def requetes(v):
     r, a = int(rayon_km(v) * 1000), f'{v["lat"]},{v["lon"]}'
     morceaux = [f'nwr["{k}"~"^({vals})$"]["name"](around:{r},{a});' for k, (vals, _) in CIBLES.items()]
     morceaux += [f'nwr["{k}"~"^({vals})$"]["name"](around:{r},{a});' for k, vals in ACTIVITES.items()]
+    morceaux.append(f'{PIETONNES}(around:{r},{a});')
     entete = f"[out:json][timeout:{DELAI_REQUETE}][maxsize:536870912];"
     if v["niveau"] == "autre" and v["population"] < 150000:
         return [entete + "(" + "".join(morceaux) + ");out center tags;"]
@@ -216,6 +221,8 @@ def normaliser(el, date, v=None, alentours=False):
             "Station de tram" if st_ in ("light_rail", "tram") or t.get("light_rail") == "yes" else "Gare ferroviaire"
     elif cle == "ferry_terminal":
         type_ = "Port (ferry)"
+    elif cle == "pedestrian":  # une rue piétonne célèbre peut être un pont (Karlův most) ou une place (Staroměstské náměstí)
+        type_ = "Pont" if t.get("bridge") not in (None, "", "no") else "Place" if t.get("area") == "yes" else "Rue"
     if alentours:
         rubrique = "alentours"
     rue = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
@@ -230,6 +237,22 @@ def normaliser(el, date, v=None, alentours=False):
          "fauteuil": {"yes": "oui", "limited": "partiel", "no": "non"}.get(t.get("wheelchair"), ""),
          "terrasse": {"yes": "oui", "no": "non"}.get(t.get("outdoor_seating"), ""),
          "wikidata": t.get("wikidata", ""), "patrimoine_mondial": t.get("heritage") == "1", "verifie_le": date}
+    # Végétariens et végans (15/12/2026) : diet:vegan / diet:vegetarian (« yes » ou « only ») ou cuisine végétarienne
+    cuis_ = t.get("cuisine", "")
+    if t.get("diet:vegan") == "only" or "vegan" in cuis_.split(";"):
+        f["vege"] = "végan"
+    elif t.get("diet:vegetarian") == "only" or "vegetarian" in cuis_.split(";"):
+        f["vege"] = "végétarien"
+    elif t.get("diet:vegan") in ("yes", "limited"):
+        f["vege"] = "plats végans"
+    elif t.get("diet:vegetarian") in ("yes", "limited"):
+        f["vege"] = "plats végétariens"
+    # Voyager avec son chien (15/12/2026) : dog=yes/leashed/outside ou pets=yes (hôtels, restaurants, cafés)
+    chien_ = t.get("dog") or t.get("pets") or ""
+    if chien_ in ("yes", "leashed", "outside", "unleashed"):
+        f["chiens"] = "en terrasse" if chien_ == "outside" else "oui"
+    elif chien_ == "no" and rubrique in ("manger", "dormir"):
+        f["chiens"] = "non"
     acces_net = t.get("internet_access", "")
     if acces_net in ("wlan", "yes", "wifi", "public"):  # Wi-Fi (01/12/2026)
         f["wifi"] = "payant" if t.get("internet_access:fee") == "yes" else "oui"

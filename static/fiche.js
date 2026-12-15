@@ -79,7 +79,7 @@
   }
   function lieu(f) {
     var x_ = extras(f, slug);
-    var meta = reperes(f).concat([f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '', f.wifi === 'payant' ? 'Wi-Fi payant' : f.wifi === 'oui' ? 'Wi-Fi' : '']).filter(Boolean).join(' · ');
+    var meta = reperes(f).concat([f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '', f.vege || '', f.chiens === 'oui' ? 'chiens acceptés' : f.chiens === 'en terrasse' ? 'chiens acceptés en terrasse' : '', f.wifi === 'payant' ? 'Wi-Fi payant' : f.wifi === 'oui' ? 'Wi-Fi' : '']).filter(Boolean).join(' · ');
     var p = f.id ? f.id.slice(4).split('/') : null;
     return '<li style="--c:var(--' + f.rubrique + ')"><h3>' + E(f.nom) + '</h3><div class="m">' + meta.split(' · ').filter(Boolean).map(function (x) { return '<span' + (/incontournable|Wikivoyage|avis de lecteurs/.test(x) ? ' class="rep"' : '') + '>' + E(x) + '</span>'; }).join('') + '</div>'
       + (f.adresse ? '<div class="i">' + E(f.adresse) + '</div>' : '') + (f.horaires ? '<div class="i">Horaires : ' + E(hfr(f.horaires)) + '</div>' : '')
@@ -133,6 +133,29 @@
       if (RQ.volcans) hq += '<p>Volcans actifs depuis la dernière glaciation à moins de 150 km :</p><ul>' + RQ.volcans.map(function (x) { return '<li><a href="https://volcano.si.edu/volcano.cfm?vn=' + E(x[4]) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a> : ' + x[1] + ' km' + (x[2] != null ? ', ' + nb(x[2]) + ' m' : '') + (x[3] ? ', ' + E(x[3]) : '') + '</li>'; }).join('') + '</ul>';
       if (RQ.eruptions) hq += '<p>' + nb(RQ.eruptions_n) + ' éruption' + (RQ.eruptions_n > 1 ? 's' : '') + ' significative' + (RQ.eruptions_n > 1 ? 's' : '') + ' (victimes, dégâts ou forte explosivité) à moins de 150 km' + (RQ.eruptions_n > 1 ? ', les plus récentes' : '') + ' :</p><ul>' + RQ.eruptions.map(function (x) { return '<li>' + dNcei(x[0]) + ' : ' + E(x[1]) + ' (' + x[2] + ' km)' + (x[3] != null ? ', indice d’explosivité ' + x[3] : '') + (x[4] ? ', ' + nb(x[4]) + ' mort' + (x[4] > 1 ? 's' : '') : '') + '</li>'; }).join('') + '</ul>';
       h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). ' + (RQ.meurtriers ? 'Séismes meurtriers : base des séismes significatifs de la NOAA NCEI (domaine public). ' : '') + (RQ.eruptions ? 'Éruptions : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public). ' : '') + 'Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
+    }
+    // Végétariens, chiens, petit budget (OpenStreetMap), 15/12/2026 : même rendu que voyageurs_html() de build.py
+    if (L && L.length) {
+      var vyp = function (l) { return l.sort(function (a, b) { return (a.distance_km || 99) - (b.distance_km || 99); }).slice(0, 5); }, vyh = '';
+      [['Végétarien et végan', vyp(L.filter(function (f) { return f.rubrique === 'manger' && f.vege; })), 'restaurant végétarien à '],
+       ['Avec son chien', vyp(L.filter(function (f) { return f.chiens === 'oui' || f.chiens === 'en terrasse' || f.type === 'Parc à chiens'; })), 'hôtel acceptant les chiens à '],
+       ['Dormir pas cher', vyp(L.filter(function (f) { return f.rubrique === 'dormir' && /^(Auberge de jeunesse|Camping|Maison d’hôtes)$/.test(f.type); })), 'dormir pas cher à '],
+       ['Manger pas cher', vyp(L.filter(function (f) { return f.type === 'Restauration rapide' || (f.rubrique === 'acheter' && /^(Marché|Boulangerie)$/.test(f.type)); })), 'manger pas cher à ']].forEach(function (g) {
+        if (!g[1].length) return;
+        vyh += '<p><b>' + g[0] + '</b> <span class="note">(« ' + E(g[2] + d.nom) + ' » dans la boîte à questions)</span></p><ul>' + g[1].map(function (f) {
+          var det = [f.type, g[0].charAt(0) === 'V' ? f.vege : '', g[0].charAt(0) === 'A' && f.chiens ? 'chiens acceptés' + (f.chiens === 'en terrasse' ? ' en terrasse' : '') : '', f.distance_km != null ? String(f.distance_km).replace('.', ',') + ' km' : ''].filter(Boolean).join(' · ');
+          return '<li>' + E(f.nom) + ' <span class="note">' + E(det) + '</span></li>';
+        }).join('') + '</ul>';
+      });
+      if (vyh) h += sec('voyageurs', 'Végétariens, chiens et petit budget', vyh + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », types d’hébergement ; OpenStreetMap ne donne pas les prix. Distance depuis le centre.</p>');
+    }
+    // Parcs naturels régionaux et réserves naturelles (Wikidata, CC0), 15/12/2026 : même rendu que parcs_autres_html() de build.py
+    if (d.parcs_autres && d.parcs_autres.length) {
+      h += sec('parcs-regionaux', 'Parcs naturels régionaux et réserves naturelles', '<p class="lead">Dont le centre est à moins de 50 km :</p><ul>' + d.parcs_autres.map(function (x) {
+        var det = [x[2] === 'regional' ? 'parc naturel régional' : 'réserve naturelle', 'centre à ' + x[1] + ' km'];
+        if (x[3]) det.push((x[3] >= 100 ? nb(x[3]) : String(x[3]).replace('.', ',')) + ' km²');
+        return '<li><b>' + (x[4] ? '<a href="https://fr.wikipedia.org/wiki/' + encodeURIComponent(x[4].replace(/ /g, '_')) + '" target="_blank" rel="noopener">' + E(x[0]) + '</a>' : E(x[0])) + '</b> : ' + det.join(', ') + '</li>';
+      }).join('') + '</ul><p class="note">Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central.</p>');
     }
     // Parcs nationaux (Wikidata, CC0), 14/12/2026 : même rendu que parcs_html() de build.py
     if (d.parcs && d.parcs.length) {

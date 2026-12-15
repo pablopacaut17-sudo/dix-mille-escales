@@ -547,6 +547,8 @@ def liste_lieux(rub, items, niveau="phare"):
                                       "payant" if f.get("payant") == "oui" else "gratuit" if f.get("payant") == "non" else "",
                                       "accessible en fauteuil" if f.get("fauteuil") == "oui" else "",
                                       "terrasse" if f.get("terrasse") == "oui" else "",
+                                      f.get("vege", ""),  # végétarien / végan (OSM diet:*), 15/12/2026
+                                      "chiens acceptés" + (" en terrasse" if f.get("chiens") == "en terrasse" else "") if f.get("chiens") in ("oui", "en terrasse") else "",
                                       "Wi-Fi payant" if f.get("wifi") == "payant" else "Wi-Fi" if f.get("wifi") == "oui" else "",
                                       "service d’urgences" if f.get("urgences") == "oui" else "") if x)
         reperes = []
@@ -1092,6 +1094,113 @@ def _lieux_ville(chemins):
     return res
 
 
+INCONTOURNABLES = None  # {id GeoNames: {"date", "lieux": [[Q, nom, lat, lon, nb Wikipédia, type, classe]]}} : robot_incontournables.py
+DIRECTIONS_ = ["au nord", "au nord-est", "à l’est", "au sud-est", "au sud", "au sud-ouest", "à l’ouest", "au nord-ouest"]
+
+
+def _direction(v, lat, lon):
+    t = math.pi / 180
+    y = math.sin((lon - v["lon"]) * t) * math.cos(lat * t)
+    x = math.cos(v["lat"] * t) * math.sin(lat * t) - math.sin(v["lat"] * t) * math.cos(lat * t) * math.cos((lon - v["lon"]) * t)
+    return DIRECTIONS_[int(((math.degrees(math.atan2(y, x)) + 360) % 360 + 22.5) // 45) % 8]
+
+
+def ajouter_incontournables(v, rubs):
+    """Lieux très connus (Wikidata, robot Incontournables, 15/12/2026 : pont Charles, place de la Vieille-Ville et Týn à
+    Prague, Fushimi Inari à Kyoto) ajoutés à « À voir » quand OpenStreetMap ne les a pas. Un lieu OSM de même identifiant
+    Wikidata, ou de même nom à moins de 300 m, est gardé et reçoit la notoriété (n). Les tronçons OSM d'une même rue
+    (même identifiant Wikidata) ne comptent qu'une fois dans « À voir »."""
+    global INCONTOURNABLES
+    if INCONTOURNABLES is None:
+        INCONTOURNABLES = (lire("incontournables.json", {}) or {}).get("villes") or {}
+        print(f"Incontournables (Wikidata) : {len(INCONTOURNABLES)} villes relevées.")
+    e = INCONTOURNABLES.get(str(v["id"]))
+    if not e or not e.get("lieux"):
+        return rubs
+    if rubs is None:
+        rubs = {"date": e.get("date", ""), "rayon_km": 3, "rayon_alentours_km": 30, "lieux": []}
+    lieux = rubs.setdefault("lieux", [])
+    par_q, vus_q = {}, set()
+    garde = []
+    for x in lieux:  # rues découpées en tronçons : un seul « À voir » par identifiant Wikidata
+        q = x.get("wikidata")
+        if q and x.get("rubrique") == "voir":
+            if q in vus_q:
+                continue
+            vus_q.add(q)
+        garde.append(x)
+        if q:
+            par_q.setdefault(q, []).append(x)
+    lieux[:] = garde
+
+    def nrm(t):
+        import unicodedata
+        t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", t).strip()
+    voir = [x for x in lieux if x.get("rubrique") in ("voir", "alentours") and isinstance(x.get("lat"), (int, float))]
+    ajoutes = 0
+    for q, nom, lat, lon, n, typ, _cl in e["lieux"]:
+        if par_q.get(q):
+            for x in par_q[q]:
+                x["n"] = max(x.get("n") or 0, n)
+                if x.get("rubrique") == "voir" and re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff]", x.get("nom", "")) \
+                        and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff]", nom):
+                    x["nom_local"], x["nom"] = x["nom"], nom  # 金閣寺 → « Kinkaku-ji » (nom français ou anglais de Wikidata)
+            continue
+        n_ = nrm(nom)
+        proche = next((x for x in voir if nrm(x.get("nom")) == n_ and dist((lat, lon), (x["lat"], x["lon"])) < 0.3), None)
+        if proche:
+            proche.setdefault("wikidata", q)
+            proche["n"] = max(proche.get("n") or 0, n)
+            continue
+        d_ = dist((v["lat"], v["lon"]), (lat, lon))
+        # « À voir » dans le cercle de la ville, ou jusqu'à 10 km pour les très connus (≥ 20 Wikipédia : Fushimi Inari à 6 km
+        # de Kyoto) ; au-delà, « Aux alentours » (visite.js les reprend dans les itinéraires s'ils sont très connus)
+        rub_ = "voir" if d_ <= (rubs.get("rayon_km") or 3) or (n >= 20 and d_ <= 10) else "alentours"
+        lieux.append({"id": "wd" + q, "nom": nom[:1].upper() + nom[1:], "type": typ, "rubrique": rub_, "lat": lat, "lon": lon,
+                      "distance_km": round(d_, 1), "direction": _direction(v, lat, lon), "wikidata": q, "n": n,
+                      "infos": 5, "source": "Wikidata"})
+        ajoutes += 1
+    if ajoutes:
+        CTX_INCONT[0] += 1
+        CTX_INCONT[1] += ajoutes
+    return rubs
+
+
+CTX_INCONT = [0, 0]  # villes complétées, lieux ajoutés (bilan du build)
+SPEC_LOCALES = None  # grille 1° × 1° des plats et boissons à lieu d'origine connu (robot_specialites.py, « locales »)
+
+
+def specialites_locales(v):
+    """Spécialités régionales ou de la ville (15/12/2026) : plats et boissons dont le lieu d'origine (Wikidata P1071, P2341,
+    P131) est à moins de 30 km de la ville (lieu de moins de 2 000 km², une ville) ou de 150 km (une région). Le lieu
+    d'origine est toujours affiché : jamais un plat d'une région présenté comme celui de la ville."""
+    global SPEC_LOCALES
+    if SPEC_LOCALES is None:
+        SPEC_LOCALES = {}
+        for q, e in ((lire("specialites.json", {}) or {}).get("locales") or {}).items():
+            for lieu, la, lo, aire in e.get("origines") or []:
+                SPEC_LOCALES.setdefault((int(la // 1), int(lo // 1)), []).append((la, lo, aire, lieu, q, e))
+        print(f"Spécialités régionales : {sum(len(x) for x in SPEC_LOCALES.values())} lieux d'origine.")
+    if not SPEC_LOCALES:
+        return []
+    res, vus = [], set()
+    i0, j0 = int(v["lat"] // 1), int(v["lon"] // 1)
+    for i in range(i0 - 2, i0 + 3):
+        for j in range(j0 - 2, j0 + 3):
+            for la, lo, aire, lieu, q, e in SPEC_LOCALES.get((i, j), ()):
+                if q in vus:
+                    continue
+                d_ = dist((v["lat"], v["lon"]), (la, lo))
+                ville_ = 0 < aire < 2000
+                if d_ <= (30 if ville_ or not aire else 150):
+                    vus.add(q)
+                    res.append((0 if ville_ and d_ <= 30 else 1, -(e.get("n") or 0), {"nom": e["nom"], "lieu": lieu,
+                                **({"desc": e["desc"]} if e.get("desc") else {}), **({"ici": 1} if ville_ and d_ <= 15 else {})}))
+    res.sort(key=lambda x: (x[0], x[1]))
+    return [x[2] for x in res[:8]]
+
+
 ARCH_JOURS = 7  # « Le temps des derniers jours » : jours d'archives montrés sur chaque fiche
 
 
@@ -1219,14 +1328,19 @@ def archives_risques():
     except (OSError, ValueError, TypeError, IndexError):
         pass
     grille_p, n_p = {}, 0  # parcs nationaux (robot_parcs.py, Wikidata CC0), 14/12/2026
+    grille_a, n_a = {}, 0
     try:
         with gzip.open(os.path.join(DONNEES, "archives", "parcs", "parcs.json.gz"), "rt", encoding="utf-8") as f:
-            for x in (json.load(f).get("parcs") or {}).values():
+            doc_p = json.load(f)
+            for x in (doc_p.get("parcs") or {}).values():
                 grille_p.setdefault((math.floor(x["lat"]), math.floor(x["lon"])), []).append(x)
                 n_p += 1
+            for x in (doc_p.get("autres") or {}).values():  # parcs naturels régionaux et réserves naturelles, 15/12/2026
+                grille_a.setdefault((math.floor(x["lat"]), math.floor(x["lon"])), []).append(x)
+                n_a += 1
     except (OSError, ValueError, TypeError, KeyError):
         pass
-    return {"p": grille_p, "n_p": n_p, "s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v, "e": grille_e, "t": grille_t, "c": grille_c,
+    return {"a": grille_a, "n_a": n_a, "p": grille_p, "n_p": n_p, "s": grille_s, "v": grille_v, "n_s": n_s, "n_v": n_v, "e": grille_e, "t": grille_t, "c": grille_c,
             "tempetes": tempetes, "n_e": n_e, "n_t": n_t, "n_c": n_c, "m": grille_m, "n_m": n_m}
 
 
@@ -1251,6 +1365,67 @@ def parcs_ville(v, ctx):
             vus.add(x[0])
             out.append(x)
     return out[:6]
+
+
+AUTRES_KM = 50  # parcs naturels régionaux et réserves naturelles dont le centre est à moins de AUTRES_KM km
+
+
+def parcs_autres_ville(v, ctx):
+    """Parcs naturels régionaux et réserves naturelles proches (robot_parcs.py, Wikidata CC0, 15/12/2026) :
+    [[nom, km, « regional » ou « reserve », km², article fr], …], les plus proches d'abord (8 au plus)."""
+    r = ctx.get("risques") or {}
+    if not r.get("n_a"):
+        return []
+    p, res, vus = (v["lat"], v["lon"]), [], set()
+    for x in _autour(r["a"], v["lat"], v["lon"], AUTRES_KM):
+        d = dist(p, (x["lat"], x["lon"]))
+        if d <= AUTRES_KM and x["nom"] not in vus:
+            vus.add(x["nom"])
+            res.append([x["nom"], round(d), x.get("g", "reserve"), x.get("km2"), x.get("wiki")])
+    res.sort(key=lambda x: (x[2] != "regional", x[1]))
+    return res[:8]
+
+
+def voyageurs_html(nom, tous):
+    """Section « Végétariens, chiens, petit budget » (15/12/2026, OpenStreetMap ODbL) : quelques adresses de chaque besoin,
+    les plus proches du centre, et la question à poser pour la liste complète. Même rendu que voyageurs() de fiche.js."""
+    def pres(l):
+        return sorted(l, key=lambda f: (f.get("distance_km") or 99, f["nom"]))[:5]
+    groupes = [
+        ("Végétarien et végan", pres([f for f in tous if f.get("rubrique") == "manger" and f.get("vege")]), "restaurant végétarien à "),
+        ("Avec son chien", pres([f for f in tous if f.get("chiens") in ("oui", "en terrasse") or f.get("type") == "Parc à chiens"]), "hôtel acceptant les chiens à "),
+        ("Dormir pas cher", pres([f for f in tous if f.get("rubrique") == "dormir" and f.get("type") in ("Auberge de jeunesse", "Camping", "Maison d’hôtes")]), "dormir pas cher à "),
+        ("Manger pas cher", pres([f for f in tous if f.get("type") == "Restauration rapide" or (f.get("rubrique") == "acheter" and f.get("type") in ("Marché", "Boulangerie"))]), "manger pas cher à "),
+    ]
+    blocs = []
+    for titre, l, q in groupes:
+        if not l:
+            continue
+        det = lambda f: " · ".join(x for x in (f.get("type"), f.get("vege") if titre.startswith("Vég") else "",
+                                              ("chiens acceptés" + (" en terrasse" if f.get("chiens") == "en terrasse" else "")) if titre.startswith("Avec") and f.get("chiens") else "",
+                                              (str(f["distance_km"]).replace(".", ",") + " km") if f.get("distance_km") is not None else "") if x)
+        blocs.append(f'<p><b>{titre}</b> <span class="note">(« {E(q + nom)} » dans la boîte à questions)</span></p><ul>'
+                     + "".join(f"<li>{E(f['nom'])} <span class=\"note\">{E(det(f))}</span></li>" for f in l) + "</ul>")
+    if not blocs:
+        return ""
+    return ('<section class="block" id="voyageurs"><h2>Végétariens, chiens et petit budget</h2>' + "".join(blocs)
+            + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », types d’hébergement ; '
+              'OpenStreetMap ne donne pas les prix. Distance depuis le centre.</p></section>')
+
+
+def parcs_autres_html(nom, l):
+    if not l:
+        return ""
+    li = []
+    for x in l:
+        n = (f'<a href="https://fr.wikipedia.org/wiki/{quote_url(x[4].replace(" ", "_"))}" target="_blank" rel="noopener">{E(x[0])}</a>' if x[4] else E(x[0]))
+        det = ["parc naturel régional" if x[2] == "regional" else "réserve naturelle", f"centre à {x[1]} km"]
+        if x[3]:
+            det.append(f"{nombre(x[3]) if x[3] >= 100 else str(x[3]).replace('.', ',')} km²")
+        li.append(f"<li><b>{n}</b> : {', '.join(det)}</li>")
+    return (f'<section class="block" id="parcs-regionaux"><h2>Parcs naturels régionaux et réserves naturelles</h2><p class="lead">Dont le centre est à moins de {AUTRES_KM} km :</p><ul>'
+            + "".join(li) + '</ul><p class="note">Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central. Demandez par exemple « réserves naturelles près de '
+            + E(nom) + ' » dans la boîte à questions.</p></section>')
 
 
 def parcs_html(nom, parcs):
@@ -1948,7 +2123,7 @@ def page_ville(v, ctx):
     pays = ctx["pays"].get(v["pays"], {})
     nom_pays = pays.get("nom", v["pays"])
     cont = CONTINENTS.get(pays.get("continent", ""), "")
-    rubs = lieux_ville(ctx["lieux"].get(v["id"]))
+    rubs = ajouter_incontournables(v, lieux_ville(ctx["lieux"].get(v["id"])))
     tous = rubs["lieux"] if rubs else []
     quartiers = sorted([f for f in tous if f["rubrique"] == "quartiers"], key=lambda f: (f.get("distance_km", 99), f["nom"]))
     tous = [f for f in tous if f["rubrique"] != "quartiers"]  # les quartiers ne sont pas des adresses : liste compacte à part
@@ -2219,6 +2394,12 @@ def page_ville(v, ctx):
     pc_ = parcs_ville(v, ctx)  # parcs nationaux (Wikidata), 14/12/2026
     if pc_:
         corps.append(parcs_html(v["nom"], pc_))
+    vy_ = voyageurs_html(v["nom"], tous)  # végétariens, chiens, petit budget (OSM), 15/12/2026
+    if vy_:
+        corps.append(vy_)
+    pa_ = parcs_autres_ville(v, ctx)  # parcs naturels régionaux et réserves naturelles (Wikidata), 15/12/2026
+    if pa_:
+        corps.append(parcs_autres_html(v["nom"], pa_))
     gd_ = ctx.get("gdacs", {}).get(pays.get("iso3", ""))  # alertes GDACS du pays, 08/12/2026
     if gd_:
         corps.append(gdacs_html(nom_pays, gd_))
@@ -2558,6 +2739,7 @@ def page_ville(v, ctx):
         donnees["risques"] = rq_  # séismes et volcans proches (fiche.js, boîte à questions), 08/12/2026
     pc_ = parcs_ville(v, ctx)
     if pc_ or (ctx.get("risques") or {}).get("n_p"):
+        donnees["parcs_autres"] = parcs_autres_ville(v, ctx)  # régionaux et réserves (15/12/2026) : [] = aucun ou liste pas encore lue
         donnees["parcs"] = pc_  # [] = aucun parc proche (liste lue) ; absent = liste pas encore lue  # parcs nationaux proches (fiche.js, boîte à questions), 14/12/2026
     if ctx.get("gdacs", {}).get(pays.get("iso3", "")):
         donnees["catastrophes"] = ctx["gdacs"][pays["iso3"]]
@@ -2607,6 +2789,9 @@ def page_ville(v, ctx):
     if autour:
         donnees["alentours"] = [{"nom": f["nom"], "type": f["type"], "km": f["distance_km"], "direction": f["direction"],
                                  "patrimoine_mondial": f.get("patrimoine_mondial", False)} for f in autour[:10]]
+    sl_ = specialites_locales(v)
+    if sl_:
+        donnees["specialites_locales"] = sl_
     donnees["proches"] = [{"nom": w["nom"], "slug": w["slug"], "km": round(d)} for d, w in v["proches"]]
     if ctx["urgences"].get(v["pays"]):
         donnees["urgences"] = ctx["urgences"][v["pays"]]
@@ -2646,7 +2831,7 @@ def page_ville(v, ctx):
     if tous:
         cles = ("nom", "type", "rubrique", "adresse", "horaires", "cuisine", "etoiles", "payant", "site", "telephone",
                 "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "n", "urgences",
-                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis")
+                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis", "vege", "chiens")  # vege, chiens : 15/12/2026
         export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -(notoriete(f) if f["rubrique"] == "voir" else 0), -f["infos"], f["nom"]))]
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)
         plafond_voir = {"phare": 600, "intermediaire": 80, "autre": 25}[v["niveau"]]  # lieux à voir : de quoi composer 2 à 3 jours d'itinéraires (14/12/2026)
@@ -2890,7 +3075,7 @@ D.chargerMonde().then(function(){{D.choixVille(f.querySelector("#prep-q"),functi
 </div><button type="button" id="conv-inverser" class="o-petit">Inverser</button><p class="o-conv" id="conv-res" aria-live="polite"></p><p class="note" id="conv-date"></p></form></section>''')
     html_ = page("../", "Outils de voyage – Dix Mille Escales", "Planificateur d’itinéraire, où partir, comparateur, préparation, carnet et convertisseur.",
                  '<section class="hero"><h1 class="city" style="font-size:clamp(2.4rem,7vw,4.5rem)">Outils de voyage</h1><p class="tagline">Pour préparer un voyage avec les données de toutes les villes du guide.</p></section>' + corps)
-    ecrire("outils/index.html", html_.replace("</body>", '<script src="../static/outils-commun.js"></script><script src="../static/convertisseur.js"></script><script src="../static/langue.js"></script></body>'))
+    ecrire("outils/index.html", html_.replace("</body>", '<script src="../static/outils-commun.js"></script><script src="../static/convertisseur.js"></script><script src="../static/langue.js"></script><script src="../static/replier.js"></script></body>'))
 
 
 def representations(villes, ctx):
@@ -3439,6 +3624,9 @@ def main():
 
     # Pages de villes
     lot = villes[:a.limite] if a.limite else villes
+    if os.environ.get("DME_VILLES"):  # essais : quelques fiches précises en plus (DME_VILLES=prague-cz,kyoto-jp), 15/12/2026
+        en_plus = set(os.environ["DME_VILLES"].split(","))
+        lot = lot + [v for v in villes if v["slug"] in en_plus and v not in lot]
     perso = 0
     for v in lot:
         chemin_perso = os.path.join(RACINE, "pages", v["slug"] + ".html")
@@ -3558,7 +3746,7 @@ def main():
             corps = corps.replace('<section class="facts">', f'<p class="alerte" style="--a:{COULEURS_NIVEAU.get(cv.get("niveau", 0), "#56707A")}"><b>{E(cv.get("niveau_texte", ""))}.</b> '
                                   f'<a href="conseils/">Lire les conseils aux voyageurs : sécurité, santé et vaccins, lois, transports…</a></p><section class="facts">', 1)
         ecrire(f"pays/{cc.lower()}/index.html", page("../../", f"{nomp} : toutes les villes – Dix Mille Escales",
-               f"Guide de voyage {nomp} : {len(lv)} villes, visa, sécurité, monnaie, langues.", corps).replace("</body>", PAYS_JS + "</body>"))
+               f"Guide de voyage {nomp} : {len(lv)} villes, visa, sécurité, monnaie, langues.", corps).replace("</body>", PAYS_JS + '<script src="../../static/replier.js"></script></body>'))
     cont_html = ""
     for code in ("EU", "AS", "AF", "NA", "SA", "OC", "AN"):
         l = sorted(blocs_cont.get(code, []))
@@ -3731,6 +3919,7 @@ def main():
     index_celebres(ctx)
     VILLES_ALLEGER[:] = villes
     specialites_site()
+    print(f"Incontournables Wikidata ajoutés aux fiches : {CTX_INCONT[1]} lieux dans {CTX_INCONT[0]} villes.")
     preparer_espace2(cpt)
     taille = taille_site()
     print(f"Taille du site : {taille / 1024 / 1024:.0f} Mo sur 1 024 Mo autorisés par GitHub Pages.")

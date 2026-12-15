@@ -604,5 +604,96 @@
   "interdit": [
    "Musée national"
   ]
+ },
+ {
+  "q": "restaurant végétarien à Berlin",
+  "contient": [
+   "végétarien|végan"
+  ],
+  "interdit": [
+   "Gare ferroviaire",
+   "Eau Claire"
+  ]
+ },
+ {
+  "q": "restaurant vegan à Londres",
+  "contient": [
+   "végan|Végan"
+  ]
+ },
+ {
+  "q": "hôtel acceptant les chiens à Paris",
+  "contient": [
+   "chiens"
+  ],
+  "interdit": [
+   "hot dog"
+  ]
+ },
+ {
+  "q": "parc à chiens à Lyon",
+  "contient": [
+   "chiens|canin"
+  ]
+ },
+ {
+  "q": "dormir pas cher à Lisbonne",
+  "contient": [
+   "Dormir pas cher|auberge|Auberge"
+  ]
+ },
+ {
+  "q": "manger pas cher à Rome",
+  "contient": [
+   "pas cher|Manger pas cher"
+  ]
+ },
+ {
+  "q": "réserves naturelles près de Grenoble",
+  "contient": [
+   "réserve|Réserve|robots"
+  ]
+ },
+ {
+  "q": "parcs naturels régionaux près de Lyon",
+  "contient": [
+   "parc naturel régional|Parcs naturels régionaux|robots"
+  ]
+ },
+ {
+  "q": "Que faire en 2 jours à Prague ?",
+  "contient": [
+   "Jour 1",
+   "Jour 2",
+   "Pont Charles|pont Charles|Karlův most|place de la Vieille-Ville|Staroměstské"
+  ]
+ },
+ {
+  "q": "Que faire en 3 jours à Kyoto ?",
+  "contient": [
+   "Jour 1",
+   "Fushimi|伏見稲荷|Kinkaku|Kiyomizu"
+  ]
+ },
+ {
+  "q": "que manger à Prague ?",
+  "contient": [
+   "Spécialités"
+  ]
+ },
+ {
+  "q": "Les incontournables de Kyoto",
+  "contient": [
+   "Fushimi|伏見稲荷"
+  ]
+ },
+ {
+  "q": "Quel est l'aéroport le plus proche de Kyoto ?",
+  "contient": [
+   "Itami|Kansai|ITM|KIX"
+  ],
+  "interdit": [
+   "Gares ferroviaires"
+  ]
  }
 ]

@@ -37,7 +37,7 @@
   document.head.appendChild(css);
 
   function lieu(f) {
-    var meta = [f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.payant === 'oui' ? 'payant' : f.payant === 'non' ? 'gratuit' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '',
+    var meta = [f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.payant === 'oui' ? 'payant' : f.payant === 'non' ? 'gratuit' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '', f.vege || '', f.chiens === 'oui' ? 'chiens acceptés' : f.chiens === 'en terrasse' ? 'chiens acceptés en terrasse' : '',
       f.distance_km && f.rubrique === 'alentours' ? String(f.distance_km).replace('.', ',') + ' km ' + (f.direction || '') : '', f.patrimoine_mondial ? 'patrimoine mondial' : ''].filter(Boolean).join(' · ');
     var liens = [];
     if (f.site && /^https?:/.test(f.site)) liens.push('<a href="' + E(f.site) + '" rel="nofollow noopener" target="_blank">Site</a>');

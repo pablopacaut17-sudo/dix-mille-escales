@@ -33,6 +33,19 @@ REQUETE = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art WHERE {
   OPTIONAL { ?art schema:about ?p ; schema:isPartOf <https://fr.wikipedia.org/> }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
 }"""
+# Parcs naturels régionaux et réserves naturelles (15/12/2026 au soir, idée du 14/12) : mêmes champs, avec au moins un
+# article dans une Wikipédia (les petites réserves sans article ne sont pas des buts de sortie). Gardés dans « autres ».
+AUTRES = """SELECT ?p ?pLabel ?c ?aire ?debut ?iucnLabel ?art ?g WHERE {
+  VALUES (?classe ?g) { (wd:Q174782 "regional") (wd:Q179049 "reserve") }
+  { ?p wdt:P31 ?classe } UNION { ?p wdt:P31 ?t . ?t wdt:P279 ?classe }
+  ?p wdt:P625 ?c ; wikibase:sitelinks ?sl . FILTER(?sl >= 1)
+  FILTER NOT EXISTS { ?p wdt:P576 [] }
+  OPTIONAL { ?p p:P2046/psn:P2046/wikibase:quantityAmount ?aire }
+  OPTIONAL { ?p wdt:P571 ?debut }
+  OPTIONAL { ?p wdt:P814 ?iucn }
+  OPTIONAL { ?art schema:about ?p ; schema:isPartOf <https://fr.wikipedia.org/> }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}"""
 UICN = re.compile(r"\b(Ia|Ib|II|III|IV|V|VI)\b")
 
 
@@ -69,7 +82,19 @@ def lire(bindings):
             e["uicn"] = m.group(1)
         if b.get("art"):
             e["wiki"] = urllib.parse.unquote(b["art"]["value"].rsplit("/wiki/", 1)[-1])
+        if b.get("g"):
+            e["g"] = "regional" if "regional" in (e.get("g"), b["g"]["value"]) else b["g"]["value"]
     return res
+
+
+def interroger_autres():
+    brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": AUTRES, "format": "json"}), delai=30, timeout=300)
+    if not brut:
+        return None
+    try:
+        return lire(json.loads(brut)["results"]["bindings"])
+    except (ValueError, KeyError):
+        return None
 
 
 def interroger():
@@ -108,7 +133,7 @@ def main():
             doc = json.load(f)
     parcs = doc.setdefault("parcs", {})
     avant = len(parcs)
-    if not (a.demo or a.force) and parcs and doc.get("maj"):
+    if not (a.demo or a.force) and parcs and doc.get("maj") and doc.get("autres"):  # 15/12 : relu tant que régionaux et réserves manquent
         try:
             if datetime.now(timezone.utc) - datetime.fromisoformat(doc["maj"].replace("Z", "+00:00")) < timedelta(days=7):
                 print(f"Parcs : {avant} gardés, liste relue il y a moins de 7 jours.")
@@ -124,13 +149,24 @@ def main():
     for q, e in neuf.items():
         e["vu_le"] = (parcs.get(q) or {}).get("vu_le") or jour
         parcs[q] = e  # mis à jour, jamais retiré
+    autres = doc.setdefault("autres", {})
+    neuf_a = ({"Qdr1": {"nom": "Parc naturel régional de démonstration", "lat": 45.3, "lon": 5.8, "km2": 767, "g": "regional", "an": 1995}}
+              if a.demo else interroger_autres())
+    if neuf_a:
+        for q, e in neuf_a.items():
+            if q in parcs:
+                continue
+            e["vu_le"] = (autres.get(q) or {}).get("vu_le") or jour
+            autres[q] = e  # mis à jour, jamais retiré
+    print(f"Parcs naturels régionaux et réserves naturelles : {len(autres)} gardés" + ("" if neuf_a else " (Wikidata n'a pas répondu ce passage)"))
     doc["maj"] = c.horodatage()
     with open(chemin + ".tmp", "wb") as f:
         f.write(gzip.compress(json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
     os.replace(chemin + ".tmp", chemin)
     with open(os.path.join(base, "compte.json"), "w", encoding="utf-8") as f:
-        json.dump({"parcs": len(parcs), "maj": doc["maj"]}, f)
-    c.journal("parcs", "ok", parcs=len(parcs), ajoutes=len(parcs) - avant, informations=len(parcs) * 5, mode="démo" if a.demo else "réel")
+        json.dump({"parcs": len(parcs), "autres": len(autres), "maj": doc["maj"]}, f)
+    c.journal("parcs", "ok", parcs=len(parcs), regionaux_reserves=len(autres), ajoutes=len(parcs) - avant,
+              informations=(len(parcs) + len(autres)) * 5, mode="démo" if a.demo else "réel")
     print(f"Parcs : {len(parcs)} gardés (+{len(parcs) - avant}).")
 
 

@@ -794,6 +794,76 @@
       });
     return h + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Ouverture et propreté à vérifier sur place.</p>';
   }
+  /* Nouvelles rubriques voyageurs (15/12/2026, OpenStreetMap ODbL et Wikidata CC0) : « restaurant végétarien / vegan à X »,
+     « hôtel acceptant les chiens à X », « parc à chiens à X », « dormir pas cher à X », « manger pas cher à X »,
+     « parcs naturels régionaux / réserves naturelles près de X ». Données de la fiche, triées par distance. */
+  function voyageursQ(q, d, f, L) {
+    var n = ' ' + norm(q) + ' ';
+    function m_(x) { return x < 1 ? Math.max(10, Math.round(x * 100) * 10) + ' m' : virg(Math.round(x * 10) / 10) + ' km'; }
+    var o = f && f.lat != null && f.rubrique !== 'manger' ? f : d, de = o === f ? 'de ' + E(f.nom) : 'du centre ' + deV(d.nom);
+    function proches(l) { l.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); }); return l.sort(function (a, b) { return a._d - b._d; }); }
+    function ligne(x, plus) { return '<b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + (plus ? ' (' + plus + ')' : '') + ', ' + m_(x._d) + (x.adresse ? ' · ' + E(x.adresse) : '') + (x.horaires ? ' · 🕒 ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires) : ''); }
+    var src = '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). À confirmer sur place.</p>';
+    // Végétariens et végans
+    if (/ (vegan|vegans|vegane|veganes|vegetalien|vegetaliens|vegetarien|vegetarienne|vegetariens|vegetariennes|veggie|sans viande) /.test(n)) {
+      var vg = / (vegan|vegans|vegane|veganes|vegetalien|vegetaliens) /.test(n);
+      var l = (L || []).filter(function (x) { return x.rubrique === 'manger' && x.lat != null && x.vege && (!vg || /vég?an|végans/.test(x.vege)); });
+      if (!l.length && vg) l = (L || []).filter(function (x) { return x.rubrique === 'manger' && x.lat != null && x.vege; });
+      if (!l.length) return 'Aucun restaurant ni café ' + aV(d.nom) + ' n’est encore signalé ' + (vg ? 'végan' : 'végétarien') + ' dans OpenStreetMap (champs « diet » et « cuisine », collectés depuis le 15 décembre 2026 : la fiche se complète au fil des passages des robots). Beaucoup de restaurants proposent des plats sans viande sans que ce soit renseigné.' + lien(d);
+      proches(l); l.sort(function (a, b) { return (/^(végan|végétarien)$/.test(b.vege) ? 1 : 0) - (/^(végan|végétarien)$/.test(a.vege) ? 1 : 0) || a._d - b._d; });
+      return (vg ? 'Adresses véganes' : 'Adresses végétariennes') + ' ' + aV(d.nom) + ' (' + cpt(l.length, 'adresse signalée', 'adresses signalées') + ') : d’abord les restaurants entièrement ' + (vg ? 'végans' : 'végétariens') + ', puis ceux qui proposent des plats ' + (vg ? 'végans' : 'végétariens') + ', les plus proches ' + de + ' :'
+        + liste(l.slice(0, 10), function (x) { return ligne(x, x.vege); }) + src;
+    }
+    // Voyager avec son chien
+    if (/ (chiens?|toutous?|animaux|animal de compagnie|animaux de compagnie|dog friendly|pet friendly) /.test(n) && !/ (chaud|chaude|hot dog) /.test(n)) {
+      var parcsC = (L || []).filter(function (x) { return x.type === 'Parc à chiens' && x.lat != null; });
+      if (/ (parcs? (a|pour) chiens?|caniparc|espaces? canins?|aires? canines?|promener|promenade|courir|liberte) /.test(n)) {
+        if (!parcsC.length) return 'Aucun parc à chiens (espace canin) n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (collecte commencée le 15 décembre 2026). Les grands parcs de la ville acceptent souvent les chiens en laisse : renseignez-vous sur place.' + lien(d);
+        return 'Parcs et espaces pour chiens ' + aV(d.nom) + ', les plus proches ' + de + ' :' + liste(proches(parcsC).slice(0, 8), function (x) { return ligne(x); }) + src;
+      }
+      var rubC = / (hotels?|dormir|logements?|hebergements?|chambres?|auberges?|campings?) /.test(n) ? 'dormir' : / (restaurants?|manger|cafes?|bars?|terrasses?) /.test(n) ? 'manger' : '';
+      var lc = (L || []).filter(function (x) { return x.lat != null && (x.chiens === 'oui' || x.chiens === 'en terrasse') && (!rubC || x.rubrique === rubC); });
+      if (!lc.length && !parcsC.length) return 'Aucune adresse ' + aV(d.nom) + ' n’est encore signalée comme acceptant les chiens dans OpenStreetMap (champs « dog » et « pets », collectés depuis le 15 décembre 2026). Appelez l’établissement avant de réserver.' + lien(d);
+      var hc = lc.length ? (rubC === 'dormir' ? 'Hébergements' : rubC === 'manger' ? 'Restaurants, cafés et bars' : 'Adresses') + ' qui acceptent les chiens ' + aV(d.nom) + ' (' + cpt(lc.length, 'signalée', 'signalées') + '), les plus proches ' + de + ' :' + liste(proches(lc).slice(0, 10), function (x) { return ligne(x, x.chiens === 'en terrasse' ? 'en terrasse seulement' : 'chiens acceptés'); }) : '';
+      if (parcsC.length && !rubC) hc += '<p><b>Parcs à chiens</b> :</p>' + liste(proches(parcsC).slice(0, 4), function (x) { return ligne(x); });
+      return hc + src;
+    }
+    // Petit budget : dormir et manger pas cher
+    if (/ (pas cher|pas chers|pas chere|bon marche|petit budget|petits budgets|economique|economiques|low cost|moins cher|moins chers|budget serre|routard|backpack) /.test(n)) {
+      if (/ (dormir|hotels?|logements?|hebergements?|nuit|nuits|auberges?|hostels?|campings?|chambres?) /.test(n)) {
+        var ld = (L || []).filter(function (x) { return x.rubrique === 'dormir' && x.lat != null && /^(Auberge de jeunesse|Camping|Maison d’hôtes)$/.test(x.type); });
+        var rang = { 'Auberge de jeunesse': 0, 'Camping': 1, 'Maison d’hôtes': 2 };
+        if (!ld.length) return 'Aucune auberge de jeunesse, aucun camping ni maison d’hôtes n’est recensé ' + aV(d.nom) + ' dans OpenStreetMap. Les hôtels de la fiche (onglet « Dormir ») restent la solution ; comparez les prix sur les sites de réservation.' + lien(d);
+        proches(ld); ld.sort(function (a, b) { return rang[a.type] - rang[b.type] || a._d - b._d; });
+        return 'Dormir pas cher ' + aV(d.nom) + ' : auberges de jeunesse, campings et maisons d’hôtes (' + cpt(ld.length, 'adresse', 'adresses') + '), les plus proches ' + de + '. OpenStreetMap ne donne pas les prix : ce sont les types d’hébergement en général les moins chers.'
+          + liste(ld.slice(0, 10), function (x) { return ligne(x); }) + src;
+      }
+      if (/ (manger|restaurants?|repas|dejeuner|diner|bouffe|snack|sur le pouce|cuisine) /.test(n)) {
+        var lm = (L || []).filter(function (x) { return x.lat != null && (x.type === 'Restauration rapide' || (x.rubrique === 'acheter' && /^(Marché|Boulangerie)$/.test(x.type))); });
+        (d.marches || []).forEach(function (m) { if (m.lat != null && !lm.some(function (x) { return x.nom === m.nom; })) lm.push({ nom: m.nom, type: 'Marché', lat: m.lat, lon: m.lon }); });
+        if (!lm.length) return 'Aucune adresse de restauration rapide, aucun marché ni boulangerie n’est recensé ' + aV(d.nom) + ' dans OpenStreetMap.' + lien(d);
+        proches(lm);
+        var gr = function (t) { return lm.filter(function (x) { return t.test(x.type); }); };
+        var h2 = 'Manger pas cher ' + aV(d.nom) + ', les adresses les plus proches ' + de + ' (OpenStreetMap ne donne pas les prix : ce sont les solutions en général les moins chères) :';
+        [['Sur le pouce (restauration rapide, kebabs, sandwichs…)', /^Restauration rapide$/], ['Marchés (produits frais, en-cas)', /^Marché$/], ['Boulangeries', /^Boulangerie$/]].forEach(function (g) {
+          var x = gr(g[1]); if (x.length) h2 += '<p><b>' + g[0] + '</b></p>' + liste(x.slice(0, 5), function (y) { return ligne(y); });
+        });
+        return h2 + src;
+      }
+    }
+    // Parcs naturels régionaux et réserves naturelles (Wikidata, CC0)
+    if (/ (parcs? naturels? regionaux|parc naturel regional|parcs? regionaux|reserves? naturelles?|reserve naturelle|aires? protegees?|espaces? naturels?) /.test(n)) {
+      if (!d.parcs_autres) return manque(d, 'les parcs naturels régionaux et réserves naturelles proches');
+      var PA = d.parcs_autres;
+      if (/ reserves? /.test(n)) { var r2 = PA.filter(function (x) { return x[2] === 'reserve'; }); if (r2.length) PA = r2; }
+      else if (/ regionaux| regional /.test(n)) { var r3 = PA.filter(function (x) { return x[2] === 'regional'; }); if (r3.length) PA = r3; }
+      if (!PA.length) return 'Aucun parc naturel régional ni réserve naturelle (avec un article Wikipédia) dont le centre est à moins de 50 km ' + deV(d.nom) + ' (Wikidata, CC0).' + ((d.parcs || []).length ? ' Parcs nationaux proches : ' + d.parcs.map(function (x) { return E(x[0]); }).join(', ') + '.' : '');
+      return 'Parcs naturels régionaux et réserves naturelles dont le centre est à moins de 50 km ' + deV(d.nom) + ' :' + liste(PA, function (x) {
+        return '<b>' + E(x[0]) + '</b> : ' + (x[2] === 'regional' ? 'parc naturel régional' : 'réserve naturelle') + ', centre à ' + x[1] + ' km' + (x[3] ? ', ' + (x[3] >= 100 ? nb(x[3]) : String(x[3]).replace('.', ',')) + ' km²' : '');
+      }) + 'Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central.' + lien(d, 'parcs-regionaux', 'Voir la fiche');
+    }
+    return '';
+  }
   /* Voyageurs d'affaires et en voiture électrique (01/12/2026) : « borne de recharge près de la gare de Lyon »,
      « coworking à Lisbonne », « café avec wifi à Nantes », « hôtel avec wifi gratuit à Rome ». Données OpenStreetMap de la fiche. */
   function pratiquesPro(q, d, f, L) {
@@ -1098,7 +1168,7 @@
     if (a(/(parcs? nationa|parcs? naturels? nationa|national parks?)/)) {
       if (!d.parcs) return manque(d, 'les parcs nationaux proches');
       var PC = d.parcs;
-      if (!PC.length) return 'Aucun parc national recensé dont le centre est à moins de 100 km ' + deV(d.nom) + ' (Wikidata, CC0). Les parcs naturels régionaux et les réserves ne sont pas encore dans le guide.';
+      if (!PC.length) return 'Aucun parc national recensé dont le centre est à moins de 100 km ' + deV(d.nom) + ' (Wikidata, CC0). Demandez aussi « réserves naturelles près de ' + E(d.nom) + ' ».';
       return (PC.length > 1 ? '<b>' + PC.length + ' parcs nationaux</b> dont le centre est à moins de 100 km ' : 'Un parc national dont le centre est à moins de 100 km ') + deV(d.nom) + ' :' + liste(PC, function (x) {
         return '<b>' + E(x[0]) + '</b> : centre à ' + x[1] + ' km' + (x[2] ? ', ' + (x[2] >= 100 ? nb(x[2]) : String(x[2]).replace('.', ',')) + ' km²' : '') + (x[3] ? ', créé en ' + x[3] : '') + (x[4] ? ', catégorie UICN ' + x[4] : '');
       }) + 'Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central du parc.' + lien(d, 'parcs', 'Voir la fiche');
@@ -1530,6 +1600,8 @@
             var gen = rk && f && /^(the |l |le |la )?(hotel|hostel|auberge|appartement|gare|centre)( (hotel|hostel))?$/.test(norm(f.nom).trim());
             if (gen) f = null;
             if (rk) { rep.innerHTML = tete + (gen ? '<p>Donnez le nom de votre hôtel (« autour de l’hôtel Avenida ») pour chercher autour de lui ; en attendant, voici les adresses autour du centre.</p>' : '') + autourDe(q, d, L, f ? f.lat : d.lat, f ? f.lon : d.lon, f ? f.nom : '', rk) + boutonIA(q, d, 1) + '</div>'; return; }
+            var vq = voyageursQ(q, d, f, L);  // végétarien, chiens, pas cher, parcs régionaux (15/12/2026)
+            if (vq) { rep.innerHTML = tete + vq + boutonIA(q, d, 1) + '</div>'; return; }
             var pp = pratiquesPro(q, d, f, L);
             if (pp) { rep.innerHTML = tete + pp + boutonIA(q, d, 1) + '</div>'; return; }
             var cm = commodites(q, d, f);

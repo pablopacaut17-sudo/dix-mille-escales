@@ -74,9 +74,11 @@
     var k = famille(f), s = BASE[k] || 10;
     if (f.type === 'Galerie' && !f.wikidata) s = 2;  // galeries marchandes sans fiche encyclopédique
     if (k === 'memorial' && !f.wikidata) s = -30;     // plaques et pavés de mémoire : pas une visite
-    if (f.patrimoine_mondial) s += 60;
+    // 15/12/2026 (Grand chantier) : quand la notoriété est mesurée (n), elle compte davantage et le patrimoine mondial moins :
+    // à Kyoto, 17 temples sont au patrimoine mondial et passaient tous devant Fushimi Inari-taisha (55 Wikipédia, hors liste).
+    if (f.patrimoine_mondial) s += f.n ? 30 : 60;
     if (f.wikidata) s += 25;
-    if (f.n) s += Math.min(45, f.n * 0.9);             // nombre de langues Wikipédia (robot Notoriété)
+    if (f.n) s += Math.min(70, f.n * 1.2);             // nombre de langues Wikipédia (robot Notoriété)
     if (f.wikivoyage) s += 25;
     if (f.histoire && f.histoire.f && f.histoire.f.photo) s += 6;
     if (f.histoire && f.histoire.t) s += 6;
@@ -87,7 +89,7 @@
     if (k === 'chateau' && !f.patrimoine_mondial && !(f.n >= 12) && /(pal[aá]c|palais|palazz|palacio|palau|palast|pałac|palat)/i.test(f.nom || '')) s -= 14;
     var c = d.lat != null && f.lat != null ? km(d, f) : (f.distance_km || 0);
     f._dc = c;
-    s -= 4 * Math.max(0, c - 2);
+    s -= ((f.n || 0) >= 20 || f.patrimoine_mondial ? 2 : 4) * Math.max(0, c - 2);  // très connus : la distance pèse moitié moins (15/12/2026)
     return (f._note = s);
   }
   V.note = note;
@@ -100,17 +102,24 @@
     function ajoute(f) {
       if (f.lat == null || f.lon == null || !f.nom) return;
       var n = norm(f.nom);
-      if (vus[n]) return; vus[n] = 1; res.push(f);
+      if (vus[n] || (f.wikidata && vus[f.wikidata])) return; vus[n] = 1; if (f.wikidata) vus[f.wikidata] = 1;  // une rue = plusieurs tronçons OSM, un seul identifiant Wikidata
+      res.push(f);
     }
-    (L || []).forEach(function (f) {
-      if (f.rubrique === 'voir' || (f.rubrique === 'acheter' && f.type === 'Marché') || (f.rubrique === 'faire' && /^(Plage|Plage aménagée|Zoo|Aquarium|Parc d’attractions|Parc aquatique)$/.test(f.type))) ajoute(f);
+    // 15/12/2026 (chantier « incontournables ») : les lieux les plus connus d'abord (patrimoine mondial, notoriété Wikidata), pour que
+    // le nom gardé soit le leur ; puis les alentours très connus (Arashiyama, Château de Fushimi à Kyoto) dans le rayon élargi ci-dessous.
+    (L || []).slice().sort(function (a, b) { return (b.n || 0) - (a.n || 0); }).forEach(function (f) {
+      if (f.rubrique === 'alentours' && f.wikidata && ((f.n || 0) >= 20 || f.patrimoine_mondial)) ajoute(f);
+      else if (f.rubrique === 'voir' || (f.rubrique === 'acheter' && f.type === 'Marché') || (f.rubrique === 'faire' && /^(Plage|Plage aménagée|Zoo|Aquarium|Parc d’attractions|Parc aquatique)$/.test(f.type))) ajoute(f);
     });
     // Quartiers : seulement ceux dont le nom s'écrit en lettres latines (à Kyoto, les « quartiers » OSM sont des pâtés de
     // maisons, 丁子風呂町… : ni une visite ni un repère lisible pour un lecteur francophone)
     (d.quartiers || []).slice(0, 12).forEach(function (q) { if (latin(q.nom)) ajoute({ nom: q.nom, type: 'Quartier', lat: q.lat, lon: q.lon, _q: 1 }); });
     (d.marches || []).forEach(function (m) { ajoute({ nom: m.nom, type: 'Marché', lat: m.lat, lon: m.lon }); });
     var rayon = { phare: 8, intermediaire: 6 }[d.niveau] || 5;
-    res = res.filter(function (f) { note(f, d); return f._dc <= rayon && f._note > -10; });
+    // Rayon élargi pour les lieux très connus (Fushimi Inari-taisha à 6 km de Kyoto, Arashiyama à 8 km) : jusqu'à 15 km (phare),
+    // 12 km (intermédiaire) ou 8 km quand Wikipédia leur consacre au moins 20 articles ou qu'ils sont au patrimoine mondial.
+    var rayonCelebre = { phare: 15, intermediaire: 12 }[d.niveau] || 8;
+    res = res.filter(function (f) { note(f, d); return (f._dc <= rayon || (f._dc <= rayonCelebre && ((f.n || 0) >= 20 || f.patrimoine_mondial))) && f._note > -10; });
     res.sort(function (a, b) { return b._note - a._note; });
     // Un seul arrêt pour des lieux à moins de 100 m l'un de l'autre (Horloge astronomique et Hôtel de Ville de la Vieille Ville
     // à 27 m, Château de Prague et Cathédrale Saint-Guy à 90 m) : le plus connu garde l'étape, les autres sont « sur place aussi ».
@@ -141,10 +150,13 @@
 
   /* 3. Incontournables : les mieux notés, avec un mélange de familles (au plus 2 de chaque dans les 10 premiers) */
   function melanger(cand, n, plafond) {
-    var cpt = {}, res = [], reste = [];
+    var cpt = {}, res = [], reste = [], vedettes = 0;
     cand.forEach(function (f) {
       var k = famille(f), max = (plafond && plafond[k] != null) ? plafond[k] : 2;
-      if (res.length < n && (cpt[k] || 0) < max) { cpt[k] = (cpt[k] || 0) + 1; res.push(f); } else reste.push(f);
+      // 15/12/2026 (Grand chantier) : un lieu très connu (≥ 30 Wikipédia) passe même si son type est déjà pris deux fois
+      // (Kyoto : Kiyomizu-dera, Kinkaku-ji ET Fushimi Inari-taisha sont trois lieux de culte), dans la limite de la moitié de la liste
+      var vedette = (f.n || 0) >= 30 && vedettes < Math.ceil(n / 2) && max > 0;
+      if (res.length < n && ((cpt[k] || 0) < max || vedette)) { if ((cpt[k] || 0) >= max) vedettes++; cpt[k] = (cpt[k] || 0) + 1; res.push(f); } else reste.push(f);
     });
     for (var i = 0; res.length < n && i < reste.length; i++) if (famille(reste[i]) !== 'memorial') res.push(reste[i]);
     return res;
@@ -439,6 +451,8 @@
   };
   V.manger = function (d, L, spec, seulementSpec) {
     var s = spec && d.cc && spec[d.cc], h = '';
+    // 15/12/2026 : spécialités de la ville ou de la région d'abord (Wikidata, lieu d'origine toujours écrit)
+    if ((d.specialites_locales || []).length) h += '<p><b>Spécialités de la ville et de la région</b> :</p><ul>' + d.specialites_locales.map(function (p) { return '<li><b>' + E(p.nom) + '</b>' + (p.desc ? ' : ' + E(p.desc) : '') + ' <span class="note">(' + (p.ici ? 'spécialité de ' : 'origine : ') + E(p.lieu) + ')</span></li>'; }).join('') + '</ul>';
     if (s && (s.plats || []).length) {
       h += '<p><b>Spécialités à goûter</b> (' + E(d.pays || d.cc) + ') :</p><ul>' + s.plats.slice(0, 10).map(function (p) { return '<li><b>' + E(p.nom) + '</b>' + (p.desc ? ' : ' + E(p.desc) : '') + '</li>'; }).join('') + '</ul>';
       if ((s.boissons || []).length) h += '<p><b>À boire</b> : ' + s.boissons.slice(0, 6).map(function (p) { return E(p.nom); }).join(', ') + '.</p>';

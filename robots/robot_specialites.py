@@ -86,6 +86,52 @@ def interroger(classe, seuil):
     return res if ok else None
 
 
+# Spécialités régionales ou de la ville (15/12/2026 au soir) : plats et boissons dont Wikidata connaît le lieu d'origine
+# (P1071 « lieu de création », P2341 « originaire de ») ou, à défaut, la division administrative (P131), avec ses coordonnées
+# et sa superficie : build.py les rattache aux villes proches (30 km pour une ville, 150 km pour une région).
+LOCALES = """SELECT ?p ?pLabel ?desc ?sl ?o ?oLabel ?c ?aire WHERE {
+  VALUES ?t { %s }
+  ?p wdt:P31 ?t ; wikibase:sitelinks ?sl .
+  FILTER(?sl >= 2)
+  ?p (wdt:P1071|wdt:P2341|wdt:P131) ?o . ?o wdt:P625 ?c .
+  OPTIONAL { ?o wdt:P2046 ?aire . }
+  OPTIONAL { ?p schema:description ?desc FILTER(LANG(?desc) = "fr") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+}"""
+
+
+def locales(classe):
+    cl = _sparql(CLASSES % classe)
+    if not cl:
+        return None
+    classes = sorted({x["t"]["value"].rsplit("/", 1)[-1] for x in cl})
+    res, ok = {}, 0
+    for i in range(0, len(classes), 250):
+        lot = _sparql(LOCALES % " ".join("wd:" + q for q in classes[i:i + 250]))
+        if lot is None:
+            continue
+        ok += 1
+        for b in lot:
+            q = b["p"]["value"].rsplit("/", 1)[-1]
+            nom, lieu = b.get("pLabel", {}).get("value", ""), b.get("oLabel", {}).get("value", "")
+            import re as _re
+            m = _re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", b["c"]["value"])
+            if not m or not nom or _re.match(r"^Q\d+$", nom) or not lieu or _re.match(r"^Q\d+$", lieu):
+                continue
+            try:
+                aire = float(b.get("aire", {}).get("value") or 0)
+            except ValueError:
+                aire = 0
+            e = res.setdefault(q, {"nom": nom, "n": int(float(b["sl"]["value"])), "origines": []})
+            if b.get("desc"):
+                e["desc"] = b["desc"]["value"][:140]
+            o = [lieu, round(float(m.group(2)), 4), round(float(m.group(1)), 4), round(aire)]
+            if o not in e["origines"] and len(e["origines"]) < 4:
+                e["origines"].append(o)
+        time.sleep(3)
+    return res if ok else None
+
+
 def demo():
     return {"plats": {"CZ": {"Qd1": {"nom": "Svíčková", "desc": "plat tchèque de bœuf à la sauce crémeuse", "n": 20},
                              "Qd2": {"nom": "Knedlík", "desc": "boulette de pâte ou de pain", "n": 30}},
@@ -99,7 +145,7 @@ def main():
     p.add_argument("--demo", action="store_true")
     a = p.parse_args()
     doc = c.lire("specialites.json", {}) or {}
-    if not a.forcer and not a.demo and doc.get("maj"):
+    if not a.forcer and not a.demo and doc.get("maj") and doc.get("locales"):  # 15/12 : passage forcé tant que les spécialités régionales manquent
         try:
             if datetime.now(timezone.utc) - datetime.fromisoformat(doc["maj"].replace("Z", "+00:00")) < timedelta(days=FREQUENCE_JOURS):
                 print("Spécialités : dernier passage récent, rien à faire.")
@@ -126,11 +172,27 @@ def main():
             for q, e in items.items():
                 e["vu_le"] = (g.get(q) or {}).get("vu_le") or jour
                 g[q] = e  # mis à jour, jamais retiré
-    doc["source"] = "Wikidata (CC0) : plats et boissons par pays d'origine (P495), rangés par nombre de Wikipédia"
+    loc = None
+    if a.demo:
+        loc = {"Qd5": {"nom": "Yatsuhashi", "desc": "confiserie de Kyoto", "n": 12, "origines": [["Kyoto", 35.0117, 135.7683, 827]]},
+               "Qd6": {"nom": "Pivo de Plzeň", "n": 8, "origines": [["Plzeň", 49.7475, 13.3776, 137]]}}
+    else:
+        for classe in ("Q746549", "Q40050"):
+            r = locales(classe)
+            if r is not None:
+                loc = dict(loc or {}, **r)
+            time.sleep(10)
+    if loc:
+        anc = doc.setdefault("locales", {})
+        for q, e in loc.items():
+            e["vu_le"] = (anc.get(q) or {}).get("vu_le") or jour
+            anc[q] = e  # mis à jour, jamais retiré
+    print(f"Spécialités régionales ou de la ville : {len(doc.get('locales') or {})} plats et boissons avec un lieu d'origine.")
+    doc["source"] = "Wikidata (CC0) : plats et boissons par pays d'origine (P495) et lieu d'origine (P1071, P2341, P131), rangés par nombre de Wikipédia"
     doc["maj"] = c.horodatage()
     c.ecrire("specialites.json", doc, compact=True)
     n = sum(len(x) for v in pays.values() for x in v.values())
-    c.journal("specialites", "ok", pays=len(pays), specialites=n, informations=n * 3, mode="démo" if a.demo else "réel")
+    c.journal("specialites", "ok", pays=len(pays), specialites=n, locales=len(doc.get("locales") or {}), informations=n * 3, mode="démo" if a.demo else "réel")
     print(f"Spécialités : {n} plats et boissons pour {len(pays)} pays.")
 
 
