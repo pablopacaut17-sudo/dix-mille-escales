@@ -1,17 +1,17 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-15T05:52:33Z",
+ "date": "2026-12-15T16:05:11Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "pindobacu-br",
-  "minhang-cn",
-  "budapest-hu",
-  "douera-dz",
-  "newcastle-au",
-  "melbourne-au"
+  "jepelacio-pe",
+  "an-nuhud-sd",
+  "sokoto-ng",
+  "brooklyn-us",
+  "apron-pronou-ci",
+  "linkoping-se"
  ],
  "problemes": [
   {
@@ -30,7 +30,7 @@
    "gravite": "a_corriger",
    "categorie": "Page trop lourde sur téléphone",
    "ou": "Outils",
-   "detail": "5 334 Ko transférés (27 requêtes)  au-delà de 2500 Ko"
+   "detail": "5 337 Ko transférés (27 requêtes)  au-delà de 2500 Ko"
   },
   {
    "gravite": "a_corriger",
@@ -42,7 +42,7 @@
    "gravite": "a_corriger",
    "categorie": "Page trop lourde sur téléphone",
    "ou": "Planificateur d’itinéraire",
-   "detail": "5 338 Ko transférés (29 requêtes)  au-delà de 2500 Ko"
+   "detail": "5 340 Ko transférés (29 requêtes)  au-delà de 2500 Ko"
   },
   {
    "gravite": "a_corriger",
@@ -65,80 +65,74 @@
   {
    "gravite": "a_corriger",
    "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Pindobaçu (petite)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 … (7 en tout)"
+   "ou": "Jepelacio (petite)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; p.coords « 6,12° S / 76,95° O » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Autour → » 4.4:1"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Pindobaçu (petite)",
-   "detail": "a « Erick Perfil · CC BY-SA 3 » 165×17 ; a «  » 165×17 ; a «  » 163×17"
+   "ou": "Jepelacio (petite)",
+   "detail": "a « Geoff Gallice from Gaines » 319×17"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Minhang (grande)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 … (7 en tout)"
+   "ou": "An Nuhūd (moyenne)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; p.coords « 12,70° N / 28,43° E » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Autour → » 4.4:1 ; a « En Nahud » 4.4:1"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Minhang (grande)",
-   "detail": "a « MNXANL · CC BY-SA 4.0 » 152×17 ; a «  » 93×17 ; a «  » 210×17 ; a «  » 149×17 ; a «  » 130×17 ; a «  » 124×17 … (10 en tout)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Budapest (grande)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; summary « Lire la suite » 4.4:1 ; a « Signaler une erreur » 4.4:1 … (10 en tout)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Budapest (grande)",
-   "detail": "a « Thomas Depenbusch (Depi)  » 412×17"
+   "categorie": "Page trop lourde sur téléphone",
+   "ou": "Sokoto (grande)",
+   "detail": "3 099 Ko transférés (36 requêtes)  au-delà de 2500 Ko"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Douéra (petite)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 … (7 en tout)"
+   "ou": "Sokoto (grande)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 … (7 en tout)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Douéra (petite)",
-   "detail": "a « Sandervalya · CC BY-SA 4. » 176×17 ; a «  » 273×17 ; a «  » 187×17 ; a «  » 136×17 ; a «  » 153×17 ; a «  » 137×17 … (9 en tout)"
+   "ou": "Sokoto (grande)",
+   "detail": "a « No machine-readable autho » 746×17 ; a « Ikani · CC BY-SA 4.0 » 125×17 ; a « Abdullahi Jaja · CC BY-SA » 183×17 ; a « Abdulmuddalib Iabrahim Sa » 299×17 ; a « Mahuta · CC BY-SA 4.0 » 144×17"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Newcastle (moyenne)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 … (8 en tout)"
+   "ou": "Brooklyn (grande)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; summary « Lire la suite » 4.4:1 ; a « Signaler une erreur » 4.4:1 … (8 en tout)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Newcastle (moyenne)",
-   "detail": "a « Doug Beckers from Avoca B » 373×17"
+   "ou": "Brooklyn (grande)",
+   "detail": "a « Newyork10r at English Wik » 315×17"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Melbourne (grande)",
-   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; summary « Lire la suite » 4.4:1 ; a « Signaler une erreur » 4.4:1 … (10 en tout)"
+   "ou": "Apron-Pronou (petite)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; p.coords « 7,00° N / 3,36° O » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Texte peu lisible (contraste insuffisant)",
+   "ou": "Linköping (moyenne)",
+   "detail": "a.vh « Aller au contenu » 4.4:1 ; button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; summary « Lire la suite » 4.4:1 ; a « Signaler une erreur » 4.4:1 … (8 en tout)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Boutons ou liens trop petits au doigt (< 24 px)",
-   "ou": "Melbourne (grande)",
-   "detail": "a « Shkuru Afshar · CC BY-SA  » 188×17"
+   "ou": "Linköping (moyenne)",
+   "detail": "a « Thuresson · CC BY-SA 2.5 » 161×17"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 20,
+  "a_corriger": 19,
   "a_surveiller": 0
  }
 }
