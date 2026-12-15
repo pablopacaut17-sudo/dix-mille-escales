@@ -1,84 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-15T16:42:57Z",
+ "date": "2026-12-15T21:34:00Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "mimoso-do-sul-br",
-  "catchiungo-ao",
-  "ibadan-ng",
-  "calgary-ca",
-  "arochukwu-ng",
-  "obolon-ua"
+  "belem-br",
+  "sidi-slimane-ma",
+  "santana-do-mundau-br",
+  "geelong-au",
+  "katmandou-np",
+  "niamey-ne"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Accueil",
-   "detail": "a « pages Pays » 4.4:1 ; button « Que voir à Lisbonne ? » 4.4:1 ; button « Quel temps à Rome en avril ? » 4.4:1 ; button « Faut-il un visa pour Tokyo ? » 4.4:1 ; button « Que faire en 2 jours à Barcelo » 4.4:1 ; button « Dans un rayon de 1 km à Bordea » 4.4:1 … (20 en tout)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Outils",
-   "detail": "5 350 Ko transférés (28 requêtes)  au-delà de 2500 Ko"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Planificateur d’itinéraire",
-   "detail": "5 354 Ko transférés (28 requêtes)  au-delà de 2500 Ko"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Planificateur d’itinéraire",
-   "detail": "li.o-vide « Ajoutez au moins deux villes. » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Mimoso do Sul (petite)",
-   "detail": "button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Autour → » 4.4:1 ; a « Mimoso do Sul » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Catchiungo (moyenne)",
-   "detail": "p.coords « 12,57° S / 16,23° E » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Autour → » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Ibadan (grande)",
-   "detail": "button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 7 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 ; a « Ibadan » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Calgary (grande)",
-   "detail": "button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 ; a « Calgary » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Arochukwu (petite)",
-   "detail": "p.coords « 5,39° N / 7,91° E » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Autour → » 4.4:1"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Texte peu lisible (contraste insuffisant)",
-   "ou": "Obolon (moyenne)",
-   "detail": "button.og-intro-plus « Lire la suite » 4.4:1 ; button.og-tout « Voir les 8 chiffres clés » 4.4:1 ; button.og-tout « Tout déplier » 4.4:1 ; a « Signaler une erreur » 4.4:1 ; button « Manger → » 4.4:1 ; a « Raïon d'Obolon » 4.4:1"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 10,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
