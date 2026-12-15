@@ -5,3 +5,4 @@ Rapports des robots de contrôle (dernier passage de chacun). Historique : un fi
 | Robot | Dernier passage | 🔴 Graves | 🟠 À corriger | 🟡 À surveiller | Rapport |
 |---|---|---|---|---|---|
 | Cohérence des données | 2026-12-15 05:52 | 0 | 0 | 17 | [dernier.md](coherence/dernier.md) |
+| Vitesse et accessibilité (téléphone) | 2026-12-15 05:52 | 0 | 20 | 0 | [dernier.md](vitesse/dernier.md) |
