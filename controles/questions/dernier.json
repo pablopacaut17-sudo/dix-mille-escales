@@ -1,42 +1,78 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-15T21:33:53Z",
+ "date": "2026-12-16T02:55:54Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "belem-br",
-  "sidi-slimane-ma",
-  "santana-do-mundau-br",
-  "geelong-au",
-  "katmandou-np",
-  "niamey-ne",
-  "lille-fr",
-  "maragheh-ir",
-  "marsabit-ke",
-  "koln-de"
+  "barcelone-es",
+  "istanbul-tr",
+  "andong-kr",
+  "brasilia-br",
+  "parma-it",
+  "domont-fr",
+  "lubumbashi-cd",
+  "brisbane-au",
+  "san-jeronimo-co",
+  "gongoni-ke",
+  "ensenada-mx",
+  "ciudad-juarez-mx"
  ],
  "problemes": [
   {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "Andong (Corée du Sud, moyenne)",
+   "detail": "« Quelle monnaie utilise-t-on à Andong ? » devrait citer KRW (won sud-coréen) → « Dandong · Chine À Dandong, on paie en yuan renminbi chinois (CNY). Aujourd’hui, 1 € vaut environ 7,2 CNY (Banque centrale européenne). Pas la réponse attendue ? »"
+  },
+  {
    "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Katmandou (Népal, grande)",
-   "detail": "la fiche donne KTM Tribhuvan International Airport → « Madhyapur Thimi Aéroport de Katmandou : fréquentation : 7 327 042 voyageurs par an (2019). Ouvrir la fiche de Madhyapur Thimi · Article Wikipédia D’après Wikida »"
+   "categorie": "Réponse fausse : langue",
+   "ou": "Andong (Corée du Sud, moyenne)",
+   "detail": "« Quelle langue parle-t-on à Andong ? » devrait citer coréen → « Dandong · Chine Langue(s) officielle(s) ou principale(s) du pays (Chine) : chinois. Selon la région, on n’y parle pas forcément toutes ces langues à Dandong. Pa »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Lille (France, moyenne)",
-   "detail": "la fiche donne LIL Lille Airport → « Faches-Thumesnil Aéroport de Lille : fréquentation : 1 773 154 voyageurs par an (2022). Ouvrir la fiche de Faches-Thumesnil · Article Wikipédia D’après Wikidata »"
+   "ou": "Andong (Corée du Sud, moyenne)",
+   "detail": "la fiche donne TAE Daegu International Airport → « Dandong · Chine Aéroports les plus proches de Dandong : Dandong Langtou International Airport (DDG), 15 km Pyongyang Sunan International Airport (FNJ), 148 km,  »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : nombre d'habitants",
+   "ou": "Andong (Corée du Sud, moyenne)",
+   "detail": "réponse 815 858  fiche 153 348 → « Dandong · Chine Dandong compte 815 858 habitants  et environ 962 000 avec son agglomération ; elle se classe 718ᵉ ville du guide. Pas la rép »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Budget sans montant",
+   "ou": "San Jerónimo (Colombie, petite)",
+   "detail": "« Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : langue",
+   "ou": "San Jerónimo (Colombie, petite)",
+   "detail": "« Quelle langue parle-t-on à San Jerónimo ? » devrait citer espagnol → « Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "San Jerónimo (Colombie, petite)",
+   "detail": "« Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Distance sans kilomètres",
+   "ou": "San Jerónimo (Colombie, petite)",
+   "detail": "« Quelle distance entre Paris et San Jerónimo ? » → « Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 0
+  "grave": 2,
+  "a_corriger": 5,
+  "a_surveiller": 1
  }
 }

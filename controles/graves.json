@@ -11,8 +11,21 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-15T21:33:53Z",
-   "graves": [],
+   "date": "2026-12-16T02:55:54Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : monnaie",
+     "ou": "Andong (Corée du Sud, moyenne)",
+     "detail": "« Quelle monnaie utilise-t-on à Andong ? » devrait citer KRW (won sud-coréen) → « Dandong · Chine À Dandong, on paie en yuan renminbi chinois (CNY). Aujourd’hui, 1 € vaut environ 7,2 CNY (Banque centrale européenne). Pas la réponse attendue ? »"
+    },
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : nombre d'habitants",
+     "ou": "Andong (Corée du Sud, moyenne)",
+     "detail": "réponse 815 858  fiche 153 348 → « Dandong · Chine Dandong compte 815 858 habitants  et environ 962 000 avec son agglomération ; elle se classe 718ᵉ ville du guide. Pas la rép »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +34,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-16T02:36:49Z",
- "nb_graves": 0
+ "date": "2026-12-16T02:55:54Z",
+ "nb_graves": 2
 }
