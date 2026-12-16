@@ -7,7 +7,7 @@
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure change hier taux niveau conseils conseil voyageurs archives archive').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
+  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure change hier taux niveau conseils conseil voyageurs archives archive yen yens').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   // mots courants qui sont aussi d'autres noms de villes (« Manger » = Munger, Inde) : jamais pris seuls pour une ville
   // (« Où manger ? » sur la fiche de Londres répondait pour Munger, recherche universelle, 15/12/2026)
@@ -38,7 +38,7 @@
   }
 
   function trouverVille(q) {
-    var mots = norm(q).split(' '), meilleur = null, long = 0;
+    var mots = norm(q).replace(/(^| )il y a \S+ (jours?|semaines?|mois|ans?|annees?)( |$)/, ' ').trim().split(' '), meilleur = null, long = 0;  // « il y a 3 ans » : pas la ville d'Ans (16/12/2026)
     for (var i = 0; i < mots.length; i++) {
       for (var l = Math.min(5, mots.length - i); l >= 1; l--) {
         var g = mots.slice(i, i + l).join(' ');
@@ -57,6 +57,11 @@
     return null;
   }
 
+  function paysCite(q) {  // pays nommé dans la question → sa plus grande ville du guide (archives des conseils, 16/12/2026)
+    var mots = norm(q).split(' ');
+    for (var i = 0; i < mots.length; i++) for (var l = Math.min(4, mots.length - i); l >= 1; l--) { var g = mots.slice(i, i + l).join(' '); if (paysNoms[g]) return paysNoms[g]; }
+    return null;
+  }
   function lireJson(url) {  // fichiers .json.gz : décompressés dans le navigateur
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
       var o = new Uint8Array(b);
@@ -1577,6 +1582,12 @@
         }
         var ld = ch ? lieuDemande(q) : '';
         var v = trouverVille(q), slug = v ? v[1] : derniere;
+        var cp0 = !v && changeQ(q);  // « taux de change du yen il y a un mois » sans ville : la devise suffit (archives, 16/12/2026)
+        if (cp0 && cp0.dev) {
+          rep.innerHTML = '<div class="q-texte"><p>Lecture des archives du change…</p></div>';
+          changePasse(cp0, { nom: '', devise: '' }).then(function (h) { rep.innerHTML = '<div class="q-texte">' + h + boutonIA(q, {}, 1) + '</div>'; });
+          return;
+        }
         if ((ch && ld) || !slug) {
           // réponses vérifiées (lecteurs, ou réponses de l'IA relues et ajoutées au site) avant de renvoyer vers l'IA
           chargerReponses().catch(function () { return []; }).then(function (liste) {
@@ -1613,7 +1624,12 @@
             var dj = derniersJours(q, d);  // « a-t-il plu ces derniers jours ? » (randonneurs, 05/12/2026) : archives de la fiche, 0 octet de plus
             if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
             var cvq = conseilsPasseQ(q);  // « conseils aux voyageurs Thaïlande en novembre » (archives, 16/12/2026)
-            if (cvq) { rep.innerHTML = tete + '<p>Lecture des archives des conseils aux voyageurs…</p></div>'; conseilsPasse(cvq, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            if (cvq) {
+              rep.innerHTML = tete + '<p>Lecture des archives des conseils aux voyageurs…</p></div>';
+              var pc = paysCite(q), cvr = function (dd) { var t2 = '<div class="q-ville">' + E(dd.nom) + ' · ' + E(dd.pays) + '</div><div class="q-texte">'; conseilsPasse(cvq, dd).then(function (h) { rep.innerHTML = t2 + h + boutonIA(q, dd, 1) + '</div>'; }); };
+              if (pc && pc[1] !== d.slug) charger(pc[1], function (dd) { cvr(dd || d); }); else cvr(d);  // « Mali » : le pays, pas la ville chinoise de Mali
+              return;
+            }
             var cp = changeQ(q);
             if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jfe = fetesQ(q, d);  // « dates du festival d'Avignon en 2019 » (archives des fêtes, 08/12/2026)
