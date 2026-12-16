@@ -1,0 +1,89 @@
+# Inventaire des archives de Dix Mille Escales
+
+Demande de Pablo (05/12/2026, répétée le 15/12/2026) : « Je veux des archives sur absolument tout pour les deux sites. »
+Inventaire fait le 16/12/2026 (tâche « Archives de tout ») : chaque robot, chaque donnée qu'il écrit, et où elle est gardée.
+
+Rappel : les branches `donnees-*` sont **sans historique** (robots/sauver.py pousse en force la dernière version) : tout ce qui
+n'est pas archivé ailleurs y est **écrasé** à chaque passage. Le dépôt principal (`main`, data/) garde, lui, son historique git.
+
+Légende : **Avant** = état avant le 16/12/2026 ; **Maintenant** = après la mise en route du robot Archiveur
+(robots/robot_archiveur.py, .github/workflows/archiveur.yml, 11 h 41 et 23 h 41 UTC). Tailles = fichiers compressés (gzip)
+mesurées le 16/12/2026 sur les vraies branches (« base » = premier jour, état complet) ; « par jour » = estimation des
+différences quotidiennes (à confirmer par le journal journal/archiveur.json, branche donnees-archiveur).
+
+## Données déjà archivées avant le 16/12/2026 (branche `archives`, ou journal propre)
+
+| Robot | Donnée | Fréquence | Archivé | Où | Depuis | Par jour (est.) |
+|---|---|---|---|---|---|---|
+| robot_archives_meteo + robot_archives_noaa | Temps observé de chaque ville (min, max, pluie, vent, soleil) + stations NOAA + rattrapage du passé | chaque jour | oui | archives : meteo/AAAA/AAAA-MM-JJ.json.gz | 25/11/2026 (rattrapage vers 2025) | ≈ 400 Ko |
+| robot_archives_change | Taux de change BCE par devise | jours ouvrés | oui | archives : change/<DEVISE>.json.gz | 04/01/1999 | < 5 Ko |
+| robot_archives_conseils | Niveaux de sécurité États-Unis et Canada (chaque changement) | 4 fois par jour | oui | archives : conseils/historique.json | 05/12/2026 | < 1 Ko |
+| robot_archives_air | Qualité de l'air (villes phares, chaque relevé) | 4 fois par jour | oui | archives : air/AAAA-MM.json.gz | 07/12/2026 | ≈ 20 Ko |
+| robot_archives_feries | Jours fériés par pays et par année | chaque jour | oui | archives : feries/<CC>.json | 2000 → | < 5 Ko |
+| robot_archives_population | Population datée (Wikidata) | chaque jour (25 000 villes) | oui | archives : population/<CC>.json.gz | recensements | < 10 Ko |
+| robot_archives_fetes | Festivals vus + éditions passées | chaque jour | oui | archives : fetes/vus.json, editions.json.gz | 08/12/2026 | < 20 Ko |
+| robot_archives_formalites | Visas / durées de séjour, coût de la vie (Banque mondiale) | chaque jour | oui | archives : formalites/, cout/ | 08/12/2026 (séries depuis 1990) | < 5 Ko |
+| robot_seismes, robot_volcans, robot_parcs, robot_gdacs, robot_eruptions, robot_seismes_meurtriers, robot_tsunamis, robot_cyclones | Catalogues d'événements (jamais retirés) | chaque jour / semaine | oui | archives : seismes/, volcans/, parcs/, gdacs/, eruptions/, seismes_ncei/, tsunamis/, cyclones/ | 1900 → | < 50 Ko |
+| robot_carburants | Prix des carburants (France), un point par jour | chaque jour | oui | archives : carburants/ | 12/2026 | ≈ 30 Ko |
+| robot_mer | Température de la mer (villes côtières) | chaque jour | oui | archives : mer/ | 12/2026 | ≈ 30 Ko |
+| robot_popularite | Lectures Wikipédia mois par mois | chaque mois | oui | archives : popularite/vues.json.gz | 07/2015 | — |
+| robot_osm (lieux) | Lieux, horaires, noms, adresses, fermetures | 4 fois par jour | oui (journal des changements) | donnees-lieux-N : lieux/journal-N/AAAA-MM.json.gz | 07/12/2026 | ≈ 100 Ko |
+| robot_villes, sauver --principal | Liste des villes, pays (data/villes.json, data/pays.json) | chaque jour | oui (historique git de main) | main | 11/2026 | — |
+| Questions, réponses vérifiées, corrections (data/ia-a-verifier.json, corrections.json, cotes-et-routes/qr-*.json) | chaque jour | oui (historique git de main ; un fichier par jour pour C&R) | main | 11/2026 | — |
+
+## Données ÉCRASÉES jusqu'au 16/12/2026 → maintenant archivées par le robot Archiveur (29 thèmes)
+
+| Robot | Donnée (thème de l'archiveur) | Fréquence | Avant | Maintenant (branche archives) | Base | Par jour (est.) |
+|---|---|---|---|---|---|---|
+| robot_securite | Niveaux de sécurité États-Unis, texte complet (securite) | 4/jour | niveau seul | securite/ | 4 Ko | < 1 Ko |
+| robot_conseils | Conseils aux voyageurs du Canada, texte, zones, nouveautés (conseils_canada) | 4/jour | niveau seul | conseils_canada/ | 3,2 Mo | ≈ 50 Ko |
+| robot_change | Taux du jour (change_jour) | 4/jour | série BCE | change_jour/ | 0,5 Ko | < 1 Ko |
+| robot_meteo | Prévisions à 7 jours (3 109 villes) (previsions) | 4/jour | écrasé | previsions/ | 166 Ko | ≈ 170 Ko |
+| robot_urgences | Numéros d'urgence (urgences) | chaque jour | écrasé | urgences/ | 3 Ko | < 1 Ko |
+| robot_pratique | Infos pratiques par pays (pratique) | chaque jour | écrasé | pratique/ | 2 Ko | < 1 Ko |
+| robot_formalites | Formalités, relevé complet (formalites_jour) | chaque jour | changements seuls | formalites_jour/ | 1 Ko | < 1 Ko |
+| robot_cout | Coût de la vie, relevé complet (cout_jour) | chaque jour | séries | cout_jour/ | 24 Ko | < 5 Ko |
+| robot_feries | Jours fériés relevés (feries_releves) | chaque jour | années | feries_releves/ | 43 Ko | < 5 Ko |
+| robot_visiteurs | D'où viennent les visiteurs (visiteurs) | chaque jour | écrasé | visiteurs/ | 158 Ko | < 20 Ko |
+| robot_langues | Langues (langues) | chaque jour | écrasé | langues/ | 21 Ko | < 1 Ko |
+| robot_avis | Avis (avis) | chaque jour | écrasé | avis/ | < 1 Ko | < 1 Ko |
+| robot_agglomerations | Agglomérations (agglomerations) | chaque jour | écrasé | agglomerations/ | 29 Ko | < 1 Ko |
+| robot_specialites | Plats et boissons (specialites) | chaque semaine | écrasé | specialites/ | 32 Ko | < 5 Ko |
+| robot_notoriete | Notoriété des lieux (notoriete) | chaque jour | écrasé | notoriete/ | 67 Ko | ≈ 10 Ko |
+| robot_aeroports | Aéroports proches (aeroports) | chaque jour | écrasé | aeroports/ (gardé le dimanche) | 3,6 Mo | ≈ 15 Ko |
+| robot_fetes | Fêtes et festivals par ville (fetes_releves) | 4/jour | festivals vus | fetes_releves/ | 0,7 Mo | ≈ 50 Ko |
+| robot_reseaux | Réseaux de transport (reseaux) | 4/jour | écrasé | reseaux/ | 0,2 Mo | ≈ 10 Ko |
+| robot_datatourisme | Lieux et événements DATAtourisme (datatourisme) | 4/jour | écrasé | datatourisme/ | 3,0 Mo | ≈ 200 Ko |
+| robot_chiffres | Chiffres clés (chiffres) | chaque semaine | écrasé | chiffres/ | 0,7 Mo | ≈ 100 Ko |
+| robot_noms | Noms des villes (noms) | 4/jour | écrasé | noms/ | 1,2 Mo | ≈ 20 Ko |
+| robot_liens | Vérification des liens (liens) | 4/jour | écrasé | liens/ (gardé le dimanche) | 19 Mo | ≈ 0,5 Mo |
+| robot_photos | Photos, crédits, licences (photos) | 4/jour | écrasé | photos/ (gardé le dimanche) | 21 Mo | ≈ 0,3 Mo |
+| robot_encyclopedie | Textes Wikipédia (encyclopedie) | 4/jour | écrasé | encyclopedie/ | 34 Mo | ≈ 0,5 Mo |
+| robot_guides | Textes Wikivoyage (guides) | 4/jour | écrasé | guides/ | 16 Mo | ≈ 0,3 Mo |
+| robot_histoires | Histoires et anecdotes (histoires) | 4/jour | écrasé | histoires/ | 29 Mo | ≈ 0,3 Mo |
+| robot_redaction | Textes rédigés (redaction) | chaque nuit | écrasé | redaction/ | 35 Mo | ≈ 0,5 Mo |
+| robot_climat | Climat moyen (climat) | 4/jour | écrasé | climat/ | 5,7 Mo | ≈ 20 Ko |
+| tous | Journaux des robots (journaux) | chaque passage | écrasé | journaux/ | 19 Ko | ≈ 20 Ko |
+
+**Bilan** : 29 données étaient écrasées (dont 9 n'avaient qu'une partie archivée) ; toutes sont archivées depuis le
+16/12/2026. Total des données suivies : 29 thèmes de l'archiveur + 17 archives thématiques plus anciennes = 46.
+
+## Place
+
+- Dépôt mesuré le 16/12/2026 : 2,51 Go (API GitHub), dont branche archives ≈ 343 Mo (météo 322 Mo).
+- Premier passage de l'archiveur (états complets) : ≈ 174 Mo → ≈ 2,7 Go.
+- Croissance estimée : archiveur ≈ 3 à 4 Mo par jour (≈ 1,2 Go par an au pire, ≈ 0,5 Go si les textes changent peu) ;
+  archives thématiques ≈ 0,6 Mo par jour (≈ 220 Mo par an, dont météo ≈ 150 Mo) + rattrapage NOAA ≈ 120 Mo par année rattrapée.
+- **Garde-fous** (robot_archiveur.py) : un thème qui dépasse 3 Mo un jour ne garde que la liste des clés changées (« résumé »)
+  et ses valeurs complètes le dimanche ; 8 Mo maximum par passage ; au-delà de 3,3 Go pour le dépôt, tout passe en résumé
+  et le journal le signale (rapport du matin) → les thèmes lourds (textes, photos, liens) iront dans les dépôts de réserve
+  `dix-mille-escales-donnees-3` à `-6` (installation depuis la conversation avec Pablo).
+- À ce rythme, le seuil de 3,3 Go serait atteint vers l'automne 2027 au pire : à surveiller au point mensuel sur la place.
+
+## Ce qui reste (hors de portée de cette tâche)
+
+- Eaux de baignade : aucune donnée collectée (sources de l'EEA inaccessibles depuis GitHub, voir feuille de route).
+- Lieux OpenStreetMap complets (≈ 800 Mo, 4 branches) : seul le journal des changements est gardé ; un instantané mensuel
+  complet devra aller dans un dépôt de réserve.
+- Cotes & Routes : ses propres robots sont dans le dépôt cotes-et-routes (non attaché à cette tâche) ; à inventorier de la même façon.
+- Déplacement des archives vers les dépôts de réserve (chantier « Débordement »).

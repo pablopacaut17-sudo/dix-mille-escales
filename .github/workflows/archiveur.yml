@@ -1,0 +1,76 @@
+# Archiveur (16/12/2026, Pablo, 05/12 et 15/12 : « des archives sur absolument tout pour les deux sites ») :
+# toutes les données que les robots écrasent à chaque passage (branches donnees-*, sans historique) sont gardées jour
+# après jour sur la branche « archives », en ne gardant que ce qui a changé (robots/robot_archiveur.py).
+# Rangement : <thème>/AAAA/MM/AAAA-MM-JJ.json.gz (ou …/AAAA-MM-JJ/NN.json.gz en 16 parts), <thème>/index.json,
+# catalogue.json à la racine (lu par la page Archives du site). Empreintes du passage précédent : cache du workflow
+# (reconstruites à partir des archives si le cache est perdu). Poids surveillé : au-delà de 3,3 Go pour le dépôt,
+# l'archiveur ne garde plus que des résumés et le signale (suite dans les dépôts de réserve dix-mille-escales-donnees-3…6).
+name: Archiveur
+
+on:
+  schedule:
+    - cron: "41 11 * * *"   # après les passages de la nuit et du matin des robots
+    - cron: "41 23 * * *"   # secours : complète le jour si le premier passage a été interrompu ou sauté
+  workflow_dispatch:
+    inputs:
+      themes:
+        description: "Thèmes à archiver, séparés par des virgules (vide = tous)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: { group: archives, cancel-in-progress: false }
+
+env:
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  DME_DONNEES: ${{ github.workspace }}/donnees
+
+jobs:
+  archiver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: robots }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Empreintes du passage précédent (cache)
+        uses: actions/cache/restore@v4
+        with:
+          path: etat
+          key: archiveur-etat-${{ github.run_id }}
+          restore-keys: archiveur-etat-
+      - name: Données du jour (une copie de chaque branche donnees-*, sans historique)
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mkdir -p sources && cd sources
+          for b in donnees-base donnees-decouvertes donnees-encyclopedie donnees-guides donnees-histoires donnees-redaction donnees-climat donnees-archives donnees-surveillance donnees-controle donnees-popularite; do
+            for i in 1 2 3; do git clone --quiet --depth 1 --branch "$b" "$URL" "$b" && break; rm -rf "$b"; sleep 20; done
+            rm -rf "$b/.git"
+          done
+          du -sh . ; ls
+      - name: Branche des archives (seulement les index, sans les fichiers des jours passés)
+        run: |
+          URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
+          cd arch && git sparse-checkout set --no-cone "/catalogue.json" "/*/index.json" "/LISEZMOI.md" && git checkout --quiet archives
+      - name: Archiver ce qui a changé
+        run: python3 robots/robot_archiveur.py --sources sources --dossier arch --etat etat --themes "${{ inputs.themes }}"
+      - name: Enregistrer (ajout, sans réécrire le passé, plusieurs essais)
+        run: |
+          cd arch
+          git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
+          git add --sparse -A && (git diff --cached --quiet || git commit --quiet -m "Archiveur : données changées le $(date -u +%F) (seules les différences)")
+          for i in 1 2 3 4 5; do git push --quiet origin archives && exit 0; sleep $((i*15)); git pull --quiet --rebase origin archives; done
+          exit 1
+      - name: Garder les empreintes (cache)
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: etat
+          key: archiveur-etat-${{ github.run_id }}
+      - name: Journal (page « État des robots », rapport et surveillance)
+        if: always()
+        run: python3 robots/sauver.py --branche donnees-archiveur --chemins journal/archiveur.json
