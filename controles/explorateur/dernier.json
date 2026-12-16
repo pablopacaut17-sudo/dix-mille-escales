@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-15T21:34:18Z",
+ "date": "2026-12-16T02:36:49Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 12,
-  "boutons touchés": 197,
+  "sections repliables ouvertes": 24,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,45 +15,27 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "belem-br",
-  "sidi-slimane-ma",
-  "santana-do-mundau-br",
-  "geelong-au",
-  "katmandou-np",
-  "shubra-al-khaymah-eg",
-  "lille-fr",
-  "maragheh-ir"
+  "andong-kr",
+  "brasilia-br",
+  "parma-it",
+  "domont-fr",
+  "lubumbashi-cd",
+  "brisbane-au",
+  "san-jeronimo-co",
+  "gongoni-ke"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Belém (Brésil, grande) [téléphone]",
-   "detail": "onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Geelong (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Plus » : #jumelages « Villes jumelées »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Belém (Brésil, grande) [ordinateur]",
-   "detail": "onglet « Pratique » : #conseils-ville « Ce que disent les conseils officiels de Belém »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Bloc vide",
-   "ou": "Geelong (Australie, moyenne) [ordinateur]",
-   "detail": "onglet « Plus » : #jumelages « Villes jumelées »"
+   "gravite": "a_surveiller",
+   "categorie": "Bouton qui ne fait rien",
+   "ou": "Mon carnet [ordinateur]",
+   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
-  "a_surveiller": 0
+  "a_corriger": 0,
+  "a_surveiller": 1
  }
 }
