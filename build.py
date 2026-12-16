@@ -569,8 +569,9 @@ def liste_lieux(rub, items, niveau="phare"):
             liens.append(f'<a href="{E(f["site"])}" rel="nofollow noopener" target="_blank">Site</a>')
         if f.get("telephone"):
             liens.append(f'<a href="tel:{E(f["telephone"].replace(" ", ""))}">{E(f["telephone"])}</a>')
-        typ, ident = f["id"][4:].split("/")
-        liens.append(f'<a href="https://www.openstreetmap.org/{typ}/{ident}" rel="nofollow noopener" target="_blank">Carte</a>')
+        _osm = str(f.get("id") or "")[4:].split("/")
+        if len(_osm) == 2 and all(_osm):  # identifiant OSM « osm:type/numéro » ; les lieux d'autres sources (Wikidata…) n'ont pas de lien Carte
+            liens.append(f'<a href="https://www.openstreetmap.org/{_osm[0]}/{_osm[1]}" rel="nofollow noopener" target="_blank">Carte</a>')
         vn, vs = VILLE_EN_COURS.get("nom", ""), VILLE_EN_COURS.get("slug", "")
         liens.append(f'<a href="{E(lien_maps(f["nom"], vn))}" rel="nofollow noopener" target="_blank">Avis et photos</a>')
         liens.append(f'<a href="#" class="donner-avis" data-n="{E(f["nom"])}" data-i="{E(f["id"])}" rel="nofollow">Donner mon avis</a>')  # formulaire fabriqué au clic
