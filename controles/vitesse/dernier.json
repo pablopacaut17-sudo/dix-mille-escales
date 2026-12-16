@@ -1,30 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-16T08:07:59Z",
+ "date": "2026-12-16T23:30:20Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "covina-us",
-  "fazelabad-ir",
-  "bacabal-br",
-  "volgograd-ru",
-  "brisbane-au",
-  "suleja-ng"
+  "minamisanriku-jp",
+  "perth-au",
+  "alexandrie-eg",
+  "mexborough-gb",
+  "saint-etienne-fr",
+  "boise-us"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Volgograd (grande)",
-   "detail": "3 288 Ko transférés (41 requêtes)  au-delà de 2500 Ko"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
