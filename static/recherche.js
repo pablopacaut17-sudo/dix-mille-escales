@@ -75,6 +75,7 @@
     ['comparer', 'comparer/', 'Comparer des villes', 'comparer comparaison villes'],
     ['trajets', 'trajets/', 'Comparer des trajets', 'trajet train avion voiture bus co2 duree'],
     ['carnet', 'carnet/', 'Mon carnet de voyage', 'carnet favoris enregistrer sauvegarder'],
+    ['archives', 'archives/', 'Les archives du guide (données à une date passée)', 'archives archive historique evolution date passee il y a autrefois avant ancien niveau de securite taux de change previsions'],
     ['preparer', 'preparer/', 'Liste de préparation (valise)', 'preparer valise liste bagages checklist'],
     ['assurance', 'assurance/', 'Assurance et santé en voyage', 'assurance sante voyage carte europeenne'],
     ['premier voyage', 'premier-voyage/', 'Guide du premier voyage', 'premier voyage debutant conseils'],

@@ -1,0 +1,123 @@
+/* Dix Mille Escales – lecture des archives (16/12/2026, demande de Pablo : « des archives sur absolument tout »).
+   Le robot Archiveur (robots/robot_archiveur.py) garde chaque jour, sur la branche « archives » du dépôt, ce qui a changé
+   dans toutes les données que les robots écrasent : <thème>/AAAA/MM/AAAA-MM-JJ.json.gz (ou …/AAAA-MM-JJ/NN.json.gz en
+   16 parts), <thème>/index.json, catalogue.json. La valeur d'une donnée à une date D est celle du dernier fichier ≤ D qui
+   la contient. Ce fichier est chargé à la demande (fiche : « Voir à une date passée », boîte à questions, page Archives). */
+(function () {
+  var RAW = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/';
+  var MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  var cache = {};
+  function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function dateFr(j) { return j ? (+j.slice(8, 10) === 1 ? '1er' : +j.slice(8, 10)) + ' ' + MOIS[+j.slice(5, 7) - 1] + ' ' + j.slice(0, 4) : ''; }
+  function lire(url) {
+    if (cache[url]) return cache[url];
+    return (cache[url] = fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
+      var o = new Uint8Array(b);
+      if (o[0] === 0x1f && o[1] === 0x8b) {
+        if (!('DecompressionStream' in window)) throw new Error('navigateur trop ancien');
+        return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+      }
+      return JSON.parse(new TextDecoder().decode(o));
+    }).catch(function (e) { delete cache[url]; throw e; }));
+  }
+  function part(cle) { var s = 0; for (var i = 0; i < cle.length; i++) s += cle.charCodeAt(i); return s % 16; }  // même calcul que robot_archiveur.py
+  function index(theme) { return lire(RAW + theme + '/index.json'); }
+  function fichier(theme, jour, info, cle) {
+    var b = RAW + theme + '/' + jour.slice(0, 4) + '/' + jour.slice(5, 7) + '/' + jour;
+    return lire(info.parts ? b + '/' + ('0' + part(cle)).slice(-2) + '.json.gz' : b + '.json.gz');
+  }
+  /* Valeur d'une clé à une date : {valeur, jour (du relevé), depuis} ; valeur absente = pas encore archivée à cette date. */
+  function valeur(theme, cle, jour) {
+    return index(theme).then(function (ix) {
+      var jours = Object.keys(ix.jours || {}).filter(function (j) { return j <= jour && ix.jours[j].mode !== 'resume'; }).sort().reverse();
+      var res = { depuis: ix.depuis, titre: ix.titre, source: ix.source };
+      if (!jours.length) return res;
+      if (ix.cles_jour) jours = jours.filter(function (j) { return (ix.cles_jour[j] || []).indexOf(cle) >= 0; });
+      else jours = jours.filter(function (j) { var p = ix.jours[j].parts; return !p || p.indexOf(part(cle)) >= 0; });
+      jours = jours.slice(0, 60);
+      var i = 0;
+      function suivant() {
+        if (i >= jours.length) return res;
+        var j = jours[i++];
+        return fichier(theme, j, ix.jours[j], cle).then(function (f) {
+          if (f.modifies && Object.prototype.hasOwnProperty.call(f.modifies, cle)) { res.valeur = f.modifies[cle]; res.jour = j; return res; }
+          if ((f.retires || []).indexOf(cle) >= 0) { res.retire = j; return res; }
+          return suivant();
+        }, suivant);
+      }
+      return suivant();
+    });
+  }
+  /* Tous les changements d'une clé (thèmes par pays : liste des clés de chaque jour dans l'index), du plus récent au plus ancien. */
+  function evolution(theme, cle, max) {
+    return index(theme).then(function (ix) {
+      var jours = Object.keys(ix.cles_jour || {}).filter(function (j) { return ix.cles_jour[j].indexOf(cle) >= 0; }).sort().reverse().slice(0, max || 12);
+      return Promise.all(jours.map(function (j) {
+        return fichier(theme, j, ix.jours[j], cle).then(function (f) { return { jour: j, valeur: (f.modifies || {})[cle], retire: (f.retires || []).indexOf(cle) >= 0 }; }, function () { return null; });
+      })).then(function (l) { return { depuis: ix.depuis, titre: ix.titre, source: ix.source, liste: l.filter(Boolean) }; });
+    });
+  }
+  var NIV_US = { 1: 'faire preuve des précautions normales', 2: 'faire preuve d’une prudence accrue', 3: 'reconsidérer le voyage', 4: 'ne pas voyager' };
+  /* Données d'une fiche consultables à une date passée : [thème, clé, libellé, mise en forme] */
+  function choix(d) {
+    var l = [
+      ['securite', 'pays/' + d.cc, 'Niveau de sécurité (États-Unis)', function (v) { return v.niveau ? 'Niveau <b>' + v.niveau + ' sur 4</b> : ' + E(NIV_US[v.niveau] || '') + (v.date ? ' (avis du ' + E(v.date) + ')' : '') : E(v.titre || ''); }],
+      ['conseils_canada', d.cc, 'Conseils aux voyageurs (Canada)', function (v) { return '<b>' + E(v.niveau_texte || '') + '</b>' + (v.avertissement_regional ? ', avec des avertissements régionaux' : '') + (v.mise_a_jour ? ' · mise à jour du ' + E(v.mise_a_jour) : '') + (v.nouveautes ? '<br>Nouveautés : ' + E(v.nouveautes) : ''); }],
+      ['urgences', 'pays/' + d.cc, 'Numéros d’urgence', resume],
+      ['pratique', 'pays/' + d.cc, 'Infos pratiques du pays', resume],
+      ['previsions', String(d.gid), 'Prévisions météo faites ce jour-là', function (v) { return '<ul>' + (v.jours || []).slice(0, 7).map(function (j) { return '<li>' + dateFr(j.date) + ' : ' + Math.round(j.min) + ' à ' + Math.round(j.max) + ' °C' + (j.pluie_mm >= 0.1 ? ', ' + String(j.pluie_mm).replace('.', ',') + ' mm' : '') + '</li>'; }).join('') + '</ul>'; }],
+      ['climat', String(d.gid), 'Climat moyen (normales)', resume]
+    ];
+    if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);
+    return l;
+  }
+  function resume(v) {
+    if (v == null) return '';
+    if (typeof v !== 'object') return E(v);
+    var s = JSON.stringify(v, null, 1);
+    return '<pre style="white-space:pre-wrap;font-size:.85rem;max-height:18rem;overflow:auto">' + E(s.length > 3000 ? s.slice(0, 3000) + '…' : s) + '</pre>';
+  }
+  function hier() { var t = new Date(Date.now() - 864e5); return t.toISOString().slice(0, 10); }
+  /* Bloc « Voir à une date passée » d'une fiche (details.arch-passe) */
+  function fiche(el, d) {
+    Array.prototype.forEach.call(el.querySelectorAll(':scope > p.note'), function (n) { n.remove(); });
+    var cible = el.querySelector('.arch-corps') || el.appendChild(document.createElement('div'));
+    cible.className = 'arch-corps';
+    var c = choix(d), auj = new Date().toISOString().slice(0, 10);
+    cible.innerHTML = '<p><label>Donnée <select class="arch-t">' + c.map(function (x, i) { return '<option value="' + i + '">' + E(x[2]) + '</option>'; }).join('') + '</select></label> '
+      + '<label>à la date du <input type="date" class="arch-j" value="' + hier() + '" max="' + auj + '"></label> '
+      + '<button type="button" class="arch-b">Voir</button> <button type="button" class="arch-e">Évolution</button></p><div class="arch-r" aria-live="polite"></div>'
+      + '<p class="note">Archives du guide : chaque donnée qui change est gardée jour après jour (robot Archiveur, depuis le 16 décembre 2026 ; niveaux de sécurité depuis le 5 décembre 2026, taux de la BCE depuis 1999 dans la boîte à questions). <a href="' + (document.body.getAttribute('data-root') || '../../') + 'archives/">Toutes les archives</a></p>';
+    var r = cible.querySelector('.arch-r');
+    cible.querySelector('.arch-b').onclick = function () {
+      var x = c[+cible.querySelector('.arch-t').value], j = cible.querySelector('.arch-j').value || hier();
+      r.innerHTML = '<p>Lecture des archives…</p>';
+      valeur(x[0], x[1], j).then(function (res) {
+        if (res.valeur === undefined) r.innerHTML = '<p>' + (res.retire ? 'Donnée retirée le ' + dateFr(res.retire) + '.' : 'Pas encore archivée à cette date' + (res.depuis ? ' : les archives de « ' + E(x[2]) + ' » commencent le ' + dateFr(res.depuis) + '.' : '.')) + '</p>';
+        else r.innerHTML = '<p><b>' + E(x[2]) + '</b> au ' + dateFr(j) + ' (relevé du ' + dateFr(res.jour) + ') :</p>' + x[3](res.valeur) + '<p class="note">Source : ' + E(res.source || '') + '.</p>';
+      }).catch(function () { r.innerHTML = '<p>Archives indisponibles pour le moment (elles commencent le 16 décembre 2026 : réessayez plus tard).</p>'; });
+    };
+    cible.querySelector('.arch-e').onclick = function () {
+      var x = c[+cible.querySelector('.arch-t').value];
+      r.innerHTML = '<p>Lecture des archives…</p>';
+      evolution(x[0], x[1], 12).then(function (ev) {
+        if (!ev.liste.length) { r.innerHTML = '<p>Aucun changement archivé pour « ' + E(x[2]) + ' » (ou évolution disponible seulement pour les données par pays). Utilisez « Voir » avec une date.</p>'; return; }
+        r.innerHTML = '<p><b>' + E(x[2]) + '</b> : ' + ev.liste.length + ' relevé(s) différent(s) depuis le ' + dateFr(ev.depuis) + '.</p><ul>' + ev.liste.map(function (e) { return '<li>' + dateFr(e.jour) + ' : ' + (e.retire ? 'retiré' : x[3](e.valeur)) + '</li>'; }).join('') + '</ul>';
+      }).catch(function () { r.innerHTML = '<p>Archives indisponibles pour le moment.</p>'; });
+    };
+  }
+  /* Page « Archives » : catalogue des thèmes de l'archiveur */
+  function page(el) {
+    lire(RAW + 'catalogue.json').then(function (cat) {
+      var t = cat.themes || {}, cles = Object.keys(t).sort(function (a, b) { return t[a].titre.localeCompare(t[b].titre, 'fr'); });
+      var tot = cles.reduce(function (s, k) { return s + (t[k].octets || 0); }, 0);
+      el.innerHTML = '<p>' + cles.length + ' données archivées chaque jour par le robot Archiveur (dernier passage : ' + dateFr(cat.maj) + ', ' + Math.round(tot / 1048576) + ' Mo compressés au total).</p>'
+        + '<div class="table-scroll"><table><thead><tr><th>Donnée</th><th>Depuis</th><th>Jours archivés</th><th>Éléments suivis</th><th>Source et licence</th></tr></thead><tbody>'
+        + cles.map(function (k) { var x = t[k]; return '<tr><td>' + E(x.titre) + (x.rythme === 'semaine' ? ' <small>(chaque semaine)</small>' : '') + '</td><td>' + dateFr(x.depuis) + '</td><td>' + x.jours + '</td><td>' + (x.cles || 0).toLocaleString('fr-FR') + '</td><td>' + E(x.source) + '</td></tr>'; }).join('')
+        + '</tbody></table></div>';
+    }).catch(function () { el.innerHTML = '<p>Le catalogue de l’archiveur sera lisible après son premier passage (16 décembre 2026).</p>'; });
+  }
+  window.DME_archives = { valeur: valeur, evolution: evolution, index: index, fiche: fiche, page: page, dateFr: dateFr, part: part, RAW: RAW };
+  var p = document.getElementById('archives-catalogue');
+  if (p) page(p);
+})();

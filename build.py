@@ -1992,6 +1992,10 @@ def change_html(r, devise, monnaie):
             '« combien valait l’euro le 15 août 2015 ? » dans la boîte à questions.</p></section>')
 
 
+ARCH_PASSE = ('<details class="more arch-passe"><summary>Voir à une date passée (sécurité, change, prévisions, urgences…)</summary>'
+              '<p class="note">Chargement des archives…</p></details>')
+
+
 def securite_hist(cc, ctx):
     """Archives des niveaux de sécurité du pays (robot_archives_conseils.py) : [[jour, source, niveau en français], …],
     du plus récent au plus ancien."""
@@ -2499,6 +2503,7 @@ def page_ville(v, ctx):
         sh_ = securite_hist(v["pays"], ctx)
         if sh_:
             h += securite_hist_html(sh_)
+        h += ARCH_PASSE  # « Voir à une date passée » (archiveur, 16/12/2026) : static/archives.js chargé à l'ouverture
         h += (f'<p class="note">Les règles d’entrée et la situation sécuritaire changent. Avant tout départ, vérifiez sur les '
               f'<a href="{DIPLO}" rel="noopener" target="_blank">Conseils aux voyageurs</a> du ministère français des Affaires étrangères '
               f'et sur le site de l’ambassade du pays.</p>')
@@ -3878,7 +3883,16 @@ def main():
                   f'<td>{nombre(3 * ar["formalites_lignes"] + 2 * ar.get("cout_valeurs", 0))}</td><td>fiche de chaque ville, sections Formalités et Budget</td></tr>')
     if ar.get("conseils_niveaux"):
         larch += f'<tr><td>Niveaux des conseils aux voyageurs (États-Unis, Canada)</td><td>chaque changement, avec sa date</td><td>{nombre(4 * ar["conseils_niveaux"])}</td><td>fiche de chaque ville, section Formalités et sécurité</td></tr>'
-    bloc_arch = ('<section class="block" id="archives"><h2>Les archives du guide</h2><p class="lead">Ce qui change est gardé jour après jour, jamais remplacé.</p>'
+    try:  # robot Archiveur (16/12/2026) : toutes les données que les robots écrasent, gardées jour après jour
+        cat_ = json.load(open(os.path.join(DONNEES, "archives", "catalogue.json"), encoding="utf-8")).get("themes") or {}
+    except (OSError, ValueError):
+        cat_ = {}
+    if cat_:
+        dep_ = min(x.get("depuis", "9999") for x in cat_.values())
+        larch = (f'<tr><td>Toutes les données que les robots remplacent (sécurité, conseils du Canada, prévisions, urgences, textes, photos…)</td>'
+                 f'<td>depuis le {date_fr(dep_)}, {len(cat_)} données, seules les différences</td><td>{nombre(sum(x.get("cles", 0) for x in cat_.values()))} éléments suivis</td>'
+                 f'<td>fiche, « Voir à une date passée » ; <a href="../archives/">page Archives</a></td></tr>') + larch
+    bloc_arch = ('<section class="block" id="archives"><h2>Les archives du guide</h2><p class="lead">Ce qui change est gardé jour après jour, jamais remplacé. <a href="../archives/">Toutes les archives et comment les consulter</a></p>'
                  '<div class="table-scroll"><table><thead><tr><th>Archive</th><th>Période</th><th>Informations</th><th>Pour la lire</th></tr></thead>'
                  f'<tbody>{larch}</tbody></table></div></section>') if larch else ""
     ecrire("etat/index.html", page("../", "État des robots – Dix Mille Escales", "Fraîcheur des données du guide.",
@@ -3886,6 +3900,24 @@ def main():
            f'<p class="tagline">{nombre(infos)} informations de lieux collectées à ce jour. Page régénérée le {ctx["date_txt"]}.</p></section>'
            f'{bloc_arch}<section class="block"><h2>Derniers passages</h2><div class="table-scroll"><table><thead><tr><th>Robot</th><th>État</th><th>Dernier passage</th><th>Détails</th></tr></thead><tbody>{lignes}</tbody></table></div></section>'
            f'<section class="block"><h2>Couverture des villes</h2><div class="table-scroll"><table><thead><tr><th>Niveau</th><th>Villes explorées</th><th>Rythme de passage</th></tr></thead><tbody>{couverture}</tbody></table></div></section>'))
+
+    # Page « Archives » (16/12/2026, Pablo : « des archives sur absolument tout ») : tout ce qui est archivé, depuis quand,
+    # et comment le lire ; le catalogue du robot Archiveur est lu en direct sur la branche « archives » (static/archives.js).
+    ecrire("archives/index.html", page("../", "Les archives du guide – Dix Mille Escales",
+           "Tout ce que le guide garde jour après jour : sécurité, change, météo, air, fêtes, lieux, textes… et comment le consulter à une date passée.",
+           '<section class="hero"><h1 class="city" style="font-size:clamp(2.4rem,7vw,4.5rem)">Les archives du guide</h1>'
+           '<p class="tagline">Chaque donnée qui change est gardée jour après jour au lieu d’être remplacée. Voici tout ce qui est archivé, depuis quand, et comment le lire.</p></section>'
+           '<section class="block"><h2>Comment consulter une donnée à une date passée</h2><ul>'
+           '<li>Sur la fiche de chaque ville, section <b>Formalités et sécurité</b> : « <b>Voir à une date passée</b> » (niveau de sécurité, conseils du Canada, taux de change, prévisions météo, numéros d’urgence, climat) et le bouton « Évolution ».</li>'
+           '<li>Dans la boîte à questions ou la recherche en haut de page, par exemple : « conseils aux voyageurs Thaïlande en novembre », « taux de change du yen il y a un mois », '
+           '« combien valait le dollar le 15 août 2015 ? », « quel temps faisait-il à Lyon le 3 décembre ? », « qualité de l’air à Paris hier », « population de Lyon en 1990 », '
+           '« jours fériés en France en 2015 », « dates du festival d’Avignon en 2019 ».</li>'
+           '<li>Les fichiers bruts (JSON compressé, licences des sources) sont publics : <a href="https://github.com/pablopacaut17-sudo/dix-mille-escales/tree/archives" rel="noopener">branche « archives » du dépôt</a>.</li></ul></section>'
+           '<section class="block"><h2>Toutes les données gardées chaque jour (robot Archiveur)</h2><div id="archives-catalogue"><p class="note">Chargement du catalogue…</p></div>'
+           '<p class="note">Seul ce qui a changé est enregistré (différences par ville ou par pays) ; le premier jour garde l’état complet. '
+           'Une donnée très lourde n’est gardée en entier qu’une fois par semaine, avec chaque jour la liste de ce qui a changé.</p></section>'
+           + (f'<section class="block"><h2>Archives thématiques (séries longues)</h2><div class="table-scroll"><table><thead><tr><th>Archive</th><th>Période</th><th>Informations</th><th>Pour la lire</th></tr></thead><tbody>{larch}</tbody></table></div></section>' if larch else "")
+           + '<script src="../static/archives.js" defer></script>'))
 
     # Mentions légales
     ecrire("mentions-legales/index.html", page("../", "Mentions légales – Dix Mille Escales", "Mentions légales du site Dix Mille Escales.",

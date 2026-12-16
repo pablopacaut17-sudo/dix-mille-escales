@@ -224,6 +224,20 @@ def main():
     if red and red.get("etat") == "désactivé":
         infos.append("Rédaction : inactive (pas de clé API Claude), c’est normal.")
 
+    # Archiveur (16/12/2026, « des archives sur absolument tout ») : fichiers archivés au dernier passage, poids de la branche
+    arj = c.lire("journal/archiveur.json")
+    if arj and arj.get("date"):
+        age_a = (maintenant - date_iso(arj["date"])).total_seconds() / 3600
+        mo = lambda x: f"{x / 1e6:.1f}".replace(".", ",") + " Mo" if isinstance(x, (int, float)) else "?"
+        infos.append(f"Archiveur : {nombre(arj.get('fichiers', 0))} fichier(s) archivé(s) le {arj.get('jour', '?')} ({mo(arj.get('octets'))}, "
+                     f"{nombre(arj.get('changements', 0))} données changées) ; branche archives {mo(arj.get('branche_octets'))}, dépôt {mo(arj.get('depot_octets'))}.")
+        if age_a > 36 and not en_cours:
+            problemes.append(f"Archiveur : dernier passage il y a {age_a:.0f} h (les données changées ne sont plus archivées).")
+        if arj.get("alerte"):
+            problemes.append(f"Archiveur : {arj['alerte']}. Écrire à Claude depuis la conversation : « relis les bilans » (dépôts de réserve).")
+    elif not en_cours:
+        problemes.append("Archiveur : aucun passage enregistré (journal/archiveur.json absent de la branche donnees-archiveur).")
+
     oublis = non_enregistres()
     if oublis:
         problemes.append("Robots dont les données ne sont jamais enregistrées (ajouter leurs fichiers à « sauver.py --chemins » "

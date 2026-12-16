@@ -7,7 +7,7 @@
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
+  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure change hier taux niveau conseils conseil voyageurs archives archive').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   // mots courants qui sont aussi d'autres noms de villes (« Manger » = Munger, Inde) : jamais pris seuls pour une ville
   // (« Où manger ? » sur la fiche de Londres répondait pour Munger, recherche universelle, 15/12/2026)
@@ -486,6 +486,13 @@
   }
   function dateCitee(q, libre) {  // date passée citée dans la question normalisée (« le 3 décembre », « 04/12/2026 », « hier ») ou null ; libre : aujourd'hui et l'avenir acceptés si l'année est écrite
     var auj = new Date(), dt = null, m;
+    var NBR = { un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10, quinze: 15 };
+    if ((m = q.match(/ il y a (\d{1,3}|une?|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|quinze) (jours?|semaines?|mois|ans?|annees?) /))) {  // « il y a un mois » (archives, 16/12/2026)
+      var nn = NBR[m[1]] || +m[1], u = m[2].charAt(0);
+      dt = u === 'j' ? new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - nn) : u === 's' ? new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 7 * nn)
+        : u === 'm' ? new Date(auj.getFullYear(), auj.getMonth() - nn, auj.getDate()) : new Date(auj.getFullYear() - nn, auj.getMonth(), auj.getDate());
+      return iso(dt);
+    }
     if (/ avant hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 2);
     else if (/ hier /.test(q)) dt = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 1);
     else if ((m = q.match(/ (?:le )?(1er|\d{1,2}) (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?: (\d{4}))? /))) {
@@ -515,6 +522,40 @@
     var bilan = pl < 1 ? 'Temps <b>sec</b> : pratiquement pas de pluie' : '<b>' + virg(Math.round(pl * 10) / 10) + ' mm</b> de pluie au total, ' + jp + ' jour' + (jp > 1 ? 's' : '') + ' de pluie (1 mm ou plus)';
     return '<p>Les ' + l.length + ' derniers jours archivés ' + aV(d.nom) + ' : ' + bilan + '.' + (pl >= 20 ? ' Sentiers probablement boueux et cours d’eau hauts : prudence en randonnée.' : '') + '</p><ul>' + lignes + '</ul>'
       + '<p class="note">Archives du guide (' + (l.some(function (j) { return j.station; }) ? 'relevés de station NOAA et ' : '') + 'Open-Meteo, CC BY 4.0).</p>';
+  }
+  /* Archives des conseils aux voyageurs (16/12/2026, « des archives sur absolument tout ») : « conseils aux voyageurs
+     Thaïlande en novembre », « niveau de sécurité du Mali il y a un mois ». Niveaux gardés depuis le 5/12/2026
+     (conseils/historique.json, robot_archives_conseils.py) ; texte complet du Canada chaque jour depuis le 16/12/2026
+     (robot Archiveur, static/archives.js). */
+  function conseilsPasseQ(q0) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(conseils? aux voyageurs|niveau de (securite|vigilance|risque|danger|alerte)|securite|dangereu|alerte aux voyageurs|travel advisory)/.test(q)) return null;
+    var j = dateCitee(q), m;
+    if (!j && (m = q.match(/ (?:en|au mois d|au mois de|debut|fin) ?(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?: (\d{4}))? /))) {
+      var auj = new Date(), mo = MOIS.indexOf(m[1]), an = m[2] ? +m[2] : auj.getFullYear();
+      if (!m[2] && mo > auj.getMonth()) an--;
+      var fin = new Date(an, mo + 1, 0); if (fin >= new Date(auj.getFullYear(), auj.getMonth(), auj.getDate())) fin = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - 1);
+      j = iso(fin);
+    }
+    if (!j && (m = q.match(/ (?:en|annee) (20\d\d) /)) && +m[1] < new Date().getFullYear()) j = m[1] + '-12-31';
+    return j ? { jour: j } : null;
+  }
+  function conseilsPasse(x, d) {
+    var RAWA = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/archives/', NIV = { 1: 'faire preuve des précautions normales', 2: 'faire preuve d’une prudence accrue', 3: 'reconsidérer le voyage', 4: 'ne pas voyager' };
+    var url = RAWA + 'conseils/historique.json';
+    var p = archCache[url] || (archCache[url] = lireJson(url).catch(function () { delete archCache[url]; return null; }));
+    return p.then(function (h) {
+      var l = ((h || {})[d.cc] || []).slice().sort(function (a, b) { return a.jour < b.jour ? -1 : 1; });
+      var us = null, ca = null, prem = l.length ? l[0].jour : '2026-12-05';
+      l.forEach(function (e) { if (e.jour <= x.jour) { if (e.src === 'us') us = e; else if (e.src === 'ca') ca = e; } });
+      var src = '<p class="note">Archives du guide : chaque changement de niveau des conseils officiels des États-Unis (Département d’État) et du Canada (voyage.gc.ca) est gardé avec sa date depuis le ' + dateLongue(prem) + ' ; la fiche du ministère français des Affaires étrangères fait foi. <a href="' + root + 'archives/">Toutes les archives</a></p>';
+      if (!us && !ca) return '<p>Les archives des conseils aux voyageurs pour ' + E(d.pays) + ' commencent le ' + dateLongue(prem) + ' : rien d’archivé au ' + dateLongue(x.jour) + '.</p>' + src;
+      var chg = l.filter(function (e) { return e.jour > x.jour; });
+      return '<p>Conseils aux voyageurs pour <b>' + E(d.pays) + '</b> au <b>' + dateLongue(x.jour) + '</b> :</p><ul>'
+        + (us ? '<li>États-Unis : <b>niveau ' + us.niveau + ' sur 4</b>, ' + E(NIV[us.niveau] || us.texte || '') + ' (relevé du ' + dateLongue(us.jour) + ')</li>' : '')
+        + (ca ? '<li>Canada : <b>' + E(ca.texte || ('niveau ' + ca.niveau)) + '</b>' + (ca.regional ? ', avec des avertissements régionaux' : '') + ' (relevé du ' + dateLongue(ca.jour) + ')</li>' : '')
+        + '</ul><p>' + (chg.length ? 'Depuis, ' + chg.length + ' changement(s) : ' + chg.slice(-4).map(function (e) { return dateLongue(e.jour) + ' (' + (e.src === 'us' ? 'États-Unis, niveau ' + e.niveau : 'Canada, ' + E(e.texte || e.niveau)) + ')'; }).join(' ; ') + '.' : 'Aucun changement de niveau depuis.') + '</p>' + src;
+    });
   }
   function changeQ(q0) {
     var q = ' ' + norm(q0) + ' ';
@@ -1571,6 +1612,8 @@
             if (vq0 && vq0.m === 'itin') { repVisite(vq0); return; }
             var dj = derniersJours(q, d);  // « a-t-il plu ces derniers jours ? » (randonneurs, 05/12/2026) : archives de la fiche, 0 octet de plus
             if (dj) { rep.innerHTML = tete + dj + boutonIA(q, d, 1) + '</div>'; return; }
+            var cvq = conseilsPasseQ(q);  // « conseils aux voyageurs Thaïlande en novembre » (archives, 16/12/2026)
+            if (cvq) { rep.innerHTML = tete + '<p>Lecture des archives des conseils aux voyageurs…</p></div>'; conseilsPasse(cvq, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var cp = changeQ(q);
             if (cp) { rep.innerHTML = tete + '<p>Lecture des archives du change…</p></div>'; changePasse(cp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jfe = fetesQ(q, d);  // « dates du festival d'Avignon en 2019 » (archives des fêtes, 08/12/2026)
@@ -1638,4 +1681,15 @@
   }
   boites.forEach(initBoite);
   window.DME_initQuestions = initBoite;  // panneau de question de la recherche universelle (static/recherche.js)
+  /* « Voir à une date passée » (16/12/2026) : static/archives.js chargé seulement quand le lecteur ouvre le bloc */
+  document.addEventListener('toggle', function (ev) {
+    var el = ev.target;
+    if (!el || !el.classList || !el.classList.contains('arch-passe') || !el.open || el.getAttribute('data-pret')) return;
+    el.setAttribute('data-pret', '1');
+    var sl = (document.querySelector('[data-ville]') || document.getElementById('fiche-dyn') || { getAttribute: function () { return ''; } });
+    var slug = sl.getAttribute('data-ville') || sl.getAttribute('data-slug');
+    var go = function () { charger(slug, function (d) { if (d && window.DME_archives) window.DME_archives.fiche(el, d); }); };
+    if (window.DME_archives) return go();
+    var sc = document.createElement('script'); sc.src = root + 'static/archives.js'; sc.onload = go; document.head.appendChild(sc);
+  }, true);
 })();
