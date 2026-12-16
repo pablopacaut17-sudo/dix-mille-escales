@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 16/12/2026 14:48 UTC
+# Explorateur du site (téléphone et ordinateur) — 16/12/2026 22:45 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 258 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 257 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : ciudad-juarez-mx, constitucion-cl, mogadishu-so, bruce-au, pakdasht-ir, yokohama-jp, winston-salem-us, barranquilla-co
+Villes contrôlées : yangiobod-uz, arequipa-pe, tirunelveli-in, orleans-ca, ginowan-jp, camayenne-gn, mankato-us, londres-gb
 
 ## 🟡 À surveiller (1)
 
