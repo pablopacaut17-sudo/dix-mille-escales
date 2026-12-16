@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 6.2848,
+ "depense_cumulee": 6.7372,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -326,15 +326,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-16",
+   "reponses": 66,
+   "dont_visiteurs": 0,
+   "jetons_entree": 46446,
+   "jetons_sortie": 81192,
+   "cout_estime": 0.4524,
+   "detail": {
+    "questions_proposees": 66,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 0,
+    "sans_article": 38,
+    "impossibles": 0,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 44,
+ "rubrique_suivante": 21,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-15",
- "total_reponses": 995,
- "dernier_fichier": "qr-2026-12-15.json",
+ "maj": "2026-12-16",
+ "total_reponses": 1061,
+ "dernier_fichier": "qr-2026-12-16.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -733,6 +751,34 @@
   "Musée de l'Air et de l'Espace",
   "Droit aérien",
   "Carte d'embarquement",
-  "Billet d'avion"
+  "Billet d'avion",
+  "Rayonnement cosmique",
+  "Moteur à combustion et explosion",
+  "General Electric GE90",
+  "Safran Aircraft Engines",
+  "Chambre de combustion",
+  "Modèle du fromage suisse",
+  "Vol Air Canada 143",
+  "Aérologie",
+  "Front (météorologie)",
+  "Grêle",
+  "Compagnie aérienne à bas prix",
+  "Décollage",
+  "Sommeil",
+  "Gaz à effet de serre",
+  "Bell Aircraft Corporation",
+  "Bell 412",
+  "Mil Mi-8",
+  "Mil Mi-26",
+  "Sikorsky S-92",
+  "Sud-Aviation SA330 Puma",
+  "Aéroport international Princesse-Juliana",
+  "Aéroport international du Kansai",
+  "Aéroport international O'Hare de Chicago",
+  "Aéroport Adolfo Suárez Madrid-Barajas",
+  "DHL",
+  "Airbus A319",
+  "Dassault Aviation",
+  "Beechcraft"
  ]
 }
