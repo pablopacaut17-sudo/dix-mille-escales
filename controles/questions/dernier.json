@@ -1,48 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-16T15:22:20Z",
+ "date": "2026-12-16T23:02:38Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "nizhniy-novgorod-ru",
-  "tripoli-ly",
-  "criciuma-br",
-  "montreal-ca",
-  "az-zuhur-eg",
-  "ewarton-jm",
-  "bila-tserkva-ua",
-  "tebingtinggi-id",
-  "knoxville-us",
-  "shiyan-cn"
+  "prague-cz",
+  "rome-it",
+  "minamisanriku-jp",
+  "perth-au",
+  "alexandrie-eg",
+  "mexborough-gb",
+  "saint-etienne-fr",
+  "boise-us",
+  "passos-br",
+  "riversdale-za",
+  "chelyabinsk-ru",
+  "yokine-au"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
-   "ou": "Kyoto (Japon, grande)",
-   "detail": "« Que faire en 2 jours à Kyoto ? » ne cite que 1 des lieux attendus (kinkaku, fushimi, kiyomizu, ginkaku, arashiyama) → « Kyoto · Japon ½ journée 1 jour 2 jours 3 jours 🗺 Classique ☔ S’il pleut 🌙 Le soir 🧒 Avec des enfants Cochez les étapes au fil de la visite : elles restent sur v »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Météo sans température",
-   "ou": "Montréal (Canada, grande)",
-   "detail": "« Quel temps fait-il à Montréal en août ? » → « Montréal · Canada Avec le temps · Boulangerie Adresse : Boulevard Monk 5960, H4E 3H6 Horaires (OpenStreetMap, à vérifier) : mer.-ven. 8 h-17 h, sam.-dim. 9 h-17 »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Montréal (Canada, grande)",
-   "detail": "la fiche donne YUL Montreal / Pierre Elliott Trudeau International Airport → « Montréal · Canada 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Autour »"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 3,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
