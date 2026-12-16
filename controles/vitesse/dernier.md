@@ -1,20 +1,23 @@
-# Vitesse et accessibilité (téléphone) — 15/12/2026 21:34 UTC
+# Vitesse et accessibilité (téléphone) — 16/12/2026 08:07 UTC
 
 Durée : 0 min. Vérifié : 10 pages mesurées.
 
-Villes contrôlées : belem-br, sidi-slimane-ma, santana-do-mundau-br, geelong-au, katmandou-np, niamey-ne
+Villes contrôlées : covina-us, fazelabad-ir, bacabal-br, volgograd-ru, brisbane-au, suleja-ng
 
-✅ Aucun problème trouvé.
+## 🟠 À corriger (1)
+
+### Page trop lourde sur téléphone (1)
+- **Volgograd (grande)** : 3 288 Ko transférés (41 requêtes)  au-delà de 2500 Ko
 
 ## Notes
 
-- Accueil : 1 150 Ko  15 requêtes  premier affichage 0.3 s  chargée en 2.1 s
-- Outils : 432 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.1 s
-- Planificateur d’itinéraire : 436 Ko  27 requêtes  premier affichage 0.2 s  chargée en 1.9 s
-- Destinations : 427 Ko  23 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Belém (grande) : 1 254 Ko  41 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Sidi Slimane (moyenne) : 2 133 Ko  36 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Santana do Mundaú (petite) : 574 Ko  29 requêtes  premier affichage 0.1 s  chargée en 2.0 s
-- Geelong (moyenne) : 875 Ko  36 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Katmandou (grande) : 1 504 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Niamey (grande) : 1 406 Ko  32 requêtes  premier affichage 0.1 s  chargée en 1.9 s
+- Accueil : 1 155 Ko  15 requêtes  premier affichage 0.5 s  chargée en 2.2 s
+- Outils : 441 Ko  29 requêtes  premier affichage 0.3 s  chargée en 2.1 s
+- Planificateur d’itinéraire : 443 Ko  27 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Destinations : 435 Ko  23 requêtes  premier affichage 0.2 s  chargée en 1.9 s
+- Covina (petite) : 1 051 Ko  31 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Fāẕelābād (petite) : 571 Ko  29 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Bacabal (moyenne) : 743 Ko  34 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Volgograd (grande) : 3 288 Ko  41 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Brisbane (grande) : 1 691 Ko  39 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Suleja (moyenne) : 525 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.0 s
