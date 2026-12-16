@@ -1,8 +1,13 @@
-# Cohérence des données — 16/12/2026 03:58 UTC
+# Cohérence des données — 16/12/2026 15:41 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8113 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7525 distances de lieux.
 
-Villes contrôlées : oslo-no, dayrut-eg, everett-us, finkenstein-am-faaker-see-at, tesechoacan-mx, sydney-au, multan-pk, victoria-point-au, brasilia-br, bhakhara-in, ciudad-juarez-mx, bendigo-au, alexandrie-eg, camp-diable-mu, mercedes-ar, santarem-br, crawley-gb, butwal-np, hambourg-de, kassala-sd, cuautla-mx, gouesnou-fr, sylmar-us, brisbane-au, beyrouth-lb, tafuna-as, guarulhos-br, rongxi-cn, santiago-de-queretaro-mx, manukau-city-nz, yaounde-cm, dogomet-gn, quixabeira-br, abreu-e-lima-br, bielsko-biala-pl, pyay-mm, prague-cz, jimma-et, washington-heights-us, josefstadt-at, agincourt-north-ca, auckland-nz, osaka-jp, rabaul-pg, maceio-br, nesher-il, manhattan-us, hobart-au, lome-tg, amangbo-ci, franciscopolis-br, sao-jose-do-rio-preto-br, nizhnevartovsk-ru, yongji-cn, kiev-ua, morogoro-tz, columbia-us, cesa-it, weston-us-4955259, perth-au, budta-ph, castlemaine-au, buenos-aires-ar, sambre-in, san-diego-us, geelong-au, kisangani-cd, ugie-za, fercal-br, magangue-co, derby-gb, okinawa-jp, stockholm-se, masaka-ug, brandon-us, resen-mk, concepcion-jolalpan-mx, adelaide-au, caloocan-ph, tinana-au …
+Villes contrôlées : nizhniy-novgorod-ru, tripoli-ly, criciuma-br, montreal-ca, az-zuhur-eg, ewarton-jm, bila-tserkva-ua, tebingtinggi-id, knoxville-us, shiyan-cn, ascencion-de-guarayos-bo, hamilton-nz, trino-it, garimellapadu-in, asuncion-py, fatick-sn, melbourne-au, padbury-au, copenhague-dk, luanda-ao, braganca-br, ciudad-nezahualcoyotl-mx, oued-zem-ma, barberton-us, neftekamsk-ru, comilla-bd, bayamo-cu, vijayawada-in, mata-roma-br, christchurch-nz, neusa-de, srono-id, arequipa-pe, niapidou-ci, sydney-au, taylors-hill-au, madrid-es, lubumbashi-cd, sao-lucas-br, la-havane-cu, malindi-ke, saint-johns-us-4406951, saint-quentin-en-yvelines-fr, shulin-tw, thousand-oaks-us, guiyang-cn, cajabamba-pe, canberra-au, lemgo-de, nanhera-in, rio-de-janeiro-br, manono-cd, adelaide-au, viewbank-au, omsk-ru, soweto-za, braganca-paulista-br, puebla-mx, bujumbura-bi, woodstock-us-4917123, rayon-ktz-ua, mingshui-cn, fresno-us, jinzhong-cn, jaguara-br, gold-coast-au, south-district-gi, naguilian-ph, guayaquil-ec, touagui-ci, brisbane-au, ropes-crossing-au, munich-de, niamey-ne, barrancabermeja-co, calgary-ca, bandundu-province-cd, hamilton-square-us, arkhangelsk-ru, ba-vi-vn …
+
+## 🟠 À corriger (1)
+
+### Texte rédigé qui parle d'une autre ville (1)
+- **Tsentralno-Miskyi (UA, tsentralno-miskyi-ua)** : l'accroche ne cite pas Tsentralno-Miskyi : « Ce guide ne peut pas recommander ce voyage sans réserve : la zone est située dans une région de conflit armé, et les faits disponibles ne permettent pas d'évalu… »
 
 ## 🟡 À surveiller (9)
 
@@ -15,9 +20,9 @@ Villes contrôlées : oslo-no, dayrut-eg, everett-us, finkenstein-am-faaker-see-
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Lieu très loin de la ville (2)
-- **Osaka (JP, osaka-jp)** : marches « Marché de Nishiki » à 42 km
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
+### Adresse d'une autre ville (code postal d'un autre département) (2)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
 
 ## Notes
 
