@@ -1,78 +1,48 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-16T02:55:54Z",
+ "date": "2026-12-16T15:22:20Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "andong-kr",
-  "brasilia-br",
-  "parma-it",
-  "domont-fr",
-  "lubumbashi-cd",
-  "brisbane-au",
-  "san-jeronimo-co",
-  "gongoni-ke",
-  "ensenada-mx",
-  "ciudad-juarez-mx"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "nizhniy-novgorod-ru",
+  "tripoli-ly",
+  "criciuma-br",
+  "montreal-ca",
+  "az-zuhur-eg",
+  "ewarton-jm",
+  "bila-tserkva-ua",
+  "tebingtinggi-id",
+  "knoxville-us",
+  "shiyan-cn"
  ],
  "problemes": [
   {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "Andong (Corée du Sud, moyenne)",
-   "detail": "« Quelle monnaie utilise-t-on à Andong ? » devrait citer KRW (won sud-coréen) → « Dandong · Chine À Dandong, on paie en yuan renminbi chinois (CNY). Aujourd’hui, 1 € vaut environ 7,2 CNY (Banque centrale européenne). Pas la réponse attendue ? »"
+   "gravite": "a_corriger",
+   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
+   "ou": "Kyoto (Japon, grande)",
+   "detail": "« Que faire en 2 jours à Kyoto ? » ne cite que 1 des lieux attendus (kinkaku, fushimi, kiyomizu, ginkaku, arashiyama) → « Kyoto · Japon ½ journée 1 jour 2 jours 3 jours 🗺 Classique ☔ S’il pleut 🌙 Le soir 🧒 Avec des enfants Cochez les étapes au fil de la visite : elles restent sur v »"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "Andong (Corée du Sud, moyenne)",
-   "detail": "« Quelle langue parle-t-on à Andong ? » devrait citer coréen → « Dandong · Chine Langue(s) officielle(s) ou principale(s) du pays (Chine) : chinois. Selon la région, on n’y parle pas forcément toutes ces langues à Dandong. Pa »"
+   "categorie": "Météo sans température",
+   "ou": "Montréal (Canada, grande)",
+   "detail": "« Quel temps fait-il à Montréal en août ? » → « Montréal · Canada Avec le temps · Boulangerie Adresse : Boulevard Monk 5960, H4E 3H6 Horaires (OpenStreetMap, à vérifier) : mer.-ven. 8 h-17 h, sam.-dim. 9 h-17 »"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Réponse fausse : aéroport",
-   "ou": "Andong (Corée du Sud, moyenne)",
-   "detail": "la fiche donne TAE Daegu International Airport → « Dandong · Chine Aéroports les plus proches de Dandong : Dandong Langtou International Airport (DDG), 15 km Pyongyang Sunan International Airport (FNJ), 148 km,  »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : nombre d'habitants",
-   "ou": "Andong (Corée du Sud, moyenne)",
-   "detail": "réponse 815 858  fiche 153 348 → « Dandong · Chine Dandong compte 815 858 habitants  et environ 962 000 avec son agglomération ; elle se classe 718ᵉ ville du guide. Pas la rép »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Budget sans montant",
-   "ou": "San Jerónimo (Colombie, petite)",
-   "detail": "« Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "San Jerónimo (Colombie, petite)",
-   "detail": "« Quelle langue parle-t-on à San Jerónimo ? » devrait citer espagnol → « Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "« Quand partir » sans mois",
-   "ou": "San Jerónimo (Colombie, petite)",
-   "detail": "« Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Distance sans kilomètres",
-   "ou": "San Jerónimo (Colombie, petite)",
-   "detail": "« Quelle distance entre Paris et San Jerónimo ? » → « Séville Photo : Wikimedia Commons (auteur et licence) Parc de San Jerónimo. Ouvrir la fiche de Séville · Article Wikipédia D’après Wikidata et Wikipédia. Pas la »"
+   "ou": "Montréal (Canada, grande)",
+   "detail": "la fiche donne YUL Montreal / Pierre Elliott Trudeau International Airport → « Montréal · Canada 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Autour »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 2,
-  "a_corriger": 5,
-  "a_surveiller": 1
+  "grave": 0,
+  "a_corriger": 3,
+  "a_surveiller": 0
  }
 }
