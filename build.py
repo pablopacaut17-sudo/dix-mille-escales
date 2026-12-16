@@ -2932,12 +2932,14 @@ def section_alentours(v, autour, rubs):
               f'<div class="chips" data-filter-for="l-alentours"></div><ul class="places" id="l-alentours">')
         limite_ = {"phare": 60, "intermediaire": 25, "autre": 12}.get(v["niveau"], 25)
         for f in autour[:limite_]:
-            typ, ident = f["id"][4:].split("/")
+            _osm = str(f.get("id") or "")[4:].split("/")
+            _carte = (f'<div class="i"><a href="https://www.openstreetmap.org/{_osm[0]}/{_osm[1]}" rel="nofollow noopener" target="_blank">Carte</a></div>'
+                      if len(_osm) == 2 and all(_osm) else "")
             h += (f'<li data-type="{E(f["type"])}" style="--c:var(--alentours)"><h3>{E(f["nom"])}</h3>'
                   f'<div class="m">{E(f["type"])} · {str(f["distance_km"]).replace(".", ",")} km {E(f["direction"])}'
                   f'{" · patrimoine mondial" if f.get("patrimoine_mondial") else ""}</div>'
                   + (f'<div class="i">Horaires : {E(horaires_fr(f["horaires"]))}</div>' if f.get("horaires") else "")
-                  + f'<div class="i"><a href="https://www.openstreetmap.org/{typ}/{ident}" rel="nofollow noopener" target="_blank">Carte</a></div></li>')
+                  + _carte + '</li>')
         h += "</ul>"
         if len(autour) > limite_:
             h += f'<button type="button" class="tout-voir" data-rub="alentours" data-n="{len(autour)}">Voir les {nombre(len(autour))} sites des alentours</button>'
