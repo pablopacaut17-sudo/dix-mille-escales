@@ -1,0 +1,1 @@
+{"theme":"avis","titre":"Avis des voyageurs relevés","source":"sources citées sur la fiche","branche":"donnees-base","chemins":["avis.json"],"rythme":"jour","cles":1,"depuis":"2026-12-16","dernier":"2026-12-16","decoupage":"somme des codes des caractères de la clé modulo 16","jours":{"2026-12-16":{"n":1,"r":0,"o":176,"base":true}},"cles_jour":{"2026-12-16":["villes"]}}
