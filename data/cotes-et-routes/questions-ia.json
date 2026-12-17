@@ -1,5 +1,5 @@
 {
- "depense_cumulee": 6.7372,
+ "depense_cumulee": 7.1929,
  "nuits": [
   {
    "date": "2026-12-02",
@@ -344,15 +344,33 @@
     "illisibles": 0,
     "wiki_erreur": 0
    }
+  },
+  {
+   "date": "2026-12-17",
+   "reponses": 51,
+   "dont_visiteurs": 1,
+   "jetons_entree": 56628,
+   "jetons_sortie": 79807,
+   "cout_estime": 0.4557,
+   "detail": {
+    "questions_proposees": 51,
+    "trop_courtes": 0,
+    "militaire": 0,
+    "doublons": 1,
+    "sans_article": 46,
+    "impossibles": 1,
+    "illisibles": 0,
+    "wiki_erreur": 0
+   }
   }
  ],
- "rubrique_suivante": 21,
+ "rubrique_suivante": 8,
  "modele": "claude-haiku-5-5",
  "plafond": 20.0,
  "fin": "2027-01-11",
- "maj": "2026-12-16",
- "total_reponses": 1061,
- "dernier_fichier": "qr-2026-12-16.json",
+ "maj": "2026-12-17",
+ "total_reponses": 1112,
+ "dernier_fichier": "qr-2026-12-17.json",
  "articles_faits": [
   "Transport aérien",
   "Aviation civile",
@@ -779,6 +797,29 @@
   "DHL",
   "Airbus A319",
   "Dassault Aviation",
-  "Beechcraft"
+  "Beechcraft",
+  "Météo-France",
+  "Système de positionnement par satellites",
+  "Aéronef",
+  "Cirrostratus",
+  "Altocumulus",
+  "Nuage nacré",
+  "Iridescence",
+  "Mur du son",
+  "Codes des compagnies aériennes",
+  "Aéroport international de Genève",
+  "Aéroport de Lyon-Saint-Exupéry",
+  "Objectif de longue focale",
+  "Hydravion",
+  "Air Tahiti Nui",
+  "Aéroport de Nouméa-La Tontouta",
+  "Aéroport de Venise-Marco-Polo",
+  "Aéroport de Marrakech-Ménara",
+  "Aéroport d'Ajaccio-Napoléon-Bonaparte",
+  "Coupe Gordon Bennett",
+  "Billet électronique",
+  "Matériau composite",
+  "Rolls-Royce (entreprise)",
+  "Turbulence atmosphérique"
  ]
 }
