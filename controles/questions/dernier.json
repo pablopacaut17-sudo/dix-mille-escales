@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-16T23:02:38Z",
+ "date": "2026-12-17T05:21:32Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "minamisanriku-jp",
-  "perth-au",
-  "alexandrie-eg",
-  "mexborough-gb",
-  "saint-etienne-fr",
-  "boise-us",
-  "passos-br",
-  "riversdale-za",
-  "chelyabinsk-ru",
-  "yokine-au"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "piacatu-br",
+  "ufa-ru",
+  "luau-ao",
+  "ajman-ae",
+  "ashtead-gb",
+  "mexico-mx",
+  "wurzburg-de",
+  "guediawaye-sn",
+  "murray-bridge-au",
+  "rampura-in-1258592"
  ],
  "problemes": [],
  "corrige": [],
