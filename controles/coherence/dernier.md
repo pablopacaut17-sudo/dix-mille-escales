@@ -1,8 +1,13 @@
-# Cohérence des données — 17/12/2026 15:26 UTC
+# Cohérence des données — 17/12/2026 20:50 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8148 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8305 distances de lieux.
 
-Villes contrôlées : rostov-on-don-ru, black-rock-au, shipley-gb, lower-hutt-nz, macachin-ar, dallas-us, fortaleza-br, ketanggungan-id, saint-peters-gb, crossville-us, lome-tg, vila-andrade-br, wilmington-us, hengshan-cn, jalqani-sd, brisbane-au, nanyang-cn, el-dibir-so, copenhague-dk, minto-au, thurso-gb, port-moresby-pg, venancio-aires-br, la-havane-cu, belo-horizonte-br, tulunan-ph, sykhiv-ua, north-plainfield-us, nairobi-ke, sorriso-br, st-petersburg-us, sungai-petani-my, budaka-ug, adelaide-au, qingyang-cn, sirte-ly, budapest-hu, gisborne-nz, berching-de, central-coast-au, macarani-br, guadalajara-mx, santiago-du-chili-cl, bonab-ir, ulm-de, norwood-us-5101978, johannesburg-za, quevedo-ec, boston-us, lahan-np, jeffreys-bay-za, melbourne-au, songjiang-cn, azare-ng, barcelone-es, highbury-au, villa-di-serio-it, city-of-port-phillip-au, ipora-br, puebla-mx, curitiba-br, waghoda-in, slough-gb, pearlgate-ca, abidjan-ci, sabanalarga-co, pueblo-us, gondal-in, bori-ng, auckland-nz, gaziantep-tr, al-ubur-eg, minsk-by, strathdale-au, bobadela-pt, geelong-au, barra-do-chapeu-br, gustavo-adolfo-madero-mx, goiania-br, ka-wai-chuen-hk …
+Villes contrôlées : obiaruku-ng, czestochowa-pl, ghaziabad-in, sofia-bg, husiatyn-ua, sunshine-coast-au, perth-au, itumbiara-br, kurono-jp, mcdowall-au, fort-worth-us, brasilia-br, saint-paul-re, austin-us, guarai-br, xinzhai-cn, khartoum-north-sd, knottsville-us, tobre-bj, marino-ru, bandar-lampung-id, krasnoyarsk-ru, hollfeld-de, central-coast-au, sydney-au, sao-mateus-br-3448519, fatehpur-in-1271911, australind-au, new-york-us, cali-co, panguila-ao, terrebonne-ca, bahia-solano-co, ben-cat-vn, niamey-ne, centreville-us, olombo-cg, harburg-de, surat-in, chelyabinsk-ru, laatzen-de, gold-coast-au, brisbane-au, bucaramanga-co, dhaurahra-in, beerwah-au, leon-de-los-aldama-mx, guayaquil-ec, lekki-ng, grand-rapids-us, rio-dos-cedros-br, sunchon-kp, kampala-ug, sandston-us, brezina-dz, engels-ru, ningbo-cn, budapest-hu, krasnoselskiy-ru, hamilton-nz, adelaide-au, yaritagua-ve, andoung-khmaer-kh, beeliar-au, san-diego-us, lima-pe, safi-ma, coatepeque-gt, camalau-br, sanxia-tw, omdurman-sd, fordham-us, farafangana-mg, leeuwarden-nl, howrah-in, milan-it, novi-pazar-bg, townsville-au, auckland-nz, arapiraca-br …
+
+## 🟠 À corriger (1)
+
+### Texte suspect dans les données (1)
+- **Téhéran (IR, teheran-ir)** : complet.guide.voir : gabarit non rempli ({{ … }}) — « et une zone de libre globe debout or fabriqués à partir de {{unité|34|kilogrammes}} d'or et un 51,366 étonnantes pierres »
 
 ## 🟡 À surveiller (9)
 
@@ -15,11 +20,9 @@ Villes contrôlées : rostov-on-don-ru, black-rock-au, shipley-gb, lower-hutt-nz
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Texte qui ne cite pas la ville (1)
-- **Ar Rifā‘ (BH, ar-rifa-bh)** : resume : « Riffa (en arabe الرفاع) est la deuxième plus grande ville de Bahreïn. En 2010, sa population s'élevait à 121 566 habitants.… »
-
-### Lieu très loin de la ville (1)
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
+### Adresse d'une autre ville (code postal d'un autre département) (2)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
 
 ## Notes
 
