@@ -1,15 +1,10 @@
-# Cohérence des données — 17/12/2026 20:50 UTC
+# Cohérence des données — 17/12/2026 23:59 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8305 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7951 distances de lieux.
 
-Villes contrôlées : obiaruku-ng, czestochowa-pl, ghaziabad-in, sofia-bg, husiatyn-ua, sunshine-coast-au, perth-au, itumbiara-br, kurono-jp, mcdowall-au, fort-worth-us, brasilia-br, saint-paul-re, austin-us, guarai-br, xinzhai-cn, khartoum-north-sd, knottsville-us, tobre-bj, marino-ru, bandar-lampung-id, krasnoyarsk-ru, hollfeld-de, central-coast-au, sydney-au, sao-mateus-br-3448519, fatehpur-in-1271911, australind-au, new-york-us, cali-co, panguila-ao, terrebonne-ca, bahia-solano-co, ben-cat-vn, niamey-ne, centreville-us, olombo-cg, harburg-de, surat-in, chelyabinsk-ru, laatzen-de, gold-coast-au, brisbane-au, bucaramanga-co, dhaurahra-in, beerwah-au, leon-de-los-aldama-mx, guayaquil-ec, lekki-ng, grand-rapids-us, rio-dos-cedros-br, sunchon-kp, kampala-ug, sandston-us, brezina-dz, engels-ru, ningbo-cn, budapest-hu, krasnoselskiy-ru, hamilton-nz, adelaide-au, yaritagua-ve, andoung-khmaer-kh, beeliar-au, san-diego-us, lima-pe, safi-ma, coatepeque-gt, camalau-br, sanxia-tw, omdurman-sd, fordham-us, farafangana-mg, leeuwarden-nl, howrah-in, milan-it, novi-pazar-bg, townsville-au, auckland-nz, arapiraca-br …
+Villes contrôlées : hobart-au, brateyevo-ru, rampura-in-1258590, visakhapatnam-in, wanneroo-au, wendlingen-am-neckar-de, wafangdian-cn, norfolk-us, tacna-pe, laayoune-eh, ottawa-ca, munich-de, soweto-za, hawthorne-us, quillota-cl, perth-au, maghama-mr, la-paz-bo, wollongong-au, noord-nl, udaipur-in-1253985, yantai-cn, palmerston-au-8349170, villabona-es, ziyang-cn, palmdale-us, ciudad-ojeda-ve, kipushi-cd, manhattan-us, omsk-ru, onitsha-ng, heath-us-4696876, la-matanza-pe, brisbane-au, mount-ayliff-za, campinas-br, north-shore-nz, opole-pl, chidawa-in, xining-cn, massey-nz, elimaki-fi, cankaya-tr, kent-us, malambo-co, rangel-ao, leon-de-los-aldama-mx, ufa-ru, pretoria-za, cleveland-park-us, juazeiro-do-piaui-br, adelaide-au, motema-sl, rio-de-janeiro-br, darwin-au, galati-ro, sintang-id, nanchang-cn, elwood-au, velka-lomnica-sk, pleiku-vn, markham-ca, eloy-alfaro-ec, el-eulma-dz, san-diego-us, volgograd-ru, lubumbashi-cd, gary-us, sao-domingos-br-3449273, sydney-au, agbossou-ci, maracaibo-ve, cairns-au, glazov-ru, kargal-in, puning-cn, north-perth-au, portogruaro-it, nawabshah-pk, arroyo-naranjo-cu …
 
-## 🟠 À corriger (1)
-
-### Texte suspect dans les données (1)
-- **Téhéran (IR, teheran-ir)** : complet.guide.voir : gabarit non rempli ({{ … }}) — « et une zone de libre globe debout or fabriqués à partir de {{unité|34|kilogrammes}} d'or et un 51,366 étonnantes pierres »
-
-## 🟡 À surveiller (9)
+## 🟡 À surveiller (7)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -19,10 +14,6 @@ Villes contrôlées : obiaruku-ng, czestochowa-pl, ghaziabad-in, sofia-bg, husia
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
-
-### Adresse d'une autre ville (code postal d'un autre département) (2)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
 
 ## Notes
 
