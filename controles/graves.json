@@ -11,15 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-18T06:32:45Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : nombre d'habitants",
-     "ou": "Chillicothe (États-Unis, petite)",
-     "detail": "réponse 22 059  fiche 6 226 → « Chillicothe · États-Unis Chillicothe compte 22 059 habitants (2020) ; elle se classe 25 801ᵉ ville du guide. Pas la réponse attendue ? ✨ Dem »"
-    }
-   ],
+   "date": "2026-12-18T13:49:18Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -28,6 +21,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-18T11:31:31Z",
- "nb_graves": 1
+ "date": "2026-12-18T13:49:18Z",
+ "nb_graves": 0
 }

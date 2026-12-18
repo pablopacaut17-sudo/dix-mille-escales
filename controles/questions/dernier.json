@@ -1,48 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-18T06:32:45Z",
+ "date": "2026-12-18T13:49:18Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "hope-island-au",
-  "brisbane-au",
-  "banjul-gm",
-  "kharkiv-ua",
-  "yinchuan-cn",
-  "buenos-aires-ar",
-  "bueng-kum-th",
-  "divino-br",
-  "north-shore-nz",
-  "chillicothe-us-4887574"
+  "barcelone-es",
+  "istanbul-tr",
+  "kaifeng-cn",
+  "shibin-al-kawm-eg",
+  "anasco-pr",
+  "san-diego-us",
+  "piracicaba-br",
+  "duisburg-de",
+  "halswell-nz",
+  "marshalswick-gb",
+  "birmingham-gb",
+  "paterson-us"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Buenos Aires (Argentine, grande)",
-   "detail": "la fiche donne AEP Aeroparque Jorge Newbery → « Buenos Aires · Argentine Qualité de l’air à Buenos Aires : moyenne (indice européen 46, particules fines 13 µg/m³). Pas la réponse attendue ? ✨ Demander à l’IA  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Chillicothe (États-Unis, petite)",
-   "detail": "la fiche donne PIA General Wayne A. Downing Peoria International Airport → « Chillicothe · États-Unis Aéroports les plus proches de Chillicothe : John Glenn Columbus International Airport (CMH), 74 km, international Rickenbacker Internat »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : nombre d'habitants",
-   "ou": "Chillicothe (États-Unis, petite)",
-   "detail": "réponse 22 059  fiche 6 226 → « Chillicothe · États-Unis Chillicothe compte 22 059 habitants (2020) ; elle se classe 25 801ᵉ ville du guide. Pas la réponse attendue ? ✨ Dem »"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
-  "grave": 1,
-  "a_corriger": 2,
+  "grave": 0,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
