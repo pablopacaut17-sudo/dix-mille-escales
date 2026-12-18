@@ -1,10 +1,15 @@
-# Cohérence des données — 18/12/2026 05:58 UTC
+# Cohérence des données — 18/12/2026 14:17 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8258 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7616 distances de lieux.
 
-Villes contrôlées : bras-panon-re, incheon-kr, puth-kalan-in, belgrade-rs, ballarat-au, loxstedt-de, gravatai-br, lhoka-cn, santa-rosa-us, estrela-de-alagoas-br, reutlingen-de, samalut-eg, benin-city-ng, akina-nz, adelaide-au, mastic-beach-us, quito-ec, san-diego-us, mado-gashi-ke, hohhot-cn, shahin-dezh-ir, minsk-by, wellington-nz, caltanissetta-it, teofilo-otoni-br, suita-jp, delegacion-cuajimalpa-de-morelos-mx, aparecida-do-rio-negro-br, bergamo-it, enugu-ng, maputo-mz, east-lismore-au, auckland-nz, holtville-us, santiago-du-chili-cl, gustavo-adolfo-madero-mx, marikana-za, suzhou-cn-1793743, shaktinagar-in-13157109, birmingham-gb, bendigo-au, brough-gb, taguatinga-br, yangju-kr, college-station-us, esquel-ar, fuenlabrada-es, maroua-cm, soweto-za, oakleigh-south-au, brisbane-au, port-coquitlam-ca, sao-paulo-br, chicago-us, mim-gh, bazhong-cn, qana-lb, barcelone-es, gold-coast-au, saint-saulve-fr, yopal-co, puducherry-in, magdalena-contreras-mx, itapagipe-br, offenbach-de, tima-eg, lubumbashi-cd, belmore-au, perth-au, willoughby-hills-us, trujillo-pe, ecatepec-de-morelos-mx, koumoudji-ci, jinzhou-cn, ganjam-in, kiev-ua, toowoomba-au, fermignano-it, campos-dos-goytacazes-br, seto-jp …
+Villes contrôlées : la-romana-do, lucapa-ao, lome-tg, shangqiu-cn, chuka-ke, canberra-au, obninsk-ru, sydney-au, carora-ve, porto-alegre-br, hachirougata-jp, krasnoyarsk-ru, ciudad-juarez-mx, artur-nogueira-br, port-allen-us, mareeba-au, songcheng-cn, de-doornakkers-nl, hampton-us, luanshya-zm, kigali-rw, yangjiang-cn, bekondo-cm, christchurch-nz, graz-at, auckland-nz, piedecuesta-co, guayaquil-ec, sholur-in, kazan-ru, new-york-us, diamante-do-norte-br, uman-mx, monash-au, khobar-sa, lobva-ru, carrefour-ht, darnah-ly, lusaka-zm, hezhou-cn, maswa-tz, logan-city-au, toulon-fr, perth-au, sao-jose-dos-pinhais-br, callao-pe, daro-my, voronezh-ru, houston-us, amaraji-br, west-vancouver-ca, south-perth-au, mianeh-ir, tiganesti-ro, port-de-paix-ht, ebute-ikorodu-ng, mbuji-mayi-cd, kota-in, doma-ng, darwin-au, la-laguna-es, melbourne-au, vila-maria-br, la-paz-bo, duzkoy-tr, milan-it, ciudad-nezahualcoyotl-mx, sao-pedro-br, las-vigas-de-ramirez-mx, coopers-plains-au, jammu-in, villabate-it, victoria-ca, ladysmith-za, le-caire-eg, handan-cn, otan-ayegbaju-ng, newcastle-au, ryazanskiy-ru, brisbane-au …
 
-## 🟡 À surveiller (9)
+## 🟠 À corriger (1)
+
+### Texte rédigé qui parle d'une autre ville (1)
+- **Shevchenko (UA, shevchenko-ua)** : l'accroche ne cite pas Shevchenko : « Au cœur de l'Ukraine, la ville réunit un riche ensemble de musées consacrés à ses écrivains et à son histoire, avec de grands parcs et un passage agréable par l… »
+
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,11 +20,11 @@ Villes contrôlées : bras-panon-re, incheon-kr, puth-kalan-in, belgrade-rs, bal
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Lieu très loin de la ville (1)
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
-
-### Texte qui ne cite pas la ville (1)
-- **Tewulike (CN, tewulike-cn)** : resume : « Le xian de Hoxud (和硕县 ; pinyin : Héshuò Xiàn ; ouïghour : خوشۇت ناھىيىسى / Hoşut Nahiyisi) est un district administratif de la région autono… »
+### Adresse d'une autre ville (code postal d'un autre département) (4)
+- **Toulon (FR, toulon-fr)** : sante « Polyclinique Les Fleurs » : code postal 10100 (la ville est dans le 83)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
 
 ## Notes
 
