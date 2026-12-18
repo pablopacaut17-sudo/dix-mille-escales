@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 17/12/2026 19:56 UTC
+# Explorateur du site (téléphone et ordinateur) — 18/12/2026 00:58 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 249 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : jamshedpur-in, lower-hutt-nz, jundiai-br, lima-pe, brits-za, kumarmunda-in, sandringham-au, montreal-ca
+Villes contrôlées : perth-au, blantyre-mw, te-awamutu-nz, vila-medeiros-br, casablanca-ma, matupa-br, baochuang-estate-cn, santiago-du-chili-cl
 
 ✅ Aucun problème trouvé.
 
