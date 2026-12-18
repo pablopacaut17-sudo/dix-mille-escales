@@ -1,36 +1,48 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-17T22:47:49Z",
+ "date": "2026-12-18T06:32:45Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "mbeya-tz",
-  "orebro-se",
-  "nantong-cn",
-  "melbourne-au",
-  "santa-cruz-del-sur-cu",
-  "ciudad-nezahualcoyotl-mx",
-  "santo-domingo-oeste-do",
-  "yekaterinburg-ru",
-  "cockermouth-gb",
-  "ballarat-east-au"
+  "londres-gb",
+  "paris-fr",
+  "hope-island-au",
+  "brisbane-au",
+  "banjul-gm",
+  "kharkiv-ua",
+  "yinchuan-cn",
+  "buenos-aires-ar",
+  "bueng-kum-th",
+  "divino-br",
+  "north-shore-nz",
+  "chillicothe-us-4887574"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Ballarat East (Australie, petite)",
-   "detail": "« Que faire en 1 jour à Ballarat East ? » : rien"
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Buenos Aires (Argentine, grande)",
+   "detail": "la fiche donne AEP Aeroparque Jorge Newbery → « Buenos Aires · Argentine Qualité de l’air à Buenos Aires : moyenne (indice européen 46, particules fines 13 µg/m³). Pas la réponse attendue ? ✨ Demander à l’IA  »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Chillicothe (États-Unis, petite)",
+   "detail": "la fiche donne PIA General Wayne A. Downing Peoria International Airport → « Chillicothe · États-Unis Aéroports les plus proches de Chillicothe : John Glenn Columbus International Airport (CMH), 74 km, international Rickenbacker Internat »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : nombre d'habitants",
+   "ou": "Chillicothe (États-Unis, petite)",
+   "detail": "réponse 22 059  fiche 6 226 → « Chillicothe · États-Unis Chillicothe compte 22 059 habitants (2020) ; elle se classe 25 801ᵉ ville du guide. Pas la réponse attendue ? ✨ Dem »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 1,
+  "grave": 1,
+  "a_corriger": 2,
   "a_surveiller": 0
  }
 }
