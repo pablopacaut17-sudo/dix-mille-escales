@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-18T10:00:01Z",
+ "date": "2026-12-18T17:52:29Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 2,
-  "boutons touchés": 253,
+  "boutons touchés": 251,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,27 +15,20 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "goiania-br",
-  "balarampur-in",
-  "munteni-ro",
-  "volgograd-ru",
-  "miguel-hidalgo-mx",
-  "amritsar-in",
-  "al-hawamidiyah-eg",
-  "jeffreys-bay-za"
+  "oujda-ma",
+  "sao-paulo-br",
+  "kibaya-tz",
+  "oakleigh-east-au",
+  "auckland-nz",
+  "ras-bayrut-lb",
+  "mardin-tr",
+  "ocumare-del-tuy-ve"
  ],
- "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 1
+  "a_surveiller": 0
  }
 }
