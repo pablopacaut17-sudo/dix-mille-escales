@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-18T00:58:02Z",
+ "date": "2026-12-18T07:03:55Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 252,
+  "sections repliables ouvertes": 8,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,14 +15,14 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "perth-au",
-  "blantyre-mw",
-  "te-awamutu-nz",
-  "vila-medeiros-br",
-  "casablanca-ma",
-  "matupa-br",
-  "baochuang-estate-cn",
-  "santiago-du-chili-cl"
+  "palm-coast-us",
+  "harare-zw",
+  "kasese-ug",
+  "maracaibo-ve",
+  "komatsu-jp",
+  "paris-fr",
+  "norman-gardens-au",
+  "san-andres-ph"
  ],
  "problemes": [],
  "corrige": [],
