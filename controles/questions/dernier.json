@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-18T13:49:18Z",
+ "date": "2026-12-18T19:12:13Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "kaifeng-cn",
-  "shibin-al-kawm-eg",
-  "anasco-pr",
-  "san-diego-us",
-  "piracicaba-br",
-  "duisburg-de",
-  "halswell-nz",
-  "marshalswick-gb",
-  "birmingham-gb",
-  "paterson-us"
+  "londres-gb",
+  "paris-fr",
+  "murrells-inlet-us",
+  "goiania-br",
+  "santiponce-es",
+  "bonfinopolis-de-minas-br",
+  "dili-tl",
+  "milan-it",
+  "fariq-al-hitmi-qa",
+  "perth-au",
+  "warder-et",
+  "gbolouville-ci"
  ],
  "problemes": [],
  "corrige": [],
