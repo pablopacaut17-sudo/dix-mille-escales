@@ -1,15 +1,10 @@
-# Cohérence des données — 18/12/2026 15:25 UTC
+# Cohérence des données — 18/12/2026 20:51 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8072 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8297 distances de lieux.
 
-Villes contrôlées : moorsel-be, perth-au, malicherla-in, central-coast-au, kampung-kangkar-teberau-my, samo-ci, monrovia-lr, munder-buiten-sr, varzea-grande-br, hengyang-cn, alberton-za, edmonton-ca, budapest-hu, subotica-rs, springfield-us, whangarei-nz, lima-pe, warner-robins-us, hennef-sieg-de, brisbane-au, hidaj-ir, townsville-au, rasht-ir, kidatu-tz, ilorin-ng, puerto-tirol-ar, carthagene-co, taipei-tw, kindia-gn, guadalajara-mx, pest-hu, tyoply-stan-ru, sunrise-manor-us, apotgan-gu, santa-cruz-de-la-sierra-bo, ocean-springs-us, nagornyy-ru, sydney-au, kuramae-jp, darwin-au, latakia-sy, matam-sn, abuja-ng, totoras-ar, sao-jose-dos-campos-br, zunyi-cn, springs-za, tijuana-mx, madrid-es, saltivka-ua, lexington-fayette-us, fairfield-east-au, cali-co, takoma-park-us, ali-yurt-ru, adelaide-au, dimona-il, bendigo-au, kallang-sg, alto-hama-ao, omdurman-sd, malabrigo-ar, volta-redonda-br, urumqi-cn, annaba-dz, port-au-prince-ht, saint-petersbourg-ru, shevchenkivskyi-ua, matagalpa-ni, churton-park-nz, fortaleza-br, harrison-us, douvres-la-delivrande-fr, auckland-nz, makhambet-kz, tauranga-nz, thot-not-vn, gonate-ci, kisangani-cd, san-pablo-cl …
+Villes contrôlées : port-moresby-pg, campinas-br, franklin-us-4512203, soyo-ao, minsk-by, dourados-br, kareli-ge, trois-rivieres-ca, melbourne-au, bell-ville-ar, strathpine-au, hiroshima-jp, jos-ng, chicago-us, nyachera-ug, kursk-ru, donghe-cn-2037643, ladyzhyn-ua, christchurch-nz, asuncion-py, northumberland-us, sambizanga-ao, bruxelles-be, florencia-co, ayas-tr, fort-collins-us, adelaide-au, botelhos-br, oteha-valley-nz, faridabad-in, n-djamena-td, santiago-de-queretaro-mx, tsiombe-mg, lutsk-ua, noida-in, calusco-d-adda-it, ballarat-au, curitiba-br, santa-ana-pacueco-mx, hosaina-et, koln-de, pocos-de-caldas-br, kolvi-in, mazatlan-mx, sydney-au, vitoria-do-jari-br, hamlyn-terrace-au, weinan-cn, lilongwe-mw, dallas-us, boufarik-dz, blackpool-gb, samsun-tr, waldsee-de, dunedin-nz, fortaleza-br, watauga-us, uyo-ng, stockholm-se, pitalito-co, shitan-cn-1914246, ciudad-victoria-mx, perth-au, itanhomi-br, parkinson-au, jabalpur-in, pointe-noire-cg, queens-us, ibenga-zm, preston-gb, borazjan-ir, dubrowna-by, cairns-au, la-paz-bo, lutherville-timonium-us, pietermaritzburg-za, omsk-ru, sete-lagoas-br, bayiji-cn, milwaukee-us …
 
-## 🟠 À corriger (1)
-
-### Texte rédigé qui parle d'une autre ville (1)
-- **Shevchenkivskyi (UA, shevchenkivskyi-ua)** : l'accroche ne cite pas Shevchenkivskyi : « Le raïon de Chevtchenko, dans la capitale ukrainienne, concentre une grande partie des galeries et des musées de Kiev, avec plus de quarante lieux culturels cit… »
-
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,8 +15,13 @@ Villes contrôlées : moorsel-be, perth-au, malicherla-in, central-coast-au, kam
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+
 ### Lieu très loin de la ville (1)
-- **Taipei (TW, taipei-tw)** : marches « 羅東夜市 » à 48 km
+- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
