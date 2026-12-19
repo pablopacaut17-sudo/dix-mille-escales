@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-19T17:56:59Z",
+ "jour": "2026-12-19",
+ "fichiers": 3,
+ "octets": 290185,
+ "changements": 35166,
+ "themes": {
+  "securite": "rien de changé",
+  "conseils_canada": "jour déjà archivé",
+  "change_jour": "jour déjà archivé",
+  "previsions": "3109 changées, 0 retirées, 163090 octets",
+  "urgences": "jour déjà archivé",
+  "pratique": "rien de changé",
+  "formalites_jour": "rien de changé",
+  "cout_jour": "rien de changé",
+  "feries_releves": "jour déjà archivé",
+  "visiteurs": "rien de changé",
+  "langues": "jour déjà archivé",
+  "avis": "rien de changé",
+  "agglomerations": "rien de changé",
+  "specialites": "jour déjà archivé",
+  "notoriete": "jour déjà archivé",
+  "aeroports": "852 changements, gardés dimanche (thème hebdomadaire)",
+  "fetes_releves": "rien de changé",
+  "reseaux": "3051 changées, 120 retirées, 37503 octets",
+  "datatourisme": "jour déjà archivé",
+  "chiffres": "rien de changé",
+  "noms": "rien de changé",
+  "liens": "6621 changements, gardés dimanche (thème hebdomadaire)",
+  "photos": "rien de changé",
+  "encyclopedie": "rien de changé",
+  "guides": "rien de changé",
+  "histoires": "rien de changé",
+  "redaction": "12184 changées, 16702 retirées, 89592 octets (résumé)",
+  "climat": "rien de changé",
+  "journaux": "jour déjà archivé"
+ },
+ "branche_octets": 535360080,
+ "depot_octets": 2637472768,
+ "alerte": "",
+ "historique": [
+  {
+   "date": "2026-12-19T17:56:59Z",
+   "jour": "2026-12-19",
+   "fichiers": 3,
+   "octets": 290185,
+   "changements": 35166,
+   "branche_octets": 535360080,
+   "depot_octets": 2637472768
+  }
+ ]
+}
