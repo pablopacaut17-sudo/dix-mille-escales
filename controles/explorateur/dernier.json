@@ -1,41 +1,59 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-18T22:23:48Z",
+ "date": "2026-12-19T05:40:49Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
-  "boutons touchés": 256,
+  "boutons touchés": 250,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 104,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "madrid-es",
-  "la-concepcion-ve",
-  "nanchuan-cn",
-  "richmond-us",
-  "bogota-co",
-  "barra-da-estiva-br",
-  "irakleion-gr",
-  "mallawi-eg"
+  "kumasi-gh",
+  "los-rastrojos-ve",
+  "jiangmen-cn",
+  "tacoma-us",
+  "esikhaleni-za",
+  "lincoln-nz-2188371",
+  "miyazu-jp",
+  "ajdabiya-ly"
  ],
  "problemes": [
   {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Accueil [téléphone]",
+   "detail": "Console : Failed to load resource: the server responded with a status of 502 ()"
+  },
+  {
    "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [téléphone]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Accueil [ordinateur]",
+   "detail": "Console : Failed to load resource: the server responded with a status of 502 ()"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [ordinateur]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
-  "a_surveiller": 1
+  "a_corriger": 2,
+  "a_surveiller": 2
  }
 }

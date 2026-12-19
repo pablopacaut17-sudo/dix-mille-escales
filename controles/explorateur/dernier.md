@@ -1,13 +1,20 @@
-# Explorateur du site (téléphone et ordinateur) — 18/12/2026 22:23 UTC
+# Explorateur du site (téléphone et ordinateur) — 19/12/2026 05:40 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 256 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : madrid-es, la-concepcion-ve, nanchuan-cn, richmond-us, bogota-co, barra-da-estiva-br, irakleion-gr, mallawi-eg
+Villes contrôlées : kumasi-gh, los-rastrojos-ve, jiangmen-cn, tacoma-us, esikhaleni-za, lincoln-nz-2188371, miyazu-jp, ajdabiya-ly
 
-## 🟡 À surveiller (1)
+## 🟠 À corriger (2)
 
-### Bouton qui ne fait rien (1)
-- **Mon carnet [ordinateur]** : « Exporter mon carnet » touché : rien ne change sur la page
+### Erreur JavaScript ou console (2)
+- **Accueil [téléphone]** : Console : Failed to load resource: the server responded with a status of 502 ()
+- **Accueil [ordinateur]** : Console : Failed to load resource: the server responded with a status of 502 ()
+
+## 🟡 À surveiller (2)
+
+### Fichier introuvable (requête en échec) (2)
+- **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
+- **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 
 ## Notes
 
