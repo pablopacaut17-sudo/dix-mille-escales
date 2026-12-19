@@ -1,10 +1,10 @@
-# Cohérence des données — 18/12/2026 23:59 UTC
+# Cohérence des données — 19/12/2026 05:46 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8195 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8127 distances de lieux.
 
-Villes contrôlées : port-edward-za, adelaide-au, bani-mazar-eg, ottawa-ca, yecla-es, kumagaya-jp, monza-it, zhangjiagang-cn, birmingham-gb, akseki-tr, mataniko-sb, la-paz-bo, colon-ar-3860828, worcester-us, gasparillo-tt, touba-sn, city-of-port-phillip-au, jequie-br, duonfla-ci, melbourne-au, lubango-ao, guadalajara-mx, turan-ru, dagupan-ph, tsentralnyi-ua, pudong-cn, varsovie-pl, bayganin-kz, kippa-ring-au, barquisimeto-ve, la-banda-pe, sioux-falls-us, shorewood-us, camayenne-gn, gold-coast-au, colatina-br, didouche-mourad-dz, brisbane-au, navegantes-ao, mexicali-mx, saint-avertin-fr, muzaffargarh-pk, tirana-al, zhengzhou-cn, kharkiv-ua, isawa-jp, koror-pw, rio-de-janeiro-br, jaqueira-br, lancaster-us, apple-valley-us, bamako-ml, wollongong-au, betim-br, indabaguna-et, auckland-nz, al-fashn-eg, san-antonio-us, aixe-sur-vienne-fr, ballari-in, prato-it, tangerang-id, copenhague-dk, asyr-kakabayew-tm, muswellbrook-au, caracas-ve, itaubal-br, laredo-us, haddonfield-us, sokoto-ng, tauranga-nz, alto-hospicio-cl, noe-ci, sydney-au, maradi-ne, ecatepec-de-morelos-mx, glessen-de, dharavi-in, rijeka-hr, adana-tr …
+Villes contrôlées : kakamega-ke, georgetown-gy, jiangmen-cn, tacoma-us, esikhaleni-za, lincoln-nz-2188371, miyazu-jp, ajdabiya-ly, rome-it, zwolle-nl, guadalajara-mx, plymouth-us-5006059, ballarat-au, lima-pe, brisbane-au, alkhan-churt-ru, keelung-tw, nova-londrina-br, kumasi-gh, lomas-de-zamora-ar, bandung-id, east-harlem-us, beyla-gn, wahroonga-au, huiqu-cn, nigel-za, berlin-de, apeldoorn-nl, san-diego-us, shelbyville-us-4264688, central-coast-au, trujillo-pe, auckland-nz, montauban-fr, haridwar-in, el-alto-pe, accra-gh, paulista-br, faisalabad-pk, burbank-us, ahigbe-koffikro-ci, tavua-fj, dibai-in, hammanskraal-za, budapest-hu, ciudad-lineal-es, phoenix-us, st-marys-ca, toowoomba-au, guarulhos-br, sydney-au, montpon-menesterol-fr, huaihua-cn, parral-cl, monrovia-lr, almirante-tamandare-br, tirunelveli-in, holguin-cu, sakaouo-ci, cooranbong-au, kwong-yuen-hk, tahoua-ne, chelyabinsk-ru, vologda-ru, montreal-ca, vallejuelo-do, geelong-au, cali-co, adelaide-au, stare-misto-ua, yima-cn, sant-ana-do-livramento-br, lome-tg, guacara-ve, weifang-cn, south-fulton-us, koster-za, stoke-nz, una-in, isiro-cd …
 
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (10)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -17,6 +17,12 @@ Villes contrôlées : port-edward-za, adelaide-au, bani-mazar-eg, ottawa-ca, yec
 
 ### Lieu très loin de la ville (1)
 - **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
+
+### Adresse d'une autre ville (code postal d'un autre département) (1)
+- **Paris 15 Vaugirard (FR, paris-15-vaugirard-fr)** : sante « Centre Hospitalier Public Fondation Vallée » : code postal 94250 (la ville est dans le 75)
+
+### Texte qui ne cite pas la ville (1)
+- **Forest Grove (US, forest-grove-us)** : resume : « Central Point est une ville du comté de Jackson située dans l'État de l'Oregon aux États-Unis.… »
 
 ## Notes
 
