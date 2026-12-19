@@ -1,10 +1,13 @@
-# Questions-réponses par ville — 19/12/2026 01:15 UTC
+# Questions-réponses par ville — 19/12/2026 07:46 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, gqeberha-za, sydney-au, bazhong-cn, waliso-et, a-coruna-es, morena-in, dunedin-nz, blue-mountains-au, wenquan-cn, universal-city-us
+Villes contrôlées : londres-gb, paris-fr, adelaide-au, toowoomba-au, rostov-on-don-ru, nairobi-ke, ibirama-br, gawan-in, barquisimeto-ve, valdivia-cl, liege-be, rosebank-za
 
-✅ Aucun problème trouvé.
+## 🟠 À corriger (1)
+
+### Pas de réponse (1)
+- **Nairobi (Kenya, grande)** : « Que faire en 1 jour à Nairobi ? » : rien
 
 ## Notes
 

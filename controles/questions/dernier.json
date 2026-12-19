@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-19T01:15:29Z",
+ "date": "2026-12-19T07:46:37Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "gqeberha-za",
-  "sydney-au",
-  "bazhong-cn",
-  "waliso-et",
-  "a-coruna-es",
-  "morena-in",
-  "dunedin-nz",
-  "blue-mountains-au",
-  "wenquan-cn",
-  "universal-city-us"
+  "londres-gb",
+  "paris-fr",
+  "adelaide-au",
+  "toowoomba-au",
+  "rostov-on-don-ru",
+  "nairobi-ke",
+  "ibirama-br",
+  "gawan-in",
+  "barquisimeto-ve",
+  "valdivia-cl",
+  "liege-be",
+  "rosebank-za"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Pas de réponse",
+   "ou": "Nairobi (Kenya, grande)",
+   "detail": "« Que faire en 1 jour à Nairobi ? » : rien"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
