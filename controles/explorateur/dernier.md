@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 19/12/2026 05:40 UTC
+# Explorateur du site (téléphone et ordinateur) — 19/12/2026 12:42 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
+Durée : 15 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : kumasi-gh, los-rastrojos-ve, jiangmen-cn, tacoma-us, esikhaleni-za, lincoln-nz-2188371, miyazu-jp, ajdabiya-ly
+Villes contrôlées : ivaipora-br, yantarnyy-ru, vengola-kizhakkumbagam-in, bilqas-eg, curitiba-br, narrabundah-au, maipu-cl, port-moresby-pg
 
 ## 🟠 À corriger (2)
 
