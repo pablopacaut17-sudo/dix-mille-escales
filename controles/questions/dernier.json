@@ -1,78 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-19T15:27:51Z",
+ "date": "2026-12-19T19:49:18Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "canoas-br",
-  "hambourg-de",
-  "tauranga-nz",
-  "calodyne-mu",
-  "ashaiman-gh",
-  "brisbane-au",
-  "san-juan-del-rio-mx",
-  "minato-jp",
-  "tuxtla-chico-mx",
-  "yuza-jp"
+  "londres-gb",
+  "paris-fr",
+  "zhongwei-cn",
+  "circoiscrizione-ii-it",
+  "rulenge-tz",
+  "dwaraka-tirumala-in",
+  "barra-mansa-br",
+  "agege-ng",
+  "port-au-prince-ht",
+  "colmeia-br",
+  "lower-hutt-nz",
+  "arequipa-pe"
  ],
  "problemes": [
   {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Que faire en 2 jours à San Juan del Río ? » → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Que visiter en 3 jours à San Juan del Río ? » → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
    "gravite": "a_corriger",
-   "categorie": "Météo sans température",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Quel temps fait-il à San Juan del Río en novembre ? » → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Quelle monnaie utilise-t-on à San Juan del Río ? » devrait citer MXN (peso mexicain) → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Quelle langue parle-t-on à San Juan del Río ? » devrait citer espagnol → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "« Quand partir » sans mois",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Distance sans kilomètres",
-   "ou": "San Juan del Río (Mexique, moyenne)",
-   "detail": "« Quelle distance entre Paris et San Juan del Río ? » → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Yuza (Japon, petite)",
-   "detail": "« Que faire en 1 jour à Yuza ? » : rien"
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Port-au-Prince (Haïti, grande)",
+   "detail": "la fiche donne PAP Toussaint Louverture International Airport → « Port-au-Prince · Haïti Gares routières : Grandans Tours, 0,3 km du centre Poste Marchand, 0,6 km du centre Poste Marchand, 0,6 km du centre Transport Chic, 0,8  »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 1,
-  "a_corriger": 4,
-  "a_surveiller": 3
+  "grave": 0,
+  "a_corriger": 1,
+  "a_surveiller": 0
  }
 }

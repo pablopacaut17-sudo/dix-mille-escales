@@ -11,15 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-19T15:27:51Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : monnaie",
-     "ou": "San Juan del Río (Mexique, moyenne)",
-     "detail": "« Quelle monnaie utilise-t-on à San Juan del Río ? » devrait citer MXN (peso mexicain) → « Santa Lucía San Juan : fréquentation : 18 030 voyageurs par an (2022). Ouvrir la fiche de Santa Lucía · Article Wikipédia D’après Wikidata et Wikipédia. Pas la  »"
-    }
-   ],
+   "date": "2026-12-19T19:49:18Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -28,6 +21,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-19T19:58:33Z",
- "nb_graves": 1
+ "date": "2026-12-19T19:49:18Z",
+ "nb_graves": 0
 }
