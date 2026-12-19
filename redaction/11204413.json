@@ -1,0 +1,42 @@
+{
+ "accroche": "El Mourouj est une ville tunisienne de 120 732 habitants, où jardins, parcs et cafés rythment la vie de quartier. Loin d'un parcours balisé, elle se découvre à pied, en flânant d'un jardin à une terrasse.",
+ "pourquoi": [
+  "Une ville habitée : avec plus de 120 000 habitants, El Mourouj se visite surtout au quotidien, en observant la vie de ses quartiers.",
+  "Des jardins et des parcs variés, du Jardin mourouj 5 au Parc Al Muntazah, en passant par le Jardin d'El Yasminette.",
+  "Une vie de café très présente, avec une vingtaine d'adresses répertoriées, de Café Havana à The Hub Coffee.",
+  "Une cuisine simple et accessible, entre pizzerias comme Royal Pizza et restauration rapide régionale comme TBS Cafeteria.",
+  "Un terrain d'observation idéal pour qui veut comprendre le quotidien tunisien hors des circuits touristiques habituels."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en arabe et en français dans nos données : montrez le nom en arabe à un chauffeur ou à un passant pour vous orienter plus sûrement.",
+  "Café El Fondok est répertorié pour son poisson, en plus du café et du thé : c'est une bonne option si vous cherchez un vrai repas et pas seulement une pause.",
+  "Pour une pizza, trois adresses sont répertoriées (Pizzerie rouge, pizza steve, Royal Pizza) : comparez-les sur place avant de choisir.",
+  "Le Poste de Police de Mououj 1 est classé comme jardin dans nos données : vérifiez à l'arrivée ce qu'il y a réellement sur place avant de vous y rendre.",
+  "Le « terain en friche » figure parmi les lieux à voir, mais il s'agit d'un terrain non aménagé : utilisez-le plutôt comme repère dans le quartier.",
+  "Les horaires et les tarifs ne figurent pas dans nos données : renseignez-vous directement auprès des adresses avant de vous déplacer.",
+  "Les cafés sont plus nombreux que les restaurants dans nos données : c'est souvent là que se joue la vie locale, n'hésitez pas à vous y asseoir.",
+  "Le petit parc (المنتزه الصغير) et le parcours de santé المسلك الصحي بالمروج 1 se prêtent à une pause en fin de journée, quand les habitants les fréquentent."
+ ],
+ "a_eviter": [
+  "Compter sur ce guide pour les horaires ou les prix : ces informations ne figurent pas dans nos données.",
+  "Considérer le Poste de Police de Mououj 1 comme un jardin à visiter sans avoir vérifié sur place.",
+  "Chercher des monuments ou des sites touristiques classiques : nos données n'en listent pas.",
+  "Confondre le terrain en friche avec un espace aménagé et y chercher des équipements.",
+  "Se limiter à une seule adresse de café alors que la ville en compte une vingtaine de répertoriées."
+ ],
+ "quand_partir": "Les faits vérifiés ne contiennent pas de normales climatiques pour El Mourouj, donc nous ne pouvons pas recommander une saison précise. Avant le départ, consultez une source météorologique récente, puis organisez vos visites en plein air (jardins et parcs) selon les conditions du jour.",
+ "un_jour": [
+  "Matin : promenade au Jardin mourouj 5, puis au Jardin d'El Yasminette.",
+  "Midi : déjeuner à TBS Cafeteria ou à ملاوي زرقة, deux adresses de restauration rapide régionale.",
+  "Après-midi : détour par le Parc Al Muntazah, puis par le petit parc (المنتزه الصغير).",
+  "Fin de journée : pause café à Café Havana, Café La Palma ou Café Victoria."
+ ],
+ "trois_jours": [
+  "jour 1 : Jardin mourouj 5 et Jardin d'El Yasminette le matin, déjeuner à TBS Cafeteria, café à Ozone l'après-midi.",
+  "jour 2 : Parc Al Muntazah, puis le parcours de santé المسلك الصحي بالمروج 1, dîner à Royal Pizza, verre au Twenty 20.",
+  "jour 3 : petit parc (المنتزه الصغير) en matinée, déjeuner au Café El Fondok pour son poisson, puis pause à The Hub Coffee ou au Café Flamengo, et dîner au Le Gourmand."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime flâner dans les jardins et prendre son temps dans les cafés, au rythme des habitants.",
+ "date": "2026-12-18T20:35:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Meda est une petite ville italienne d'environ 22 000 habitants, où les parcs, les églises et les monuments aux morts structurent une promenade tranquille. Les adresses de restauration y sont nombreuses, des cafés aux pizzerias en passant par les tables japonaises et asiatiques.",
+ "pourquoi": [
+  "Les espaces verts y sont nombreux : une vingtaine de parcs et jardins, du Bosco delle Querce aux Giardini Pubblici, sont recensés.",
+  "Plusieurs églises méritent une visite, dont la Chiesa di San Vittore, le Santuario del Santo Crocefisso et la Chiesa parrocchiale di Santa Maria Nascente.",
+  "La Villa Antona Traversi, un château, offre un point d'intérêt architectural au cœur de la visite.",
+  "Les monuments commémoratifs sont présents en grand nombre, ce qui fait de la ville un lieu propice à la réflexion sur la mémoire locale.",
+  "L'offre de restauration est variée, avec des pizzerias, des restaurants japonais, chinois et italiens, des burgers et des cafés."
+ ],
+ "conseils": [
+  "Pour une première approche, commencez par le centre religieux, où se concentrent plusieurs églises et sanctuaires à quelques pas les uns des autres.",
+  "Les parcs sont nombreux et de tailles variées : choisissez-en deux ou trois plutôt que de tenter de tous les voir en une seule journée.",
+  "Le Parco delle rose est listé comme un espace à part entière, idéal pour une pause au calme entre deux visites.",
+  "Les horaires d'ouverture des églises, du château et des monuments ne figurent pas dans nos données : vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer.",
+  "Pour un café du matin, le Caffè 1940 et le Snail bar torrefazione sont deux adresses distinctes à comparer selon votre humeur.",
+  "Si vous aimez les pizzas, plusieurs établissements sont recensés, dont Pizzium, qui propose aussi une cuisine régionale.",
+  "Le Lazzaretto, classé parmi les ruines, mérite un détour si vous vous intéressez à l'histoire locale ; prévoyez-y du temps pour le lire tranquillement.",
+  "Pour varier les plaisirs, alternez restaurants italiens, japonais et chinois : la carte de la ville permet ce genre d'itinéraire gourmand."
+ ],
+ "a_eviter": [
+  "Vouloir visiter tous les parcs dans la même journée : leur nombre rend la tentative fatigante et peu agréable.",
+  "Partir sans vérifier les horaires des églises et du château, dont les données fournies ne précisent pas les créneaux d'accès.",
+  "Négliger les monuments aux morts, qui forment une part importante du patrimoine commémoratif local et se visitent facilement à pied.",
+  "Se limiter aux pizzerias : la ville propose aussi des tables japonaises, chinoises, des burgers et une cuisine de poisson."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Meda, je ne peux donc pas recommander une saison sur des données vérifiées. Avant de réserver, consultez des relevés météo officiels pour les dates envisagées, car une part importante des lieux recensés sont des parcs et des espaces extérieurs.",
+ "un_jour": [
+  "Matinée : visite de la Villa Antona Traversi, puis de la Chiesa di San Vittore.",
+  "Fin de matinée : Santuario del Santo Crocefisso, avant de rejoindre le centre.",
+  "Déjeuner à L'osteria del pesce ou à Hambù, selon l'envie de poisson ou de burger.",
+  "Après-midi : promenade au Parco delle rose, puis pause au Caffè 1940.",
+  "Fin de journée : détour par le Monumento Ossario ai Caduti Medesi, avant un dîner à Pizzium."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre religieux et château. Chiesa di San Vittore, Chiesa parrocchiale di Santa Maria Nascente, Santuario del Santo Crocefisso, puis Villa Antona Traversi, et dîner à Pizzium.",
+  "Jour 2 : parcs et jardins. Parco Naturale Bosco delle Querce, Parco della Libertà, Giardini Pubblici, Parco Franco Fusetti, avec des pauses au Snail bar torrefazione et à Caffè 1940.",
+  "Jour 3 : mémoire et dernières tables. Lazzaretto, Monumento all'Alpino, Monumento ai caduti dell'Arma, Parco della Pace, puis déjeuner à La Piadineria et dîner à Sakura ou AMY Sushi."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner à pied entre églises, parcs et monuments, à un rythme calme et sans programme serré.",
+ "date": "2026-12-18T22:42:30Z",
+ "modele": "claude-haiku-5-5"
+}

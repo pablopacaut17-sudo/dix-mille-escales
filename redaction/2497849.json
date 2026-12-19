@@ -1,0 +1,42 @@
+{
+ "accroche": "El Khroub est une ville algérienne d'un peu plus de 90 000 habitants, où le tombeau de Massinissa, le monument aux morts et le parc qui porte le nom du même roi se découvrent sans difficulté. Une étape qui se prête à la curiosité et à la flânerie, loin des itinéraires pressés.",
+ "pourquoi": [
+  "Le tombeau de Massinissa est le site le plus notable de la liste et donne un point d'ancrage à la visite.",
+  "Le Parc Massinissa offre un espace de pause entre deux visites, en lien direct avec le site funéraire.",
+  "Le monument aux morts, classé comme mémorial, invite à un moment de recueillement au cœur de la ville.",
+  "La restauration est variée : cuisine orientale, grillades, poisson, pizzas, cuisine syrienne et plats régionaux figurent parmi les adresses recensées.",
+  "Une ville de taille moyenne, où l'on peut prendre le temps d'observer la vie locale sans foule."
+ ],
+ "conseils": [
+  "Les horaires et tarifs des sites ne figurent pas dans nos informations : vérifiez-les sur place avant de vous déplacer.",
+  "Les adresses précises des lieux et restaurants ne sont pas renseignées ici ; un plan récent ou une demande auprès des habitants vous fera gagner du temps.",
+  "Le tombeau, le monument et le parc peuvent se combiner dans une même sortie, ce qui évite de multiplier les trajets.",
+  "Zaïm Echam est l'adresse la plus polyvalente de la liste : cuisine régionale, grillades, poisson et fruits de mer, avec un café et des pâtisseries.",
+  "Le Restaurant Baghdad est tout indiqué pour les grillades et la cuisine orientale, en plat chaud après une matinée de visite.",
+  "Pour un repas rapide, Mam's Pizza et Mega Pizza proposent pizzas et sandwichs, utiles entre deux visites.",
+  "Les cuisines syrienne et les restaurants Raïs et El Madina ne sont pas détaillés dans nos données : demandez la carte sur place pour choisir.",
+  "Respectez le caractère du monument aux morts : c'est un lieu de mémoire, à aborder avec calme."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des sites, qui ne sont pas connus d'après nos informations.",
+  "Enchaîner uniquement des repas rapides et oublier les restaurants proposant une cuisine régionale.",
+  "Traiter le monument aux morts comme un simple arrêt photo, alors qu'il s'agit d'un mémorial.",
+  "Compter sur des indications précises d'adresses sans les avoir vérifiées, faute de données fiables à ce sujet."
+ ],
+ "quand_partir": "Nos données ne comportent pas de normales climatiques pour El Khroub, nous ne pouvons donc pas recommander une saison précise sans sortir du cadre des faits. Consultez les relevés de température et de précipitations d'une station proche avant de fixer vos dates. Les visites en plein air, comme le parc, le tombeau et le monument, dépendent davantage de la météo que les étapes couvertes.",
+ "un_jour": [
+  "Matin : visite du tombeau de Massinissa.",
+  "Fin de matinée : arrêt au monument aux morts, pour un moment de recueillement.",
+  "Déjeuner au Restaurant Baghdad, pour les grillades et la cuisine orientale.",
+  "Après-midi : promenade au Parc Massinissa.",
+  "Dîner à Zaïm Echam, pour la cuisine régionale, le poisson ou les grillades."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du tombeau de Massinissa et du monument aux morts, puis déjeuner au Restaurant Baghdad.",
+  "Jour 2 : journée au Parc Massinissa, avec un dîner à Zaïm Echam pour goûter la cuisine régionale.",
+  "Jour 3 : temps libre pour tester les autres adresses, comme la cuisine syrienne, le Restaurant El Madina, le Restaurant Raïs ou une pizza chez Mam's Pizza ou Mega Pizza."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime découvrir une ville algérienne hors des circuits habituels, accepte de demander son chemin et apprécie une cuisine variée.",
+ "date": "2026-12-18T20:46:14Z",
+ "modele": "claude-haiku-5-5"
+}

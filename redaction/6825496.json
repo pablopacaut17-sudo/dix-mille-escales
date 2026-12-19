@@ -1,0 +1,42 @@
+{
+ "accroche": "Habikino, ville de près de 109 000 habitants, se découvre au fil de ses nombreux parcs de quartier et de ses lieux de mémoire, des tumulus anciens aux sanctuaires et temples de la région. C'est une étape calme, où l'on prend le temps de flâner entre un jardin, un sanctuaire et une demeure classée.",
+ "pourquoi": [
+  "Le tumulus 誉田御廟山古墳 est un site à voir pour qui s'intéresse aux vestiges anciens de la région.",
+  "La ville compte une quinzaine de parcs, comme 玉手山公園, ばら公園 ou 菅生公園, qui offrent des pauses tranquilles entre deux visites.",
+  "La demeure 重要文化財吉村家住宅 est classée bien culturel important, ce qui en fait une visite concrète pour comprendre l'architecture traditionnelle.",
+  "Le temple 葛井寺 est la cinquième étape du pèlerinage 西國霊場, un lieu chargé d'histoire pour les pèlerins comme pour les curieux.",
+  "La ville se prête à une découverte à pied, avec des lieux de culte, des mémoriaux et des musées regroupés sur un territoire restreint."
+ ],
+ "conseils": [
+  "Repérez les kanji 公園 (parc), 神社 (sanctuaire) et 資料館 (musée) : la plupart des panneaux sont uniquement en japonais, et ces mots vous guideront.",
+  "Pour un repas rapide et simple, les enseignes 吉野家, 丸亀製麺, スシロー, かっぱ寿司 et モスバーガー figurent parmi les adresses répertoriées.",
+  "Pour un repas plus posé, とんかつかつ喜 et 炭火焼肉まつり家 sont des options de restaurants japonais ; 焼肉の松屋 藤井寺店 propose de la cuisine coréenne.",
+  "Les amateurs de nouilles peuvent s'arrêter chez ラーメンまこと屋 羽曳野尺度店 ; les amateurs de glaces, chez べつばらアイス.",
+  "La 道の駅 しらとりの郷 羽曳野 est un bon point de halte, avec un belvédère, pour souffler ou se restaurer avant de reprendre la visite.",
+  "Dans les lieux de culte comme 柴籬神社, 来迎寺 ou 誉田八幡宮, adoptez une attitude respectueuse et discrète, comme dans tout sanctuaire japonais.",
+  "Avant de partir, vérifiez les horaires d'ouverture du musée, de la demeure et des sites, qui ne figurent pas dans nos données.",
+  "Plusieurs parcs portent des numéros proches (太井2号, 太井3号, 太井４号…) : vérifiez le nom exact sur votre plan pour ne pas vous tromper de lieu."
+ ],
+ "a_eviter": [
+  "Ne prévoyez pas de tout voir en une seule journée : la liste compte une quarantaine de lieux, dont beaucoup sont des parcs ou de petits mémoriaux.",
+  "Ne confondez pas les mémoriaux et les lieux de culte : certains sites, comme 百度石 ou 石敷, sont modestes et se visitent vite.",
+  "N'oubliez pas de vérifier les horaires avant de vous déplacer vers un musée ou une demeure, afin de ne pas trouver porte close.",
+  "Ne vous fiez pas uniquement à la traduction des noms de lieux : utilisez les caractères japonais pour vous repérer sur place.",
+  "Ne comptez pas uniquement sur les restaurants de chaîne : les adresses de cuisine japonaise et grillades offrent une expérience différente."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Habikino : nous ne pouvons donc recommander de saison à partir de données vérifiées. Avant de fixer vos dates, consultez les normales mensuelles de température et de précipitations, qui détermineront le confort de vos visites en plein air dans les parcs et sur les sites.",
+ "un_jour": [
+  "Matin : flânerie au 玉手山公園, puis visite du 玉手山横穴, un mémorial situé dans le même secteur.",
+  "Midi : déjeuner à とんかつかつ喜 ou chez ラーメンまこと屋 羽曳野尺度店.",
+  "Après-midi : visite du 誉田八幡宮, puis du 誉田御廟山古墳, site à voir tout proche.",
+  "Fin de journée : passage par la 重要文化財吉村家住宅 et une halte dans un parc de quartier, comme 菅生公園."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du 玉手山公園 et du 玉手山横穴, puis du 柴籬神社 ; dîner chez 焼肉の松屋 藤井寺店 ; soirée libre dans les parcs de quartier.",
+  "Jour 2 : visite du 誉田八幡宮 et du 誉田御廟山古墳, puis du 郷土資料館 ; déjeuner rapide chez 丸亀製麺 ; après-midi au 来迎寺 et au 百度石.",
+  "Jour 3 : pèlerinage vers le 葛井寺, cinquième étape du 西國霊場 ; passage par la 重要文化財吉村家住宅 ; halte au 道の駅 しらとりの郷 羽曳野 et dernière flânerie dans les parcs, comme ばら公園 ou つばき公園."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire ancienne et de vie de quartier, qui aime marcher, prendre son temps et alterner visites de sanctuaires, de mémoriaux et pauses dans les parcs.",
+ "date": "2026-12-18T20:38:31Z",
+ "modele": "claude-haiku-5-5"
+}

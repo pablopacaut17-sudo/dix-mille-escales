@@ -1,0 +1,41 @@
+{
+ "accroche": "Maldegem, commune belge d'environ 22 000 habitants, réunit des églises, deux châteaux, un musée consacré au train à vapeur et des espaces verts. C'est une étape paisible, à découvrir au fil d'une journée et loin des circuits les plus fréquentés.",
+ "pourquoi": [
+  "Le patrimoine y est concentré : les châteaux Sint-Annakasteel et Kasteel Reesinghe, ainsi que plusieurs églises comme la Sint-Barbarakerk et la Sint-Adrianuskerk.",
+  "Le Stoomtrein Maldegem-Eeklo, musée consacré au train à vapeur, intéressera particulièrement les amateurs de chemin de fer.",
+  "La nature est accessible : le Sint-Annapark et la réserve naturelle Paddepoelebos offrent une pause calme loin du centre-ville.",
+  "La restauration est variée, des friteries aux restaurants indien, chinois ou de cuisine plus élaborée, en passant par les cafés et les pubs.",
+  "Le monument Zwarte Diuvels et le sommet De Kampel complètent une visite qui sort des sentiers habituels."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en néerlandais : quelques mots comme « frituur » (friterie) ou « kasteel » (château) aident à se repérer sur place.",
+  "Les horaires d'ouverture du musée et des châteaux ne figurent pas dans les données disponibles : vérifiez-les avant de vous déplacer.",
+  "Les lieux de culte sont nombreux ; regroupez-les dans un même parcours à pied pour gagner du temps.",
+  "Les friteries sont nombreuses (Frituur 't Hoekske, 't Frietmanneke, Poepie's, 't Frietpunt, Den Tipzak) : c'est une bonne façon de goûter une spécialité locale sans formalités.",
+  "Pour un repas plus posé, Huyze De Baere, Dorp 56 ou De Statie offrent une alternative aux adresses rapides.",
+  "Les cafés et pubs, comme Maison Marcellio, Buffet Odette, De Gouden Leeuw ou Den Ossenkop, sont de bons endroits pour une pause entre deux visites.",
+  "La Reinaardhoeve, glacier répertorié dans les adresses, se prévoit idéalement en fin de balade.",
+  "Pour la Paddepoelebos, privilégiez des chaussures adaptées à la marche sur des sentiers naturels."
+ ],
+ "a_eviter": [
+  "Ne pas supposer que les sites sont ouverts en permanence : vérifiez les horaires du musée, des châteaux et des églises avant de partir.",
+  "Ne pas réduire la visite aux enseignes de restauration rapide : la commune compte aussi des restaurants et des cafés à découvrir.",
+  "Ne pas improviser un itinéraire sans repères : les lieux sont nombreux et leurs noms peu familiers à un non-néerlandophone.",
+  "Ne pas négliger les espaces naturels : le parc et la réserve offrent un contraste bienvenu avec le patrimoine bâti."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Maldegem, je ne peux donc pas fonder de recommandation saisonnière. Avant de partir, consultez les prévisions météo, car le parc et la réserve naturelle se visitent plus agréablement par temps sec.",
+ "un_jour": [
+  "Commencez par le Sint-Annakasteel, puis poursuivez avec le Kasteel Reesinghe.",
+  "Visitez ensuite la Sint-Barbarakerk et la Sint-Adrianuskerk, avant de voir le monument Zwarte Diuvels.",
+  "Déjeunez au Huyze De Baere ou au Dorp 56, puis prenez un café au De Gouden Leeuw.",
+  "Consacrez l'après-midi au Sint-Annapark ou à la Paddepoelebos, en ajoutant le Stoomtrein Maldegem-Eeklo si le train à vapeur vous intéresse."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcours des lieux de culte, avec la Sint-Barbarakerk, la Sint-Vincentius a Paulokerk, la Mariagrot et la Sint-Adrianuskerk, puis dîner au Pascalino.",
+  "Jour 2 : patrimoine et musée, avec le Stoomtrein Maldegem-Eeklo, le Sint-Annakasteel et le Kasteel Reesinghe, et un repas au Tsu-Fong Garden.",
+  "Jour 3 : nature et détente, avec la Paddepoelebos, le Sint-Annapark et le sommet De Kampel, puis une halte à la Reinaardhoeve pour une glace."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine religieux et rural, de petits musées et de promenades tranquilles, qui aime découvrir des lieux hors des circuits touristiques.",
+ "date": "2026-12-18T22:46:23Z",
+ "modele": "claude-haiku-5-5"
+}

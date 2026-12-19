@@ -1,0 +1,40 @@
+{
+ "accroche": "Djidiouia est une ville algérienne d'un peu moins de 32 000 habitants, où la vie se concentre autour de ses cafés et de ses restaurants. Les adresses rassemblées ici vous invitent à prendre le temps, en flânant de table en table.",
+ "pourquoi": [
+  "Une ville de taille modeste, à l'échelle humaine, où l'on peut circuler à pied entre les adresses.",
+  "Une belle variété d'adresses, des cafés aux restaurants en passant par la restauration rapide et les salons à chicha.",
+  "Une bonne occasion de découvrir la vie quotidienne d'une ville algérienne loin des grands axes touristiques.",
+  "Des lieux de rendez-vous pour rencontrer les habitants et échanger autour d'un café ou d'un repas."
+ ],
+ "conseils": [
+  "Les noms de cafés se ressemblent beaucoup (Café Touji, Café toudji, CAFE TOUDLI) : vérifiez l'adresse exacte avant de vous y rendre, car ces graphies peuvent désigner des établissements différents.",
+  "Les faits dont nous disposons ne donnent ni horaires ni adresses détaillées : renseignez-vous sur place ou auprès de votre hôte avant de vous déplacer.",
+  "Les cafés sont nombreux et occupent une place centrale dans la vie locale : c'est un bon point de départ pour une première découverte.",
+  "Pour un repas rapide, la restauration rapide (Jamel, Kasse Crout) offre une alternative simple et économique aux restaurants.",
+  "Le Bon Coin et Zebbar (restaurant) sont des adresses à privilégier pour un repas assis.",
+  "Le Kamel chicha est un lieu à retenir si vous souhaitez prolonger la soirée dans une ambiance détendue.",
+  "Prévoyez de la monnaie et renseignez-vous sur les modes de paiement acceptés, les informations sur ce point ne figurant pas dans les faits fournis.",
+  "Gardez en tête que les services et les lieux peuvent changer : une adresse relevée peut avoir fermé ou déménagé."
+ ],
+ "a_eviter": [
+  "Vous fier à des horaires supposés : aucun horaire n'est connu avec certitude, vérifiez sur place.",
+  "Confondre les différentes graphies de cafés et vous rendre à la mauvaise adresse.",
+  "Vous attendre à une offre de visites ou de monuments : les informations disponibles ne concernent que les lieux de restauration.",
+  "Planifier un repas précis sans réserver ou sans vous assurer qu'un établissement est ouvert."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Djidiouia, nous ne pouvons donc pas recommander une saison en particulier. Consultez une source météorologique fiable pour les mois de votre séjour avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : prendre un café au Café Al Dhahra ou au Café Touji pour commencer la journée.",
+  "Midi : déjeuner au restaurant Zebbar ou au Bon Coin, pour un repas assis.",
+  "Après-midi : flâner à pied dans la ville et passer par les cafés que vous croisez.",
+  "Fin de journée : prendre un verre ou une chicha au Kamel chicha, puis finir par un en-cas chez Jamel ou Kasse Crout si l'envie vous prend."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner au Café Al Dhahra, déjeuner chez Zebbar, puis découverte à pied du centre et soirée au Kamel chicha.",
+  "Jour 2 : café au Café Touji, déjeuner au Bon Coin, puis après-midi libre pour observer la vie locale depuis les terrasses ; repas rapide chez Jamel ou Kasse Crout si besoin.",
+  "Jour 3 : passage au CAFE TOUDLI pour un café matinal, dîner au restaurant Zebbar ou au Bon Coin, avant de conclure votre séjour par une dernière promenade."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, qui aime la vie de quartier, les cafés et les rencontres simples, plutôt qu'à celui qui recherche des monuments ou des circuits organisés.",
+ "date": "2026-12-18T22:00:50Z",
+ "modele": "claude-haiku-5-5"
+}

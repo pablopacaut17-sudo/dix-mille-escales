@@ -1,0 +1,43 @@
+{
+ "accroche": "East Village est un quartier où les musées surprennent : un musée consacré aux mathématiques, une bibliothèque-musée historique et un musée d'art himalayen se succèdent. La restauration y est très variée, des cafés et bagels du matin aux barbecues et pubs du soir.",
+ "pourquoi": [
+  "Le National Museum of Mathematics offre une visite peu banale, qui plaira aux curieux de sciences comme aux familles.",
+  "The Morgan Library & Museum permet de découvrir une institution culturelle à part entière, mêlant collections et musée.",
+  "Le Rubin Museum of Art complète la visite muséale avec une collection d'art différente de celle des autres institutions citées.",
+  "La densité de cafés et de restaurants facilite les pauses entre deux visites, du petit-déjeuner au dîner.",
+  "Les choix vont des établissements de quartier, comme Best Bagel & Coffee ou Square Diner, aux adresses plus typées, comme Route 66 Smokehouse ou Xing Fu Tang."
+ ],
+ "conseils": [
+  "Commencez la journée par Bluestone Lane, qui propose petit-déjeuner, sandwichs et options healthy, pour un départ en douceur.",
+  "Si vous cherchez un bagel le matin, Best Bagel & Coffee est l'adresse à retenir dans les faits fournis.",
+  "Pour un déjeuner rapide entre deux musées, Shake Shack et Dos Caminos (cuisine mexicaine) offrent des formules bien différentes.",
+  "Les amateurs de barbecue trouveront leur bonheur chez Route 66 Smokehouse, tandis que Beer Authority, pub gastropub, convient pour un dîner plus détendu.",
+  "Pour un café, les enseignes Starbucks sont très nombreuses dans le secteur, mais des cafés indépendants comme The Uncommons sont aussi présents.",
+  "Xing Fu Tang est une option pour une pause bubble tea l'après-midi.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, car les faits disponibles ne les mentionnent pas.",
+  "Prévoyez de vous répartir les musées sur plusieurs demi-journées plutôt que de tout enchaîner, pour profiter de chacun."
+ ],
+ "a_eviter": [
+  "Ne vous contentez pas des enseignes de restauration rapide : le quartier offre des adresses bien plus intéressantes, comme Route 66 Smokehouse ou Square Diner.",
+  "Ne comptez pas sur les cafés seuls pour un repas complet ; plusieurs établissements ne sont que des cafés.",
+  "Ne prévoyez pas les trois musées dans la même demi-journée, au risque de vous presser devant les collections.",
+  "Ne partez pas sans avoir vérifié les horaires et conditions de visite, que ce guide ne peut pas garantir.",
+  "Évitez de planifier les repas au dernier moment dans un secteur où les options sont nombreuses : un petit repérage vous fera gagner du temps."
+ ],
+ "quand_partir": "Les données climatiques fournies pour East Village ne comportent pas de normales de températures ni de précipitations, et ce guide ne peut donc pas recommander une saison précise. Consultez des relevés météorologiques fiables avant de fixer vos dates, en particulier si vous prévoyez de passer de longues périodes à l'extérieur entre les musées et les restaurants.",
+ "un_jour": [
+  "Petit-déjeuner à Bluestone Lane ou un bagel chez Best Bagel & Coffee.",
+  "Matinée au National Museum of Mathematics.",
+  "Déjeuner chez Shake Shack ou Dos Caminos.",
+  "Après-midi à The Morgan Library & Museum, puis une pause bubble tea chez Xing Fu Tang.",
+  "Dîner à Route 66 Smokehouse ou chez Beer Authority."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à Bluestone Lane, visite du National Museum of Mathematics, déjeuner chez Square Diner, puis café à The Uncommons.",
+  "Jour 2 : bagel chez Best Bagel & Coffee, visite de The Morgan Library & Museum, déjeuner chez Dos Caminos, après-midi libre avec une pause chez Xing Fu Tang, dîner à Beer Authority.",
+  "Jour 3 : visite du Rubin Museum of Art le matin, déjeuner chez Shake Shack ou Chat n Chew, puis dîner barbecue à Route 66 Smokehouse pour clore le séjour."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées moins fréquentés, qui aiment alterner visites culturelles et bonnes adresses de restauration décontractée.",
+ "date": "2026-12-18T21:05:21Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Olympia compte environ 55 700 habitants et se découvre à pied ou à vélo, entre musées, parcs et berges. Les faits disponibles permettent de dresser une liste de lieux variés, des musées aux sentiers de nature en passant par les chutes de Tumwater.",
+ "pourquoi": [
+  "La ville propose une belle variété de parcs, comme le Garfield Nature Trail, le Mission Creek Nature Park ou le Park of the Seven Oars.",
+  "Les musées sont nombreux et thématiques : le Puget Sound Estuarium, le Hands On Children's Museum, le L.O.T.T. W.E.T Center, ainsi que les maisons-musées Henderson House et Crosby House.",
+  "Les abords de l'eau sont bien représentés, avec l'East Bay Waterfront Park, l'East Bay Viewpoint et le Capitol Lake Interpretive Center.",
+  "Le Brewery Park at Tumwater Falls et le Tumwater Historical Park permettent de relier nature et histoire locale sur un même après-midi.",
+  "Les options de restauration sont variées, des cafés aux restaurants de barbecue, de cuisine vietnamienne ou cubaine."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur : plusieurs parcs et musées se situent autour d'Eastbay, de Tumwater ou du lac Capitol, ce qui évite les allers-retours.",
+  "Le Hands On Children's Museum convient surtout aux familles avec de jeunes enfants, si l'on se fie à son nom et à sa catégorie.",
+  "Plusieurs entrées de la liste portent le même nom, comme Heritage Park, McDonald's ou Starbucks : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Pour une matinée tranquille, privilégiez les sentiers et les petits parcs comme Woodruff Park ou Sunrise Park avant de passer au centre-ville.",
+  "Pour un dîner avec une ambiance de restaurant, Tugboat Annie's et Anthony's HomePort Olympia sont cités parmi les adresses à fruits de mer.",
+  "Si vous cherchez un vrai repas de barbecue, Southbay Dickerson's Low/Slow BBQ figure dans la liste comme spécialiste du brisket, du porc et du poulet.",
+  "Pour un petit-déjeuner plus copieux, IHOP est mentionné comme adresse spécialisée dans les pancakes et les breakfasts.",
+  "Les musées de maisons, Henderson House et Crosby House, se visitent bien en fin de matinée, après un premier passage dans un parc voisin."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les adresses des doublons de la liste (Heritage Park apparaît à trois reprises) avant de partir, au risque de vous rendre au mauvais endroit.",
+  "Ne pas prévoir de repas au Pho Na ou au Mi Luna sans vérifier au préalable leurs horaires, qui ne figurent pas dans les données disponibles.",
+  "Éviter de tout concentrer en une seule journée : la liste de parcs est longue et mérite de l'espace pour flâner.",
+  "Ne pas compter uniquement sur les chaînes de restauration rapide : plusieurs adresses indépendantes offrent une cuisine plus typée."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Olympia, donc aucune recommandation de saison ne peut être fondée sur des données vérifiées ici. Consultez une source météorologique officielle pour la période envisagée, notamment pour organiser les sentiers et les activités en plein air.",
+ "un_jour": [
+  "Matin : visite du Puget Sound Estuarium, musée consacré à l'estuaire.",
+  "Midi : pause au Johnny Coffee ou au Panera Bread pour un déjeuner simple.",
+  "Après-midi : promenade au Brewery Park at Tumwater Falls, puis visite du Tumwater Historical Park.",
+  "Fin de journée : passage à l'East Bay Waterfront Park avant le dîner.",
+  "Soir : dîner au Tugboat Annie's ou au Southbay Dickerson's Low/Slow BBQ."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Matinée au Hands On Children's Museum, après-midi au L.O.T.T. W.E.T Center, puis visite des maisons-musées Henderson House et Crosby House, et dîner au Cascadia Grill.",
+  "Jour 2 : parcs et eau. Matinée au Capitol Lake Interpretive Center, puis East Bay Viewpoint et Park of the Seven Oars. Après-midi au Garfield Nature Trail et au Isthmus Park, et dîner au Anthony's Hearthfire Grill.",
+  "Jour 3 : nature et histoire. Matinée au Mission Creek Nature Park et au Overlook Point Park, après-midi au Tumwater Historical Park et au Brewery Park at Tumwater Falls, avec un dernier repas au Pho Na."
+ ],
+ "pour_qui": "Ce séjour convient aux familles, aux amateurs de promenades dans les parcs et aux voyageurs qui aiment alterner musées et nature sans programme trop chargé.",
+ "date": "2026-12-18T21:13:46Z",
+ "modele": "claude-haiku-5-5"
+}

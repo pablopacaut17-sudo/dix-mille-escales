@@ -1,0 +1,42 @@
+{
+ "avertissement": "Les faits fournis indiquent la ville « Douane », mais tous les lieux cités sont situés à Nabeul (Tunisie). Le guide ci-dessous s'appuie sur ces lieux : vérifiez le nom de la ville avant publication. Aucune normale climatique n'étant fournie, la rubrique « quand partir » reste à compléter.",
+ "accroche": "Nabeul réunit sur un même parcours une corniche, des plages, des monuments et un musée. Ce guide ne présente que les lieux recensés dans les faits, avec les cafés et restaurants qui les accompagnent.",
+ "pourquoi": [
+  "La Corniche de Nabeul et les plages Loued et Sidi Slimane permettent de passer du temps au bord de l'eau.",
+  "Le Nabeul Museum et les monuments La Jarre, Ibn Khaldoun et Les Oranges donnent un aperçu de la ville à pied.",
+  "Les jardins des hôtels Caribbean World Nabeul et Club Riadh offrent des espaces verts pour se reposer.",
+  "La présence de nombreux cafés et restaurants, de la cuisine locale à la pizzeria, facilite les pauses entre deux visites."
+ ],
+ "conseils": [
+  "Pour un repas de cuisine locale, le Rastaurant Dhiya est répertorié dans cette catégorie.",
+  "Twins propose pizza et cuisine régionale, pratique si les membres d'un groupe ont des envies différentes.",
+  "Pour un déjeuner rapide, Point G crêpes et gaufres et Pepitos sont référencés en restauration rapide.",
+  "La Pampa est indiquée pour les glaces, utile en fin de promenade sur la Corniche.",
+  "Les plages Loued et Sidi Slimane se combinent bien avec la Corniche dans une même après-midi.",
+  "Les hôtels à jardin peuvent servir de point de repos, mais renseignez-vous sur leurs conditions d'accès avant de venir.",
+  "Le nom « Buvette » apparaît deux fois dans la liste, et « La Jarre » est référencé comme monument et comme mémorial : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Plusieurs cafés sont listés à Nabeul, dont le Café Panorama et le Café Mosaique : choisissez-en un en fonction de l'endroit où vous vous trouvez."
+ ],
+ "a_eviter": [
+  "Enchaîner les cafés sans prévoir de repas : la plupart des établissements listés relèvent de la catégorie café.",
+  "Confondre les deux entrées « La Jarre » (monument et mémorial) ou les deux « Buvette » sans vérifier leur localisation.",
+  "Organiser la visite sans avoir vérifié horaires et tarifs, qui ne figurent pas dans les faits fournis.",
+  "Se fier au seul nom « Douane » pour localiser les lieux, alors que ceux-ci sont situés à Nabeul."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour cette ville, et il n'est donc pas possible de recommander une saison à partir de ces données. Cette rubrique doit être complétée à partir de sources météorologiques vérifiées avant publication.",
+ "un_jour": [
+  "Matin : visite du Nabeul Museum.",
+  "Fin de matinée : le monument La Jarre, puis le monument Ibn Khaldoun.",
+  "Midi : déjeuner au Rastaurant Dhiya ou chez Twins.",
+  "Après-midi : promenade sur la Corniche de Nabeul, puis baignade ou détente à la plage Loued.",
+  "Fin de journée : pause au Café Panorama, puis découverte du site Sidi Slimane."
+ ],
+ "trois_jours": [
+  "jour 1 : Nabeul Museum, monuments La Jarre (monument et mémorial) et Ibn Khaldoun, déjeuner au Rastaurant Dhiya.",
+  "jour 2 : Corniche de Nabeul, plage Loued, site Sidi Slimane, glace à La Pampa, dîner chez Twins.",
+  "jour 3 : monument Les Oranges, site أنا أحب نابل, détente dans le jardin de l'Hôtel Club Riadh, pause au Café Mosaique et goûter chez Point G crêpes et gaufres."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine et de bord de mer, qui aime alterner visites à pied et pauses dans les cafés et restaurants.",
+ "date": "2026-12-18T21:08:38Z",
+ "modele": "claude-haiku-5-5"
+}

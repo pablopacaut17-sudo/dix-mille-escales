@@ -1,0 +1,42 @@
+{
+ "accroche": "Avec environ 31 600 habitants, Sosnovoborsk est une ville à taille humaine, loin des grandes métropoles. Un parc, un mémorial et quelques adresses où s'attabler suffisent à composer une escale calme et attentive.",
+ "pourquoi": [
+  "Avec environ 31 600 habitants, Sosnovoborsk offre un rythme tranquille, à l'écart de l'agitation des grandes villes.",
+  "Le parc Белкин дом (Parc) se prête à une promenade pour découvrir le quotidien local.",
+  "Le mémorial Стела Победы (Mémorial) est un lieu de recueillement qui se visite à son propre rythme.",
+  "Les trois adresses retenues couvrent des registres variés, de la restauration rapide à la cuisine régionale, ce qui permet de varier les repas.",
+  "Parc et mémorial sont des sites distincts, ce qui permet de composer une journée courte mais complète."
+ ],
+ "conseils": [
+  "Notez les noms en cyrillique (Белкин дом, Стела Победы, ЧебурекМи, Green Green, Арго) : c'est le moyen le plus sûr de les montrer à un chauffeur ou de les retrouver sur une carte.",
+  "Les horaires ne figurant pas dans les informations disponibles, vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Téléchargez une carte hors ligne avant de partir, car les repères sont peu nombreux et la connexion peut être aléatoire.",
+  "Pour un repas rapide, ЧебурекМи combine restauration rapide et café, ce qui le rend adapté à une pause entre deux visites.",
+  "Arго propose une cuisine régionale : l'occasion de goûter aux plats du cru plutôt qu'à une carte standardisée.",
+  "Green Green est un café : idéal pour une pause en fin de matinée ou d'après-midi.",
+  "Un guide de conversation ou une application de traduction vous aidera à lire les menus, rédigés en cyrillique.",
+  "Avant de commander, demandez les moyens de paiement acceptés et gardez un peu de monnaie."
+ ],
+ "a_eviter": [
+  "Ne pas noter les noms en cyrillique : sans eux, il devient difficile de retrouver les lieux ou de se faire comprendre.",
+  "Se fier à des horaires supposés sans les vérifier, car les informations disponibles ne les précisent pas.",
+  "Prévoir un programme trop chargé : deux sites et quelques adresses se parcourent sans précipitation.",
+  "S'attendre à une offre touristique très développée : les informations disponibles décrivent un nombre limité de sites et d'adresses.",
+  "Se déplacer sans itinéraire repéré à l'avance, les repères étant peu nombreux."
+ ],
+ "quand_partir": "Les données dont je dispose ne comportent pas de normales climatiques pour Sosnovoborsk, je préfère donc ne pas avancer de période précise. Avant de fixer vos dates, consultez les moyennes mensuelles de températures et de précipitations, et choisissez une saison qui vous permettra de profiter du parc et du mémorial en plein air.",
+ "un_jour": [
+  "Matinée : promenade au parc Белкин дом (Parc), pour commencer la journée en douceur.",
+  "Mi-journée : déjeuner rapide à ЧебурекМи, restauration rapide et café.",
+  "Après-midi : visite du mémorial Стела Победы (Mémorial), à consacrer au recueillement.",
+  "Fin de journée : pause au café Green Green, puis dîner à Арго pour la cuisine régionale."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du parc Белкин дом (Parc) le matin, puis déjeuner à ЧебурекМи l'après-midi, avec une promenade libre dans la ville.",
+  "jour 2 : visite du mémorial Стела Победы (Mémorial) à votre rythme, suivie d'un dîner à Арго pour goûter à la cuisine régionale.",
+  "jour 3 : retour sur les lieux qui vous ont plu, pause au café Green Green et temps libre pour flâner sans programme fixe."
+ ],
+ "pour_qui": "Ce voyage convient surtout aux voyageurs curieux qui apprécient les villes de taille modeste, les lieux de mémoire et les cafés où observer la vie locale.",
+ "date": "2026-12-18T22:02:05Z",
+ "modele": "claude-haiku-5-5"
+}

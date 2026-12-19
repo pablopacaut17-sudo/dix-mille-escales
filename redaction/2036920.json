@@ -1,0 +1,41 @@
+{
+ "accroche": "Hengshan est une ville chinoise de taille moyenne, avec environ 165 000 habitants, où la vie se lit surtout dans ses restaurants de quartier. Le parc national minier et une cuisine très variée (raviolis, nouilles, hotpot, agneau) en font une étape à prendre à pied, sans programme trop serré.",
+ "pourquoi": [
+  "Le Parc national minier (国家矿山公园) est le seul site identifié dans nos données, et il offre une visite à part de la ville.",
+  "La cuisine locale est riche : les noms des enseignes laissent deviner des spécialités de nouilles, de raviolis, de pains farcis et de plats mijotés.",
+  "Il y a beaucoup d'adresses différentes pour une ville de cette taille, ce qui permet de manger chaque jour dans un endroit nouveau.",
+  "Hengshan se visite hors des circuits touristiques habituels, avec un rythme de ville chinoise ordinaire."
+ ],
+ "conseils": [
+  "Nos données ne donnent aucune adresse : emportez le nom des lieux en caractères chinois (国家矿山公园, 尹家羊汤, etc.) pour le montrer à un chauffeur ou à un passant.",
+  "Les enseignes ne sont données qu'en chinois ; si vous ne lisez pas les caractères, comptez sur une application de traduction à l'image pour lire les menus.",
+  "Le nom « 饺子馆 » indique une maison spécialisée en raviolis : c'est un bon choix pour un déjeuner simple et rapide.",
+  "Pour les nouilles, plusieurs enseignes mentionnent le couteau (刀削面) : ce sont des nouilles taillées au couteau directement dans la casserole, à goûter au moins une fois.",
+  "Les restaurants « 羊蝎子 » et « 尹家羊汤 » proposent de l'agneau, plat plus copieux qui convient mieux au dîner qu'au petit-déjeuner.",
+  "Pour un repas en groupe, les enseignes de hotpot (荣顺火锅) et de plats en cocotte (铁锅炖, 象牙山庄) se prêtent bien à un partage.",
+  "Nos données ne mentionnent ni horaires, ni tarifs, ni jours de fermeture : vérifiez-les sur place avant de vous déplacer, en particulier pour le parc.",
+  "Les noms de restaurants ne donnent pas de fourchette de prix : prévoyez de demander le tarif au moment de la commande, surtout pour les plats de viande en grande portion."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à une carte sans caractères chinois : sans le nom écrit en chinois, il sera difficile de trouver une adresse ou de demander son chemin.",
+  "Partir sans avoir vérifié les horaires du parc, faute d'information fiable dans nos données.",
+  "Concentrer tous ses repas dans une seule enseigne : la ville offre une grande variété de spécialités, mieux vaut en tester plusieurs.",
+  "Commander une grande portion d'agneau ou de hotpot sans en demander la taille : les plats partagés se servent souvent en quantité généreuse."
+ ],
+ "quand_partir": "Nos données ne contiennent pas de normales climatiques pour Hengshan, donc nous ne pouvons pas recommander de saison précise. Pour choisir vos dates, consultez les statistiques météo officielles de la région avant de réserver, en particulier si vous voulez passer une partie de la journée dans le parc.",
+ "un_jour": [
+  "Matin : visite du Parc national minier (国家矿山公园), le lieu le plus identifié de la ville, en prévoyant de vérifier ses horaires au préalable.",
+  "Déjeuner : raviolis dans une maison spécialisée comme 喜春园饺子馆 ou 原味鲜大馅包子铺 pour les grandes farces de pain.",
+  "Après-midi : pause et promenade dans la ville, en profitant du rythme calme d'une ville de taille moyenne.",
+  "Dîner : agneau à 尹家羊汤 ou 羊蝎子, plats à partager en fin de journée.",
+  "Fin de soirée : un dernier arrêt à 糖记营养粥铺 pour un bol de porridge simple avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier repas à 裕金香林家刀削面麻辣烫 ou 一元大串刀削面过桥米线, pour goûter les nouilles locales dès le début.",
+  "Jour 2 : visite du Parc national minier (国家矿山公园) le matin, puis déjeuner au 鑫香园菜馆 ou au 祥和居美食, et soirée en hotpot à 荣顺火锅.",
+  "Jour 3 : petit-déjeuner à 姜记凉皮 ou 包如意粥铺, puis retour sur les adresses préférées (raviolis, buns, agneau) avant le départ."
+ ],
+ "pour_qui": "Hengshan conviendra surtout au voyageur curieux de cuisine chinoise du quotidien, qui accepte de se débrouiller sans guide en français et de manger dans des restaurants simples.",
+ "date": "2026-12-18T20:26:50Z",
+ "modele": "claude-haiku-5-5"
+}

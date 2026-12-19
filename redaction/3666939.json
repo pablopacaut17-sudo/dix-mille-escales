@@ -1,0 +1,41 @@
+{
+ "accroche": "Santiago de Tolú est une ville colombienne d'environ 27 000 habitants, à taille humaine, où l'on peut circuler à pied entre ses parcs et ses adresses de restauration. Elle se prête à une escale tranquille, ponctuée de bonnes tables régionales.",
+ "pourquoi": [
+  "Trois parcs à découvrir à pied, dont la Plaza Pedro de Heredia et le Parque de las Colombinas, pour une flânerie en plein air.",
+  "Une ville de taille modeste, à l'échelle d'une escale paisible plutôt que d'une visite de grande métropole.",
+  "Une cuisine typique, avec le restaurant Comida Típica, pour goûter la cuisine régionale.",
+  "Une liste variée d'adresses, des restaurants aux glaciers, pour compléter une journée de visite.",
+  "Un point de départ simple pour qui souhaite découvrir le quotidien d'une ville colombienne moins fréquentée."
+ ],
+ "conseils": [
+  "Organisez votre visite autour des parcs, qui sont les principaux lieux à voir dans les données disponibles.",
+  "Commencez la journée tôt pour profiter des parcs avant la chaleur de la mi-journée, et adaptez votre programme à la météo du moment.",
+  "Réservez le déjeuner au Comida Típica si vous voulez goûter une cuisine régionale plutôt qu'un plat standard.",
+  "Prévoyez une pause glacée à Era de Hielo entre deux visites de parcs.",
+  "Comparez les adresses de la liste (La Red, La 15, Waikiki, Brazza, Palmareto, Restaurante el Montañero) selon l'envie du moment, de l'ambiance au type de cuisine.",
+  "Vérifiez les horaires et l'ouverture des restaurants et des parcs sur place, car ces informations ne figurent pas dans nos données.",
+  "Renseignez-vous localement sur les moyens de déplacement entre les différents lieux, ces détails n'étant pas documentés ici.",
+  "Gardez un peu de liquide pour vos achats et dépenses courantes, en attendant de confirmer les modes de paiement acceptés."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule demi-journée : mieux vaut laisser du temps pour les pauses dans les parcs et les repas.",
+  "Arriver sans vérifier les horaires des restaurants et des lieux, faute de les avoir consultés à l'avance.",
+  "Se limiter à un seul restaurant : la liste offre des styles variés qui méritent d'être comparés.",
+  "Négliger la cuisine régionale au profit de choix plus habituels, alors que le Comida Típica est l'une des adresses les plus caractéristiques."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies dans les données disponibles, nous ne pouvons donc pas recommander une période précise. Consultez les prévisions locales avant votre départ, en particulier pour organiser les visites de parcs en plein air.",
+ "un_jour": [
+  "Matin : promenade au Parque de las Colombinas, puis Plaza Pedro de Heredia.",
+  "Midi : déjeuner au Comida Típica pour goûter la cuisine régionale.",
+  "Après-midi : visite du Parque Tolcemento.",
+  "Fin de journée : pause glacée à Era de Hielo."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des trois parcs, Parque de las Colombinas, Plaza Pedro de Heredia et Parque Tolcemento, à votre rythme.",
+  "Jour 2 : journée gourmande, avec le Comida Típica à midi, puis une adresse au choix parmi La Red, La 15 ou Brazza le soir.",
+  "Jour 3 : temps libre pour revenir dans un parc préféré, goûter Palmareto ou Restaurante el Montañero, et finir par une glace à Era de Hielo."
+ ],
+ "pour_qui": "Ce voyageur qui aime flâner à pied dans une ville de taille modeste, découvrir la cuisine locale et prendre le temps dans des espaces verts.",
+ "date": "2026-12-18T22:18:04Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Guaíra compte un peu plus de 33 000 habitants et se découvre à pied, au fil de ses parcs et espaces publics. C'est une escale à l'échelle humaine, où l'on prend le temps de s'arrêter.",
+ "pourquoi": [
+  "Les espaces verts sont le principal atout recensé ici : quatre lieux identifiés, tous classés comme parcs.",
+  "La Praça João XXIII permet de commencer la visite simplement, sans itinéraire compliqué.",
+  "Le Canteiro et le Modulo prolongent cette découverte de la verdure urbaine, chacun avec son caractère propre.",
+  "Le Ginasio Esportivo ajoute une dimension sportive à la visite, pour qui souhaite voir la ville en mouvement.",
+  "La taille modeste de la ville permet de voir plusieurs lieux sans rythme pressé."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des parcs et du gymnase avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Le Canteiro apparaît à plusieurs reprises dans les sources : il s'agit d'un seul lieu, à ne compter qu'une fois dans votre programme.",
+  "Commencez par la Praça João XXIII pour vous repérer avant de rejoindre les autres lieux.",
+  "Prévoyez de l'eau et une protection solaire pour vos balades dans les parcs, surtout en journée.",
+  "Renseignez-vous sur place, auprès de l'office de tourisme ou de la mairie, sur les événements en cours.",
+  "Si vous disposez de peu de temps, concentrez-vous sur les parcs, qui constituent l'essentiel de ce qui est recensé.",
+  "Gardez une marge de temps pour vos déplacements entre les lieux plutôt que de fixer des horaires serrés.",
+  "Notez à l'avance les adresses précises des lieux que vous souhaitez visiter, car nous ne les avons pas dans nos informations.",
+  "Quelques mots de portugais faciliteront les échanges, la langue officielle étant le portugais."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires : aucune information d'ouverture n'est disponible ici.",
+  "Compter le Canteiro trois fois dans votre itinéraire, comme le suggèrent les données : c'est un doublon.",
+  "Organiser une journée trop chargée : la liste des lieux est courte, mieux vaut prendre le temps.",
+  "Négliger la protection solaire lors des promenades en plein air dans les parcs."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Guaíra, nous ne pouvons donc pas recommander une période précise. Consultez un service météorologique officiel du Brésil avant de réserver, afin de connaître les températures et les précipitations moyennes mois par mois.",
+ "un_jour": [
+  "Matin : commencez par la Praça João XXIII pour une première promenade.",
+  "Fin de matinée : rejoignez le Canteiro et prenez le temps d'y flâner.",
+  "Après-midi : poursuivez vers le Modulo.",
+  "Fin d'après-midi : terminez au Ginasio Esportivo."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville autour de la Praça João XXIII, puis visite du Canteiro.",
+  "Jour 2 : le Modulo et ses abords, à votre rythme.",
+  "Jour 3 : le Ginasio Esportivo, puis retour vers vos lieux préférés pour une dernière balade."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de petites villes brésiliennes, qui aime flâner dans les parcs et découvrir un lieu sans attente d'attractions spectaculaires.",
+ "date": "2026-12-18T21:56:34Z",
+ "modele": "claude-haiku-5-5"
+}

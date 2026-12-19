@@ -1,0 +1,43 @@
+{
+ "accroche": "Pindamonhangaba est une ville de l'État de São Paulo, à 146 kilomètres de la capitale, où l'on passe au rythme des places ombragées et des musées de centre-ville. Elle sert aussi de porte d'entrée vers Campos do Jordão, à une cinquantaine de kilomètres.",
+ "pourquoi": [
+  "Le centre compte un grand nombre de petites places, dont la Praça Barão Homem de Mello et la Praça Dom Pedro II, qui se parcourent facilement à pied.",
+  "Le Museu Histórico e Pedagógico Dom Pedro I e Dona Leopoldina et le Palacete 10 de Julho offrent une approche de l'histoire locale.",
+  "Le Bosque da Princesa, le Parque da Cidade et l'Área de Preservação Ambiental permettent de sortir de la ville et de marcher dans la nature.",
+  "Les prix sont sensiblement plus bas qu'en France : l'indice fourni est de 0,597, soit environ 60 % du niveau français.",
+  "La ville est reliée à Campos do Jordão par la Rodovia Floriano Rodrigues Pinheiro ou par l'Estrada de Ferro Campos do Jordão, dont le point ferroviaire le plus élevé du Brésil se situe à 1 743 mètres d'altitude."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied entre les places du centre, qui sont nombreuses et rapprochées.",
+  "Vérifiez les horaires d'ouverture des musées sur place, car les faits disponibles ne les précisent pas.",
+  "Pour Campos do Jordão, comparez le train et la route : la gare de l'Estrada de Ferro est un point d'intérêt en soi, tandis que la Rodovia Floriano Rodrigues Pinheiro est la voie directe.",
+  "Si vous visitez entre janvier et mars, emportez un imperméable : ce sont les mois les plus pluvieux, avec jusqu'à 226 mm en janvier.",
+  "Emportez de bons vêtements légers pour la saison chaude, les températures maximales moyennes dépassant 26 °C d'octobre à mars.",
+  "Pour un repas rapide, la Lanchonete Lee propose burgers et sandwichs, et Spoleto propose de la cuisine italienne en restauration rapide.",
+  "Pour goûter la cuisine régionale, Boteco do David et le restaurant regional sont cités parmi les adresses où la cuisine locale est servie.",
+  "Si vous aimez la pizza, Pizzamonhangaba et Pizzaria Giardino figurent parmi les adresses proposées.",
+  "Le Bar do João est une bonne étape pour un verre le soir, et la Casa Saint Pierre est répertoriée comme bar."
+ ],
+ "a_eviter": [
+  "Sous-estimer la distance avec São Paulo : elle est d'environ 146 kilomètres, ce qui impose de prévoir du temps de route.",
+  "Prévoir une excursion à Campos do Jordão sans vérifier au préalable la voie de transport choisie, car les deux options ont des itinéraires différents.",
+  "Visiter en pleine saison des pluies sans prévoir de plan B pour les visites en plein air.",
+  "Compter sur les horaires sans les vérifier : ils ne figurent pas dans les informations disponibles.",
+  "Chercher des restaurants internationaux en grand nombre : la liste disponible reste modeste et centrée sur la pizza, les burgers et la cuisine régionale."
+ ],
+ "quand_partir": "De mai à août, les pluies sont nettement plus faibles, avec 34 à 59 mm par mois, et les températures maximales moyennes restent autour de 22 à 25 °C. Entre octobre et décembre, il fait plus chaud, avec des maximales de 26 à 28 °C, mais les pluies reprennent, surtout en décembre (191 mm).",
+ "un_jour": [
+  "Matinée : visite du Museu Histórico e Pedagógico Dom Pedro I e Dona Leopoldina, puis du Palacete 10 de Julho.",
+  "Mi-journée : pause sur la Praça Barão Homem de Mello, puis déjeuner au Boteco do David pour la cuisine régionale.",
+  "Après-midi : promenade au Bosque da Princesa ou au Parque da Cidade.",
+  "Fin de journée : verre au Bar do João, puis dîner à la Pizzaria Giardino ou au Saori Sushi."
+ ],
+ "trois_jours": [
+  "jour 1 : centre historique, avec le Museu Histórico e Pedagógico Dom Pedro I e Dona Leopoldina, le Palacete 10 de Julho, la Praça Dom Pedro II et la Praça Barão Homem de Mello, puis dîner au Boteco do David.",
+  "jour 2 : nature et quartiers, avec le Bosque da Princesa, le Parque da Cidade, l'Área de Preservação Ambiental et les places Praça Monsenhor Marcondes et Praça Dona Emília, puis une soirée au Bar do João.",
+  "jour 3 : excursion à Campos do Jordão, située à environ 50 kilomètres, via la Rodovia Floriano Rodrigues Pinheiro ou l'Estrada de Ferro Campos do Jordão, avec retour à Pindamonhangaba pour dîner à la Casa Saint Pierre ou au Restaurante Vitória."
+ ],
+ "pour_qui": "Ce voyageur curieux d'histoire locale, de promenades en plein air et de découvertes hors des circuits touristiques, qui souhaite combiner une ville tranquille avec une excursion vers la montagne, appréciera le plus Pindamonhangaba.",
+ "date": "2026-12-19T03:12:15Z",
+ "modele": "claude-haiku-5-5"
+}

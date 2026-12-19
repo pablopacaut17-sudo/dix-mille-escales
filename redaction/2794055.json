@@ -1,0 +1,41 @@
+{
+ "accroche": "Kortrijk, ville flamande d'un peu moins de 74 000 habitants, se découvre à pied entre musées, églises, parcs et châteaux. Ses nombreux mémoriaux rappellent un passé marqué par les conflits, et sa table va des restaurants thaïs et chinois à la friture de quartier.",
+ "pourquoi": [
+  "Une ville à taille humaine, où églises, musées et parcs se succèdent sans longs trajets.",
+  "Une offre muséale variée, avec Texture Kortrijk, Abby Kortrijk, Kortrijk 1302 et le Kijkwoning.",
+  "Un réseau de parcs et de jardins, du Kasteelpark à la Vlindertuin en passant par la Rozentuin internationale.",
+  "Des châteaux en nombre, comme le Kasteel 't Hooghe, le Hoog Mosscher ou le Castle of Marke, à découvrir au fil d'une journée.",
+  "Une présence mémorielle marquée, des monuments de 1914-1918 et 1940-1945 au Mémorial Terre-Neuvien."
+ ],
+ "conseils": [
+  "Réservez du temps pour les parcs : le Kasteelpark, le Casinotuin et le Vlaskouter se prêtent à une pause entre deux visites, et les jardins (Rozentuin, Vlindertuin) offrent une alternative plus calme.",
+  "Plusieurs châteaux et parcs de la liste sont répartis sur la commune : prévoyez vos trajets à l'avance plutôt que de tout concentrer en centre-ville.",
+  "Pour un café, IzyCoffee et Viva Sara Kaffee sont les adresses à retenir.",
+  "Pour un repas rapide, Bocadillos propose sandwichs, wraps et salades, et Bossuwé 't Hoge la friture.",
+  "Pour un repas plus posé, Amadeus réunit cuisine régionale, française et fruits de mer, tandis que Basta! propose une carte méditerranéenne.",
+  "Si vous cherchez la cuisine asiatique, Thai Lin, Dynasty Ocho, Oriental et Bowls Asian Cuisine figurent parmi les options citées.",
+  "Les deux anciens sites vicinaux, le dépôt et la station de Doorniksewijk, intéresseront ceux qui aiment le patrimoine ferroviaire local.",
+  "Vérifiez les horaires des musées, églises et parcs avant de partir : les informations disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Ne pas se limiter aux enseignes de restauration rapide : la liste propose aussi des restaurants plus étoffés, comme Amadeus ou Pastaciutta.",
+  "Ne pas sous-estimer la dispersion des sites : châteaux et parcs sont éloignés les uns des autres, ce qui demande d'anticiper les déplacements.",
+  "Ne pas arriver sans avoir vérifié les horaires des lieux de culte et des musées.",
+  "Ne pas traverser les mémoriaux en passant : nombre d'entre eux sont dédiés aux soldats tombés et méritent un arrêt recueilli."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Kortrijk, je ne peux donc pas recommander une saison en m'appuyant sur des données. Comme une part importante de l'offre repose sur les parcs et les jardins, vérifiez avant de partir leurs conditions d'accès et leurs horaires selon la période choisie.",
+ "un_jour": [
+  "Matin : visite de la Sint-Maartenskerk, puis du musée Texture Kortrijk.",
+  "Midi : déjeuner rapide à Bocadillos, ou plus posé chez Amadeus.",
+  "Après-midi : promenade au Kasteelpark et au Casinotuin, puis arrêt à l'Internationale Rozentuin.",
+  "Fin de journée : passage aux mémoriaux Groeningepoort et Gesneuvelden 1914-1918 / 1940-1945, avant de dîner chez Thai Lin ou Dynasty Ocho."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et musées. Visite de Texture Kortrijk, Abby Kortrijk, Kortrijk 1302 et du Kijkwoning, avec la Sint-Maartenskerk. Dîner chez Basta!.",
+  "Jour 2 : parcs et châteaux. Kasteelpark, Kasteel 't Hooghe, Casinotuin, Vlaskouter et Hoog Mosscher. Dîner à la Pizzeria Ristorante l'Osteria.",
+  "Jour 3 : mémoire et patrimoine. Mémorial Terre-Neuvien, 36th (Ulster) Division, monument au roi Léopold III, monument à la reine Astrid, puis les anciens sites vicinaux et la Vlindertuin. Déjeuner chez Bavet, dîner chez Oriental."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de patrimoine et de nature, qui aime alterner visites tranquilles et tables variées.",
+ "date": "2026-12-18T20:56:10Z",
+ "modele": "claude-haiku-5-5"
+}

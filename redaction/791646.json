@@ -1,0 +1,42 @@
+{
+ "accroche": "Gjakovë, ville d'environ 94 000 habitants au Kosovo, rassemble des maisons traditionnelles, plusieurs tours-résidences (kulla) et des mémoriaux liés à la guerre de 1999. Elle se découvre à pied, entre musées, parcs et cafés.",
+ "pourquoi": [
+  "Les kulla, ces tours-résidences dont les faits citent la Kulla de Sylejman Vokshi, la Kulla de Koshit ou la Kulla de Currit, donnent une idée de l'architecture domestique de la région.",
+  "Le Muzeu Etnografik et le Muzeu i Zejtarisë permettent de compléter la visite par une approche de la vie quotidienne et des métiers locaux.",
+  "La ville compte un nombre notable de mémoriaux, comme le Lapidari i Lidhjes së Prizrenit, l'Eshtnorja e Qytetit ou le Kompleksi Memorial i Martirëve në Mejë, qui témoignent de son histoire récente.",
+  "Les parcs (Parku i Qytetit, Parku i Lirisë, Parku i Shkugzës) et la réserve naturelle de Shkugëza offrent des espaces de promenade en dehors du centre.",
+  "Le Kodra e Çabratit, un sommet, et l'Ottoman Bridge ajoutent une dimension paysagère et historique à la visite."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en albanais ; noter le nom local avant de partir facilite les demandes de direction, car les graphies varient parfois selon les sources.",
+  "Plusieurs entrées de la liste apparaissent deux fois ou sous deux catégories (Kulla e Avdullah Pashë Drenit, Parku i Qytetit, Parku i Lirisë) : vérifiez sur place qu'il s'agit bien du même site avant de planifier votre parcours.",
+  "Le Museum de la maison traditionnelle de la famille Qerkezi, daté de 1999 dans son intitulé, est l'un des lieux à privilégier pour comprendre l'habitat local.",
+  "Prévoyez de combiner les monuments du centre avec les parcs : les distances entre eux ne sont pas indiquées dans les faits, mais la ville se parcourt à pied pour la plupart des sites listés.",
+  "Pour manger, la liste compte à la fois des restaurants de cuisine régionale (Taverna PUKA, Hani i Haraçisë, Pishat) et des établissements plus internationaux comme Restaurant La Villa.",
+  "Les cafés sont nombreux et variés, de Arianit's Cafe à Hana's, qui propose gâteaux, gaufres et pancakes : une bonne pause entre deux visites.",
+  "Pour une option rapide, 145 të lirë propose de la restauration rapide et des kebabs, et Saranda Grill des grillades et burgers.",
+  "Les sites de plein air (parcs, Shkugëza, Kodra e Çabratit) demandent de consulter la météo locale le jour même, les faits ne donnant pas d'horaires ni de conditions d'accès."
+ ],
+ "a_eviter": [
+  "Ne pas se contenter du centre : les mémoriaux et la réserve de Shkugëza sont dispersés et méritent une demi-journée à part.",
+  "Ne pas partir sans nom local ni carte, car la signalisation et les noms dans les faits sont principalement en albanais.",
+  "Ne pas supposer que tous les sites sont ouverts en permanence : aucun horaire n'étant fourni, vérifiez avant de vous déplacer.",
+  "Ne pas oublier de réserver ou de vérifier l'ouverture d'un restaurant à l'avance si vous prévoyez un repas dans un établissement précis."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent pas de normales climatiques pour Gjakovë, je ne peux donc pas fonder de conseil saisonnier sur des chiffres. Les sites de plein air (parcs, réserve de Shkugëza, sommet de Kodra e Çabratit) se visitent naturellement plus facilement par temps sec, et il est prudent de consulter les prévisions locales juste avant le départ.",
+ "un_jour": [
+  "Matin : visite de la Kulla e Sylejman Vokshit puis de la Kulla e Avdullah Pashë Drenit.",
+  "Midi : déjeuner à la Taverna PUKA ou au Hani i Haraçisë, deux adresses de cuisine régionale.",
+  "Début d'après-midi : Muzeu Etnografik, puis Shtëpia Tradicionale e Familjes Qerkezi.",
+  "Fin d'après-midi : promenade au Parku i Qytetit et pause au Hana's.",
+  "Soirée : dîner au Restaurant Kulla, qui propose cuisine locale et régionale."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et musées : Muzeu Etnografik, Muzeu i Zejtarisë, Kulla e Avdullah Pashë Drenit, Kulla e Sylejman Vokshit, puis Sahatkulla et la Xhamia e Hadum Agës. Déjeuner à Pishat et dîner au Restaurant Relax.",
+  "Jour 2 : parcs et nature : Parku i Lirisë, Parku i Shkugzës, Shkugeza (réserve naturelle) et Shkugëza Premium pour le repas. Pause café à Arianit's Cafe ou Deep Bar en fin de journée.",
+  "Jour 3 : mémoire et paysage : Lapidari i Lidhjes së Prizrenit, Eshtnorja e Qytetit, Kompleksi Memorial i Martirëve në Mejë, Ottoman Bridge, Ura e Tabakve, puis Kodra e Çabratit pour la vue. Dîner à Te Garazhat ou au Restaurant La Villa."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire récente, d'architecture traditionnelle et de villes moins fréquentées, qui aime alterner visites culturelles, promenades et pauses dans les cafés.",
+ "date": "2026-12-18T20:44:28Z",
+ "modele": "claude-haiku-5-5"
+}

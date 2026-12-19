@@ -1,0 +1,42 @@
+{
+ "accroche": "Dunhua est une ville-district de la province du Jilin, dans le nord-est de la Chine, rattachée à la préfecture autonome coréenne de Yanbian. On la découvre à pied, d'une place à l'autre et d'un parc à l'autre, au rythme de sa vie locale.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec près de 150 000 habitants, où l'on circule sans se presser.",
+  "Une quinzaine d'espaces verts et de places à parcourir, du monument 万众一心 aux parcs riverains.",
+  "Un parc linéaire en bordure de rivière, le 江滨带状公园, idéal pour une promenade sans programme précis.",
+  "Une ville placée sous l'administration de la préfecture autonome coréenne de Yanbian, ce qui donne un contexte administratif particulier au Jilin.",
+  "Des prix nettement inférieurs à ceux de la France : le niveau des prix y est d'environ 0,62 de celui pratiqué en France."
+ ],
+ "conseils": [
+  "Emportez les noms des lieux en caractères chinois (敦化 pour la ville, 北山公园, 渤海湖公园…) : les panneaux et les cartes les utilisent, et les montrer facilite les échanges.",
+  "Pour un premier repas sans surprise, les enseignes de chaînes (McDonald's, KFC, Luckin Coffee, Mixue) sont faciles à repérer.",
+  "Pour une pause glacée, la branche 大业店 de 宏发冷饮 est mentionnée parmi les adresses à connaître.",
+  "Les boissons à base de bubble tea se trouvent chez Mixue Bingcheng et chez Hushang Ayi, deux options pour une pause rapide.",
+  "Pour manger sur le pouce, l'enseigne 江滨串屋, qui propose des kebabs, figure dans la liste des adresses.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place avant de prévoir une visite à heure fixe.",
+  "En hiver, prévoyez des vêtements très chauds et superposés, les températures maximales moyennes de janvier étant de -11,6 °C.",
+  "Gardez un parapluie en été : juillet et août sont les mois les plus pluvieux, avec environ 154 et 152 mm de pluie en moyenne."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté au froid, les maxima moyens restant négatifs de novembre à février.",
+  "Partir en juillet ou en août sans protection contre la pluie, ces mois étant les plus arrosés de l'année.",
+  "Vous fier uniquement à une carte sans caractères chinois, les noms des lieux étant indiqués en chinois dans nos données.",
+  "Planifier une visite à heure fixe sans avoir vérifié les horaires, qui ne figurent pas dans nos informations."
+ ],
+ "quand_partir": "Les hivers sont très froids, avec des maxima moyens négatifs de novembre à février (-11,6 °C en janvier). Les pluies se concentrent de juin à août, juillet étant le mois le plus arrosé avec 154 mm en moyenne. Les mois de mai et de septembre, avec des maxima moyens de 19,4 °C et 20,1 °C et des précipitations plus modérées (78 mm et 62 mm), semblent les plus favorables à une promenade dans les parcs.",
+ "un_jour": [
+  "Commencer la matinée devant le monument 万众一心, puis rejoindre le parc 北山公园 pour une pause au calme.",
+  "Poursuivre par une promenade le long du 江滨带状公园, en bordure de rivière.",
+  "Déjeuner à la enseigne 江滨串屋 (kebab), ou sur le pouce dans une chaîne comme McDonald's ou KFC.",
+  "Dans l'après-midi, traverser la place 大德广场 puis rejoindre le parc 渤海湖公园.",
+  "Terminer par une glace à la branche 大业店 de 宏发冷饮."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre à pied, avec le monument 万众一心, puis les places 大德广场, 渤海广场 et 八一爱民广场.",
+  "Jour 2 : journée dans les parcs, avec le 北山公园, le 江滨带状公园 et le 渤海湖公园, en prenant le temps de flâner au bord de l'eau.",
+  "Jour 3 : tour des places moins connues, 法治文化广场, 龙兴广场, 凌武广场, 丹峰广场, 保中广场, 中亿广場, 翰章广场 et 体育健身广场, avec une pause dans l'un des cafés listés."
+ ],
+ "pour_qui": "Un voyageur curieux de la vie quotidienne dans une ville chinoise de taille moyenne, qui aime flâner de parc en place et peut supporter des hivers rigoureux.",
+ "date": "2026-12-19T03:23:52Z",
+ "modele": "claude-haiku-5-5"
+}

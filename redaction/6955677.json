@@ -1,0 +1,42 @@
+{
+ "accroche": "Çankaya est un district de la province d'Ankara, dans la région de l'Anatolie centrale, où se concentrent musées, parcs et cafés. On y vient pour prendre le temps entre une collection et une terrasse.",
+ "pourquoi": [
+  "La densité de musées, plus de vingt rien que dans la liste des lieux à voir, permet de construire une visite thématique : histoire de la République, archéologie anatolienne, art, sciences ou jouets.",
+  "Le Kale Kapısı ve Saat Kulesi (porte du château et tour de l'horloge) est un site à voir qui peut servir de point de repère pour commencer la journée.",
+  "Les parcs y sont nombreux, du Beştepe Doğa Parkı à l'Ördekli Park en passant par l'Altınpark, ce qui offre des pauses vertes entre deux visites.",
+  "La scène des cafés est variée, entre salons de thé, cafés-pâtisseries, bars et restaurants turcs, et permet de manger sur le pouce comme à table.",
+  "Les prix y sont en moyenne environ la moitié de ceux pratiqués en France, selon l'indicateur disponible, ce qui rend la visite confortable pour un budget modeste."
+ ],
+ "conseils": [
+  "Regroupez vos visites par thème plutôt que d'enchaîner les musées au hasard : le Musée Atatürk et de la guerre d'indépendance, le Musée de la République et le Musée de la guerre d'indépendance se répondent utilement.",
+  "Gardez une demi-journée pour un parc : le Yunus Emre Parkı ou la 100. Yıl Cumhuriyet Millet Bahçesi offrent un bon contraste avec les salles d'exposition.",
+  "Pour un déjeuner rapide et typique, Öveçler Dürümcüsü et Kebapçı Mustafa Birlik sont deux adresses de cuisine turque citées dans les faits.",
+  "Le Çiğköftesim est une option de restaurant turc, à prévoir si vous voulez goûter une spécialité locale plutôt qu'un café.",
+  "Pour une pause sucrée ou un café prolongé, Arabica, Kayf Coffee ou Hype Coffee permettent de varier les ambiances.",
+  "Le soir, l'EskiYeni Bar ou le Hanzade Lounge conviennent à une sortie plus calme, et Emek Ankara à un moment de détente autour d'un gâteau.",
+  "Les musées sont nombreux mais parfois de taille modeste : deux ou trois par demi-journée suffisent largement à rester attentif.",
+  "Vérifiez les horaires d'ouverture de chaque lieu avant de partir, ces informations ne figurant pas dans les faits qui m'ont été fournis."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte plus d'une cinquantaine de lieux, dont beaucoup de musées spécialisés.",
+  "Visiter les parcs en plein après-midi d'été : juillet et août atteignent en moyenne 30 °C, il vaut mieux sortir tôt ou en fin de journée.",
+  "Négliger les cafés et restaurants de quartier au profit des seules adresses de fast-food, comme McDonald's, alors que l'offre locale est riche.",
+  "Partir en hiver sans vêtements chauds : janvier affiche une température maximale moyenne de 2,1 °C."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de transition : avril, mai et surtout septembre, avec des maximales moyennes entre 15 et 25 °C. Juillet et août sont les plus chauds, avec environ 30 °C en moyenne et peu de pluie, tandis que janvier et février sont les plus froids.",
+ "un_jour": [
+  "Commencer par le Kale Kapısı ve Saat Kulesi, site à voir pour se repérer dans le district.",
+  "Visiter l'Atatürk ve Kurtuluş Savaşı Müzesi, puis le Cumhuriyet Müzesi, pour suivre le fil de l'histoire républicaine.",
+  "Déjeuner à Öveçler Dürümcüsü ou chez Kebapçı Mustafa Birlik, deux adresses de cuisine turque.",
+  "Marcher l'après-midi jusqu'à l'Ördekli Park ou l'Altınpark pour une pause au calme.",
+  "Terminer par un café à Arabica ou Kayf Coffee, ou un verre à l'EskiYeni Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec le Kale Kapısı ve Saat Kulesi, puis les musées Atatürk et de la guerre d'indépendance et le Cumhuriyet Müzesi, et dîner à Çiğköftesim.",
+  "Jour 2 : journée muséale axée sur l'archéologie et les arts, avec l'Anadolu Medeniyetleri Müzesi, l'Ankara Resim ve Heykel Müzesi et l'Etnografya Müzesi, puis un café à Hype Coffee.",
+  "Jour 3 : journée de nature et de détente, entre le Beştepe Doğa Parkı, la 100. Yıl Cumhuriyet Millet Bahçesi et le Yunus Emre Parkı, avec une soirée au Hanzade Lounge ou à Emek Ankara."
+ ],
+ "pour_qui": "Ce district convient surtout aux voyageurs curieux d'histoire et de musées, qui aiment alterner visites culturelles, parcs et cafés sans chercher les grands rendez-vous touristiques.",
+ "date": "2026-12-19T02:14:30Z",
+ "modele": "claude-haiku-5-5"
+}

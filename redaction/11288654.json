@@ -1,0 +1,42 @@
+{
+ "accroche": "Vallette compte près de 40 000 habitants et offre un ensemble de musées, de jardins et de monuments à découvrir sans hâte. Entre pizzerias, pubs et tables régionales, la ville se parcourt au rythme de ses lieux de culte et de ses mémoriaux.",
+ "pourquoi": [
+  "Une offre muséale variée, du musée d'art urbain (MAU) au Centro Conservazione e Restauro La Venaria Reale, qui permet de consacrer plusieurs demi-journées à la culture locale.",
+  "Des monuments commémoratifs, comme le « Totem della Pace » ou le monument « 1706 », qui invitent à une lecture attentive de la mémoire de la ville.",
+  "Des jardins et parcs où faire une pause entre deux visites, comme la Piazza Ruggero Bonghi, le Giardino Carmelo Gamuzza ou le Parco di Tamas.",
+  "Une carte de restauration étendue, des tables régionales aux sushis en passant par la cuisine mexicaine, pour varier les plaisirs au fil du séjour.",
+  "Le Allianz Stadium, qui intéressera particulièrement les amateurs de football."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture et les conditions d'accès avant de partir, car les informations disponibles ici ne les précisent pas.",
+  "Dans une ville de cette taille, la marche reste souvent le moyen le plus simple pour passer d'un lieu à l'autre : prévoyez des chaussures confortables.",
+  "Les lieux de culte, comme la Chiesa del Santo Volto ou la Trasfigurazione del Signore, se visitent dans le calme, avec une tenue correcte.",
+  "Prenez le temps de lire le contexte de l'œuvre « Verso Altrove » de Luca Vitone, consacrée aux victimes de l'Heisel, avant de poursuivre votre parcours.",
+  "Pour un déjeuner de terroir, La Piola dell'angolo et le Ristorante Ratatui proposent une cuisine régionale.",
+  "Linopassamilvino réunit burgers, pizzas et spécialités abruzzaises comme les arrosticini : une adresse pratique pour goûter plusieurs styles en un seul repas.",
+  "Les pubs comme Manhattan Pub, Birrificio La Piazza ou La Divina Commedia servent pizzas et burgers, pour un dîner sans cérémonie.",
+  "Pour une pause glacée, retenez La Tosca ou la Gelateria Caffetteria L'isola di Giava."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte une vingtaine de lieux, mieux vaut en choisir trois ou quatre par jour.",
+  "Se fier aux seules fiches sans vérifier : horaires et tarifs ne figurent pas dans les données et doivent être confirmés sur place.",
+  "Enchaîner uniquement les restaurations rapides, alors que plusieurs tables proposent une cuisine régionale.",
+  "Passer devant les monuments sans s'arrêter : plusieurs sont des mémoriaux qui demandent un moment d'attention."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits dont nous disposons, nous ne pouvons donc pas indiquer de saison idéale. Consultez des données climatiques récentes avant de fixer vos dates. Les visites en plein air, jardins, parcs et monuments, dépendront surtout de la météo, tandis que les musées restent des étapes possibles par temps incertain.",
+ "un_jour": [
+  "Matin : Centro Conservazione e Restauro La Venaria Reale, puis le MAU - Museo d'Arte Urbana.",
+  "Midi : déjeuner à La Piola dell'angolo, cuisine régionale.",
+  "Début d'après-midi : pause à la Piazza Ruggero Bonghi, puis le Parco di Tamas.",
+  "Fin d'après-midi : le « Totem della Pace » et le monument « 1706 ».",
+  "Soirée : pizza au Rossopomodoro ou au IL Leone."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées A come Ambiente, MaCA - Museo A come Ambiente et Next Museum Torino, puis dîner à l'Osteria Rotonda dei Facchinetti.",
+  "Jour 2 : Juventus Museum et Allianz Stadium, puis détente au Giardino Carmelo Gamuzza et pause glacée à La Tosca.",
+  "Jour 3 : lieux de culte (Sant'Alfonso Maria de' Liguori, Chiesa del Santo Volto, Trasfigurazione del Signore), mémorial « Verso Altrove », monument Ai Caduti e Dispersi sul fronte russo, puis dîner chez Linopassamilvino."
+ ],
+ "pour_qui": "Le voyageur curieux de musées, d'histoire et de mémoire urbaine, qui aime flâner entre jardins et petites tables sans programme serré.",
+ "date": "2026-12-18T21:40:05Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Ilmenau, ville allemande d'un peu moins de 39 000 habitants, mêle héritage minier, souvenir de Goethe et belvédères sur les environs. C'est une étape calme, où l'on passe de musées en fontaines et de mémoriaux en points de vue sans jamais se presser.",
+ "pourquoi": [
+  "La Schaubergwerk Volle Rose vous fait découvrir le passé minier de la ville dans un cadre qui se visite en profondeur.",
+  "Le Goethemuseum et la statue du Goethe assis rappellent le lien de la ville avec le poète, qu'on peut suivre d'un lieu à l'autre.",
+  "Les belvédères Schwalbenstein, Fitzler-Quelle et Knebelblick offrent des points de vue variés pour une promenade à pied.",
+  "Les mémoriaux nominatifs, nombreux, invitent à une pause de recueillement au fil de la visite.",
+  "La ville se parcourt à pied : fontaines, places et monuments se succèdent sans longues distances."
+ ],
+ "conseils": [
+  "Commencez par la Bergmannskapelle et la Schaubergwerk Volle Rose pour comprendre l'histoire minière avant d'arpenter le reste de la ville.",
+  "Regroupez les belvédères par secteur : le Schwalbenstein, la Fitzler-Quelle et le Knebelblick se prêtent à une même demi-journée de marche.",
+  "Les fontaines et monuments du centre (Hennebrunnen, Ziegenbrunnen, Apothekerbrunnen, Pranger) se découvrent facilement en flânant entre deux visites.",
+  "Prévoyez une pause au Brothauscafé Johann ou au Böcklein, deux adresses de café où l'on peut souffler entre deux musées.",
+  "Pour une cuisine régionale, le Glöckchen et le Zur Post sont cités parmi les tables locales ; la Schortemühle complète cette option.",
+  "Pour un repas rapide ou à petit prix, les nombreuses adresses de kebab et de pizza, comme le König Döner ou le Kapadokya Dönerhaus, font l'affaire.",
+  "Les sites techniques comme le Liquid-Chronometer et la Thermometersäule valent un coup d'œil rapide : ils se trouvent près du parcours principal.",
+  "Vérifiez les horaires de chaque musée avant de partir, car les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Tenter de tout voir en une seule journée : la liste des lieux est longue, et les mémoriaux demandent du temps.",
+  "Traverser les mémoriaux sans s'arrêter : ils portent des noms et méritent qu'on lise les inscriptions.",
+  "Compter sur la Kulturfabrik ou les musées sans avoir vérifié leurs horaires au préalable.",
+  "Choisir uniquement des restaurants de restauration rapide : la ville propose aussi des tables régionales et des cafés."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent pas de normales climatiques pour Ilmenau, donc je ne peux pas recommander une saison à partir de données chiffrées. Une part importante de la visite se fait à pied et en extérieur (belvédères, fontaines, mémoriaux) ; prévoyez donc une tenue adaptée à la météo du moment, en consultant une source climatique récente avant le départ.",
+ "un_jour": [
+  "Matin : visite de la Bergmannskapelle, puis de la Schaubergwerk Volle Rose pour l'histoire minière.",
+  "Midi : déjeuner au Glöckchen ou au Zur Post, deux tables régionales.",
+  "Début d'après-midi : visite du Goethemuseum, puis découverte du Goethe assis et des fontaines du centre.",
+  "Fin d'après-midi : montée vers le Schwalbenstein ou la Fitzler-Quelle pour le point de vue.",
+  "Soirée : dîner à la Schortemühle ou au Pasta Lounge, avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : Centre-ville et histoire minière. Bergmannskapelle, Schaubergwerk Volle Rose, puis le Goethemuseum et les fontaines du centre (Hennebrunnen, Ziegenbrunnen, Apothekerbrunnen, Pranger). Pause au Brothauscafé Johann.",
+  "jour 2 : Belvédères et sites de promenade. Schwalbenstein, Fitzler-Quelle et Knebelblick, avec les sites techniques (Liquid-Chronometer, Thermometersäule, Große Lupe). Déjeuner au Zur Post, dîner au Restaurant Irodion ou au Sharma's Restaurant pour changer de cuisine.",
+  "jour 3 : Mémoire et culture. Parcours des mémoriaux nominatifs, prenez le temps de lire chaque inscription, puis visite des lieux culturels (Kulturfabrik, Schlittenaustellung, Schlittenscheune) et de l'Eishalle. Dernier repas au Böcklein."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire et de patrimoine, qui aiment marcher, lire les inscriptions et alterner musées, points de vue et pauses dans les cafés.",
+ "date": "2026-12-18T21:41:38Z",
+ "modele": "claude-haiku-5-5"
+}

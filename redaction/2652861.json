@@ -1,0 +1,40 @@
+{
+ "accroche": "Clevedon est une ville britannique d'environ 21 000 habitants, à taille humaine, qui se découvre au rythme de la marche. Les informations vérifiées sur ce lieu étant peu nombreuses, ces conseils restent généraux et doivent être complétés sur place.",
+ "pourquoi": [
+  "Avec environ 21 000 habitants, la ville se parcourt facilement à pied, sans programme trop chargé.",
+  "Située au Royaume-Uni, elle offre un dépaysement loin des grandes métropoles, dans une ambiance de ville de taille humaine.",
+  "Sa taille modeste convient à ceux qui préfèrent les échanges simples avec les habitants et un rythme calme.",
+  "Elle se prête à une halte tranquille, à intégrer dans un voyage plus large au Royaume-Uni."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des lieux qui vous intéressent, car ce guide ne dispose pas d'informations précises à ce sujet.",
+  "Renseignez-vous sur la monnaie et les moyens de paiement acceptés, et prévoyez de quoi payer en cas de besoin.",
+  "Consultez les jours et horaires de fermeture des commerces avant de planifier vos achats ou vos repas.",
+  "À votre arrivée, demandez un plan et les renseignements les plus récents à l'office de tourisme, si vous en trouvez un.",
+  "Vérifiez à l'avance les moyens de transport disponibles depuis votre point d'arrivée et leurs horaires.",
+  "Emportez des vêtements superposables, le temps au Royaume-Uni pouvant changer rapidement au cours d'une même journée.",
+  "Téléchargez une carte hors ligne avant le départ, pour vous orienter sans connexion.",
+  "Gardez du temps libre dans votre programme : dans une ville de cette taille, les meilleurs moments viennent souvent d'une promenade sans itinéraire fixe."
+ ],
+ "a_eviter": [
+  "Planifier une visite sans avoir vérifié les horaires d'ouverture, au risque de trouver porte close.",
+  "Supposer que tous les commerces acceptent les cartes bancaires sans vérification préalable.",
+  "Attendre la dernière minute pour réserver un hébergement ou un transport.",
+  "Se fier uniquement à ce guide : les informations sur la ville sont limitées et doivent être complétées par des sources actuelles."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés dont nous disposons, et nous ne pouvons donc recommander aucun mois en particulier. Consultez un service météorologique britannique avant de fixer vos dates. Adaptez ensuite votre valise à la saison choisie.",
+ "un_jour": [
+  "Matin : à votre arrivée, passez par l'office de tourisme, si vous en trouvez un, pour obtenir un plan et des renseignements à jour.",
+  "Midi : déjeunez dans un établissement repéré pendant votre marche, après avoir vérifié ses horaires.",
+  "Après-midi : promenez-vous à pied sans itinéraire fixe, en profitant de la taille modeste de la ville.",
+  "Fin de journée : rentrez à votre hébergement en tenant compte des horaires de transport."
+ ],
+ "trois_jours": [
+  "jour 1 : installation et premier repérage à pied, en consultant l'office de tourisme pour obtenir des informations actualisées.",
+  "jour 2 : visite des lieux qui vous intéressent, en fonction des horaires vérifiés la veille.",
+  "jour 3 : temps libre pour flâner, puis préparation du départ en vérifiant les horaires de transport."
+ ],
+ "pour_qui": "Ce voyageur appréciera une ville à taille humaine pour flâner et découvrir la vie locale, sans programme trop serré.",
+ "date": "2026-12-18T22:52:46Z",
+ "modele": "claude-haiku-5-5"
+}

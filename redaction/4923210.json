@@ -1,0 +1,40 @@
+{
+ "accroche": "Marion, ville américaine d'environ 29 000 habitants, se découvre au fil de ses nombreux parcs et de ses adresses de restauration variées, du barbecue au tex-mex. Une étape simple et détendue, pour qui aime flâner en plein air et goûter la cuisine locale.",
+ "pourquoi": [
+  "La ville compte une douzaine de espaces verts répertoriés, du parc de quartier au jardin, ce qui permet de varier les promenades.",
+  "Friends of the Gardens offre un cadre plus paysager que les parcs urbains classiques.",
+  "Les amateurs de barbecue trouveront une adresse spécialisée, OBI's Barbecue, dans une ville de taille modeste.",
+  "La liste des restaurants couvre des cuisines très différentes : mexicaine, italienne, américaine, pizza, pancakes au petit-déjeuner.",
+  "Avec des parcs répartis dans la ville, on peut alterner pauses nature et repas sans grands déplacements."
+ ],
+ "conseils": [
+  "Commencez la journée par Friends of the Gardens, puis rejoignez un parc pour une pause tranquille.",
+  "Pour un petit-déjeuner copieux, IHOP est répertorié pour ses pancakes.",
+  "Si vous cherchez un repas plus soigné que la restauration rapide, Casa Brava (mexicaine) et Applebee's (américaine) figurent dans la liste.",
+  "Westlea Park apparaît deux fois dans les données fournies : c'est le même parc, inutile de le chercher deux fois.",
+  "Les horaires d'ouverture des parcs, des restaurants et des bars ne figurent pas dans les faits recueillis ; vérifiez-les sur place ou sur les sites des établissements avant de vous déplacer.",
+  "Pour le soir, Green Olive et Shamrocks sont répertoriés comme bars.",
+  "Prévoyez un itinéraire en fonction de la localisation de chaque lieu, qui n'est pas précisée ici, plutôt que de supposer que tout est proche."
+ ],
+ "a_eviter": [
+  "Limiter votre séjour à la restauration rapide : la majorité des adresses citées sont des chaînes, et les rares restaurants à table sont à privilégier pour un vrai repas.",
+  "Partir sans vérifier les horaires, car ils ne sont pas documentés ici et peuvent changer.",
+  "Supposer que les parcs sont tous ouverts en permanence, sans confirmation préalable.",
+  "Compter sur une offre culturelle ou touristique importante : les faits fournis ne décrivent que des parcs, un jardin, des restaurants et des bars."
+ ],
+ "quand_partir": "Les normales climatiques de Marion ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison en se fondant sur des données vérifiées. Consultez les statistiques météorologiques officielles de la région avant de fixer vos dates, notamment si vous comptez passer beaucoup de temps dans les parcs.",
+ "un_jour": [
+  "Matin : visite de Friends of the Gardens, le jardin répertorié dans la ville.",
+  "Midi : déjeuner à OBI's Barbecue pour goûter une cuisine de barbecue.",
+  "Après-midi : promenade dans Matter Park, puis pause à Lincoln Park.",
+  "Soir : verre au Shamrocks ou au Green Olive, deux bars de la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des jardins et parcs du centre, avec Friends of the Gardens, Matter Park et Lincoln Park, puis dîner chez Casa Brava.",
+  "Jour 2 : journée parcs avec Westlea Park, Home Park, Townsend Park et Webster Park, avec un déjeuner à OBI's Barbecue et un petit-déjeuner à IHOP.",
+  "Jour 3 : dernière matinée à Barnes Park, Sunnay Acres Park, Hogan Park et Franklin Park, puis verre au Green Olive avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment les promenades dans les parcs, la cuisine simple et les escales tranquilles, plutôt qu'aux amateurs de grands musées ou de vie culturelle intense.",
+ "date": "2026-12-18T22:11:31Z",
+ "modele": "claude-haiku-5-5"
+}

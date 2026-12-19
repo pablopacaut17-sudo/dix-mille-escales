@@ -1,0 +1,41 @@
+{
+ "accroche": "Carmagnola se découvre à pied, entre musées consacrés à la nature, à la navigation, à l'imprimerie et au chanvre, églises et jardins paisibles. Une halte qui se prête aussi bien à la flânerie qu'à la visite approfondie.",
+ "pourquoi": [
+  "Une offre muséale variée, de l'histoire naturelle à l'art contemporain, qui permet de remplir une journée sans se presser.",
+  "Un patrimoine religieux dense, avec six lieux de culte recensés, dont la Chiesa della Beata Vergine della Bossola et Sant'Agostino.",
+  "Une mémoire du chanvre bien présente, avec un musée dédié à sa culture et à sa transformation, et un mémorial aux Lavoratori della canapa.",
+  "Des parcs où s'arrêter entre deux visites, comme le Parc Cascina Vigna ou le Giardino Caduti senza Croce.",
+  "Une vie de cafés et de restaurants où goûter la cuisine régionale, mais aussi la pizza."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur pour limiter les allers-retours entre musées et églises.",
+  "Vérifiez les horaires d'ouverture de chaque musée et de chaque église avant de partir, car ils peuvent changer.",
+  "Le Museo Tipografico Rondani intéressera particulièrement les amateurs d'imprimerie et de caractères ; prévoyez du temps pour le regarder vraiment.",
+  "Pour une pause rapide, les cafés Bar Centro, Bar Italia ou Caffè Concordia conviennent bien.",
+  "Pour la cuisine régionale, Cascina Bricco, Il Quattordici et Educazione Sabauda figurent parmi les adresses à considérer.",
+  "Pour une pizza, Pizzeria Due Mori et Voglia di Pizza da Enzo sont deux options citées.",
+  "L'Agriturismo Basso dei Sola offre une expérience de restauration régionale : renseignez-vous sur les modalités de réservation avant de vous y rendre.",
+  "Pour une pause sucrée, le glacier La Patouina est une étape simple entre deux visites."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : les cinq musées et les six lieux de culte demandent un rythme posé.",
+  "Partir sans consulter les horaires actuels de chaque lieu, en particulier pour les églises.",
+  "Se limiter aux restaurants de restauration rapide alors que les cafés et tables régionales de la ville offrent davantage de choix.",
+  "Négliger les parcs : ils sont utiles pour respirer entre deux visites et pour pique-niquer selon vos envies."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les éléments dont je dispose, je préfère donc ne pas avancer de saison idéale. Consultez une source météorologique fiable pour la période de votre séjour, et prévoyez des vêtements adaptés, car une partie de la visite se fait en plein air dans les parcs.",
+ "un_jour": [
+  "Matinée : visite du Museo civico di storia naturale, puis du Museo civico navale.",
+  "Déjeuner au Bar Centro ou à Cascina Bricco, selon que vous voulez aller vite ou goûter la cuisine régionale.",
+  "Après-midi : Museo della cultura e della lavorazione della Canapa, puis le mémorial Lavoratori della canapa.",
+  "Fin de journée : promenade au Parc Cascina Vigna, avec une halte gourmande à La Patouina."
+ ],
+ "trois_jours": [
+  "Jour 1 : les musées, avec le Museo civico di storia naturale, le Museo civico navale, le Museo Tipografico Rondani, le Museo della cultura e della lavorazione della Canapa et la Galleria Civica Arte Contemporanea.",
+  "Jour 2 : les églises, avec la Chiesa della Beata Vergine della Bossola, la Chiesa della Santissima Trinità e di San Filippo Neri, la Chiesa Beata Enrichetta Dominici, la Chiesa della Confraternita di San Rocco, la Cappella di San Giacomo Apostolo et Sant'Agostino, complétées par le mémorial Al 3° Regg.to Alpini.",
+  "Jour 3 : les parcs, Parco Cascina Vigna et Giardino Caduti senza Croce, puis un dîner à l'Agriturismo Basso dei Sola, à Educazione Sabauda, à Il Quattordici ou à la Trattoria Monviso."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire locale et de patrimoine, qui aime alterner musées, églises discrètes et tables régionales à un rythme tranquille.",
+ "date": "2026-12-18T22:40:25Z",
+ "modele": "claude-haiku-5-5"
+}

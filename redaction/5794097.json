@@ -1,0 +1,42 @@
+{
+ "accroche": "Fairwood est une ville américaine d'environ 19 000 habitants, dont le paysage se lit d'abord à travers ses nombreux parcs, du plus petit jeu de quartier à la réserve naturelle de Cavanaugh Pond. On y mange surtout dans des enseignes de restauration rapide, mais quelques adresses de cuisine asiatique et vénézuélienne offrent une vraie respiration.",
+ "pourquoi": [
+  "La ville compte une grande densité de parcs, comme Ron Regis Park, Boulevard Lane Park ou Lake Youngs Park, ce qui permet de passer d'un quartier à l'autre en se promenant.",
+  "Cavanaugh Pond Natural Area est la seule réserve naturelle citée dans les faits, un contraste net avec les espaces de jeux urbains.",
+  "Forest Estates Large Toy Park et Addison Park Playground offrent des espaces pensés pour les enfants, utiles pour une halte en famille.",
+  "La carte des restaurants comprend des cuisines variées, de la thaïlandaise (Five Sisters Thai) à la vietnamienne (Pho Rolls), en passant par la japonaise (Miako Teriyaki) et la vénézuélienne (Paparepas Venezuelan Food).",
+  "Avec une population d'environ 19 000 habitants, Fairwood reste une ville à taille humaine, où l'on se déplace facilement d'un quartier à l'autre."
+ ],
+ "conseils": [
+  "Repérez les parcs par quartier plutôt que de tenter de les voir tous : la liste en compte plus de trente, dont beaucoup sont de petits parcs de voisinage.",
+  "Les faits fournis ne donnent ni adresses ni horaires : vérifiez l'emplacement et l'ouverture de chaque lieu avant de vous déplacer.",
+  "Pour un repas local, privilégiez Paparepas Venezuelan Food, Pho Rolls ou Five Sisters Thai plutôt que les chaînes de restauration rapide.",
+  "Apogee Pub & Eatery est la seule adresse américaine de type grill mentionnée, une option pour un repas plus posé le soir.",
+  "Pour un café, There Ya Go Espresso est une alternative indépendante aux enseignes Starbucks, présentes en deux exemplaires dans les données.",
+  "Pour une pause sucrée, Menchie's propose du frozen yogurt, une option plus légère que les desserts des chaînes de burgers.",
+  "Si vous voyagez avec des enfants, combinez un passage par un terrain de jeux comme Addison Park Playground avec une pause au restaurant de votre choix.",
+  "Prévoyez un déplacement motorisé entre les parcs éloignés les uns des autres, les faits ne précisant pas de réseau de transport en commun."
+ ],
+ "a_eviter": [
+  "Ne pas se fier aux doublons de la liste : Woodside Neighborhood Park, Pioneer Place Neighborhood Park et Subway apparaissent plusieurs fois, sans précision de localisation.",
+  "Ne pas limiter ses repas aux chaînes : la ville en compte beaucoup, mais les restaurants indépendants cités offrent plus de variété.",
+  "Ne pas partir sans vérifier les horaires des parcs et restaurants, absents des faits fournis.",
+  "Ne pas confondre les espaces : Cavanaugh Pond est une réserve naturelle, alors que la plupart des autres lieux sont des parcs aménagés.",
+  "Ne pas planifier une visite sans prévoir de quoi se déplacer d'un quartier à l'autre."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Fairwood, je ne peux donc pas recommander une saison précise. Consultez des données météorologiques locales avant de réserver, car le plaisir de la promenade dans les parcs et à Cavanaugh Pond dépendra fortement du temps.",
+ "un_jour": [
+  "Matin : commencer par Cavanaugh Pond Natural Area, la réserve naturelle la plus marquante de la liste.",
+  "Midi : déjeuner à Pho Rolls ou chez Paparepas Venezuelan Food, selon l'envie de cuisine vietnamienne ou vénézuélienne.",
+  "Après-midi : parcourir Ron Regis Park puis Boulevard Lane Park, deux grands parcs de la ville.",
+  "Fin de journée : finir à Lake Youngs Park, puis dîner à Five Sisters Thai ou au Golden Peacock."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la nature et des grands parcs, avec Cavanaugh Pond Natural Area le matin, puis Ron Regis Park et Boulevard Lane Park l'après-midi, et dîner à Pho Rolls.",
+  "Jour 2 : parcours des parcs de quartier, comme Petrovitsky Park, Tiffany Park, Ginger Creek Park et Allen Park, avec une pause à There Ya Go Espresso, puis dîner à Miako Teriyaki.",
+  "Jour 3 : journée famille et détente, avec Forest Estates Large Toy Park et Addison Park Playground, suivie d'une pause glacée chez Menchie's et d'un dîner à Apogee Pub & Eatery."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux familles et aux voyageurs qui aiment la marche, les parcs et les petites pauses gourmandes entre deux balades.",
+ "date": "2026-12-18T23:07:09Z",
+ "modele": "claude-haiku-5-5"
+}

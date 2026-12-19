@@ -1,0 +1,42 @@
+{
+ "accroche": "Al-Miqdādiyya, ou Mouqdadiyah, est une ville irakienne de la province de Diyala, au nord-est de Bagdad. Elle se découvre au rythme de son ancien marché, de ses parcs et de ses cafés.",
+ "pourquoi": [
+  "Elle se situe au nord-est de Bagdad, dans la province de Diyala, ce qui en fait une étape possible pour qui veut sortir de la capitale.",
+  "Son ancien marché (السوق القديم) et des sites comme le cimetière juif (مقبرة اليهود), classé site archéologique, témoignent de l'histoire locale.",
+  "Les nombreux parcs de la ville offrent des espaces de promenade et de détente, dont le jardin Jamil Mansour (بستان جميل منصور).",
+  "La vie de café est animée, avec des glaciers, des stands de jus et des cafés où l'on peut s'arrêter entre deux visites.",
+  "Les prix y sont nettement plus bas qu'en France : le niveau général est d'environ la moitié de celui de la France."
+ ],
+ "conseils": [
+  "Le nom arabe est souvent le seul disponible : montrez l'écriture arabe des lieux à votre chauffeur ou à un habitant plutôt que de compter sur une transcription.",
+  "Prévoyez un budget modeste, les prix étant en moyenne à peu près la moitié de ceux pratiqués en France, mais vérifiez les tarifs directement sur place.",
+  "Pour un repas copieux, le restaurant مندي الخليج propose de la cuisine arabe, et مندي شموخ اليمن 3 associe cuisine arabe, chinoise et viande.",
+  "Pour une pause rapide, le glacier مثلجات المقدادية et les stands de jus comme عصائر ابو نور ou شربت السيد sont pratiques.",
+  "Le four فرن صمون fait office d'adresse de restauration rapide pour un repas simple entre deux visites.",
+  "Les parcs sont nombreux dans la liste des lieux : privilégiez-les tôt le matin ou en fin de journée, lorsque la chaleur est moins forte.",
+  "Les informations disponibles ne donnent aucun horaire : renseignez-vous sur place sur les ouvertures des sites, des parcs et des restaurants avant de vous déplacer.",
+  "Pour un café posé, le café علي (گهوة علي) et le café القهوة الصفراء (العماره الصفره) sont cités parmi les adresses à essayer."
+ ],
+ "a_eviter": [
+  "Venir en plein été : de juin à août, les températures maximales dépassent 40 °C, avec un pic à 45,2 °C en juillet.",
+  "Se fier à un seul chiffre de population : les sources disponibles donnent des estimations très différentes, d'environ 156 000 à environ 300 000 habitants.",
+  "Partir sans vérifier les horaires : aucune information fiable n'est disponible sur les ouvertures des sites ou des établissements.",
+  "Confondre douceur hivernale et temps sec : janvier et février, avec des températures autour de 15 à 18 °C, reçoivent environ 46 mm de pluie chacun.",
+  "Compter sur des noms en alphabet latin : la plupart des lieux ne sont cités qu'en arabe, ce qui complique la recherche sans traduction."
+ ],
+ "quand_partir": "Mars et avril sont les mois les plus agréables, avec des maxima de 23,4 °C à 29,2 °C. Octobre puis novembre, avec des maxima de 33,3 °C à 22,8 °C, restent également une option, novembre étant toutefois plus pluvieux (41 mm). De juin à septembre, les maxima dépassent 40 °C, ce qui rend les visites difficiles en journée.",
+ "un_jour": [
+  "Matin : visite de l'ancien marché (السوق القديم), à l'heure où la chaleur reste supportable.",
+  "Fin de matinée : arrêt au cimetière juif (مقبرة اليهود), site archéologique, puis au monument de سيد مصطفى الصميدعي.",
+  "Après-midi : promenade au parc المشتل, puis au jardin بستان جميل منصور.",
+  "Soir : pause au glacier مثلجات المقدادية et dîner au restaurant مطعم سراب."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique, avec l'ancien marché (السوق القديم), le cimetière juif (مقبرة اليهود) et le monument سيد مصطفى الصميدعي, puis un café au café علي.",
+  "Jour 2 : journée dans les espaces verts, entre le jardin بستان جميل منصور, le parc المشتل et les autres parcs de la liste, avec un passage par le belvédère مدينه العاب نور المقدادية en fin de journée.",
+  "Jour 3 : visite des monuments شهربان et صهيب غالينا, puis Muqadiya Junction, et repas au restaurant مندي شموخ اليمن 3 ou au restaurant مطعم انكيدو avant de conclure avec un jus au stand عصائر ابو نور."
+ ],
+ "pour_qui": "Le voyageur curieux qui veut découvrir une ville irakienne hors des grands circuits, qui aime les marchés, les cafés et les échanges avec les habitants, et qui voyage avec un budget modeste.",
+ "date": "2026-12-19T03:19:51Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "McKeesport, ville américaine d'un peu moins de 20 000 habitants, se découvre à pied entre parcs, monuments et ponts. C'est une escale sans artifice, pour qui aime les villes à taille humaine et les tables simples.",
+ "pourquoi": [
+  "La ville compte un peu moins de 20 000 habitants, ce qui la rend facile à parcourir sans se perdre dans la foule.",
+  "Les parcs y sont nombreux et variés, de West Mifflin Community Park à Edward Sayfoot Playground en passant par Kansas Ave Park.",
+  "Des monuments de mémoire, comme le McKeesport War Memorial et la fontaine John F. Kennedy Memorial, rythment la visite du centre.",
+  "Trois ponts sont à découvrir : le McKeesport-Duquesne Bridge, le Riverton Bridge et le W.D. Mansfield Memorial Bridge.",
+  "La cuisine est variée, de la pizzeria au pub, en passant par la cuisine chinoise et les options halal."
+ ],
+ "conseils": [
+  "Commencez votre visite par les parcs, qui se prêtent bien à une promenade à pied d'un espace à l'autre.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : vérifiez-les avant de vous déplacer, notamment pour les églises et les restaurants.",
+  "Si vous voyagez avec un chien, le West Mifflin Dog Park est prévu pour cet usage.",
+  "Pour un repas rapide, Subway, Pizza and Gyro Express et Donut Connection répondent à des besoins simples.",
+  "Pour un déjeuner plus posé, Tillie's et Jo-Lynn Pizzaria offrent des cuisines italienne et pizza, et Eat'n Park propose une cuisine américaine.",
+  "Chicken Hut Halal est l'adresse à retenir si vous cherchez un repas halal.",
+  "Les églises Immanuel United Presbyterian Church et Transfiguration of Our Lord Church sont des édifices historiques : admirez-les depuis l'extérieur et renseignez-vous avant d'entrer.",
+  "Pour une soirée, Clancy's Pub, Elmo's Place et Village Idiot sont les trois options de bar de la liste.",
+  "Repérez les trois ponts sur une carte avant de partir pour organiser un itinéraire cohérent."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des lieux et des restaurants, qui ne figurent pas dans les données.",
+  "Vouloir tout voir en une seule journée, alors que la liste compte plus de vingt lieux à visiter.",
+  "Se rendre au premier Subway venu : la liste en mentionne deux, et il faut vérifier lequel correspond à votre itinéraire.",
+  "Chercher des adresses précises sans carte, car les données ne donnent pas d'adresses."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour McKeesport, je ne peux donc pas recommander une saison à partir de données. Consultez les moyennes mensuelles officielles avant de fixer vos dates, surtout si votre visite repose sur les parcs et les espaces de plein air. Vérifiez aussi l'ouverture saisonnière des lieux une fois la date choisie.",
+ "un_jour": [
+  "Matin : le McKeesport War Memorial, puis la fontaine John F. Kennedy Memorial.",
+  "Fin de matinée : une promenade dans Kennedy Park et Memorial Park.",
+  "Midi : déjeuner chez Tillie's ou Jo-Lynn Pizzaria, ou un sandwich chez Subway.",
+  "Après-midi : traversée du McKeesport-Duquesne Bridge et du Riverton Bridge, puis une halte à Mifflin Field.",
+  "Soirée : un verre à Clancy's Pub ou à Elmo's Place."
+ ],
+ "trois_jours": [
+  "Jour 1 : les parcs, avec West Mifflin Community Park, Mifflin Field, Thelma S. Wunderley Memorial Park, Edward Sayfoot Playground, Kansas Ave Park et Polish Hill Ballfields, puis le West Mifflin Dog Park si vous avez un chien.",
+  "Jour 2 : la mémoire et le patrimoine religieux, avec le McKeesport War Memorial, la fontaine John F. Kennedy Memorial, Corpus Christi Roman Catholic Parish, Immanuel United Presbyterian Church et Transfiguration of Our Lord Church, admirées depuis l'extérieur.",
+  "Jour 3 : les ponts et les tables, avec le W.D. Mansfield Memorial Bridge, le déjeuner chez Eat'n Park ou Hunan Wok, une pause chez Donut Connection, un dîner chez Dead End Diner ou Pizza and Gyro Express, et une soirée à Village Idiot."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes américaines, qui préfère les parcs, les monuments de mémoire et les tables sans façon à l'agitation des grandes destinations.",
+ "date": "2026-12-18T23:04:32Z",
+ "modele": "claude-haiku-5-5"
+}

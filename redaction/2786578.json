@@ -1,0 +1,43 @@
+{
+ "accroche": "Sint-Niklaas, ville flamande d'environ 69 000 habitants, se découvre à pied, entre musées, églises, châteaux et nombreux parcs. C'est une étape tranquille, où l'on prend le temps de flâner entre deux visites.",
+ "pourquoi": [
+  "La ville est de taille humaine, avec environ 69 000 habitants, et se parcourt facilement à pied.",
+  "Plusieurs musées se succèdent, du musée Mercator au Pijp- en Tabaksmuseum, consacré aux pipes et au tabac.",
+  "Les églises ne manquent pas, avec notamment l'Onze-Lieve-Vrouwkerk, la Sint-Nicolaaskerk et la Sint-Jozefkerk.",
+  "De nombreux parcs ponctuent la ville, comme le Casinopark, le Jef Burmpark ou le Mercatorpark, idéaux pour une pause entre deux visites.",
+  "Plusieurs châteaux figurent dans la liste, dont l'Exaerdekenshof, le Kasteel Walburg et le Moerlandkasteel."
+ ],
+ "conseils": [
+  "Les quatre musées portant le préfixe MAP (Mercator, Curiosum, Paviljoen, Den Brei) semblent relever d'une même institution : renseignez-vous sur une formule commune avant d'acheter des billets séparément.",
+  "Les horaires des musées, églises et châteaux ne figurent pas dans nos informations : vérifiez-les avant de partir pour éviter une déception sur place.",
+  "Pour manger vite, les friteries et snacks ne manquent pas, comme la Frituur Pom de Teir, La Casa Snack ou Pitta Star.",
+  "Pour un repas à base de cuisine régionale, tournez-vous vers De Arcades, De Waaslander ou la Taverne LUX.",
+  "Si vous recherchez une cuisine différente, Oishi propose des sushis, La Bella Italia de l'italien et Lucky Poké ou Hello Poké des bols de poke.",
+  "Pour un brunch ou un déjeuner tardif, Biko figure parmi les adresses listées.",
+  "Les noms des lieux sont en néerlandais : un petit lexique de base facilitera les échanges et la lecture des panneaux.",
+  "Prévoyez de vous recueillir au Oorlogsmonument et au Maxim, deux mémoriaux qui complètent la visite de la ville."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte une quarantaine de parcs, églises, châteaux et musées.",
+  "Se fier uniquement à ces informations pour les horaires ou les tarifs : ils ne figurent pas dans les faits disponibles et doivent être vérifiés sur place.",
+  "Limiter ses repas aux seules friteries : la ville propose aussi des restaurants japonais, italiens, américains ou hawaïens.",
+  "Confondre les noms proches, comme Sint-Nicolaaskerk, Sint-Jozefkerk et Sint-Jansplein : vérifiez l'itinéraire avant de partir.",
+  "Passer trop vite devant les mémoriaux, qui méritent un temps de recueillement."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Sint-Niklaas, si bien que nous ne pouvons pas recommander une saison précise à partir de ces données. Consultez une source météorologique officielle avant de fixer vos dates, en particulier si vous souhaitez privilégier les parcs et les promenades en extérieur.",
+ "un_jour": [
+  "Matin : visite de l'Onze-Lieve-Vrouwkerk, puis du musée MAP - Mercator.",
+  "Midi : déjeuner à la Frituur Pom de Teir pour une pause simple, ou à De Arcades pour une cuisine régionale.",
+  "Début d'après-midi : promenade au Casinopark ou au Jef Burmpark.",
+  "Fin d'après-midi : recueillement au Oorlogsmonument, puis visite de la Sint-Nicolaaskerk.",
+  "Soir : dîner à De Waaslander ou à la Taverne LUX."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des musées, avec le MAP - Mercator, le MAP - Curiosum et le Pijp- en Tabaksmuseum, puis une pause au Mercatorpark.",
+  "Jour 2 : parcours des églises et des châteaux, avec la Sint-Jozefkerk, la Paterskerk, l'Exaerdekenshof et le Kasteel Walburg, complété par une visite du Maxim.",
+  "Jour 3 : promenade dans les parcs, du Gerdapark au Witte Molen en passant par le Robert Schumanpark, avant un dîner chez Oishi ou La Bella Italia."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine local et de petites villes, qui aime alterner musées, promenades tranquilles et bonnes tables sans rythme pressé.",
+ "date": "2026-12-18T20:59:39Z",
+ "modele": "claude-haiku-5-5"
+}

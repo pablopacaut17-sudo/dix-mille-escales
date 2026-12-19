@@ -1,0 +1,41 @@
+{
+ "accroche": "Novi Beograd, ville d'environ 210 000 habitants, réunit une offre muséale très variée, des sciences et de la technique à l'art contemporain en passant par l'histoire yougoslave. Entre musées, galeries, jardin botanique et zoo, c'est une destination qui se découvre à son rythme, en profitant des cafés et des tables locales.",
+ "pourquoi": [
+  "La densité de l'offre muséale : musées des sciences et de la technique, des chemins de fer, du développement des technologies numériques, de Nikola Tesla, mais aussi de l'Art contemporain et de l'Histoire de la Serbie.",
+  "Une vie artistique portée par de nombreuses galeries, comme la Galerie Novembar, la Galerie Draco, l'Art Exclusive ou la Galerie de l'ASSA, qui permettent de compléter la visite des musées.",
+  "Des espaces de nature et de plein air avec le jardin botanique Jevremovac et le zoo, utiles pour alterner avec les visites en intérieur.",
+  "Un volet ludique pour les familles, avec le Musée des illusions, le Musée du chocolat ou le Musée de la science et de la technique.",
+  "Une scène culinaire qui mêle adresses locales, cafés de spécialité et tables internationales, pour varier les repas."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux sont écrits en cyrillique : enregistrez le nom en alphabet cyrillique ou faites une capture d'écran pour le montrer lors de vos demandes de direction.",
+  "Regroupez les visites par thème, par exemple les musées scientifiques d'un côté et les galeries de l'autre, pour limiter les trajets dans la ville.",
+  "Les horaires d'ouverture et les jours de fermeture ne figurent pas dans les informations vérifiées : consultez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Les tarifs ne figurent pas non plus dans nos sources : prévoyez de vous renseigner pour chaque musée, zoo ou jardin avant votre visite.",
+  "Pour un café du matin, Baristocratia, coffeedream et Garden Food proposent des formules de petit-déjeuner ou de café, et sont de bons points de départ pour la journée.",
+  "Pour goûter la cuisine locale, Завичај, Crni Đorđe, Smokvica Molerova et Пролеће sont listés comme restaurants régionaux ou locaux.",
+  "Si vous cherchez un lieu de dîner plus détendu, le Nomad Bar & Bistro combine restaurant, café et bar avec une carte méditerranéenne et italienne.",
+  "Le zoo et le jardin botanique se prêtent bien à une demi-journée, à planifier en dehors des visites de musées pour ne pas tout enchaîner."
+ ],
+ "a_eviter": [
+  "Enchaîner plusieurs musées dans la même journée : l'offre est riche, et une visite trop chargée fatigue vite.",
+  "Partir sans avoir vérifié les horaires et les jours de fermeture, car ils varient selon les établissements.",
+  "Compter uniquement sur les enseignes de restauration rapide : la ville propose de nombreuses adresses locales qui valent le détour.",
+  "Ignorer les noms en cyrillique, qui peuvent compliquer les recherches sur un téléphone ou les demandes de direction."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies avec ces informations, je ne peux donc pas indiquer la meilleure saison sans risquer d'inventer. Consultez les moyennes mensuelles de température et de précipitations avant de fixer vos dates, surtout si vous prévoyez de passer une partie de la journée au jardin botanique ou au zoo, qui se visitent largement en extérieur.",
+ "un_jour": [
+  "Matinée au Musée Nikola Tesla, puis au Musée de la science et de la technique.",
+  "Déjeuner à Завичај ou à Crni Đorđe, deux adresses locales.",
+  "Après-midi à la Galerie UlUS ou au Musée d'Art contemporain, selon vos goûts.",
+  "Fin de journée à l'église Saint-Sava, puis dîner au Nomad Bar & Bistro."
+ ],
+ "trois_jours": [
+  "Jour 1 : sciences et curiosités. Musée Nikola Tesla, Musée de la science et de la technique, Musée des chemins de fer et Musée des illusions. Pause café à Baristocratia en fin de matinée.",
+  "Jour 2 : art et nature. Musée d'Art contemporain, Galerie Novembar, Galerie Draco et Galerie Art Exclusive, puis après-midi au jardin botanique Jevremovac ou au zoo. Dîner à Smokvica Molerova.",
+  "Jour 3 : histoire et cuisine. Musée national de Serbie, Musée de la Yougoslavie et Musée Ivo Andrić, avec visite de l'église Saint-Sava. Terminez par une dégustation locale à Кафана „?”, Пролеће ou Crni Đorđe."
+ ],
+ "pour_qui": "Le voyageur curieux de sciences, d'histoire et d'art contemporain, qui aime flâner entre musées, galeries et cafés sans chercher avant tout les grands monuments.",
+ "date": "2026-12-18T20:22:22Z",
+ "modele": "claude-haiku-5-5"
+}

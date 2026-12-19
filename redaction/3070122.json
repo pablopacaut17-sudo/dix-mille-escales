@@ -1,0 +1,42 @@
+{
+ "accroche": "Náchod, petite ville de l'est de la Bohême, se découvre à pied entre son château, ses musées et ses collines couvertes de sommets à gravir. Ses forts et ses mémoriaux racontent une histoire militaire que l'on peut suivre de près.",
+ "pourquoi": [
+  "Le château de Náchod et son modèle en miniature permettent de comprendre l'architecture de la ville en une seule visite.",
+  "Le Běloveský pevnostní skanzen rassemble plusieurs postes de fortification numérotés, qu'on peut parcourir l'un après l'autre.",
+  "Une dizaine de sommets, comme Homolka, Dobrošov ou Věžička, offrent des promenades courtes au-dessus de la ville.",
+  "Le Park osobností, la Zámecká obora et Medvěd Ludvík font de la ville une étape agréable avec des enfants.",
+  "Les petites cafés et restaurants du centre, de la pizzeria à la cuisine vietnamienne, permettent de varier les repas sans quitter le centre."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées, du château et du zoo ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer, surtout hors saison.",
+  "Le Regionální Muzeum Náchod est cité deux fois dans les sources : il s'agit d'un seul établissement, à intégrer dans une même demi-journée.",
+  "Le Běloveský pevnostní skanzen se compose de plusieurs postes numérotés (Březinka, Lom, Voda, Montace, Vodojem) : prévoyez de les enchaîner plutôt que de les visiter isolément.",
+  "Pour les collines, choisissez Homolka, Dobrošov ou Věžička si vous avez peu de temps, et gardez Kostná hora ou Ovčák pour une seconde sortie.",
+  "Le Park osobností et la Zámecká obora se prêtent bien à une pause en fin de journée, après la visite des musées.",
+  "Pour un café sucré ou une glace, la Lázeňská cukrárna et le Škvorecký cafe sont deux adresses citées dans les sources.",
+  "Pour un repas typique, U Slovana propose de la cuisine régionale, tandis que le Viethaus et le Love Curry offrent une autre ambiance.",
+  "Le soir, le Mr. Shaker coctail bar et le Billiard klub, pub, complètent la fin de journée."
+ ],
+ "a_eviter": [
+  "Visiter les sommets par temps de pluie ou en fin de journée sans avoir repéré le chemin du retour.",
+  "Vouloir tout voir en une seule journée : le skanzen, le château et les collines demandent chacun du temps.",
+  "Faire l'impasse sur les mémoriaux : plusieurs portent la date 1866 et gagnent à être vus avec les musées.",
+  "Partir sans avoir vérifié les horaires des sites, qui ne sont pas connus dans les informations disponibles."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Náchod, donc aucune saison ne peut être recommandée avec certitude à partir de ces seuls faits. Les sommets et le skanzen en plein air demandent cependant de la marche, ce qui conseille de consulter une source météo fiable avant le départ.",
+ "un_jour": [
+  "Matin : visite du château de Náchod et de son modèle en miniature.",
+  "Late morning : Regionální Muzeum Náchod, puis les Mechanické závory et la Náchodská zvonkohra.",
+  "Midi : déjeuner à U Slovana, cuisine régionale.",
+  "Après-midi : montée vers Homolka ou Dobrošov, puis Jiráskova chata pour la vue.",
+  "Fin de journée : promenade au Park osobností et verre au Mr. Shaker coctail bar."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville, château de Náchod, modèle du château, Regionální Muzeum Náchod, Mechanické závory, Náchodská zvonkohra, puis dîner au Viethaus ou au Love Curry.",
+  "jour 2 : Běloveský pevnostní skanzen (Březinka, Lom, Voda, Montace, Vodojem), Pevnost Dobrošov N-D-S 73 Jeřáb, puis Kostná hora ou Dobrošov selon le temps, déjeuner à Pizza Klumpar ou au Istanbul Kebab.",
+  "jour 3 : Zámecká obora, Medvěd Ludvík, Park osobností, sommets Ovčák, Kobylice ou Červený kopec, goûter à la Lázeňská cukrárna, soirée au Billiard klub."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'histoire militaire et de marche douce, qui apprécieront les forts, les mémoriaux et les sommets accessibles depuis le centre.",
+ "date": "2026-12-18T22:51:02Z",
+ "modele": "claude-haiku-5-5"
+}

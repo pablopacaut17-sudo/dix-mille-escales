@@ -1,0 +1,41 @@
+{
+ "accroche": "Camberley, ville anglaise d'environ 30 000 habitants, se découvre à pied ou à vélo entre parcs, réserve naturelle et petites collines. Ses églises, ses monuments et une cuisine très variée en font une étape tranquille et facile à vivre.",
+ "pourquoi": [
+  "La ville compte de nombreux espaces verts, dont Camberley Park, Southwood Park, Krooner Park, Tekels Park et Heatherside Recreation Ground.",
+  "La Watchmoor Nature Reserve offre une promenade dans un cadre naturel, à quelques pas du centre-ville.",
+  "Plusieurs sommets, comme Deer Rock Hill, Collingwood Mount et Black Hill, donnent l'occasion de marcher et de sortir des rues.",
+  "Des monuments et sites insolites, comme le Basing Stone, The Obelisk ou le Wishmoor Cross, rendent les balades plus intéressantes.",
+  "La restauration est variée : fish and chips, cuisine indienne, népalaise, chinoise, pizzas, tex-mex et pubs."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des lieux de culte et des restaurants, car ces informations ne figurent pas dans nos données.",
+  "La liste des restaurants contient plusieurs enseignes répétées, notamment McDonald's, qui apparaît trois fois. Vérifiez l'adresse exacte avant de vous déplacer.",
+  "Watchmoor Nature Reserve apparaît deux fois dans nos données : il s'agit probablement du même site, mais une vérification sur place ou en ligne évitera toute confusion.",
+  "Pour les balades sur les sommets et les sites naturels, prévoyez des chaussures adaptées au terrain, surtout après la pluie.",
+  "Les pubs The Bear, The Claude du Vall et The Railway Arms sont de bons points de repli pour un déjeuner ou une soirée tranquille.",
+  "Pour un dîner plus soigné, Elaichi (indien), Bliss Restaurant & Bar (pan-asiatique et népalais) ou Zizzi (italien) sont des options à comparer.",
+  "Si vous voulez manger rapidement entre deux visites, Greggs, Subway ou Flame Works répondent à ce besoin.",
+  "Les églises de la ville, comme St Mary's Church, Holy Trinity Church ou St Michael's Church, se visitent facilement entre deux balades."
+ ],
+ "a_eviter": [
+  "Visiter les lieux de culte sans vérifier au préalable leurs horaires d'ouverture.",
+  "Se fier à la liste des restaurants sans contrôler les adresses, car certaines enseignes sont répétées.",
+  "Partir en randonnée sur les sommets ou dans la réserve sans chaussures adaptées."
+ ],
+ "quand_partir": "Nos données ne contiennent pas de normales climatiques pour Camberley, donc nous ne pouvons pas recommander une saison en particulier. Consultez les prévisions avant votre départ, en particulier si vous comptez marcher sur les sommets ou dans la réserve naturelle.",
+ "un_jour": [
+  "Commencez par la Watchmoor Nature Reserve pour une promenade dans un cadre naturel.",
+  "Continuez vers Collingwood Mount ou Black Hill pour une pause sur les sommets.",
+  "Rejoignez le centre-ville pour découvrir l'église High Cross Church et le Memorial Garden.",
+  "Déjeunez au pub The Bear ou au Railway Arms.",
+  "Terminez la journée à Camberley Park, puis dînez chez Elaichi ou à Bliss Restaurant & Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte du centre-ville, avec les églises High Cross Church, St Mary's Church et Holy Trinity Church, puis le Memorial Garden, et un déjeuner au pub The Claude du Vall.",
+  "Jour 2 : Journée de nature et de randonnée, avec la Watchmoor Nature Reserve, Deer Rock Hill, Collingwood Mount et Black Hill, puis un dîner à Zizzi ou au Bliss Restaurant & Bar.",
+  "Jour 3 : Visite des parcs, avec Camberley Park, Southwood Park, Krooner Park et Tekels Park, puis les monuments Basing Stone, The Obelisk et Wishmoor Cross, et un dernier repas chez Elaichi."
+ ],
+ "pour_qui": "Ce séjour convient surtout à un voyageur qui aime marcher, découvrir des parcs et des sites naturels, et prendre son temps dans une ville calme.",
+ "date": "2026-12-18T22:06:57Z",
+ "modele": "claude-haiku-5-5"
+}

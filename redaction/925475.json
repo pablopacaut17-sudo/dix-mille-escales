@@ -1,0 +1,41 @@
+{
+ "accroche": "Mzuzu est la capitale de la région nord du Malawi, une ville agricole entourée de plantations de thé et de café. Elle sert de porte d'entrée vers le parc national de Nyika et vers le lac Malawi.",
+ "pourquoi": [
+  "Mzuzu est au cœur d'une région agricole où le thé et le café sont les principales cultures commerciales, ce qui donne une vraie identité à la ville.",
+  "La ville se trouve à la jonction de trois routes goudronnées majeures, ce qui en fait une base pratique pour rayonner dans le pays.",
+  "La route du nord mène au parc national de Nyika, une région reculée qu'on rejoint en passant par Mzuzu.",
+  "La route du sud longe le Lac Malawi, et la route vers Lilongwe traverse les plateaux, deux paysages très différents à quelques heures de route.",
+  "Les prix y sont nettement plus bas qu'en France, le niveau général étant d'environ 0,66 fois le niveau français."
+ ],
+ "conseils": [
+  "Commencez votre visite par la Clocktower, un monument facile à repérer en centre-ville pour vous orienter.",
+  "Visitez la Chifunga Coffee Factory pour mieux comprendre la filière café qui fait vivre la région.",
+  "Pour un café en fin de matinée, rendez-vous au Mzuzu Coffee Den, un établissement repéré pour sa cuisine internationale et ses cafés.",
+  "Pour un repas typiquement africain, le Chapati Lady et le Manjolo Village cafe figurent parmi les adresses à retenir.",
+  "Si vous aimez la cuisine indienne, le Blue Tomato propose deux cartes mêlant indien et chinois, et l'A1 Indian Restaurant est une autre option.",
+  "Pour une cuisine italienne, le Macondo est l'adresse à tester.",
+  "Les bars Old Bill's, Little Havana et Paris offrent des soirées simples en ville.",
+  "Si vous prévoyez de rejoindre le parc de Nyika, vérifiez vos étapes et votre carburant avant de quitter les routes goudronnées."
+ ],
+ "a_eviter": [
+  "Ne pas partir pour le nord sans avoir préparé son itinéraire, car les régions reculées demandent plus d'anticipation que le centre-ville.",
+  "Éviter de venir pendant la saison des pluies (décembre à mars) si vous comptez sur des déplacements sans contrainte.",
+  "Ne pas réduire Mzuzu à une simple étape de transit : la ville vaut plus qu'une nuit de passage.",
+  "Ne pas oublier que la ville a une vie agricole et commerciale marquée ; mieux vaut la visiter en curieux plutôt qu'en touriste pressé."
+ ],
+ "quand_partir": "La saison sèche, de mai à octobre, offre les journées les plus agréables avec peu de pluie, surtout entre juin et août où les maximales tournent autour de 20 °C. Octobre et novembre sont les mois les plus chauds, avec des maximales d'environ 28 à 29 °C, tandis que décembre à mars concentre les fortes pluies, entre 219 et 284 mm par mois.",
+ "un_jour": [
+  "Matin : visite de la Clocktower, puis découverte de la Chifunga Coffee Factory.",
+  "Midi : déjeuner au Chapati Lady ou au Manjolo Village cafe.",
+  "Après-midi : pause au Mzuzu Coffee Den pour un café et une cuisine internationale.",
+  "Soir : dîner au Macondo ou au Blue Tomato, puis verre au Old Bill's Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la Clocktower et de la Chifunga Coffee Factory, déjeuner au Chapati Lady, puis pause café au Mzuzu Coffee Den.",
+  "Jour 2 : départ par la route du nord en direction du parc national de Nyika, une région reculée qui demande de bien préparer l'étape.",
+  "Jour 3 : retour vers Mzuzu, dîner au Macondo ou au Blue Tomato, puis soirée au Little Havana ou au Cloud 9 Suites avant de repartir par la route de votre choix."
+ ],
+ "pour_qui": "Ce voyageur curieux d'agriculture, de cafés et de routes moins fréquentées, qui accepte de préparer ses déplacements et apprécie les villes à taille humaine.",
+ "date": "2026-12-19T02:48:59Z",
+ "modele": "claude-haiku-5-5"
+}

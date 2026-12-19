@@ -1,0 +1,43 @@
+{
+ "accroche": "Sint-Katelijne-Waver, commune belge d'environ 19 500 habitants, se découvre à pied entre forts, réserves naturelles et lieux de culte. Ses musées et ses bois offrent une escapade simple, qui se prête bien aux promenades sans programme trop chargé.",
+ "pourquoi": [
+  "Les forts sont nombreux et variés : la Schans van Bosbeek, le Fort Koningshooikt, le Fort Midzelen et la Schans Dorpveld invitent à des visites en plein air.",
+  "Les réserves naturelles se succèdent autour de la commune, du Gasthuisbossen au Vossenbergbos en passant par le Zuurbossen, le Hondsbossen et la Goorbosbeekvallei.",
+  "Trois musées ponctuent le séjour : 't Grom, le musée de Midzelen et l'IFA-museum voor Oost-Duitse wagens, consacré aux véhicules est-allemands.",
+  "Le patrimoine religieux est riche de lieux plus intimes, comme la Sint-Catharinakerk, la Onze-Lieve-Vrouw ter Koortskapel, la grotte de Lourdes et la kapel Hoop der Hopelozen.",
+  "La restauration couvre des registres très différents, des restaurants régionaux aux friteries, en passant par les cafés et les pubs."
+ ],
+ "conseils": [
+  "Les lieux sont désignés par leur nom néerlandais dans les informations disponibles ; notez ces appellations exactes pour vous repérer sur les panneaux et demander votre chemin.",
+  "La liste compte plus de vingt lieux : groupez vos visites par secteur, par exemple les réserves naturelles d'un côté, les forts de l'autre, plutôt que de passer d'un bout à l'autre de la commune.",
+  "Les horaires des musées et des lieux de culte ne figurent pas dans les informations disponibles ; vérifiez-les sur place ou auprès des gestionnaires avant de vous déplacer.",
+  "Les forts et les réserves se visitent en extérieur : prévoyez des chaussures de marche et des vêtements adaptés à la météo du jour.",
+  "Pour un déjeuner rapide, les friteries Fruta Bella, Frituur Eric et Frituur Vijfhoek ou la Peter pan permettent de manger sur le pouce entre deux visites.",
+  "Pour un repas assis, De Vijfhoek est indiqué comme restaurant régional, et Mezzo comme brasserie.",
+  "Pour une pause gourmande, la glace de De Joppe est une halte simple au fil d'une promenade.",
+  "En fin de journée, les cafés et pubs Onder De Toren, Berthout, 't Kiliaantje et Steeneik offrent un cadre tranquille pour se poser.",
+  "Les sites intitulés SAFE ZONE et Respawn (N, S, E, W) sont mentionnés sans détail : renseignez-vous sur leur nature et leur accès avant de les intégrer à votre parcours."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et des lieux de culte, dont les informations ne sont pas disponibles ici.",
+  "Vouloir tout voir en une seule journée : la liste de sites est longue et mérite plusieurs jours pour être parcourue sans précipitation.",
+  "Visiter les forts et les réserves sans chaussures adaptées, puisque l'essentiel de ces sites se découvre en extérieur.",
+  "Ignorer les sites SAFE ZONE et Respawn sans les avoir identifiés, faute de précisions sur leur nature.",
+  "Limiter ses repas aux seuls restaurants : friteries, cafés et pubs complètent utilement l'offre de la commune."
+ ],
+ "quand_partir": "Les informations fournies ne comprennent pas de normales climatiques pour Sint-Katelijne-Waver, si bien qu'aucune saison ne peut être recommandée sur cette base. Avant de fixer vos dates, consultez des données météorologiques locales, surtout si vous comptez passer une grande partie de votre temps dans les réserves naturelles et sur les sites de forts en extérieur.",
+ "un_jour": [
+  "Matin : visite de la Schans van Bosbeek, un fort à explorer à pied.",
+  "Midi : déjeuner au restaurant régional De Vijfhoek, ou sur le pouce à la Frituur Eric.",
+  "Après-midi : promenade dans le Gasthuisbossen ou le Zuurbossen, puis visite du musée 't Grom.",
+  "Fin de journée : glace chez De Joppe, puis verre au pub Onder De Toren."
+ ],
+ "trois_jours": [
+  "jour 1 : musées. Visite de 't Grom, du musée de Midzelen et de l'IFA-museum voor Oost-Duitse wagens, avec déjeuner au restaurant Katelijne ou à la Midzeelhoeve.",
+  "jour 2 : forts. Parcours entre le Fort Koningshooikt, le Fort Midzelen, la Schans Dorpveld et la Schans van Bosbeek, avec une pause au Park en Domein Scholen- en Kloostercomplex Sint-Ursula.",
+  "jour 3 : nature et patrimoine religieux. Marche dans le Hondsbossen, le Vossenbergbos et la Goorbosbeekvallei, puis visites de la Sint-Catharinakerk, de la Onze-Lieve-Vrouw ter Koortskapel, de la grotte de Lourdes et de la kapel Hoop der Hopelozen."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire militaire, de musées insolites et de nature, qui aime marcher entre forts et bois et prendre le temps dans une petite commune.",
+ "date": "2026-12-18T23:04:15Z",
+ "modele": "claude-haiku-5-5"
+}

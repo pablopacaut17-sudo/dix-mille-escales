@@ -1,0 +1,41 @@
+{
+ "accroche": "Aïn M'Lila, ville algérienne d'environ 65 000 habitants, se découvre à travers ses cafés, ses restaurants et son belvédère Yacco. C'est une escale pour qui s'intéresse à la vie quotidienne plus qu'aux grands monuments.",
+ "pourquoi": [
+  "La ville offre une immersion dans le quotidien d'une ville algérienne de taille moyenne, loin des itinéraires les plus fréquentés.",
+  "Le belvédère Yacco permet d'avoir une vue d'ensemble sur la ville.",
+  "La liste des adresses est variée, de la restauration rapide aux restaurants assis, en passant par plusieurs cafés.",
+  "Les cafés offrent des pauses faciles à intercaler entre deux découvertes."
+ ],
+ "conseils": [
+  "Les données disponibles ne donnent ni horaires ni tarifs : vérifiez-les sur place avant de vous déplacer jusqu'au belvédère Yacco.",
+  "Pour un repas rapide, Magic food propose pizzas, sandwichs, burgers et pancakes.",
+  "Pour une pause café, vous pouvez choisir entre Café neems, Café slim, Vondom et café fedjkhi.",
+  "Pour un repas assis, Restaurant Ali Baba, Restaurant et café Ayoub, Restaurant et café Délice et Jhk sont à considérer.",
+  "Les noms de lieux peuvent varier d'une source à l'autre : demandez l'adresse exacte sur place en donnant le nom complet de l'établissement.",
+  "Les données ne précisent pas les moyens de paiement acceptés : prévoyez une solution de secours.",
+  "Combinez la visite du belvédère avec une pause dans l'un des cafés listés, pour profiter de la journée sans vous presser.",
+  "Les données ne contiennent aucune information sur les transports : renseignez-vous localement avant votre arrivée."
+ ],
+ "a_eviter": [
+  "Compter sur une offre de visites étoffée : une seule curiosité est recensée, et la ville se vit surtout en flânant et en mangeant sur place.",
+  "Partir sans avoir vérifié les horaires du belvédère et des établissements, qui ne figurent pas dans les données.",
+  "Vous fier à un nom d'établissement sans confirmation sur place, car les appellations peuvent varier.",
+  "Organiser une journée autour d'un seul point d'intérêt sans prévoir de marge pour les pauses et les imprévus."
+ ],
+ "quand_partir": "Les données fournies ne comportent pas de normales climatiques pour Aïn M'Lila, donc aucune recommandation saisonnière ne peut être fondée ici. Consultez des prévisions ou des relevés récents pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Commencer par un café au Café neems ou au Café slim pour se mettre au rythme de la ville.",
+  "Rejoindre le belvédère Yacco pour avoir une vue d'ensemble sur Aïn M'Lila.",
+  "Déjeuner au Restaurant Ali Baba ou au Restaurant et café Ayoub.",
+  "Faire une pause au Vondom ou au café fedjkhi en milieu d'après-midi.",
+  "Dîner au Jhk ou au Restaurant et café Délice."
+ ],
+ "trois_jours": [
+  "jour 1 : Café neems ou Café slim le matin, visite du belvédère Yacco dans la journée, puis déjeuner au Restaurant Ali Baba ou au Restaurant et café Ayoub.",
+  "jour 2 : petit-déjeuner ou pause au Café slim ou au Café neems, déjeuner rapide à Magic food, puis pause au Vondom ou au café fedjkhi et dîner au Restaurant et café Délice.",
+  "jour 3 : nouvelle pause café dans une adresse non encore testée, retour au belvédère Yacco à un autre moment de la journée (après vérification des horaires), puis dîner au Jhk."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne algérienne, qui aime s'attarder dans les cafés et découvrir une ville moyenne sans attendre de grands monuments.",
+ "date": "2026-12-18T21:03:02Z",
+ "modele": "claude-haiku-5-5"
+}

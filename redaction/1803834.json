@@ -1,0 +1,42 @@
+{
+ "accroche": "Liaocheng, ville de 1 229 768 habitants selon les données fournies, réunit une série de musées thématiques, de parcs et de lieux de mémoire. On y mange aussi bien, entre cuisine chinoise du quotidien, nouilles et spécialités régionales comme le hotpot de viande d'âne.",
+ "pourquoi": [
+  "Les musées sont très variés : le 中国运河文化博物馆 consacré à la culture du canal, le 聊城契约文化博物馆 sur les contrats anciens, le 聊城婚俗博物馆 sur les coutumes matrimoniales ou encore le 棉文化手工博物馆 dédié au coton.",
+  "Le 光岳楼 est le seul site signalé comme « à voir » dans la liste fournie, ce qui en fait un point d'ancrage naturel pour la visite.",
+  "Les parcs offrent des ambiances contrastées : jardins 陶公府, 绮园 et 清园, roseraie 九州洼月季公园, zoo 桃花山庄动物园 et zone humide 周公河湿地公园.",
+  "Les lieux de mémoire, comme le 孔繁森纪念馆, le 孙膑纪念馆 ou le 金方昌烈士故居, permettent de découvrir l'histoire locale à travers des personnages précis.",
+  "La table est variée, du bol de nouilles chez 天宝拉面 au hotpot de 驴肉 dans plusieurs établissements de la liste."
+ ],
+ "conseils": [
+  "La plupart des noms dans les données sont en chinois : notez-les en caractères sur votre téléphone pour les montrer aux chauffeurs et aux serveurs.",
+  "Plusieurs entrées portent le même libellé générique 纪念碑, avec des catégories parfois différentes (Monument ou Mémorial) : vérifiez ce que vous allez visiter avant de vous déplacer.",
+  "Plusieurs noms renvoient à la vieille ville (古城) ou au quartier de 古楼 : regrouper ces étapes dans une même demi-journée facilite l'itinéraire.",
+  "Les trois enseignes de viande d'âne ont des noms proches (东阿阿胶黑驴王子, 东阿驴肉馆, 养生驴肉火锅) : repérez bien celle que vous choisissez.",
+  "Les 炸鸡 et les restaurants de rue conviennent à un repas rapide, tandis que les restaurants classiques se prêtent mieux aux repas plus posés.",
+  "Les musées consacrés au patrimoine populaire (婚俗, 童年, 棉文化) se visitent bien ensemble, en une seule matinée.",
+  "Les parcs peuvent servir de pause entre deux visites : 凤凰广场, 凤凰台 et 凤凰苑植物园 se trouvent regroupés par leur nom, sans que cela préjuge de leur emplacement.",
+  "Pour les soirées, 乐迪乐音乐餐厅 et 坤和音乐酒吧 sont les seules adresses de la liste à proposer de la musique ; les horaires ne figurent pas dans nos données, vérifiez-les sur place."
+ ],
+ "a_eviter": [
+  "Ne pas se fier au seul libellé 纪念碑 : il désigne plusieurs lieux différents, dont la nature n'est pas toujours la même.",
+  "Ne pas improviser les horaires d'ouverture : ils ne figurent pas dans les données et doivent être vérifiés avant chaque visite.",
+  "Ne pas enchaîner plusieurs lieux de mémoire sans pause, car ces visites demandent une attention plus sobre que les parcs.",
+  "Ne pas confondre les établissements de viande d'âne aux noms voisins.",
+  "Ne pas limiter son séjour aux musées : les parcs et le zoo méritent une demi-journée à part entière."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison ou un mois précis. Il est prudent de consulter les données météo mensuelles avant de réserver, surtout pour les visites de parcs et du zoo, qui se font davantage en extérieur.",
+ "un_jour": [
+  "Matinée : visite du 光岳楼, site à voir de la liste.",
+  "Midi : déjeuner chez 天宝拉面 pour des nouilles, ou chez 西西米粉(聊城总店) pour des pâtes.",
+  "Après-midi : visite du 聊城古城保护与建设博物馆 puis du 中国运河文化博物馆.",
+  "Fin de journée : promenade au 凤凰台 ou au 聊城公园, avant un dîner à 东阿驴肉馆(古楼店)."
+ ],
+ "trois_jours": [
+  "Jour 1 : vieille ville et musées, avec le 光岳楼, le 聊城古城保护与建设博物馆, le 聊城山陕会馆 et le 中国运河文化博物馆.",
+  "Jour 2 : musées populaires et mémoire, avec le 东昌府木版童年博物馆, le 棉文化手工博物馆, le 聊城契约文化博物馆, le 孔繁森纪念馆, le 孙膑纪念馆 et le 范筑先烈士纪念馆.",
+  "Jour 3 : parcs et soirée, avec le 陶公府, le 绮园, le 清园, le 周公河湿地公园, la 九州洼月季公园 et le 桃花山庄动物园, puis un dîner au 乐迪乐音乐餐厅 ou une soirée au 坤和音乐酒吧."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine populaire et d'histoire locale, qui apprécie les musées thématiques, les jardins et une cuisine de rue sans prétention.",
+ "date": "2026-12-18T20:06:55Z",
+ "modele": "claude-haiku-5-5"
+}

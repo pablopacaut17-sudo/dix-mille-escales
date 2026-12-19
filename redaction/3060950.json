@@ -1,0 +1,43 @@
+{
+ "accroche": "Brezno, ville slovaque d'environ 20 000 habitants, réunit musées, églises, mémoriaux et plusieurs sommets ou espaces naturels protégés. C'est une étape qui se prête bien à une visite tranquille, entre patrimoine local et marche en altitude.",
+ "pourquoi": [
+  "Le Horehronské múzeum s'étend sur plusieurs sites (le musée principal, le Meštiansky dom et le Literárne Brezno), ce qui permet de découvrir la ville sous différents angles.",
+  "La ville compte un nombre notable de lieux de culte : la synagogue, le monastère piariste, l'église Notre-Dame, l'église de l'Assomption et l'église évangélique.",
+  "Les mémoriaux sont nombreux et jalonnent la ville, de la place des personnages liés à l'histoire locale aux monuments dédiés aux victimes de la Seconde Guerre mondiale.",
+  "Les sommets et espaces naturels protégés, comme Horné lazy, Bukovina, Skalka, Kozí chrbát ou la Breznianska skalka, offrent des options de marche et de points de vue.",
+  "Pour les familles, la Rozprávková farmička (zoo) et le Mestský park offrent des lieux de détente entre deux visites."
+ ],
+ "conseils": [
+  "Commencez par le musée principal, le Horehronské múzeum, pour avoir le contexte avant de visiter les sites annexes.",
+  "De nombreux noms sont en slovaque : repérez les mots Kostol (église), Múzeum (musée), Mestský park (parc) et Mémorial pour vous orienter sur les panneaux.",
+  "La liste distingue un belvédère et un sommet nommés Skalka : vérifiez lequel vous visez avant de partir.",
+  "Horné lazy apparaît à la fois comme sommet et comme espace naturel protégé ; renseignez-vous sur les règles du site avant d'y aller.",
+  "Le Mestský park se prête à une pause entre deux visites de mémoriaux ou d'églises.",
+  "Pour les cafés, le Grinders Coffee Club et le Nábrežie Café sont cités parmi les adresses où faire une halte.",
+  "Pour un repas, la Slovenská reštaurácia porte un nom qui indique une cuisine slovaque ; le Miraiki propose quant à lui des plats japonais (sushis, ramen, poke).",
+  "Les horaires et tarifs des musées et sites ne figurent pas dans nos sources : vérifiez-les sur place ou auprès des structures avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Confondre les deux entrées nommées Skalka ou les deux entrées Horné lazy avant de partir, car elles ne désignent pas le même type de lieu.",
+  "Enchaîner tous les mémoriaux sans pause : ils sont nombreux et souvent situés à proximité les uns des autres, ce qui peut donner une visite répétitive.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, faute d'informations dans nos sources.",
+  "Partir en randonnée vers les sommets sans vérifier la météo le jour même, les données climatiques n'étant pas disponibles dans nos sources.",
+  "Ignorer les inscriptions des mémoriaux : plusieurs portent des intitulés proches, comme les deux plaques Obetiam 2. svetovej vojny, et leur lecture éclaire la visite."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits dont nous disposons, nous ne pouvons donc pas proposer de période idéale fondée sur des normales. Avant de partir, consultez les prévisions locales, surtout si vous comptez marcher vers les sommets ou les espaces naturels protégés. Pour les visites de musées et d'églises, la météo a en revanche moins d'incidence.",
+ "un_jour": [
+  "Matin : visite du Horehronské múzeum, puis du Meštiansky dom et du Literárne Brezno.",
+  "Fin de matinée : promenade au Mestský park, avec un arrêt à la Radnica, classée monument national culturel.",
+  "Midi : déjeuner à la Slovenská reštaurácia ou au Miraiki selon votre envie.",
+  "Après-midi : visite de la Synagóga, puis du Piaristický kláštor et de l'église Notre-Dame (Kostol Panny Márie).",
+  "Soirée : verre au Bombura klub, au Piccolo ou au Praženica pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville, avec le Horehronské múzeum et ses sites annexes, la synagogue, le monastère piariste et les églises (Kostol Panny Márie, Kostol Nanebovzatia Panny Márie, Evanjelický a. v. kostol).",
+  "Jour 2 : parcours des mémoriaux (Sídlo SNP, Mariánsky stĺp, Opevnenie mesta Brezna, Samuel Sekuris), suivi de la Rozprávková farmička et du DOUBLE RED Cars Museum.",
+  "Jour 3 : journée nature, avec la Skalka (belvédère ou sommet), la Breznianska skalka, les sommets Horné lazy, Kozí chrbát et Bukovina, selon votre niveau et la météo du jour."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de patrimoine local, qui aime alterner visites de musées et d'églises avec des marches vers les sommets, dans une ville à taille humaine.",
+ "date": "2026-12-18T23:01:35Z",
+ "modele": "claude-haiku-5-5"
+}

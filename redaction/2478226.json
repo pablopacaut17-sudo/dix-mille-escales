@@ -1,0 +1,39 @@
+{
+ "accroche": "Tamalous est une ville algérienne d'environ 32 500 habitants, où la vie se partage surtout autour des cafés et des tables de restaurant. Le voyageur qui aime observer le quotidien local y trouvera de quoi s'attarder.",
+ "pourquoi": [
+  "Les cafés y sont nombreux et variés, du café de gare routière aux salons de thé, ce qui permet de voir la vie locale au fil de la journée.",
+  "La liste des adresses comprend des restaurants de cuisine régionale, comme le Restaurant Lallouche, pour goûter à la table du pays.",
+  "Avec une population d'environ 32 500 habitants, Tamalous est une ville de taille moyenne, où l'on se déplace facilement à pied entre les lieux de restauration.",
+  "Le Salon de thé Badache et le Café Boubeggare offrent des haltes calmes pour prendre le temps entre deux visites ou deux repas."
+ ],
+ "conseils": [
+  "Les fiches disponibles indiquent le nom et le type d'établissement, mais ni horaires, ni prix, ni adresses précises : il est prudent de vérifier sur place si l'établissement est ouvert avant de vous déplacer.",
+  "Pour une première découverte, le Restaurant Lallouche est présenté comme un restaurant de cuisine régionale, ce qui en fait un bon choix pour goûter aux spécialités locales.",
+  "Le Café Gare Routière est une option pratique si vous arrivez ou repartez par la gare routière : vous pourrez y patienter ou y prendre un premier café.",
+  "Les cafés sont des lieux de rencontre ; n'hésitez pas à vous y installer plus longtemps pour observer la vie du quartier.",
+  "Mélangez les types d'adresses : cafés le matin et l'après-midi, restaurants pour le déjeuner et le dîner, afin de varier les expériences.",
+  "Les noms de certains établissements, comme le Restaurant lycée Seniger Boukhmis ou le Restaurant Clinique obstétrique, indiquent un lieu rattaché à une institution ; renseignez-vous avant de vous y rendre pour éviter toute mauvaise surprise.",
+  "Gardez un peu de liquide sur vous, et interrogez les habitants ou le personnel sur les spécialités du jour, plutôt que de compter sur des informations de prix ou de carte que nous n'avons pas."
+ ],
+ "a_eviter": [
+  "Se fier à une adresse sans la vérifier : les fiches ne précisent pas les horaires ni les coordonnées complètes.",
+  "Supposer que tous les établissements proposent la même chose : la liste mêle cafés et restaurants, et chacun a son propre rôle dans la journée.",
+  "Arriver sans plan pour les repas, surtout en fin de journée, car les horaires ne sont pas connus à l'avance.",
+  "Confondre les établissements rattachés à une institution (lycée, clinique) avec des restaurants ordinaires sans avoir vérifié leur accès."
+ ],
+ "quand_partir": "Les données climatiques, comme les normales de température ou de précipitations, ne figurent pas dans les faits fournis, et aucune recommandation saisonnière ne peut donc être fondée sérieusement. Il est conseillé de consulter les données météorologiques de la région avant de fixer vos dates.",
+ "un_jour": [
+  "Commencez la matinée au Café Gare Routière tamalous, pour un café et l'ambiance des départs et arrivées.",
+  "Déjeunez au Restaurant Lallouche, qui propose une cuisine régionale.",
+  "Faites une pause l'après-midi au Salon de thé Badache, ou au café Boubeggare, pour vous reposer et observer le quartier.",
+  "Dînez au Restaurant Bousakta ou au Restaurant Bouakkez, selon ce qui est ouvert et ce qui vous tente le soir."
+ ],
+ "trois_jours": [
+  "jour 1 : Petit-déjeuner au CAFE SAYOUD, déjeuner au Restaurant Lallouche, café à la cafe boudrouma en fin d'après-midi, dîner au Restaurant bourekkouk hamid.",
+  "jour 2 : Café waghleci le matin, déjeuner au Restaurant agred, pause au Salon de thé Badache, dîner au Restaurant Bouakkez.",
+  "jour 3 : Café Gare Routière tamalous pour commencer la journée, déjeuner au Restaurant Bousakta, goûter au café Boubeggare avant de repartir."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de la vie quotidienne, des cafés et de la cuisine locale, qui préfère flâner et échanger plutôt que de suivre un parcours de monuments.",
+ "date": "2026-12-18T21:59:00Z",
+ "modele": "claude-haiku-5-5"
+}

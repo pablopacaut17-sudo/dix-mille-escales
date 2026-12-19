@@ -1,0 +1,43 @@
+{
+ "accroche": "Pasto, ville de près de 393 000 habitants en Colombie, se découvre à pied, entre parcs, musées et lieux de mémoire. Ses cafés et ses restaurants régionaux offrent une bonne entrée dans la cuisine locale.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec près de 393 000 habitants, qui se parcourt par étapes sans programme trop chargé.",
+  "De nombreux espaces verts, du Parque de Santa Bárbara à la Zona Verde, en passant par le Parque de Palermo et le Parque San Juan de Dios.",
+  "Une offre muséale variée, du Museo del Oro au Museo del Carnaval, en passant par la Pinacoteca Departamental et la Casa de la Ciencia.",
+  "Des mémoriaux et monuments qui jalonnent la ville, comme le Monumento al trabajo ou l'Escudo de Pasto aux lions.",
+  "Une cuisine régionale accessible, avec la Picantería Ipiales ou Guadalquivir, et des cafés comme La Catedral ou Águra bici-café cultural."
+ ],
+ "conseils": [
+  "Les données disponibles ne précisent ni horaires ni tarifs : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer, en particulier pour les musées.",
+  "Pour une première découverte, commencez par le Parque de Santa Bárbara et la Zona Verde, deux étapes qui se prêtent bien à une promenade d'orientation.",
+  "Le Museo del Carnaval est un bon complément au Museo del Oro si vous voulez comparer deux façons de raconter l'identité locale.",
+  "Pour déjeuner dans un cadre régional, la Picantería Ipiales et La Ipialeña, Picanteria sont les adresses à privilégier.",
+  "La Catedral propose à la fois une cuisine régionale et internationale, pratique si votre groupe a des goûts variés.",
+  "Si vous disposez de peu de temps, concentrez-vous sur quelques parcs plutôt que de tenter de tous les voir.",
+  "La Loma Campoalegre, classée comme sommet, demande du temps et une bonne préparation : renseignez-vous sur l'accès avant de partir.",
+  "Les statues et mémoriaux, comme le Monumento al trabajo ou le Busto homenaje a Alejandro Santander, se repèrent bien au fil de la promenade, sans nécessiter une visite prolongée.",
+  "Pour une pause sucrée ou glacée entre deux visites, La Paila Gourmet et Cremas y Creps sont des options simples."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires ou des tarifs : les faits disponibles n'en donnent aucun, vérifiez tout avant de partir.",
+  "Vouloir tout voir en une journée : la liste de lieux est très longue, avec plusieurs entrées répétées.",
+  "Confondre tous les « Parc » : certains sont en réalité des établissements scolaires ou sportifs, comme l'INEM Pasto Luis Delfín Insuasty ou le Polideportivo barrio Chambú.",
+  "Supposer que tous les restaurants ouvrent aux mêmes heures : les données ne les précisent pas, il faut vérifier au cas par cas."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Pasto, je ne peux donc pas désigner une meilleure période sans risquer d'inventer. Consultez les prévisions et les données d'un service météorologique officiel avant de fixer vos dates, puis adaptez votre programme aux conditions du moment.",
+ "un_jour": [
+  "Matin : promenade au Parque de Santa Bárbara, puis à la Zona Verde.",
+  "Fin de matinée : visite du Museo del Oro.",
+  "Midi : déjeuner à la Picantería Ipiales ou à La Ipialeña, Picanteria.",
+  "Après-midi : Pinacoteca Departamental, puis Casa de la Ciencia.",
+  "Fin de journée : pause au Águra bici-café cultural."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et promenade, avec le Parque de Santa Bárbara, la Zona Verde, le Parque de Palermo et le Parque San Juan de Dios, puis un café à La Catedral.",
+  "jour 2 : musées et mémoire, avec le Museo del Oro, le Museo del Carnaval, la Pinacoteca Departamental et la Casa de la Ciencia, en ajoutant le Monumento al trabajo et l'Escudo de Pasto au fil de la journée.",
+  "jour 3 : sommet et cuisine régionale, avec la Loma Campoalegre si le temps le permet, suivie d'un déjeuner chez Guadalquivir ou à la Picantería Ipiales et d'un dîner à Napoli."
+ ],
+ "pour_qui": "Voyageur curieux de musées, de cuisine régionale et de promenades urbaines, qui aime découvrir une ville à son rythme sans programme trop serré.",
+ "date": "2026-12-18T20:13:41Z",
+ "modele": "claude-haiku-5-5"
+}

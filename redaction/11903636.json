@@ -1,0 +1,41 @@
+{
+ "accroche": "Vingt-deuxième arrondissement de Vienne et le plus grand de la ville, Donaustadt couvre près d'un quart de la superficie municipale. Ses bords du Danube, ses jardins et ses musées offrent une autre façon de découvrir la capitale autrichienne.",
+ "pourquoi": [
+  "Donaustadt est le plus grand arrondissement de Vienne, et il n'a pris cette forme qu'en 1954, ce qui en fait un territoire à la physionomie variée.",
+  "Les espaces verts y sont nombreux : les Blumengärten Hirschstetten, le Strombucht et le parc ArbeiterInnenstrand permettent de sortir du centre historique.",
+  "Les familles trouveront de quoi occuper une journée avec le Zoo Hirschstetten, la Vienna Kids Farm et l'AquaScope.",
+  "Les amateurs d'histoire et de musées y trouveront l'Aspern Essling 1809, le Bezirksmuseum Donaustadt et le Österreichisches Gartenbaumuseum.",
+  "On y mange à des prix proches de ceux de la France, avec une belle sélection de cuisine régionale autrichienne et d'établissements italiens."
+ ],
+ "conseils": [
+  "Prévoyez de la place dans votre emploi du temps : l'arrondissement est très étendu, et les lieux à voir sont dispersés plutôt que regroupés autour d'un centre.",
+  "Pour un déjeuner au bord de l'eau, le Restaurant am Weststrand et le Selbstverständlich Strandbeisl sont deux adresses qui correspondent à cet usage, selon les faits disponibles.",
+  "Pour un petit-déjeuner ou une pâtisserie, la boulangerie-café Leo der Seestadtbäcker est citée pour ses petits-déjeuners, ses gâteaux et ses crêpes.",
+  "Si vous cherchez une cuisine autrichienne plus traditionnelle, Zur Alten Kaisermühle et Oide Donau proposent une cuisine régionale, le premier avec une spécialité de poisson et de grillades.",
+  "Pour un repas plus rapide ou un budget serré, les enseignes de restauration rapide sont nombreuses, mais les restaurants asiatiques (Only Noodle, Hua Qiang) et indiens (Curry Vibes) offrent davantage de choix.",
+  "Les niveaux de prix sont légèrement supérieurs à ceux de la France (indice 1,07), prévoyez donc un peu plus de marge dans votre budget que vous ne le feriez à Paris ou Lyon.",
+  "Le Danube et ses berges ont une grande place dans le quotidien de l'arrondissement : n'hésitez pas à combiner une visite de musée avec une pause au bord de l'eau.",
+  "Consultez les horaires des musées, zoos et lieux de culte avant de partir, car ces informations ne figurent pas dans les données qui m'ont été transmises."
+ ],
+ "a_eviter": [
+  "Penser que Donaustadt se visite en une après-midi : la taille de l'arrondissement impose de choisir deux ou trois lieux maximum par journée.",
+  "Vouloir tout voir en hiver : les températures maximales moyennes descendent à 5 °C en janvier et décembre, ce qui limite les visites en extérieur.",
+  "Ignorer la pluie en septembre : c'est le mois le plus arrosé (102 mm en moyenne), avec 11 jours de pluie.",
+  "Prévoir un repas en fin de journée sans vérifier les horaires : les établissements n'ont pas été renseignés avec leurs heures d'ouverture dans les faits fournis."
+ ],
+ "quand_partir": "Les mois les plus agréables pour une visite en extérieur sont mai et juin, avec des températures maximales moyennes de 19,8 °C et 26,2 °C et des pluies modérées (67 mm en mai, 70 mm en juin). Septembre est le mois le plus pluvieux (102 mm), alors qu'octobre est plus sec (42 mm), ce qui en fait une bonne alternative pour les visites en plein air en fin de saison. Juillet et août sont les mois les plus chauds, avec des maximales autour de 27 °C.",
+ "un_jour": [
+  "Matin : petit-déjeuner à la boulangerie-café Leo der Seestadtbäcker, puis visite de l'Aspern Essling 1809 pour l'histoire locale.",
+  "Midi : déjeuner au Restaurant am Weststrand ou au Selbstverständlich Strandbeisl.",
+  "Après-midi : promenade aux Blumengärten Hirschstetten, puis découverte du Strombucht.",
+  "Fin de journée : dîner à Zur Alten Kaisermühle, pour goûter une cuisine viennoise et des poissons, avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des musées de l'arrondissement, avec l'Aspern Essling 1809, le Bezirksmuseum Donaustadt et le Österreichisches Gartenbaumuseum, puis dîner à l'Oide Donau.",
+  "Jour 2 : journée nature et famille avec le Zoo Hirschstetten, la Vienna Kids Farm et les Blumengärten Hirschstetten, en prenant un déjeuner à la boulangerie-café Leo der Seestadtbäcker.",
+  "Jour 3 : journée au bord de l'eau avec le Strombucht, le parc ArbeiterInnenstrand et l'AquaScope, suivie d'un repas au Restaurant am Weststrand ou au Selbstverständlich Strandbeisl."
+ ],
+ "pour_qui": "Donaustadt conviendra surtout aux familles et aux voyageurs curieux de quartiers hors du centre, qui apprécient les espaces verts, les bords du Danube et les musées de proximité.",
+ "date": "2026-12-19T03:07:11Z",
+ "modele": "claude-haiku-5-5"
+}

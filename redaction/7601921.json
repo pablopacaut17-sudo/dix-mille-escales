@@ -1,0 +1,43 @@
+{
+ "accroche": "À Taïwan, Zhongxing New Village se découvre à un rythme tranquille, entre parcs, petites collines et lieux de culte. Ses noms de lieux, mêlant sommets, musées et temples, donnent le ton d'une visite qui se fait au gré des promenades.",
+ "pourquoi": [
+  "Les parcs sont nombreux et variés, du jardin botanique Fangzhou (方舟植物園) au parc Zhongshan (中山公園) en passant par le parc Changchun (長春公園).",
+  "Plusieurs sommets se gravissent depuis des points d'accès identifiés, comme le Dahushan (大虎山), le Neilushan (內轆山) et le Linzitou (林子頭).",
+  "Les lieux de culte, comme le temple Dunhe (草屯敦和宮), le Zi Wei Gong (草屯紫微宮) ou le temple Huide (惠德宮), offrent un aperçu de la vie religieuse locale.",
+  "Les musées sont peu nombreux mais différents : archives historiques taïwanaises, art au musée Huhshan (虎山藝術館) et design artisanal à la Maison du design (工藝設計館).",
+  "La table est simple et variée, avec des nouilles, des raviolis, des pains fourrés, des plats végétariens et des glaces."
+ ],
+ "conseils": [
+  "Commencez par les parcs et les collines le matin, quand il fait plus frais pour marcher ; les sentiers ne sont pas décrits dans les données, mais leur accès se trouve à l'entrée du Huhshan (虎山登山道入口).",
+  "Les horaires d'ouverture et les tarifs ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de vous déplacer, en particulier pour les musées et le zoo.",
+  "Le zoo Jiujiufeng (九九峰動物樂園) peut constituer une sortie en famille, à combiner avec le parc pour enfants Guanghua (光華公園).",
+  "Pour les repas, la plupart des adresses listées sont de petits restaurants ou des échoppes : privilégiez le paiement en espèces et soyez prêt à ne pas trouver de carte en anglais.",
+  "Pour un petit-déjeuner ou un en-cas, la bouillie et les galettes fourrées du restaurant Meiyuan (梅園餡餅粥) sont une option locale simple.",
+  "Les raviolis de la chaîne Bafang Yunji (八方雲集) sont listés à plusieurs adresses, ce qui permet de choisir celle qui est la plus proche de votre itinéraire.",
+  "Pour un repas sans viande, le restaurant végétarien Chanyi (禪意素食館) figure parmi les adresses répertoriées.",
+  "Prévoyez deux ou trois lieux par demi-journée plutôt que de tout viser : la ville se parcourt bien, mais les distances et les temps de trajet ne sont pas précisés dans les données."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner sommets, musées et temples dans la même journée, ce qui fatigue vite.",
+  "Partir en randonnée à midi, en pleine chaleur, sans eau ni protection solaire.",
+  "Se fier aux horaires sans les vérifier : ils ne figurent pas dans les informations disponibles et peuvent varier selon le jour.",
+  "Supposer que tous les restaurants prennent la carte bancaire ou parlent anglais ; les petites adresses fonctionnent souvent en espèces.",
+  "Visiter les lieux de culte en tenue trop légère ou en faisant du bruit ; un comportement discret est de mise dans les temples."
+ ],
+ "quand_partir": "Les normales climatiques n'étaient pas fournies dans les faits vérifiés, donc aucune période précise ne peut être recommandée à partir de ces données. Consultez les moyennes mensuelles de températures et de précipitations de Taïwan avant de fixer vos dates, surtout si vous prévoyez des randonnées sur les sommets.",
+ "un_jour": [
+  "Matin : prenez le sentier au départ du point d'accès du Huhshan (虎山登山道入口) et grimpez jusqu'au sommet du Dahushan (大虎山).",
+  "Midi : déjeunez aux Nouilles Ahe (阿和擔仔麵) ou aux Nouilles de Nantou (南投意麵), selon l'envie.",
+  "Début d'après-midi : visitez le musée Huhshan (虎山藝術館) puis l'abri antiaérien n° 39 du Huhshan (虎山39號防空洞).",
+  "Fin d'après-midi : promenez-vous au parc de Huhshan (虎山公園) puis au parc Zhongxing Special Zone (中興特區公園), avec un arrêt au belvédère.",
+  "Soir : dînez à l'une des adresses de Bafang Yunji (八方雲集) et terminez par une glace à J一間冰品館."
+ ],
+ "trois_jours": [
+  "jour 1 : journée nature. Montez au Dahushan (大虎山), au Neilushan (內轆山) et au Linzitou (林子頭), puis détendez-vous au parc Huhshan (虎山公園) et au parc aquatique Huhshan (虎山親水公園).",
+  "jour 2 : journée patrimoine. Visitez les archives historiques taïwanaises (國史館臺灣文獻館) et la Maison du design (工藝設計館), puis le monument Zhongxing Hall (中興會堂), avant de terminer par les temples Zi Wei Gong (草屯紫微宮) et Dunhe Gong (草屯敦和宮).",
+  "jour 3 : journée famille et gourmandise. Allez au zoo Jiujiufeng (九九峰動物樂園), au parc des animaux de compagnie de Caotun (草屯寵物公園) et au jardin botanique Fangzhou (方舟植物園), puis finissez par un repas au restaurant de nouilles Ahe (阿和擔仔麵) ou au restaurant végétarien Chanyi (禪意素食館)."
+ ],
+ "pour_qui": "Le voyageur curieux de nature accessible et de patrimoine local, qui préfère les balades à pied, les petits sommets et la cuisine de quartier aux grands sites très fréquentés.",
+ "date": "2026-12-18T22:26:29Z",
+ "modele": "claude-haiku-5-5"
+}

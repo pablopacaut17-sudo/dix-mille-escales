@@ -1,0 +1,42 @@
+{
+ "accroche": "Craigieburn, ville australienne d'environ 65 000 habitants, se découvre au fil de ses nombreux parcs, réserves et promenades. C'est une étape à parcourir à pied, de réserve en réserve, avec quelques pauses dans les cafés et restaurants du centre.",
+ "pourquoi": [
+  "Le réseau d'espaces verts est dense : les faits recensent plusieurs dizaines de parcs et réserves, des petits espaces de quartier aux parcs plus étendus comme Woodlands Park ou Greenvale Lakes.",
+  "Les promenades comme le Litton-Carlisle Walkway ou le Boyden-Kennedy Walkway relient les quartiers et permettent de passer d'un espace vert à l'autre.",
+  "Summer Hill, seul sommet répertorié, mérite une halte pour qui aime les points hauts.",
+  "L'offre de restauration est variée, des cafés aux fish and chips, en passant par les pizzerias, les kebabs et deux restaurants à table.",
+  "À l'échelle d'une ville de cette taille, on se repère vite et l'on peut enchaîner plusieurs lieux dans la même journée."
+ ],
+ "conseils": [
+  "Prévoyez de marcher : les walkways relient plusieurs parcs et se parcourent mieux à pied qu'en voiture.",
+  "Pour un pique-nique, Hyde Park Reserve, Hamilton Park ou Boyden Square sont de bons points de départ.",
+  "Pour un petit-déjeuner, Jolly Miller est répertorié comme café western proposant le breakfast.",
+  "Entre deux parcs, Daniel's Donuts propose donuts, pies et milkshakes, pratique pour une pause sucrée.",
+  "Starbucks, The Coffee Club, Espresso Lane et Lago Fino permettent de faire une pause café sans s'éloigner des promenades.",
+  "Pour un repas assis, Ribs & Burgers et Fieste sont les deux restaurants à table de la liste.",
+  "Repérez les réserves sur une carte avant de partir : nombre d'entre elles portent le nom d'une rue ou d'un quartier.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer : les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Espérer une grande offre de restaurants gastronomiques : la liste est dominée par la restauration rapide.",
+  "Multiplier les visites inutiles : certains lieux apparaissent en double dans la liste, comme Woodlands Park ou Boyden-Kennedy Walkway.",
+  "Partir sans vérifier les horaires des cafés et restaurants, qui ne figurent pas dans les informations disponibles.",
+  "Traverser la ville en voiture sans s'arrêter : les walkways se découvrent mieux à pied."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez un service météorologique officiel avant de fixer vos dates, surtout si vous comptez passer de longues heures dans les parcs et sur les promenades.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Jolly Miller.",
+  "Matinée : promenade le long du Litton-Carlisle Walkway, puis halte à Pembroke Crescent Reserve.",
+  "Midi : pique-nique à Hamilton Park ou à Boyden Square.",
+  "Après-midi : marche par le Boyden-Kennedy Walkway, puis arrêt à Woodlands Park.",
+  "Fin de journée : dîner à Ribs & Burgers ou à Fieste."
+ ],
+ "trois_jours": [
+  "jour 1 : petit-déjeuner à Jolly Miller, promenade sur le Litton-Carlisle Walkway et pique-nique à Hamilton Park, puis fin d'après-midi à Pembroke Crescent Reserve.",
+  "jour 2 : balade jusqu'à Summer Hill, puis visite de Greenvale Lakes, avec une pause café à Lago Fino.",
+  "jour 3 : découverte de Craigieburn Gardens, Norval Green et Tiffany Crescent Reserve, avec une pause sucrée chez Daniel's Donuts et un dîner à Fieste."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à qui aime marcher de parc en parc et s'arrêter pour une pause, sans chercher de grands sites touristiques.",
+ "date": "2026-12-18T21:03:20Z",
+ "modele": "claude-haiku-5-5"
+}

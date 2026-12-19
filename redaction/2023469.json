@@ -1,0 +1,41 @@
+{
+ "accroche": "Irkutsk, ville de plus de 620 000 habitants, se découvre à pied entre églises, musées et demeures de familles aristocratiques. Ses cafés, ses restaurants de cuisine régionale et ses lieux plus inattendus, du planétarium au Nerpinarium, donnent à votre séjour une belle variété.",
+ "pourquoi": [
+  "Les musées y sont nombreux et variés, de la propriété Soukatchev aux collections de technique militaire et d'objets de l'époque soviétique.",
+  "Le patrimoine religieux est riche : la synagogue, l'église de la Sainte-Croix, la cathédrale de l'Épiphanie et plusieurs autres églises se visitent dans le même quartier.",
+  "Des lieux moins attendus, comme le Nerpinarium, le planétarium ou le parc Yama, offrent une pause hors du circuit culturel.",
+  "La scène culinaire va des cafés aux restaurants de cuisine régionale, sibérienne ou d'Extrême-Orient, en passant par la cuisine asiatique et italienne."
+ ],
+ "conseils": [
+  "Les musées sont nombreux et de tailles très inégales : choisissez-en deux ou trois par jour plutôt que de tout viser.",
+  "Plusieurs entrées portent le nom de Soukatchev dans les données ; vérifiez sur place laquelle correspond à la visite que vous voulez faire.",
+  "Les horaires et jours de fermeture ne figurent pas dans les informations dont nous disposons : confirmez-les avant de vous déplacer, notamment pour les musées et le planétarium.",
+  "Pour une pause rapide en journée, les cafés Coffee Like et smart day sont pratiques.",
+  "Unga propose une cuisine russe et régionale, une bonne occasion de goûter aux spécialités locales.",
+  "Le Sibirski Loft, orienté vers la cuisine sibérienne et d'Extrême-Orient, propose aussi des plats végétariens et véganes, utiles si vous avez un régime particulier.",
+  "Pour une soirée plus animée, le Rok'n'Roll Pub ou l'Embargo (bar, burgers, fruits de mer, grillades) sont des options à considérer.",
+  "Les monuments, comme le mémorial à l'amiral Koltchak ou le char « Irkoutski Komsomolets », se regardent facilement entre deux visites à pied.",
+  "Les noms de nombreux lieux sont donnés en russe : munissez-vous de leur nom en cyrillique, car les indications en d'autres langues peuvent manquer."
+ ],
+ "a_eviter": [
+  "Vouloir visiter tous les musées en une seule journée : la liste est longue et les trajets prennent du temps.",
+  "Partir sans avoir vérifié les horaires, qui ne figurent pas dans nos données et peuvent changer.",
+  "Confondre les différents lieux portant le nom de Soukatchev, qui ne correspondent pas forcément au même site.",
+  "Limiter ses repas aux enseignes de restauration rapide, alors que les cafés et restaurants régionaux offrent une expérience plus riche."
+ ],
+ "quand_partir": "Les informations dont nous disposons ne comportent pas de normales climatiques, nous ne pouvons donc pas recommander un mois précis. Consultez les températures moyennes du mois envisagé avant de partir, car la plupart des visites (musées, églises, restaurants) se font à l'intérieur et le climat pèsera surtout sur les promenades dans les parcs et devant les monuments.",
+ "un_jour": [
+  "Matinée à la propriété Soukatchev (Усадьба В. П. Сукачёва), puis visite de la maison des Volkonski.",
+  "Déjeuner à Unga, pour goûter la cuisine russe et régionale.",
+  "Après-midi consacré au patrimoine religieux : cathédrale de l'Épiphanie, église de la Sainte-Croix et synagogue.",
+  "Soirée au Sibirski Loft, pour un dîner de cuisine sibérienne et d'Extrême-Orient."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et musées. Matinée à la propriété Soukatchev, puis maisons des Volkonski et des Troubetskoï. Après-midi au musée d'histoire de la ville Sibiriakov, puis dîner à l'Embargo.",
+  "jour 2 : patrimoine religieux et mémoire. Visite de la cathédrale de l'Épiphanie, des églises de la Sainte-Croix, Znamenskaïa et Spasskaïa, puis de la synagogue. Dans l'après-midi, le mémorial à Koltchak, le monument à Lénine et l'ancien cimetière musulman. Déjeuner à Unga.",
+  "jour 3 : découvertes hors du circuit. Matinée au Nerpinarium, puis au planétarium. Après-midi au parc Yama, au musée du thé et à l'ancienne caserne de pompiers de 1901. Dîner au Sibirski Loft."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de musées et de patrimoine religieux, qui aime flâner en ville et goûter la cuisine locale autant que les grands sites.",
+ "date": "2026-12-18T20:10:05Z",
+ "modele": "claude-haiku-5-5"
+}

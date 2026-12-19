@@ -1,0 +1,43 @@
+{
+ "accroche": "Zottegem, ville belge d'environ 24 000 habitants, réunit châteaux, églises, musées et réserves naturelles dans un cadre paisible. Le rythme y est tranquille et les distances restent courtes entre le centre et les espaces verts.",
+ "pourquoi": [
+  "Le château d'Egmont, le monument à Lamoraal van Egmont et le parc archéologique du château offrent un ensemble centré sur l'histoire locale.",
+  "Les réserves naturelles de Steenbergse bossen, de la Middenloop Zwalm et du bois du château de Leeuwergem permettent de marcher ou de pédaler hors de la ville.",
+  "Le Stoomketelmuseum (musée de la chaudière à vapeur) et le Provinciaal Archeocentrum Velzeke (AVE) s'adressent à des visiteurs qui aiment les musées thématiques.",
+  "La ville compte un grand nombre d'églises, dont la Heilig Hartkerk, la Sint-Gorikskerk et la Sint-Amanduskerk, qui invitent à une promenade architecturale.",
+  "Les parcs, de Beislovenpark à Herenput en passant par l'Egmontpark, offrent des pauses simples entre deux visites."
+ ],
+ "conseils": [
+  "Les parcs Beislovenpark, Egmontpark et Herenput se prêtent bien à une pause entre deux visites, surtout si vous visitez le centre à pied.",
+  "La Middenloop Zwalm apparaît dans plusieurs sous-secteurs, dont le deelgebied Jan de Lichte et le bois « Cycling for Trees » : repérez-les à l'avance sur une carte pour ne pas vous disperser.",
+  "Pour une halte rapide, la friture 't Smissenhoekske et De frietchalet sont cités parmi les adresses de restauration rapide.",
+  "Pour un repas plus posé dans une cuisine régionale, Romeins Hof et Poeskaffee figurent parmi les restaurants proposant ce type de cuisine.",
+  "Pour un café ou une pâtisserie en fin de matinée, le Tea-Room Marysse, le Huys te Oudenhove et la Brasserie Elene sont dans la liste des cafés.",
+  "Les églises portent des noms proches (Sint-Gorikskerk, Sint-Amanduskerk, Sint-Paulus-Bekeringskerk…) : notez-les sur votre plan pour ne pas les confondre.",
+  "Les horaires d'ouverture et les tarifs ne figurent pas dans les informations dont nous disposons : vérifiez-les sur place ou auprès des lieux avant de vous déplacer.",
+  "Le château de Leeuwergem et le bois qui porte son nom se visitent facilement ensemble, ce qui permet de combiner patrimoine et promenade."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre les musées, les églises et les réserves, la liste est longue et mérite un choix.",
+  "Partir sans vérifier les horaires des musées et des restaurants, qui ne figurent pas dans nos données.",
+  "Négliger la nature autour de la ville, qui représente une part importante des lieux recensés.",
+  "Confondre les nombreuses églises aux noms voisins sans repérage préalable.",
+  "Ne prévoir que de la restauration rapide alors que plusieurs restaurants et cafés sont cités."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits qui nous ont été transmis, je ne peux donc pas recommander une saison en m'appuyant dessus. Les activités de plein air, comme les parcs, les réserves naturelles et le vélo, dépendront de la météo du moment : consultez les prévisions avant de partir.",
+ "un_jour": [
+  "Matin : le Egmontstandbeeld et le château d'Egmont, puis le parc archéologique du château d'Egmont.",
+  "Midi : déjeuner à Romeins Hof ou Poeskaffee pour une cuisine régionale.",
+  "Début d'après-midi : le Stoomketelmuseum ou l'Egmontkamer, selon vos centres d'intérêt.",
+  "Fin d'après-midi : promenade dans les Steenbergse bossen ou dans le Beislovenpark.",
+  "Soir : verre au De Zondige Zeven ou au 't koperen kot."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et histoire locale, avec le Egmontstandbeeld, le château d'Egmont, le monument à Lamoraal van Egmont, l'Egmontkamer et une pause à l'Egmontpark.",
+  "jour 2 : archéologie, avec le Provinciaal Archeocentrum Velzeke (AVE), le site romain Romeins kamp en vicus, un déjeuner à Romeins Hof et le Stoomketelmuseum en fin de journée.",
+  "jour 3 : nature et patrimoine, avec les Steenbergse bossen, la Middenloop Zwalm, le bois du château de Leeuwergem, le château de Leeuwergem, le Domein Breivelde et un dîner à De Zondige Zeven ou au 't koperen kot."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un visiteur curieux d'histoire et de patrimoine, qui aime alterner musées, églises et promenades dans la nature à pied ou à vélo.",
+ "date": "2026-12-18T22:32:33Z",
+ "modele": "claude-haiku-5-5"
+}

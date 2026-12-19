@@ -1,0 +1,43 @@
+{
+ "accroche": "Highland, ville américaine d'environ 23 000 habitants, se découvre au fil de ses très nombreux parcs, de sa galerie d'art et de ses deux réserves naturelles. C'est une étape tranquille, à rythmer entre espaces verts, mémoriaux et tables locales.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux : une quarantaine de parcs, squares et réserves figurent dans la sélection, du petit espace de quartier au complexe sportif.",
+  "La Promise You Art House, galerie d'art, ajoute une halte culturelle à une ville surtout tournée vers le plein air.",
+  "Les réserves naturelles Carlson Oxbow Park et Grand Prairie permettent de s'éloigner des rues pour une promenade plus calme.",
+  "Les mémoriaux, comme le Spirit of Highland Memorial ou le Highway of Flags Servicemen's Memorial, invitent à une visite recueillie.",
+  "Le sommet d'Arbor Hill ajoute une montée à un programme autrement tourné vers les parcs."
+ ],
+ "conseils": [
+  "Repérez d'abord le type de chaque lieu (parc, mémoriaux, réserve, galerie) pour construire un parcours cohérent plutôt que d'aller au hasard d'un parc à l'autre.",
+  "Vérifiez les horaires de la galerie et des parcs avant de vous déplacer : ces informations ne figurent pas dans nos données.",
+  "Pour une pause rapide, les chaînes Subway, McDonald's, Popeyes, Burger King, Dunkin' ou Arby's sont bien représentées.",
+  "Pour manger plus local, le Green Witch Cafe est présenté comme un café américain et local, et Grindhouse comme un café et deli.",
+  "Pour la cuisine mexicaine, Boss Man Tacos et Maria's Buena Cocina figurent dans la sélection.",
+  "Pour la pizza, comparez Aurelio's Pizza, Arrenello's Pizza et Marco's Pizza avant de choisir.",
+  "Pour un changement de registre, China Koon propose de la cuisine chinoise et Royaltea du bubble tea.",
+  "Certaines enseignes sont citées plusieurs fois (McDonald's, Subway, Grindhouse) : précisez l'adresse exacte avant de vous y rendre.",
+  "Renseignez-vous sur les accès aux réserves naturelles avant de partir, car leurs conditions de visite ne sont pas détaillées dans nos faits."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir : la liste compte une quarantaine de lieux, mieux vaut en choisir quelques-uns par jour.",
+  "Se fier à des horaires ou des tarifs supposés : ces informations ne sont pas disponibles dans nos faits, vérifiez-les sur place ou auprès des lieux.",
+  "Ne manger qu'en restauration rapide : la ville propose aussi des cafés et des restaurants de cuisine variée.",
+  "Passer sans s'arrêter devant les mémoriaux, comme le Memorial Garden ou le Spirit of Highland Memorial.",
+  "Oublier les réserves naturelles et le sommet d'Arbor Hill, faciles à manquer au milieu des nombreux parcs."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Highland, il est donc impossible de recommander une saison précise à partir de ces données. Consultez les prévisions météo avant votre départ, notamment si vous souhaitez passer du temps dans les réserves naturelles et les parcs.",
+ "un_jour": [
+  "Matin : commencez par la Promise You Art House, galerie d'art, pour une entrée en matière calme.",
+  "Midi : déjeunez au Green Witch Cafe, café américain et local.",
+  "Après-midi : promenez-vous à Wicker Memorial Park ou Main Square Park, puis recueillez-vous au Spirit of Highland Memorial.",
+  "Fin de journée : montez au sommet d'Arbor Hill, puis dînez chez Maria's Buena Cocina ou Boss Man Tacos."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs urbains. Matinée à Central Park, puis Lincoln Center et Homestead Park. Déjeuner au Green Witch Cafe, puis Northwood Park et Lakeside Park en fin d'après-midi. Dîner chez Boss Man Tacos.",
+  "jour 2 : nature et mémoire. Journée à Carlson Oxbow Park et Grand Prairie, réserves naturelles. Visite du Memorial Garden, du Highway of Flags Servicemen's Memorial et du Spirit of Highland Memorial. Dîner chez Aurelio's Pizza.",
+  "jour 3 : art et sport. Matinée à la Promise You Art House, puis Sharp Athletic Complex et Meadows Park. Pause café chez Grindhouse, puis Arbor Hill en fin d'après-midi. Dîner chez China Koon ou Maria's Buena Cocina, et un bubble tea chez Royaltea."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur qui aime marcher dans les espaces verts, s'arrêter devant les mémoriaux et découvrir les petites tables de quartier à son propre rythme.",
+ "date": "2026-12-18T22:40:52Z",
+ "modele": "claude-haiku-5-5"
+}

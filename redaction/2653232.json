@@ -1,0 +1,40 @@
+{
+ "accroche": "Cheshunt est une ville du Royaume-Uni d'environ 43 680 habitants, à découvrir au rythme de ses rues et de la vie de ses habitants. Les informations vérifiées sur la ville restent limitées, alors ces conseils sont volontairement généraux et à compléter sur place.",
+ "pourquoi": [
+  "Avec environ 43 680 habitants, Cheshunt offre une échelle humaine, où l'on peut se déplacer à pied et prendre le temps de flâner.",
+  "La ville permet de découvrir le quotidien britannique en dehors des grandes capitales, dans une atmosphère plus calme.",
+  "Pour un voyageur qui préfère observer la vie locale plutôt que suivre un circuit balisé, Cheshunt se prête à une découverte spontanée.",
+  "Elle peut servir de base ou d'étape pour explorer la région à un rythme tranquille."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires de transport, d'ouverture des commerces et des services auprès de sources officielles, car ces informations n'ont pas été vérifiées ici.",
+  "Renseignez-vous sur les moyens de transport locaux dès votre arrivée, auprès de votre hébergement ou de l'office de tourisme.",
+  "Vérifiez à l'avance les modes de paiement acceptés, et prévoyez une solution de secours.",
+  "Demandez à votre hôte ou à la personne qui vous accueille ses adresses favorites : c'est souvent la meilleure source de bons repères.",
+  "Téléchargez une carte hors ligne avant de partir, pour vous orienter sans connexion.",
+  "Gardez une marge de temps dans votre itinéraire, car les horaires peuvent varier selon les jours.",
+  "Conservez une trace écrite des adresses et numéros utiles, plutôt que de dépendre de votre téléphone.",
+  "Osez engager la conversation avec les habitants : dans une ville de cette taille, les échanges sont souvent simples et chaleureux."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des services et commerces, qui peuvent différer le week-end.",
+  "Compter uniquement sur une connexion internet pour se repérer dans la ville.",
+  "Organiser des journées trop chargées : Cheshunt se découvre mieux à rythme lent.",
+  "Se fier à des adresses ou des tarifs trouvés en ligne sans les avoir recoupés."
+ ],
+ "quand_partir": "Les normales climatiques de Cheshunt ne figurent pas dans les faits vérifiés disponibles, aucune recommandation saisonnière fiable ne peut donc être formulée ici. Consultez un service météorologique officiel pour la période envisagée avant de fixer vos dates, et prévoyez des vêtements adaptables.",
+ "un_jour": [
+  "Matinée : prendre un café ou un petit déjeuner dans un établissement du centre et observer l'animation des rues.",
+  "Fin de matinée : explorer le centre à pied, en repérant les commerces, services et transports utiles.",
+  "Midi : déjeuner dans un lieu recommandé par votre hébergement ou par un habitant.",
+  "Après-midi : rejoindre un espace vert ou un parc si votre carte en signale un, puis flâner dans les quartiers voisins."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et repérage des transports, du centre et des services utiles ; soirée tranquille près de votre hébergement.",
+  "jour 2 : exploration à pied des quartiers résidentiels et du centre, avec un temps libre pour échanger avec les habitants.",
+  "jour 3 : excursion vers une localité voisine, à choisir selon les horaires de transport vérifiés la veille, puis retour à Cheshunt en fin de journée."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux du quotidien britannique, qui aime flâner et découvrir une ville sans programme figé.",
+ "date": "2026-12-18T21:31:55Z",
+ "modele": "claude-haiku-5-5"
+}

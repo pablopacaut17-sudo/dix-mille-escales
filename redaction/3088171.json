@@ -1,0 +1,41 @@
+{
+ "accroche": "Poznań, l'une des plus anciennes villes de Pologne, est bâtie sur la Warta et porte la mémoire d'un passé mouvementé, de l'île de la cathédrale aux souvenirs de 1956. Ville universitaire et industrielle, elle offre des musées variés, des églises anciennes et une cuisine qui va de la tradition régionale aux cafés et aux food halls.",
+ "pourquoi": [
+  "Ostrów Tumski, île sur la Warta, est le berceau de la ville : c'est là qu'un château slave fut construit au IXe siècle, et la cathédrale ainsi que sa crypte rappellent les débuts de l'État polonais.",
+  "Les musées couvrent des sujets très différents, de l'histoire de la ville aux instruments de musique, en passant par l'Enigma, les jeux vidéo et l'histoire du PRL.",
+  "Le passé germanique de la ville est visible dans son architecture, entre la gare et le centre ancien, notamment dans l'université et le théâtre construits à l'époque prussienne.",
+  "Poznań est un centre universitaire et culturel, où se tiennent le Concours international de violon Henryk-Wieniawski et le Festival international des arts performatifs « Malta ».",
+  "Les Stary Browar, avec leur pasaż et leur atrium, offrent un cadre agréable pour une pause entre deux visites."
+ ],
+ "conseils": [
+  "Concentrez-vous sur le Stary Rynek : le musée d'histoire de la ville, le musée des instruments de musique, le musée militaire de La Grande Pologne et le musée littéraire Henryk Sienkiewicz y sont tous installés, ce qui permet de les enchaîner à pied.",
+  "Pour l'histoire du XXe siècle, prévoyez deux musées liés aux soulèvements : le Musée de l'insurrection de Poznań – Juin 1956, au CK Zamek, et le Musée du soulèvement de Grande Pologne 1918-1919, à l'Odwach.",
+  "Réservez une demi-journée pour le Ogród Botaniczny de l'Université Adam-Mickiewicz et la Palmiarnia Poznańska, deux lieux de verdure qui changent du centre-ville.",
+  "Les amateurs de cuisine régionale trouveront la Restauracja Przy Bamberce et l'Oldskulowa Cafe, qui proposent des plats de tradition polonaise.",
+  "Pour un déjeuner rapide et varié, la Kulinarna Kamienica FOOD HALL réunit de nombreux types de cuisine sous un même toit.",
+  "Les crêpes et pancakes ont leur place à Poznań : la Naleśnikarnia Gramofon et le Francuski Łącznik sont deux adresses citées pour cela.",
+  "Le niveau des prix est, selon l'indice fourni, d'environ 68 % de celui de la France : un budget modéré suffit pour se restaurer et visiter.",
+  "Si vous aimez les transports anciens, le musée des transports publics MPK Poznań est installé au dépôt des tramways, rue Głogowska."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les musées sont nombreux et plusieurs sont dispersés entre le centre, Ostrów Tumski et la citadelle.",
+  "Négliger le Musée de l'insurrection de Poznań – Juin 1956 et les autres lieux consacrés aux soulèvements, qui sont au cœur de l'histoire récente de la ville.",
+  "Visiter les églises sans tenir compte de l'usage religieux des lieux : la plupart sont des lieux de culte, et l'on y entre avec retenue.",
+  "Venir en plein hiver sans prévoir de quoi se couvrir : les températures moyennes de janvier et février restent autour de 0 à 3 °C."
+ ],
+ "quand_partir": "Les mois de mai à septembre sont les plus doux, avec des maximales moyennes de 19,5 °C en mai et de 25 °C environ en juillet et août. Les pluies sont plus fréquentes en été, avec 78 mm en juillet et 62 mm en août, alors qu'avril est le mois le moins arrosé avec 31 mm. Décembre à février sont froids, avec des maximales moyennes proches de 0 à 3 °C.",
+ "un_jour": [
+  "Matin : visite du Stary Rynek, avec le musée d'histoire de la ville et le musée des instruments de musique.",
+  "Midi : déjeuner à la Kulinarna Kamienica FOOD HALL ou à la Restauracja Przy Bamberce.",
+  "Après-midi : traversée jusqu'à Ostrów Tumski, pour la cathédrale, sa crypte et le Musée archidiocésain.",
+  "Fin d'après-midi : promenade au Ogród Botaniczny de l'Université Adam-Mickiewicz ou à la Palmiarnia Poznańska."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Stary Rynek (musée d'histoire de la ville, musée des instruments de musique, musée littéraire Henryk Sienkiewicz), déjeuner à l'Oldskulowa Cafe, puis après-midi au musée national, rue Marcinkowski.",
+  "jour 2 : visite d'Ostrów Tumski (cathédrale, crypte, Musée archidiocésain), puis l'après-midi au Musée de l'insurrection de Poznań – Juin 1956 au CK Zamek et au Musée du soulèvement de Grande Pologne 1918-1919 à l'Odwach.",
+  "jour 3 : journée consacrée aux jardins et aux lieux plus inattendus : Ogród Botaniczny, Palmiarnia Poznańska, Grunwaldzki Park Społeczny, puis le Centrum Szyfrów Enigma et le Muzeum PRL, avec un temps libre aux Stary Browar."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'histoire et de musées, qui apprécieront la variété des collections et le contraste entre les souvenirs prussiens, polonais et soviétiques de la ville.",
+ "date": "2026-12-19T02:22:03Z",
+ "modele": "claude-haiku-5-5"
+}

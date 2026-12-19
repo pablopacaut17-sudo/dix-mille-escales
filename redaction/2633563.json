@@ -1,0 +1,41 @@
+{
+ "accroche": "Worcester est une ville britannique d'environ 100 000 habitants, assez grande pour offrir une vie urbaine complète et assez compacte pour se parcourir sans hâte. Les informations vérifiées sur elle restent peu nombreuses, aussi ce guide s'en tient-il à des conseils pratiques qui valent pour une ville de cette taille.",
+ "pourquoi": [
+  "Sa taille, d'environ 100 000 habitants, en fait une ville à échelle humaine, où l'on passe du centre aux quartiers voisins sans longs trajets.",
+  "Elle convient à qui veut voir la vie quotidienne d'une ville britannique plutôt qu'une succession de sites à cocher.",
+  "On y trouve les commerces, restaurants et services que l'on attend d'une ville de cette importance.",
+  "Elle peut servir d'étape courte dans un itinéraire au Royaume-Uni, à condition de bien organiser ses déplacements."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez en ligne les horaires d'ouverture des lieux qui vous intéressent, car ce guide ne les reprend pas.",
+  "Dans une ville de cette taille, la marche suffit souvent pour relier le centre aux quartiers voisins : prévoyez des chaussures confortables.",
+  "Emportez un vêtement de pluie léger, le temps au Royaume-Uni pouvant changer rapidement au cours d'une même journée.",
+  "Vérifiez à l'avance les moyens de paiement acceptés, sans supposer que tous les commerces prennent les mêmes cartes.",
+  "Si votre séjour coïncide avec un événement local, contrôlez la disponibilité des hébergements dès que possible.",
+  "Ne vous fiez pas à un seul itinéraire de transport : reconfirmez les correspondances le jour même.",
+  "Demandez aux personnes de votre hébergement les dernières informations pratiques, notamment sur les transports et les horaires du soir.",
+  "Prenez le temps de flâner : une ville de cette échelle se découvre mieux à pied qu'avec un programme serré."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : même une ville moyenne demande du temps pour que ses quartiers se révèlent.",
+  "Se fier à des horaires trouvés en ligne sans les reconfirmer sur place, surtout pour les lieux ouverts en saison.",
+  "Partir sans vêtement de pluie, quelle que soit la période de l'année.",
+  "Ignorer les informations pratiques locales (transports, paiements) avant d'arriver, ce qui oblige à improviser."
+ ],
+ "quand_partir": "Les normales climatiques de Worcester ne figurent pas dans les données disponibles pour ce guide, aucune saison ne peut donc être recommandée sur des bases vérifiées. Consultez avant le départ les relevés météorologiques récents et le calendrier des événements locaux, afin de choisir la période qui vous convient.",
+ "un_jour": [
+  "Matin : flânerie à pied dans le centre-ville, pour prendre le rythme de la ville avant de choisir ses visites.",
+  "Fin de matinée : visite d'un lieu culturel ou patrimonial dont vous aurez vérifié les horaires la veille.",
+  "Midi : pause dans un établissement de restauration du centre, en privilégiant les adresses repérées sur place.",
+  "Après-midi : promenade dans un quartier résidentiel voisin pour voir la ville au quotidien, loin des rues les plus fréquentées.",
+  "Fin de journée : retour vers le centre pour son animation du soir, en vérifiant à l'avance les horaires de transport du retour."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à pied, avec une visite culturelle en fin de matinée et une soirée dans un restaurant du centre.",
+  "jour 2 : exploration des quartiers résidentiels et des environs accessibles par les transports locaux, en reconfirmant les horaires la veille.",
+  "jour 3 : journée à votre rythme, pour revenir sur un lieu apprécié ou découvrir une rue non visitée, avant le départ."
+ ],
+ "pour_qui": "Ce séjour plaira surtout au voyageur qui aime découvrir une ville britannique ordinaire, à pied et sans programme serré.",
+ "date": "2026-12-18T20:40:54Z",
+ "modele": "claude-haiku-5-5"
+}

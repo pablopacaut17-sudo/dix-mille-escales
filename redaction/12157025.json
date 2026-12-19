@@ -1,0 +1,42 @@
+{
+ "accroche": "Ciudad Satélite compte un peu plus de 76 000 habitants et se découvre à pied, entre musées, parcs et tables de quartier. Ce guide vous propose des itinéraires simples pour profiter de la ville sans vous presser.",
+ "pourquoi": [
+  "Les musées y sont variés, de l'archéologie à l'art contemporain, en passant par la maison de l'écrivain Mario Vargas Llosa et le musée de la Banque centrale de réserve.",
+  "Les espaces verts ne manquent pas : El Bosque, le parc écologique El Bosque, le parc Las Condes et Villa el Golf offrent des pauses agréables entre deux visites.",
+  "La carte des restaurants est riche, avec de la cuisine péruvienne, des grillades argentines, du poulet, des pizzas et des plats de la région.",
+  "Le coliseo de gallos de Guardia Civil est un site singulier, qui surprendra les voyageurs curieux d'usages locaux.",
+  "La ville se parcourt à taille humaine, ce qui permet de flâner et de sortir des itinéraires les plus convenus."
+ ],
+ "conseils": [
+  "Les musées sont nombreux : choisissez-en deux ou trois par jour plutôt que de tous les enchaîner, pour garder du temps pour les parcs et les repas.",
+  "Les faits ne précisent ni horaires ni jours d'ouverture : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Pour une cuisine régionale, Los Guisos Arequipeños et Tipika sont deux adresses à retenir, et Sabine combine café et plats régionaux.",
+  "Pour les grillades, Llama local food & beer et Parrillas Mai-Sumac méritent un détour, surtout le soir.",
+  "Si vous aimez le poisson, la Cevichería Perla Negra propose une table spécialisée qui change agréablement du poulet très présent dans la liste.",
+  "Le Comedor de la UNSA est une option simple et rapide pour déjeuner sur le pouce entre deux visites.",
+  "Avant de programmer le coliseo de gallos, renseignez-vous sur les conditions d'accès, car les faits ne les détaillent pas.",
+  "Les parcs se prêtent bien à une pause en milieu de journée ou en fin d'après-midi, avant ou après un repas."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, car musées, parcs et restaurants demandent chacun du temps.",
+  "Confondre les lieux au nom proche : El Bosque apparaît à la fois comme parc et comme parc écologique, il faut donc bien préciser lequel vous visez.",
+  "Partir sans avoir vérifié les horaires des musées et du site du coliseo, qui ne figurent pas dans les informations disponibles.",
+  "Se limiter à une seule adresse de restauration, alors que la ville offre poulet, ceviche, grillades, pizzas et cuisine régionale.",
+  "Négliger les tables locales au profit des chaînes comme Starbucks, qui ne représentent qu'une option parmi d'autres."
+ ],
+ "quand_partir": "Les faits disponibles ne contiennent pas de normales climatiques pour Ciudad Satélite, si bien qu'aucune période ne peut être recommandée sur cette base. Avant de fixer vos dates, consultez les normales et prévisions d'une source météorologique fiable, surtout si vous comptez passer beaucoup de temps dans les parcs.",
+ "un_jour": [
+  "Matin : visite de la Casa Museo José Villalobos Ampuero.",
+  "Midi : déjeuner à Tipika ou Los Guisos Arequipeños, pour goûter la cuisine régionale.",
+  "Après-midi : promenade dans le Parque ecológico El Bosque ou au parc Las Condes.",
+  "Soir : dîner à Llama local food & beer, pour des grillades et une bière locale."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Museo Arqueológico José María Morante et du Museo gráfico El Peruano, puis dîner à El Califa.",
+  "jour 2 : visites du Museo Santuarios Andinos, du Museo del Banco Central de Reserva et du Museo de arte contemporáneo, déjeuner à Sabine, après-midi à Villa el Golf, dîner à la Cevichería Perla Negra.",
+  "jour 3 : visite de la Casa museo Mario Vargas Llosa et du site Santo Domingo, passage au coliseo de gallos de Guardia Civil si les conditions d'accès le permettent, promenade dans le parc El Bosque, dîner aux Parrillas Mai-Sumac."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de cuisine locale, qui préfère les villes à taille humaine aux parcours balisés et aime flâner entre parcs et quartiers résidentiels.",
+ "date": "2026-12-18T20:54:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "West Babylon compte environ 43 000 habitants et se découvre surtout à travers ses nombreux parcs et ses adresses de restauration variées. C'est une ville à vivre au quotidien, entre espaces verts et tables de quartier, plus qu'une ville de monuments.",
+ "pourquoi": [
+  "Avec 43 213 habitants, West Babylon est une localité à taille humaine, où l'on passe facilement d'un lieu à l'autre.",
+  "Plus d'une dizaine d'espaces verts sont répertoriés, dont le Belmont Lake State Park, dont le nom indique un parc d'État.",
+  "Le Town of Babylon War Casualty Memorial offre un lieu de recueillement à intégrer à une promenade.",
+  "La restauration couvre des registres très différents : pizzeria, cuisine mexicaine, diner, cookies, pub et bars.",
+  "Les sorties se composent aisément, car plusieurs parcs sont liés à la mairie ou aux services de loisirs de la commune."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des parcs et des restaurants avant de partir, car les faits ne les indiquent pas.",
+  "Pour une pause rapide, McDonald's, Taco Bell et Food Luck Kitchen sont les adresses de restauration rapide répertoriées.",
+  "Pour un repas sur place plus posé, privilégiez Terrace Diner ou Applebee's, qui relèvent de la restauration classique.",
+  "Pour un repas mexicain, Island Grill et Mamey sont deux options à comparer.",
+  "Pour une fin de journée, Lily Flanagan's Pub, The Villager et Bartini Bar proposent une ambiance plus animée.",
+  "Gardez un dessert pour Chonky Cookies, catégorisé comme café et adresse américaine.",
+  "Le Babylon Parks and Recreation est une entrée à part : renseignez-vous sur place pour savoir quelles activités sont proposées.",
+  "Comme certaines entrées se répètent dans la liste, vérifiez l'adresse exacte de chaque parc avant de programmer votre itinéraire."
+ ],
+ "a_eviter": [
+  "Prendre les doublons de la liste pour des lieux distincts : Anthony Sanchez Memorial Park apparaît deux fois, et Phelps Lane figure en deux entrées.",
+  "Confondre un parking et un parc : le Babylon Town Hall Annex Parking est classé parmi les parcs, mais il s'agit d'un parking.",
+  "Prévoir une visite sans avoir vérifié les horaires, les faits ne les renseignant pas.",
+  "Se rendre dans un restaurant sans vérifier ses horaires d'ouverture, surtout pour les bars et le pub.",
+  "Attendre des descriptions détaillées des lieux : les faits ne les détaillent pas, il faut donc les compléter sur place."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une saison précise. Les parcs étant en plein air, consultez une source météo récente avant de programmer une journée dehors.",
+ "un_jour": [
+  "Matinée au Belmont Lake State Park, le plus identifiable des espaces verts répertoriés.",
+  "Déjeuner à Terrace Diner, pour un repas simple en salle.",
+  "Après-midi au Babylon Town Hall Park, puis recueillement au Town of Babylon War Casualty Memorial.",
+  "Dîner à Island Grill ou Mamey, au choix selon l'envie de cuisine mexicaine.",
+  "Dessert chez Chonky Cookies pour terminer la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : Belmont Lake State Park puis Phelps Lane Memorial Park dans l'après-midi, avec un dîner à Sal's Famous Pizzeria.",
+  "Jour 2 : Argyle Park, Van Bourgondien Park et Wyandanch Park, avec un déjeuner à Food Luck Kitchen et une soirée à Lily Flanagan's Pub.",
+  "Jour 3 : Irmisch Park, Kelly Eiring-Cuomo Park et Firemen's Memorial Park, avec le Town of Babylon War Casualty Memorial en fin de parcours, un déjeuner à Applebee's et une soirée à Bartini Bar ou The Local."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier américaine, qui aime marcher dans les parcs et découvrir des tables simples et variées plutôt que les grands sites touristiques.",
+ "date": "2026-12-18T21:32:54Z",
+ "modele": "claude-haiku-5-5"
+}

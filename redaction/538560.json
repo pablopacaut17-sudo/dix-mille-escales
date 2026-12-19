@@ -1,0 +1,43 @@
+{
+ "accroche": "Koursk, la plus ancienne ville de sa région, fondée vers l'an 1000, garde la trace de la bataille de 1943 dans ses musées et ses mémoriaux. C'est une escale de mémoire, à aborder avec attention et en tenant compte du contexte régional.",
+ "pourquoi": [
+  "La ville a été détruite par les Tatars en 1238, puis a accédé au statut de capitale de province en 1797, ce qui donne une lecture longue de son histoire.",
+  "Un musée est consacré à Koursk, ville de gloire militaire, et permet de replacer la bataille de Koursk de l'été 1943 dans son contexte.",
+  "Les nombreux mémoriaux, stèles, monuments et tombes collectives rendent visible la Seconde Guerre mondiale dans le paysage urbain.",
+  "Le pèlerinage annuel du monastère de la Mère-de-Dieu du Signe vers l'ermitage Korennaïa, à une vingtaine de kilomètres, offre un regard sur la vie religieuse de la ville, majoritairement orthodoxe.",
+  "Les prix y sont nettement plus bas qu'en France, avec un indice d'environ 0,46 par rapport à la France."
+ ],
+ "conseils": [
+  "Avant tout départ, consultez les conseils aux voyageurs de votre pays : la ville se trouve près de la frontière ukrainienne, et la situation peut évoluer rapidement.",
+  "Consacrez une demi-journée au musée d'histoire locale (Краеведческий музей), qui complète la visite du musée de la ville de gloire militaire.",
+  "Si vous rencontrez le nom « Koursk » dans des documents, rappelez-vous qu'il peut désigner le sous-marin qui a sombré en 2000 ; un mémorial aux marins sous-mariniers lui est consacré dans la ville.",
+  "Emportez une application de traduction : beaucoup d'inscriptions, de noms de lieux et de plaques commémoratives sont uniquement en russe.",
+  "Pour une cuisine régionale, tournez-vous vers Гурман ou Русский Аппетит, qui figurent parmi les adresses proposant des plats de la région.",
+  "Pour une pause sucrée ou un café, Coffee Like revient plusieurs fois dans la liste des adresses, et Donut Brew Bar propose sandwichs, donuts et boissons chaudes.",
+  "Pour le pèlerinage, renseignez-vous sur place auprès du monastère de la Mère-de-Dieu du Signe, car les dates ne figurent pas dans les informations disponibles.",
+  "Les parcs (Пикник Парк, Майский сквер, Парк КЗТЗ) offrent un répit bienvenu entre deux visites de musées et de mémoriaux.",
+  "En juillet, les températures les plus élevées de l'année s'accompagnent des précipitations les plus fortes : prévoyez un vêtement imperméable."
+ ],
+ "a_eviter": [
+  "Chercher des champs de bataille dans la ville même : les chars ne s'y sont pas affrontés, les combats se déroulant à plus de 50 km au nord et au sud.",
+  "Confondre la ville, la bataille et le sous-marin Koursk lorsque vous lisez des sources ou des panneaux.",
+  "Partir sans avoir vérifié la situation sécuritaire et les recommandations officielles de votre pays.",
+  "Venir en hiver sans équipement adapté : de décembre à février, les températures maximales restent négatives.",
+  "Organiser votre visite autour d'horaires ou de tarifs supposés : ces informations ne figurent pas ici et doivent être vérifiées sur place."
+ ],
+ "quand_partir": "Les températures maximales dépassent 19 °C de mai à septembre, avec un pic à 26,5 °C en juillet. De décembre à février, elles restent négatives, jusqu'à -5,5 °C en janvier. La période de mai à septembre est donc la plus agréable pour marcher et visiter les mémoriaux, à condition de prévoir des vêtements pour les pluies plus fortes de juin et juillet.",
+ "un_jour": [
+  "Commencez par le musée Koursk, ville de gloire militaire, pour comprendre le contexte de la bataille de 1943 et la libération de la ville.",
+  "Passez au Краеведческий музей pour l'histoire locale, puis aux mémoriaux du centre, dont le monument à Alexandre Nevski et le monument à Dzerjinski.",
+  "Visitez la cathédrale Sergiev-Kazan, lieu de culte majeur de la ville, puis l'église Voskresno-Ilinski.",
+  "Terminez par une pause dans le Майский сквер ou le Парк КЗТЗ, avant un café dans l'une des adresses citées."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au musée Koursk, ville de gloire militaire, puis visite du Краеведческий музей et du Литературный музей ; dîner dans une adresse de cuisine régionale comme Гурман.",
+  "jour 2 : parcours des mémoriaux, dont le monument à Alexandre Nevski, le monument à Dzerjinski, la flamme éternelle, le monument à la mère endeuillée et le mémorial aux marins sous-mariniers ; pause au parc Пикник Парк.",
+  "jour 3 : cathédrale Sergiev-Kazan, église Voskresno-Ilinski, puis galerie des beaux-arts Deïneka ; temps libre dans le Майский сквер avant de rentrer, en vérifiant au préalable les dates du pèlerinage si vous souhaitez le voir."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire militaire et soviétique, qui accepte une ville peu touristique et s'intéresse à la mémoire de la Seconde Guerre mondiale.",
+ "date": "2026-12-19T02:27:05Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,33 @@
+{
+ "accroche": "Les faits fournis ne permettent pas de rédiger un guide fiable : le nom indiqué, « Hôpital Saint-Louis », désigne un établissement hospitalier et non une ville, et la population de 26 926 habitants ne peut être rattachée à aucune localité précise. Avant d'écrire sur une destination, il faut confirmer le nom exact de la commune.",
+ "pourquoi": [
+  "Le nom fourni désigne un hôpital, ce qui ne permet pas d'identifier une ville touristique.",
+  "La population indiquée (26 926) n'est associée à aucun nom de commune dans les données.",
+  "Sans nom de commune vérifié, il est impossible de décrire des quartiers, des lieux ou un patrimoine sans risquer d'inventer des informations."
+ ],
+ "conseils": [
+  "Vérifiez le nom officiel de la commune avant toute réservation ou tout départ.",
+  "Consultez le site de l'office de tourisme ou de la mairie pour obtenir des informations à jour.",
+  "Si la destination visée est un hôpital, confirmez le service et les conditions d'accès directement auprès de l'établissement.",
+  "Croisez les données de population avec un registre officiel, comme celui de l'INSEE pour la France, afin d'identifier la bonne localité."
+ ],
+ "a_eviter": [
+  "Vous fier à un nom d'établissement pour choisir une ville de séjour.",
+  "Vous appuyer sur des données non vérifiées pour organiser un itinéraire.",
+  "Réserver un hébergement ou un transport sans avoir confirmé la localisation exacte."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour ce lieu, donc aucune période ne peut être recommandée à partir des faits disponibles. Il faudra récupérer les données climatiques de la commune identifiée avant de choisir une date.",
+ "un_jour": [
+  "Étape 1 : confirmer le nom et la localisation exacte de la commune auprès d'une source officielle.",
+  "Étape 2 : prendre contact avec l'office de tourisme local pour obtenir la liste des lieux à visiter.",
+  "Étape 3 : établir le programme une fois ces informations vérifiées."
+ ],
+ "trois_jours": [
+  "Jour 1 : vérifier l'identité de la commune et récupérer ses données officielles (localisation, population, climat).",
+  "Jour 2 : collecter auprès de l'office de tourisme les lieux, horaires et conditions d'accès à jour.",
+  "Jour 3 : construire un itinéraire à partir des informations confirmées et réserver l'hébergement."
+ ],
+ "pour_qui": "Ce guide ne peut pas encore s'adresser à un type de voyageur précis, car la destination n'est pas identifiée avec certitude.",
+ "date": "2026-12-18T22:20:05Z",
+ "modele": "claude-haiku-5-5"
+}

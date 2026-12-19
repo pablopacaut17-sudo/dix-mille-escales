@@ -1,0 +1,42 @@
+{
+ "accroche": "Le Church-Yonge Corridor réunit en peu d'espace des musées variés, de l'aquarium aux collections de chaussures et de hockey, et une offre de restauration qui va du café de quartier au sushi en passant par la cuisine thaïe ou indienne. C'est une base pratique pour découvrir la ville à pied, à son rythme.",
+ "pourquoi": [
+  "La concentration de musées permet de combiner plusieurs visites sans longs trajets, entre le Musée royal de l'Ontario, le Musée des beaux-arts de l'Ontario et le Bata Shoe Museum.",
+  "Le Ripley's Aquarium of Canada offre une sortie différente des musées classiques, adaptée à une demi-journée en famille.",
+  "Le Temple de la renommée du hockey intéressera les amateurs de sport, tandis que le Toronto Railway Museum plaira aux passionnés de transport ferroviaire.",
+  "Le Spadina Museum et la Rosedale Presbyterian Church ajoutent une dimension historique et patrimoniale à la visite.",
+  "La variété des tables, des cafés aux restaurants thaïs, japonais et indiens, permet de manger à différents budgets et dans différentes ambiances."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur : plusieurs lieux de la liste sont des musées, ce qui facilite une journée consacrée à la culture.",
+  "Réservez votre première matinée pour les musées les plus denses, afin de garder l'énergie pour les visites suivantes.",
+  "Pour un déjeuner rapide entre deux visites, les cafés et les enseignes de restauration rapide de la liste répondent à la demande, du sandwich au burger.",
+  "Si vous cherchez une table plus posée, le Town Crier Pub The Halfway Beer House, classé dans les pubs à cuisine allemande, peut convenir pour un dîner.",
+  "Pour un repas du soir différent, Pai Downtown, Matagali Indian & Thai Cuisine et Japango proposent des cuisines bien distinctes.",
+  "Pour un café du matin, First and Last Coffee Shop et Mercury Espresso figurent parmi les adresses de café de la liste.",
+  "Vérifiez les horaires et les conditions d'accès de chaque lieu avant de partir, ces informations ne figurant pas dans les faits disponibles.",
+  "Le Tim Hortons apparaît deux fois dans la liste des restaurants : c'est une option pratique pour un café ou une pause rapide, sans que cela change votre itinéraire."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte huit lieux à visiter, dont plusieurs musées qui demandent du temps.",
+  "Enchaîner les visites sans pause repas, ce qui conduit souvent à des choix alimentaires faits dans la précipitation.",
+  "Partir sans avoir vérifié les horaires d'ouverture, qui ne sont pas indiqués dans les données dont nous disposons.",
+  "Négliger les lieux plus confidentiels comme la Rosedale Presbyterian Church ou le Spadina Museum, faciles à oublier dans un programme chargé."
+ ],
+ "quand_partir": "Les données fournies ne comprennent pas de normales climatiques pour ce secteur, il est donc impossible de recommander une saison précise à partir de ces faits. Pour choisir vos dates, consultez les informations météorologiques locales et vérifiez que les musées et l'aquarium sont ouverts à la période visée.",
+ "un_jour": [
+  "Matin : visite du Musée royal de l'Ontario, lieu central pour commencer la journée en profondeur.",
+  "Mi-journée : pause déjeuner dans un café ou une enseigne de restauration rapide de la liste, comme Second Cup ou Au Pain Doré Bakery.",
+  "Début d'après-midi : Musée des beaux-arts de l'Ontario, pour compléter la matinée par une galerie.",
+  "Fin d'après-midi : Ripley's Aquarium of Canada, une étape plus détendue pour terminer la journée.",
+  "Soir : dîner à Pai Downtown, Matagali Indian & Thai Cuisine ou Japango, selon l'envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée royal de l'Ontario le matin, Musée des beaux-arts de l'Ontario l'après-midi, puis dîner au Town Crier Pub The Halfway Beer House.",
+  "Jour 2 : Ripley's Aquarium of Canada et Bata Shoe Museum, avec pause café à First and Last Coffee Shop ou Mercury Espresso, puis dîner à Japango ou Edo Japan.",
+  "Jour 3 : Temple de la renommée du hockey, Spadina Museum, Toronto Railway Museum et Rosedale Presbyterian Church, à compléter par un dernier repas à Matagali Indian & Thai Cuisine ou Harmony Cafe."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et d'histoire, qui apprécient de combiner visites culturelles et repas variés sans longs déplacements.",
+ "date": "2026-12-18T22:02:57Z",
+ "modele": "claude-haiku-5-5"
+}

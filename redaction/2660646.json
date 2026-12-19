@@ -1,0 +1,40 @@
+{
+ "accroche": "Au bout du Léman, Genève réunit une vieille ville qui conserve l'architecture typique d'une ville européenne du XVIIIe siècle, des rives où le lac se laisse regarder de près et une vie internationale portée par les organisations qui y siègent. Sa densité de musées permet de s'y attarder plusieurs jours.",
+ "pourquoi": [
+  "Genève est la ville qui accueille le plus d'organisations internationales au monde, et le palais des Nations en est le symbole le plus visible.",
+  "La vieille ville garde son ambiance de quartier ancien, dominée par la cathédrale Saint-Pierre, et plusieurs personnalités, dont Jean-Jacques Rousseau, Franz Liszt et Jorge Luis Borges, y ont vécu.",
+  "L'histoire se lit sur place, des traces de la Genava romaine mentionnée par Jules César jusqu'au musée souterrain qui retrace l'implantation du christianisme dans la cité.",
+  "Les musées sont nombreux et variés, du Musée d'Art et d'Histoire au Patek Philippe Museum, ce qui permet de varier les visites même lorsque le temps se gâte.",
+  "Le Jet d'eau, symbole de la ville, et le jardin botanique offrent des pauses agréables au fil de la journée."
+ ],
+ "conseils": [
+  "Le Jet d'eau se trouve au bout de la jetée des Eaux-Vives, un bon point de départ pour une promenade le long du lac.",
+  "Prévoyez un budget plus élevé qu'en France : le niveau des prix y est environ 46 % supérieur à celui de la France.",
+  "Combinez la cathédrale Saint-Pierre avec le musée international de la Réforme : un couloir souterrain relie les deux bâtiments, dont la maison Mallet abrite le musée.",
+  "La Maison Rousseau et Littérature complète bien une balade dans la vieille ville, puisque l'écrivain y a vécu.",
+  "Le Grand Genève, qui réunit le canton de Genève, le district de Nyon et le pôle du Genevois français, coordonne les transports publics transfrontaliers : utile si vous prévoyez une excursion en France voisine.",
+  "Le Château de Voltaire à Ferney-Voltaire se visite comme une excursion vers la France voisine, à intégrer dans une journée dédiée.",
+  "Plusieurs musées sont dispersés dans la ville, comme le Musée de Carouge ou le Musée Ariana : regroupez vos visites par secteur pour limiter les déplacements.",
+  "Pour une pause sucrée, Chaud Froid & Chocolats / Moreau et Crazy Crêpes offrent des options simples dans le centre."
+ ],
+ "a_eviter": [
+  "Se fier uniquement aux enseignes de restauration rapide : la sélection locale comprend aussi des cafés et restaurants régionaux, comme le Café du Grütli ou le Café du Soleil.",
+  "Négliger la météo en novembre, mois le plus arrosé de l'année avec 136 mm de pluie réparties sur 15 jours.",
+  "Traverser la ville sans rien prévoir : les lieux à voir sont nombreux et répartis entre le centre historique, les musées, les parcs et les rives du lac."
+ ],
+ "quand_partir": "De juin à août, les températures maximales moyennes dépassent 25 °C, avec 26,5 °C en juillet et 26,9 °C en août, ce qui rend les promenades au bord du lac particulièrement agréables. Août est le mois le moins pluvieux de l'été, avec 71 mm de pluie sur 9 jours. En janvier et décembre, les maxima avoisinent 6 °C, et novembre reste le mois le plus humide.",
+ "un_jour": [
+  "Matin : visite de la cathédrale Saint-Pierre, puis du musée souterrain qui présente l'évolution du site et l'implantation du christianisme.",
+  "Midi : déjeuner au Kiosque des Bastions ou à la Brasserie Europe, deux adresses de cuisine régionale et française.",
+  "Après-midi : flânerie dans la vieille ville, puis visite de la Maison Rousseau et Littérature.",
+  "Fin de journée : promenade jusqu'au Jet d'eau, symbole de la ville, au bout de la jetée des Eaux-Vives."
+ ],
+ "trois_jours": [
+  "jour 1 : vieille ville et Réforme. Cathédrale Saint-Pierre, musée souterrain, musée international de la Réforme dans la maison Mallet, puis le Mur des Réformateurs.",
+  "jour 2 : rives et musées. Jet d'eau, Horloge fleurie, monument Brunswick, Jardin botanique de Genève, Musée d'Art et d'Histoire, et le Patek Philippe Museum en fin de journée.",
+  "jour 3 : hors du centre. Palais des Nations, Musée international de la Croix-Rouge et du Croissant-Rouge, Bioparc Genève, et si le temps le permet, une excursion vers le Château de Voltaire à Ferney-Voltaire, en France voisine."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de diplomatie et de musées, qui aime alterner visites culturelles et promenades au bord du lac.",
+ "date": "2026-12-19T02:00:56Z",
+ "modele": "claude-haiku-5-5"
+}

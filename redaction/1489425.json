@@ -1,0 +1,43 @@
+{
+ "accroche": "Tomsk, ville russe de plus de 570 000 habitants, se découvre à pied, entre musées, maisons anciennes et jardins. Sa mémoire historique, ses bâtiments en bois et ses adresses très variées en font une étape qui réserve des surprises à chaque coin de rue.",
+ "pourquoi": [
+  "Le réseau de musées est dense et varié : histoire locale, Тюрьма НКВД, Планетарий, музей славянской мифологии ou encore Музей томского пива.",
+  "Le patrimoine en bois est particulier, avec le Сквер деревянного зодчества et le Музей деревянного зодчества qui en racontent l'histoire.",
+  "Les maisons à détails singuliers, comme le Дом с грифоном, le Дом со шпилем ou le Торговый дом « Кухтерин и сыновья », invitent à lever les yeux en marchant.",
+  "Les espaces verts offrent des pauses agréables, du Сибирский ботанический сад au Лагерный сад, en passant par la Университетская роща ТГУ.",
+  "La table est éclectique : cuisine géorgienne, asiatique, végétarienne, pubs et glaciers figurent parmi les adresses listées."
+ ],
+ "conseils": [
+  "Les fiches disponibles ne donnent ni horaires ni tarifs : vérifiez-les sur place ou auprès des établissements avant de caler vos visites.",
+  "Les lieux de mémoire, comme les mémoriaux dédiés aux victimes des répressions, demandent une visite recueillie ; réservez-leur un temps calme plutôt que de les enchaîner.",
+  "Plusieurs mémoriaux honorent des personnalités ou des conflits, comme Ленину, Чехову, Батенькову ou les Участникам локальных войн ; les inscriptions sont en russe, préparez quelques mots de cyrillique pour vous repérer.",
+  "Le Сибирский ботанический сад est un bon endroit pour souffler entre deux musées.",
+  "Pour une cuisine régionale, Колобок.ру et Ассорти sont tous deux classés comme cafés, la première dans la catégorie régionale, le second russe.",
+  "Pour varier les plaisirs, la Вегетарианское кафе Радхика et le Дыхание вока proposent des alternatives aux repas plus traditionnels.",
+  "Pour une pause sucrée, 33 пингвина est listé pour ses glaces, une option pratique entre deux visites.",
+  "En soirée, Йохан Пивохан (pub) et Шерлок лаудж бар (bar) sont les adresses à retenir pour prolonger la journée.",
+  "Le Музей томского пива complète bien une soirée autour des pubs de la ville."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires ou des tarifs non vérifiés : les données disponibles n'en indiquent aucun.",
+  "Enchaîner les musées sans pause : la liste en compte une quarantaine, et plusieurs sont des mémoriaux à l'atmosphère grave.",
+  "Traiter les lieux de mémoire comme de simples décors, alors que plusieurs sont consacrés aux victimes des répressions et aux guerres.",
+  "Partir sans vérifier les adresses des restaurants : la liste donne le type de cuisine, mais pas les coordonnées précises."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques, je ne peux donc pas indiquer une saison précise à partir de ces données. Consultez des relevés météo récents avant de fixer vos dates, car plusieurs visites se font en extérieur, comme le jardin botanique, le zoo ou les parcs.",
+ "un_jour": [
+  "Matin : visite du Краеведческий музей, puis du Музей истории Томска pour replacer la ville dans son histoire.",
+  "Midi : déjeuner au Колобок.ру pour goûter à la cuisine régionale.",
+  "Après-midi : promenade au Сквер деревянного зодчества, puis au Музей деревянного зодчества, avant de repérer le Дом с грифоном et le Дом со шпилем.",
+  "Fin d'après-midi : temps calme au Сибирский ботанический сад.",
+  "Soirée : verre au Йохан Пивохан, pub de la liste."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et mémoire, avec la Тюрьма НКВД, le Мемориал Жертвам политических репрессий, le Музей истории Томска et le mémorial Павшим в годы Гражданской войны.",
+  "Jour 2 : architecture et patrimoine, avec le Сквер деревянного зодчества, le Музей деревянного зодчества, le Торговый дом « Кухтерин и сыновья », la Ново-Соборная площадь et le Церковно-исторический музей.",
+  "Jour 3 : nature et loisirs, avec le Сибирский ботанический сад, la Университетская роща ТГУ, le Томский зоопарк et le Планетарий, avant un dîner au Южане (cuisine géorgienne)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et d'architecture en bois, qui aime flâner entre musées, jardins et tables variées, appréciera le plus Tomsk.",
+ "date": "2026-12-18T20:10:39Z",
+ "modele": "claude-haiku-5-5"
+}

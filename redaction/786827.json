@@ -1,0 +1,42 @@
+{
+ "accroche": "Požarevac est une ville serbe de taille moyenne, où la mémoire locale se lit dans une quantité notable de monuments et de plaques commémoratives. Entre musée, galerie, parcs et sommet de Čačalica, elle se visite au rythme d'une flânerie attentive.",
+ "pourquoi": [
+  "Le Musée national de Požarevac et la galerie de la Fondation Milena Dom, consacrée à Milena Pavlović Barili, offrent deux visites culturelles dans une ville à taille humaine.",
+  "La présence de nombreux monuments et plaques commémoratives, dont le monument « Zvezda » à la liberté et à la victoire sur le fascisme, raconte l'histoire locale au fil des rues.",
+  "Le sommet de Čačalica et le parc qui lui est consacré offrent une pause verte et un point de vue sur la ville.",
+  "Les parcs urbains, dont le Gradski park, le parc Čikoš, le Sunčani park et l'Etno park Tulba, donnent à la ville un visage paisible et varié.",
+  "La liste des adresses de restauration est riche et couvre cafés, restauration rapide, bars et restaurants régionaux ou balkaniques."
+ ],
+ "conseils": [
+  "Commencez par le centre-ville : la plupart des lieux cités, musées, monuments et plaques, s'y succèdent et se visitent à pied.",
+  "Lisez les plaques en serbe, qui donnent souvent l'essentiel de l'histoire du lieu ; une application de traduction peut vous aider à les comprendre.",
+  "Plusieurs plaques « Ploča sa rodoljubivim stihovima » figurent dans la liste : ce sont des plaques à vers patriotiques, il n'est pas nécessaire de toutes les chercher, choisissez celles qui se trouvent sur votre chemin.",
+  "Pour un déjeuner régional, les adresses Sigurna kuća et Kod Zmaja od Noćaja sont signalées comme cuisine régionale, et Lipov Lad comme cuisine balkanique.",
+  "Pour une pause rapide ou un café, A'Roma apparaît plusieurs fois dans la liste, ainsi que Kod Trička pour la restauration rapide.",
+  "Le parc Čačalica et le sommet de Čačalica peuvent se combiner avec une promenade dans les parcs de la ville ; prévoyez des chaussures adaptées.",
+  "Les faits disponibles ne donnent ni horaires ni tarifs : renseignez-vous sur place avant de compter sur une visite à une heure précise.",
+  "Le monument « Zvezda » et le monument « Sloboda » figurent tous deux dans la liste : ce sont deux entrées distinctes, à repérer séparément."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre musées, monuments, plaques et parcs, la liste est dense et mérite au moins deux jours.",
+  "Partir sans avoir vérifié les horaires du musée et de la galerie : les faits ne les indiquent pas, et une fermeture pourrait vous faire manquer la visite.",
+  "Passer devant les plaques sans les lire : beaucoup de ces lieux sont des mémoriaux, et leur sens se perd sans un minimum de contexte.",
+  "Négliger les parcs sous prétexte qu'ils sont en ville : le parc Čačalica et l'Etno park Tulba ajoutent une autre dimension à la visite."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune donnée climatique pour Požarevac, je ne peux donc pas recommander une saison sur cette base. Avant de fixer vos dates, consultez les normales mensuelles d'une source météorologique fiable, car la plupart des visites, parcs et sommet de Čačalica se font en extérieur.",
+ "un_jour": [
+  "Matin : visite du Musée national de Požarevac, puis de la galerie de la Fondation Milena Dom – Galerie Milena Pavlović Barili.",
+  "Midi : déjeuner régional à Sigurna kuća ou Kod Zmaja od Noćaja.",
+  "Après-midi : parcours des monuments du centre, dont le monument « Zvezda » à la liberté et à la victoire sur le fascisme et le monument à Miloš Obrenović.",
+  "Fin d'après-midi : promenade au Gradski park, puis passage par le parc Čikoš ou le Sunčani park.",
+  "Soirée : dîner à Lipov Lad ou Konak, ou verre à Pivnica Varoš."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et culture. Musée national de Požarevac, galerie de la Fondation Milena Dom, monuments à Miloš Obrenović, au soldat serbe et à Milivoje Živanović, puis dîner à Lipov Lad et verre à Pivnica Varoš.",
+  "Jour 2 : mémoire et plaques. Monument « Zvezda », monument aux soldats tombés de l'Armée rouge, monument aux patriotes fusillés de 1941-1944, plaque de la Croix-Rouge, mémorial aux Juifs victimes, plaque des bâtisseurs du pont, et plaques à vers patriotiques sur le parcours. Déjeuner à Sigurna kuća, café à A'Roma.",
+  "Jour 3 : nature et parcs. Sommet de Čačalica et parc commémoratif Čačalica, puis parc Čikoš, Sunčani park et Etno park Tulba. Déjeuner à Kod Zmaja od Noćaja, dîner à Oaza ou Liberta."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire récente et de mémoire locale, qui aime flâner entre monuments, parcs et adresses de quartier, hors des circuits touristiques habituels.",
+ "date": "2026-12-18T21:35:27Z",
+ "modele": "claude-haiku-5-5"
+}

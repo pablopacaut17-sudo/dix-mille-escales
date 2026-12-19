@@ -1,0 +1,44 @@
+{
+ "accroche": "Zakopane, ville d'environ 27 000 habitants au pied des Tatras polonaises, se découvre d'abord à travers ses musées installés dans des villas et des chaumières, puis par ses galeries, ses églises et ses lieux plus inattendus. On peut y passer une journée entière sans jamais revenir sur ses pas.",
+ "pourquoi": [
+  "La ville concentre un nombre de musées remarquable pour sa taille, consacrés à l'ethnographie, à l'art du XXe siècle et à des figures locales comme Karol Szymanowski ou Jan Kasprowicz.",
+  "Plusieurs musées occupent des villas et des chaumières, comme la Willa Koliba, la Willa Atma ou le Chałupa Sabały, ce qui permet de voir de près l'architecture locale.",
+  "Les galeries sont très variées, du tapis oriental à la sculpture en acier, en passant par l'art de Władysław Hasior.",
+  "Des lieux ludiques comme le Dom do góry nogami, l'Iluzja Park, le Myszogród ou la Papugarnia offrent une pause agréable en famille.",
+  "La cuisine régionale est bien représentée parmi les tables listées, ce qui permet de goûter le terroir sans chercher longtemps."
+ ],
+ "conseils": [
+  "Plusieurs musées sont installés dans des villas et des chaumières : regroupez-les dans un même itinéraire pour éviter les allers-retours.",
+  "Le Muzeum Oscypka est un bon point de départ pour découvrir le fromage local avant de passer à table.",
+  "Pour une cuisine régionale, Karczma Zapiecek, Gazdowo Kuźnia, Zajazd FurmańsKi et Muzyczna Karczma pod Gontem sont parmi les adresses citées.",
+  "Pour une pause sucrée, Góralskie Praliny propose cafés et glaces, et le STRH Café & Gallery associe café et galerie.",
+  "Si vous voyagez avec des enfants, le Podwodny Świat, la Papugarnia et le Motylove peuvent compléter une journée de musées.",
+  "Les églises (Matki Bożej Fatimskiej, Najświętszej Rodziny, Matki Bożej Częstochowskiej, św. Jana Apostoła i Ewangelisty) se visitent facilement entre deux visites.",
+  "Les amateurs de sport trouveront au Kamiland une évocation de l'histoire de Kamil Stoch.",
+  "Les horaires et les modalités de visite ne figurent pas dans ce guide : vérifiez-les avant de vous déplacer.",
+  "Pour un moment plus calme, le cimetière Cmentarz Zasłużonych na Pęksowym Brzyzku et le Pomnik Jana Pawła II s'y prêtent bien."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en un seul passage : la liste compte plus de quarante lieux, il vaut mieux faire un choix par journée.",
+  "Confondre la Miejska Galeria Sztuki avec la Galeria Figur Stalowych : ce sont deux lieux très différents, l'un d'art, l'autre de sculptures en acier.",
+  "Négliger la cuisine régionale, alors qu'elle est très présente parmi les adresses proposées.",
+  "Enchaîner les musées sans pause, notamment dans les villas, où les visites demandent de la concentration.",
+  "Partir sans avoir vérifié les horaires, les informations pratiques n'étant pas détaillées dans ce guide."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Zakopane, je ne peux donc pas recommander de mois précis. Le nom du Śnieżny Labirynt, ou labyrinthe de neige, laisse toutefois supposer une activité liée à l'hiver, à vérifier avant le départ.",
+ "un_jour": [
+  "Matin : visite du Gmach Główny Muzeum Tatrzańskiego im. dra Tytusa Chałubińskiego, le grand musée de la ville.",
+  "Midi : déjeuner à la Karczma Zapiecek ou au Gazdowo Kuźnia, deux tables de cuisine régionale.",
+  "Début d'après-midi : Muzeum Stylu Zakopiańskiego, installé dans la Willa Koliba, puis le Chałupa Sabały.",
+  "Fin d'après-midi : Galeria Władysława Hasiora ou Galeria Kobierców Wschodnich, selon vos goûts.",
+  "Soirée : dîner à la Watra ou à la Gospoda Jan Dor."
+ ],
+ "trois_jours": [
+  "Jour 1 : architecture et musées de villas, avec la Willa Koliba, la Willa Atma, le Muzeum Kornela Makuszyńskiego dans la Willa Opolanka et la Galeria Sztuki XX wieku dans la Willa Oksza, puis le déjeuner à la Karczma Zapiecek.",
+  "Jour 2 : lieux insolites et familiaux, avec le Dom do góry nogami, le Myszogród, l'Iluzja Park, la Papugarnia, le Motylove, le Podwodny Świat et le Be Happy Museum, avec une pause à Góralskie Praliny.",
+  "Jour 3 : nature, art et mémoire, avec le Tatrzański Park Edukacyjny, l'Ogród Botaniczny im. Mariana Raciborskiego, le Kamiland, le Pomnik Jana Pawła II, l'Owczarnia u Edka et la Dziura, avant un dernier dîner au Muzyczna Karczma pod Gontem."
+ ],
+ "pour_qui": "Le voyageur curieux de musées d'ethnographie et d'architecture en bois, ou une famille avec enfants qui apprécie les lieux insolites et ludiques.",
+ "date": "2026-12-18T22:18:51Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Aarschot compte un peu moins de 28 000 habitants et se découvre à pied, entre églises, parcs et deux châteaux. Ses noms de lieux en néerlandais et ses nombreux monuments commémoratifs invitent à prendre le temps de flâner.",
+ "pourquoi": [
+  "Le patrimoine religieux y est dense : la Onze-Lieve-Vrouwekerk, la Sint-Pieterskerk, la Heilig-Hartkerk et la Sint-Rochuskerk figurent parmi les lieux de culte à visiter.",
+  "Deux châteaux, celui de Schoonhoven et celui de Nieuwland, se trouvent dans des cadres de verdure, avec leurs parcs respectifs.",
+  "La ville offre des espaces verts variés, du Stadspark au Park Schoonhoven, en passant par l'Elzenhof et le petit parc appelé parkje.",
+  "Le Kouterberg, sommet local, et la réserve naturelle De Eikelberg permettent de sortir de la ville sans trop s'éloigner.",
+  "Les mémoriaux, dont le WO 1914 1918 et le Pater Damiaan, rappellent l'histoire locale et ponctuent le parcours.",
+  "La table est variée, avec des restaurants italiens, japonais, thaïlandais, chinois et une cuisine régionale à Harte Troef."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en néerlandais : notez-les avant de partir ou utilisez une carte en ligne pour les retrouver facilement.",
+  "Plusieurs églises portent le titre de Lieu de culte : prévoyez de les voir à pied, car elles sont réparties dans toute la ville.",
+  "Le Stedelijk Museum est le musée principal à retenir dans le centre ; vérifiez ses horaires sur place avant de vous y rendre.",
+  "Le Park Schoonhoven et le Kasteel van Schoonhoven se visitent bien ensemble, dans la même demi-journée.",
+  "Le Demersprong, pont cité dans les faits, est un bon point de repère pour orienter une promenade en ville.",
+  "Pour une pause rapide, les cafés et les friteries sont nombreux, comme Koffiebar Pauze ou Frituur 't Zoute Genot.",
+  "Pour un repas plus posé, Harte Troef propose une cuisine régionale, et Pot Au Feu une cuisine méditerranéenne.",
+  "Si vous aimez la nature, réservez une matinée pour le Kouterberg et De Eikelberg, en prévoyant des chaussures adaptées."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les églises, les parcs et les mémoriaux demandent chacun du temps.",
+  "Compter uniquement sur la restauration rapide : la ville propose aussi plusieurs restaurants sur place, qui méritent une réservation ou une visite le soir.",
+  "Négliger les espaces verts : ils constituent une part importante de l'expérience urbaine ici.",
+  "Arriver sans repère : les noms en néerlandais peuvent dérouter, mieux vaut préparer votre itinéraire à l'avance."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits qui m'ont été fournis, je ne peux donc pas indiquer de saison précise. Consultez des prévisions récentes avant votre départ, car le plan de visite dépend fortement de la météo pour les parcs, le Kouterberg et De Eikelberg.",
+ "un_jour": [
+  "Matin : Onze-Lieve-Vrouwekerk puis Sint-Pieterskerk dans le centre.",
+  "Fin de matinée : Stedelijk Museum.",
+  "Déjeuner : Harte Troef pour une cuisine régionale.",
+  "Après-midi : Kasteel van Schoonhoven puis Park Schoonhoven.",
+  "Fin de journée : passage par le Demersprong et le Stadspark."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre urbain, avec l'Onze-Lieve-Vrouwekerk, la Sint-Pieterskerk, le Stedelijk Museum, le Stadspark et le Demersprong, avec une pause à Koffiebar Pauze.",
+  "Jour 2 : les châteaux et les parcs, avec le Kasteel van Schoonhoven, le Park Schoonhoven, le Kasteel van Nieuwland, l'Elzenhof et la Witte Molen, avec un dîner à Pot Au Feu ou Tang's Garden.",
+  "Jour 3 : la nature et la mémoire, avec le Kouterberg, De Eikelberg, le WO 1914 1918, le memoriaal, le Standbeeld Pater Raskin, le Pater Damiaan et le Capucienenklooster."
+ ],
+ "pour_qui": "Ce guide conviendra surtout aux voyageurs curieux de patrimoine religieux et de mémoire, qui aiment flâner à pied entre parcs, églises et petits sites de nature.",
+ "date": "2026-12-18T22:16:47Z",
+ "modele": "claude-haiku-5-5"
+}

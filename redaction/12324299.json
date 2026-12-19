@@ -1,0 +1,42 @@
+{
+ "accroche": "Kanjia est une ville chinoise de 75 669 habitants, à l'écart des grandes métropoles que citent d'ordinaire les guides. Les faits vérifiés dont nous disposons sont peu nombreux, et ce guide se limite donc à des conseils généraux, sans lieux ni horaires à citer.",
+ "pourquoi": [
+  "Kanjia est une ville de taille modeste, loin des grandes métropoles chinoises, où l'on peut observer la vie quotidienne sans la pression des lieux très fréquentés.",
+  "Sa population d'environ 75 000 habitants en fait un étape possible pour qui souhaite sortir des itinéraires habituels en Chine.",
+  "Une ville de cette taille se découvre à pied et au gré des rencontres, ce qui laisse de la place à l'improvisation.",
+  "Pour le voyageur qui aime préparer son séjour lui-même, Kanjia offre un terrain de découverte sans attentes toutes faites."
+ ],
+ "conseils": [
+  "Avant le départ, vérifiez les formalités d'entrée en Chine et les conditions de visa applicables à votre nationalité auprès des autorités compétentes, car ces règles évoluent.",
+  "Faites écrire en caractères chinois le nom et l'adresse de votre hébergement, pour pouvoir les montrer à un chauffeur ou à un passant.",
+  "Téléchargez une carte hors ligne de la ville et de sa région avant d'arriver, pour ne pas dépendre de la connexion mobile pour vous repérer.",
+  "Ne partez pas du principe que votre carte bancaire sera acceptée partout : prévoyez de la monnaie locale et renseignez-vous sur les moyens de paiement en usage.",
+  "Dans une ville de cette taille, les horaires des commerces et des transports peuvent différer de ceux des grandes villes ; renseignez-vous sur place, auprès de votre hébergement.",
+  "Apprenez quelques formules de politesse de base dans la langue locale ; même approximatives, elles sont appréciées.",
+  "Gardez une copie numérique de vos documents de voyage et de votre réservation d'hébergement, accessible hors ligne.",
+  "Demandez à votre hébergement de vous aider pour les réservations de transport, en particulier pour les trajets vers et depuis la ville."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les formalités d'entrée et de visa, qui conditionnent tout le reste du voyage.",
+  "Compter sur un seul moyen de paiement, ou supposer que l'on pourra régler partout par carte.",
+  "Se fier uniquement au réseau mobile pour se repérer ou contacter son hébergement.",
+  "Supposer que l'anglais sera couramment parlé dans les commerces et les transports du quotidien.",
+  "Arriver sans adresse écrite en chinois, ce qui complique les trajets et les échanges."
+ ],
+ "quand_partir": "Les normales climatiques de Kanjia ne figurent pas dans les faits vérifiés dont nous disposons, ce guide ne propose donc aucune période précise. Avant de fixer vos dates, consultez les données météorologiques de la région et vérifiez les conditions d'entrée applicables à votre nationalité. Choisissez une période dont les températures vous conviennent, en gardant une marge pour les imprévus.",
+ "un_jour": [
+  "Matin : installez-vous dans votre hébergement, vérifiez que votre adresse est bien écrite en caractères chinois et repérez le trajet jusqu'au centre.",
+  "Late matinée : partez à pied pour une première découverte de la ville, en notant les repères qui vous permettront de revenir facilement.",
+  "Midi : arrêtez-vous dans un commerce ou un lieu de restauration fréquenté par les habitants, en ayant préparé de la monnaie locale.",
+  "Après-midi : consacrez du temps à observer la vie quotidienne et à demander votre chemin, en utilisant votre carte hors ligne.",
+  "Soir : rentrez à votre hébergement à un horaire confirmé sur place, en gardant votre adresse écrite à portée de main."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, vérification des démarches et de l'adresse en chinois, première promenade à pied près de l'hébergement.",
+  "jour 2 : découverte plus large de la ville à pied, en s'appuyant sur la carte hors ligne, avec une pause dans un lieu fréquenté par les habitants.",
+  "jour 3 : temps libre pour revenir sur les lieux qui ont retenu l'attention, préparation des trajets de départ et réservation des transports avec l'aide de l'hébergement."
+ ],
+ "pour_qui": "Le voyageur curieux et autonome, qui apprécie les villes de taille modeste et accepte de préparer lui-même son séjour faute d'informations détaillées sur place.",
+ "date": "2026-12-18T20:54:47Z",
+ "modele": "claude-haiku-5-5"
+}

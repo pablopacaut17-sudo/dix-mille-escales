@@ -1,0 +1,43 @@
+{
+ "accroche": "Puerto San José est une ville guatémaltèque d'environ 24 000 habitants, où l'on vient surtout pour flâner entre parcs et tables de quartier. Ses lieux à voir se découvrent à pied, au rythme de la vie locale.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 24 000 habitants, qui se parcourt sans effort ni foule.",
+  "Le Parque Justo Rufino Barrios, un parc qui sert de point de repère pour s'orienter en ville.",
+  "Le Monumento al Comando Base Naval del Pacífico, qui rappelle la présence d'une base navale sur le Pacifique.",
+  "Une scène culinaire variée, des comedores familiaux aux cantinas, avec une vingtaine d'adresses répertoriées.",
+  "Un séjour de découverte pour qui aime la vie de quartier guatémaltèque, loin des itinéraires chargés."
+ ],
+ "conseils": [
+  "Dans le centre, faites vos déplacements à pied : les lieux à voir sont resserrés.",
+  "Vérifiez les horaires d'ouverture des parcs et du monument avant de partir, car ces informations ne figurent pas dans les faits dont nous disposons.",
+  "Les adresses sont très variées : restauration rapide, comedores et restaurants, idéales pour goûter à la cuisine du quotidien.",
+  "Les cafés comme le Gimnasio Hércules ou le Manabi Porteno sont de bonnes pauses entre deux visites.",
+  "Pour un repas à la cuisine régionale, le Nautilus est signalé comme restaurant de ce type.",
+  "Gardez de la monnaie locale pour les petites adresses de quartier, et vérifiez d'abord si elles acceptent les cartes.",
+  "Pour les bars comme la Cantina Lux ou la Cantina Buenos Aires, renseignez-vous sur place sur leurs horaires avant de vous y rendre.",
+  "Renseignez-vous localement sur les moyens de transport pour rejoindre la ville, les informations fiables ne figurant pas dans ce guide.",
+  "Demandez toujours l'autorisation avant de photographier des personnes."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à ce guide pour les horaires : ils ne sont pas connus, vérifiez sur place.",
+  "Supposer que toutes les adresses acceptent les cartes bancaires et partir sans espèces.",
+  "Choisir un établissement d'après son nom seul : les catégories vont du bar au café en passant par la restauration rapide.",
+  "Négliger les comedores de quartier au profit des seules enseignes de restauration rapide.",
+  "Vouloir tout voir en une seule journée au lieu de laisser du temps pour les repas et les pauses."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, nous ne pouvons donc recommander aucune saison en particulier. Consultez des données météo fiables pour la région avant de réserver, puis vérifiez l'ouverture des parcs et du monument à la date prévue.",
+ "un_jour": [
+  "Commencer au Parque Justo Rufino Barrios, le parc qui sert de repère en ville.",
+  "Continuer vers l'Estadio Vicente Arevalo, puis l'Instituto Basico por Cooperativa, tous deux répertoriés comme parcs.",
+  "Voir le Monumento al Comando Base Naval del Pacífico.",
+  "Déjeuner au Nautilus, restaurant de cuisine régionale, puis faire une pause au Gimnasio Hércules."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre autour du Parque Justo Rufino Barrios et du Monumento al Comando Base Naval del Pacífico, déjeuner au Nautilus.",
+  "jour 2 : Estadio Vicente Arevalo et Instituto Basico por Cooperativa, pause café au Manabi Porteno, dîner au Comedor Heidy.",
+  "jour 3 : journée consacrée aux tables de quartier comme Al Macarone, Silvicar ou Restaurante Yeni, puis un verre à la Cantina Buenos Aires."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de la vie de quartier, qui aime manger dans des adresses simples et découvrir une ville guatémaltèque sans itinéraire chargé.",
+ "date": "2026-12-18T22:35:26Z",
+ "modele": "claude-haiku-5-5"
+}

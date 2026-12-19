@@ -1,0 +1,41 @@
+{
+ "accroche": "Au bord du lac Biwa (びわこ), Nagahama réunit des vestiges de son château, des musées consacrés au verre, aux figurines et aux armes à feu, et une cuisine variée. Avec environ 113 600 habitants, c'est une ville assez petite pour être parcourue à pied, en prenant le temps de s'arrêter.",
+ "pourquoi": [
+  "Le château de Nagahama (長浜城) et ses vestiges, dont la tour (天守跡) et le donjon principal (本丸跡), structurent l'histoire de la ville.",
+  "Le quartier autour du musée Kurokabe (黒壁美術館) concentre plusieurs lieux à visiter, dont le musée des figurines 海洋堂フィギュアミュージアム黒壁.",
+  "La présence du lac Biwa se sent au belvédère du port de bateaux touristiques (琵琶湖汽船観光船乗場) et devant le monument びわこ大仏.",
+  "Les nombreux vestiges, tumulus (古墳), résidences de seigneurs (館跡) et anciens postes militaires (陣屋跡), offrent des promenades discrètes, loin des circuits habituels.",
+  "La cuisine locale est variée : ramen, chanpon, cuisine régionale, bols de bœuf, sushis, cuisine italienne et brésilienne."
+ ],
+ "conseils": [
+  "Le musée des figurines apparaît deux fois dans la liste, sous les noms 海洋堂フィギュアミュージアム黒壁 et 海洋堂フィギュアミュージアム 黒壁. Il s'agit probablement du même lieu : vérifiez-le avant de l'inscrire à votre programme.",
+  "Plusieurs entrées concernent le château : 長浜城, 長浜城天守跡（台） et 長浜城本丸跡. Regroupez-les en une seule visite à pied plutôt que de les traiter séparément.",
+  "Beaucoup de sites historiques sont des ruines ou des monuments discrets. Emportez une carte ou un plan de la ville pour les repérer, notamment les tumulus (三の宮古墳, 松ノ木塚古墳, 越前塚古墳).",
+  "Trois parcs portent le nom 勝北町 : 中央, 東 et 西. Ce sont de bons arrêts entre deux visites lorsque le temps le permet.",
+  "Pour un repas rapide, les restaurations rapides de la liste (McDonald's, KFC, 吉野家) existent, mais les ramen de 塩元帥 et de 麺場 田所商店 sont plus représentatifs de la ville.",
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : consultez-les sur place ou auprès des lieux avant de vous déplacer, en particulier pour le port des bateaux touristiques.",
+  "Le musée 国友鉄砲の里資料館 se consacre aux armes à feu anciennes, ce qui en fait un complément intéressant aux vestiges du château.",
+  "Le pub 巴蕪亭Von peut servir de point de fin de journée après les visites du centre historique."
+ ],
+ "a_eviter": [
+  "Confondre les deux entrées du musée des figurines, ou compter deux visites là où il n'y en a probablement qu'une.",
+  "Vouloir tout voir en une journée : la liste compte plus de quarante lieux, dont beaucoup de vestiges à découvrir à pied.",
+  "Partir à la recherche des tumulus et des anciennes résidences sans carte ni repère précis, car ce sont souvent des sites discrets.",
+  "Se présenter à un musée ou au port des bateaux sans avoir vérifié les horaires au préalable."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Nagahama : je ne peux donc pas indiquer de saison idéale sur une base vérifiée. Les visites en plein air, comme les parcs, les vestiges et les rives du lac, dépendront surtout de la météo du jour, à consulter avant le départ.",
+ "un_jour": [
+  "Matin : visite du château de Nagahama (長浜城), puis de la tour (長浜城天守跡（台）) et du donjon principal (長浜城本丸跡).",
+  "Midi : déjeuner dans le quartier de Kurokabe, par exemple chez 寿司やまき pour les sushis ou chez 中島屋食堂 pour la cuisine régionale.",
+  "Après-midi : musée du verre 黒壁美術館, puis musée des figurines 海洋堂フィギュアミュージアム黒壁 et musée ferroviaire 長浜鉄道スクエア, si les horaires le permettent.",
+  "Fin de journée : monument びわこ大仏, puis belvédère du port 琵琶湖汽船観光船乗場 pour la vue sur le lac, et dîner chez ジリオ ou au pub 巴蕪亭Von."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique et château. Visite du château de Nagahama (長浜城) et de ses vestiges (天守跡, 本丸跡), puis du quartier de Kurokabe avec le musée Kurokabe (黒壁美術館) et le musée des figurines.",
+  "Jour 2 : musées de la ville. Musée d'histoire du château (長浜城歴史博物館), musée des fêtes de chars (長浜市曳山博物館), musée des armes à feu (国友鉄砲の里資料館), musée Narita (成田美術館), centre d'art (長浜アートセンター), Shushōkan (秀鐘館), ancienne école Kaichi (長浜旧開知学校) et maison Andō (安藤家).",
+  "Jour 3 : lac, parcs et vestiges. Monument びわこ大仏 et port 琵琶湖汽船観光船乗場, puis le sanctuaire 長浜八幡宮, les parcs 勝北町, et les tumulus et anciennes résidences (三の宮古墳, 松ノ木塚古墳, 越前塚古墳, 下坂氏館跡, 広瀬氏館跡, 高田氏館跡)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de musées variés, qui aime marcher entre vestiges, parcs et bords du lac, sans chercher une grande métropole.",
+ "date": "2026-12-18T20:37:29Z",
+ "modele": "claude-haiku-5-5"
+}

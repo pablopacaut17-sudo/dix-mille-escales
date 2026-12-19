@@ -1,0 +1,42 @@
+{
+ "accroche": "Göyçay est une ville d'Azerbaïdjan d'environ 42 500 habitants, où l'on se déplace à pied entre parcs, musées et cafés. Pour qui aime prendre le temps de flâner et de s'arrêter pour un thé, elle offre un rythme simple et agréable.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 42 500 habitants, qui se découvre tranquillement à pied.",
+  "Des parcs variés, de l'Arran Parkı à la Sabir Bağı, pour des pauses au calme.",
+  "Deux musées à visiter : le Diyarşünaslıq Muzeyi et le Heydər Əliyev Muzeyi.",
+  "Une vie de café très présente, avec une vingtaine d'adresses répertoriées, du thé aux grillades.",
+  "Des monuments et un mémorial liés au nom de Heydər Əliyev, qui revient dans plusieurs lieux de la ville."
+ ],
+ "conseils": [
+  "Plusieurs entrées portent un nom générique, comme « Monument » ou « Kafe », sans précision. Repérez-les sur une carte avant de partir, ou demandez votre chemin sur place.",
+  "Les cafés forment l'essentiel de l'offre. L'Altın Qapi propose petit-déjeuner, grillades, poulet, kebab et cuisine turque, ce qui en fait une bonne première étape.",
+  "Pour un thé en fin de journée, les adresses Tapdığın çayçısı et Aşurov Çay sont directement indiquées par leur nom.",
+  "Le 24 saat Kafe, comme son nom l'indique, annonce une ouverture sur 24 heures. Vérifiez tout de même sur place avant de compter dessus.",
+  "Certains lieux portent le nom de Şadlıq Sarayı, « palais des fêtes ». Renseignez-vous avant d'y aller, car leur vocation première est la réception.",
+  "Pour un repas au restaurant, Nar Restoran, Bir İnci restoran et Göyçay restoran figurent parmi les adresses recensées.",
+  "Le nom de Heydər Əliyev se retrouve sur le monument, le mémorial, le musée et le parc. Les repérer ensemble permet de mieux suivre le fil de votre visite.",
+  "Les horaires, tarifs et jours de fermeture ne figurent pas dans nos relevés. Renseignez-vous avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Se fier à la seule liste pour tout identifier, car plusieurs entrées sont génériques (« Monument », « Kafe »).",
+  "Organiser une journée sans vérifier horaires et disponibilité, faute d'informations fiables à ce sujet dans nos relevés.",
+  "Considérer tous les lieux « Şadlıq Sarayı » comme des restaurants ouverts à tous, alors que leur destination première est la fête.",
+  "Passer à côté des maisons de thé, pourtant bien représentées dans l'offre locale."
+ ],
+ "quand_partir": "Aucune donnée climatique n'a été fournie pour Göyçay, nous ne pouvons donc pas indiquer de saison idéale. Consultez les normales mensuelles de température et de précipitations avant de fixer vos dates. Ces informations comptent particulièrement pour les parcs, où la météo conditionne la visite.",
+ "un_jour": [
+  "Matin : petit-déjeuner à l'Altın Qapi.",
+  "Matinée : visite du Diyarşünaslıq Muzeyi, puis repérage des monuments de la ville.",
+  "Midi : déjeuner à la Manqal ou au Nar Restoran.",
+  "Après-midi : promenade dans l'Arran Parkı ou la Sabir Bağı, puis visite du Heydər Əliyev Muzeyi.",
+  "Fin de journée : thé à l'Aşurov Çay ou à la Tapdığın çayçısı."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Diyarşünaslıq Muzeyi, puis repérage des monuments de la ville. Déjeuner au Nar Restoran et soirée au Çaykovski Kafe.",
+  "Jour 2 : matinée dans l'Arran Parkı, puis Heydər Əliyev Parkı et Heydər Əliyev Muzeyi. Déjeuner au Bir İnci restoran et thé à l'Aşurov Çay.",
+  "Jour 3 : Sabir Bağı et Əli Kərim Parkı, puis le Heydər Əliyev heykəli. Déjeuner à la Manqal, avant de finir la visite au Ivan café."
+ ],
+ "pour_qui": "Ce voyageur qui aime flâner, prendre son temps autour d'un thé et découvrir une ville azerbaïdjanaise plus calme que les grandes destinations.",
+ "date": "2026-12-18T21:34:06Z",
+ "modele": "claude-haiku-5-5"
+}

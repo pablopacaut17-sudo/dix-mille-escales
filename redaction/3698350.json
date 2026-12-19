@@ -1,0 +1,42 @@
+{
+ "accroche": "Chiclayo, ville péruvienne de plus de 600 000 habitants, se découvre à pied, entre places, parcs et sites archéologiques. Sa table, où le ceviche et les fruits de mer tiennent une place importante, est une bonne raison de s'y arrêter.",
+ "pourquoi": [
+  "La ville compte plus de trente parcs, du Parque de La Amistad au Parque Manzana Y, ce qui permet de faire des pauses vertes entre deux visites.",
+  "Le patrimoine archéologique est accessible, avec la Huaca Cerdan et le mémorial consacré au Señor de Sipan.",
+  "La cuisine locale est variée, des cevicherias aux adresses de cuisine régionale, en passant par un restaurant chinois et une crêperie.",
+  "Le Jardin Botanico et l'Herbolario offrent deux visites moins attendues qu'un simple parcours de monuments.",
+  "La Plaza de Armas et la Casona Elias Aguire donnent un aperçu du centre de la ville."
+ ],
+ "conseils": [
+  "Commencez par la Plaza de Armas, qui sert de point de repère simple pour organiser le reste de votre visite.",
+  "Regroupez les parcs par secteur plutôt que de les viser au hasard. Certains portent le nom d'un quartier ou d'une institution, ce qui aide à se repérer.",
+  "Pour le ceviche et les fruits de mer, la Cevicheria Relajo Marino, qui sert aussi le petit-déjeuner, est une bonne adresse. El Pescador est cité pour son poisson.",
+  "Pour un petit-déjeuner ou une pause sucrée, Le Petit Paris (crêpes, petit-déjeuner) et Cafe 900 ou 900's Café sont mentionnés dans les faits.",
+  "Pour une cuisine régionale, La Conchito et La Fish / Cevicheria & Makeria de Autor sont présentées comme des tables régionales.",
+  "Hamburguesas Charlotte propose de la chicha morada, une boisson typique à goûter en pause déjeuner.",
+  "Si vous aimez le karaoké, Sopranos Karaoke Bar & Boxes peut compléter une soirée.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer : les faits ne les indiquent pas, et ils peuvent varier.",
+  "La Huaca Cerdan peut se combiner avec le mémorial Arribo del Señor de Sipan dans une même demi-journée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des lieux est longue et les déplacements prennent du temps.",
+  "Confondre les sites archéologiques avec les parcs. La Huaca Cerdan et les mémoriaux demandent une autre attention que les espaces verts.",
+  "Partir sans vérifier les horaires des lieux et des restaurants, qui ne figurent pas dans les faits.",
+  "Ne pas prévoir de solution de repli en cas de mauvais temps, surtout pour les visites en plein air."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Chiclayo, je ne peux donc pas recommander une saison précise. Consultez des prévisions récentes avant de fixer vos dates. Adaptez ensuite le programme : les parcs et la Huaca Cerdan se visitent en extérieur, tandis que les restaurants et musées offrent des alternatives à l'abri.",
+ "un_jour": [
+  "Matin : commencez par la Plaza de Armas, puis visitez la Casona Elias Aguire.",
+  "Midi : déjeunez à la Cevicheria Relajo Marino ou à El Pescador.",
+  "Après-midi : rendez-vous à la Huaca Cerdan, puis au mémorial Arribo del Señor de Sipan.",
+  "Fin de journée : flânez au Parque de La Amistad ou au Jardin Botanico, avant une pause à Cafe 900."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville. Plaza de Armas, Casona Elias Aguire, Parque Ricardo Palma, puis dîner à La Conchito.",
+  "jour 2 : archéologie et jardins. Huaca Cerdan, Arribo del Señor de Sipan, Esculturas de las principales alimentos de la cultura sipan, Jardin Botanico et Herbolario.",
+  "jour 3 : parcs et gastronomie. Parque de La Amistad, Parque Las Fuentes, Parque Juan Aita Valle, déjeuner à Chifa Panda, soirée à Sopranos Karaoke Bar & Boxes."
+ ],
+ "pour_qui": "Le voyageur curieux de gastronomie et d'histoire, qui préfère flâner dans des parcs et des quartiers plutôt que suivre un circuit serré.",
+ "date": "2026-12-18T20:10:14Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Munich, capitale de la Bavière, s'est construite autour d'une route du sel et d'un monastère bénédictin, avant de devenir l'un des grands centres artistiques allemands. Entre musées de renommée mondiale, brasseries traditionnelles et proximité des Préalpes, la ville concilie avec naturel tradition et vie moderne.",
+ "pourquoi": [
+  "Les collections d'art ancien et classique, réunies dans l'Alte Pinakothek, la Pinakothek der Moderne et le Lenbachhaus, figurent parmi les plus renommées au monde.",
+  "Le Deutsches Museum, consacré aux sciences et aux techniques, est le plus grand musée de ce type au monde et l'un des plus visités d'Europe.",
+  "La culture de la bière s'y vit dans les Wirtshäuser et les brasseries, de l'Hofbräuhaus aux six grandes brasseries munichoises.",
+  "La ville garde la trace de son passé ducal et royal, avec la Residenz, le Bayerisches Nationalmuseum et le château de Nymphenburg.",
+  "Munich est située non loin des Préalpes bavaroises, ce qui permet de combiner séjour urbain et escapades dans la nature."
+ ],
+ "conseils": [
+  "Pour la bière, privilégiez une Helles, la bière la plus populaire de la ville aujourd'hui, puis goûtez une Dunkles, brune et plus rare, ou une Starkbier si vous aimez les bières fortes et maltées.",
+  "Goûtez la Weißwurst, saucisse blanche cuite originaire de Munich, et le Leberkäs, généralement servi dans un bagel (Leberkässemmel).",
+  "Dans les Wirtshäuser, beaucoup disposent de petits espaces extérieurs : c'est une bonne façon de profiter d'un repas traditionnel par beau temps.",
+  "Pour une soirée bavaroise classique, Pogner's, Wirtshaus Görreshof, Scheidegger ou Zum Alten Markt sont des adresses à considérer.",
+  "Pour une pause plus légère, le Katzentempel, le Café im Hinterhof ou Trachtenvogl offrent un cadre de café agréable.",
+  "Si vous cherchez une cuisine différente, Indian Mango (indienne), Sesam öffne dich (arabe) ou Nebenan (italienne) figurent parmi les options proposées.",
+  "Prévoyez vos visites de musées en fonction de la diversité des collections : la Glyptothèque et le Staatliche Antikensammlungen pour l'antiquité, le Musée national d'art égyptien pour l'Égypte ancienne.",
+  "Les prix sont légèrement supérieurs à ceux de la France (indice d'environ 1,05 par rapport à la France), donc prévoyez un budget un peu plus élevé que chez nous."
+ ],
+ "a_eviter": [
+  "Limiter votre visite aux seules brasseries : la ville compte aussi des musées majeurs, des galeries et des lieux historiques qui méritent plusieurs demi-journées.",
+  "Négliger les musées consacrés à l'histoire récente : le NS-Dokumentationszentrum et la DenkStätte Weiße Rose permettent de comprendre le XXe siècle munichois et demandent du temps.",
+  "Oublier de réserver ou de vérifier les horaires des grands musées et du château de Nymphenburg avant de vous déplacer.",
+  "Venir uniquement en plein été sans anticiper la pluie : août est le mois le plus arrosé, avec environ 145 mm de précipitations en moyenne."
+ ],
+ "quand_partir": "Les températures maximales moyennes atteignent environ 24 °C en juin, juillet et août, mais ces mois sont aussi les plus pluvieux, avec jusqu'à 145 mm en août. Mai, septembre et octobre offrent des températures plus douces (entre environ 15 et 20 °C) avec des précipitations plus modérées. Les mois de décembre à février, autour de 5 °C de maximales, conviennent à une visite culturelle au chaud.",
+ "un_jour": [
+  "Commencez par la Residenz et le Residenzmuseum und Schatzkammer, au cœur de l'ancienne résidence des ducs et rois de Bavière.",
+  "Poursuivez par le Bayerisches Nationalmuseum, dédié à l'histoire et aux arts décoratifs de la Bavière.",
+  "Déjeunez au Wirtshaus Görreshof ou à Zum Alten Markt, puis goûtez une Helles en terrasse.",
+  "Dans l'après-midi, visitez l'Alte Pinakothek, l'une des grandes collections de peinture ancienne du monde.",
+  "Terminez la journée par l'Hofbräuhaus, emblème de la vie de brasserie munichoise."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec la cathédrale Notre-Dame, la Residenz et le Residenzmuseum, puis dîner à Pogner's ou Scheidegger pour goûter la cuisine bavaroise.",
+  "Jour 2 : journée muséale consacrée à l'art avec l'Alte Pinakothek, la Pinakothek der Moderne et le Lenbachhaus, complétée par une pause au Café im Hinterhof ou au Katzentempel.",
+  "Jour 3 : matinée au Deutsches Museum, puis visite du château de Nymphenburg, avant de conclure par une soirée dans un Wirtshaus avec une Weißwurst et une Starkbier, ou au Nürnberger Bratwurst Glöckl am Dom."
+ ],
+ "pour_qui": "Le voyageur curieux d'art, d'histoire et de sciences, qui aime alterner visites de musées et soirées conviviales dans les brasseries traditionnelles.",
+ "date": "2026-12-19T02:00:05Z",
+ "modele": "claude-haiku-5-5"
+}

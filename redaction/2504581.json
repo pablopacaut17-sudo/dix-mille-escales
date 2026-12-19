@@ -1,0 +1,42 @@
+{
+ "accroche": "Béni-Saf est une ville de bord de mer de près de 40 000 habitants, où la vie tourne autour des places, des cafés et des restaurants de poisson. Son centre se parcourt à pied et se prête aux découvertes sans programme trop chargé.",
+ "pourquoi": [
+  "Les restaurants de poisson et les pêcheries donnent à la ville une identité nettement maritime.",
+  "Les places de la ville, comme la Place de l'Indépendance et la Place Bentelha Driss, rythment la promenade et offrent des points de repère faciles.",
+  "L'aquarium permet une visite plus tranquille, qui convient bien aux enfants comme aux adultes.",
+  "Le Makam Echahid et les monuments de la ville invitent à une pause plus recueillie au fil de la journée.",
+  "La Place Med Khmisti, qui est un jardin, offre un espace calme pour se reposer entre deux visites."
+ ],
+ "conseils": [
+  "Concentrez vos visites sur le centre : les lieux cités se trouvent dans une zone que l'on peut parcourir à pied.",
+  "Pour le déjeuner, privilégiez les restaurants de poisson, dont plusieurs portent des noms liés à la pêche ou à la mer, comme la Pêcherie Ayadi ou le Restaurant de Poissons.",
+  "Si vous préférez un repas plus simple, les pizzerias de la ville, comme El Baraka ou L'Algérois, sont une alternative rapide.",
+  "Les cafés sont nombreux : faites-en un lieu de pause, car ils complètent bien la découverte des places.",
+  "Pensez à vérifier sur place les horaires d'ouverture de l'aquarium et des restaurants, les informations pratiques n'étant pas détaillées ici.",
+  "Demandez le plat du jour ou le poisson de saison auprès du personnel, c'est souvent le meilleur moyen de goûter la cuisine locale.",
+  "Prévoyez de la monnaie et renseignez-vous sur les moyens de paiement acceptés avant de commander.",
+  "Gardez un peu de temps libre pour flâner sur les places plutôt que de tout enchaîner : la ville se découvre au rythme de la marche."
+ ],
+ "a_eviter": [
+  "Ne limitez pas votre visite à un seul restaurant : la ville en compte un grand nombre, de la cafétéria au restaurant de poisson.",
+  "Ne comptez pas sur des horaires figés sans les vérifier, surtout pour l'aquarium et les cafés.",
+  "Ne dépendez pas uniquement des plats de pizza si vous souhaitez goûter à la spécialité maritime de la ville.",
+  "Évitez de planifier une journée trop dense : les lieux à voir sont peu nombreux et se visitent sans difficulté en une demi-journée."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison précise en se fondant sur des normales. Consultez une source météorologique fiable avant de réserver, en particulier si vous comptez passer du temps en extérieur sur les places et sur le front de mer.",
+ "un_jour": [
+  "Matin : commencez par la Place de l'Indépendance, point de départ idéal pour vous orienter.",
+  "Fin de matinée : rejoignez la Place Bentelha Driss, puis le Makam Echahid pour une pause plus recueillie.",
+  "Midi : déjeunez dans un restaurant de poisson, par exemple la Pêcherie Ayadi ou le Restaurant Sidi Boucif.",
+  "Après-midi : visitez l'Aquarium de Béni-Saf.",
+  "Fin de journée : terminez à la Place Med Khmisti, dans le jardin, puis prenez un café dans l'un des établissements du centre."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre, avec la Place de l'Indépendance, la Place Bentelha Driss et le Makam Echahid, suivie d'un déjeuner au Restaurant Essalem.",
+  "Jour 2 : journée consacrée à l'Aquarium de Béni-Saf, puis dîner dans une pizzeria comme L'Algérois ou El Baraka, et soirée dans un café.",
+  "Jour 3 : temps plus libre, à passer au jardin de la Place Med Khmisti, à goûter les restaurants de poisson de votre choix comme l'Oasis Bleue ou La Marina, et à flâner dans les rues avant de partir."
+ ],
+ "pour_qui": "Béni-Saf conviendra surtout à un voyageur curieux de la vie quotidienne d'une petite ville côtière algérienne, qui apprécie les cafés, les repas de poisson et les promenades tranquilles.",
+ "date": "2026-12-18T21:39:37Z",
+ "modele": "claude-haiku-5-5"
+}

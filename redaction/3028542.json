@@ -1,0 +1,39 @@
+{
+ "accroche": "Carpentras est une ville française d'un peu moins de 30 000 habitants, à taille humaine. Ce guide se limite volontairement à ce qui peut être affirmé avec certitude, faute de détails vérifiés sur la ville.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se parcourt sans effort ni logistique compliquée.",
+  "Une destination adaptée à qui préfère découvrir sur place plutôt que suivre un parcours balisé.",
+  "Une étape tranquille pour un séjour sans programme trop serré."
+ ],
+ "conseils": [
+  "Vérifiez sur place les horaires d'ouverture des lieux qui vous intéressent, car ce guide ne dispose d'aucun horaire vérifié.",
+  "Renseignez-vous auprès de l'office de tourisme dès votre arrivée pour obtenir un plan et des informations à jour.",
+  "Prévoyez de vous déplacer à pied dans le centre, la taille de la commune s'y prête.",
+  "Consultez les calendriers d'animations locales avant de fixer vos dates, afin de savoir si certains événements tombent pendant votre séjour.",
+  "Réservez votre hébergement à l'avance si vous voyagez en période d'affluence, en vérifiant les disponibilités.",
+  "Vérifiez les moyens de transport pour l'aller et le retour bien avant le départ, les liaisons n'étant pas détaillées ici.",
+  "Gardez une marge dans chaque journée pour les imprévus et les rencontres au fil de la promenade.",
+  "Préparez une tenue adaptée à la saison en consultant les prévisions météo au moment de la réservation."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires et les jours d'ouverture des lieux visités.",
+  "Remplir chaque journée d'un programme trop chargé, au risque de manquer l'essentiel.",
+  "Vous fier à des informations anciennes sans les recouper avec une source locale récente."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Carpentras, il n'est donc pas possible d'indiquer ici une saison idéale. Consultez les données d'un service météorologique officiel avant de choisir vos dates, et privilégiez la période qui correspond le mieux à vos attentes.",
+ "un_jour": [
+  "Matin : arrivée et prise de repères à pied depuis votre hébergement ou la gare, selon votre mode d'arrivée (à vérifier au préalable).",
+  "Matinée : découverte du centre-ville à votre rythme, en repérant les lieux qui vous intéressent sur le plan de l'office de tourisme.",
+  "Midi : pause déjeuner dans un établissement choisi sur place.",
+  "Après-midi : temps libre pour une visite thématique choisie parmi les propositions locales du moment.",
+  "Fin de journée : retour à votre hébergement, avec une marge pour les imprévus."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première promenade à pied dans le centre-ville, avec un passage par l'office de tourisme pour récupérer un plan et les informations pratiques.",
+  "jour 2 : journée consacrée aux visites qui vous intéressent le plus, en tenant compte des horaires d'ouverture vérifiés la veille, et temps libre en fin d'après-midi.",
+  "jour 3 : matinée calme pour flâner ou revenir sur un lieu apprécié, puis préparation du départ en vérifiant à l'avance les liaisons de retour."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime flâner, découvrir une ville de taille moyenne à son rythme et s'organiser sur place plutôt que suivre un programme serré.",
+ "date": "2026-12-18T22:08:46Z",
+ "modele": "claude-haiku-5-5"
+}

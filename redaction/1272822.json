@@ -1,0 +1,34 @@
+{
+ "accroche": "Dhāruhera est une ville indienne d'un peu plus de 30 000 habitants, à taille humaine. Les informations disponibles mettent en avant un lieu, la Green Zone, un parc à découvrir.",
+ "pourquoi": [
+  "Une ville de taille modeste, où l'on peut prendre le temps de flâner et d'observer la vie locale.",
+  "La Green Zone, un parc qui offre un espace de promenade et de détente.",
+  "Une étape pour qui souhaite voir l'Inde au rythme de ses habitants, loin d'un programme touristique très chargé."
+ ],
+ "conseils": [
+  "Mes sources ne décrivent que la Green Zone : renseignez-vous auprès de votre hébergement ou sur place pour découvrir d'autres lieux.",
+  "Les horaires d'ouverture de la Green Zone ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer.",
+  "Dans une ville de cette taille, les renseignements pratiques s'obtiennent souvent plus facilement sur place qu'en ligne.",
+  "Demandez à votre hébergement comment se déplacer localement et quels sont les repères utiles pour vous orienter.",
+  "Gardez sur vous une copie de vos documents d'identité et les coordonnées de votre hébergement, en version papier.",
+  "Pour vos promenades en extérieur, prévoyez de l'eau et une protection contre le soleil."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les informations pratiques : mes sources ne contiennent ni horaires, ni tarifs, ni adresses.",
+  "Compter sur une liste d'attractions étoffée : les faits disponibles ne citent qu'un seul lieu.",
+  "Vous fier à des informations anciennes : confirmez tout auprès de sources récentes avant le départ."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une période précise. Consultez une source météorologique récente pour choisir vos dates en fonction de vos préférences.",
+ "un_jour": [
+  "Visite de la Green Zone (Parc), le seul lieu cité dans les faits disponibles, en vérifiant ses horaires à l'avance.",
+  "Dans l'après-midi, flânerie libre dans la ville, selon les conseils donnés par votre hébergement."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la Green Zone (Parc) et promenade dans la ville.",
+  "Jour 2 : journée libre pour explorer les environs et les lieux qui vous seront recommandés sur place, faute de données dans mes sources.",
+  "Jour 3 : temps de repos ou départ, selon votre itinéraire."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime découvrir des villes peu connues et s'adapter à un rythme local plutôt qu'un visiteur attendant une offre touristique étendue.",
+ "date": "2026-12-18T22:06:16Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Ust’-Ilimsk est une ville d’environ 100 000 habitants, où l’on trouve des lieux de mémoire et un parc doté d’une pente de ski. Le voyageur qui cherche une escale calme, loin des circuits habituels, y trouvera de quoi occuper quelques journées.",
+ "pourquoi": [
+  "Les deux mémoriaux, l’obélisque (Обелиск) et le mémorial Komsomol (Комсомолу), offrent un point d’entrée direct dans l’histoire locale.",
+  "Le parc du Горнолыжный склон (pente de ski) permet de profiter de la ville au-delà de son centre.",
+  "Avec une population d’environ 100 000 habitants, la ville se découvre à rythme humain, sans la foule des grands centres.",
+  "Le bar Эдем (Eden) offre une halte pour se poser en fin de journée."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en cyrillique : repérez-les à l’avance dans une application de traduction ou de cartes, et enregistrez leur graphie russe pour les montrer aux passants.",
+  "Les horaires d’ouverture des mémoriaux, du parc et du bar ne figurent pas dans nos données : vérifiez-les sur place ou auprès d’un hébergement avant de vous déplacer.",
+  "Le parc de ski est un lieu de promenade à part entière ; renseignez-vous sur les conditions d’accès avant de partir, car elles ne sont pas précisées ici.",
+  "Prévoyez de l’argent liquide et une carte de paiement, en vérifiant à l’avance les modes de paiement acceptés, qui ne sont pas connus avec certitude ici.",
+  "Les mémoriaux se visitent en tenue correcte et dans le calme, comme il convient à des lieux commémoratifs.",
+  "Gardez le réflexe de demander son chemin à la population locale : c’est souvent la meilleure source d’information pratique dans une ville de cette taille.",
+  "Si vous ne parlez pas russe, munissez-vous d’un petit lexique ou d’une application hors ligne pour les échanges courants.",
+  "Ne vous attendez pas à une offre touristique structurée : construisez votre visite autour des quelques lieux identifiés plutôt que d’un programme chargé."
+ ],
+ "a_eviter": [
+  "Partir sans avoir noté les noms en cyrillique des lieux, ce qui complique les déplacements et les demandes d’indication.",
+  "Compter sur des horaires supposés : ils n’ont pas été vérifiés et peuvent différer de ce qu’on imagine.",
+  "Planifier des activités sur plusieurs jours sans marge, alors que la liste des lieux connus est limitée.",
+  "Arriver dans le parc de ski sans avoir vérifié son accès, son état ou la saison où il est ouvert."
+ ],
+ "quand_partir": "Les normales climatiques n’ayant pas été fournies, nous ne pouvons pas recommander de période précise en nous appuyant sur des données vérifiées. Avant de réserver, consultez des relevés météorologiques récents pour la ville, en particulier si vous souhaitez profiter du parc de ski.",
+ "un_jour": [
+  "Matin : visite de l’obélisque (Обелиск), mémorial de la ville.",
+  "Fin de matinée : découverte du mémorial Komsomol (Комсомолу).",
+  "Après-midi : promenade au parc du Горнолыжный склон (pente de ski), en vérifiant son accès au préalable.",
+  "Soirée : verre ou dîner au bar Эдем (Eden)."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de l’obélisque (Обелиск) et du mémorial Komsomol (Комсомолу), puis flânerie dans le centre pour se familiariser avec la ville.",
+  "jour 2 : journée consacrée au parc du Горнолыжный склон (pente de ski), en prenant le temps de vérifier les conditions d’accès sur place.",
+  "jour 3 : temps libre pour revisiter à votre rythme les lieux qui vous ont plu, avec une pause au bar Эдем (Eden) en fin de journée."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux et autonome, qui aime découvrir une ville hors des sentiers battus et s’intéresse à l’histoire et aux lieux de mémoire.",
+ "date": "2026-12-18T20:41:29Z",
+ "modele": "claude-haiku-5-5"
+}

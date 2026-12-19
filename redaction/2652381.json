@@ -1,0 +1,38 @@
+{
+ "accroche": "Corby est une ville britannique d'environ 68 000 habitants, au cœur d'un pays dont elle offre une image plus ordinaire que celle des grandes destinations. Les informations vérifiées sur ses lieux restent peu nombreuses, ce guide se limite donc à des conseils généraux.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à l'échelle humaine, où l'on se déplace plus facilement qu'au cœur d'une grande métropole.",
+  "Une découverte de la vie quotidienne britannique, loin de l'agitation des grands centres touristiques.",
+  "Une escale simple à organiser pour qui souhaite compléter un séjour au Royaume-Uni par une étape plus calme."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des lieux, des commerces et des transports directement auprès de sources locales à jour avant de partir.",
+  "Prévoyez de la livre sterling en petites coupures, en plus de votre carte bancaire, pour les achats de faible montant.",
+  "Consultez une carte récente de la ville avant votre arrivée, afin de repérer le centre et les axes de circulation.",
+  "Renseignez-vous sur les options de transport local avant de quitter votre hébergement, car les correspondances peuvent être limitées selon l'horaire.",
+  "Réservez votre hébergement à l'avance si vos dates coïncident avec un événement local, et vérifiez l'emplacement par rapport au centre.",
+  "Parlez simplement avec les habitants : dans une ville de cette taille, les commerçants et le personnel d'accueil sont souvent de bon conseil.",
+  "Gardez une marge de temps dans votre programme pour absorber les imprévus de transport ou de fermeture."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires anciens ou non vérifiés, qui peuvent avoir changé.",
+  "Planifier une visite sans avoir confirmé que le lieu est ouvert ce jour-là.",
+  "Arriver sans plan de déplacement pour rejoindre le centre ou votre hébergement.",
+  "Compter uniquement sur les paiements par carte sans disposer d'un peu d'argent liquide."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Corby, nous ne pouvons donc pas recommander une saison précise. Consultez les données météorologiques officielles pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : découvrir le centre-ville à pied pour repérer les rues principales et les services utiles.",
+  "Midi : faire une pause dans un établissement de restauration de votre choix.",
+  "Après-midi : visiter un lieu culturel ou un espace public que vous aurez identifié au préalable.",
+  "Fin de journée : observer la vie locale autour du centre, au moment où la ville se calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, et première découverte du centre-ville à pied.",
+  "Jour 2 : exploration des quartiers résidentiels et des commerces, à partir d'un plan récent et de conseils locaux.",
+  "Jour 3 : journée libre, à organiser selon les horaires confirmés des lieux et des transports, avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime découvrir une ville ordinaire du Royaume-Uni et préfère préparer son itinéraire lui-même.",
+ "date": "2026-12-18T21:00:04Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Supía, ville colombienne d'un peu plus de 26 000 habitants, se découvre à pied entre ses deux parcs et ses sommets. C'est une étape à taille humaine, où l'on prend le temps de s'attarder à une terrasse ou dans une adresse locale.",
+ "pourquoi": [
+  "Une ville à taille humaine, facile à parcourir à pied entre ses parcs et ses lieux de repère.",
+  "Deux sommets à découvrir, l'Alto de Guatica et l'Alto La Pava, pour prendre de la hauteur sur la ville.",
+  "Une cuisine régionale, avec El Fogón de la Abuela Mabue, à côté de tables plus décontractées comme Bendita ou La Choza.",
+  "Des cafés où faire une pause, comme Oriana Gourmet Coffee ou Kfé Parlé, pour observer le rythme de la vie locale."
+ ],
+ "conseils": [
+  "Commencez votre visite par le Parque Bolívar Principal de Supía, qui sert de point de repère central pour organiser le reste de la journée.",
+  "Avant de partir vers les sommets, renseignez-vous sur place sur le chemin à suivre et sur les conditions d'accès, car ces informations ne figurent pas dans les données disponibles.",
+  "Pour goûter la cuisine du pays, privilégiez El Fogón de la Abuela Mabue, la seule adresse de la liste présentée comme régionale.",
+  "Vérifiez les horaires de chaque adresse sur place avant de vous déplacer, car ils ne sont pas connus ici.",
+  "Pour une pause en milieu de journée, les cafés Oriana Gourmet Coffee et Kfé Parlé se prêtent bien à un arrêt tranquille.",
+  "Si vous avez envie de burgers, Bendita et Oriana Gourmet Coffee font partie des adresses proposées.",
+  "Gardez de la souplesse dans votre programme : une ville de cette taille se visite au rythme de la marche et des rencontres.",
+  "Demandez conseil aux habitants pour choisir entre Los Coches, La Choza et les autres adresses, selon l'envie du moment."
+ ],
+ "a_eviter": [
+  "Ne chargez pas votre journée au point de ne pas laisser de temps pour les sommets, qui méritent qu'on s'y arrête.",
+  "Ne supposez pas que toutes les adresses sont ouvertes à la même heure : vérifiez-les avant de vous y rendre.",
+  "N'attendez pas l'offre d'une grande métropole : Supía est une petite ville, et il vaut mieux l'aborder avec curiosité qu'avec des attentes de capitale.",
+  "Ne partez pas sans vous informer de la météo récente, car aucune donnée climatique n'a été fournie pour cette ville."
+ ],
+ "quand_partir": "Les données dont nous disposons ne comprennent pas de normales climatiques pour Supía, et nous ne pouvons donc pas recommander une saison avec certitude. Avant de réserver, consultez des données météo récentes pour la période envisagée, en particulier pour les sorties vers les sommets.",
+ "un_jour": [
+  "Matin : commencez par le Parque Bolívar Principal de Supía, au cœur de la ville, pour prendre vos repères.",
+  "Fin de matinée : rejoignez le Parque La Cruz pour voir le second parc de la ville.",
+  "Midi : déjeunez à El Fogón de la Abuela Mabue pour goûter la cuisine régionale.",
+  "Après-midi : faites une pause café à Oriana Gourmet Coffee ou Kfé Parlé, puis, si le temps et vos renseignements le permettent, montez vers l'Alto de Guatica."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre, avec le Parque Bolívar Principal de Supía et le Parque La Cruz, puis déjeuner à El Fogón de la Abuela Mabue et pause café à Kfé Parlé.",
+  "Jour 2 : excursion vers l'Alto de Guatica, en vous renseignant sur place au préalable sur l'accès, puis dîner à La Choza ou à Los Coches.",
+  "Jour 3 : ascension de l'Alto La Pava, avant une dernière halte à Bendita ou Oriana Gourmet Coffee pour un repas plus simple avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes colombiennes, qui aime marcher, prendre de la hauteur et découvrir la vie locale loin des circuits touristiques.",
+ "date": "2026-12-18T22:21:35Z",
+ "modele": "claude-haiku-5-5"
+}

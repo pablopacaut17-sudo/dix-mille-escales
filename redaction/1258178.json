@@ -1,0 +1,42 @@
+{
+ "accroche": "Rewāri est une ville indienne d'environ 143 000 habitants, où l'on découvre une succession de portes de ville, de parcs et de monuments à taille humaine. Elle se visite au rythme d'une promenade, loin des circuits touristiques habituels.",
+ "pourquoi": [
+  "Les trois portes de ville, Gokal, Kanori et Bharawas, offrent un fil conducteur simple pour découvrir la ville à pied.",
+  "Le mémorial Ahir Dham et le monument Maharaja Agrasen Chowk permettent de mieux comprendre l'identité locale à travers ses lieux de mémoire.",
+  "Les deux parcs, Rao Tularam Park et Town Park, sont des haltes pour souffler entre deux visites.",
+  "Une ville de cette taille laisse davantage de place aux échanges directs avec les habitants que les grands pôles touristiques."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied entre les portes et les places, qui sont des points de repère faciles à relier dans l'espace urbain.",
+  "Demandez votre chemin aux habitants en montrant le nom du lieu écrit en caractères lisibles, plutôt qu'en comptant sur une seule application.",
+  "Gardez de l'eau et un chapeau à portée de main lors des déplacements en extérieur, et profitez des parcs pour faire une pause à l'ombre.",
+  "Renseignez-vous sur place sur les horaires d'ouverture du mémorial et des monuments, qui ne sont pas connus à l'avance.",
+  "Habillez-vous de manière sobre et couvrante lors des visites de lieux de mémoire, par respect pour les usages locaux.",
+  "Demandez l'autorisation avant de photographier des personnes, en particulier près des monuments et des portes.",
+  "Gardez de la monnaie et des petites coupures pour les achats et les pourboires dans les petites échoppes.",
+  "Prévoyez une marge de temps pour les imprévus de transport, qui peuvent ralentir les trajets dans une ville animée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, alors que les lieux sont répartis dans la ville et méritent un temps de visite posé.",
+  "Se déplacer sans itinéraire écrit, en particulier si l'on ne lit pas l'écriture locale.",
+  "Visiter les monuments en tenue trop légère ou sans tenir compte du caractère commémoratif de certains lieux.",
+  "Photographier sans demander, notamment les personnes âgées ou les enfants.",
+  "Négliger l'hydratation et l'exposition au soleil pendant les longues marches entre les portes."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, il est donc impossible de recommander une saison précise en s'appuyant sur des données vérifiées. Il est préférable de consulter les normales climatiques de Rewāri auprès d'un service météorologique officiel avant de fixer vos dates.",
+ "un_jour": [
+  "Commencez par la porte de Gokal Gate, qui sert de point de départ pour la découverte de la ville.",
+  "Rejoignez le Maharaja Agrasen Chowk, un monument central à voir à pied.",
+  "Poursuivez vers Ahir Dham, le mémorial, pour une visite plus recueillie.",
+  "Terminez la journée au Rao Tularam Park, idéal pour une pause avant de repartir.",
+  "Si le temps le permet, ajoutez le Town Park pour clore la balade en douceur."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte des portes de ville, en commençant par Gokal Gate, puis Kanori Gate, avant de terminer par Bharawas Gate.",
+  "jour 2 : Visite des lieux de mémoire, avec Maharaja Agrasen Chowk et le mémorial Ahir Dham, complétée par une pause au Rao Tularam Park.",
+  "jour 3 : Journée plus libre pour revenir sur les lieux qui vous ont le plus plu, avant une dernière halte au Town Park."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, qui aiment marcher, observer la vie locale et découvrir des lieux peu fréquentés par les circuits classiques.",
+ "date": "2026-12-18T20:30:25Z",
+ "modele": "claude-haiku-5-5"
+}

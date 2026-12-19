@@ -1,0 +1,42 @@
+{
+ "accroche": "Belovo, ville russe d'environ 75 764 habitants, se découvre à pied à travers ses mémoriaux, ses parcs et quelques bâtiments en ruines. Ses cafés et restaurants offrent une cuisine simple, que l'on goûte sans se presser.",
+ "pourquoi": [
+  "Les mémoriaux de la ville, dont celui consacré à V.I. Lénine et la pierre commémorative au paysan Belov, permettent de comprendre la place qu'occupe l'histoire dans l'espace public local.",
+  "La maquette de locomotive à vapeur « Черепановых » (Cherepanov) renvoie à un épisode technique associé à la ville, dans un format accessible aux visiteurs.",
+  "Le ГорСад et le parc « СЕМЬЯ » offrent deux espaces verts où marcher entre deux visites.",
+  "Le bâtiment en ruines, facile à repérer, donne un aperçu du contraste entre le passé et le présent de la ville.",
+  "L'offre de restauration est variée, des cafés aux restaurants en passant par la restauration rapide."
+ ],
+ "conseils": [
+  "Commencez par le Mémorial à V.I. Lénine et le Mémorial « БМП », qui se situent parmi les premiers lieux à voir pour une découverte d'une demi-journée.",
+  "Apprendre à lire l'alphabet cyrillique facilitera grandement la lecture des enseignes, des noms de lieux et des menus.",
+  "Au café Караван, vous trouverez plusieurs spécialités (курники, самса, шаурма) : c'est une bonne occasion de goûter plusieurs plats en une seule visite.",
+  "Pour un repas grillé, Мангальная 1 propose du шашлык, à privilégier si vous aimez la viande cuite au feu de bois.",
+  "Le restaurant Сосновое et le restaurant Ковчег sont adaptés à un repas plus posé qu'une simple pause sur le pouce.",
+  "Les lieux de restauration rapide (Жемчужина, Моцарелла) conviennent à une pause courte entre deux visites.",
+  "Le café Юность est une option simple pour une pause en fin de journée.",
+  "Les noms des mémoriaux et des parcs sont en cyrillique : notez-les avant de partir pour les retrouver facilement sur place."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas toute la journée autour des mémoriaux seuls : les parcs et la maquette complètent utilement la visite.",
+  "N'attendez pas de trouver tous les lieux de restauration ouverts au même moment : vérifiez les horaires sur place, car ils ne figurent pas dans les informations disponibles.",
+  "Ne vous fiez pas uniquement aux noms en cyrillique pour deviner le type d'établissement ; mieux vaut repérer la catégorie indiquée (café, restaurant, restauration rapide).",
+  "Évitez de vous approcher du bâtiment en ruines sans prudence : il s'agit d'une structure abîmée."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Belovo, je ne peux donc pas indiquer de saison idéale avec certitude. Avant de partir, consultez des données météorologiques fiables pour la période envisagée, en particulier si vous prévoyez de passer du temps dans les parcs et sur les sites en plein air.",
+ "un_jour": [
+  "Matin : visite du Mémorial à V.I. Lénine, puis du Mémorial « БМП ».",
+  "Fin de matinée : arrêt devant la pierre commémorative au paysan Belov.",
+  "Midi : déjeuner au café Караван, pour goûter ses курники ou sa самса.",
+  "Après-midi : promenade au ГорСад, puis au parc « СЕМЬЯ ».",
+  "Fin de journée : découverte de la maquette de locomotive à vapeur des Черепановых et du bâtiment en ruines, avant un dîner au restaurant Сосновое."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des mémoriaux (Lénine, « БМП », pierre commémorative au paysan Belov) et déjeuner au café Караван.",
+  "Jour 2 : balade dans les espaces verts (ГорСад, parc « СЕМЬЯ ») et visite du bâtiment en ruines, avec une pause au café Юность.",
+  "Jour 3 : visite de la maquette de locomotive à vapeur des Черепановых, puis dîner au restaurant Ковчег ou au restaurant Сосновое, et pause grillades au Мангальная 1 si le temps le permet."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire locale et de lieux du quotidien, qui aiment flâner entre parcs, monuments et petites tables sans programme trop serré.",
+ "date": "2026-12-18T20:54:37Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Limbiate compte plus de trente mille habitants et une quantité remarquable de parcs, de villas et d'églises paroissiales, ce qui en fait une étape à taille humaine. Vous y trouverez de quoi marcher entre verdure et patrimoine, puis dîner à la pizzeria, au thaï ou au japonais.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, du Parco del Seveso au Parco sensoriale en passant par le Bosco in città Agostino Andermark.",
+  "Les villas offrent une lecture de l'histoire locale, avec la Villa San Carlo Borromeo, la Villa Bagatti Valsecchi ou la Villa Borsani.",
+  "Les églises paroissiales, comme la Chiesa parrocchiale di San Giorgio Martire ou la Chiesa parrocchiale San Pancrazio, permettent de découvrir le tissu religieux de la commune.",
+  "Les monuments commémoratifs, dont le Ricordo per i morti dell'alluvione del 1917, racontent la mémoire de la ville à travers plusieurs quartiers.",
+  "La cuisine est variée, avec des pizzerias, un restaurant thaïlandais, des sushis et une adresse de poisson, ce qui permet de changer d'univers d'un soir à l'autre."
+ ],
+ "conseils": [
+  "Concentrez vos visites par zone plutôt que de courir d'un lieu à l'autre : les parcs et les villas se prêtent à des demi-journées tranquilles.",
+  "Pour les parcs, privilégiez le Parco di Villa Sioli ou le Giardino di Villa Zari si vous cherchez un cadre calme pour une pause.",
+  "Les mémoriaux, comme le Monumento ai Caduti di Palazzolo Milanese ou celui de Mombello, se visitent facilement à pied entre deux arrêts.",
+  "Si vous aimez l'art sacré, prévoyez plusieurs églises dans la même matinée, car leur nombre permet de comparer les styles.",
+  "L'Aeritalia G.91Y est un site particulier, à inclure si vous vous intéressez à l'aviation et à l'industrie.",
+  "Pour un dîner pizza, la ville offre beaucoup de choix : Pizzeria Graziella, Reginè ou Pizzeria Belvedere sont des adresses simples et bien placées dans le paysage local.",
+  "Si vous voulez varier, Baan Thai pour la cuisine thaïe, Oishi pour les sushis ou Argentinos pour la cuisine argentine offrent des alternatives nettes.",
+  "Vérifiez sur place les horaires d'ouverture des villas et des sites, qui ne figurent pas dans ce guide."
+ ],
+ "a_eviter": [
+  "Ne pas planifier toutes les églises le même jour : elles sont nombreuses et se ressemblent vite si on les enchaîne.",
+  "Ne pas confondre les deux églises de San Martino, la Chiesa parrocchiale San Martino et la Chiesa di San Martino, qui sont bien distinctes.",
+  "Ne pas supposer que les villas sont toutes ouvertes à la visite : vérifiez avant de vous déplacer.",
+  "Ne pas vouloir tout voir en une seule journée, au risque de passer à côté des parcs qui méritent du temps."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés pour Limbiate, je préfère donc ne pas proposer de mois précis. Le grand nombre de parcs suggère que les périodes où l'on peut flâner en extérieur seront les plus agréables, à confirmer avec des données météo fiables avant le départ.",
+ "un_jour": [
+  "Commencer par la Villa San Carlo Borromeo, puis flâner dans le Parco di Villa Sioli.",
+  "Poursuivre par la Chiesa parrocchiale di San Giorgio Martire, puis la Chiesa parrocchiale San Pancrazio.",
+  "Déjeuner à la Pizzeria Graziella, puis découvrir le Parco del Seveso.",
+  "Terminer la journée à l'Alex Pub Ristorante Pizzeria pour un dîner plus varié."
+ ],
+ "trois_jours": [
+  "Jour 1 : Villa San Carlo Borromeo, Parco di Villa Sioli, Giardino di Villa Zari, puis dîner à Baan Thai.",
+  "Jour 2 : Villa Bagatti Valsecchi, Parco di Villa Bagatti Valsecchi, Villa Borsani, puis dîner chez Oishi.",
+  "Jour 3 : Ricordo per i morti dell'alluvione del 1917, Monumento ai Caduti, Parco della Pace, Aeritalia G.91Y, puis dîner au Ponte Vecchio."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de patrimoine local et de promenades en parc, qui aiment alterner visites tranquilles et dîners simples.",
+ "date": "2026-12-18T22:00:36Z",
+ "modele": "claude-haiku-5-5"
+}

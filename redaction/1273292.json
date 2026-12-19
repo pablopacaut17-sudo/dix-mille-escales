@@ -1,0 +1,41 @@
+{
+ "accroche": "Delhi Cantonment est une ville de plus de 110 000 habitants, où les parcs de quartier structurent la vie quotidienne. On y trouve aussi un musée de l'armée de l'air, un mémorial de guerre et une statue de Bouddha.",
+ "pourquoi": [
+  "La ville compte une grande quantité de parcs, du plus grand espace à de petits jardins de quartier, ce qui permet de voir le rythme local au fil des promenades.",
+  "L'Air Force Museum et le Delhi 1939-1945 War Memorial offrent deux visites thématiques autour de l'histoire militaire.",
+  "Le Herbal Vatika et le Srinagesh Garden permettent de découvrir des espaces verts plus calmes et plus travaillés que les parcs d'enfants.",
+  "La diversité de l'offre culinaire, entre restaurants indiens, chinois, italiens et cafés, rend les pauses repas faciles à organiser.",
+  "La Buddha Statue et le Lucky Hills offrent des repères différents, un monument religieux et un point de vue en hauteur."
+ ],
+ "conseils": [
+  "Les parcs sont nombreux et parfois proches les uns des autres : groupez-les par secteur plutôt que de passer d'un bout à l'autre de la ville.",
+  "Plusieurs parcs portent des noms proches (par exemple Doctor Sushila Nayyar Park, qui apparaît deux fois dans les relevés, ou C Block Park et cb block park) : vérifiez l'emplacement exact avant de vous déplacer.",
+  "Le Janta Hotel propose poulet, poisson et kebab, une bonne option pour un déjeuner simple et copieux.",
+  "Pour une pause légère, les Dosa Point et Chai Samosa Stories sont des adresses de restauration rapide à la cuisine indienne.",
+  "Les Mom Hand Momos sont une étape pratique si vous cherchez une cuisine chinoise sans longue attente.",
+  "Les cafés comme Mum Café and Bakery, The Chai Latte ou Third Wave Coffee conviennent bien entre deux visites pour se poser.",
+  "Les jardins et parcs sont des lieux à privilégier le matin, avant la chaleur de la journée, pour une promenade confortable.",
+  "Les horaires d'ouverture des musées et des monuments ne figurent pas dans les données disponibles : renseignez-vous sur place avant de vous y rendre."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : le nombre de parcs rend une visite exhaustive irréaliste.",
+  "Vous fier uniquement aux noms des lieux : certains apparaissent en double ou sous des libellés inattendus, comme Science park classé en monument.",
+  "Vous déplacer sans repérer les adresses à l'avance, les données disponibles ne contenant pas de coordonnées précises.",
+  "Supposer que tous les restaurants sont ouverts à la même heure : les horaires n'étant pas renseignés, vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Delhi Cantonment, je ne peux donc pas indiquer de saison précise. Consultez des relevés météorologiques fiables avant de fixer vos dates, en particulier si vous prévoyez de longues promenades dans les parcs.",
+ "un_jour": [
+  "Matin : visite de l'Air Force Museum.",
+  "Midi : déjeuner au Janta Hotel (poulet, poisson, kebab).",
+  "Après-midi : promenade au Jheel Park puis au Ramleela Maidan.",
+  "Fin de journée : pause au Mum Café and Bakery avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : Air Force Museum et Delhi 1939-1945 War Memorial, déjeuner au Shahi Pakwan, puis promenade au Srinagesh Garden.",
+  "Jour 2 : parcours des parcs Jheel Park, Ramleela Maidan, Sadar Bazar Park et Herbal Vatika, avec pauses au Dosa Point et au The Chai Latte.",
+  "Jour 3 : visite de la Buddha Statue et du Lucky Hills, puis dîner au Big Yellow Door ou au Chicago Pizza."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de vie de quartier et de cuisine locale, qui aime les promenades tranquilles dans les parcs et s'intéresse à l'histoire militaire.",
+ "date": "2026-12-18T20:38:00Z",
+ "modele": "claude-haiku-5-5"
+}

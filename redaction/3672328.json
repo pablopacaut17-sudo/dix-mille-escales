@@ -1,0 +1,41 @@
+{
+ "accroche": "Piedecuesta est une ville colombienne d'environ 163 000 habitants, où les parcs urbains alternent avec des collines, une réserve naturelle et un sanctuaire perché. Le centre se découvre à pied, et la table locale va de la cuisine régionale aux grillades et burgers.",
+ "pourquoi": [
+  "Le Parque Principal, le Parque Lineal et les nombreux petits parcs de quartier offrent des espaces de promenade ouverts à tous les habitants.",
+  "Le Cerro Santuario de la Virgen del Amparo et le Cerro a La Virgen del Amparo permettent de sortir de la ville par la hauteur, avec des sommets accessibles.",
+  "La Zona de Protección Quebrada el Trapiche est une réserve naturelle qui offre un contraste avec le tissu urbain.",
+  "Le Zoológico de Aves la Fantasía est une option pour une visite en famille.",
+  "La scène gastronomique mêle restaurants régionaux, asaderos et adresses plus contemporaines, ce qui laisse le choix entre plusieurs ambiances."
+ ],
+ "conseils": [
+  "Commencez par le Parque Principal, qui sert de point de repère, puis rayonnez vers les autres parcs à pied ou en transport local.",
+  "Pour le sommet de la Virgen del Amparo, prévoyez de quoi vous protéger du soleil et de l'eau, car il s'agit d'une montée.",
+  "Si vous aimez la nature, consacrez une demi-journée à la Zona de Protección Quebrada el Trapiche, en gardant en tête qu'il s'agit d'une zone protégée à respecter.",
+  "Pour déjeuner local, Brasas y Leñas, dans le Barrio el Trapiche II Etapa, et Restaurante La Vaquita proposent de la cuisine régionale.",
+  "Si vous avez envie de burgers ou de grillades, Restaurante Garroteros Pub, Restaurante Abril et Pancha comida sont cités parmi les adresses à essayer.",
+  "Asadero Krocanto est une bonne option pour le poulet, tandis que Monkids - Heladería répond à une envie de glace en fin de journée.",
+  "Posh Gastro Bar peut accompagner une soirée, et Azúcar & Sal figure parmi les restaurants à tester.",
+  "Vérifiez les horaires d'ouverture des parcs, du zoo et des restaurants sur place, car ces informations ne sont pas disponibles dans les éléments dont nous disposons."
+ ],
+ "a_eviter": [
+  "Ne pas se contenter du centre : les parcs de quartiers comme Parque Villas de Coaviconza, Parque Palermo 1 ou Parque San Cristobal valent le détour.",
+  "Ne pas partir pour la montée sans eau ni protection solaire, surtout sur les cerros.",
+  "Ne pas traiter la Zona de Protección Quebrada el Trapiche comme un simple espace de loisirs : c'est une réserve naturelle qui demande du respect.",
+  "Ne pas supposer que les restaurants sont ouverts à toute heure ; vérifiez-le avant de vous déplacer."
+ ],
+ "quand_partir": "Les données climatiques, c'est-à-dire les normales de température et de précipitations, ne figurent pas dans les faits dont nous disposons, et nous ne pouvons donc pas indiquer de meilleure saison. Avant votre départ, consultez des sources météorologiques locales ou des services nationaux colombiens, afin de savoir à quel moment les sommets et les sentiers sont les plus praticables.",
+ "un_jour": [
+  "Matin : promenade au Parque Principal de Piedecuesta, puis le long du Parque Lineal.",
+  "Midi : déjeuner à Brasas y Leñas ou à Restaurante La Vaquita pour goûter la cuisine régionale.",
+  "Après-midi : montée au Cerro Santuario de la Virgen del Amparo, en emportant de l'eau.",
+  "Fin de journée : glace chez Monkids - Heladería, puis dîner à Posh Gastro Bar ou Azúcar & Sal."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre avec le Parque Principal, le Parque Lineal, le Parque Uribe Uribe et le Parque de Las Hermanas, avec déjeuner à Pancha comida.",
+  "jour 2 : journée nature avec la Zona de Protección Quebrada el Trapiche et la montée au Cerro a La Virgen del Amparo, Comuna del Trapiche, puis dîner à Asadero Krocanto.",
+  "jour 3 : visite du Zoológico de Aves la Fantasía et des parcs de quartier comme Parque Palermo 1, Parque Rosa Carrillo ou Parque San Cristobal, avant un dernier repas à Restaurante Abril ou Restaurante Garroteros Pub."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime les parcs, les balades en hauteur et la cuisine simple et régionale, et qui accepte de se renseigner lui-même sur les horaires et le climat.",
+ "date": "2026-12-18T20:27:02Z",
+ "modele": "claude-haiku-5-5"
+}

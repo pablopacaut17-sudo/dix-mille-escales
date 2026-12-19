@@ -1,0 +1,42 @@
+{
+ "accroche": "Durham, ville du Royaume-Uni d'environ 47 800 habitants, rassemble un grand nombre d'églises, de musées et de jardins que l'on peut découvrir à pied. C'est une escale qui convient aussi bien à la visite patrimoniale qu'à la pause gourmande.",
+ "pourquoi": [
+  "Une densité remarquable de lieux de culte : la liste en compte une quinzaine, de la Cathédrale de Durham à St Giles en passant par Christchurch.",
+  "Des musées variés, de l'Oriental Museum à The Story, en passant par le Durham Cathedral Museum et The Light.",
+  "Des espaces verts où faire une pause entre deux visites, comme Crook Hall Gardens, Old Durham Gardens, Gilesgate Park ou The Galaxy Garden.",
+  "Une offre culinaire diversifiée, de la cuisine britannique de Remo Lounge aux sushis de Dingsway, en passant par la cuisine libanaise de Lebaneat Express.",
+  "Une ville à taille humaine, qui permet de combiner plusieurs visites dans une même journée."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture de chaque musée et de chaque lieu de culte avant de partir : ces informations ne figurent pas dans nos données et peuvent changer.",
+  "Le Durham Cathedral Museum complète naturellement une visite de la cathédrale, et il vaut la peine d'y consacrer un moment.",
+  "Les églises étant nombreuses, mieux vaut en choisir quelques-unes plutôt que de chercher à toutes les voir dans la même journée.",
+  "Pour une pause légère entre deux visites, Greggs et Small Island Coffee proposent sandwichs et snacks sans longue attente.",
+  "Pour un repas plus posé, The Bishops' Mill est un pub où s'installer le temps d'un déjeuner ou d'un dîner.",
+  "Caffè Nero et Starbucks offrent une pause café simple, pratique au milieu d'une journée de visites.",
+  "Les amateurs de cuisine asiatique trouveront de quoi comparer : Zen Asian Dining (thaïe), Inshanghai (chinoise) et Malatang Express (asiatique) proposent des styles différents.",
+  "Dans les lieux de culte, adoptez une tenue sobre et une attitude discrète, surtout pendant un office ou une prière."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte plus de vingt-cinq lieux, entre églises, musées et jardins.",
+  "Se fier uniquement à ce guide pour les horaires et les tarifs, qui ne figurent pas dans les faits disponibles.",
+  "Limiter ses repas aux chaînes de restauration rapide, alors que la ville propose aussi des restaurants indiens, italiens, thaïs ou chinois.",
+  "Oublier les espaces verts, qui offrent des pauses agréables entre deux visites."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent pas de normales climatiques pour Durham, nous ne pouvons donc pas recommander une saison à partir de données chiffrées. Avant de réserver, consultez les normales de la période visée auprès d'un service météorologique officiel, puis adaptez la part des visites en extérieur, comme les jardins et les parcs, à la météo prévue.",
+ "un_jour": [
+  "Matinée à la Cathédrale de Durham, puis visite du Durham Cathedral Museum.",
+  "Passage par les églises St Giles et Christchurch, deux lieux de culte à découvrir à pied.",
+  "Déjeuner au pub The Bishops' Mill, ou pause sandwich chez Small Island Coffee.",
+  "Après-midi à l'Oriental Museum ou à The Story, selon vos centres d'intérêt.",
+  "Fin de journée dans un jardin, Old Durham Gardens ou Crook Hall Gardens, puis dîner chez Remo Lounge ou Amaani Restaurant."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la Cathédrale de Durham et du Durham Cathedral Museum, découverte de The Light et du Gatehouse, puis dîner chez Pesto Italiano ou Antico.",
+  "jour 2 : visites de l'Oriental Museum et de The Story, pause dans The Galaxy Garden, puis dîner au choix entre Zen Asian Dining, Inshanghai ou Malatang Express.",
+  "jour 3 : découverte de quelques églises comme St Nicholas, All Saints ou Church of St Cuthbert, promenade à Gilesgate Park ou à Crook Hall Gardens, et déjeuner chez Dingsway Sushi."
+ ],
+ "pour_qui": "Ce sera le voyageur curieux de patrimoine religieux et de musées, qui aime alterner visites courtes, pauses dans les jardins et repas variés.",
+ "date": "2026-12-18T21:24:58Z",
+ "modele": "claude-haiku-5-5"
+}

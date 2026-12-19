@@ -1,0 +1,43 @@
+{
+ "accroche": "Quillabamba, ville péruvienne d'environ 25 300 habitants, se découvre à pied, d'une place à l'autre, entre parcs, monuments et petites adresses où l'on s'arrête pour un café ou un repas. Le rythme y reste celui d'une ville à taille humaine.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on passe d'une place à l'autre sans longs trajets, de la Plaza de Armas à la Plaza Grau ou la Plaza Bolívar.",
+  "Un réseau dense de parcs et de places, du Parque La Convención au Parque 7 de Junio, qui structure la promenade et permet de s'arrêter à chaque étape.",
+  "Un musée, le Museo Amazónico Andino, pour replacer la région dans son contexte avant de la parcourir.",
+  "Une offre de restauration variée, des cafés (Café Aicasa, Kaffee Ramzés) aux restaurants de cuisine péruvienne, italienne ou régionale.",
+  "Un point de vue accessible depuis le Mirador Morro San Juan, à intégrer à son programme pour embrasser la ville d'en haut."
+ ],
+ "conseils": [
+  "Les informations disponibles ne donnent ni horaires ni jours d'ouverture : renseignez-vous sur place avant de vous rendre au musée ou dans un restaurant.",
+  "Commencez par la Plaza de Armas, qui sert de point de repère pour rejoindre les autres places du centre.",
+  "L'Alameda Bolognesi apparaît trois fois dans la liste de lieux : vérifiez qu'il s'agit bien d'un seul espace avant de l'inscrire à votre itinéraire.",
+  "Pour une pause légère, Frutimax propose jus, smoothies, sandwichs et salades de fruits.",
+  "Le Restaurant Vegetariano propose une cuisine régionale à la carte végétarienne, une bonne option si vous mangez sans viande.",
+  "El Calamar est adressé aux amateurs de fruits de mer et de cuisine péruvienne.",
+  "Buena Vibra et Pizzeria Carlo permettent de varier les repas avec des plats italiens.",
+  "Le Mirador Morro San Juan est un belvédère : prévoyez-le dans la journée pour profiter du point de vue plutôt que de le traverser en passant.",
+  "Pour un verre, Gipsy et Carmencita sont référencés comme bars, Orquidea et El Kirikiki comme restaurants."
+ ],
+ "a_eviter": [
+  "Se fier à des adresses ou horaires non vérifiés : les informations disponibles ne les précisent pas, il faut les confirmer sur place.",
+  "Confondre Quillabamba, la ville, avec Quillabomba, un restaurant de la liste, dont le nom ne s'écrit pas de la même façon.",
+  "Traverser le centre sans s'arrêter sur les places : elles sont au cœur de la vie locale et structurent la visite.",
+  "Compter sur une liste de lieux sans vérifier les doublons, comme l'Alameda Bolognesi, cité à trois reprises."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Quillabamba : je ne peux donc pas recommander une saison à partir de données chiffrées. Avant de fixer vos dates, consultez les relevés météorologiques officiels de la région.",
+ "un_jour": [
+  "Matin : promenade à pied de la Plaza de Armas à la Plaza Grau, puis à la Plaza Bolívar.",
+  "Fin de matinée : visite du Museo Amazónico Andino, en vérifiant ses horaires à l'avance.",
+  "Midi : déjeuner au Restaurant Vegetariano, à El Calamar ou au Restaurate Don Félix, selon votre envie.",
+  "Après-midi : passage par l'Alameda Bolognesi et le monument Bolognesi, puis montée au Mirador Morro San Juan.",
+  "Fin de journée : pause café à Kaffee Ramzés ou au Café Aicasa."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et places, de la Plaza de Armas à la Plaza de las Banderas, avec le monument Bolognesi et l'Alameda Bolognesi ; déjeuner à Frutimax ou au Restaurant Vegetariano.",
+  "jour 2 : musée Museo Amazónico Andino, puis parcs du Parque La Convención, du Parque 7 de Junio, du Parque ajoajuyoc et du Parque de los bomberos ; dîner à Buena Vibra ou à la Pizzeria Carlo.",
+  "jour 3 : Mirador Morro San Juan, Sagrado Corazon de Jesus, Plazoleta Santa Ana et Club Leones del Valle ; repas à Quinta El Mirador ou à Polleria Piolin, selon votre appétit."
+ ],
+ "pour_qui": "Le voyageur curieux de vie urbaine de province, qui aime flâner de place en place, s'arrêter pour un café et découvrir des adresses sans itinéraire trop serré.",
+ "date": "2026-12-18T22:27:49Z",
+ "modele": "claude-haiku-5-5"
+}

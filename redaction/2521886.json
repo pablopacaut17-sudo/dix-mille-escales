@@ -1,0 +1,41 @@
+{
+ "accroche": "Almería est une ville espagnole d'environ 197 000 habitants, assez vaste pour avoir sa vie propre et assez maîtrisable pour se découvrir à pied. Les faits disponibles ne décrivant ni ses monuments ni ses quartiers, ces conseils restent volontairement généraux et demandent à être complétés sur place.",
+ "pourquoi": [
+  "Avec près de 200 000 habitants, la ville offre une vie urbaine complète sans la démesure d'une grande métropole.",
+  "Elle permet de découvrir le quotidien espagnol loin des itinéraires les plus fréquentés par les voyageurs.",
+  "Sa taille rend les déplacements simples, à pied comme en transport urbain.",
+  "Elle convient bien à qui souhaite prolonger un séjour en Espagne par une étape plus calme et plus authentique."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture de chaque lieu avant de vous déplacer, car les fermetures en milieu de journée restent fréquentes en Espagne.",
+  "Prévoyez de dîner tard : les Espagnols mangent généralement après 21 h, et de nombreux restaurants ouvrent seulement en soirée.",
+  "Renseignez-vous sur les transports urbains et les possibilités de liaison avant d'arriver, plutôt que sur place.",
+  "Quelques mots d'espagnol facilitent nettement les échanges, dans les boutiques comme dans les cafés.",
+  "Emportez une pièce d'identité, surtout si vous prévoyez des déplacements vers d'autres villes de la région.",
+  "Adaptez votre tenue et votre protection solaire à la saison choisie, en consultant les prévisions les plus récentes.",
+  "Réservez à l'avance si votre séjour coïncide avec une période de fêtes locales ou de forte affluence.",
+  "Prenez le temps de flâner : une ville de cette taille se comprend mieux à pied, sans programme trop chargé."
+ ],
+ "a_eviter": [
+  "Vous fier à des horaires anciens sans vérification sur place ou auprès de l'établissement.",
+  "Planifier des visites en plein après-midi sans tenir compte de la pause habituelle des commerces.",
+  "Dîner trop tôt et vous retrouver avec une offre restreinte dans les restaurants.",
+  "Vouloir tout voir en une seule journée au détriment du rythme local."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, nous ne pouvons pas recommander de mois précis sans risquer une information inexacte. Consultez des données météo récentes pour la période envisagée, puis organisez vos sorties à pied en fonction des températures attendues.",
+ "un_jour": [
+  "Matinée : promenade à pied dans le centre-ville pour repérer les axes principaux, les lieux à visiter et les horaires d'ouverture (les faits ne citant aucun lieu précis, à compléter avec une carte locale).",
+  "Midi : déjeuner dans un établissement de quartier, de préférence avant la fermeture de l'après-midi.",
+  "Après-midi : visite à pied de deux ou trois lieux repérés le matin, en gardant du temps pour une pause.",
+  "Fin de journée : flânerie dans les rues animées, à l'heure où la ville reprend vie après la pause.",
+  "Soirée : dîner tardif, selon l'usage espagnol."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première promenade à pied dans le centre-ville pour s'orienter, suivie d'un dîner tardif.",
+  "jour 2 : journée consacrée aux visites principales, en organisant les déplacements selon les horaires d'ouverture et en prévoyant une pause en milieu de journée.",
+  "jour 3 : matinée libre pour revenir sur les lieux qui ont retenu l'attention, puis temps de préparation du retour en tenant compte des horaires de transport."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, qui aiment découvrir une ville de taille moyenne à leur rythme, à pied et hors des circuits les plus fréquentés.",
+ "date": "2026-12-18T20:23:38Z",
+ "modele": "claude-haiku-5-5"
+}

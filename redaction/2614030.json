@@ -1,0 +1,43 @@
+{
+ "accroche": "Silkeborg, ville danoise d'environ 50 000 habitants, réunit musées, galeries d'art et collines ponctuées de belvédères et de sites archéologiques. On y passe volontiers une journée à alterner salles d'exposition, parcs et sommets.",
+ "pourquoi": [
+  "Une concentration de musées inattendue pour une ville de cette taille, du Museum Jorn au Papirmuseet en passant par le Silkeborg Bunkermuseum.",
+  "Un réseau de galeries d'art qui invite à flâner, de Galleri Moderne à Galleri Thomasberg en passant par Texas Collective.",
+  "Des collines accessibles, avec belvédères et sommets comme Ulvehoved, Lovisehøj ou Dronningestolen.",
+  "Une histoire lisible dans le paysage, avec les sites archéologiques de Bredhøj et Rævebakke et les ruines du Silkeborg Slot.",
+  "Des parcs variés, de Fællesparken à Smagebed, pour une pause au calme entre deux visites."
+ ],
+ "conseils": [
+  "Regroupez les musées sur une même demi-journée, notamment le Museum Jorn et le Museum Silkeborg, qui sont les plus riches de la liste.",
+  "Les galeries se prêtent à une visite au gré de la promenade plutôt qu'à un parcours exhaustif.",
+  "Pour les collines, prévoyez des chaussures adaptées : belvédères et sommets se rejoignent à pied.",
+  "Les parcs Lunden, Lysningen et Indelukket se combinent bien avec une pause entre deux visites.",
+  "Pour un déjeuner simple, Cafe Evald et Café Kik proposent une cuisine régionale.",
+  "Pour goûter une cuisine danoise plus soignée, Panorama Mad og Vin réunit plats danois, français et smørrebrød.",
+  "Pour changer de registre, DaRuMa Ramen et Tíns Vietnamese Food offrent des options asiatiques.",
+  "Vérifiez les horaires d'ouverture des musées et des galeries avant de partir, les faits disponibles ne les précisant pas.",
+  "Si vous voyagez en famille, l'Aqua et le Papirmuseet complètent bien une journée de découverte."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste des lieux est longue, mieux vaut choisir un fil conducteur comme l'art, l'histoire ou les collines.",
+  "Ignorer les sites archéologiques et les sommets, qui font partie de l'identité de la ville autant que ses musées.",
+  "Choisir ses restaurants au hasard : repérez à l'avance les tables de cuisine régionale ou danoise.",
+  "Partir sans avoir vérifié les horaires des musées et galeries, qui peuvent varier d'un lieu à l'autre."
+ ],
+ "quand_partir": "Les faits dont je dispose ne contiennent pas de normales climatiques pour Silkeborg, si bien qu'aucun conseil saisonnier ne peut être fondé ici. Vérifiez les conditions météo de la période visée avant de prévoir les collines et les sites de plein air.",
+ "un_jour": [
+  "Matinée au Museum Jorn, puis au Museum Silkeborg.",
+  "Déjeuner à Cafe Evald ou au Café Kik, pour la cuisine régionale.",
+  "Après-midi dans les galeries : Galleri Moderne, Galleri Nygade 26A et Galleri Blüthgen.",
+  "Montée vers le belvédère d'Ulvehoved ou de Birkehøj, puis retour par Slotsholmen et les ruines du Silkeborg Slot.",
+  "Dîner au Panorama Mad og Vin."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Museum Jorn, Museum Silkeborg, Papirmuseet et Silkeborg Bunkermuseum.",
+  "Jour 2 : collines et archéologie. Lovisehøj, Dronningestolen, Bredhøj, Rævebakke, Thorashøj, Drewsens Høj et Eveshøj.",
+  "Jour 3 : art et parcs. Texas Collective, Kunstner Paletten, Art by Rikke Ryge, Skulpturparken, Fællesparken et Smagebed, avec une pause à l'Aqua si vous voyagez en famille."
+ ],
+ "pour_qui": "Ce voyageur qui aime l'art contemporain, les musées et les balades en hauteur, et qui préfère une ville à taille humaine aux grandes capitales.",
+ "date": "2026-12-18T21:22:00Z",
+ "modele": "claude-haiku-5-5"
+}

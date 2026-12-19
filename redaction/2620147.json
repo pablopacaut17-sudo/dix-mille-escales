@@ -1,0 +1,43 @@
+{
+ "accroche": "Holbæk, ville d'un peu moins de 30 000 habitants, se découvre à pied, entre églises, musées et bord de fjord. C'est une étape simple, où l'on prend le temps de flâner.",
+ "pourquoi": [
+  "Le patrimoine religieux est bien représenté, avec les églises Sankt Elisabeths Kirke, Sankt Stefans Kirke et Sankt Nikolaj Kirke.",
+  "Deux musées, le Holbæk Museum et Æglageret, permettent de compléter la visite par une étape à l'intérieur.",
+  "Les sites archéologiques Kikhøj et Egehusstenen offrent une autre facette du territoire local.",
+  "Le Holbæk Fjord et les parcs Murerpladsen et Højen se prêtent aux pauses et aux promenades sans programme chargé.",
+  "La variété des tables, des cafés aux restaurants de fruits de mer, de cuisine turque ou de sushis, permet de manger selon son envie."
+ ],
+ "conseils": [
+  "Regroupez les trois églises Sankt Elisabeths Kirke, Sankt Stefans Kirke et Sankt Nikolaj Kirke dans un même parcours à pied.",
+  "Les deux musées, Holbæk Museum et Æglageret, sont de bons choix si le temps se couvre.",
+  "Kikhøj et Egehusstenen sont décrits très brièvement dans nos sources : renseignez-vous avant de partir sur la manière de les atteindre.",
+  "Vérifiez les horaires d'ouverture des musées, des églises et du zoo avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Le Holbæk Dyrehave, présenté comme un zoo, peut trouver sa place dans une journée en famille, selon vos horaires.",
+  "Pour un déjeuner rapide, Mr. mu, Chopsticks et Mexicarne proposent une restauration rapide ou asiatique.",
+  "Pour un repas assis, Sørens køkken et Cafe Svanen servent une cuisine danoise, et Hørby Færgekro Restaurant mise sur la cuisine régionale.",
+  "Pour les amateurs de viande, Rib House Holbæk et Café X proposent burgers et steaks.",
+  "Profitez du Holbæk Fjord pour une promenade au bord de l'eau, en fin de journée si possible."
+ ],
+ "a_eviter": [
+  "Ne partez pas sans avoir vérifié les horaires des lieux de visite : nos données n'en donnent aucun.",
+  "Ne comptez pas sur des tarifs précis : aucun prix n'est renseigné, renseignez-vous sur place.",
+  "Ne vous fiez pas aux seules mentions : des sites comme Søndersted Stubmølle ou Transformatortårn sont listés sans détail, mieux vaut vérifier leur intérêt avant le détour.",
+  "Ne supposez pas qu'un restaurant est ouvert à toute heure ; vérifiez-le avant de vous y rendre."
+ ],
+ "quand_partir": "Les faits disponibles ne comportent aucune normale climatique pour Holbæk, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez un service météorologique officiel avant de fixer vos dates, et prévoyez des activités couvertes, comme les musées et les cafés, en cas de mauvais temps.",
+ "un_jour": [
+  "Matin : visite des églises Sankt Elisabeths Kirke, Sankt Stefans Kirke et Sankt Nikolaj Kirke.",
+  "Midi : déjeuner au Cafe Vivaldi Holbæk ou au Cafe Svanen.",
+  "Après-midi : visite du Holbæk Museum, puis de Æglageret.",
+  "Fin de journée : promenade au bord du Holbæk Fjord, avec une pause au parc Højen.",
+  "Dîner : au Rib House Holbæk ou à l'Okka Restaurant."
+ ],
+ "trois_jours": [
+  "Jour 1 : la ville et ses églises. Parcours à pied entre Sankt Elisabeths Kirke, Sankt Stefans Kirke et Sankt Nikolaj Kirke, puis visite du Holbæk Museum et d'Æglageret, avec un déjeuner au Cafe Vivaldi Holbæk.",
+  "Jour 2 : archéologie et parcs. Visite des sites Kikhøj et Egehusstenen, puis du site Søndersted Stubmølle, avec une pause au parc Murerpladsen et une visite du Holbæk Dyrehave.",
+  "Jour 3 : fjord et tables variées. Promenade au Holbæk Fjord et au parc Højen, visite de Tveje Merløse Kirke, puis dîner à Masami Sushi ou au Ristorante Gondola Il Café Latte Aps."
+ ],
+ "pour_qui": "Ce guide conviendra surtout au voyageur curieux de patrimoine local et de petites villes, qui aime flâner à pied entre églises, musées et bord de l'eau, sans chercher une vie nocturne ou une grande animation.",
+ "date": "2026-12-18T22:09:23Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Tema New Town, qui compte 95 837 habitants, se découvre au rythme de ses parcs, de sa plage et de ses adresses pour manger et boire. Les lieux à voir sont peu nombreux mais variés, et ils se combinent facilement en quelques jours.",
+ "pourquoi": [
+  "La ville compte 95 837 habitants, ce qui permet d'observer un quotidien ghanéen qui vit en dehors des seuls lieux touristiques.",
+  "Paradise Beach offre une sortie au bord de l'eau, à intégrer à une journée de visite.",
+  "Anglican park et Kwame Nkrumah Park sont deux espaces verts où prendre le temps de marcher.",
+  "Le Greenwich Meridian Monument, rattaché à la Presbitarian Church, est un repère inattendu à découvrir.",
+  "Onze adresses de restauration et de bars sont recensées, entre pubs, restauration rapide et restaurants, ce qui donne un bon éventail pour les repas et les soirées."
+ ],
+ "conseils": [
+  "Les parcs et la plage se combinent bien dans une même journée, en commençant par les espaces verts le matin.",
+  "Pour goûter un plat local, Hunch propose du Jollof Rice et du riz nature en restauration rapide.",
+  "La liste de restauration penche nettement vers les bars et les pubs : si vous cherchez un vrai repas, privilégiez Quavs Place, qui est un restaurant, ou Chop Bar.",
+  "Pour une pause rapide, A3 Foods et Hunch sont les options de restauration rapide citées.",
+  "Les horaires d'ouverture des sites et des établissements ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Les adresses ne sont données que par leur nom : demandez le quartier précis à votre hébergement ou à un habitant avant de partir.",
+  "Le VERA (Valco Employees Recreation Area) est un espace de loisirs à inscrire au programme de vos journées.",
+  "Pour les soirées, Cross Bee Spot, Shed 9 Spot et Pito House sont des pubs cités, tandis que Mariners Club, Step One, BMT Pub et Nim Tree Under Bar sont des bars."
+ ],
+ "a_eviter": [
+  "Planifier la visite sans vérifier au préalable les horaires des parcs, de la plage et des établissements.",
+  "Compter sur la liste de sorties pour trouver un repas : la plupart des adresses sont des bars ou des pubs.",
+  "Partir avec une seule adresse en tête sans prévoir de solution de repli, les noms seuls pouvant être difficiles à localiser.",
+  "Organiser toute la visite autour des soirées : les lieux de jour sont tout aussi intéressants.",
+  "Ignorer les conditions météo du moment, faute de données climatiques dans nos sources."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Tema New Town, je ne peux donc pas recommander une saison précise. Avant de partir, consultez une source météo fiable pour la période que vous envisagez, notamment pour organiser les visites des parcs et de la plage.",
+ "un_jour": [
+  "Matin : promenade dans Kwame Nkrumah Park ou Anglican park.",
+  "Midi : déjeuner à Quavs Place, ou un Jollof Rice rapide chez Hunch si vous êtes pressé.",
+  "Après-midi : visite du Greenwich Meridian Monument, situé à la Presbitarian Church.",
+  "Fin de journée : détente à Paradise Beach.",
+  "Soir : un verre au Shed 9 Spot ou au Cross Bee Spot."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs (Anglican park et Kwame Nkrumah Park), déjeuner à Quavs Place, soirée au Mariners Club.",
+  "Jour 2 : journée à Paradise Beach, visite du VERA (Valco Employees Recreation Area), repas rapide chez A3 Foods.",
+  "Jour 3 : visite du Greenwich Meridian Monument à la Presbitarian Church, déjeuner chez Hunch, dernière soirée au Pito House ou au BMT Pub."
+ ],
+ "pour_qui": "Ce sera le voyageur curieux du quotidien urbain ghanéen, qui apprécie les espaces verts, la plage et les sorties en bar sans chercher un programme de visites très dense.",
+ "date": "2026-12-18T20:43:45Z",
+ "modele": "claude-haiku-5-5"
+}

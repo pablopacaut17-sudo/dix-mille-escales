@@ -1,0 +1,26 @@
+{
+ "avertissement": "Les faits fournis sont insuffisants pour rédiger un guide fiable : ils ne donnent que le nom, le pays et la population. Le pays indiqué (Chine) est aussi à vérifier, car Panjim est généralement connue comme la capitale de l'État de Goa, en Inde. Avant toute publication, il faut confirmer la localisation puis compléter les données sur les lieux, le climat, les transports et les tarifs.",
+ "accroche": "Les données disponibles sur Panjim se limitent à son nom, à une population de 25 307 habitants et à un pays, la Chine, qui doit être vérifié. Ces éléments ne suffisent pas à décrire la ville, et ce guide attendra des informations vérifiées.",
+ "pourquoi": [
+  "Les faits fournis ne contiennent aucune information sur les atouts de la ville, donc aucune raison d'y aller ne peut être justifiée à ce stade."
+ ],
+ "conseils": [
+  "Vérifier la localisation exacte de Panjim avant tout autre travail, car le pays indiqué semble erroné.",
+  "Recueillir des sources fiables sur les lieux à visiter, les horaires et les tarifs avant de rédiger des conseils pratiques."
+ ],
+ "a_eviter": [
+  "Publier ce guide tel quel, car il repose sur une localisation potentiellement fausse et sur des données trop réduites."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques, donc aucune période de visite ne peut être recommandée en l'état.",
+ "un_jour": [
+  "Aucun programme ne peut être proposé sans lieux, adresses ou horaires figurant dans les faits fournis."
+ ],
+ "trois_jours": [
+  "jour 1 : données insuffisantes.",
+  "jour 2 : données insuffisantes.",
+  "jour 3 : données insuffisantes."
+ ],
+ "pour_qui": "Ce guide ne peut pas encore indiquer quel type de voyageur appréciera le plus la ville, faute de données suffisantes.",
+ "date": "2026-12-18T22:27:26Z",
+ "modele": "claude-haiku-5-5"
+}

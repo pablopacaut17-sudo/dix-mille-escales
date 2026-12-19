@@ -1,0 +1,43 @@
+{
+ "accroche": "Totonicapán est une ville guatémaltèque d'environ 104 000 habitants, où l'on découvre une vie urbaine ponctuée de parcs et de belvédères. Ce guide vous propose un parcours à pied simple, centré sur quelques espaces verts et sur les adresses où faire une pause.",
+ "pourquoi": [
+  "Les parcs de la ville, comme le Parque Central La Unión ou le Parque San Miguel, offrent des pauses agréables au fil de la journée.",
+  "La Cancha Natural Tres Coronas et le sendero ecológico El Aprisco permettent de sortir du centre et de marcher dans un cadre plus naturel.",
+  "Le belvédère Kaxtun ajoute un point de vue à votre parcours.",
+  "Les adresses de restauration sont variées, du café au bistro italien, ce qui permet de ponctuer une visite sans longue recherche.",
+  "Une ville de taille moyenne se découvre à un rythme calme, sans la densité d'une grande capitale."
+ ],
+ "conseils": [
+  "Les informations disponibles sur ces lieux sont limitées : vérifiez sur place les horaires et les conditions d'accès avant de partir.",
+  "Le Parque Central La Unión figure deux fois dans les sources : il s'agit d'un seul et même lieu, inutile de le chercher deux fois.",
+  "Le Parque San Miguel est mentionné sous deux appellations ; c'est le même parc, qui peut servir de point de départ pour votre journée.",
+  "Commencez votre visite par les parcs du centre, plus faciles à rejoindre à pied, avant de vous aventurer vers les sites périphériques.",
+  "Pour le sendero ecológico El Aprisco, renseignez-vous sur place sur l'état du chemin et prévoyez des chaussures adaptées à la marche.",
+  "Le café La Vienesa est un bon endroit pour une pause en milieu de journée.",
+  "Le Balcones Bistro, qui propose une cuisine italienne, convient pour un repas plus posé que la restauration rapide.",
+  "Si vous cherchez une option rapide, Quedeli, Pinkis ou McDonald's sont présents dans les sources, mais l'offre locale est plus intéressante."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires des parcs et des restaurants avant de partir, faute d'informations fiables dans les sources.",
+  "Chercher deux fois le même lieu en confondant le Parque Central La Unión ou le Parque San Miguel avec d'autres adresses.",
+  "S'engager sur le sendero El Aprisco sans s'informer sur l'état du sentier et sans chaussures de marche.",
+  "Limiter votre visite aux seules adresses de restauration rapide, alors que le café et le bistro offrent davantage de variété.",
+  "Planifier une journée trop chargée : les lieux à voir sont peu nombreux et se parcourent aisément."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits disponibles pour cette ville, il n'est donc pas possible de conseiller une saison précise. Consultez avant votre départ les prévisions ou les relevés récents, et prévoyez une solution de repli si la pluie rend le sentier El Aprisco difficile d'accès.",
+ "un_jour": [
+  "Matin : commencez au Parque Central La Unión, au cœur de la ville.",
+  "Fin de matinée : rejoignez le Parque San Miguel, à quelques pas du centre.",
+  "Midi : faites une pause au café La Vienesa ou au Balcones Bistro pour un repas italien.",
+  "Après-midi : montez au belvédère Kaxtun pour profiter de la vue sur la ville.",
+  "Fin de journée : terminez par la Plaza Tilo ou le Parque Colonia el Maestro, avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le Parque Central La Unión, le Parque San Miguel et la Plaza Tilo, puis dîner au Balcones Bistro.",
+  "Jour 2 : excursion vers la Cancha Natural Tres Coronas et le sendero ecológico El Aprisco, en prévoyant des chaussures de marche et une pause au café La Vienesa.",
+  "Jour 3 : visite plus calme avec le Parque Colonia el Maestro et le belvédère Kaxtun, puis retour libre vers les adresses de votre choix."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux qui aime la marche tranquille, les parcs et les adresses simples, et qui accepte de préparer lui-même ses horaires.",
+ "date": "2026-12-18T20:39:55Z",
+ "modele": "claude-haiku-5-5"
+}

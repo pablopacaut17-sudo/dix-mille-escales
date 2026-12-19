@@ -1,0 +1,41 @@
+{
+ "accroche": "Béthune est une ville française d'environ 31 500 habitants, à taille humaine. Les informations vérifiées dont je dispose se limitent à sa population et à son pays, ce qui rend ce guide plus général que d'habitude.",
+ "pourquoi": [
+  "Béthune compte environ 31 500 habitants, une taille qui permet de circuler facilement à pied ou à vélo.",
+  "C'est une ville de France, donc un terrain simple pour un voyage hors des grands circuits touristiques.",
+  "Une ville de cette taille offre souvent un rythme de visite plus calme que les grandes métropoles.",
+  "Pour un voyageur qui aime découvrir une ville sans programme figé, la découverte au hasard des rues est une bonne option."
+ ],
+ "conseils": [
+  "Avant de partir, consultez les horaires d'ouverture des commerces, musées et services, car ils ne sont pas inclus dans les informations dont je dispose.",
+  "Renseignez-vous auprès de l'office de tourisme local à votre arrivée pour obtenir une carte et des suggestions actualisées.",
+  "Dans une ville de taille moyenne, prévoyez de vérifier les transports en commun avant votre départ, en particulier pour les trajets de nuit ou le dimanche.",
+  "Pour vous orienter, repérez dès l'arrivée le centre-ville, qui concentre généralement les services et commerces.",
+  "Emportez une application de cartographie hors ligne, utile si le réseau mobile est irrégulier.",
+  "Réservez votre hébergement à l'avance si votre séjour tombe pendant une période d'affluence locale.",
+  "Gardez de la souplesse dans votre emploi du temps, en laissant du temps libre pour flâner.",
+  "Vérifiez les conditions météo des jours précédant votre départ, les données climatiques ne figurant pas dans mes sources."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des lieux que vous souhaitez visiter, surtout le dimanche et en fin de journée.",
+  "Compter sur des services de transport fréquents sans avoir consulté les horaires à l'avance.",
+  "Se fier à des informations anciennes trouvées en ligne sans les recouper avec l'office de tourisme.",
+  "Planifier un programme trop chargé dans une ville que vous connaissez mal, ce qui limite les rencontres imprévues."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés, je ne peux donc pas recommander une saison précise. Consultez des prévisions récentes et les dates d'événements locaux avant de fixer votre séjour.",
+ "un_jour": [
+  "Matin : arrivez et repérez le centre-ville à pied pour vous orienter.",
+  "Milieu de matinée : passez à l'office de tourisme pour récupérer un plan et les horaires actualisés.",
+  "Midi : déjeunez dans un établissement du centre, en vérifiant d'abord qu'il est ouvert.",
+  "Après-midi : flânez dans les rues commerçantes et laissez-vous guider par ce qui attire votre regard.",
+  "Fin de journée : reposez-vous à votre hébergement et préparez le lendemain selon les informations recueillies."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à pied, arrivée, repérage des services et première visite de l'office de tourisme.",
+  "jour 2 : exploration de quartiers plus éloignés du centre, à pied ou à vélo, en fonction des transports disponibles.",
+  "jour 3 : temps libre pour revenir sur les lieux appréciés et pour vos achats avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux qui apprécie les villes françaises de taille moyenne et la découverte sans programme strict.",
+ "date": "2026-12-18T22:02:12Z",
+ "modele": "claude-haiku-5-5"
+}

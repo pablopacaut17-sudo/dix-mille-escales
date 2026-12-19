@@ -1,0 +1,42 @@
+{
+ "accroche": "Komono est une ville de 41 542 habitants où l'on voit le quotidien japonais loin des circuits classiques. Entre un musée, un mémorial et une quantité notable de parcs de quartier, elle se découvre à pied, au rythme des habitants.",
+ "pourquoi": [
+  "Le Musée Paramita est le principal lieu culturel recensé dans la ville.",
+  "Le mémorial 圃場整備事業完成記念 témoigne de l'histoire locale d'aménagement du territoire.",
+  "Les parcs sont nombreux et variés, de petits espaces de quartier à des terrains de sport comme le 大羽根運動公園.",
+  "La ville offre une vie de quartier authentique, éloignée de l'animation touristique des grandes villes.",
+  "La diversité de la restauration, des cafés aux restaurants japonais et italiens, permet de manger à toute heure sans difficulté."
+ ],
+ "conseils": [
+  "Les faits ne donnent pas d'adresses précises : préparez vos trajets avec une carte en ligne et repérez les lieux avant de partir.",
+  "Plusieurs parcs portent des noms proches (par exemple 桜台 ou 桜新町), ce qui peut prêter à confusion : vérifiez le nom exact en japonais sur votre carte.",
+  "Les horaires d'ouverture du musée, du mémorial et des restaurants ne figurent pas dans les informations disponibles : consultez-les avant de vous déplacer.",
+  "Le Musée Paramita est signalé deux fois dans les données, mais il s'agit d'un seul et même lieu.",
+  "Pour déjeuner rapidement, les chaînes recensées, comme 丸亀製麺 ou すき家, offrent des plats simples et reconnaissables.",
+  "Pour un repas plus posé, 'うな忠' ou 'CoCo壱番屋' proposent une cuisine japonaise et du curry.",
+  "Les parcs se prêtent bien à une pause entre deux visites : emportez de l'eau et prévoyez une collation.",
+  "Une pause café à 'コメダ珈琲店' ou 'スターバックス' est une façon simple de se reposer en ville."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la ville compte beaucoup de parcs, mieux vaut en choisir quelques-uns.",
+  "Se fier uniquement à une liste de lieux sans vérifier les horaires, qui ne figurent pas dans les faits.",
+  "Confondre les parcs aux noms similaires, comme les différents 桜台 ou 桜新町, et se retrouver au mauvais endroit.",
+  "Compter sur des restaurants précis sans les avoir repérés : les adresses ne sont pas fournies."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Komono, je ne peux donc pas indiquer la meilleure saison en m'appuyant sur des données. Consultez des statistiques météo fiables avant de fixer vos dates, surtout si vous prévoyez de longues promenades dans les parcs.",
+ "un_jour": [
+  "Matinée au Musée Paramita, le principal lieu culturel recensé dans la ville.",
+  "Visite du mémorial 圃場整備事業完成記念 pour découvrir l'histoire locale.",
+  "Promenade dans le parc 桜ハイツ中央公园 ou 三滝園東公園, selon votre itinéraire.",
+  "Déjeuner à 丸亀製麺 pour un repas simple et rapide.",
+  "Pause café à コメダ珈琲店 en fin d'après-midi."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée Paramita le matin, puis le mémorial 圃場整備事業完成記念 l'après-midi, avec une pause dans un café comme スターバックス.",
+  "Jour 2 : Tour des parcs de quartier, par exemple 桜ヶ丘公園, 桜マロニエ公園, 桜ハイツ中央公園 et 四季彩の郷公園, en prenant le temps de flâner entre deux.",
+  "Jour 3 : Sport et restauration, avec une visite du 大羽根運動公園 ou du 桜運動広場, puis un repas à うな忠 ou CoCo壱番屋 et un dessert à サーティワンアイスクリーム."
+ ],
+ "pour_qui": "Ce sera une ville idéale pour le voyageur curieux, qui aime les quartiers résidentiels, les parcs ordinaires et la vie locale loin des sentiers touristiques.",
+ "date": "2026-12-18T21:35:46Z",
+ "modele": "claude-haiku-5-5"
+}

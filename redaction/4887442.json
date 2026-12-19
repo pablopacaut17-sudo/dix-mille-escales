@@ -1,0 +1,40 @@
+{
+ "accroche": "Chicago Heights est une ville des États-Unis d'environ 30 000 habitants, à taille humaine. Faute de détails précis dans les informations disponibles, elle se découvre mieux en flânant qu'en suivant un programme serré.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 30 000 habitants, où l'on peut se repérer sans effort.",
+  "Une immersion dans le quotidien américain, loin des grandes destinations les plus fréquentées.",
+  "Une étape simple pour qui aime découvrir des localités moins connues que les métropoles.",
+  "Une occasion d'échanger avec les habitants et de confronter ses idées reçues sur le pays."
+ ],
+ "conseils": [
+  "Vérifiez les informations pratiques (transports, horaires, tarifs) auprès de sources officielles avant de partir, car ce guide ne les détaille pas.",
+  "Prévoyez un moyen de déplacement adapté et confirmez sur place les options disponibles.",
+  "Demandez conseil à l'office de tourisme ou à votre hébergement pour les adresses et activités du moment.",
+  "Préparez vos moyens de paiement avant d'arriver et vérifiez si votre carte bancaire est acceptée partout.",
+  "Téléchargez une carte hors ligne sur votre téléphone pour ne pas dépendre du réseau.",
+  "Gardez un programme souple : dans une petite ville, la promenade suffit souvent à remplir une journée.",
+  "Une connaissance de base de l'anglais, langue courante du pays, facilitera vos échanges au quotidien.",
+  "Restez attentif à votre sécurité, comme dans toute ville que l'on découvre."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à ce guide pour les horaires et les tarifs, qui n'ont pas été vérifiés.",
+  "Arriver sans plan de transport et compter sur la marche pour tout relier.",
+  "Partir sans liquide ni moyen de paiement adapté.",
+  "Comparer la ville aux grandes métropoles américaines : elle se découvre à un autre rythme."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les données dont nous disposons, nous ne proposons donc pas de période précise. Consultez un service météorologique officiel pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : arriver tôt et faire une première promenade à pied pour prendre la mesure de la ville.",
+  "Midi : déjeuner dans un établissement repéré sur place, en demandant les adresses aux habitants ou à votre hébergement.",
+  "Après-midi : consulter l'office de tourisme ou un habitant pour choisir une visite ou une activité du jour.",
+  "Fin de journée : revenir sur ses pas sans programme strict, pour profiter de l'ambiance locale."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte à pied et prise de repères, après avoir vérifié la veille les transports et l'hébergement.",
+  "jour 2 : visite d'un ou deux lieux choisis sur les conseils de l'office de tourisme, avec une pause au calme.",
+  "jour 3 : temps libre pour revenir sur ce qui vous a plu, puis départ avec une marge confortable pour les transports."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux, qui préfère la vie quotidienne d'une petite ville aux grandes attractions.",
+ "date": "2026-12-18T22:06:29Z",
+ "modele": "claude-haiku-5-5"
+}

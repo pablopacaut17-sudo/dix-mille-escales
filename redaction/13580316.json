@@ -1,0 +1,43 @@
+{
+ "accroche": "Mykilska Borshchahivka, ville ukrainienne d'environ 127 400 habitants, se découvre à pied entre églises, parcs et anciennes demeures du début du XXe siècle. Ses cafés et restaurants géorgiens, italiens et japonais, dans une ville où les prix sont très inférieurs à ceux de la France, rendent le séjour agréable sans effort de budget.",
+ "pourquoi": [
+  "Un patrimoine architectural discret : datchas et demeures construites entre 1905 et 1916, dont la Dacha aux cariatides et une maison de style moderne de 1905-1908.",
+  "Une ceinture de parcs et de bois, du Parc « Sovki » au parc Sviatoshyn, en passant par la réserve « Zelena dibrova » et l'Urotchichtche Sofiivske de 36 hectares.",
+  "Une cuisine variée, où les établissements géorgiens (Megobari, Gaga, Marani, Khatchapouri ta Vyno) côtoient pizzerias, sushis et cafés.",
+  "Des prix bas : l'indice fourni place le niveau général à environ 40 % de celui de la France.",
+  "Un lieu de mémoire, avec un obélisque et deux tombes communes de soldats de l'Armée soviétique."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux ne figurent qu'en ukrainien ou en russe : notez-les en cyrillique ou utilisez une application de cartes pour les retrouver.",
+  "Les horaires d'ouverture ne figurent pas dans nos données. Vérifiez-les avant de vous rendre aux églises et aux sites privés.",
+  "Pour un café, l'offre est riche : ДеКава, Менталітет, SPLETNI coffee & lounge, KoffeVarka et Bono sont à tester selon votre humeur.",
+  "Pour un repas rapide, Sushi Story, Lviv Croissants et Пузата Хата répondent aux envies simples.",
+  "Le Hanami restaurant & bar figure deux fois dans nos listes, avec une carte mêlant cuisines japonaise, américaine et européenne : pratique si les goûts du groupe divergent.",
+  "Les demeures anciennes sont à voir de près : les conditions de visite ne figurant pas dans nos données, renseignez-vous sur place avant de compter entrer.",
+  "Pour une fin de journée tranquille, le Портер, un pub, offre une alternative aux cafés.",
+  "En hiver, emportez des vêtements chauds : les maximales restent négatives de décembre à février, et les parcs sont plus agréables avec un bon équipement."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires : rien dans nos données ne garantit l'accès à un lieu au moment de votre visite.",
+  "Venir en plein hiver sans équipement adapté, alors que les températures maximales descendent sous zéro.",
+  "Oublier un parapluie en juin, le mois le plus arrosé (73 mm), ou en mai et en juillet, qui dépassent 60 mm.",
+  "Prendre la liste des restaurants pour un guide de qualité : nos données indiquent les types de cuisine, sans avis ni recommandation.",
+  "Improviser les distances entre les sites : les trajets ne figurant pas dans les faits, vérifiez-les sur une carte avant de planifier une journée."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et l'été, de mai à septembre, avec des maximales supérieures à 20 °C et un pic de 27,1 °C en juillet. Juin est le mois le plus pluvieux (73 mm), tandis qu'avril, avec 41 mm, est le plus sec. Janvier et février, avec des maximales de -3 °C et -1,2 °C, sont les mois les plus froids.",
+ "un_jour": [
+  "Matin : la Храм Живоносного Джерела (Казанської Ікони Божої Матері), puis le Величавий Дуб.",
+  "Midi : déjeuner au restaurant « Апельсин » (cuisine ukrainienne) ou à Пузата Хата pour un repas rapide.",
+  "Après-midi : le Сквер Львівських Митців, puis le Парк « Совки ».",
+  "Fin d'après-midi : la Дача з каріатидами (1905–1908) et la Будинок у формі модерну (1905–1908).",
+  "Soir : un verre au Портер, pub, ou un café au SPLETNI coffee & lounge."
+ ],
+ "trois_jours": [
+  "jour 1 : églises et mémoire. Храм Живоносного Джерела, Храм святителя Феодосія Чернігівського, Київський український храм, puis l'Обелиск et la Братська могила воїнів Радянської Армії.",
+  "jour 2 : demeures anciennes et forêt. Садиба Бахарєва, Будинок у формі модерну, Да́ча І.М.Дья́кова, Дача з каріатидами, puis le Урочище Софіївське (36 ha).",
+  "jour 3 : parcs et tables. Парк відпочинку « Святошин », Пам'ятка природи « Зелена діброва », Парк « Совки », déjeuner chez Megobari et dîner chez Marani."
+ ],
+ "pour_qui": "Le voyageur curieux d'architecture ancienne et de vie de quartier, qui aime flâner dans les parcs, s'attabler dans des cafés variés et profiter d'un budget nettement plus léger qu'en France.",
+ "date": "2026-12-19T03:39:33Z",
+ "modele": "claude-haiku-5-5"
+}

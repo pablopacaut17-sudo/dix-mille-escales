@@ -1,0 +1,42 @@
+{
+ "accroche": "Saikū compte un peu plus de 22 000 habitants et se découvre à pied ou à vélo, entre musées d'histoire, tumulus anciens et nombreux parcs. C'est une halte paisible pour qui aime l'archéologie et les espaces verts.",
+ "pourquoi": [
+  "Le Musée 斎宮歴史博物館 permet de comprendre l'histoire locale avant de partir sur le terrain.",
+  "Une série de tumulus (塚山１号墳, 塚山２号墳, 坂本１号墳, 坂本２号墳, 坂本３号墳) se visite dans un cadre calme.",
+  "Le sommet 大仏山 et le belvédère 新池 offrent une promenade au cœur de la ville, dans le parc 大仏山公園.",
+  "La ville compte un grand nombre de parcs de quartier, pratiques pour une pause entre deux visites.",
+  "Les restaurants proposent une cuisine variée, des plats japonais aux spécialités italiennes, indiennes ou chinoises."
+ ],
+ "conseils": [
+  "Commencez par le 斎宮歴史博物館 : les visites des sites archéologiques gagnent en sens une fois le contexte posé.",
+  "Le 明和町立歴史民俗資料館（ふるさと会館）complète le musée par une approche plus locale de l'histoire et des traditions.",
+  "Les tumulus sont dispersés : prévoyez un itinéraire à pied ou à vélo plutôt que de multiplier les trajets.",
+  "Le parc 大仏山公園 existe en plusieurs secteurs (ouest, est, et le parc officiel 県営大仏山公園), ce qui permet de moduler la promenade selon le temps disponible.",
+  "Le 大仏山 se gravit depuis le parc : gardez de l'eau et des chaussures adaptées.",
+  "Pour un déjeuner rapide, 本家かまどや et はま寿司 sont classés en restauration rapide ; pour un repas plus posé, 和食処大山 ou 海鮮料理 大山.",
+  "Plusieurs parcs de quartier (パンダ公園, 竹川団地公園, 柏団地公園...) peuvent servir de pause entre deux sites.",
+  "Les horaires d'ouverture des musées et des restaurants ne figurent pas dans les données disponibles : vérifiez-les avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les sites sont nombreux et dispersés, mieux vaut en regrouper les visites par thème.",
+  "Arriver sans avoir vérifié les horaires des musées et de la bibliothèque, dont les informations ne sont pas disponibles ici.",
+  "Négliger les tumulus en pensant qu'ils se limitent à une simple vue : leur intérêt prend tout son sens après la visite du musée.",
+  "Compter sur la marche pour rejoindre chaque parc sans repérer les distances au préalable."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Saikū, donc aucune saison ne peut être recommandée avec certitude à partir de ces seules informations. Consultez des sources météorologiques récentes avant de fixer vos dates, notamment pour les visites en plein air comme la montée au 大仏山.",
+ "un_jour": [
+  "Matin : visite du 斎宮歴史博物館 pour découvrir le contexte historique de la région.",
+  "Late morning : visite du 明和町立歴史民俗資料館（ふるさと会館）, puis passage à la 明和町立図書館 si l'envie vous en prend.",
+  "Début d'après-midi : parcours des tumulus 坂本１号墳, 坂本２号墳 et 坂本３号墳, puis le 坂本古墳公園.",
+  "Fin d'après-midi : promenade au 大仏山公園, jusqu'au sommet 大仏山, puis halte au belvédère 新池.",
+  "Soir : dîner au 和食処大山 ou à la 海鮮料理 大山."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et histoire, avec le 斎宮歴史博物館, le 明和町立歴史民俗資料館（ふるさと会館）et la 明和町立図書館.",
+  "jour 2 : sites archéologiques, avec les tumulus 塚山１号墳, 塚山２号墳, 坂本１号墳, 坂本２号墳, 坂本３号墳 et le 坂本古墳公園, complétés par la 水池史跡公園.",
+  "jour 3 : nature et détente, avec la montée au 大仏山, le 新池, les parcs 大仏山公園 et 前ノ池公園, puis un repas au 和食処大山 ou à 海鮮料理 大山."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'archéologie et d'histoire locale, qui aime les promenades tranquilles dans les parcs et les découvertes à son rythme.",
+ "date": "2026-12-18T22:44:02Z",
+ "modele": "claude-haiku-5-5"
+}

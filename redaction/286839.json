@@ -1,0 +1,39 @@
+{
+ "accroche": "Qurayyāt est une ville omanaise d'environ 63 000 habitants, où le port, les parcs et les cafés rythment la vie quotidienne. C'est une étape à taille humaine, idéale pour flâner sans programme trop chargé.",
+ "pourquoi": [
+  "Le port de Qurayyāt (ميناء قريات) est le site à voir le plus clairement identifié dans nos données.",
+  "Le parc d'Al-Sayrah (منتزه الصيره) et le parc du lac de Qurayyāt (منتزه بحيرة قريات) offrent des espaces de promenade en plein air.",
+  "Les pauses thé, café et barbecue font partie du quotidien local, dans des établissements aux ambiances variées.",
+  "Une ville de taille modérée, qui se découvre à pied et au rythme qu'on choisit."
+ ],
+ "conseils": [
+  "Commencez par le port, le repère le plus évident pour découvrir la ville.",
+  "Pour un repas simple et rapide, les grillades de Shiwa (شواء) répondent bien à la demande.",
+  "Bahar al-Shay wal-Qahwa (بحار الشاي والقهوة) combine thé, café et restauration rapide, pratique pour une pause entre deux visites.",
+  "Café Al-Bonsaya (مقهى البونسيه) et Nabd Café (نبض كافيه) conviennent à une pause plus posée, en prenant le temps de s'asseoir.",
+  "Le nom du parc d'Al-Sayrah figure deux fois dans nos sources : vérifiez-en l'orthographe avant de le chercher sur une carte.",
+  "Notez les noms arabes des lieux (ميناء قريات, منتزه بحيرة قريات) : les montrer écrits facilite les demandes de chemin.",
+  "Les horaires d'ouverture des cafés, restaurants et parcs ne figurent pas dans nos données : renseignez-vous sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Organiser la journée autour de visites très nombreuses : la liste des lieux à voir est volontairement restreinte dans nos sources.",
+  "Confondre les deux parcs : l'un porte le nom d'Al-Sayrah, l'autre celui du lac de Qurayyāt.",
+  "Négliger les cafés et lieux de restauration, qui sont au cœur de la vie locale.",
+  "Se fier à une transcription latine unique : les noms peuvent s'écrire différemment, mieux vaut garder la version arabe sous les yeux."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Qurayyāt : nous ne pouvons donc pas indiquer ici la saison la plus agréable. Consultez des données météorologiques récentes avant de fixer vos dates, surtout si vous comptez passer du temps en plein air au port ou dans les parcs.",
+ "un_jour": [
+  "Matin : visite du port de Qurayyāt (ميناء قريات).",
+  "Midi : déjeuner aux grillades de Shiwa (شواء).",
+  "Après-midi : promenade au parc du lac de Qurayyāt (منتزه بحيرة قريات).",
+  "Fin de journée : pause au Nabd Café (نبض كافيه) ou au Café Al-Bonsaya (مقهى البونسيه)."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du port de Qurayyāt, déjeuner aux grillades de Shiwa, puis pause thé et café à Bahar al-Shay wal-Qahwa.",
+  "jour 2 : promenade dans le parc d'Al-Sayrah, puis pause au Café Al-Bonsaya.",
+  "jour 3 : détente au parc du lac de Qurayyāt, puis dernier café au Nabd Café avant de quitter la ville."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui apprécie les villes à taille humaine, la flânerie dans les parcs et la vie de café, plus que les grands monuments.",
+ "date": "2026-12-18T21:05:14Z",
+ "modele": "claude-haiku-5-5"
+}

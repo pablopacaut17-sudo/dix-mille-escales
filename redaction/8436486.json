@@ -1,0 +1,38 @@
+{
+ "accroche": "Sunset Park se découvre par l'assiette, avec une vingtaine d'adresses qui vont du sushi au géorgien en passant par la cuisine vietnamienne et chinoise. Les faits disponibles ne décrivent pas le quartier au-delà de ses tables, alors laissez-vous guider par elles.",
+ "pourquoi": [
+  "La cuisine y est très variée : sushis chez Daizen, pho et bubble tea chez Hanco's, cuisine géorgienne chez Sakhli.",
+  "On y trouve autant de cafés de quartier, comme OS Cafe ou Southside Coffee, que de restaurants plus posés, comme The Good Fork ou Mama's Noodle House.",
+  "Les cuisines chinoise et thaïlandaise y sont bien représentées, avec Chun Hong Kong Cafe, Mama's Noodle House et Pad Thai Kitchen.",
+  "Pour un déjeuner rapide ou un café entre deux arrêts, les adresses de restauration rapide sont nombreuses et faciles à repérer."
+ ],
+ "conseils": [
+  "Les fiches disponibles ne précisent ni horaires ni adresses : vérifiez-les avant de vous déplacer, surtout pour les cafés et les restaurants du soir.",
+  "Plusieurs enseignes apparaissent deux fois dans la liste (Subway, Burger King) : ce sont probablement des établissements distincts, mais pensez à vérifier laquelle est la plus proche de vous.",
+  "Pour goûter à plusieurs cuisines en une journée, alternez restaurants et cafés plutôt que de vous attarder longuement dans une seule adresse.",
+  "Les restaurants de cuisine asiatique et les cafés sont une bonne façon de commencer la journée, avant de vous installer pour un repas plus long.",
+  "Si vous voulez un repas sans surprise, les enseignes de restauration rapide (Popeyes, KFC, Chipotle) offrent une carte simple et connue.",
+  "Pour un repas plus copieux, l'option américaine avec Outback Steakhouse existe, à côté de restaurants plus intimes.",
+  "Les faits ne précisent pas les modes de paiement ni les tarifs : prévoyez de vérifier ces points sur place."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires : les fiches fournies n'en donnent aucun, et un restaurant fermé peut vous faire perdre un déjeuner.",
+  "Vouloir tout goûter le même jour : la liste compte une vingtaine d'adresses, et la diversité des cuisines se savoure mieux sur deux ou trois jours.",
+  "Ignorer les doublons de la liste et chercher deux fois la même enseigne au même endroit."
+ ],
+ "quand_partir": "Les faits fournis ne comportent aucune normale climatique pour Sunset Park, il est donc impossible de recommander une saison sur cette seule base. Consultez les prévisions avant le départ, notamment si vous comptez passer d'une adresse à l'autre à pied.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou café à OS Cafe, qui propose aussi des sandwichs.",
+  "Midi : bubble tea et plat vietnamien chez Hanco's.",
+  "Après-midi : pause café chez Southside Coffee, qui sert également des sandwichs.",
+  "Soir : dîner géorgien chez Sakhli, ou thaïlandais chez Pad Thai Kitchen si vous préférez."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à OS Cafe, sushis chez Daizen le midi, puis dîner chinois chez Mama's Noodle House.",
+  "Jour 2 : café chez Starbucks ou Dunkin', déjeuner vietnamien chez Hanco's, dîner coréen-américain à The Good Fork.",
+  "Jour 3 : brunch à Southside Coffee, cuisine géorgienne chez Sakhli à midi, puis dîner thaïlandais chez Pad Thai Kitchen ou steak chez Outback Steakhouse."
+ ],
+ "pour_qui": "Le voyageur qui aime découvrir un quartier par sa cuisine, passer d'une table à l'autre sans programme serré, et goûter des cuisines peu communes ailleurs.",
+ "date": "2026-12-18T20:34:07Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Itagüí, ville de 281 853 habitants, se découvre à son rythme entre parcs, musées et cafés. Ses sites archéologiques, ses réserves naturelles urbaines et ses petites adresses gourmandes donnent envie de flâner plus que de cocher une liste.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, du Parque Boston au Canal Parque Gabriel García Márquez, en passant par le Parque Lineal La Presidenta.",
+  "Les musées offrent des approches différentes, du Museo y Jardines El Castillo à la Casa Museo Otraparte, en passant par La Casa de las Piedritas.",
+  "Le Parque de los Petroglifos et le sitio arqueológico (urne funéraire) rappellent une histoire bien plus ancienne que la ville moderne.",
+  "Les zones naturelles protégées, comme le Humedal el Trianon et le Parque Lineal Ambiental La Heliodora, permettent de sortir du bruit urbain sans quitter la ville.",
+  "La scène des cafés et des restaurants est variée, avec des adresses italiennes, japonaises, mexicaines et véganes."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et jours de fermeture ne figurent pas dans nos données : vérifiez-les avant de vous rendre au zoo, aux musées ou aux sites archéologiques.",
+  "Le Parque de la Conservación (zoo) et le Museo y Jardines El Castillo se prêtent bien à une même demi-journée, avec une pause au café ensuite.",
+  "Certaines entrées se répètent dans nos relevés : Federal Ribs et BBC Cervecería apparaissent deux fois, et le Parque Boston est listé sous deux graphies. Ne comptez pas sur la liste pour évaluer le nombre réel de lieux.",
+  "Pour une pause café, La Galería Café - Bar, Café Cosmonova, Cafe Zendaya et La Miguería sont de bons points de départ, et Buñuelos de la Gruta est indiqué pour la pâtisserie.",
+  "Altrove: Restaurante Café Coworking combine café et espace de coworking, une option pratique si vous voulez travailler quelques heures.",
+  "Les parcs linéaires, comme La Presidenta et le Canal Parque Gabriel García Márquez, se parcourent bien à pied, en suivant leur tracé.",
+  "Pour les monuments de type casa finca (Casa Finca San José, Casa Grande La Finquita, casa finca FLANDES), nous n'avons pas d'informations sur l'accès : renseignez-vous sur place avant de vous déplacer.",
+  "Les adresses précises ne figurent pas dans nos données : repérez les lieux avec leur nom exact dans une application de cartes avant de partir."
+ ],
+ "a_eviter": [
+  "Se fier à la liste sans rien vérifier : plusieurs entrées sont doubles ou presque identiques, et les informations pratiques manquent.",
+  "Vouloir tout voir en une seule journée : la liste compte une quarantaine de lieux, dont beaucoup sont des parcs ou des sommets.",
+  "Supposer qu'un musée ou un site est ouvert un jour donné sans l'avoir confirmé.",
+  "Négliger les réserves naturelles urbaines en pensant qu'elles ne valent que pour les naturalistes : elles offrent une pause paisible en pleine ville."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Itagüí, si bien qu'aucune saison ne peut être recommandée ici en toute rigueur. Consultez des statistiques météo fiables avant de fixer vos dates, surtout si vous prévoyez de visiter les sommets, les parcs et les sites archéologiques en plein air.",
+ "un_jour": [
+  "Matinée : Parque de la Conservación (zoo), puis Museo y Jardines El Castillo.",
+  "Midi : déjeuner à Pane e Pomodoro (cuisine italienne) ou à Helecho Vegan Sushi (cuisine japonaise et végane).",
+  "Après-midi : Parque Ecologico El Pomal, puis Parque Boston pour une promenade.",
+  "Fin de journée : pause à Juan Valdez Café ou à La Galería Café - Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : Parque de la Conservación (zoo), Museo y Jardines El Castillo, Parque Ecologico El Pomal et Parque Boston.",
+  "Jour 2 : Casa Museo Otraparte, La Casa de las Piedritas, Parque de los Petroglifos et Museo Counitario GAV.",
+  "Jour 3 : Canal Parque Gabriel García Márquez, Parque Lineal La Presidenta, Area Protegida Urbana Humedal el Trianon, puis les Edificio Solaris et Edificio Renaissance pour l'architecture, et un dîner à Criminal Taquería ou Babette Woodfire Bistro."
+ ],
+ "pour_qui": "Le voyageur curieux de vie urbaine et de culture locale, qui aime alterner parcs, musées et cafés à son propre rythme.",
+ "date": "2026-12-18T20:17:36Z",
+ "modele": "claude-haiku-5-5"
+}

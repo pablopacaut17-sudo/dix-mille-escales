@@ -1,0 +1,42 @@
+{
+ "accroche": "Khuraybat as Sūq, ville d'environ 186 000 habitants, rassemble de nombreux parcs, des belvédères et des sites archéologiques comme Tall Jawa et Tall al-Umayri. Ses adresses de restauration, des cafés aux restaurants de grillades et de fruits de mer, en font une étape à la fois simple et dense.",
+ "pourquoi": [
+  "Les espaces verts y sont nombreux, du parc du roi Abdallah II aux parcs de quartier comme Abu Baker Community Park.",
+  "Les sites archéologiques sont accessibles, avec les ruines d'Al Hanayifa, le site de Tall Jawa et celui de Tall al-Umayri.",
+  "Les belvédères offrent des points de vue, notamment le Mutall Jawa sur la colline d'Ibn Talfah et la vallée de Wadi al-Tayy.",
+  "La restauration est variée, avec des cafés, des restaurants de style arabe et oriental, des grillades et des fruits de mer.",
+  "Les prix sont modérés : d'après l'indice fourni, le niveau de prix atteint environ 55 % de celui de la France."
+ ],
+ "conseils": [
+  "Les noms de lieux figurent souvent uniquement en arabe : notez-les en arabe pour les montrer sur place et demander votre chemin.",
+  "Certaines entrées apparaissent plusieurs fois dans les données (parc national d'Oman, Al-Talafih) : vérifiez sur place qu'il s'agit bien de lieux distincts avant de planifier votre parcours.",
+  "Kan Zaman réunit plusieurs styles (kebab, cuisine locale, fruits de mer, arabe, oriental) : c'est un bon choix pour un premier dîner.",
+  "Pour un café ou une pause, QahwaBLK est listé parmi les adresses de la ville.",
+  "Pour un déjeuner rapide, le restaurant Shawarma Al-Asala (شاورما الأصالة) figure dans les adresses retenues.",
+  "Si vous cherchez une option plus familière, les enseignes McDonald's, KFC et Pizza Hut (بيتزا هوت) sont présentes.",
+  "Les horaires et tarifs précis des sites ne figurent pas dans ces données : vérifiez-les avant votre visite.",
+  "Emportez de l'eau et un chapeau si vous visitez les parcs ou les sites archéologiques en été."
+ ],
+ "a_eviter": [
+  "Visiter les sites en plein après-midi d'été, quand les maximales dépassent 32 °C de juin à août.",
+  "Vous fier à une liste de lieux sans vérifier les doublons, qui peuvent prêter à confusion.",
+  "Vous rendre sur les sites sans noms ni adresses en arabe, ce qui complique les déplacements.",
+  "Sous-estimer le froid et la pluie de décembre à février, avec des températures moyennes d'environ 13 à 15 °C et jusqu'à 36 mm de pluie par mois."
+ ],
+ "quand_partir": "Les mois les plus agréables sont avril, mai et octobre, avec des maximales moyennes entre 25 et 28 °C et des pluies très faibles, voire nulles pour octobre (2 mm). De juin à août, il ne pleut pratiquement pas, mais les maximales moyennes atteignent 32 à 34,5 °C. L'hiver, de décembre à février, est plus frais et plus humide.",
+ "un_jour": [
+  "Matin : visite du musée des chars royaux (متحف الدبابات الملكي).",
+  "Déjeuner à Kan Zaman, ou au Shawarma Al-Asala (شاورما الأصالة) pour une option plus rapide.",
+  "Après-midi : ruines d'Al Hanayifa, puis site archéologique de Tall Jawa.",
+  "Fin d'après-midi : belvédère Mutall Jawa sur la colline d'Ibn Talfah (مطل جاوا جبل ابن طلفاح).",
+  "Dîner au restaurant Bayt al-Zarb wal-Mansaf (بيت الزرب والمنسف) ou à Riza Restaurant (ريزا)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du musée des chars royaux (متحف الدبابات الملكي), puis du château Bayt Abu Hisam (بيت ابو حسام). Dîner à Kan Zaman.",
+  "Jour 2 : sites archéologiques de Tall Jawa et Tall al-Umayri, puis vallée de Wadi al-Tayy (وادي الطي) et belvédère Mutall Jawa. Déjeuner au Shawarma Al-Asala.",
+  "Jour 3 : parc du roi Abdallah II (حديقة الملك عبدالله الثاني), parc de quartier Abu Baker Community Park, puis pause café à QahwaBLK. Dîner au restaurant Riza (ريزا)."
+ ],
+ "pour_qui": "Le voyageur curieux d'archéologie et de vie de quartier, qui aime flâner dans les parcs et découvrir une cuisine locale à petit budget.",
+ "date": "2026-12-19T03:07:44Z",
+ "modele": "claude-haiku-5-5"
+}

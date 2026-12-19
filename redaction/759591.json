@@ -1,0 +1,43 @@
+{
+ "accroche": "Sanok, ville polonaise d'environ 40 000 habitants, se découvre à pied entre son château, ses églises de rites catholique et orthodoxe et les vestiges de la ligne Molotov. Une étape sans prétention où l'histoire, les musées et une cuisine locale se côtoient.",
+ "pourquoi": [
+  "L'histoire se lit sur place, du château et de sa dernière défense, marquée par une plaque, aux bunkers de la ligne Molotov et au cimetière des prisonniers soviétiques.",
+  "Le patrimoine religieux est varié, avec la cathédrale orthodoxe de la Sainte-Trinité, l'église orthodoxe Saint-Dimitri et l'église catholique du Sacré-Cœur.",
+  "Plusieurs musées se complètent : le skansen consacré à l'architecture rurale, le musée historique et le manoir périurbain Stupnicki.",
+  "Deux sommets, Biała Góra et Garbata, offrent une sortie nature à associer à la visite urbaine, et une grotte figure parmi les sites à voir.",
+  "La table locale tient une place réelle, avec des pierogi, de la cuisine régionale et des pâtisseries servies dans des adresses simples."
+ ],
+ "conseils": [
+  "Commencez par le skansen (Muzeum Budownictwa Ludowego) pour situer la ville et son architecture rurale.",
+  "Le même musée apparaît plusieurs fois dans les faits sous des graphies légèrement différentes ; il s'agit probablement d'un seul site, à ne pas compter deux fois.",
+  "Les bunkers de la ligne Molotov sont nombreux dans la liste : repérez-les sur votre plan et groupez-les plutôt que de les traiter comme un seul arrêt.",
+  "Pour le château, profitez du point de vue situé à côté de la forteresse, idéal pour une pause photo avant de redescendre en ville.",
+  "Pour des pierogi, la Bar Szybkiej Obsługi Pierogi Domowe est l'adresse la plus directement liée à cette spécialité ; pour un repas régional, Karpackie Jadło et Proziakownia sont à considérer.",
+  "Pour un déjeuner rapide, les bars à kebab (Bar Kebab, Izmir Kebap) et le Grill (cuisine turque) répondent à un budget serré et à une pause courte.",
+  "Pour une pause sucrée, Poziomka Ice Cream et Coś Słodkiego sont des cafés, et la Naleśnikarnia propose des crêpes.",
+  "Pour un dîner différent, Soprano propose une cuisine italienne."
+ ],
+ "a_eviter": [
+  "Vérifier les horaires et jours d'ouverture avant de partir : ils ne figurent pas dans les faits, et les visites de musées ou d'églises peuvent dépendre de créneaux.",
+  "Penser que tous les bunkers sont aménagés : les entrées les décrivent comme des ruines, donc prévoyez de bonnes chaussures et ne vous attendez pas à une visite guidée sur place.",
+  "Limiter ses repas aux enseignes de restauration rapide (KFC, McDonald's) alors que la liste compte des adresses régionales et traditionnelles.",
+  "Sous-estimer le temps nécessaire : musées, églises et sites militaires sont dispersés, et une demi-journée ne suffit pas pour tout voir.",
+  "Confondre les édifices religieux : les églises catholiques et orthodoxes ont des noms et des fonctions distincts, mieux vaut les repérer à l'avance."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Sanok, je ne peux donc pas recommander une saison à partir de données vérifiées. Avant de partir, consultez les prévisions et les normales de la région, surtout si vous prévoyez de monter sur Biała Góra ou Garbata ou de passer beaucoup de temps en extérieur, près des bunkers et des vestiges.",
+ "un_jour": [
+  "Matin : le skansen (Muzeum Budownictwa Ludowego) pour l'architecture rurale et l'histoire de la région.",
+  "Midi : déjeuner à Karpackie Jadło ou à la Proziakownia, selon l'envie de cuisine régionale.",
+  "Après-midi : le château, le point de vue voisin et la plaque commémorant la dernière défense de la forteresse.",
+  "Fin d'après-midi : la cathédrale orthodoxe de la Sainte-Trinité, puis une pause à Coś Słodkiego.",
+  "Soir : dîner à Soprano pour changer de registre."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Château, point de vue voisin, musée historique, cathédrale orthodoxe de la Sainte-Trinité et église du Sacré-Cœur, avec un déjeuner à Karpackie Jadło.",
+  "Jour 2 : patrimoine rural et militaire. Skansen, manoir Stupnicki, char T-34, cimetière des prisonniers soviétiques et parcours entre les bunkers de la ligne Molotov, avec une pause à la Bar Szybkiej Obsługi Pierogi Domowe.",
+  "Jour 3 : nature et art. Biała Góra et Garbata pour la randonnée, la grotte, puis les galeries BWA Galeria Sanocka et Centrum Sztuki Współczesnej, avant un dernier repas à Soprano ou au Grill."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de patrimoine, qui aime marcher entre musées, églises et sites militaires, s'arrêter dans des adresses simples et ajouter une sortie en nature.",
+ "date": "2026-12-18T21:40:01Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Evergem, commune belge d'environ 31 600 habitants, se découvre à pied, entre neuf parcs, cinq églises et plusieurs monuments commémoratifs. La ville se prête aux promenades tranquilles, avec une offre de restauration variée qui va de la friture à la cuisine turque en passant par les sushis.",
+ "pourquoi": [
+  "Neuf parcs jalonnent la commune, du Watermuntpark au Velodroompark, pour des promenades sans itinéraire imposé.",
+  "Le patrimoine religieux est dense : cinq églises et une chapelle, de la Sint-Joriskerk à la Kapel Onze-Lieve-Vrouw van Lourdes.",
+  "Cinq mémoriaux rappellent l'histoire locale, dont un monument consacré aux tombés de 1914-1918.",
+  "Le château de Wippelgem, avec son parc, offre un cadre à part dans la commune.",
+  "Vingt adresses de restauration sont répertoriées, de la friture au restaurant régional, pour tous les budgets de repas."
+ ],
+ "conseils": [
+  "Les noms de lieux sont en néerlandais (kerk, park, kasteel, kapel) : repérez-les sur une carte avant de partir, car les panneaux et les applications les utilisent.",
+  "Le château de Wippelgem figure deux fois dans les données, comme château et comme parc. Vérifiez sur place s'il s'agit d'un même ensemble avant de planifier votre visite.",
+  "Les neuf parcs se prêtent bien aux pauses entre deux visites, en particulier entre les églises et les mémoriaux.",
+  "Pour un déjeuner rapide, les friteries et snacks comme Frituur Frietkampioen, Diverto ou Subs sont les options les plus simples.",
+  "Pour un repas assis, Bistro Max, Hoveniershuis ou 't Elsloschuurken sont répertoriés comme restaurants ; réservez si nécessaire.",
+  "Pour varier les saveurs, Uludag (turque) et Happy Garden ou Silver City (chinoises) offrent une autre cuisine que la friture locale.",
+  "En soirée, The Crossover Music Pub et Bar Bon sont les deux pubs de la liste.",
+  "Le Redersplein, place citée parmi les lieux à voir, peut servir de point de départ pour organiser votre parcours à pied."
+ ],
+ "a_eviter": [
+  "Planifier une visite d'église ou du château sans avoir vérifié les horaires : les données fournies n'en indiquent aucun.",
+  "Confondre les deux entrées liées au château de Wippelgem et compter deux visites distinctes sans vérification.",
+  "Supposer que les transports en commun desservent chaque lieu : les faits ne le précisent pas, renseignez-vous avant de partir.",
+  "Limiter ses repas à la restauration rapide alors que plusieurs restaurants assis sont listés."
+ ],
+ "quand_partir": "Les faits fournis ne comportent aucune normale climatique pour Evergem, je ne peux donc pas recommander une saison à partir de données vérifiées. Consultez un service météorologique avant de choisir vos dates, surtout si vous comptez passer une grande partie de votre temps dans les parcs.",
+ "un_jour": [
+  "Commencez au Redersplein, place citée parmi les lieux à voir.",
+  "Visitez le Herryville (Mémorial), puis les monuments Leo Steel et Herdenkingsmonument Renaat De Rudder.",
+  "Promenez-vous dans le Watermuntpark, puis dans le Velodroompark.",
+  "Entrez dans la Sint-Joriskerk ou la Sint-Antonius Abtkerk, en vérifiant leurs horaires à l'avance.",
+  "Déjeunez à Frituur Frietkampioen ou Bistro Max, et terminez la soirée au Bar Bon."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et mémoire. Redersplein, Herryville (Mémorial), Oorlogsmonument, Gesneuvelden 1914-1918 et Herdenkingsmonument Renaat De Rudder.",
+  "Jour 2 : patrimoine religieux. Sint-Joriskerk, Sint-Christoffelkerk, Sint-Catharinakerk, Onze-Lieve-Vrouw ten Troostkerk et Kapel Onze-Lieve-Vrouw van Lourdes, avec un repas au Hoveniershuis ou chez Baptist.",
+  "Jour 3 : parcs et château. Kasteel van Wippelgem, Bloemen-en-Bijtjes Buurtpark, Het Houtjen, Grossenknetenpark, Driemasterpark, Vroonstalledries et Ter Durmenpark, avec un dîner chez Uludag ou La Bussola."
+ ],
+ "pour_qui": "Ce guide convient surtout au voyageur qui aime les promenades tranquilles, le patrimoine religieux et commémoratif, et les pauses dans les parcs plutôt que les visites très ciblées.",
+ "date": "2026-12-18T22:02:19Z",
+ "modele": "claude-haiku-5-5"
+}

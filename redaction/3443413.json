@@ -1,0 +1,42 @@
+{
+ "accroche": "Canelones, ville uruguayenne d'environ 24 000 habitants, se découvre à pied et sans précipitation. Entre une église, deux musées, un zoo et une belle sélection de tables, on y passe une journée agréable sans programme serré.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 24 000 habitants, où les lieux principaux sont faciles à relier dans une même journée.",
+  "La Parroquia Nuestra Señora de Guadalupe, un lieu de culte à visiter en prenant le temps d'en admirer l'intérieur.",
+  "Deux musées, dont le Museo Spikerman, pour une matinée culturelle sans préparation particulière.",
+  "Un zoo, qui permet de passer un après-midi en famille avec des enfants.",
+  "Une sélection de restaurants variés, de Las Brasas à La Comarca, spécialisée en pizza."
+ ],
+ "conseils": [
+  "Les informations disponibles ne donnent ni horaires ni tarifs : vérifiez-les sur place ou auprès des établissements avant de vous déplacer.",
+  "Prévoyez de combiner l'église et les deux musées dans une même matinée pour éviter les allers-retours inutiles.",
+  "Réservez à l'avance si vous souhaitez dîner à une heure précise, en particulier dans les restaurants les plus fréquentés.",
+  "Pour éviter de manger toujours au même endroit, notez plusieurs adresses de la liste : Old Cat, El Rancho, La Toscana et Lo del Vasco.",
+  "Si vous cherchez une halte rapide sans sortir de votre parcours, le Centro Comercial de Canelones abrite un restaurant.",
+  "Réservez une demi-journée pour le zoo si vous voyagez avec des enfants, afin de ne pas l'expédier entre deux autres visites.",
+  "Pour les pizzas, La Comarca et Resto-Pizza Rodo sont deux options à comparer selon votre humeur et votre emploi du temps.",
+  "Notez les noms exacts des lieux avant de partir, afin de les retrouver facilement sur une carte ou auprès des habitants."
+ ],
+ "a_eviter": [
+  "Compter sur une liste exhaustive : les informations disponibles sont limitées, donc confirmez l'ouverture de chaque lieu avant de vous y rendre.",
+  "Oublier de vérifier les jours et horaires des musées et du zoo, qui peuvent ne pas correspondre à vos plans.",
+  "Arriver à l'heure du déjeuner ou du dîner sans alternative prête si le restaurant choisi est complet.",
+  "Organiser tout le séjour autour d'un seul lieu : mieux vaut alterner visites, repas et temps libre."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune donnée climatique, comme des températures ou des normales de précipitations, et je ne peux donc pas recommander une saison en m'appuyant dessus. Avant de réserver, consultez une source météorologique fiable pour la période envisagée, et choisissez vos dates en fonction de vos activités, notamment la visite du zoo.",
+ "un_jour": [
+  "Matinée : visite de la Parroquia Nuestra Señora de Guadalupe.",
+  "Fin de matinée : Museo Spikerman, puis le Museo.",
+  "Déjeuner à Las Brasas ou à La Comarca, spécialisée en pizza.",
+  "Après-midi : visite du Zoológico.",
+  "Dîner à La Toscana ou à Lo del Vasco."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la Parroquia Nuestra Señora de Guadalupe, puis du Museo Spikerman et du Museo, avec un déjeuner à Las Brasas et un dîner à La Toscana.",
+  "jour 2 : matinée au Zoológico, déjeuner à La Comarca et après-midi libre pour flâner dans la ville, dont la taille permet une découverte à pied.",
+  "jour 3 : temps libre pour revoir ce qui vous a plu, avec un dernier repas à Old Cat, El Rancho ou Resto-Pizza Rodo avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à qui aime découvrir une ville à son rythme, entre patrimoine religieux, musées et bonnes tables, ainsi qu'aux familles qui cherchent une sortie au zoo.",
+ "date": "2026-12-18T22:33:35Z",
+ "modele": "claude-haiku-5-5"
+}

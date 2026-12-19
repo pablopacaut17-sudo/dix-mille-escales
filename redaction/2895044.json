@@ -1,0 +1,42 @@
+{
+ "accroche": "Jena, ville allemande de plus de 100 000 habitants, se découvre au fil de ses musées, de ses collections scientifiques et de ses demeures d'écrivains. Entre jardin botanique, planétarium et cafés de quartier, elle se prête à plusieurs journées de visite sans lassitude.",
+ "pourquoi": [
+  "La liste de musées est très variée, des collections minéralogiques aux maisons-musées consacrées à des figures littéraires et scientifiques.",
+  "Les amateurs de sciences trouveront un jardin botanique, un Zeiss-Planetarium, une Volkssternwarte Urania et la maison d'Ernst Haeckel.",
+  "La cuisine offre une belle diversité : régionale, italienne, vietnamienne, indienne, japonaise, grecque et asiatique.",
+  "Le zoo Tiergarten Griesbrücke et le Säulenaquarium aus Plexiglas offrent une pause agréable entre deux visites de salles d'exposition.",
+  "Les églises St. Johannes Baptist et Markus-Kirche, ainsi que le bâtiment du Volksbad, ajoutent une dimension architecturale à la visite."
+ ],
+ "conseils": [
+  "Regroupez vos visites de musées par thème, littérature, sciences ou art, pour éviter les allers-retours dans la ville.",
+  "Vérifiez les horaires et les jours de fermeture de chaque musée et site avant de partir, car ces informations ne figurent pas dans notre fiche et peuvent changer.",
+  "Renseignez-vous sur les conditions de réservation pour le Zeiss-Planetarium et les séances proposées avant de organiser votre programme.",
+  "Pour une cuisine régionale, tournez-vous vers Kartoffelhaus Nr. 1 ou Distelschänke, deux adresses qui permettent de goûter la table locale.",
+  "Pour un café ou une glace en milieu d'après-midi, Milchmix et brandmarken sont tous deux répertoriés comme cafés.",
+  "Si vous aimez les sushis, comparez 969 Kyoto, 1997, Sushifreunde Jena et Bunshu, qui proposent des formules différentes.",
+  "Pour la cuisine vietnamienne, Vietfresh, Dr. Wok, 6868 V-Garten et Saigon sont autant de possibilités dans la ville.",
+  "Si vous visitez une église pendant un office, respectez le recueillement des fidèles et restez discret."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires d'ouverture : les musées, le planétarium et l'aquarium ont chacun leurs propres créneaux.",
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue, mieux vaut en choisir quelques-uns par jour.",
+  "Supposer que deux fiches « Volkssternwarte Urania » désignent deux sites distincts : vérifiez avant de programmer une visite.",
+  "Limiter ses repas à la restauration rapide : la ville compte de nombreux restaurants aux cuisines variées.",
+  "Oublier de consulter le programme du Theaterhaus ou de la Laser Factory, dont les dates changent selon les événements."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Jena, je ne peux donc pas indiquer de saison idéale à partir de ces données. Consultez les prévisions à l'approche de votre départ, et prévoyez des activités couvertes, musées, planétarium ou aquarium, en cas de mauvais temps.",
+ "un_jour": [
+  "Matin : visite du Goethe-Laboratorium, puis de Schillers Gartenhaus.",
+  "Midi : déjeuner à Kartoffelhaus Nr. 1 ou à la Distelschänke, pour la cuisine régionale.",
+  "Après-midi : Phyletisches Museum, puis Ernst-Haeckel-Haus.",
+  "Fin d'après-midi : pause café ou glace chez Milchmix."
+ ],
+ "trois_jours": [
+  "jour 1 : musées littéraires et scientifiques, avec le Goethe-Laboratorium, Schillers Gartenhaus, le Romantikerhaus, l'Ernst-Haeckel-Haus et la Villa Schott, puis dîner chez Stilbruch.",
+  "jour 2 : nature et sciences, avec le Jardin botanique, le Tiergarten Griesbrücke, le Säulenaquarium aus Plexiglas et le Zeiss-Planetarium, puis dîner chez 969 Kyoto.",
+  "jour 3 : art et patrimoine urbain, avec le Jenaer Kunstverein, la Kleine Galerie, le Museum 1806, le Stadtmuseum « Göhre », les églises St. Johannes Baptist et Markus-Kirche, puis dîner chez Buon Appetito."
+ ],
+ "pour_qui": "Le voyageur curieux de littérature, de sciences et de musées, qui apprécie une ville à taille humaine et une cuisine variée, plus que l'animation d'une grande capitale.",
+ "date": "2026-12-18T20:39:52Z",
+ "modele": "claude-haiku-5-5"
+}

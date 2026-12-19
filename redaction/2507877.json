@@ -1,0 +1,42 @@
+{
+ "accroche": "Aïn Touta est une ville algérienne d'environ 55 700 habitants, où la vie se partage volontiers autour d'un café. Les fiches disponibles restent courtes, alors ce guide s'en tient à ce qui est vérifiable et invite à compléter la visite sur place.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 55 700 habitants, qui se découvre à pied sans grande logistique.",
+  "Un jardin figure parmi les lieux à voir, idéal pour une pause au calme dans la journée.",
+  "La variété des cafés, du salon de thé de quartier au café plus animé, donne un aperçu du quotidien local.",
+  "Les options de restauration vont du repas simple et rapide à un restaurant plus posé, ce qui permet de varier les plaisirs.",
+  "Ville peu citée dans les parcours touristiques, elle offre une découverte moins balisée, sans foule à éviter."
+ ],
+ "conseils": [
+  "Les fiches ne précisent pas les horaires d'ouverture : renseignez-vous sur place avant de vous déplacer, notamment pour les cafés et restaurants.",
+  "Le jardin apparaît deux fois dans les données sans distinction de nom : demandez l'appellation exacte sur place pour ne pas vous tromper d'adresse.",
+  "Les cafés sont au cœur de la vie locale : prenez le temps de vous y asseoir plutôt que de les traverser rapidement.",
+  "Pour un repas rapide, la restauration rapide reste une option simple ; pour un déjeuner plus long, privilégiez un restaurant.",
+  "Les moyens de paiement, les tarifs et les réservations éventuelles ne sont pas renseignés ici : prévoyez de l'espèce et vérifiez à l'avance.",
+  "Apprenez quelques formules de politesse en arabe ou en français, les deux étant couramment utilisés en Algérie.",
+  "Ne vous fiez pas seulement à ce guide : demandez aux habitants leurs adresses préférées, souvent les meilleures sources dans une ville de cette taille.",
+  "Gardez une marge de temps libre, car le programme proposé ici reste volontairement léger faute de données détaillées."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des lieux, qui ne figurent pas dans nos informations.",
+  "Confondre les deux lieux appelés simplement Jardin sans demander le nom exact sur place.",
+  "Vouloir tout voir en une seule journée : le centre se parcourt sans difficulté, mais le rythme local est plus lent.",
+  "Se limiter aux cafés sans goûter aux restaurants proposés, ou l'inverse."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits disponibles, donc aucune période précise ne peut être recommandée ici. Consultez les données météorologiques de la région avant de fixer vos dates, en privilégiant les mois où la température reste confortable pour les promenades au jardin.",
+ "un_jour": [
+  "Matinée : commencez par le Jardin, en demandant son nom exact sur place pour bien le repérer.",
+  "Milieu de matinée : prenez un café au Café Imassilen pour observer le quartier.",
+  "Midi : déjeunez au restaurant Slim Mourad, ou choisissez le Hamburger si vous préférez un repas rapide.",
+  "Après-midi : rejoignez le Café Djebablia ou le Café Salah Laala pour une pause plus tranquille.",
+  "Fin de journée : terminez au Café JSMT Hamza Louz, avant de flâner librement dans la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du Jardin le matin, puis café au Café Imassilen et déjeuner au restaurant Slim Mourad.",
+  "jour 2 : promenade libre dans la ville, avec pauses aux Café Djebablia et Café Salah Laala, et dîner au Hamburger si vous recherchez un repas simple.",
+  "jour 3 : retour au Jardin ou à l'un des cafés préférés pour un moment plus calme, puis échanges avec les habitants pour compléter vos adresses, les informations disponibles restant limitées."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie de quartier algérienne, qui aime flâner, s'attabler dans les cafés et découvrir une ville loin des circuits habituels.",
+ "date": "2026-12-18T21:13:43Z",
+ "modele": "claude-haiku-5-5"
+}

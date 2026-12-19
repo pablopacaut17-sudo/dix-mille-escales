@@ -1,0 +1,41 @@
+{
+ "accroche": "Hacıqabul est une petite ville azerbaïdjanaise d'environ 23 000 habitants, où l'on peut flâner entre une place, un pont, des parcs et des cafés sans précipitation. Le centre se découvre à pied, en prenant son temps.",
+ "pourquoi": [
+  "Hacıqabul offre une vie urbaine calme, loin des circuits touristiques les plus fréquentés d'Azerbaïdjan.",
+  "La place Bayraq Meydanı, le mémorial de Heydər Əliyev et le musée qui porte son nom forment un parcours centré sur la vie de la ville.",
+  "Les parcs Heydər Parkı, Şəhidlər Xiyabanı et Əlkinçilər Bağı permettent de marcher et de s'asseoir entre deux visites.",
+  "La multitude de cafés et de petits restaurants se prête aux pauses prolongées, dans l'esprit des maisons de thé."
+ ],
+ "conseils": [
+  "Commencez par la place Bayraq Meydanı : c'est un point de repère simple pour organiser le reste de la visite.",
+  "Les parcs sont les meilleurs endroits pour alterner marche et pauses, et le Heydər Parkı se trouve à proximité immédiate du centre.",
+  "Le pont appelé « 4 yol körpü » est un bon repère de déplacement ; repérez-le sur une carte avant de partir à pied.",
+  "Plusieurs établissements s'appellent simplement « Kafe » : fiez-vous à la localisation sur votre carte plutôt qu'au nom seul.",
+  "Pour un repas plus formel, le Samovar Restoran et le Qədir Xum İstirahət figurent parmi les restaurants recensés.",
+  "Pour une pause thé, le Çay Evi du quartier de Hacıqabul est une option cohérente avec l'ambiance locale.",
+  "Le Kafe Stansiya, proche de l'univers ferroviaire que suggère son nom, convient bien à une pause entre deux déplacements.",
+  "Vérifiez les horaires d'ouverture des lieux sur place ou auprès de vos interlocuteurs, les faits disponibles ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Ne comptez pas sur une offre touristique dense : la ville est petite et les infrastructures dédiées aux visiteurs sont limitées.",
+  "Évitez de vous fier uniquement au nom « Kafe », répété de nombreuses fois dans les listes, sans vérifier l'adresse.",
+  "Ne planifiez pas une journée trop chargée : les lieux à voir sont peu nombreux, et une visite trop rapide laisse de côté l'essentiel.",
+  "N'improvisez pas les horaires de visite du musée ou du mémorial sans confirmation préalable."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Hacıqabul, et nous ne pouvons donc pas recommander une saison en particulier. Avant de fixer vos dates, consultez des données météorologiques récentes, car les parcs et les déplacements à pied dépendent fortement du temps.",
+ "un_jour": [
+  "Matin : marche jusqu'à la place Bayraq Meydanı Hacıqabul, point de départ de la visite.",
+  "Fin de matinée : rejoignez le mémorial Heydər Əliyev heykəli, puis le Heydər Əliyev Muzeyi.",
+  "Midi : déjeunez au Samovar Restoran ou au Qədir Xum İstirahət.",
+  "Après-midi : traversez le pont « 4 yol körpü Hacıqabul », puis détendez-vous dans le Heydər Parkı.",
+  "Fin de journée : terminez au Şəhidlər Xiyabanı ou à l'Əlkinçilər Bağı, puis prenez un thé au Çay Evi."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre avec la place Bayraq Meydanı, le mémorial Heydər Əliyev heykəli et le Heydər Əliyev Muzeyi, puis déjeuner au Samovar Restoran.",
+  "jour 2 : promenade dans les parcs Heydər Parkı, Şəhidlər Xiyabanı et Əlkinçilər Bağı, avec une pause au Kafe Stansiya et un dîner au Dağ Kafe.",
+  "jour 3 : journée plus libre pour revenir sur les lieux appréciés, traverser le pont « 4 yol körpü Hacıqabul » et tester le Qaya Şadlıq Sarayı ou l'Aynur Şadlıq Sarayı pour un repas."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie quotidienne d'une petite ville azerbaïdjanaise, qui aime marcher, s'asseoir dans les cafés et prendre le temps de découvrir un lieu hors des sentiers habituels.",
+ "date": "2026-12-18T22:39:50Z",
+ "modele": "claude-haiku-5-5"
+}

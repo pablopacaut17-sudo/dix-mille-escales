@@ -1,0 +1,41 @@
+{
+ "accroche": "Abbotsford, ville de plus de 140 000 habitants en Colombie-Britannique, offre une succession de parcs, de sommets et de fermes à visiter sans quitter l'agglomération. Entre balades en forêt, dégustations à la ferme et cafés du centre, on y découvre une ville où la nature est toujours à portée de main.",
+ "pourquoi": [
+  "La ville compte une quantité remarquable de parcs, du sentier de quartier au site naturel plus sauvage, ce qui permet de varier les promenades sans longs trajets.",
+  "Le Bakerview EcoDairy et Play Abby offrent une approche plus familiale et pédagogique, avec des sites pensés pour les visiteurs.",
+  "Le secteur de McKee Peak et d'Eagle Mountain rassemble sommets, réserve naturelle et grotte, pour qui aime marcher et explorer.",
+  "Le centre historique, avec son jardin et son Garden of Hope, permet une halte plus calme entre deux excursions.",
+  "La ville propose une large palette de restaurants, des cafés aux pubs et aux tables asiatiques, ce qui facilite les repas après une journée dehors."
+ ],
+ "conseils": [
+  "Ne cherchez pas à tout voir en une fois : les parcs sont nombreux et répartis sur le territoire, mieux vaut en choisir deux ou trois par demi-journée.",
+  "Pour les sommets, prévoyez des chaussures de marche adaptées, car les sentiers de montagne ne se font pas en tenue de ville.",
+  "Le Bakerview EcoDairy se prête à une visite en matinée, en gardant un peu de temps pour flâner ensuite sur les autres sites du secteur.",
+  "Le Co-op Community Viewing Platform est un bon point de vue à intégrer à une balade, sans nécessiter de long détour.",
+  "Pour la Thunderbird Caves, renseignez-vous au préalable sur les conditions d'accès, car il s'agit d'un site naturel souterrain.",
+  "Le centre-ville est le meilleur point de départ pour un repas ou un café entre deux visites, puisque plusieurs adresses s'y concentrent.",
+  "Les pubs locaux comme Old Yale Brewing Co. et The Tipsy Barrel Pub conviennent bien à une pause après l'effort.",
+  "Vérifiez les horaires et l'ouverture des sites avant de vous déplacer, les informations pratiques n'étant pas détaillées ici."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner les parcs sans pause : la distance entre les sites et les dénivelés des sommets demandent du temps.",
+  "Partir pour les sommets sans équipement adapté, en particulier pour McKee Peak et Eagle Mountain.",
+  "Négliger le centre historique en ne prévoyant que les espaces naturels : il offre une autre facette de la ville.",
+  "Compter sur la visite de la grotte sans vérifier son accessibilité au préalable."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés sur la ville, aussi cette rubrique ne peut-elle pas proposer de mois précis. Consultez les données officielles de la province avant de fixer vos dates, en particulier pour les sentiers de montagne et la grotte, qui dépendent fortement des conditions saisonnières.",
+ "un_jour": [
+  "Matinée au Bakerview EcoDairy, pour une visite de la ferme en début de journée.",
+  "Déjeuner dans le centre, au Old Yale Brewing Co. ou au Cactus Club Cafe.",
+  "Après-midi au Play Abby et au Mini Golf, pour une pause plus ludique.",
+  "Fin de journée au Historic Downtown Abbotsford et au Garden of Hope, avant un dîner au Tong Fei ou au Nikko Sushi."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Historic Downtown Abbotsford et au Garden of Hope, déjeuner au Old Yale Brewing Co., puis promenade dans le Bateman Park ou le Switzer Park selon l'envie.",
+  "jour 2 : visite du Bakerview EcoDairy et de Play Abby, suivie d'une partie de Mini Golf, avant un dîner au I am Thai ou au Dosa Club Indian Kitchen & Bar.",
+  "jour 3 : randonnée vers le McKee Peak, avec arrêt possible au McKee Peak Park, puis exploration de l'Eagle Mountain et de la Thunderbird Caves, et retour par le Co-op Community Viewing Platform."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux familles et aux amateurs de nature et de randonnée, qui apprécieront la variété des parcs, des fermes et des sommets accessibles depuis la ville.",
+ "date": "2026-12-18T20:30:46Z",
+ "modele": "claude-haiku-5-5"
+}

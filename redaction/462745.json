@@ -1,0 +1,44 @@
+{
+ "accroche": "Joulebino est une station de la ligne 7, dite mauve, du métro de Moscou, située dans le raïon Vykhino-Joulebino, au sud-est de la capitale. Autour de cette station, on trouve des musées de proximité, une galerie et des tables aux cuisines très variées.",
+ "pourquoi": [
+  "La station donne accès au raïon Vykhino-Joulebino, dans le district administratif sud-est de Moscou, et se trouve sur la ligne 7 mauve du métro.",
+  "Les musées sont nombreux et variés : le Musée local (Краеведческий музей), le Musée du miel (Музей мёда) et le Musée de la culture des domaines russes (Музей русской усадебной культуры).",
+  "Les amateurs de littérature trouveront le Musée-centre littéraire Konstantin Paoustovski (Московский литературный музей-центр К. Г. Паустовского).",
+  "La zone propose des restaurants de cuisines très diverses : ouzbèke, géorgienne, japonaise, italienne, ainsi que des pizzerias et des cafés.",
+  "Selon l'indicateur fourni, le niveau des prix est d'environ 0,46 fois celui de la France."
+ ],
+ "conseils": [
+  "Pour venir, prenez la ligne 7 mauve jusqu'à la station Joulebino, qui donne son nom au raïon voisin.",
+  "Les horaires d'ouverture des musées ne figurent pas dans nos données : vérifiez-les avant de vous déplacer.",
+  "Plusieurs musées sont petits et thématiques ; groupez-les sur une même demi-journée pour ne pas vous disperser.",
+  "Pour une pause rapide, les enseignes de pizza et de burgers sont très présentes dans la liste, dont Додо Пицца, Domino Pizza et Вкусно — и точка.",
+  "Pour un repas plus posé, le restaurant géorgien Сегрето et le restaurant italien Фантоцци sont de bonnes options.",
+  "Le restaurant ouzbek Урюк et le restaurant japonais Нияма offrent une parenthèse différente de la restauration rapide.",
+  "Le café Шоколадница convient bien pour une pause entre deux visites.",
+  "Les prix étant indiqués comme inférieurs à ceux de la France, prévoyez tout de même une marge pour les dépenses imprévues.",
+  "Habillez-vous en fonction de la saison, car les écarts de température entre l'hiver et l'été sont importants."
+ ],
+ "a_eviter": [
+  "Chercher une « ville de Joulebino » distincte : il s'agit d'une station de métro située dans le raïon Vykhino-Joulebino.",
+  "Partir sans vérifier les horaires des musées, qui ne sont pas indiqués dans nos données.",
+  "Venir en hiver sans équipement chaud : de décembre à février, les températures maximales moyennes sont négatives.",
+  "Oublier un parapluie en automne ou en décembre, mois où il pleut en moyenne 14 à 15 jours.",
+  "Limiter votre séjour à la restauration rapide, très représentée dans la sélection, alors que d'autres cuisines sont disponibles."
+ ],
+ "quand_partir": "Mai, juin et septembre offrent des températures maximales moyennes douces, de 17 à 23 °C environ. Juillet est le mois le plus chaud (25,7 °C en moyenne) mais aussi le plus pluvieux, avec 74 mm sur 12 jours. Janvier et février sont les plus froids, avec des maximales moyennes autour de -4 °C.",
+ "un_jour": [
+  "Arrivez à la station Joulebino (ligne 7 mauve) et visitez la galerie Выхино (Vykhino).",
+  "Poursuivez avec le Краеведческий музей (Musée local) ou le Музей мёда (Musée du miel), selon vos centres d'intérêt.",
+  "Consacrez l'après-midi au Московский литературный музей-центр К. Г. Паустовского, consacré à l'écrivain Konstantin Paoustovski.",
+  "Dînez au restaurant géorgien Сегрето ou au restaurant italien Фантоцци.",
+  "Terminez la soirée au pub Пивотека ou au café Шоколадница pour un dessert."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la galerie Выхино (Vykhino) et du Краеведческий музей (Musée local), puis dîner au restaurant géorgien Сегрето.",
+  "jour 2 : matinée au Московский литературный музей-центр К. Г. Паустовского, après-midi au Музей мёда (Musée du miel), pause au café Шоколадница.",
+  "jour 3 : visite du Музей русской усадебной культуры (Musée de la culture des domaines russes), puis déjeuner au restaurant ouzbek Урюк et dîner au restaurant japonais Нияма."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux de musées de proximité et de vie locale, qui apprécie de manger dans des cuisines variées loin des grands sites touristiques.",
+ "date": "2026-12-19T03:23:15Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Waterloo, ville canadienne d'un peu plus de 100 000 habitants, se découvre à pied, entre des musées très variés et des cafés de quartier. C'est une escale paisible où l'on peut goûter à des cuisines venues de nombreux horizons.",
+ "pourquoi": [
+  "Les musées couvrent des domaines différents : un musée généraliste, un musée des sciences de la terre, un musée municipal et des galeries consacrées à la céramique, au verre et à l'art.",
+  "La carte des restaurants est riche de cuisines très différentes, de l'indienne à la grecque, en passant par le ramen, la cuisine salvadorienne et la cuisine asiatique.",
+  "Les cafés sont nombreux et se prêtent à une pause prolongée entre deux visites.",
+  "Avec une population d'environ 105 000 habitants, la ville se parcourt sans la fatigue d'une grande métropole."
+ ],
+ "conseils": [
+  "Commencez la journée par un petit-déjeuner à Seven Shores, seul établissement de la liste signalé pour le breakfast.",
+  "Pour un café entre deux visites, Williams Coffee Pub, Coffee Culture et Midnight Run Cafe offrent chacun une adresse distincte à essayer.",
+  "Pour un dîner plus complet que le fast-food, Kachigua Junction (cuisine indienne) et Loloan Lobby Bar (cuisine asiatique) représentent deux options bien différentes.",
+  "Si vous aimez le ramen, Exclamation est la table à retenir de la liste.",
+  "Pour la cuisine latino-américaine, La Guanaquita propose une cuisine salvadorienne.",
+  "Pour un repas rapide, Slices (sandwichs) et Famoso ou Pepi's Pizza (pizzas) sont des options simples.",
+  "Les horaires d'ouverture des musées et des restaurants ne figurent pas dans nos données : vérifiez-les avant de partir.",
+  "La Canadian Clay and Glass Gallery se prête bien à une visite en complément des musées plus généralistes."
+ ],
+ "a_eviter": [
+  "Ne vous limitez pas aux enseignes de restauration rapide : la ville propose aussi des restaurants aux cuisines variées.",
+  "Ne partez pas sans vérifier les horaires des musées et des restaurants, que nous n'avons pas pu confirmer.",
+  "Ne supposez pas que tous les cafés servent un petit-déjeuner : seul Seven Shores est signalé pour cet usage.",
+  "Ne concentrez pas toute votre visite sur un seul type de musée, la sélection couvrant les sciences, l'histoire locale, l'art, le verre et la céramique."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, nous ne pouvons pas indiquer une saison idéale à partir de données vérifiées. Consultez les statistiques officielles de température et de précipitations avant de fixer vos dates, et vérifiez que les musées et restaurants visés sont ouverts à la période choisie.",
+ "un_jour": [
+  "Petit-déjeuner à Seven Shores.",
+  "Matinée au TheMuseum, puis visite du City of Waterloo Museum.",
+  "Déjeuner à Slices ou à Famoso, selon l'envie d'un sandwich ou d'une pizza.",
+  "Après-midi à la Canadian Clay and Glass Gallery, puis au Musée des sciences de la terre.",
+  "Dîner à Kypreos Restaurant, cuisine grecque et méditerranéenne."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au TheMuseum, visite du City of Waterloo Museum, puis dîner à Kachigua Junction.",
+  "jour 2 : visite de la Canadian Clay and Glass Gallery et du Musée des sciences de la terre, pause au Williams Coffee Pub, puis dîner à Kypreos Restaurant.",
+  "jour 3 : visite de la Kichener-Waterloo Art Gallery, petit-déjeuner à Seven Shores, puis dîner à La Guanaquita ou à Exclamation."
+ ],
+ "pour_qui": "Le voyageur curieux de musées variés et de cuisine internationale, qui aime flâner entre deux cafés sans chercher l'agitation d'une grande métropole.",
+ "date": "2026-12-18T20:39:33Z",
+ "modele": "claude-haiku-5-5"
+}

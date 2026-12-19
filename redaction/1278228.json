@@ -1,0 +1,42 @@
+{
+ "accroche": "Atarra est une ville indienne d'environ 46 000 habitants, qui se découvre à pied et au rythme de son quotidien. Les informations vérifiées sur elle étant peu nombreuses, ces conseils restent généraux et demandent à être complétés sur place.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à échelle humaine, qui permet de sortir des itinéraires balisés pour observer la vie quotidienne.",
+  "Un moyen de découvrir l'Inde au-delà des grandes métropoles, avec un rythme plus calme et plus local.",
+  "Une découverte sans programme figé : faute de repères précis, on apprend la ville en la parcourant et en interrogeant ses habitants.",
+  "Une étape utile pour mesurer la diversité du pays, dont Atarra n'est qu'une parmi de nombreuses villes."
+ ],
+ "conseils": [
+  "Vérifiez les informations pratiques (transports, hébergement, formalités) auprès de sources récentes, car ce guide ne dispose d'aucun détail vérifié sur la ville.",
+  "Prévoyez des espèces en roupies et des petites coupures, sans compter nécessairement sur la carte bancaire partout.",
+  "Demandez à votre hébergement de vous indiquer les repères et les moyens de transport locaux avant votre arrivée.",
+  "Apprenez quelques mots de hindi (bonjour, merci, combien) : ils facilitent les échanges en dehors des zones les plus fréquentées.",
+  "Gardez sur vous une copie de votre passeport et une adresse écrite en caractères locaux, pour pouvoir vous faire reconduire.",
+  "Pour vous orienter, demandez votre chemin à plusieurs personnes et recoupez les réponses avant de vous engager.",
+  "Couvrez-vous les épaules et les genoux dans les lieux de culte et les quartiers résidentiels, et déchaussez-vous là où c'est demandé.",
+  "Emportez de l'eau, une protection solaire et une batterie de téléphone chargée, avec les numéros utiles notés sur papier."
+ ],
+ "a_eviter": [
+  "Se fier à un guide non daté : les informations pratiques changent vite et peuvent être dépassées.",
+  "Partir sans solution de repli pour les transports, surtout en soirée.",
+  "Monter dans un véhicule sans avoir convenu du prix ou du trajet à l'avance.",
+  "Photographier des personnes ou des bâtiments sans avoir demandé l'accord.",
+  "Compter sur des services en anglais partout, en particulier hors du centre."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour Atarra : nous ne pouvons donc pas recommander une période précise. Avant de réserver, consultez des relevés météorologiques récents pour la région, et si vous voyagez en saison chaude, évitez les activités en plein air aux heures les plus chaudes.",
+ "un_jour": [
+  "Matin : marcher dans le centre-ville à pied pour repérer les axes principaux et les repères donnés par votre hébergement.",
+  "Fin de matinée : s'arrêter dans un marché ou une rue commerçante pour observer la vie quotidienne, en demandant la permission avant toute photo de personnes.",
+  "Midi : déjeuner dans un établissement fréquenté par les habitants, en privilégiant l'eau en bouteille scellée.",
+  "Après-midi : visiter un lieu de culte ou un édifice public ouvert au public, après avoir vérifié ses horaires sur place.",
+  "Fin de journée : rentrer avant la nuit avec un moyen de transport convenu à l'avance."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, et première marche dans le centre pour se repérer ; demander à l'hébergement les transports et les démarches utiles.",
+  "jour 2 : exploration des quartiers et des marchés à pied, avec pauses dans des lieux fréquentés par les habitants et visite d'un lieu de culte en respectant le code vestimentaire.",
+  "jour 3 : déplacement à la journée en dehors de la ville, selon les moyens de transport relevés sur place, en prévoyant un retour avant la nuit."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et à l'aise avec l'imprévu, qui cherche à découvrir une ville indienne loin des grands axes touristiques.",
+ "date": "2026-12-18T21:27:37Z",
+ "modele": "claude-haiku-5-5"
+}
