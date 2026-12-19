@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-19T12:42:56Z",
+ "date": "2026-12-19T18:14:33Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 250,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 259,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 104,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "ivaipora-br",
-  "yantarnyy-ru",
-  "vengola-kizhakkumbagam-in",
-  "bilqas-eg",
-  "curitiba-br",
-  "narrabundah-au",
-  "maipu-cl",
-  "port-moresby-pg"
+  "college-station-us",
+  "karimpur-in",
+  "bendigo-au",
+  "chelmsford-gb",
+  "itampolo-mg",
+  "buenos-aires-ar",
+  "kawasaki-jp",
+  "mwanza-tz"
  ],
  "problemes": [
   {
@@ -48,12 +48,18 @@
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Bouton qui ne fait rien",
+   "ou": "Mon carnet [ordinateur]",
+   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 2,
-  "a_surveiller": 2
+  "a_surveiller": 3
  }
 }
