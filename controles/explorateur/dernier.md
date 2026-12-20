@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 19/12/2026 19:16 UTC
+# Explorateur du site (téléphone et ordinateur) — 19/12/2026 23:59 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 0 sections repliables ouvertes, 245 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 100 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : zhongwei-cn, circoiscrizione-ii-it, rulenge-tz, dwaraka-tirumala-in, barra-mansa-br, agege-ng, port-au-prince-ht, colmeia-br
+Villes contrôlées : tijuana-mx, soweto-za, quilpue-cl, pembroke-pines-us, mascara-dz, carabanchel-es, willow-street-us, san-bernardo-del-tuyu-ar
 
 ## 🟠 À corriger (2)
 

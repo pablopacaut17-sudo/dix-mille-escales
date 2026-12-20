@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-19T19:16:12Z",
+ "date": "2026-12-19T23:59:18Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 0,
-  "boutons touchés": 245,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 100,
+  "onglets cliqués": 112,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "zhongwei-cn",
-  "circoiscrizione-ii-it",
-  "rulenge-tz",
-  "dwaraka-tirumala-in",
-  "barra-mansa-br",
-  "agege-ng",
-  "port-au-prince-ht",
-  "colmeia-br"
+  "tijuana-mx",
+  "soweto-za",
+  "quilpue-cl",
+  "pembroke-pines-us",
+  "mascara-dz",
+  "carabanchel-es",
+  "willow-street-us",
+  "san-bernardo-del-tuyu-ar"
  ],
  "problemes": [
   {
