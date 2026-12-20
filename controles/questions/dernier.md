@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 20/12/2026 13:16 UTC
+# Questions-réponses par ville — 20/12/2026 20:00 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, puebla-mx, bahia-blanca-ar, licheng-cn, trujillo-pe, longueuil-ca, arayat-ph, melbourne-au, port-gentil-ga, maryanovka-ru, santa-mariana-br
+Villes contrôlées : londres-gb, paris-fr, motozintla-de-mendoza-mx, ho-chi-minh-ville-vn, ulyanovsk-ru, voronezh-ru, rio-das-ostras-br, yingtan-cn, cordoba-ar, san-antonio-us, brisbane-au, bamusso-cm
 
 ✅ Aucun problème trouvé.
 

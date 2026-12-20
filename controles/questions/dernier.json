@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-20T13:16:32Z",
+ "date": "2026-12-20T20:00:57Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "puebla-mx",
-  "bahia-blanca-ar",
-  "licheng-cn",
-  "trujillo-pe",
-  "longueuil-ca",
-  "arayat-ph",
-  "melbourne-au",
-  "port-gentil-ga",
-  "maryanovka-ru",
-  "santa-mariana-br"
+  "londres-gb",
+  "paris-fr",
+  "motozintla-de-mendoza-mx",
+  "ho-chi-minh-ville-vn",
+  "ulyanovsk-ru",
+  "voronezh-ru",
+  "rio-das-ostras-br",
+  "yingtan-cn",
+  "cordoba-ar",
+  "san-antonio-us",
+  "brisbane-au",
+  "bamusso-cm"
  ],
  "problemes": [],
  "corrige": [],
