@@ -11,21 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-20T00:54:59Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : températures du mois",
-     "ou": "Independence (États-Unis, petite)",
-     "detail": "« Quel temps fait-il à Independence en décembre ? » : fiche -8.6 / -0.4 °C, réponse [5.0, -5.0]"
-    },
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : nombre d'habitants",
-     "ou": "Independence (États-Unis, petite)",
-     "detail": "réponse 123 011  fiche 6 028 → « Independence · États-Unis Independence compte 123 011 habitants (2020) ; elle se classe 5 320ᵉ ville du guide. Pas la réponse attendue ? ✨ D »"
-    }
-   ],
+   "date": "2026-12-20T05:59:36Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -34,6 +21,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-20T05:34:33Z",
- "nb_graves": 2
+ "date": "2026-12-20T05:59:36Z",
+ "nb_graves": 0
 }

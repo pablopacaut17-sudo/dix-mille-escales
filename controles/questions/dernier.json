@@ -1,66 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-20T00:54:59Z",
+ "date": "2026-12-20T05:59:36Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "independence-us-4861620",
-  "berlin-de",
-  "tuong-mai-vn",
-  "termas-de-rio-hondo-ar",
-  "santiago-de-los-caballeros-do",
-  "magamaga-ug",
-  "cairns-au",
-  "soweto-za",
-  "cachoeirinha-br-3468403",
-  "antsirabe-mg"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "bell-block-nz",
+  "johannesburg-za",
+  "pampanito-ve",
+  "taito-jp",
+  "blama-sl",
+  "alagoinhas-br",
+  "huaibei-cn",
+  "citlaltepec-mx",
+  "les-ulis-fr",
+  "yeongdong-kr"
  ],
- "problemes": [
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : températures du mois",
-   "ou": "Independence (États-Unis, petite)",
-   "detail": "« Quel temps fait-il à Independence en décembre ? » : fiche -8.6 / -0.4 °C, réponse [5.0, -5.0]"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Independence (États-Unis, petite)",
-   "detail": "la fiche donne ALO Waterloo Regional Airport → « Independence · États-Unis Aéroports les plus proches d’Independence : Kansas City International Airport (MCI), 35 km, international Columbia Regional Airport (C »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : nombre d'habitants",
-   "ou": "Independence (États-Unis, petite)",
-   "detail": "réponse 123 011  fiche 6 028 → « Independence · États-Unis Independence compte 123 011 habitants (2020) ; elle se classe 5 320ᵉ ville du guide. Pas la réponse attendue ? ✨ D »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Tương Mai (Viêt Nam, moyenne)",
-   "detail": "la fiche donne HAN Noi Bai International Airport → « Tương Mai · Viêt Nam En mai à Tương Mai : environ 31 °C l’après-midi et 24 °C la nuit, 230 mm de pluie en 19 jours. Les mois les plus agréables sont : janvier,  »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Cachoeirinha (Brésil, moyenne)",
-   "detail": "la fiche donne POA Porto Alegre-Salgado Filho International Airport → « Cachoeirinha · Brésil Aéroports les plus proches de Cachoeirinha : Congonhas–Deputado Freitas Nobre Airport (CGH), 19 km, international São Paulo/Guarulhos–Gove »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Antsirabe (Madagascar, moyenne)",
-   "detail": "« Que faire en 1 jour à Antsirabe ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
-  "grave": 2,
-  "a_corriger": 4,
+  "grave": 0,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
