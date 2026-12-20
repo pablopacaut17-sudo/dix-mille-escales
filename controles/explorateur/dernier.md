@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 20/12/2026 12:48 UTC
+# Explorateur du site (téléphone et ordinateur) — 20/12/2026 19:33 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
+Durée : 13 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 248 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : yaounde-cm, muzhucode-in, valencia-us, bayville-us-5108202, fortaleza-br, san-rafael-ar, nalinnes-be, yekaterinburg-ru
+Villes contrôlées : jequie-br, kestell-za, nepean-ca, melbourne-au, los-angeles-us, qarchak-ir, yantai-cn, pest-hu
 
 ## 🟠 À corriger (2)
 

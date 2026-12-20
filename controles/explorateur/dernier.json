@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-20T12:48:04Z",
+ "date": "2026-12-20T19:33:20Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 250,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 248,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 104,
+  "onglets cliqués": 110,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "yaounde-cm",
-  "muzhucode-in",
-  "valencia-us",
-  "bayville-us-5108202",
-  "fortaleza-br",
-  "san-rafael-ar",
-  "nalinnes-be",
-  "yekaterinburg-ru"
+  "jequie-br",
+  "kestell-za",
+  "nepean-ca",
+  "melbourne-au",
+  "los-angeles-us",
+  "qarchak-ir",
+  "yantai-cn",
+  "pest-hu"
  ],
  "problemes": [
   {
