@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-20T05:34:33Z",
+ "date": "2026-12-20T11:59:17Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 2,
-  "boutons touchés": 246,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
-  "onglets cliqués": 104,
-  "icônes « Chercher » touchées": 1,
+  "icônes « Chercher » touchées": 2,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "bell-block-nz",
-  "johannesburg-za",
-  "pampanito-ve",
-  "taito-jp",
-  "blama-sl",
-  "alagoinhas-br",
-  "huaibei-cn",
-  "citlaltepec-mx"
+  "melton-west-au",
+  "la-havane-cu",
+  "la-union-ar",
+  "santa-maria-chiquimula-gt",
+  "belo-horizonte-br",
+  "yautepec-mx",
+  "adelaide-au",
+  "bucarest-ro"
  ],
  "problemes": [
   {
@@ -38,10 +38,16 @@
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
-   "gravite": "a_surveiller",
-   "categorie": "Icône « Chercher » introuvable",
-   "ou": "Icône « Chercher » sur la fiche Bell Block [téléphone]",
-   "detail": "ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête"
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "La Havane (Cuba, grande) [téléphone]",
+   "detail": "la page dépasse de 149 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (576 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "La Havane (Cuba, grande) [téléphone]",
+   "detail": "onglet « À faire » : la page dépasse de 149 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (576 px)"
   },
   {
    "gravite": "a_corriger",
@@ -59,7 +65,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 3
+  "a_corriger": 4,
+  "a_surveiller": 2
  }
 }
