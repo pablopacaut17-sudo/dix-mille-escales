@@ -11,27 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-20T11:58:38Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : températures du mois",
-     "ou": "La Unión (Argentine, petite)",
-     "detail": "« Quel temps fait-il à La Unión en décembre ? » : fiche 15.4 / 29.9 °C, réponse [22.0, 12.0]"
-    },
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : monnaie",
-     "ou": "La Unión (Argentine, petite)",
-     "detail": "« Quelle monnaie utilise-t-on à La Unión ? » devrait citer ARS (peso argentin) → « San Marcos · Guatemala À San Marcos, on paie en quetzal guatémaltèque (GTQ). Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
-    },
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : nombre d'habitants",
-     "ou": "La Unión (Argentine, petite)",
-     "detail": "réponse 49 115  fiche 24 293 → « San Marcos · Guatemala San Marcos compte 49 115 habitants (2021) ; elle se classe 13 091ᵉ ville du guide. Pas la réponse attendue ? ✨ Demand »"
-    }
-   ],
+   "date": "2026-12-20T13:16:32Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -40,6 +21,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-20T12:48:04Z",
- "nb_graves": 3
+ "date": "2026-12-20T13:16:32Z",
+ "nb_graves": 0
 }
