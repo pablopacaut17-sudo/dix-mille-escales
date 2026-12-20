@@ -1,8 +1,8 @@
-# Cohérence des données — 20/12/2026 14:54 UTC
+# Cohérence des données — 20/12/2026 20:21 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8124 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8298 distances de lieux.
 
-Villes contrôlées : serang-id, berca-ro, san-rafael-ar, tinaco-ve, houston-us, durban-za, perth-au, portage-lakes-us, manzanillo-mx, port-moresby-pg, lira-ug, fukuoka-jp, chelyabinsk-ru, floridsdorf-at, bougara-dz, nangal-in, montevideo-uy, flemington-au, dharashiv-in, alcasser-es, sao-jose-br-3448742, sao-sepe-br, guadalajara-mx, maputo-mz, brisbane-au, ipis-cr, richmond-ca, central-coast-au, osogbo-ng, delhi-in, barcelone-es, sunderland-gb, el-abiodh-sidi-cheikh-dz, kampong-cham-kh, curitiba-br, maddington-au, naihati-in, audun-le-tiche-fr, cua-ve, livramento-br, ecatepec-de-morelos-mx, kinshasa-cd, melbourne-au, southgate-us-4173634, abbotsford-ca, lower-hutt-nz, bafoussam-cm, karaj-ir, voronezh-ru, caen-fr, maksenyit-et, srigobindpur-in, belem-br, coburg-north-au, queenstown-estate-sg, krasnoshchekovo-ru, puente-alto-cl, afonso-claudio-br, chicago-us, ouagadougou-bf, adelaide-au, roseland-us, odessa-us, wellington-nz, thies-sn, abou-dabi-ae, ufa-ru, sumy-ua, serowe-bw, goto-jp, santa-cruz-de-la-sierra-bo, eagleby-au, kushiro-jp, keuruu-fi, miraflores-pe, san-benito-abad-co, iztapalapa-mx, abuja-ng, sydney-au, la-habana-vieja-cu …
+Villes contrôlées : motozintla-de-mendoza-mx, antalya-tr, ulyanovsk-ru, londres-gb, rio-das-ostras-br, al-kut-iq, cordoba-ar, ciudad-juarez-mx, brisbane-au, bamusso-cm, bayswater-north-au, banga-ph-1727400, shubra-al-khaymah-eg, newcastle-au, anastacio-br, begoua-cf, carcare-it, ciudad-lazaro-cardenas-mx, richton-park-us, karachi-pk, pforzheim-de, kazan-ru, san-pedro-de-la-paz-cl, cai-lay-vn, campinas-br, san-antonio-us, perth-au, bitam-ga, bayswater-au, aish-maqam-in, kigali-rw, townsville-au, divisa-nova-br, kom-ombo-eg, berdsk-ru, amherst-us, hutchinson-us-5030977, dhanbad-in, tobolsk-ru, prague-cz, parauapebas-br, kangson-kp, sao-paulo-br, the-bronx-us, adelaide-au, sangmelima-cm, heidelberg-au, mazkeret-batya-il, dar-es-salaam-tz, ballarat-au, cabaceiras-br, atsiaman-gh, santa-margalida-es, cambridge-us, goshen-us, ho-chi-minh-ville-vn, kragujevac-rs, voronezh-ru, catia-la-mar-ve, johor-bahru-my, bogota-co, brooklyn-us, melbourne-au, shianda-ke, frankston-south-au, kafr-shams-sy, bamako-ml, logan-city-au, rorainopolis-br, tunduma-tz, ripley-gb, richmond-hill-ca, bells-corners-ca, suqian-cn, krasnogvargeisky-ru, minsk-by, ayacucho-pe, hai-ba-trung-vn, guayaquil-ec, gustavo-adolfo-madero-mx …
 
 ## 🟡 À surveiller (8)
 
@@ -15,8 +15,8 @@ Villes contrôlées : serang-id, berca-ro, san-rafael-ar, tinaco-ve, houston-us,
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Texte qui ne cite pas la ville (1)
-- **Buer (DE, buer-de)** : resume : « Gelsenkirchen (en allemand : /ˌɡɛlzn̩ˈkɪʁçn̩/, ? Écouter [Fiche]) est une ville allemande située dans le bassin de la Ruhr dans le Land de R… »
+### Lieu très loin de la ville (1)
+- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
