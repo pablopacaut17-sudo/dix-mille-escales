@@ -1,10 +1,10 @@
-# Cohérence des données — 20/12/2026 20:21 UTC
+# Cohérence des données — 20/12/2026 23:57 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8298 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7974 distances de lieux.
 
-Villes contrôlées : motozintla-de-mendoza-mx, antalya-tr, ulyanovsk-ru, londres-gb, rio-das-ostras-br, al-kut-iq, cordoba-ar, ciudad-juarez-mx, brisbane-au, bamusso-cm, bayswater-north-au, banga-ph-1727400, shubra-al-khaymah-eg, newcastle-au, anastacio-br, begoua-cf, carcare-it, ciudad-lazaro-cardenas-mx, richton-park-us, karachi-pk, pforzheim-de, kazan-ru, san-pedro-de-la-paz-cl, cai-lay-vn, campinas-br, san-antonio-us, perth-au, bitam-ga, bayswater-au, aish-maqam-in, kigali-rw, townsville-au, divisa-nova-br, kom-ombo-eg, berdsk-ru, amherst-us, hutchinson-us-5030977, dhanbad-in, tobolsk-ru, prague-cz, parauapebas-br, kangson-kp, sao-paulo-br, the-bronx-us, adelaide-au, sangmelima-cm, heidelberg-au, mazkeret-batya-il, dar-es-salaam-tz, ballarat-au, cabaceiras-br, atsiaman-gh, santa-margalida-es, cambridge-us, goshen-us, ho-chi-minh-ville-vn, kragujevac-rs, voronezh-ru, catia-la-mar-ve, johor-bahru-my, bogota-co, brooklyn-us, melbourne-au, shianda-ke, frankston-south-au, kafr-shams-sy, bamako-ml, logan-city-au, rorainopolis-br, tunduma-tz, ripley-gb, richmond-hill-ca, bells-corners-ca, suqian-cn, krasnogvargeisky-ru, minsk-by, ayacucho-pe, hai-ba-trung-vn, guayaquil-ec, gustavo-adolfo-madero-mx …
+Villes contrôlées : christchurch-nz, ilorin-ng, goiania-br, mopti-ml, leon-de-los-aldama-mx, ufa-ru, tinyahuarco-pe, envigado-co, auckland-nz, essendon-au, mchenry-us, alanganallur-in, uzhur-ru, kabalo-cd, saguenay-ca, corum-tr, doncaster-gb, chattogram-bd, canberra-au, kano-ng, callao-pe, malanje-ao, fort-worth-us, budapest-hu, ouro-verde-do-oeste-br, cabimas-ve, sydney-au, fairy-meadow-au, antunez-mx, loisinga-in, zemst-be, qillin-eg, miguel-hidalgo-mx, kelar-iq, retiro-es, fuzhou-cn, toowoomba-au, antananarivo-mg, barranquilla-co, arish-eg, merida-mx, omsk-ru, anna-regina-gy, franca-br, brisbane-au, green-bay-nz, fitchburg-us-5253219, hajira-pk, soria-es, zoar-za, pasadena-us, pasir-mas-my, ryazan-ru, saitama-jp, central-coast-au, mwanza-tz, cordoba-ar, bauchi-ng, santiago-de-los-caballeros-do, birmingham-gb, ninhue-cl, vina-del-mar-cl, melbourne-au, oamaru-nz, la-esperanza-hn, yangiobod-uz, calarasi-ro, itekeng-za, mcallen-us, rohini-in, tomsk-ru, bengaluru-in, hamilton-nz, kumasi-gh, guayaquil-ec, katabi-ug, toronto-ca, milan-it, presidente-sarney-br, trindade-br …
 
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (7)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -14,9 +14,6 @@ Villes contrôlées : motozintla-de-mendoza-mx, antalya-tr, ulyanovsk-ru, londre
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
-
-### Lieu très loin de la ville (1)
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
