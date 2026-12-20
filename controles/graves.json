@@ -11,8 +11,15 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-20T05:59:36Z",
-   "graves": [],
+   "date": "2026-12-20T06:16:01Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : monnaie",
+     "ou": "Mai (Kenya, petite)",
+     "detail": "« Quelle monnaie utilise-t-on à Mai ? » devrait citer KES (shilling kényan) → « Mangochi · Malawi À Mangochi, on paie en kwacha malawite (MWK). Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +28,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-20T05:59:36Z",
- "nb_graves": 0
+ "date": "2026-12-20T06:16:01Z",
+ "nb_graves": 1
 }
