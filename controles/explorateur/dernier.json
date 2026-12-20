@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-19T23:59:18Z",
+ "date": "2026-12-20T05:34:33Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 252,
+  "sections repliables ouvertes": 2,
+  "boutons touchés": 246,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
-  "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 104,
+  "icônes « Chercher » touchées": 1,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "tijuana-mx",
-  "soweto-za",
-  "quilpue-cl",
-  "pembroke-pines-us",
-  "mascara-dz",
-  "carabanchel-es",
-  "willow-street-us",
-  "san-bernardo-del-tuyu-ar"
+  "bell-block-nz",
+  "johannesburg-za",
+  "pampanito-ve",
+  "taito-jp",
+  "blama-sl",
+  "alagoinhas-br",
+  "huaibei-cn",
+  "citlaltepec-mx"
  ],
  "problemes": [
   {
@@ -36,6 +36,12 @@
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [téléphone]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Icône « Chercher » introuvable",
+   "ou": "Icône « Chercher » sur la fiche Bell Block [téléphone]",
+   "detail": "ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête"
   },
   {
    "gravite": "a_corriger",
@@ -54,6 +60,6 @@
  "totaux": {
   "grave": 0,
   "a_corriger": 2,
-  "a_surveiller": 2
+  "a_surveiller": 3
  }
 }

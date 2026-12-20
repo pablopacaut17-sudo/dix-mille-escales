@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 19/12/2026 23:59 UTC
+# Explorateur du site (téléphone et ordinateur) — 20/12/2026 05:34 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 2 sections repliables ouvertes, 246 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 104 onglets cliqués, 1 icônes « Chercher » touchées, 250 liens internes vérifiés.
 
-Villes contrôlées : tijuana-mx, soweto-za, quilpue-cl, pembroke-pines-us, mascara-dz, carabanchel-es, willow-street-us, san-bernardo-del-tuyu-ar
+Villes contrôlées : bell-block-nz, johannesburg-za, pampanito-ve, taito-jp, blama-sl, alagoinhas-br, huaibei-cn, citlaltepec-mx
 
 ## 🟠 À corriger (2)
 
@@ -10,11 +10,14 @@ Villes contrôlées : tijuana-mx, soweto-za, quilpue-cl, pembroke-pines-us, masc
 - **Accueil [téléphone]** : Console : Failed to load resource: the server responded with a status of 502 ()
 - **Accueil [ordinateur]** : Console : Failed to load resource: the server responded with a status of 502 ()
 
-## 🟡 À surveiller (2)
+## 🟡 À surveiller (3)
 
 ### Fichier introuvable (requête en échec) (2)
 - **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
+
+### Icône « Chercher » introuvable (1)
+- **Icône « Chercher » sur la fiche Bell Block [téléphone]** : ni #bb-chercher ni bouton « Chercher » visible dans l'en-tête
 
 ## Notes
 
