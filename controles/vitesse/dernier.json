@@ -1,36 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-19T20:25:38Z",
+ "date": "2026-12-20T10:59:47Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "kimpese-cd",
-  "botany-downs-nz",
-  "tegucigalpa-hn",
-  "tijuana-mx",
-  "velikiy-novgorod-ru",
-  "calderara-di-reno-it"
+  "melbourne-au",
+  "houyu-cn",
+  "kirkuk-iq",
+  "puerto-pilon-pa",
+  "central-coast-au",
+  "mulhouse-fr"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Kimpese (petite)",
-   "detail": "2 889 Ko transférés (37 requêtes)  au-delà de 2500 Ko"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Velikiy Novgorod (moyenne)",
-   "detail": "3 258 Ko transférés (34 requêtes)  au-delà de 2500 Ko"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
