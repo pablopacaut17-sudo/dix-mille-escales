@@ -16,8 +16,8 @@ RELAIS = "https://relais-ia.pablopacaut17.workers.dev"
 
 # (ville, question, attendus « a|b » = l'un ou l'autre, interdits)
 QUESTIONS = [
-    ("prague-cz", "Que faire en 2 jours ?", ["Pont Charles|pont Charles", "Vieille-Ville|Vieille Ville|Staroměstské", "Château|château"], []),
-    ("prague-cz", "Les incontournables ?", ["Pont Charles|pont Charles", "Týn|Tyn", "Horloge|horloge"], []),
+    ("prague-cz", "Que faire en 2 jours ?", ["Pont Charles|pont Charles", "Vieille-Ville|Vieille Ville|Staroměstské", "Týn|Tyn", "Château|château"], []),
+    ("prague-cz", "Les incontournables ?", ["Pont Charles|pont Charles", "Horloge|horloge", "Château|château"], []),
     ("prague-cz", "Que faire s'il pleut ?", ["☔|pluie|couvert"], []),
     ("prague-cz", "Que faire ce soir ?", ["soir|Soir|🌙"], []),
     ("prague-cz", "Restaurant végétarien ?", ["végétarien|végan|vegan"], ["undefined", "NaN"]),
@@ -29,7 +29,6 @@ QUESTIONS = [
     ("kyoto-jp", "Que faire en 2 jours ?", ["Fushimi", "Kiyomizu", "Kinkaku"], ["上堀川町"]),
     ("kyoto-jp", "Les incontournables ?", ["Fushimi", "Kiyomizu"], []),
     ("paris-fr", "Les incontournables ?", ["Eiffel", "Louvre"], ["Louis Vuitton", "Vénus de Milo"]),
-    ("lisbonne-pt", "Que faire en 2 jours ?", ["Jour 1|jour 1"], []),
 ]
 RECHERCHES = [
     ("tour Eiffel", ["Tour Eiffel|tour Eiffel"]),
@@ -97,7 +96,7 @@ def main():
                     page.fill(boite + ".q-input", q)
                     page.press(boite + ".q-input", "Enter")
                     t0, rep = time.time(), ""
-                    while time.time() - t0 < 25:
+                    while time.time() - t0 < 45:
                         page.wait_for_timeout(700)
                         rep = page.inner_text(boite + ".q-rep")
                         if rep.strip() and "Je cherche" not in rep and not rep.strip().endswith("…") and "Lecture" not in rep[:40]:

@@ -1147,6 +1147,11 @@ def ajouter_incontournables(v, rubs):
             par_q.setdefault(q, []).append(x)
     lieux[:] = garde
 
+    global PAYS_LANGUES
+    if PAYS_LANGUES is None:
+        PAYS_LANGUES = {k: x.get("langues") or [] for k, x in (lire("pays.json", {}) or {}).items()}
+    francophone = "français" in PAYS_LANGUES.get(v.get("pays"), ["français"])
+
     def nrm(t):
         import unicodedata
         t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
@@ -1174,6 +1179,11 @@ def ajouter_incontournables(v, rubs):
                 if x.get("rubrique") == "voir" and re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff]", x.get("nom", "")) \
                         and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff]", nom):
                     x["nom_local"], x["nom"] = x["nom"], nom  # 金閣寺 → « Kinkaku-ji » (nom français ou anglais de Wikidata)
+                elif x.get("rubrique") == "voir" and not francophone and n >= 20 and nom and nom[:1] and not re.match(r"^Q\d+$", nom) \
+                        and not x.get("nom_local") and not (set(nrm(nom).split()) & set(nrm(x.get("nom")).split()) - _PETITS_MOTS):  # aucun mot commun : nom local
+                    # 21/12/2026 : « Matka Boží před Týnem » → « Église de Notre-Dame de Týn » (nom français de Wikidata, lieux très
+                    # connus des pays non francophones ; le nom local reste affiché à côté)
+                    x["nom_local"], x["nom"] = x["nom"], nom[:1].upper() + nom[1:]
             continue
         n_ = nrm(nom)
         proche = next((x for x in voir if nrm(x.get("nom")) == n_ and dist((lat, lon), (x["lat"], x["lon"])) < 0.3), None)
@@ -1207,6 +1217,8 @@ def _oeuvres_au_musee(res):
                                    any(m[4] >= x[4] and abs(m[2] - x[2]) < 0.00135 and abs(m[3] - x[3]) < 0.0019 for m in musees))]
 
 
+_PETITS_MOTS = {"de", "la", "le", "les", "du", "des", "d", "l", "et", "a", "en"}
+PAYS_LANGUES = None  # code pays → langues (data/pays.json), pour les noms français des incontournables (21/12/2026)
 CTX_INCONT = [0, 0]  # villes complétées, lieux ajoutés (bilan du build)
 SPEC_LOCALES = None  # grille 1° × 1° des plats et boissons à lieu d'origine connu (robot_specialites.py, « locales »)
 
@@ -2881,7 +2893,7 @@ def page_ville(v, ctx):
     if tous:
         cles = ("nom", "type", "rubrique", "adresse", "horaires", "cuisine", "etoiles", "payant", "site", "telephone",
                 "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "n", "urgences",
-                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis", "vege", "chiens")  # vege, chiens : 15/12/2026
+                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis", "vege", "chiens", "nom_local")  # vege, chiens : 15/12/2026 ; nom_local : 21/12/2026
         export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -(notoriete(f) if f["rubrique"] == "voir" else 0), -f["infos"], f["nom"]))]
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)
         plafond_voir = {"phare": 600, "intermediaire": 80, "autre": 25}[v["niveau"]]  # lieux à voir : de quoi composer 2 à 3 jours d'itinéraires (14/12/2026)

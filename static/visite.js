@@ -128,8 +128,10 @@
       var g = null;
       // 15/12/2026 (Grand chantier) : jusqu'à 200 m pour deux lieux de même famille (Kinkaku-ji et « Pavillon d'Or » à 150 m,
       // deux objets Wikidata pour un même temple ; deux églises d'une même place)
-      for (var i = 0; i < gardes.length && !g; i++) if (!gardes[i]._q && !f._q && (km(gardes[i], f) < 0.1 || (km(gardes[i], f) < 0.2 && (famille(gardes[i]) === famille(f) || ((gardes[i].n || 0) >= 20 && !((f.n || 0) >= 12)))))) g = gardes[i];
-      if (g) { if (f._note >= 22 && famille(f) !== 'memorial' && (g._aussi = g._aussi || []).length < 3) g._aussi.push(f.nom); return; }
+      for (var i = 0; i < gardes.length && !g; i++) if (!gardes[i]._q && !f._q && (km(gardes[i], f) < 0.1 || (km(gardes[i], f) < 0.2 && (famille(gardes[i]) === famille(f) || ((gardes[i].n || 0) >= 20 && (gardes[i].n || 0) >= (f.n || 0)))))) g = gardes[i];
+      // 21/12/2026 : un lieu très connu à moins de 200 m d'un plus connu encore (Notre-Dame de Týn à 160 m de l'Horloge, sur la
+      // place de la Vieille-Ville) était une étape à part… souvent écartée du programme : il est désormais « sur place aussi »
+      if (g) { if ((f._note >= 22 || (f.n || 0) >= 20) && famille(f) !== 'memorial' && (g._aussi = g._aussi || []).length < 4) g._aussi.push(f.nom); return; }
       gardes.push(f);
     });
     (V.ctx[cle] = V.ctx[cle] || {}).cand = gardes;
