@@ -75,7 +75,10 @@ def main():
             page.on("pageerror", lambda e: erreurs.append("JS : " + str(e)[:200]))
             app = "téléphone" if mobile else "ordinateur"
             for slug, attendus in PAGES:
-                page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000)
+                try:
+                    page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000)
+                except Exception as e:
+                    lignes.append(f"❌ [{app}] page {slug} : {str(e)[:120]}"); mauvais += 1; continue
                 page.wait_for_timeout(2500)
                 t = page.evaluate("document.body.textContent")
                 m, _ = ok(t, attendus, [])
@@ -86,6 +89,7 @@ def main():
                     lignes.append(f"❌ [{app}] page {slug} : défilement horizontal")
             if mobile:
                 for slug, q, att, interdits in QUESTIONS:
+                  try:
                     page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000)
                     page.wait_for_selector(".q-input", timeout=20000, state="attached")
                     boite = "#questions " if page.locator("#questions .q-input").count() else ""
@@ -105,6 +109,9 @@ def main():
                     bons, mauvais = (bons + 1, mauvais) if bon else (bons, mauvais + 1)
                     lignes.append(f"{'✅' if bon else '❌'} {slug} « {q} »" + (f" manque {m}" if m else "") + (f" interdit {tr}" if tr else "")
                                   + " → " + " ".join(rep.split())[:420])
+                  except Exception as e:
+                    mauvais += 1
+                    lignes.append(f"❌ {slug} « {q} » : {str(e).splitlines()[0][:160]}")
                 page.goto(SITE, wait_until="domcontentloaded", timeout=60000)
                 page.wait_for_timeout(2500)
                 for q, att in RECHERCHES:
