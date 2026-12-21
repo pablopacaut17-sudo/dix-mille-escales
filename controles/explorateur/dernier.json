@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-21T00:19:12Z",
+ "date": "2026-12-21T00:41:29Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
+  "sections repliables ouvertes": 0,
   "boutons touchés": 247,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 102,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "medellin-co",
-  "olgiate-molgora-it",
-  "rouiba-dz",
-  "totoras-ar",
-  "san-justo-ar",
-  "inverloch-au",
-  "voi-ke",
-  "brisbane-au"
+  "valencia-ve",
+  "scordia-it",
+  "maseru-ls",
+  "sao-joao-do-paraiso-br-6318462",
+  "nova-serrana-br",
+  "otumoetai-nz",
+  "kirumba-cd",
+  "sydney-au"
  ],
  "problemes": [
   {
@@ -32,12 +32,6 @@
    "detail": "Console : Failed to load resource: the server responded with a status of 502 ()"
   },
   {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [téléphone]",
@@ -46,8 +40,50 @@
   {
    "gravite": "a_corriger",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "503 https://pablopacaut17-sudo.github.io/dix-mille-escales/static/celebres/ne.json.gz"
+   "ou": "São João do Paraíso (Brésil, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/kirumba-cd/lieux.json.gz"
   },
   {
    "gravite": "a_corriger",
@@ -60,12 +96,60 @@
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "São João do Paraíso (Brésil, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/sao-joao-do-paraiso-br-6318462/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/kirumba-cd/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Kirumba (Congo-Kinshasa, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/kirumba-cd/lieux.json.gz"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
-  "a_surveiller": 2
+  "a_corriger": 10,
+  "a_surveiller": 10
  }
 }
