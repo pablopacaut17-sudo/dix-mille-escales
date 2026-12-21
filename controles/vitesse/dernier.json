@@ -1,23 +1,30 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-20T20:38:15Z",
+ "date": "2026-12-21T13:24:26Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "motozintla-de-mendoza-mx",
-  "ho-chi-minh-ville-vn",
-  "ulyanovsk-ru",
-  "londres-gb",
-  "rio-das-ostras-br",
-  "yingtan-cn"
+  "saitama-jp",
+  "gustavo-adolfo-madero-mx",
+  "fangchenggang-cn",
+  "leiden-nl",
+  "brisbane-au",
+  "lisala-cd"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Page trop lourde sur téléphone",
+   "ou": "Lisala (moyenne)",
+   "detail": "2 832 Ko transférés (36 requêtes)  au-delà de 2500 Ko"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
