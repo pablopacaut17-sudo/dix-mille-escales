@@ -1,19 +1,12 @@
-# Explorateur du site (téléphone et ordinateur) — 21/12/2026 16:00 UTC
+# Explorateur du site (téléphone et ordinateur) — 21/12/2026 20:30 UTC
 
-Durée : 13 min. Vérifié : 24 pages visitées, 14 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
+Durée : 13 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 251 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : morayfield-au, perth-au, the-bronx-us, santa-marta-co, abidjan-ci, barquisimeto-ve, wendell-us, dongling-cn
+Villes contrôlées : cilegon-id, gqeberha-za, phoenix-us, dunedin-nz, rangoun-mm, omoa-hn, amsterdam-west-nl, vitali-ph
 
-## 🟠 À corriger (2)
+## 🟡 À surveiller (1)
 
-### Erreur JavaScript ou console (2)
-- **Accueil [téléphone]** : Console : Failed to load resource: the server responded with a status of 502 ()
-- **Accueil [ordinateur]** : Console : Failed to load resource: the server responded with a status of 502 ()
-
-## 🟡 À surveiller (2)
-
-### Fichier introuvable (requête en échec) (2)
-- **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
+### Fichier introuvable (requête en échec) (1)
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 
 ## Notes

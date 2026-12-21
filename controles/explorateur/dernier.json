@@ -1,48 +1,30 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-21T16:00:29Z",
+ "date": "2026-12-21T20:30:31Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 14,
-  "boutons touchés": 250,
+  "sections repliables ouvertes": 8,
+  "boutons touchés": 251,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 104,
+  "onglets cliqués": 110,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "morayfield-au",
-  "perth-au",
-  "the-bronx-us",
-  "santa-marta-co",
-  "abidjan-ci",
-  "barquisimeto-ve",
-  "wendell-us",
-  "dongling-cn"
+  "cilegon-id",
+  "gqeberha-za",
+  "phoenix-us",
+  "dunedin-nz",
+  "rangoun-mm",
+  "omoa-hn",
+  "amsterdam-west-nl",
+  "vitali-ph"
  ],
  "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 502 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [ordinateur]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 502 ()"
-  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
@@ -53,7 +35,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 2
+  "a_corriger": 0,
+  "a_surveiller": 1
  }
 }
