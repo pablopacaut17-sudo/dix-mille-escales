@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 21/12/2026 06:07 UTC
+# Explorateur du site (téléphone et ordinateur) — 21/12/2026 11:08 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 256 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
+Durée : 15 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 251 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : oslo-no, auckland-nz, irapuato-mx, tauranga-nz, palmeira-d-oeste-br, west-end-nz, karlsruhe-de, maieru-ro
+Villes contrôlées : dobrada-br, north-shore-nz, burry-port-gb, robbah-dz, narasaraopet-in, port-gentil-ga, lagos-ng, hambourg-de
 
 ## 🟠 À corriger (2)
 
@@ -10,14 +10,11 @@ Villes contrôlées : oslo-no, auckland-nz, irapuato-mx, tauranga-nz, palmeira-d
 - **Accueil [téléphone]** : Console : Failed to load resource: the server responded with a status of 502 ()
 - **Accueil [ordinateur]** : Console : Failed to load resource: the server responded with a status of 502 ()
 
-## 🟡 À surveiller (3)
+## 🟡 À surveiller (2)
 
 ### Fichier introuvable (requête en échec) (2)
 - **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
-
-### Bouton qui ne fait rien (1)
-- **Mon carnet [ordinateur]** : « Exporter mon carnet » touché : rien ne change sur la page
 
 ## Notes
 
