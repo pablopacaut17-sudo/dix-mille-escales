@@ -11,8 +11,21 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-20T20:00:57Z",
-   "graves": [],
+   "date": "2026-12-21T01:14:28Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : monnaie",
+     "ou": "Khorol’ (Russie, petite)",
+     "detail": "« Quelle monnaie utilise-t-on à Khorol’ ? » devrait citer RUB (rouble russe) → « Khorol · Ukraine À Khorol, on paie en hryvnia ukrainienne (UAH). Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
+    },
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : distance depuis Paris",
+     "ou": "Khorol’ (Russie, petite)",
+     "detail": "à vol d'oiseau ≈ 8 550 km  réponse [2228.0  820.0] → « Paris · Khorol Distance à vol d’oiseau entre Paris et Khorol : 2 228 km. En avion  un vol direct dure environ 3 h 15 (estimation à 820 km/h  »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +34,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-21T00:41:29Z",
- "nb_graves": 0
+ "date": "2026-12-21T01:14:28Z",
+ "nb_graves": 2
 }
