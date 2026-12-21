@@ -764,5 +764,15 @@
   "contient": [
    "chiens"
   ]
+ },
+ {
+  "q": "Réserves naturelles près de Prague",
+  "contient": [
+   "Prague",
+   "réserve"
+  ],
+  "interdit": [
+   "Villanueva"
+  ]
  }
 ]

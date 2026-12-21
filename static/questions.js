@@ -248,6 +248,7 @@
   var CLES = { ha: 'hauteur', lo: 'longueur', su: 'superficie', la: 'largeur', al: 'altitude', vi: 'visiteurs_an', va: 'visiteurs_annee', cr: 'creation', ou: 'ouverture', ar: 'architecte', fr: 'frequentation', fa: 'frequentation_annee', ca: 'capacite' };
   var celebresCache = {};
   var GENERIQUES = { avenue: 1, rue: 1, boulevard: 1, place: 1, quai: 1, parc: 1, jardin: 1, jardins: 1, square: 1, cours: 1, esplanade: 1 };
+  var GENERIQUES = /^(the|restaurants?|resto|cafes?|bars?|hotels?|reserves?|naturelles?|naturels?|nationale?s?|parcs?|jardins?|musees?|museum|eglises?|places?|plages?|marches?|gares?|ports?|ponts?|tours?|vegetariens?|vegans?|chiens?|pas|cher|centre|vieille|ville|old|town|new|grand|grande|petit|petite|bon|bonne|maison|chez)$/;
   function motsLieu(t) { return norm(t).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(function (m) { return m && !LIENS[m]; }); }
   function chercherCelebre(q, vc) {
     // 15/12/2026 (robot Questions-réponses : Katmandou, Lille) : « quel est l'aéroport / la gare la plus proche de X ? » demande
@@ -1594,6 +1595,11 @@
         // « Quelle monnaie à Papeete ? » n'est pas le théâtre de « La Monnaie » à Bruxelles (chasseur d'erreurs, 01/12/2026)
         // … sauf si la ville citée porte le même nom (homonymes : « Verbolten à Williamsburg », robot testeur 02/12/2026)
         if (cel && vc && vc[1] !== cel[1] && motsLieu(cel[0]).length < 2 && norm(vc[0]) !== norm(cel[2])) cel = null;
+        // 21/12/2026 (vérification en ligne) : dans la fiche de Prague, « Restaurant végétarien ? » ouvrait « The restaurant » de
+        // Kingston et « Réserves naturelles près de Prague ? » une « Réserve naturelle » de Villanueva : un lieu d'une autre ville
+        // dont le nom n'est fait que de mots courants n'est pas la réponse
+        var villeCible = vc ? vc[1] : villePage;
+        if (cel && villeCible && cel[1] !== villeCible && !motsLieu(cel[0]).some(function (m) { return m.length > 2 && !GENERIQUES.test(m); })) cel = null;
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;

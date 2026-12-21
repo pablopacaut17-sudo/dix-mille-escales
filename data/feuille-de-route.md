@@ -10,12 +10,12 @@
 
 ## [ ] **Urgent** : recherche universelle — demande de Pablo du 14/12
 Fait le 15/12 (matin, poussé l'après-midi) : static/recherche.js derrière l'icône « Chercher », la recherche de l'accueil, les boîtes à questions, la recherche dans la fiche et les filtres (voir le journal). Reste :
-- [ ] Vérifier sur le site EN LIGNE (github.io n'était pas joignable depuis la tâche) : premier passage du robot de contrôle avec tests/recherches.json (24 recherches témoins) et des 4 nouvelles questions fixes.
-- [ ] Lieux célèbres dans les suggestions : vérifier en ligne (l'index static/celebres/ était vide dans le rendu de test) que « tour Eiffel », « Colisée », « Sagrada » proposent bien le lieu.
+- [x] *(21/12/2026 : vérifié en ligne, voir « itinéraires » ; robots de contrôle relancés)* Vérifier sur le site EN LIGNE (github.io n'était pas joignable depuis la tâche) : premier passage du robot de contrôle avec tests/recherches.json (24 recherches témoins) et des 4 nouvelles questions fixes.
+- [x] *(21/12/2026 : en ligne, « tour Eiffel » → Tour Eiffel (Paris), « Colisée » → Rome, « Sagrada » → Sagrada Família (Barcelone))* Lieux célèbres dans les suggestions : vérifier en ligne (l'index static/celebres/ était vide dans le rendu de test) que « tour Eiffel », « Colisée », « Sagrada » proposent bien le lieu.
 - [ ] Plats : la liste fixe compte ≈ 110 plats ; au-delà, « Dans les textes du guide ». Idée : indexer aussi la cuisine (champ « cuisine ») des restaurants des lieux, par ville.
 - [x] Questions générales sans ville : renvoi vers premier-voyage/, preparer/, assurance/ (fait le 15/12 après-midi). Reste : réponses rédigées courtes dans static/reponses.json pour les plus fréquentes (décalage horaire, liquides en cabine, eSIM).
 - [x] Pages Pays : ancres #pays-visa, #pays-monnaie, #pays-securite, #pays-langue (fait le 15/12 après-midi).
-- [ ] Fiches : vérifier en ligne que « Ville › Où manger / Où dormir » ouvre bien l'onglet sur les grandes fiches (les fiches de test sans lieux n'ont pas ces onglets).
+- [x] *(21/12/2026 : en ligne, « manger Londres » → Londres › Où manger → onglet Manger ouvert)* Fiches : vérifier en ligne que « Ville › Où manger / Où dormir » ouvre bien l'onglet sur les grandes fiches (les fiches de test sans lieux n'ont pas ces onglets).
 - [ ] Cotes & Routes : même recherche universelle (autre dépôt, non touché ici).
 
 ## [ ] **Urgent** : itinéraires, cartes, rayon autour de l'hébergement, manger — demande de Pablo du 14/12
@@ -26,7 +26,7 @@ boîte à questions et en tête des onglets « À faire » et « Autour » ; bui
 robot_specialites.py ; robot_osm VERSION_FILTRES 7 (églises, ponts, places notables). Relance de 6 h 45 : robot Notoriété, itinéraire
 d'une journée depuis l'hébergement, horaires en français. Séance du soir (15/12) : ouvert/fermé maintenant, stations entre étapes éloignées,
 étapes voisines réunies, versions pluie et enfants. Reste (séances Amélioration du lundi et du jeudi, dans l'ordre) :
-- [ ] Vérifier EN LIGNE après la publication (Prague, Paris, Kyoto, Sarlat, Biarritz) : « que faire en 2 jours à Prague » (doit
+- [x] *(21/12/2026, vérifié EN LIGNE par robots/verif_en_ligne.py depuis GitHub, 23 bons sur 26 : Prague 2 jours = Château, Pont Charles, Horloge + place de la Vieille-Ville + Notre-Dame de Týn « sur place aussi » ; Kyoto 2 jours et incontournables = Kinkaku-ji, Kiyomizu-dera, Fushimi Inari ; pluie, soir, pas cher, chiens, spécialités OK ; recherche « tour Eiffel », « Colisée », « Sagrada », « paella », « manger Londres » → onglet Manger OK. Corrigés après : « Restaurant végétarien ? » et « Réserves naturelles ? » ouvraient un lieu célèbre d'une autre ville au nom générique ; Vénus de Milo encore dans les incontournables de Paris jusqu'à la recopie horaire du deuxième espace)* Vérifier EN LIGNE après la publication (Prague, Paris, Kyoto, Sarlat, Biarritz) : « que faire en 2 jours à Prague » (doit
   donner Horloge, Château, Pont Charles, Cathédrale Saint-Guy…), carte qui s'ouvre (jsdelivr + tile.openstreetmap.org), aucune erreur console.
 - [ ] Lancer le groupe « base » (Run workflow, groupes = base) puis vérifier journal/specialites.json (donnees-base) : attendu ≈ 150 pays ;
   si la requête « plats » (P31/P279* Q746549) expire, la découper (une requête par continent ou seuil de sitelinks plus haut).
