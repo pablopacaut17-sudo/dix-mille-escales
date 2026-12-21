@@ -1,15 +1,15 @@
-# Cohérence des données — 21/12/2026 06:30 UTC
+# Cohérence des données — 21/12/2026 15:59 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8305 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8160 distances de lieux.
 
-Villes contrôlées : voronezh-ru, auckland-nz, buenavista-mx, newcastle-au, puerto-tejada-co, lincoln-nz, wakefield-gb, mutsalaul-ru, breguiagui-ci, malden-us, ras-bayrut-lb, recife-br, cazenga-ao, salto-br, giza-eg, manhattan-us, tacheng-cn, nomimachi-jp, rostov-on-don-ru, sydney-au, colorado-springs-us, bendigo-au, coroados-br, bondi-beach-au, lida-by, novovolynsk-ua, devon-za, gateway-us, yiwu-cn, salvador-br, mbanza-ngungu-cd, indaiatuba-br, johannesburg-za, brooklyn-us, al-jubayl-sa, omigawa-jp, saint-petersbourg-ru, brisbane-au, el-paso-us, dunedin-nz, la-union-co-3676934, edgeworth-au, reading-gb, garwolin-pl, quibala-ao, mayo-us, qingdao-cn, brasilia-br, luena-ao, vitoria-de-santo-antao-br, kumasi-gh, santo-domingo-do, victoria-hk, kothakota-in, budapest-hu, melbourne-au, santa-ana-sv, geelong-au, chopinzinho-br, beckenham-au, troparevo-ru, grabovo-ru, sinazongwe-zm, meadow-lakes-us, zhu-cheng-city-cn, goiania-br, al-ajaylat-ly, guadalajara-de-buga-co, kampala-ug, monterrey-mx, bilaspur-in, farkhor-tj, varsovie-pl, adelaide-au, saanich-ca, sunshine-coast-au, baia-formosa-br, duncraig-au, melitopol-ua, piekary-slaskie-pl …
+Villes contrôlées : la-havane-cu, bonn-de, les-coteaux-ca, freguesia-do-o-br, kobenni-mr, gingelom-be, taree-au, montevideo-uy, chamkhaleh-ir, matola-mz, nuevo-laredo-mx, itajuba-br, bendigo-au, peshawar-pk, anjo-jp, kharkiv-ua, auckland-nz, bakwa-cd, ciudad-juarez-mx, brovary-ua, humewood-cedarvale-ca, maturin-ve, luanda-ke-188714, shotts-gb, wishart-au, sao-paulo-br, dighomi-ge, mombasa-ke, concord-us, reduto-br, wollongong-au, gujranwala-pk, takamatsu-jp, madrid-es, brisbane-au, el-obeid-sd, toronto-ca, gdansk-pl, crest-hill-us, araruama-br, kouande-bj, ruzayevka-ru, glenroy-au, arequipa-pe, shirhatti-in, rabat-ma, chilliwack-ca, presidente-franco-py, mandurah-au, xiangyang-cn, yavatmal-in, minsk-by, sydney-au, sukrah-tn, tijuana-mx, volgodonsk-ru, sabana-grande-pr, ibague-co, koulamoutou-ga, slavutych-ua, caulfield-south-au, valencia-ve, mrgashat-am, niamey-ne, honolulu-us, puente-viru-pe, central-coast-au, kaifeng-cn, al-kharj-sa, volgograd-ru, melbourne-au, birnin-kebbi-ng, merida-mx, tilburg-nl, buda-us, itabaiana-br, hayk-et, tonneins-fr, bardon-au, belem-br …
 
 ## 🟠 À corriger (1)
 
-### Texte rédigé qui parle d'une autre ville (1)
-- **Ra’s Bayrūt (LB, ras-bayrut-lb)** : l'accroche ne cite pas Ra’s Bayrūt : « Beyrouth, ville de plus de 1,2 million d'habitants, réunit en quelques quartiers des vestiges romains, des églises et mosquées, des musées et une scène de galer… »
+### Texte suspect dans les données (1)
+- **Takamatsu (JP, takamatsu-jp)** : complet.guide.acheter : gabarit non rempli ({{ … }}) — « inmachi (Lang Minami-shinmachi) Tokiwa-gai (常磐街) Tamachi (田町}}) »
 
-## 🟡 À surveiller (10)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,10 +20,8 @@ Villes contrôlées : voronezh-ru, auckland-nz, buenavista-mx, newcastle-au, pue
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (3)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+### Lieu très loin de la ville (1)
+- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
 
 ## Notes
 
