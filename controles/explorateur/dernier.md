@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 21/12/2026 11:08 UTC
+# Explorateur du site (téléphone et ordinateur) — 21/12/2026 16:00 UTC
 
-Durée : 15 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 251 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
+Durée : 13 min. Vérifié : 24 pages visitées, 14 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : dobrada-br, north-shore-nz, burry-port-gb, robbah-dz, narasaraopet-in, port-gentil-ga, lagos-ng, hambourg-de
+Villes contrôlées : morayfield-au, perth-au, the-bronx-us, santa-marta-co, abidjan-ci, barquisimeto-ve, wendell-us, dongling-cn
 
 ## 🟠 À corriger (2)
 

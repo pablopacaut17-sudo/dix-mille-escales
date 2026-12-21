@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-21T11:08:01Z",
+ "date": "2026-12-21T16:00:29Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 251,
+  "sections repliables ouvertes": 14,
+  "boutons touchés": 250,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 104,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "dobrada-br",
-  "north-shore-nz",
-  "burry-port-gb",
-  "robbah-dz",
-  "narasaraopet-in",
-  "port-gentil-ga",
-  "lagos-ng",
-  "hambourg-de"
+  "morayfield-au",
+  "perth-au",
+  "the-bronx-us",
+  "santa-marta-co",
+  "abidjan-ci",
+  "barquisimeto-ve",
+  "wendell-us",
+  "dongling-cn"
  ],
  "problemes": [
   {
