@@ -105,7 +105,10 @@ def visiter(R, ctx, url, ou, mobile, ville=None, budget=110):
     page = ctx.new_page()
     console, req_ko = [], []
     page.on("pageerror", lambda e: console.append("Erreur JavaScript : " + str(e)[:200]))
-    page.on("console", lambda m: console.append("Console : " + m.text[:200]) if m.type == "error" and not IGNORER_CONSOLE.search(m.text) else None)
+    # 21/12/2026 : le relais IA (Cloudflare, hors du site) répond 502 depuis que les crédits API sont épuisés (19/12) : il reste
+    # signalé « à surveiller » (requête en échec ci-dessous), pas comme une erreur du site
+    page.on("console", lambda m: console.append("Console : " + m.text[:200]) if m.type == "error" and not IGNORER_CONSOLE.search(m.text)
+            and "relais-ia" not in str((m.location or {}).get("url", "")) else None)
     page.on("response", lambda r: req_ko.append(f"{r.status} {r.url}") if r.status >= 400 and not IGNORER_REQ.search(r.url) and "favicon" not in r.url else None)
     DIALOGUES = [0]  # 15/12/2026 : une fenêtre de saisie (ex. « Signaler une erreur ») est une vraie réaction du bouton
     page.on("dialog", lambda d: (DIALOGUES.__setitem__(0, DIALOGUES[0] + 1), d.dismiss()))

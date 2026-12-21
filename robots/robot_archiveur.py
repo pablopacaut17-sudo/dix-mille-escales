@@ -56,6 +56,8 @@ THEMES = [
     ("agglomerations", "Agglomérations (population des aires urbaines)", "donnees-base", ["agglomerations.json"], "ONU World Urbanization Prospects", "jour", None),
     ("specialites", "Plats et boissons de chaque pays", "donnees-base", ["specialites.json"], "Wikidata, CC0", "jour", None),
     ("notoriete", "Notoriété des lieux (nombre de Wikipédia)", "donnees-base", ["notoriete.json"], "Wikidata, CC0", "jour", "premier"),
+    # 21/12/2026 (Grand chantier) : robot Incontournables (créé le 15/12) encore écrasé à chaque passage → archivé
+    ("incontournables", "Incontournables de chaque ville (lieux les plus connus, Wikidata)", "donnees-base", ["incontournables.json"], "Wikidata, CC0", "jour", None),
     ("aeroports", "Aéroports proches de chaque ville", "donnees-base", ["aeroports.json.gz", "aeroports_meta.json"], "OurAirports, domaine public", "semaine", None),
     ("fetes_releves", "Fêtes et festivals relevés par ville", "donnees-decouvertes", ["fetes/"], "Wikidata CC0, DATAtourisme Licence Ouverte", "jour", None),
     ("reseaux", "Réseaux de transport des villes", "donnees-decouvertes", ["reseaux.json"], "Wikidata, CC0", "jour", None),

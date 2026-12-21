@@ -1142,7 +1142,21 @@ def ajouter_incontournables(v, rubs):
         return re.sub(r"[^a-z0-9]+", " ", t).strip()
     voir = [x for x in lieux if x.get("rubrique") in ("voir", "alentours") and isinstance(x.get("lat"), (int, float))]
     ajoutes = 0
-    for q, nom, lat, lon, n, typ, _cl in e["lieux"]:
+    # 21/12/2026 : bâtiments détruits, entités disparues, marques et œuvres exposées dans un musée écartés (mêmes règles que
+    # robot_incontournables.py, appliquées ici aux relevés faits avant la correction)
+    releves = _oeuvres_au_musee([x for x in e["lieux"] if not _DISPARUS.search(x[6] or "")])
+    # 21/12/2026 : notoriété empruntée. Un lieu OSM dont l'étiquette wikidata vise une espèce, une organisation ou un concept
+    # (enclos « pandy červené » du zoo de Prague → panda roux, n = 112 ; chapelle mormone → l'Église elle-même, n = 93) passait
+    # devant le pont Charles. Le robot Incontournables a relevé TOUS les lieux géolocalisés de ce rayon au-dessus du seuil :
+    # un identifiant plus connu que le seuil mais absent de son relevé n'est pas un lieu d'ici (ou pas une visite) → n plafonné.
+    rayon_i = {"phare": 15, "intermediaire": 12}.get(v.get("niveau"), 8)
+    seuil_i = min(x[4] for x in e["lieux"]) if len(e["lieux"]) >= 120 else {"phare": 12, "intermediaire": 12}.get(v.get("niveau"), 10)
+    connus_q = {x[0] for x in e["lieux"]}
+    for x in lieux:
+        if x.get("wikidata") and x["wikidata"] not in connus_q and (x.get("n") or 0) > seuil_i \
+                and (x.get("distance_km") or 0) <= rayon_i - 1 and x.get("rubrique") in ("voir", "alentours"):
+            x["n"] = seuil_i  # plafonné au seuil du relevé : il garde un peu de notoriété mais ne passe plus devant les vrais incontournables
+    for q, nom, lat, lon, n, typ, _cl in releves:
         if par_q.get(q):
             for x in par_q[q]:
                 x["n"] = max(x.get("n") or 0, n)
@@ -1168,6 +1182,18 @@ def ajouter_incontournables(v, rubs):
         CTX_INCONT[0] += 1
         CTX_INCONT[1] += ajoutes
     return rubs
+
+
+_DISPARUS = re.compile(r"(détruit|destroyed|démoli|demolished|disparu|defunct|former\b|ancien(ne)? (bâtiment|édifice|palais|château|église)|"
+                       r"haute couture|fashion house|maison de couture|\bmarque\b|\bbrand\b|œuvre d'art|work of art|artwork|tableau|painting|"
+                       r"peinture|entité territoriale)", re.I)  # copie de robots/robot_incontournables.py (DISPARUS)
+
+
+def _oeuvres_au_musee(res):
+    """Statue ou sculpture à moins de 150 m d'un musée plus connu qu'elle (Vénus de Milo dans le Louvre) : écartée."""
+    musees = [x for x in res if x[5] == "Musée"]
+    return [x for x in res if not (re.search(r"statue|sculpture", x[6] or "", re.I) and
+                                   any(m[4] >= x[4] and abs(m[2] - x[2]) < 0.00135 and abs(m[3] - x[3]) < 0.0019 for m in musees))]
 
 
 CTX_INCONT = [0, 0]  # villes complétées, lieux ajoutés (bilan du build)
@@ -2148,6 +2174,8 @@ def page_ville(v, ctx):
                           ("sport", ("Magasin de sport", "Magasin d’outdoor (randonnée, camping)", "Magasin de vélos", "Centre sportif",
                                      "Salle de sport", "Piscine", "Escalade", "Location de vélos", "Stade", "Golf", "Patinoire"))):
         l_ = sorted([f for f in tous if f["type"] in types_q], key=lambda f: (not f.get("wikidata"), f.get("distance_km", 0), f["nom"]))
+        if cle_ == "marches":  # 21/12/2026 : un marché sert sur place (São Paulo : « Antigo Mercado » à 43 km) : cercle de la ville + 5 km
+            l_ = [f for f in l_ if (f.get("distance_km") or 0) <= ((rubs or {}).get("rayon_km") or 3) + 5]
         vus_ = set()
         l_ = [f for f in l_ if not (f["nom"].lower() in vus_ or vus_.add(f["nom"].lower()))]
         if l_:

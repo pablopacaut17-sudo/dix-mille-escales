@@ -7,7 +7,7 @@
   var MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   var MOIS_AFF = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   var MOIS_Q = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
-  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure change hier taux niveau conseils conseil voyageurs archives archive yen yens').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
+  var VIDES = ('a au aux avec ce ces dans de des du en est et il ils je la le les leur ma me mes mon ne on ou par pas pour qu que quel quelle quelles quels qui sa se ses son sur ta te tes ton tu un une va vos votre y faut il fait faire voir aller temps prix cout visa meteo heure quand partir bien bon belle beau grand grande ville villes pays combien comment pourquoi est-ce ca cela mois jour jours nuit plage ski tour port mer centre rio sale bar mons bonne ete etait sont construit construite ouvert ouverte manger mange restaurant restaurants resto restos specialites specialite incontournables incontournable gouter itineraire hotel eau robinet potable boire dormir langue langues parle parler monnaie proche commerces rayon autour quartier quartiers budget culinaires habitants numero urgence prises electriques visiter deplacer securite sure change hier taux niveau conseils conseil voyageurs archives archive yen yens cher chere chers chiens chien animaux vegetarien vegan vegans vegetariens promener promenade balade lune miel noces amoureux romantique pourboire laisser').split(' ');  // « a été construit » : pas la ville d'Ete (Nigeria), 01/12/2026 ; « l'eau du robinet » : pas Eau Claire (États-Unis) ; langue, rayon, habitants… (Langue au Honduras, Rayón, Vieux-Habitants) : correctif du 15/12 à 6 h perdu dans une fusion, rétabli le même jour (robot Questions-réponses)
   var vide = {}; VIDES.forEach(function (m) { vide[m] = 1; });
   // mots courants qui sont aussi d'autres noms de villes (« Manger » = Munger, Inde) : jamais pris seuls pour une ville
   // (« Où manger ? » sur la fiche de Londres répondait pour Munger, recherche universelle, 15/12/2026)
@@ -37,7 +37,7 @@
     }).catch(function () { cb('erreur'); });
   }
 
-  function trouverVille(q) {
+  function trouverVilleIndex(q) {
     var mots = norm(q).replace(/(^| )il y a \S+ (jours?|semaines?|mois|ans?|annees?)( |$)/, ' ').trim().split(' '), meilleur = null, long = 0;  // « il y a 3 ans » : pas la ville d'Ans (16/12/2026)
     for (var i = 0; i < mots.length; i++) {
       for (var l = Math.min(5, mots.length - i); l >= 1; l--) {
@@ -873,8 +873,10 @@
       var rubC = / (hotels?|dormir|logements?|hebergements?|chambres?|auberges?|campings?) /.test(n) ? 'dormir' : / (restaurants?|manger|cafes?|bars?|terrasses?) /.test(n) ? 'manger' : '';
       var lc = (L || []).filter(function (x) { return x.lat != null && (x.chiens === 'oui' || x.chiens === 'en terrasse') && (!rubC || x.rubrique === rubC); });
       if (!lc.length && !parcsC.length) return 'Aucune adresse ' + aV(d.nom) + ' n’est encore signalée comme acceptant les chiens dans OpenStreetMap (champs « dog » et « pets », collectés depuis le 15 décembre 2026). Appelez l’établissement avant de réserver.' + lien(d);
-      var hc = lc.length ? (rubC === 'dormir' ? 'Hébergements' : rubC === 'manger' ? 'Restaurants, cafés et bars' : 'Adresses') + ' qui acceptent les chiens ' + aV(d.nom) + ' (' + cpt(lc.length, 'signalée', 'signalées') + '), les plus proches ' + de + ' :' + liste(proches(lc).slice(0, 10), function (x) { return ligne(x, x.chiens === 'en terrasse' ? 'en terrasse seulement' : 'chiens acceptés'); }) : '';
-      if (parcsC.length && !rubC) hc += '<p><b>Parcs à chiens</b> :</p>' + liste(proches(parcsC).slice(0, 4), function (x) { return ligne(x); });
+      var hc = lc.length ? (rubC === 'dormir' ? 'Hébergements' : rubC === 'manger' ? 'Restaurants, cafés et bars' : 'Adresses') + ' qui acceptent les chiens ' + aV(d.nom) + ' (' + cpt(lc.length, 'signalée', 'signalées') + '), les plus proches ' + de + ' :' + liste(proches(lc).slice(0, 10), function (x) { return ligne(x, x.chiens === 'en terrasse' ? 'en terrasse seulement' : 'chiens acceptés'); })
+        // 21/12/2026 : « hôtel acceptant les chiens à Prague » ne répondait que « Source : OpenStreetMap » (aucun hôtel signalé, mais des parcs à chiens)
+        : '<p>Aucun ' + (rubC === 'dormir' ? 'hébergement' : 'restaurant, café ni bar') + ' ' + aV(d.nom) + ' n’est encore signalé comme acceptant les chiens dans OpenStreetMap : appelez l’établissement avant de réserver.</p>';
+      if (parcsC.length && (!rubC || !lc.length)) hc += '<p><b>Parcs à chiens</b> :</p>' + liste(proches(parcsC).slice(0, 4), function (x) { return ligne(x); });
       return hc + src;
     }
     // Petit budget : dormir et manger pas cher
@@ -995,6 +997,10 @@
     if (th === 'pluie' && / (que faire|quoi faire|on fait quoi|que visiter|quoi visiter|que voir|occuper|activites?|itineraire|programme|visites?) /.test(n) && !/ (va t il|fera t il|prevision|demain|hier|derniers jours|en (janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)) /.test(n)) return { m: 'itin', k: 1, t: 'pluie' };
     if (th === 'enfants' && / (itineraire|programme|parcours|circuit|journee) /.test(n) && verbe) return { m: 'itin', k: 1, t: 'enfants' };
     if (/ (ce soir|le soir|en soiree|une soiree|la nuit|cette nuit|sortir le soir|by night|apres le diner|vie nocturne) /.test(n) && / (faire|visiter|voir|sortir|balade|programme|itineraire|soiree|nocturne) /.test(n) && !/ (meteo|temps|temperature|lune|etoiles?|ciel|dormir|hotel|pharmacie|ouverts?) /.test(n)) return { m: 'itin', k: 0.5, t: 'soir' };
+    // 21/12/2026 : « lune de miel à Lisbonne » (posée chaque jour depuis le 14/12) : la version « Le soir » (points de vue, ponts, dîner)
+    if (/ (lune de miel|voyage de noces|en amoureux|romantiques?|week end a deux|en couple) /.test(n) && !/ (hotel|dormir|meteo|temps) /.test(n)) return { m: 'itin', k: 0.5, t: 'soir' };
+    // 21/12/2026 : « Où se promener à X ? » (≈ 300 questions sans réponse) : une balade d'une demi-journée à pied
+    if (/ (ou se promener|se promener|se balader|ou flaner|flaner|une promenade|faire une balade|balade a pied|promenade a pied) /.test(n) && !/ (chiens?|velo|voiture|randonnee|bateau) /.test(n)) return { m: 'itin', k: 0.5 };
     if (/ (itineraire|parcours|circuit|balade|programme|aujourd hui|ce week end) /.test(n) && verbe && !/ (velo|voiture|route|randonnee|train) /.test(n)) return { m: 'itin', k: / week end /.test(n) ? 2 : 1 };
     if (/ (crepes?|pizzas?|sushis?|burgers?|kebabs?|tapas|ramen|vegan|vegetarien|halal|casher|kasher|sans gluten|ouverts?|wifi|wi fi|terrasse|fauteuil|enfants?|prix|coute|cher) /.test(n)) return null;
     if (/ (specialites?|plats? (typiques?|locaux|locales?|traditionnels?|du pays)|que manger|quoi manger|gouter|cuisine (locale|typique|traditionnelle)|gastronomie|manger local|manger typique) /.test(n)) return { m: 'manger', spec: 1 };
@@ -1094,7 +1100,10 @@
   }
 
   function repondre(q0, d) {
-    var q = ' ' + norm(q0) + ' ', a = function (re) { return re.test(q); };
+    var q = ' ' + norm(q0) + ' ', nv = norm(d && d.nom), qa = nv.length > 2 ? q.split(' ' + nv + ' ').join(' ') : q;
+    // 21/12/2026 : les sujets se lisent sans le nom de la ville (« Burry Port » n'est pas une question de port, « Langue » ou
+    // « Vieux-Habitants » ne sont pas des questions de langue ou d'habitants)
+    var a = function (re) { return re.test(qa); };
     var m = moisCite(q.trim());
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
     if (luneQ(q)) return lune(d, m, q);
@@ -1299,13 +1308,17 @@
     // liste vide = types inconnus : ne pas conclure « vos prises conviennent » (le cas de 209 pays jusqu’au 29/11/2026)
     if (a(/(prise|adaptateur|voltage|tension|electri)/) && d.pratique && !(d.pratique.prises || []).length) return d.pratique.tension ? 'Tension du courant ' + aV(d.nom) + ' : ' + d.pratique.tension + ' V. Les types de prises ne sont pas encore renseignés : vérifiez-les avant de partir.' : manque(d, 'les prises électriques');
     if (a(/(prise|adaptateur|voltage|tension|electri)/) && d.pratique) return 'Prises ' + aV(d.nom) + ' : type ' + E((d.pratique.prises || []).join(', ')) + (d.pratique.tension ? ', ' + d.pratique.tension + ' V' : '') + '. ' + ((d.pratique.prises || []).every(function (x) { return 'CEF'.indexOf(x) > -1; }) ? 'Vos prises françaises conviennent.' : 'Prévoyez un adaptateur.');
-    if (a(/(metro|tram|bus |transport en commun|transports en commun|conduite|conduire)/)) {
+    var depl = a(/(se deplacer|deplacements?|circuler|comment bouger|moyens? de transport|transports?)/);  // 21/12/2026 : « Comment se déplacer à X ? »
+    if (depl || a(/(metro|tram|bus |transport en commun|transports en commun|conduite|conduire)/)) {
       var tx = '';
       if (d.transports && d.transports.lignes) tx += 'Transports en commun ' + aV(d.nom) + ' : ' + Object.keys(d.transports.lignes).map(function (k) { return d.transports.lignes[k] + ' ligne(s) de ' + k.replace('metro', 'métro'); }).join(', ') + '. ';
       if (d.pratique && d.pratique.conduite) tx += 'On conduit à ' + d.pratique.conduite + '.';
+      if (depl && d.aeroports && d.aeroports.length) tx += (tx ? ' ' : '') + 'Pour arriver : ' + E(d.aeroports[0].nom) + ' (' + E(d.aeroports[0].code) + '), à ' + nb(d.aeroports[0].km) + ' km.';
+      if (depl && d.acces && d.acces.gares && d.acces.gares.length) tx += ' Gare la plus proche : ' + E(d.acces.gares[0].nom) + ', ' + String(d.acces.gares[0].km).replace('.', ',') + ' km du centre.';
       if (tx) return tx + lien(d, 'transports-communs', 'Voir les transports');
+      if (depl) return 'Aucun réseau de transport en commun n’est encore recensé pour ' + E(d.nom) + ' (Mobility Database, OpenStreetMap) : sur place, comptez sur la marche, le taxi ou une voiture.' + lien(d, 'guide-aller', 'Voir comment s’y rendre');
     }
-    if (a(/(danger|dangereux|zone|eviter|risque|attentat|terroris|vaccin|paludisme|loi|alcool|drogue|arnaque|seisme|cyclone|mousson)/) && d.conseils) {
+    if (a(/(danger|dangereux|zone|eviter|risque|attentat|terroris|vaccin|paludisme|loi|alcool|drogue|arnaque|seisme|cyclone|mousson| ville sure | (c est|est elle|est il) sure? |securite|securise|en securite)/) && d.conseils) {
       return E(d.pays) + ' : <b>' + E(d.conseils.texte) + '</b>.' + (d.conseils.zones.length ? ' Zones à éviter ou à risque :' + liste(d.conseils.zones, function (z) { return E(z); }) : '')
         + '<p><a href="' + root + 'pays/' + d.cc.toLowerCase() + '/conseils/">Tous les conseils : sécurité, santé et vaccins, lois, transports, catastrophes naturelles</a> (source : gouvernement du Canada ; la fiche du ministère français fait foi).</p>';
     }
@@ -1355,7 +1368,7 @@
 
   /* Deux villes dans la même question (« distance Paris Rome », « Séville ou Malaga en avril ? », « décalage horaire
      entre Paris et Tokyo ») : la réponse est calculée à partir des fiches des deux villes. */
-  function deuxVilles(q) {
+  function deuxVilles(q, vp) {
     var mots = norm(q).split(' '), trouves = [], i = 0;
     while (i < mots.length && trouves.length < 3) {
       var pris = 0;
@@ -1366,6 +1379,10 @@
       }
       i += pris || 1;
     }
+    if (vp) trouves = trouves.map(function (r) {  // homonyme de la ville de la page : la ville de la page (21/12/2026, Khorol’)
+      var b = function (s) { return String(s || '').replace(/-[a-z]{2}(-\d+)?$/, ''); };
+      if (r[1] !== vp && b(r[1]) === b(vp)) { r = r.slice(); r[1] = vp; } return r;
+    });
     return trouves.length === 2 ? trouves : null;
   }
   var COMPARE = /(distance|km|kilometre|loin|combien de temps|duree|trajet|vol |en avion| ou | vs |versus|compar|difference|decalage|plus chaud|plus froid|plus de soleil|moins de pluie|plus de pluie|mieux|entre )/;
@@ -1483,9 +1500,9 @@
     });
   });
   /* Mémoire du relais IA : si la même question a déjà été posée à l'IA, sa réponse s'affiche tout de suite, gratuitement */
-  function memoireIA(rep, q, d) {
+  function memoireIA(rep, q, d, trouve) {
     if (!IA_URL || !window.fetch) return;
-    noter('sansreponse', q, (d && d.slug) || '');
+    if (!trouve) noter('sansreponse', q, (d && d.slug) || '');  // 21/12/2026 : un passage trouvé dans les textes n'est pas « sans réponse »
     fetch(IA_URL + '?site=dix-mille-escales&q=' + encodeURIComponent(q) + '&slug=' + encodeURIComponent((d && d.slug) || ''))
       .then(function (x) { return x.ok ? x.json() : null; })
       .then(function (r) {
@@ -1554,6 +1571,16 @@
       sugg.appendChild(plus);
     }
     var derniere = villePage;
+    // 21/12/2026 (robot Questions-réponses, Khorol’ en Russie pris pour Khorol en Ukraine) : dans la boîte d'une fiche, un
+    // homonyme de la ville de la page n'est jamais préféré à elle (même nom de base dans l'adresse de la page)
+    function baseSlug(s) { return String(s || '').replace(/-[a-z]{2}(-\d+)?$/, ''); }
+    function trouverVille(q) {
+      var r = trouverVilleIndex(q);
+      if (r && villePage && r[1] !== villePage && baseSlug(r[1]) === baseSlug(villePage)) {
+        var x = r.slice(); x[1] = villePage; return x;
+      }
+      return r;
+    }
     function demander() {
       var q = input.value.trim();
       if (q.length < 3) { rep.innerHTML = '<p class="q-vide">Posez une question, par exemple « Faut-il un visa pour le Japon ? ».</p>'; return; }
@@ -1571,7 +1598,7 @@
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;
         }
-        var dv = !rayonQ(q) && COMPARE.test((' ' + norm(q) + ' ').replace(/^ ou /, ' ')) ? deuxVilles(q) : null;
+        var dv = !rayonQ(q) && COMPARE.test((' ' + norm(q) + ' ').replace(/^ ou /, ' ')) ? deuxVilles(q, villePage) : null;
         if (dv) {
           charger(dv[0][1], function (a) { charger(dv[1][1], function (b) {
             var h = a && b ? comparer(a, b, q) : '';
@@ -1685,7 +1712,7 @@
             var rl = reponseLecteur(q, d, liste);
             if (rl) { rep.innerHTML = tete + '<p>' + E(rl.r).replace(/\n/g, '<br>') + '</p><p class="note">Réponse rédigée le ' + E(rl.date || '') + ' à la question d’un lecteur' + (rl.source ? ' · source : ' + E(rl.source) : '') + '.</p>' + boutonIA(q, d, 1) + '</div>'; return; }
             rep.innerHTML = tete + '<p class="q-vide">Je cherche dans tous les textes de ' + E(d.nom) + '…</p></div>';
-            chercherTextes(q, d).then(function (h) { rep.innerHTML = tete + (h || portrait(d)) + boutonIA(q, d) + envoyer(q, d) + '</div>'; memoireIA(rep, q, d); }).catch(function () { rep.innerHTML = tete + portrait(d) + boutonIA(q, d) + envoyer(q, d) + '</div>'; });
+            chercherTextes(q, d).then(function (h) { rep.innerHTML = tete + (h || portrait(d)) + boutonIA(q, d) + envoyer(q, d) + '</div>'; memoireIA(rep, q, d, !!h); }).catch(function () { rep.innerHTML = tete + portrait(d) + boutonIA(q, d) + envoyer(q, d) + '</div>'; });
             });
           });
         });

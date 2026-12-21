@@ -56,6 +56,10 @@ jobs:
           URL="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives "$URL" arch
           cd arch && git sparse-checkout set --no-cone "/catalogue.json" "/*/index.json" "/LISEZMOI.md" && git checkout --quiet archives
+      - name: "Journal du passage précédent (historique des tailles, 21/12/2026 : il repartait de zéro à chaque passage)"
+        run: |
+          mkdir -p donnees/journal
+          curl -sfL --retry 3 -o donnees/journal/archiveur.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/donnees-archiveur/journal/archiveur.json" || rm -f donnees/journal/archiveur.json
       - name: Archiver ce qui a changé
         run: python3 robots/robot_archiveur.py --sources sources --dossier arch --etat etat --themes "${{ inputs.themes }}"
       - name: Enregistrer (ajout, sans réécrire le passé, plusieurs essais)

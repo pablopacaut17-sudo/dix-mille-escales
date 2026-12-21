@@ -723,5 +723,46 @@
    "USD",
    "1 €"
   ]
+ },
+ {
+  "q": "Comment se déplacer à Prague ?",
+  "contient": [
+   "Prague",
+   "ligne"
+  ]
+ },
+ {
+  "q": "Est-ce que Prague est une ville sûre ?",
+  "contient": [
+   "Tchéquie",
+   "sécurité"
+  ]
+ },
+ {
+  "q": "Où se promener à Prague ?",
+  "contient": [
+   "demi-journée"
+  ]
+ },
+ {
+  "q": "lune de miel à Lisbonne",
+  "contient": [
+   "soir"
+  ]
+ },
+ {
+  "q": "Manger pas cher à Prague",
+  "contient": [
+   "Manger pas cher à Prague"
+  ],
+  "interdit": [
+   "Chieri"
+  ]
+ },
+ {
+  "q": "Hôtel acceptant les chiens à Prague",
+  "contient": [
+   "chiens"
+  ]
  }
 ]

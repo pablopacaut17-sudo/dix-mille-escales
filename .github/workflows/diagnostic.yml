@@ -1,9 +1,10 @@
 name: Diagnostic réseau
 
-# Sonde ponctuelle d'une source de données depuis GitHub Actions (la tâche Amélioration n'a pas accès à tous les sites).
+# Sonde ponctuelle depuis GitHub Actions (les tâches planifiées n'ont pas accès au site github.io ni à tous les sites).
 # Résultat poussé sur la branche « diagnostic » (res.txt). Contenu remplacé selon le besoin du jour.
-# 15/12/2026 (Grand chantier) : requêtes Wikidata du robot Incontournables (Prague, Kyoto), des spécialités régionales et
-# des parcs naturels régionaux / réserves naturelles, avant leur premier passage dans robots.yml.
+# 21/12/2026 (Grand chantier) : vérification EN LIGNE des chantiers « Urgent » (robots/verif_en_ligne.py : Prague, Kyoto,
+# Paris, Lisbonne, recherche universelle, nouvelles rubriques, console) et état du relais IA (lecture seule).
+# Pas de « schedule » : outil manuel (Run workflow), il ne fait rien de lui-même.
 
 on:
   workflow_dispatch:
@@ -14,20 +15,21 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Wikidata (incontournables, spécialités régionales, parcs régionaux)
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Navigateur
+        run: pip install -q playwright && python3 -m playwright install --with-deps chromium
+      - name: Vérification en ligne
         run: |
           mkdir -p diag
-          cd robots && DME_DONNEES=/tmp/d python3 - > ../diag/res.txt 2>&1 <<'PY' || true
-          import json, time
-          import robot_parcs as P
-          t = time.time(); a = P.interroger_autres()
-          print("== parcs régionaux et réserves", None if a is None else len(a), "en", round(time.time() - t), "s")
-          import collections; print("  ", collections.Counter(e.get("g") for e in (a or {}).values()))
-          for q, e in [x for x in (a or {}).items() if x[1].get("g") == "regional"][:12] + list((a or {}).items())[:6]: print("  ", e)
-          PY
-          cd ../diag && cat res.txt
+          python3 robots/verif_en_ligne.py > diag/res.txt 2>&1 || true
+          cat diag/res.txt
+      - name: Enregistrer (branche diagnostic)
+        run: |
+          cd diag
           git init -q && git checkout -q -b diagnostic && git -c user.name=r -c user.email=r@r add -A && git -c user.name=r -c user.email=r@r commit -qm diag
-          git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic
+          for i in 1 2 3; do git push -q --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" diagnostic:diagnostic && exit 0; sleep 15; done
+          exit 1

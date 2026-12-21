@@ -151,6 +151,16 @@ def lire_fiche(slug):
     return None
 
 
+GRANDES = {}  # nom normalisé → (nom, lat, lon) des villes du guide de plus de 100 000 habitants (rempli par main / demo)
+
+
+def grandes(V):
+    for x in V:
+        n_ = cc.norm(x.get("nom"))
+        if (x.get("population") or 0) >= 100000 and len(n_) > 3 and n_ not in GRANDES:
+            GRANDES[n_] = (x["nom"], x["lat"], x["lon"])
+
+
 def cite(texte, noms):
     """La ville est-elle citée ? Tolère les graphies françaises (Nijni Novgorod / Nizhniy Novgorod, Atchkhoï / Achkhoy)."""
     mots = cc.norm(texte).split()
@@ -287,7 +297,16 @@ def controler_fiche(R, v, d, P, index_noms):
     if isinstance(acc, str) and len(acc) > 60:
         nom_fr = re.split(r" \(| est | – ", d.get("resume") or "")[0][:60]  # nom français donné par l'encyclopédie
         if not cite(acc, noms_ville | ({cc.norm(nom_fr)} if nom_fr else set())):
-            R.probleme("a_corriger", "Texte rédigé qui parle d'une autre ville", ou, f"l'accroche ne cite pas {v['nom']} : « {acc[:160]}… »")
+            # 21/12/2026 : une accroche qui ne nomme pas la ville (« Ici, l'histoire se lit dans les rues… ») ou qui nomme la
+            # grande ville dont elle est un quartier (Kyivskyi, quartier de Poltava) n'est pas fausse : à surveiller seulement.
+            # « À corriger » quand elle nomme une ville du guide éloignée de plus de 40 km.
+            mots = " " + cc.norm(acc) + " "
+            loin = [nom for n_, (nom, la, lo) in GRANDES.items() if " " + n_ + " " in mots
+                    and cc.km(v["lat"], v["lon"], la, lo) > 40]
+            if loin:
+                R.probleme("a_corriger", "Texte rédigé qui parle d'une autre ville", ou, f"l'accroche cite {loin[0]} et pas {v['nom']} : « {acc[:160]}… »")
+            else:
+                R.probleme("a_surveiller", "Accroche rédigée qui ne nomme pas la ville", ou, f"« {acc[:160]}… »")
     for chemin, t in textes(d):
         for nom, extrait in cc.textes_suspects(t):
             R.probleme("a_corriger", "Texte suspect dans les données", ou, f"{chemin} : {nom} — « {extrait} »")
@@ -302,6 +321,7 @@ def demo():
     P = {"FR": {"nom": "France", "continent": "EU", "monnaie": "USD", "langues": ["français"], "indicatif": "+33"},
          "AR": {"nom": "Argentine", "continent": "SA", "monnaie": "ARS", "langues": ["espagnol"], "indicatif": "+54"}}
     R = cc.Rapport("coherence", "Cohérence des données (démo)")
+    GRANDES["grenoble"] = ("Grenoble", 45.19, 5.72)
     controler_liste(R, V, P)
     clim = [{"tmax": 5 + i, "tmin": 0 + i, "pluie_mm": 50} for i in range(12)]  # le plus chaud en décembre : faux au nord
     clim[3] = {"tmax": 2, "tmin": 9, "pluie_mm": 3000}
@@ -338,6 +358,7 @@ def main():
     if a.demo:
         return demo()
     V, P = cc.villes_et_pays()
+    grandes(V)
     R = cc.Rapport("coherence", "Cohérence des données")
     controler_liste(R, V, P)
     idx = {v["slug"]: v for v in V}

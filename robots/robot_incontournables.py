@@ -113,9 +113,28 @@ VISITE = re.compile("|".join(m for m, _ in TYPES) + r"|attraction touristique|to
                     r"waterfall|lac\b|lake|île|island|volcan|volcano|gratte-ciel|skyscraper|planétarium|observatoire", re.I)
 
 
+# Grand chantier du 21/12/2026 : bâtiments détruits (Bastille, palais des Tuileries : « bâtiment ou structure détruit », 438 lieux),
+# entités disparues (« district de Jiangbei » à Chongqing), marques (Louis Vuitton, « maison de haute couture ») et œuvres
+# exposées dans un musée (Vénus de Milo) passaient : écartés même quand une autre classe est « sûre » (château fort, palais).
+DISPARUS = re.compile(r"(détruit|destroyed|démoli|demolished|disparu|defunct|former\b|ancien(ne)? (bâtiment|édifice|palais|château|église)|"
+                      r"haute couture|fashion house|maison de couture|\bmarque\b|\bbrand\b|œuvre d'art|work of art|artwork|tableau|painting|"
+                      r"peinture|entité territoriale)", re.I)
+VERSION = 2  # 21/12/2026 : DISPARUS + œuvres près d'un musée ; les villes phares et intermédiaires relevées avant sont relues d'abord
+
+
+def oeuvres_au_musee(res):
+    """Statue ou sculpture à moins de 150 m d'un musée plus connu qu'elle (Vénus de Milo dans le Louvre) : écartée."""
+    musees = [x for x in res if x[5] == "Musée"]
+    def pres(a, b):
+        return abs(a[2] - b[2]) < 0.00135 and abs(a[3] - b[3]) < 0.0019
+    return [x for x in res if not (re.search(r"statue|sculpture", x[6], re.I) and any(m[4] >= x[4] and pres(m, x) for m in musees))]
+
+
 def garde(classes):
     """Vrai si le lieu est une visite : une classe de visite sûre, ou une classe de visite / de bâtiment sans classe exclue."""
     if not classes:
+        return False
+    if any(DISPARUS.search(x) for x in classes):
         return False
     if any(SURS.search(x) for x in classes):
         return True
@@ -160,7 +179,7 @@ def interroger(v, niveau):
         lon, lat = float(m.group(1)), float(m.group(2))
         res.append([qid, e["nom"], round(lat, 5), round(lon, 5), e["sl"], type_de(e["classes"]), e["classes"][0][:40]])
     res.sort(key=lambda x: -x[4])
-    return res[:120]
+    return oeuvres_au_musee(res)[:120]
 
 
 def demo():
@@ -192,7 +211,10 @@ def main():
         jamais = [v for v in villes if str(v["id"]) not in vs]
         anciennes = sorted((v for v in villes if str(v["id"]) in vs and vs[str(v["id"])].get("date", "") < limite),
                            key=lambda v: vs[str(v["id"])].get("date", ""))
-        a_faire = (jamais + anciennes)[:a.max]
+        # 21/12/2026 : villes phares et intermédiaires relevées avec les anciens filtres (VERSION) relues en premier
+        vieilles = [v for v in villes if v.get("niveau") in ("phare", "intermediaire") and str(v["id"]) in vs
+                    and (vs[str(v["id"])].get("v") or 1) < VERSION]
+        a_faire = (vieilles + jamais + anciennes)[:a.max]
         t0, faits, echecs = time.time(), 0, 0
         for v in a_faire:
             if time.time() - t0 > a.duree_max * 60:
@@ -206,7 +228,7 @@ def main():
                 time.sleep(30 * echecs)
                 continue
             echecs = 0
-            vs[str(v["id"])] = {"date": jour, "lieux": r}
+            vs[str(v["id"])] = {"date": jour, "lieux": r, "v": VERSION}
             faits += 1
             time.sleep(1.5)  # une requête à la fois, espacées (règles d'usage de query.wikidata.org)
     doc["source"] = "Wikidata (CC0) : lieux géolocalisés les plus connus autour de chaque ville (nombre de Wikipédia)"
@@ -214,7 +236,7 @@ def main():
     c.ecrire("incontournables.json", doc, compact=True)
     nb = sum(len(x.get("lieux") or []) for x in vs.values())
     c.journal("incontournables", "ok" if faits or not a_faire else "echec", villes=len(vs), releves=faits, lieux=nb,
-              en_attente=max(0, len(a_faire) - faits), informations=nb * 5, mode="démo" if a.demo else "réel")
+              en_attente=sum(1 for v in c.villes() if str(v["id"]) not in vs) if not a.demo else 0, informations=nb * 5, mode="démo" if a.demo else "réel")
     print(f"Incontournables : {faits} villes relevées ce passage, {len(vs)} villes connues, {nb} lieux.")
 
 
