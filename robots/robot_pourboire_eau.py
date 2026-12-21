@@ -25,10 +25,12 @@ EAU = re.compile(r"eau du robinet|eau (courante|de distribution)|eau (n'est|n’
 
 def phrases(texte, motif, n=3):
     """Phrases (entières) qui contiennent le motif, sans doublon, 400 caractères au plus chacune."""
-    t = re.sub(r"\s+", " ", texte or "")
+    # 21/12/2026 : les titres de rubrique (« == Respecter == ») restaient collés aux phrases citées
+    t = re.sub(r"\s*=+\s*[^=\n]{1,80}?\s*=+\s*", ". ", texte or "")
+    t = re.sub(r"\s+", " ", t)
     res = []
     for p in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ«])", t):
-        p = p.strip()
+        p = re.sub(r"\.\.$", ".", p.strip())
         if 25 <= len(p) <= 400 and motif.search(p) and p not in res:
             res.append(p)
         if len(res) >= n:

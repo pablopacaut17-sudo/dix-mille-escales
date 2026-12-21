@@ -21,7 +21,10 @@ import commun as c
 RESSOURCE = "https://www.data.gouv.fr/api/1/datasets/r/833d4876-0c41-4eba-b812-20da666e5e77"
 JEU = "https://www.data.gouv.fr/datasets/qualite-des-sites-de-baignade-1"
 RELECTURE_JOURS = 7
-QUALITES = {"excellente": "excellente", "bonne": "bonne", "suffisante": "suffisante", "insuffisante": "insuffisante"}
+CODES = {"1": "excellente", "2": "bonne", "3": "suffisante", "4": "insuffisante", "e": "excellente", "b": "bonne", "s": "suffisante", "i": "insuffisante"}
+QUALITES = {"excellente": "excellente", "bonne": "bonne", "suffisante": "suffisante", "insuffisante": "insuffisante",
+            "excellent": "excellente", "bon": "bonne", "suffisant": "suffisante", "insuffisant": "insuffisante",
+            "excellence": "excellente", "good": "bonne", "sufficient": "suffisante", "poor": "insuffisante"}
 
 
 def sans_accent(t):
@@ -60,16 +63,22 @@ def lire_csv(brut):
     cols = {"nom": colonne(E, r"nom.*site", r"^site$", r"nom_?pp", r"^nom"), "lat": colonne(E, r"^lat", r"latitude"),
             "lon": colonne(E, r"^lon", r"longitude", r"^lng"), "q": colonne(E, r"qualit", r"classement", exclure=(r"annee", r"date")),
             "commune": colonne(E, r"libelle_geographique", r"commune", r"libelle_?com"), "type": colonne(E, r"type_?eau", r"type")}
-    sites = []
+    sites, valeurs = [], {}
     for l in lignes:
         lat, lon = nombre(l.get(cols["lat"])), nombre(l.get(cols["lon"]))
-        q = QUALITES.get(sans_accent(l.get(cols["q"]) or "").split(" ")[0])
+        brut_q = sans_accent(l.get(cols["q"]) or "")
+        valeurs[brut_q] = valeurs.get(brut_q, 0) + 1
+        # 21/12/2026 : premier essai réel, 3 340 sites et aucun classement reconnu : valeur lue mot par mot, masculin compris
+        mots_q = re.findall(r"[a-z]+", brut_q)
+        q = next((QUALITES[m] for m in mots_q if m in QUALITES), None) or \
+            next((QUALITES[m + "e"] for m in mots_q if m + "e" in QUALITES), None) or CODES.get(brut_q.strip())
         nom = (l.get(cols["nom"]) or "").strip()
         if lat is None or lon is None or not nom or not (-90 <= lat <= 90 and -180 <= lon <= 180):
             continue
         typ = sans_accent(l.get(cols["type"]) or "")
         sites.append([nom[:80], round(lat, 5), round(lon, 5), q or "", (l.get(cols["commune"]) or "").strip()[:60],
                       "mer" if "mer" in typ or "cot" in typ else "douce" if typ else ""])
+    cols["valeurs_qualite"] = dict(sorted(valeurs.items(), key=lambda x: -x[1])[:12])  # pour vérifier la lecture (journal)
     return sites, cols
 
 
@@ -107,7 +116,7 @@ def main():
     classes = {}
     for s in sites:
         classes[s[3] or "non classé"] = classes.get(s[3] or "non classé", 0) + 1
-    c.journal("baignade", "ok", sites=len(sites), classements=classes, relu=True, informations=len(sites) * 3,
+    c.journal("baignade", "ok", sites=len(sites), classements=classes, valeurs_lues=cols.get("valeurs_qualite"), relu=True, informations=len(sites) * 3,
               mode="démo" if a.demo else "réel")
     print(f"Eaux de baignade : {len(sites)} sites, {classes}.")
 
