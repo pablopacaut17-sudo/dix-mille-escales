@@ -66,7 +66,12 @@
       ['urgences', 'pays/' + d.cc, 'Numéros d’urgence', resume],
       ['pratique', 'pays/' + d.cc, 'Infos pratiques du pays', resume],
       ['previsions', String(d.gid), 'Prévisions météo faites ce jour-là', function (v) { return '<ul>' + (v.jours || []).slice(0, 7).map(function (j) { return '<li>' + dateFr(j.date) + ' : ' + Math.round(j.min) + ' à ' + Math.round(j.max) + ' °C' + (j.pluie_mm >= 0.1 ? ', ' + String(j.pluie_mm).replace('.', ',') + ' mm' : '') + '</li>'; }).join('') + '</ul>'; }],
-      ['climat', String(d.gid), 'Climat moyen (normales)', resume]
+      ['climat', String(d.gid), 'Climat moyen (normales)', resume],
+      // 21/12/2026 (Grand chantier, « Reste (archives) » point 5) : textes et incontournables lisibles à une date passée
+      ['redaction', String(d.gid), 'Texte rédigé du guide (conseils)', function (v) { return (v.accroche ? '<p>' + E(v.accroche) + '</p>' : '') + (v.conseils ? '<ul>' + v.conseils.slice(0, 6).map(function (x) { return '<li>' + E(x) + '</li>'; }).join('') + '</ul>' : '') + (v.modele ? '<p class="note">Rédigé par IA (' + E(v.modele) + ')' + (v.date ? ' le ' + dateFr(String(v.date).slice(0, 10)) : '') + '.</p>' : ''); }],
+      ['encyclopedie', String(d.gid), 'Fiche encyclopédique (Wikipédia, Wikidata)', function (v) { var w = v.wikipedia || {}; return (v.description ? '<p><b>' + E(v.description) + '</b></p>' : '') + (w.resume ? '<p>' + E(String(w.resume).slice(0, 900)) + (String(w.resume).length > 900 ? '…' : '') + '</p>' : '') + (v.population ? '<p>Population : ' + E(v.population) + '</p>' : ''); }],
+      ['guides', String(d.gid), 'Guide Wikivoyage', function (v) { return (v.titre ? '<p><b>' + E(v.titre) + '</b>' + (v.langue && v.langue !== 'fr' ? ' (Wikivoyage en ' + E(v.langue) + ')' : '') + '</p>' : '') + (v.intro ? '<p>' + E(String(v.intro).slice(0, 900)) + '</p>' : '') + (v.url ? '<p><a href="' + E(v.url) + '" rel="noopener" target="_blank">Article</a></p>' : ''); }],
+      ['incontournables', 'villes/' + d.gid, 'Incontournables relevés (Wikidata)', function (v) { return '<ol>' + ((v && v.lieux) || []).slice(0, 15).map(function (x) { return '<li>' + E(x[1]) + ' · ' + E(x[5]) + ' (' + x[4] + ' Wikipédia)</li>'; }).join('') + '</ol>'; }]
     ];
     if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);
     return l;

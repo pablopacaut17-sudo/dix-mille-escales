@@ -512,6 +512,17 @@ def note_fr(x):
 TYPES_BAS = {"Galerie": -18, "Musée": -6, "Mémorial": -30}
 
 
+def img_commons(u, alt):
+    """Photo Commons (vignette 800 px du robot Photos) : 480 px sur téléphone, 800 px sur grand écran (21/12/2026, robot
+    Vitesse : Lisala à 2,8 Mo sur téléphone à cause des photos)."""
+    u = u or ""
+    if "/800px-" in u and "upload.wikimedia.org" in u:
+        p = u.replace("/800px-", "/480px-")
+        return (f'<img src="{E(p)}" srcset="{E(p)} 480w, {E(u)} 800w" sizes="(max-width: 700px) 92vw, 420px" alt="{E(alt)}" '
+                'loading="lazy" decoding="async">')
+    return f'<img src="{E(u)}" alt="{E(alt)}" loading="lazy" decoding="async">'
+
+
 def notoriete(f):
     s = 60 * bool(f.get("patrimoine_mondial")) + 25 * bool(f.get("wikidata")) + 25 * bool(f.get("wikivoyage"))
     s += min(45, (f.get("n") or 0) * 0.9) + 6 * bool((f.get("histoire") or {}).get("t"))
@@ -582,7 +593,7 @@ def liste_lieux(rub, items, niveau="phare"):
             h_ = f["histoire"]
             ph = (h_.get("f") or {}).get("photo")
             if ph:
-                plus += (f'<figure class="vignette"><img src="{E(ph["u"])}" alt="{E(f["nom"])}" loading="lazy" decoding="async">'
+                plus += (f'<figure class="vignette">{img_commons(ph["u"], f["nom"])}'
                          f'<figcaption><a href="{E(ph["page"])}" rel="noopener" target="_blank">{E(ph["a"])}{(" · " + E(ph["l"])) if ph.get("l") else ""}</a></figcaption></figure>')
             if h_.get("f"):
                 plus += f'<div class="i carac">{E(carac_txt(h_["f"]))}</div>'
@@ -671,7 +682,7 @@ def decouvertes(v, ctx):
         dist = lambda x: (f'<br><span class="d">Prise à {str(x["km"]).replace(".", ",")} km du centre de {nom}</span>' if x.get("km", 0) >= 0.5
                           else f'<br><span class="d">Prise à {nom}</span>' if "km" in x else "")
         h.append(f'<section class="block" id="photos-ville"><h2>{"Photos aux alentours de " if alent else "Photos de "}{nom}</h2><div class="galerie">'
-                 + "".join(f'<figure><img src="{E(x["u"])}" alt="{E(x.get("t") or v["nom"])}" loading="lazy" decoding="async">'
+                 + "".join(f'<figure>{img_commons(x["u"], x.get("t") or v["nom"])}'
                            f'<figcaption>{E(x.get("t", ""))}{dist(x)}<br><a href="{E(x["page"])}" rel="noopener" target="_blank">{E(x.get("a", ""))}'
                            f'{(" · " + E(x["l"])) if x.get("l") else ""}</a></figcaption></figure>' for x in ph)
                  + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres (auteurs et licences indiqués sous chaque photo).'
@@ -2019,7 +2030,7 @@ def change_html(r, devise, monnaie):
             '« combien valait l’euro le 15 août 2015 ? » dans la boîte à questions.</p></section>')
 
 
-ARCH_PASSE = ('<details class="more arch-passe"><summary>Voir à une date passée (sécurité, change, prévisions, urgences…)</summary>'
+ARCH_PASSE = ('<details class="more arch-passe"><summary>Voir à une date passée (sécurité, change, prévisions, textes du guide, incontournables…)</summary>'
               '<p class="note">Chargement des archives…</p></details>')
 
 
@@ -2570,7 +2581,7 @@ def page_ville(v, ctx):
     gal.sort(key=lambda f: (not f.get("patrimoine_mondial"), f["rubrique"] == "alentours", -f["infos"]))
     if gal:
         corps.append(f'<section class="block" id="galerie"><h2>{E(v["nom"])} en images</h2><div class="galerie">'
-                     + "".join(f'<figure><img src="{E(f["histoire"]["f"]["photo"]["u"])}" alt="{E(f["nom"])}" loading="lazy" decoding="async">'
+                     + "".join(f'<figure>{img_commons(f["histoire"]["f"]["photo"]["u"], f["nom"])}'
                                f'<figcaption><b>{E(f["nom"])}</b><br><a href="{E(f["histoire"]["f"]["photo"]["page"])}" rel="noopener" target="_blank">'
                                f'{E(f["histoire"]["f"]["photo"]["a"])}{(" · " + E(f["histoire"]["f"]["photo"]["l"])) if f["histoire"]["f"]["photo"].get("l") else ""}</a></figcaption></figure>' for f in gal[:12])
                      + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres (auteurs et licences indiqués sous chaque photo).</p></section>')

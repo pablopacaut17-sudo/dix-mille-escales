@@ -64,9 +64,28 @@ différences quotidiennes (à confirmer par le journal journal/archiveur.json, b
 | robot_redaction | Textes rédigés (redaction) | chaque nuit | écrasé | redaction/ | 35 Mo | ≈ 0,5 Mo |
 | robot_climat | Climat moyen (climat) | 4/jour | écrasé | climat/ | 5,7 Mo | ≈ 20 Ko |
 | tous | Journaux des robots (journaux) | chaque passage | écrasé | journaux/ | 19 Ko | ≈ 20 Ko |
+| robot_incontournables (créé le 15/12) | Incontournables de chaque ville (incontournables) | 4/jour (1 500 villes) | écrasé jusqu'au 21/12 | incontournables/ (depuis le 21/12/2026) | ≈ 2,5 Mo | ≈ 0,3 Mo |
 
 **Bilan** : 29 données étaient écrasées (dont 9 n'avaient qu'une partie archivée) ; toutes sont archivées depuis le
-16/12/2026. Total des données suivies : 29 thèmes de l'archiveur + 17 archives thématiques plus anciennes = 46.
+16/12/2026. 21/12/2026 : le robot Incontournables (créé le 15/12) était encore écrasé → 30e thème. Total des données
+suivies : 30 thèmes de l'archiveur + 17 archives thématiques plus anciennes = 47.
+
+## Tailles réelles (mesurées le 21/12/2026 sur les index de la branche archives, 5 premiers jours après la base)
+
+| Thème | Par jour (réel) | Remarque |
+|---|---|---|
+| datatourisme | ≈ 2,4 Mo | ≈ 1 600 villes changées chaque jour : les événements de l'agenda changent vraiment (90 % des cas) ; 10 % = même liste dans un autre ordre |
+| notoriete | ≈ 0,45 Mo | 120 000 lieux relus par jour, nombre de Wikipédia qui bouge |
+| previsions | ≈ 0,16 Mo | conforme à l'estimation |
+| conseils_canada | ≈ 0,3 à 0,5 Mo les jours de mise à jour | |
+| histoires, chiffres | ≈ 2 Mo / 0,65 Mo certains jours | relectures par lots |
+| redaction | 14 Mo le 20/12 | **incident** : 12 184 textes réécrits après une copie ratée (voir data/ameliorations.md, 21/12) ; 16 695 textes rétablis le 21/12 |
+| autres (25 thèmes) | < 0,05 Mo | souvent « rien de changé » |
+
+Total réel ≈ 3,4 Mo par jour hors incident (≈ 1,2 Go par an, l'estimation haute) : le seuil de 3,3 Go du dépôt
+(2,67 Go le 21/12) serait atteint vers **juin 2027**, plus tôt que prévu. **À mettre dans les dépôts de réserve
+dix-mille-escales-donnees-3 à -6 (installation depuis la conversation avec Pablo)** : datatourisme (≈ 0,9 Go par an à lui
+seul), puis notoriete (≈ 0,16 Go par an) et les bases des textes (encyclopedie, histoires, redaction, guides, photos, liens ≈ 155 Mo).
 
 ## Place
 
@@ -86,4 +105,6 @@ différences quotidiennes (à confirmer par le journal journal/archiveur.json, b
 - Lieux OpenStreetMap complets (≈ 800 Mo, 4 branches) : seul le journal des changements est gardé ; un instantané mensuel
   complet devra aller dans un dépôt de réserve.
 - Cotes & Routes : ses propres robots sont dans le dépôt cotes-et-routes (non attaché à cette tâche) ; à inventorier de la même façon.
-- Déplacement des archives vers les dépôts de réserve (chantier « Débordement »).
+- Déplacement des archives vers les dépôts de réserve (chantier « Débordement ») : datatourisme d'abord (voir « Tailles réelles »).
+- Lisible à une date passée depuis le 21/12/2026 : textes rédigés, fiche encyclopédique, guide Wikivoyage et incontournables
+  (fiche → Formalités et sécurité → « Voir à une date passée »), en plus des 7 données du 16/12.
