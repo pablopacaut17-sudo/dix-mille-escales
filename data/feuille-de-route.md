@@ -55,6 +55,7 @@ d'une journée depuis l'hébergement, horaires en français. Séance du soir (15
 - [ ] Questions de « tests/questions.json » (7 nouvelles) : vérifier qu'elles passent au robot testeur du lendemain.
 
 ## [ ] **Contrôles automatiques — À LIRE EN PRIORITÉ par chaque séance Amélioration** (demande de Pablo du 14/12 à 20 h 12)
+- [ ] *(21/12/2026, 20 h 30, robots relancés après le Grand chantier : Cohérence 0 🟠, Vitesse 0 🟠, Explorateur 0 🟠 (relais IA 502 en 🟡 : crédits API épuisés), Questions-réponses 1 🟠 : « Que faire en 1 jour à Ladybrand ? » sans réponse (comme Peshawar le 15/12 : petite ville, fiche dans l'espace 3, à reproduire par la prochaine séance))*
 Quatre robots gratuits vérifient le site EN LIGNE en continu (créés le 15/12, sans IA ni appel payant). **Avant toute autre chose, ouvrir
 le sommaire https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/README.md**, corriger à la source les 🔴 graves
 puis les 🟠 à corriger, et noter ce qui a été fait dans data/ameliorations.md. Issues « Robot de contrôle : … » (étiquette robot-controle).
