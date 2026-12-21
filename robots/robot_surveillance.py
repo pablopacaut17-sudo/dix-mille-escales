@@ -223,6 +223,13 @@ def main():
     red = c.lire("journal/redaction.json")
     if red and red.get("etat") == "désactivé":
         infos.append("Rédaction : inactive (pas de clé API Claude), c’est normal.")
+    if red and red.get("etat") in ("crédits épuisés", "clé refusée"):
+        # 21/12/2026 : les crédits étaient épuisés depuis le 19/12 et le rapport n'en disait rien (seul l'échec du robot
+        # Questions-réponses de Cotes & Routes, même clé, apparaissait) : la rédaction et la boîte « Demander à l'IA » sont arrêtées
+        faites = len([f for f in os.listdir(c._chemin("redaction"))]) if os.path.isdir(c._chemin("redaction")) else None
+        problemes.append(f"Rédaction des villes ARRÊTÉE : {red.get('etat')} ({red.get('erreur', '')})"
+                         + (f" — {nombre(faites)} villes rédigées sur 29 000 prévues." if faites else ".")
+                         + " Les questions-réponses de Cotes & Routes (même clé) échouent pour la même raison.")
 
     # Archiveur (16/12/2026, « des archives sur absolument tout ») : fichiers archivés au dernier passage, poids de la branche
     arj = c.lire("journal/archiveur.json")

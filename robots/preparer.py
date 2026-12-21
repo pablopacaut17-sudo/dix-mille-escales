@@ -10,7 +10,7 @@ Au tout premier passage, il reprend les anciennes données rangées dans data/.
   python3 robots/preparer.py                 # réunir les données
   python3 robots/preparer.py --nettoyer-main # en plus, retirer de data/ les anciennes données déjà migrées
 """
-import argparse, os, shutil, subprocess, sys
+import argparse, os, shutil, subprocess, sys, time
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = os.environ.get("DME_DONNEES") or os.path.join(RACINE, "donnees")
@@ -27,8 +27,13 @@ def url_depot():
 
 
 def branches(url):
-    r = subprocess.run(["git", "ls-remote", "--heads", url, "donnees-*"], capture_output=True, text=True)
-    return [l.split("refs/heads/")[1] for l in r.stdout.splitlines() if "refs/heads/" in l]
+    # 21/12/2026 : plusieurs essais ; sans la liste des branches, aucun robot ne doit tourner (voir main)
+    for essai in range(5):
+        r = subprocess.run(["git", "ls-remote", "--heads", url, "donnees-*"], capture_output=True, text=True)
+        if r.returncode == 0 and "refs/heads/" in r.stdout:
+            return [l.split("refs/heads/")[1] for l in r.stdout.splitlines() if "refs/heads/" in l]
+        time.sleep(20 * (essai + 1))
+    return None
 
 
 def fusionner(src, dst):
@@ -47,15 +52,33 @@ def main():
     os.makedirs(DEST, exist_ok=True)
     url = url_depot()
     liste = branches(url)
+    if liste is None:
+        print("ERREUR : impossible de lister les branches de données (GitHub injoignable ?). Arrêt : les robots ne doivent pas "
+              "tourner sur un dossier vide, leur enregistrement remplacerait les données.", file=sys.stderr)
+        return 1
     tmp = os.path.join(RACINE, ".tmp-donnees")
+    manquantes = []
     for b in liste:
         d = os.path.join(tmp, b)
-        shutil.rmtree(d, ignore_errors=True)
-        r = subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--single-branch", "--branch", b, url, d])
+        # 21/12/2026 : le 18/12 à 20 h, une panne réseau de GitHub a fait échouer la copie de donnees-redaction ; le robot
+        # Rédaction a cru 7 946 villes sans texte, les a réécrites (crédits API épuisés) et l'enregistrement a remplacé la
+        # branche (16 702 textes perdus, rétablis depuis les archives le 21/12). Désormais : 4 essais, puis arrêt en erreur.
+        for essai in range(4):
+            shutil.rmtree(d, ignore_errors=True)
+            r = subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--single-branch", "--branch", b, url, d])
+            if r.returncode == 0:
+                break
+            time.sleep(20 * (essai + 1))
         if r.returncode == 0:
             fusionner(d, DEST)
             print(f"Données de « {b} » récupérées.")
+        else:
+            manquantes.append(b)
     shutil.rmtree(tmp, ignore_errors=True)
+    if manquantes:
+        print("ERREUR : branches de données non récupérées : " + ", ".join(manquantes) + ". Arrêt (aucun robot ne tourne sur "
+              "des données incomplètes ; le passage suivant réessaiera).", file=sys.stderr)
+        return 1
     data = os.path.join(RACINE, "data")
     # Fichiers déjà présents dans les branches (ils l'emportent sur les anciennes données de data/)
     dans_branches = set()

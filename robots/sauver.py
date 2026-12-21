@@ -42,6 +42,21 @@ def principal():
     return 1
 
 
+def fichiers_distants(nom):
+    """Nombre de fichiers de la branche distante (arbre seul, sans télécharger les fichiers) ; None si inconnue."""
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as t:
+        for _ in range(3):
+            r = subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--filter=blob:none", "--no-checkout", "--single-branch",
+                                "--branch", nom, url_depot(), t], capture_output=True, text=True)
+            if r.returncode == 0:
+                l = subprocess.run(["git", "-C", t, "ls-tree", "-r", "--name-only", "HEAD"], capture_output=True, text=True)
+                return len(l.stdout.splitlines()) if l.returncode == 0 else None
+            if "not found" in (r.stderr or "") or "Remote branch" in (r.stderr or ""):
+                return 0  # branche nouvelle
+            shutil.rmtree(t, ignore_errors=True); os.makedirs(t, exist_ok=True)
+    return None
+
+
 def branche(nom, chemins):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         copies = 0
@@ -55,6 +70,14 @@ def branche(nom, chemins):
         if not copies:
             print(f"{nom} : aucune donnée à enregistrer.")
             return 0
+        # 21/12/2026 : garde-fou. Une branche qui perdrait plus de 30 % de ses fichiers d'un coup n'est pas remplacée (le
+        # 19/12, donnees-redaction est passée de 28 886 à 12 184 textes après une copie ratée) ; DME_SAUVER_FORCER=1 pour passer outre.
+        nouveaux = sum(len(f) for _, _, f in os.walk(d))
+        avant = fichiers_distants(nom)
+        if avant and avant > 200 and nouveaux < 0.7 * avant and os.environ.get("DME_SAUVER_FORCER") != "1":
+            print(f"{nom} : REFUS d'enregistrer : {nouveaux} fichiers au lieu de {avant} (plus de 30 % de moins). Données d'origine "
+                  f"incomplètes ? La branche est laissée intacte.", file=sys.stderr)
+            return 1
         git("init", "--quiet", cwd=d); git("checkout", "--quiet", "-b", nom, cwd=d)
         git("config", "user.name", NOM, cwd=d); git("config", "user.email", MAIL, cwd=d)
         git("add", "-A", cwd=d)
