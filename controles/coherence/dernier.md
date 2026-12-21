@@ -1,13 +1,13 @@
-# Cohérence des données — 21/12/2026 15:59 UTC
+# Cohérence des données — 21/12/2026 18:16 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8160 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7940 distances de lieux.
 
-Villes contrôlées : la-havane-cu, bonn-de, les-coteaux-ca, freguesia-do-o-br, kobenni-mr, gingelom-be, taree-au, montevideo-uy, chamkhaleh-ir, matola-mz, nuevo-laredo-mx, itajuba-br, bendigo-au, peshawar-pk, anjo-jp, kharkiv-ua, auckland-nz, bakwa-cd, ciudad-juarez-mx, brovary-ua, humewood-cedarvale-ca, maturin-ve, luanda-ke-188714, shotts-gb, wishart-au, sao-paulo-br, dighomi-ge, mombasa-ke, concord-us, reduto-br, wollongong-au, gujranwala-pk, takamatsu-jp, madrid-es, brisbane-au, el-obeid-sd, toronto-ca, gdansk-pl, crest-hill-us, araruama-br, kouande-bj, ruzayevka-ru, glenroy-au, arequipa-pe, shirhatti-in, rabat-ma, chilliwack-ca, presidente-franco-py, mandurah-au, xiangyang-cn, yavatmal-in, minsk-by, sydney-au, sukrah-tn, tijuana-mx, volgodonsk-ru, sabana-grande-pr, ibague-co, koulamoutou-ga, slavutych-ua, caulfield-south-au, valencia-ve, mrgashat-am, niamey-ne, honolulu-us, puente-viru-pe, central-coast-au, kaifeng-cn, al-kharj-sa, volgograd-ru, melbourne-au, birnin-kebbi-ng, merida-mx, tilburg-nl, buda-us, itabaiana-br, hayk-et, tonneins-fr, bardon-au, belem-br …
+Villes contrôlées : jining-cn, suez-eg, ruhango-rw, barmhan-kalan-in, perth-au, oslo-no, benin-city-ng, gore-nz, calgary-ca, dagenham-gb, castelo-dos-sonhos-br, raposo-tavares-br, sano-jp, washington-us, midlothian-us, darwin-au, manaus-br, acri-it, sharjah-ae, lafia-ng, napier-za, fajar-sg, adelaide-au, prague-cz, khartoum-north-sd, biloela-au, leon-de-los-aldama-mx, kyivskyi-ua-13561778, turaru-br, diadema-br, cigli-tr, garland-us, berkley-us-5413519, cairns-au, belem-br, marsciano-it, nagoya-jp, temara-ma, lagdo-cm, minehama-menagata-jp, sydney-au, pest-hu, omdurman-sd, subiaco-au, philadelphie-us, skhidni-kvartaly-ua, boconoito-ve, nova-friburgo-br, pengpu-cn, north-charleston-us, san-lorenzo-us, port-moresby-pg, santa-cruz-de-la-sierra-bo, wrzesnia-pl, virar-in, antsiranana-mg, luwero-ug, koelwar-in, melbourne-au, milan-it, alger-dz, airport-west-au, zapopan-mx, volzhsky-ru, campo-bom-br, huancayo-pe, cangzhou-cn, tempe-us, fox-point-us, wollongong-au, guarulhos-br, nusfalau-ro, surabaya-id, seguela-ci, chetouane-dz, kattumannarkoil-in, brisbane-au, kiev-ua, shubra-al-khaymah-eg, goroka-pg …
 
 ## 🟠 À corriger (1)
 
-### Texte suspect dans les données (1)
-- **Takamatsu (JP, takamatsu-jp)** : complet.guide.acheter : gabarit non rempli ({{ … }}) — « inmachi (Lang Minami-shinmachi) Tokiwa-gai (常磐街) Tamachi (田町}}) »
+### Texte rédigé qui parle d'une autre ville (1)
+- **Kyivskyi (UA, kyivskyi-ua-13561778)** : l'accroche ne cite pas Kyivskyi : « Ici, l'histoire se lit dans les rues : redoutes, monuments et églises rappellent la bataille de Poltava et les figures qui l'ont marquée. Entre musées, jardin b… »
 
 ## 🟡 À surveiller (8)
 
