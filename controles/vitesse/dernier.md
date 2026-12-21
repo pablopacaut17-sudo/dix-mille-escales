@@ -1,20 +1,23 @@
-# Vitesse et accessibilité (téléphone) — 21/12/2026 20:30 UTC
+# Vitesse et accessibilité (téléphone) — 21/12/2026 23:44 UTC
 
 Durée : 0 min. Vérifié : 10 pages mesurées.
 
-Villes contrôlées : cilegon-id, casablanca-ma, manhattan-us, dunedin-nz, rangoun-mm, omoa-hn
+Villes contrôlées : maracaibo-ve, kazan-ru, kano-ng, vasteras-se, ciudad-benito-juarez-mx, behren-les-forbach-fr
 
-✅ Aucun problème trouvé.
+## 🟠 À corriger (1)
+
+### Page trop lourde sur téléphone (1)
+- **Kazan (grande)** : 2 936 Ko transférés (39 requêtes)  au-delà de 2500 Ko
 
 ## Notes
 
-- Accueil : 1 156 Ko  15 requêtes  premier affichage 0.2 s  chargée en 1.9 s
-- Outils : 443 Ko  29 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Planificateur d’itinéraire : 444 Ko  27 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Destinations : 436 Ko  23 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Cilegon (moyenne) : 688 Ko  34 requêtes  premier affichage 0.1 s  chargée en 1.8 s
-- Casablanca (grande) : 1 297 Ko  31 requêtes  premier affichage 0.2 s  chargée en 1.9 s
-- Manhattan (grande) : 1 673 Ko  37 requêtes  premier affichage 0.2 s  chargée en 1.9 s
-- Dunedin (moyenne) : 1 514 Ko  41 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Rangoun (grande) : 1 927 Ko  38 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Omoa (petite) : 857 Ko  32 requêtes  premier affichage 0.1 s  chargée en 1.7 s
+- Accueil : 1 157 Ko  15 requêtes  premier affichage 0.7 s  chargée en 2.5 s
+- Outils : 444 Ko  29 requêtes  premier affichage 0.3 s  chargée en 2.1 s
+- Planificateur d’itinéraire : 445 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.2 s
+- Destinations : 437 Ko  23 requêtes  premier affichage 0.3 s  chargée en 2.1 s
+- Maracaibo (grande) : 1 239 Ko  36 requêtes  premier affichage 0.2 s  chargée en 2.2 s
+- Kazan (grande) : 2 936 Ko  39 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Kano (grande) : 2 348 Ko  38 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Västerås (moyenne) : 1 827 Ko  38 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Ciudad Benito Juárez (moyenne) : 1 013 Ko  31 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Behren-lès-Forbach (petite) : 1 564 Ko  42 requêtes  premier affichage 0.2 s  chargée en 2.0 s
