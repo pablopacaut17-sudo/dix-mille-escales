@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-21T20:30:32Z",
+ "date": "2026-12-21T21:39:45Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "cilegon-id",
-  "casablanca-ma",
-  "phoenix-us",
-  "ballarat-au",
-  "rangoun-mm",
-  "omoa-hn",
-  "amsterdam-west-nl",
-  "vitali-ph",
-  "samara-ru",
-  "ladybrand-za"
+  "prague-cz",
+  "rome-it",
+  "tepic-mx",
+  "schwaan-de",
+  "merida-mx",
+  "caxito-ao",
+  "tokat-tr",
+  "yabucoa-pr",
+  "sunshine-coast-au",
+  "stockholm-se",
+  "strasbourg-fr",
+  "amaga-co"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Ladybrand (Afrique du Sud, petite)",
-   "detail": "« Que faire en 1 jour à Ladybrand ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }

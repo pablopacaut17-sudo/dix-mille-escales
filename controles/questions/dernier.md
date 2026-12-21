@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 21/12/2026 20:30 UTC
+# Questions-réponses par ville — 21/12/2026 21:39 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, cilegon-id, casablanca-ma, phoenix-us, ballarat-au, rangoun-mm, omoa-hn, amsterdam-west-nl, vitali-ph, samara-ru, ladybrand-za
+Villes contrôlées : prague-cz, rome-it, tepic-mx, schwaan-de, merida-mx, caxito-ao, tokat-tr, yabucoa-pr, sunshine-coast-au, stockholm-se, strasbourg-fr, amaga-co
 
-## 🟠 À corriger (1)
-
-### Pas de réponse (1)
-- **Ladybrand (Afrique du Sud, petite)** : « Que faire en 1 jour à Ladybrand ? » : rien
+✅ Aucun problème trouvé.
 
 ## Notes
 
