@@ -1,15 +1,10 @@
-# Cohérence des données — 21/12/2026 18:16 UTC
+# Cohérence des données — 21/12/2026 20:29 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7940 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8007 distances de lieux.
 
-Villes contrôlées : jining-cn, suez-eg, ruhango-rw, barmhan-kalan-in, perth-au, oslo-no, benin-city-ng, gore-nz, calgary-ca, dagenham-gb, castelo-dos-sonhos-br, raposo-tavares-br, sano-jp, washington-us, midlothian-us, darwin-au, manaus-br, acri-it, sharjah-ae, lafia-ng, napier-za, fajar-sg, adelaide-au, prague-cz, khartoum-north-sd, biloela-au, leon-de-los-aldama-mx, kyivskyi-ua-13561778, turaru-br, diadema-br, cigli-tr, garland-us, berkley-us-5413519, cairns-au, belem-br, marsciano-it, nagoya-jp, temara-ma, lagdo-cm, minehama-menagata-jp, sydney-au, pest-hu, omdurman-sd, subiaco-au, philadelphie-us, skhidni-kvartaly-ua, boconoito-ve, nova-friburgo-br, pengpu-cn, north-charleston-us, san-lorenzo-us, port-moresby-pg, santa-cruz-de-la-sierra-bo, wrzesnia-pl, virar-in, antsiranana-mg, luwero-ug, koelwar-in, melbourne-au, milan-it, alger-dz, airport-west-au, zapopan-mx, volzhsky-ru, campo-bom-br, huancayo-pe, cangzhou-cn, tempe-us, fox-point-us, wollongong-au, guarulhos-br, nusfalau-ro, surabaya-id, seguela-ci, chetouane-dz, kattumannarkoil-in, brisbane-au, kiev-ua, shubra-al-khaymah-eg, goroka-pg …
+Villes contrôlées : cilegon-id, khartoum-sd, manhattan-us, geelong-au, vijayawada-in, omoa-hn, cluj-napoca-ro, vitali-ph, samara-ru, ladybrand-za, inglewood-au, montevideo-uy, calceta-ec, kansas-city-us, ede-ng, mogi-guacu-br, riedlingen-de, melbourne-au, titiwangsa-my, kigali-rw, phoenix-us, dunedin-nz, xuzhou-cn, cedar-park-us-4557050, odz-pl, undera-in, berlin-de, gayeri-bf, wendouree-au, guayaquil-ec, piumhi-br, mississauga-ca, katumba-tz, cachoeirinha-br-3468403, yayva-ru, adelaide-au, tando-muhammad-khan-pk, lagos-ng, tijuana-mx, townsville-au, bhopal-in, napanee-ca, mannheim-de, kuttasat-kh, pest-hu, boguedia-ci, jordan-springs-au, recife-br, bonfinopolis-de-minas-br, vancouver-us, ashaiman-gh, carupano-ve, sankt-leonhard-at, auckland-nz, thanesar-in, lubumbashi-cd, zapopan-mx, christchurch-nz, beyrouth-lb, la-joya-mx-3525570, bohuniya-ua, incek-tr, varsovie-pl, bindura-zw, aberglasslyn-au, salvador-br, paramoti-br, dessalines-ht, klerksdorp-za, cameta-br, eschweiler-de, perth-au, sitiawan-my, antananarivo-mg, dallas-us, lower-hutt-nz, huizhou-cn, manteno-us, biaystok-pl, tafresh-ir …
 
-## 🟠 À corriger (1)
-
-### Texte rédigé qui parle d'une autre ville (1)
-- **Kyivskyi (UA, kyivskyi-ua-13561778)** : l'accroche ne cite pas Kyivskyi : « Ici, l'histoire se lit dans les rues : redoutes, monuments et églises rappellent la bataille de Poltava et les figures qui l'ont marquée. Entre musées, jardin b… »
-
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (9)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,8 +15,11 @@ Villes contrôlées : jining-cn, suez-eg, ruhango-rw, barmhan-kalan-in, perth-au
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Lieu très loin de la ville (1)
-- **São Paulo (BR, sao-paulo-br)** : marches « Antigo Mercado » à 43 km
+### Adresse d'une autre ville (code postal d'un autre département) (1)
+- **Belleville (FR, belleville-fr)** : manger « Restaurant L'Eau Douce » : code postal 01090 (la ville est dans le 69)
+
+### Texte qui ne cite pas la ville (1)
+- **Triunfo (BR, triunfo-br)** : resume : « São Jerônimo est une ville brésilienne de la mésorégion métropolitaine de Porto Alegre, capitale de l'État du Rio Grande do Sul, faisant par… »
 
 ## Notes
 
