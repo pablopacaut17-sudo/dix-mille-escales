@@ -119,6 +119,22 @@ def main():
                     m, _ = ok(t, att, [])
                     bons, mauvais = (bons + 1, mauvais) if not m else (bons, mauvais + 1)
                     lignes.append(f"{'✅' if not m else '❌'} recherche « {q} »" + (f" manque {m}" if m else "") + " → " + " ".join(t.split())[:300])
+            if mobile:  # « Londres › Où manger » doit ouvrir l'onglet Manger de la fiche
+                try:
+                    page.goto(SITE, wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(2000)
+                    page.fill("#q", ""); page.click("#q"); page.type("#q", "manger Londres", delay=30); page.wait_for_timeout(3500)
+                    liens = page.eval_on_selector_all("#results a", "e => e.map(a => [a.textContent.trim(), a.href])")
+                    cible = next((h for t, h in liens if "manger" in t.lower() and "/villes/" in h), None)
+                    if cible:
+                        page.goto(cible, wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(3000)
+                        actif = page.evaluate("(document.querySelector('[role=tab][aria-selected=true]') || {}).textContent || ''")
+                        bon = "anger" in actif
+                        bons, mauvais = (bons + 1, mauvais) if bon else (bons, mauvais + 1)
+                        lignes.append(f"{'✅' if bon else '❌'} « Londres › Où manger » → {cible} : onglet ouvert « {actif.strip()[:30]} »")
+                    else:
+                        mauvais += 1; lignes.append(f"❌ « manger Londres » : pas de suggestion « Où manger » ({liens[:4]})")
+                except Exception as e:
+                    lignes.append(f"❌ « Londres › Où manger » : {e}")
             lignes.append(f"[{app}] erreurs console : {len(erreurs)}" + ("" if not erreurs else " : " + " | ".join(sorted(set(erreurs))[:8])))
             ctx.close()
         nav.close()
