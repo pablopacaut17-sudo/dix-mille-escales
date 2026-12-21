@@ -21,10 +21,27 @@
     }).catch(function (e) { delete cache[url]; throw e; }));
   }
   function part(cle) { var s = 0; for (var i = 0; i < cle.length; i++) s += cle.charCodeAt(i); return s % 16; }  // même calcul que robot_archiveur.py
-  function index(theme) { return lire(RAW + theme + '/index.json'); }
+  /* 21/12/2026 : thèmes lourds destinés aux dépôts de réserve (outils/reserve/recopier-archives.yml, data/archives-inventaire.md).
+     Le dépôt de réserve est lu d'abord ; tant qu'il est vide (ou en cas d'erreur), lecture dans dix-mille-escales comme avant. */
+  var RES = 'https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-';
+  var RESERVE = { datatourisme: 3, notoriete: 4, incontournables: 4, encyclopedie: 5, histoires: 5, guides: 5, redaction: 6, photos: 6, liens: 6 };
+  function lire2(theme, chemin) {
+    if (!RESERVE[theme]) return lire(RAW + chemin);
+    return lire(RES + RESERVE[theme] + '/archives/' + chemin).catch(function () { return lire(RAW + chemin); });
+  }
+  function index(theme) {  // l'index le plus récent des deux (la réserve n'est recopiée qu'une fois par jour)
+    if (!RESERVE[theme]) return lire(RAW + theme + '/index.json');
+    var a = lire(RES + RESERVE[theme] + '/archives/' + theme + '/index.json').catch(function () { return null; });
+    var b = lire(RAW + theme + '/index.json').catch(function () { return null; });
+    return Promise.all([a, b]).then(function (x) {
+      if (!x[0] && !x[1]) throw new Error('index');
+      if (x[0] && x[1]) { x[0].__res = 1; return (x[0].dernier || '') >= (x[1].dernier || '') ? x[0] : x[1]; }
+      return x[0] || x[1];
+    });
+  }
   function fichier(theme, jour, info, cle) {
-    var b = RAW + theme + '/' + jour.slice(0, 4) + '/' + jour.slice(5, 7) + '/' + jour;
-    return lire(info.parts ? b + '/' + ('0' + part(cle)).slice(-2) + '.json.gz' : b + '.json.gz');
+    var b = theme + '/' + jour.slice(0, 4) + '/' + jour.slice(5, 7) + '/' + jour;
+    return lire2(theme, info.parts ? b + '/' + ('0' + part(cle)).slice(-2) + '.json.gz' : b + '.json.gz');
   }
   /* Valeur d'une clé à une date : {valeur, jour (du relevé), depuis} ; valeur absente = pas encore archivée à cette date. */
   function valeur(theme, cle, jour) {

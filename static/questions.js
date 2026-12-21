@@ -1109,6 +1109,17 @@
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
     if (luneQ(q)) return lune(d, m, q);
     if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit|heure doree|golden hour|heure bleue|blue hour)/)) return soleil(d, m, q);
+    // 21/12/2026 : qualité des eaux de baignade (France, classement officiel sur 4 saisons, robot_baignade.py)
+    if (a(/(eaux? de baignade|qualite de l eau|eau (est )?(propre|sale|polluee)|se baigner|baignade (propre|surveillee|autorisee|interdite)|sites? de baignade)/) && !a(/robinet/)) {
+      if (!d.baignade || !d.baignade.length) return (/^(FR|GP|MQ|GF|RE|YT)$/.test(d.cc || '') ? 'Aucun site de baignade officiellement suivi à moins de 10 km ' + deV(d.nom) + ' (contrôle sanitaire du ministère de la Santé).' : 'Le classement officiel des eaux de baignade n’est encore collecté que pour la France (data.gouv.fr) : pour ' + E(d.pays) + ', consultez les autorités locales ou, en Europe, le site de l’Agence européenne pour l’environnement.') + lien(d);
+      return 'Qualité des eaux de baignade autour ' + deV(d.nom) + ' (classement officiel sur 4 saisons, directive européenne 2006/7/CE) :'
+        + liste(d.baignade.slice(0, 10), function (x) { return '<b>' + E(x[0]) + '</b>' + (x[4] && x[4] !== d.nom ? ' (' + E(x[4]) + ')' : '') + ', ' + (x[2] < 1 ? 'moins de 1' : virg(x[2])) + ' km' + (x[3] === 'mer' ? ', mer' : x[3] === 'douce' ? ', eau douce' : '') + ' : <b>' + E(x[1] || 'non classé') + '</b>'; })
+        + '<p class="note">Source : data.gouv.fr, « Qualité des sites de baignade », données du ministère de la Santé (Licence Ouverte 2.0). En saison, les résultats d’analyses récents sont sur baignades.sante.gouv.fr.</p>';
+    }
+    // 21/12/2026 : pourboire et eau du robinet, phrases de l'article Wikivoyage du pays (robot_pourboire_eau.py), citées telles quelles
+    var pe = d.pourboire_eau, peq = a(/pourboire|service compris|laisser un tip/) ? 'pourboire' : a(/(eau du robinet|robinet|eau potable|boire l eau|eau courante)/) ? 'eau' : '';
+    if (peq && pe && pe[peq] && pe[peq].length) return (peq === 'pourboire' ? 'Pourboire ' : 'Eau du robinet ') + '(' + E(d.pays) + '), d’après le guide Wikivoyage du pays :'
+      + liste(pe[peq], function (x) { return '« ' + E(x) + ' »'; }) + '<p class="note">Source : <a href="' + E(pe.url || '') + '" rel="noopener" target="_blank">Wikivoyage, ' + E(pe.titre || d.pays) + '</a> (CC BY-SA 4.0). Usages valables pour l’ensemble du pays : vérifiez sur place.</p>';
     if (a(/(robinet|potable|moustique|piqure|tenue|vetement|pourboire|marchand|taxi|tuk|rickshaw|mendi|voler|vol a la tire|pickpocket|femme seule|enfant|bebe|handicap|animal|chien|chat|drone|alcool|ramadan|religieu|temple|mosquee|eglise|photo)/)) return null;
     // D'où viennent les visiteurs (Eurostat, 05/12/2026) : chiffres de la région ou du pays, jamais présentés comme ceux de la ville
     if (a(/(d ou viennent|d ou vient|origine des (touristes|visiteurs|voyageurs)|nationalite des (touristes|visiteurs)|(touristes|visiteurs|voyageurs) etrangers|clientele etrangere|part des etrangers|combien d etrangers|beaucoup d etrangers|beaucoup de touristes (francais|etrangers|allemands|anglais|britanniques|belges))/)) {

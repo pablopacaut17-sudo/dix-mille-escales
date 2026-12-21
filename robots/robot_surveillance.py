@@ -31,6 +31,8 @@ FICHIER_ROBOTS = "robots.yml"
 GROUPES = {"villes": "villes", "base": "base", "encyclopedie": "encyclopedie", "lieux": "lieux", "guides": "guides", "climat": "climat", "histoires": "histoires", "redaction": "redaction", "decouvertes": "decouvertes", "publier": "publier"}
 # robot -> (groupe, âge maximal en heures, nom lisible)
 ATTENDUS = {
+    "baignade": ("base", 24 * 3, "Eaux de baignade (data.gouv.fr)"),  # 21/12/2026
+    "pourboire_eau": ("base", 24 * 3, "Pourboire et eau du robinet (Wikivoyage)"),  # 21/12/2026
     "change": ("base", 30, "Change"), "feries": ("base", 30, "Jours fériés"), "securite": ("base", 30, "Sécurité"),
     "formalites": ("base", 30, "Formalités"), "cout": ("base", 30, "Coût de la vie"), "visiteurs": ("base", 24 * 8, "Visiteurs (Eurostat)"), "meteo": ("base", 30, "Météo"),
     "climat": ("climat", 30, "Climat"), "encyclopedie": ("encyclopedie", 30, "Encyclopédie"),

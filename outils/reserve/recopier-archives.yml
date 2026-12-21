@@ -1,0 +1,41 @@
+name: Recopier les archives de Dix Mille Escales (dépôt de réserve)
+
+# À INSTALLER tel quel dans .github/workflows/ des dépôts de réserve dix-mille-escales-donnees-3 à -6 (préparé le 21/12/2026).
+# Ce robot « vient chercher » (sans jeton : le dépôt dix-mille-escales est public) les thèmes lourds de la branche « archives »
+# de dix-mille-escales et les range dans la branche « archives » de CE dépôt, sans jamais rien effacer chez lui.
+# Le site lit déjà ces dépôts en premier (static/archives.js, RESERVE) et retombe sur dix-mille-escales s'ils sont vides.
+# Répartition prévue (data/archives-inventaire.md) : donnees-3 = datatourisme ; donnees-4 = notoriete, incontournables ;
+# donnees-5 = encyclopedie, histoires, guides ; donnees-6 = redaction, photos, liens. Régler THEMES ci-dessous selon le dépôt.
+# Une fois la copie vérifiée deux jours de suite (même nombre de fichiers), une séance pourra retirer ces thèmes de la branche
+# archives de dix-mille-escales pour y faire de la place (jamais avant).
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  THEMES: "datatourisme"   # à adapter : voir la répartition ci-dessus
+
+jobs:
+  recopier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Copier les thèmes
+        run: |
+          set -e
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch archives https://github.com/pablopacaut17-sudo/dix-mille-escales.git src
+          cd src && git sparse-checkout set --no-cone $(for t in $THEMES; do echo "/$t/"; done) && git checkout --quiet archives && cd ..
+          URL="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          if git clone --quiet --depth 1 --branch archives "$URL" dst 2>/dev/null; then :; else
+            mkdir dst && cd dst && git init -q -b archives && git remote add origin "$URL" && cd ..; fi
+          for t in $THEMES; do mkdir -p "dst/$t" && cp -rn "src/$t/." "dst/$t/" && cp -f "src/$t/index.json" "dst/$t/index.json"; done
+          cd dst
+          git config user.name robot-dix-mille-escales; git config user.email robot-dix-mille-escales@users.noreply.github.com
+          git add -A && (git diff --cached --quiet || git commit -qm "Archives de Dix Mille Escales recopiées le $(date -u +%F) : $THEMES")
+          for i in 1 2 3 4 5; do git push -q origin archives && exit 0; sleep $((i*20)); git pull -q --rebase origin archives || true; done
+          exit 1

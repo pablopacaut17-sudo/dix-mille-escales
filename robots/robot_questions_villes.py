@@ -149,7 +149,9 @@ def poser(page, q):
     page.fill(boite + ".q-input", q)
     page.press(boite + ".q-input", "Enter")
     t0, rep = time.time(), ""
-    while time.time() - t0 < 22:
+    # 21/12/2026 : 22 s ne suffisaient pas toujours (Ladybrand, Peshawar « que faire en 1 jour » : « rien », alors que la
+    # réponse vient bien quand la fiche de l'espace 3 a fini de se charger) : 40 s avant de conclure à une absence de réponse
+    while time.time() - t0 < 40:
         page.wait_for_timeout(600)
         rep = page.inner_text(boite + ".q-rep")
         if rep.strip() and "Je cherche" not in rep and not rep.strip().endswith("…"):

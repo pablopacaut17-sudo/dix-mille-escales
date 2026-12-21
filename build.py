@@ -1217,6 +1217,33 @@ def _oeuvres_au_musee(res):
                                    any(m[4] >= x[4] and abs(m[2] - x[2]) < 0.00135 and abs(m[3] - x[3]) < 0.0019 for m in musees))]
 
 
+BAIGNADE = None  # robot_baignade.py (21/12/2026) : {"sites": [[nom, lat, lon, qualité, commune, type]], "lien"}
+
+
+def baignade_proche(v, ctx):
+    """Sites de baignade classés à moins de 10 km du centre (France et outre-mer), les plus proches d'abord :
+    [nom, qualité, km, type d'eau, commune]."""
+    global BAIGNADE
+    if v.get("pays") not in ("FR", "GP", "MQ", "GF", "RE", "YT", "PM", "BL", "MF"):
+        return []
+    if BAIGNADE is None:
+        BAIGNADE = lire("baignade.json", {}) or {}
+        BAIGNADE["_grille"] = {}
+        for x in BAIGNADE.get("sites", []):
+            BAIGNADE["_grille"].setdefault((int(x[1] * 10), int(x[2] * 10)), []).append(x)
+    g = BAIGNADE.get("_grille") or {}
+    i, j = int(v["lat"] * 10), int(v["lon"] * 10)
+    res = []
+    for a in range(i - 2, i + 3):
+        for b in range(j - 2, j + 3):
+            for x in g.get((a, b), []):
+                d_ = dist((v["lat"], v["lon"]), (x[1], x[2]))
+                if d_ <= 10:
+                    res.append([x[0], x[3], round(d_, 1), x[5], x[4]])
+    res.sort(key=lambda r: r[2])
+    return res[:12]
+
+
 _PETITS_MOTS = {"de", "la", "le", "les", "du", "des", "d", "l", "et", "a", "en"}
 PAYS_LANGUES = None  # code pays → langues (data/pays.json), pour les noms français des incontournables (21/12/2026)
 CTX_INCONT = [0, 0]  # villes complétées, lieux ajoutés (bilan du build)
@@ -2342,6 +2369,10 @@ def page_ville(v, ctx):
                       + (f', {pr["frequence"]} Hz' if pr.get("frequence") else "") + (" (pas d’adaptateur pour les prises françaises)" if set(pr["prises"]) <= {"C", "E", "F"} else " (adaptateur nécessaire)")))
     if pr.get("conduite"):
         facts.append(("Conduite", "à " + pr["conduite"]))
+    pe_ = ctx.get("pourboire_eau", {}).get(v["pays"], {})  # 21/12/2026 : phrases de Wikivoyage (robot_pourboire_eau.py)
+    for cle_, lib_ in (("pourboire", "Pourboire"), ("eau", "Eau du robinet")):
+        if pe_.get(cle_):
+            facts.append((lib_, E(pe_[cle_][0]) + f' <a href="{E(pe_.get("url", ""))}" rel="noopener" target="_blank">(Wikivoyage, CC BY-SA)</a>'))
     if aeros:
         facts.append(("Aéroport le plus proche", f'{aeros[0][1]} ({aeros[0][0]}), {nombre(aeros[0][2])} km'))
     if enc.get("fondation"):
@@ -2673,6 +2704,11 @@ def page_ville(v, ctx):
         if essentiels.get(cle_):
             n_ = essentiels["nb_" + cle_]
             blocs_q.append(f'<p class="lead"><b>{titre_}</b> ({n_}) : ' + ", ".join(E(x["nom"]) for x in essentiels[cle_][:15]) + (" …" if n_ > 15 else "") + "</p>")
+    bq_ = baignade_proche(v, ctx)  # 21/12/2026 : classement officiel des eaux de baignade (France)
+    if bq_:
+        blocs_q.append('<p class="lead" id="baignade"><b>Qualité des eaux de baignade</b> (classement officiel sur 4 saisons) : '
+                       + ", ".join(f'{E(x[0])} ({E(x[4]) + ", " if x[4] and x[4] != v["nom"] else ""}{nombre(x[2]) if x[2] >= 1 else "moins de 1"} km) : <b>{E(x[1] or "non classé")}</b>' for x in bq_[:8])
+                       + f'. <span class="note">Source : <a href="{E(BAIGNADE.get("lien", ""))}" rel="noopener" target="_blank">data.gouv.fr</a>, données du ministère de la Santé, Licence Ouverte 2.0.</span></p>')
     for cle_, titre_ in (("toilettes", "Toilettes publiques"), ("eau_potable", "Points d’eau potable")):
         l_ = essentiels.get(cle_)
         if l_:
@@ -2865,6 +2901,12 @@ def page_ville(v, ctx):
         donnees["phrases"] = {"langue": lg_nom, "lignes": lg["lignes"][:20], "url": lg["url"], "titre": lg["titre"]}
     if pr:
         donnees["pratique"] = pr
+    bq2_ = baignade_proche(v, ctx)
+    if bq2_:
+        donnees["baignade"] = bq2_
+    pe_ = ctx.get("pourboire_eau", {}).get(v["pays"], {})
+    if pe_.get("pourboire") or pe_.get("eau"):
+        donnees["pourboire_eau"] = {k: pe_[k] for k in ("pourboire", "eau", "url", "titre") if pe_.get(k)}
     if cv:
         donnees["conseils_ville"] = cite
         donnees["arnaques"] = [t for g, t in extraits_arnaques(cv, 4) if g != "t"][:3]
@@ -3492,6 +3534,7 @@ def main():
     LIENS_MORTS.update(u for u, e in (lire_gz("liens.json.gz") or {}).items() if e[2] >= 2)
     ctx["urgences"] = (lire("urgences.json", {}) or {}).get("pays", {})
     ctx["pratique"] = (lire("pratique.json", {}) or {}).get("pays", {})
+    ctx["pourboire_eau"] = (lire("pourboire_eau.json", {}) or {}).get("pays", {})  # 21/12/2026
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
     ctx["histoires"] = {}
     dh = os.path.join(DONNEES, "histoires")
@@ -3849,6 +3892,8 @@ def main():
                ("OCDE, statistiques du tourisme", "https://data-explorer.oecd.org/", "D’où viennent les visiteurs, hors Europe (arrivées par pays de résidence)", "CC BY 4.0"),
                ("Wikimedia Commons", "https://commons.wikimedia.org/", "Photos, blasons et drapeaux", "Licence propre à chaque image, créditée sous la photo"),
                ("DATAtourisme", "https://www.datatourisme.fr/", "Sites, musées, patrimoine et agenda des villes françaises (offices de tourisme)", "Licence Ouverte 2.0"),
+               ("Qualité des sites de baignade (data.gouv.fr)", "https://www.data.gouv.fr/datasets/qualite-des-sites-de-baignade-1", "Classement officiel des eaux de baignade en France (données du ministère de la Santé)", "Licence Ouverte 2.0"),
+               ("Wikivoyage (articles des pays)", "https://fr.wikivoyage.org/", "Pourboire et eau du robinet : phrases citées telles quelles", "CC BY-SA 4.0"),
                ("Mobility Database", "https://mobilitydatabase.org/", "Réseaux de transport en commun et services de vélos ou trottinettes en libre-service", "Catalogue ouvert de MobilityData"),
                ("Open-Meteo, archive ERA5", "https://open-meteo.com/", "Qualité de l’air (et premières normales climatiques)", "CC BY 4.0"),
                ("NASA POWER", "https://power.larc.nasa.gov/", "Normales climatiques mois par mois (2001-2025 ; moyenne et écart jour/nuit)", "Données ouvertes de la NASA"),
@@ -3878,7 +3923,7 @@ def main():
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
             "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "parcs": "Parcs nationaux (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
-            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)"}
+            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)", "baignade": "Eaux de baignade (data.gouv.fr, ministère de la Santé)", "pourboire_eau": "Pourboire et eau du robinet (Wikivoyage)"}
     lignes = ""
     for k, n in noms.items():
         j = ctx["journal"].get(k)

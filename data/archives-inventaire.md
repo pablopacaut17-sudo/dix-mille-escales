@@ -101,10 +101,12 @@ seul), puis notoriete (≈ 0,16 Go par an) et les bases des textes (encyclopedie
 
 ## Ce qui reste (hors de portée de cette tâche)
 
-- Eaux de baignade : aucune donnée collectée (sources de l'EEA inaccessibles depuis GitHub, voir feuille de route).
+- Eaux de baignade : France collectée et archivée depuis le 21/12/2026 (robot_baignade.py, thème « baignade ») ; reste de l'Europe : sources de l'EEA inaccessibles depuis GitHub.
+- Pourboire et eau du robinet par pays : archivés depuis le 21/12/2026 (thème « pourboire_eau »).
+- Dépôts de réserve : robot prêt à installer (outils/reserve/recopier-archives.yml) et lecture déjà branchée sur le site.
 - Lieux OpenStreetMap complets (≈ 800 Mo, 4 branches) : seul le journal des changements est gardé ; un instantané mensuel
   complet devra aller dans un dépôt de réserve.
-- Cotes & Routes : ses propres robots sont dans le dépôt cotes-et-routes (non attaché à cette tâche) ; à inventorier de la même façon.
+- Cotes & Routes : fait dans son dépôt (archiveur.yml, branche « archives », 3 075 données suivies le 21/12/2026).
 - Déplacement des archives vers les dépôts de réserve (chantier « Débordement ») : datatourisme d'abord (voir « Tailles réelles »).
 - Lisible à une date passée depuis le 21/12/2026 : textes rédigés, fiche encyclopédique, guide Wikivoyage et incontournables
   (fiche → Formalités et sécurité → « Voir à une date passée »), en plus des 7 données du 16/12.

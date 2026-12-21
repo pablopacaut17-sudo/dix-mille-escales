@@ -81,6 +81,8 @@ jobs:
           python3 robots/robot_specialites.py || true  # plats et boissons de chaque pays (Wikidata CC0), une fois par semaine (15/12/2026)
           python3 robots/robot_notoriete.py --max ${{ vars.MAX_NOTORIETE || 30000 }} --duree-max 40 || true  # nombre de Wikipédia par lieu (Wikidata CC0), 15/12/2026
           python3 robots/robot_incontournables.py --max ${{ vars.MAX_INCONTOURNABLES || 1500 }} --duree-max 60 || true  # lieux très connus autour de chaque ville (Wikidata CC0), 15/12/2026 au soir
+          python3 robots/robot_baignade.py || true  # qualité des eaux de baignade en France (data.gouv.fr, Licence Ouverte 2.0), 21/12/2026
+          python3 robots/robot_pourboire_eau.py || true  # pourboire et eau du robinet par pays (Wikivoyage, CC BY-SA), 21/12/2026
       - name: Météo et qualité de l'air
         continue-on-error: true
         run: python3 robots/robot_meteo.py
@@ -92,7 +94,7 @@ jobs:
           cout.json cout_series.json meteo aeroports.json.gz aeroports_meta.json journal/change.json journal/feries.json
           journal/securite.json journal/formalites.json journal/cout.json journal/meteo.json journal/aeroports.json
           urgences.json journal/urgences.json conseils journal/conseils.json pratique.json journal/pratique.json langues.json journal/langues.json avis.json journal/avis.json
-          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json specialites.json journal/specialites.json notoriete.json journal/notoriete.json incontournables.json journal/incontournables.json
+          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json specialites.json journal/specialites.json notoriete.json journal/notoriete.json incontournables.json journal/incontournables.json pourboire_eau.json journal/pourboire_eau.json baignade.json journal/baignade.json
 
   encyclopedie:
     needs: villes

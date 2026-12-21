@@ -27,6 +27,15 @@ jobs:
           mkdir -p diag
           python3 robots/verif_en_ligne.py > diag/res.txt 2>&1 || true
           cat diag/res.txt
+      - name: "Essai des nouveaux robots (21/12/2026 : eaux de baignade, pourboire et eau du robinet), sans rien enregistrer"
+        run: |
+          export DME_DONNEES=/tmp/essai
+          ( python3 robots/robot_baignade.py --forcer; cat /tmp/essai/journal/baignade.json
+            python3 -c "import json;j=json.load(open('/tmp/essai/baignade.json'));print(j.get('colonnes'));print(j['sites'][:5])"
+            python3 robots/robot_pourboire_eau.py --max 12; cat /tmp/essai/journal/pourboire_eau.json
+            python3 -c "import json;j=json.load(open('/tmp/essai/pourboire_eau.json'));[print(k,v.get('titre'),v.get('pourboire'),v.get('eau')) for k,v in j['pays'].items()]"
+          ) >> diag/res.txt 2>&1 || true
+          tail -60 diag/res.txt
       - name: Enregistrer (branche diagnostic)
         run: |
           cd diag

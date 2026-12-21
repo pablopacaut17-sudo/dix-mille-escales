@@ -58,6 +58,8 @@ THEMES = [
     ("notoriete", "Notoriété des lieux (nombre de Wikipédia)", "donnees-base", ["notoriete.json"], "Wikidata, CC0", "jour", "premier"),
     # 21/12/2026 (Grand chantier) : robot Incontournables (créé le 15/12) encore écrasé à chaque passage → archivé
     ("incontournables", "Incontournables de chaque ville (lieux les plus connus, Wikidata)", "donnees-base", ["incontournables.json"], "Wikidata, CC0", "jour", None),
+    ("baignade", "Qualité des eaux de baignade (France, classement officiel)", "donnees-base", ["baignade.json"], "data.gouv.fr, Licence Ouverte 2.0", "jour", None),
+    ("pourboire_eau", "Pourboire et eau du robinet par pays (phrases de Wikivoyage)", "donnees-base", ["pourboire_eau.json"], "Wikivoyage, CC BY-SA 4.0", "jour", None),
     ("aeroports", "Aéroports proches de chaque ville", "donnees-base", ["aeroports.json.gz", "aeroports_meta.json"], "OurAirports, domaine public", "semaine", None),
     ("fetes_releves", "Fêtes et festivals relevés par ville", "donnees-decouvertes", ["fetes/"], "Wikidata CC0, DATAtourisme Licence Ouverte", "jour", None),
     ("reseaux", "Réseaux de transport des villes", "donnees-decouvertes", ["reseaux.json"], "Wikidata, CC0", "jour", None),
@@ -75,7 +77,7 @@ THEMES = [
 ]
 
 PAR_CLE = {"securite": "pays", "urgences": "pays", "pratique": "pays", "visiteurs": "pays", "langues": "langues",
-           "cout_jour": "pays", "specialites": "pays", "conseils_canada": "fichier", "feries_releves": "fichier"}
+           "cout_jour": "pays", "specialites": "pays", "pourboire_eau": "pays", "conseils_canada": "fichier", "feries_releves": "fichier"}
 
 
 def journal_ecrire(info):
