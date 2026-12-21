@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-21T20:30:31Z",
+ "date": "2026-12-21T21:16:46Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 251,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "cilegon-id",
-  "gqeberha-za",
-  "phoenix-us",
-  "dunedin-nz",
-  "rangoun-mm",
-  "omoa-hn",
-  "amsterdam-west-nl",
-  "vitali-ph"
+  "tepic-mx",
+  "schwaan-de",
+  "merida-mx",
+  "caxito-ao",
+  "tokat-tr",
+  "yabucoa-pr",
+  "sunshine-coast-au",
+  "stockholm-se"
  ],
  "problemes": [
   {
