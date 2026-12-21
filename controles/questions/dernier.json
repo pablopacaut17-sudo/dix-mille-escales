@@ -1,30 +1,30 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-21T11:45:22Z",
+ "date": "2026-12-21T20:30:32Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "dobrada-br",
-  "christchurch-nz",
-  "burry-port-gb",
-  "robbah-dz",
-  "narasaraopet-in",
-  "banha-eg",
-  "lagos-ng",
-  "copenhague-dk",
-  "lucban-ph",
-  "quito-ec"
+  "londres-gb",
+  "paris-fr",
+  "cilegon-id",
+  "casablanca-ma",
+  "phoenix-us",
+  "ballarat-au",
+  "rangoun-mm",
+  "omoa-hn",
+  "amsterdam-west-nl",
+  "vitali-ph",
+  "samara-ru",
+  "ladybrand-za"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Burry Port (Royaume-Uni, petite)",
-   "detail": "la fiche donne CWL Cardiff International Airport → « Burry Port · Royaume-Uni Gares ferroviaires : Pembrey and Burry Port, 0,1 km du centre Voir les accès Pas la réponse attendue ? ✨ Demander à l’IA Signaler une e »"
+   "categorie": "Pas de réponse",
+   "ou": "Ladybrand (Afrique du Sud, petite)",
+   "detail": "« Que faire en 1 jour à Ladybrand ? » : rien"
   }
  ],
  "corrige": [],
