@@ -1,30 +1,30 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-21T23:44:43Z",
+ "date": "2026-12-22T12:53:39Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "maracaibo-ve",
-  "kazan-ru",
-  "kano-ng",
-  "vasteras-se",
-  "ciudad-benito-juarez-mx",
-  "behren-les-forbach-fr"
+  "itumbiara-br",
+  "shanwang-cn",
+  "nero-ci",
+  "sharon-us-4950654",
+  "rostov-on-don-ru",
+  "acajutiba-br"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Kazan (grande)",
-   "detail": "2 936 Ko transférés (39 requêtes)  au-delà de 2500 Ko"
+   "gravite": "a_surveiller",
+   "categorie": "Chargement complet lent",
+   "ou": "Sharon (petite)",
+   "detail": "11.2 s"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
-  "a_surveiller": 0
+  "a_corriger": 0,
+  "a_surveiller": 1
  }
 }
