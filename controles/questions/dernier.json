@@ -1,29 +1,42 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-21T21:39:45Z",
+ "date": "2026-12-22T03:19:44Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "tepic-mx",
-  "schwaan-de",
-  "merida-mx",
-  "caxito-ao",
-  "tokat-tr",
-  "yabucoa-pr",
-  "sunshine-coast-au",
-  "stockholm-se",
-  "strasbourg-fr",
-  "amaga-co"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "maceio-br",
+  "weifang-cn",
+  "lal-bahadur-nagar-in",
+  "vienne-at",
+  "gustavo-adolfo-madero-mx",
+  "oswego-us",
+  "benin-city-ng",
+  "xiejiawan-cn",
+  "arcueil-fr",
+  "gold-coast-au"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Oswego (États-Unis, petite)",
+   "detail": "la fiche donne ORD Chicago O'Hare International Airport → « Lake Oswego · États-Unis Aéroports les plus proches de Lake Oswego : Portland International Airport (PDX), 20 km, international Salem-Willamette Valley Airport/ »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Pas de réponse",
+   "ou": "Gold Coast (Australie, moyenne)",
+   "detail": "« Que faire en 1 jour à Gold Coast ? » : rien"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 2,
   "a_surveiller": 0
  }
 }
