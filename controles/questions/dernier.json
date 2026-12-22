@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-22T18:10:42Z",
+ "date": "2026-12-22T19:54:56Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "londres-gb",
   "paris-fr",
-  "vertente-do-lerio-br",
-  "kampong-baharu-cheras-batu-sebelas-my",
-  "adelaide-au",
-  "san-pedro-de-macoris-do",
-  "manzini-sz",
-  "changde-cn",
-  "central-coast-au",
-  "putrajaya-my",
-  "munich-de",
-  "guarulhos-br"
+  "kyengera-ug",
+  "mandurah-au",
+  "biltine-td",
+  "bornova-tr",
+  "kadikkad-in",
+  "hutchinson-us-5030977",
+  "chicago-us",
+  "quatro-barras-br",
+  "korets-ua",
+  "cambridge-ca"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Guarulhos (Brésil, grande)",
-   "detail": "« Que faire en 1 jour à Guarulhos ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }

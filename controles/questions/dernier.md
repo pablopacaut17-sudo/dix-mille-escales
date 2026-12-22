@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 22/12/2026 18:10 UTC
+# Questions-réponses par ville — 22/12/2026 19:54 UTC
 
-Durée : 12 min. Vérifié : 420 questions posées.
+Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, vertente-do-lerio-br, kampong-baharu-cheras-batu-sebelas-my, adelaide-au, san-pedro-de-macoris-do, manzini-sz, changde-cn, central-coast-au, putrajaya-my, munich-de, guarulhos-br
+Villes contrôlées : londres-gb, paris-fr, kyengera-ug, mandurah-au, biltine-td, bornova-tr, kadikkad-in, hutchinson-us-5030977, chicago-us, quatro-barras-br, korets-ua, cambridge-ca
 
-## 🟠 À corriger (1)
-
-### Pas de réponse (1)
-- **Guarulhos (Brésil, grande)** : « Que faire en 1 jour à Guarulhos ? » : rien
+✅ Aucun problème trouvé.
 
 ## Notes
 
