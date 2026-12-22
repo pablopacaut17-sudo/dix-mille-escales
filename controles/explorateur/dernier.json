@@ -1,53 +1,89 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-22T10:42:45Z",
+ "date": "2026-12-22T18:10:55Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 253,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "sanxia-tw",
-  "chenini-nahal-tn",
-  "christchurch-nz",
-  "houston-us",
-  "beshkent-uz",
-  "callao-pe",
-  "upata-ve",
-  "foggy-bottom-us"
+  "vertente-do-lerio-br",
+  "kampong-baharu-cheras-batu-sebelas-my",
+  "melbourne-au",
+  "san-pedro-de-macoris-do",
+  "manzini-sz",
+  "changde-cn",
+  "toowoomba-au",
+  "putrajaya-my"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Christchurch (Nouvelle-Zélande, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 181 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Vertente do Lério (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/vertente-do-lerio-br/lieux.json.gz"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Houston (États-Unis, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Kampong Baharu Cheras Batu Sebelas (Malaisie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 178 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Upata (Venezuela, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 194 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Manzini (Eswatini, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 6 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Foggy Bottom (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Changde (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Toowoomba (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (624 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Putrajaya (Malaisie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 178 px : a (530 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -60,12 +96,36 @@
    "categorie": "Bouton qui ne fait rien",
    "ou": "Mon carnet [ordinateur]",
    "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/vertente-do-lerio-br/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Vertente do Lério (Brésil, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/vertente-do-lerio-br/lieux.json.gz"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
-  "a_surveiller": 2
+  "a_corriger": 10,
+  "a_surveiller": 6
  }
 }
