@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-22T11:14:18Z",
+ "date": "2026-12-22T11:30:11Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "prague-cz",
   "rome-it",
-  "luza-ru",
-  "city-of-port-phillip-au",
-  "merrylands-au",
-  "sangueya-gn",
-  "lincoln-us",
-  "gaborone-bw",
-  "barbacena-br",
-  "varsovie-pl",
-  "callao-pe",
-  "virar-in"
+  "high-peak-gb",
+  "logan-city-au",
+  "beechboro-au",
+  "abu-zabad-sd",
+  "cambridge-us",
+  "epworth-zw",
+  "sacaba-bo",
+  "belgrade-rs",
+  "santa-cruz-de-la-sierra-bo",
+  "wanzhou-cn"
  ],
  "problemes": [],
  "corrige": [],
