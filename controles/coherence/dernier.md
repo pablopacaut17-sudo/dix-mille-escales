@@ -1,10 +1,10 @@
-# Cohérence des données — 22/12/2026 11:13 UTC
+# Cohérence des données — 22/12/2026 12:11 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8096 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7792 distances de lieux.
 
-Villes contrôlées : luza-ru, tauranga-nz, merrylands-au, sangueya-gn, charlotte-us, gaborone-bw, sacaba-bo, varsovie-pl, callao-pe, kabul-af, dakor-in, edmonton-ca, gunan-cn, figueira-br, valley-cottage-us, circoiscrizione-iii-it, pretoria-za, brisbane-au, high-peak-gb, toowoomba-au, beechboro-au, abu-zabad-sd, south-boston-us, atbara-sd, valinhos-br, yekaterinburg-ru, barquisimeto-ve, amman-jo, badnawar-in, santiago-de-queretaro-mx, hindupur-in, el-colorado-ar, council-bluffs-us, strogino-ru, lome-tg, sydney-au, weesp-nl, city-of-port-phillip-au, caloundra-west-au, beni-hassane-tn, cienfuegos-cu, chililabombwe-zm, perdizes-br, kharkiv-ua, guayaquil-ec, chaozhou-cn, jianlong-cn, santiago-de-los-caballeros-do, baguio-ph, wanchaq-pe, scotch-plains-us, santa-coloma-de-gramenet-es, kananga-cd, auckland-nz, aurec-sur-loire-fr, ballarat-au, windsor-au, kyangwali-refugee-camp-ug, cambridge-ca, sale-ma, feira-de-santana-br, krasnoyarsk-ru, salvador-br, qingyuan-cn, laisu-cn, san-diego-us, new-mirpur-city-pk, rio-tinto-br, atoyatempan-mx, logrono-es, sokoto-ng, adelaide-au, pontremoli-it, manukau-city-nz, kingswood-park-au, ambodimanga-ii-mg, south-bend-us, siguiri-gn, santa-rosa-ar, volgograd-ru …
+Villes contrôlées : san-martin-pe, shanwang-cn, nero-ci, sharon-us-4950654, minsk-by, acajutiba-br, nyala-sd, borivli-in, kansk-ru, kaiapoi-nz, sydney-au, ouagadougou-bf, newcastle-au, nankin-cn, zapopan-mx, montigny-en-gohelle-fr, arequipa-pe, deer-valley-us, campo-largo-br, kishaba-jp, nefta-tn, banbury-don-mills-ca, kazan-ru, santa-isabel-do-rio-negro-br, kikolo-ao, khomeyni-shahr-ir, oldenburg-de, chirnside-park-au, auckland-nz, le-caire-eg, sunshine-coast-au, ankara-tr, port-au-prince-ht, tournefeuille-fr, valencia-ve, north-peoria-us, araguari-br, tovuz-az, barma-sl, douglasdale-ca, novosibirsk-ru, san-agustin-pe, beni-cd, vinh-long-vn, francfort-de, perth-city-centre-au, adelaide-au, ilorin-ng, bendigo-au, visakhapatnam-in, calgary-ca, gura-sutii-ro, cali-co, iguala-de-la-independencia-mx, san-nicolas-de-los-arroyos-ar, darya-khan-pk, mankesim-gh, holualoa-us, moscou-ru, arapora-br, mostaganem-dz, insein-mm, cergy-pontoise-fr, carnegie-au, brisbane-au, omdurman-sd, dili-tl, aurangabad-in, montreal-ca, brignais-fr, porto-alegre-br, la-paz-mx, cidade-lider-br, dehdez-ir, tougue-gn, kentfield-us, sofia-bg, santa-luz-br, bunia-cd, siheungdong-kr …
 
-## 🟡 À surveiller (12)
+## 🟡 À surveiller (7)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -14,15 +14,6 @@ Villes contrôlées : luza-ru, tauranga-nz, merrylands-au, sangueya-gn, charlott
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
-
-### Adresse d'une autre ville (code postal d'un autre département) (4)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
-- **Marne La Vallée (FR, marne-la-vallee-fr)** : faire « Salle de musculation du gymnase du Champy » : code postal 93160 (la ville est dans le 77)
-
-### Accroche rédigée qui ne nomme pas la ville (1)
-- **Wrzeszcz Dolny (PL, wrzeszcz-dolny-pl)** : « Ce quartier se découvre à pied, entre une volière, un mémorial et une belle variété d'adresses, du café de quartier au restaurant régional. Les prix y sont nett… »
 
 ## Notes
 
