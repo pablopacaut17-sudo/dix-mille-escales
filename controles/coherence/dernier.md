@@ -1,15 +1,10 @@
-# Cohérence des données — 23/12/2026 16:02 UTC
+# Cohérence des données — 23/12/2026 21:39 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7870 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8359 distances de lieux.
 
-Villes contrôlées : jodhpur-in, gerenzano-it, gold-coast-au, ikere-ekiti-ng, cherepovets-ru, boujniba-ma, sydney-au, bucarest-ro, el-cafetal-ve, edmonton-ca, renyi-cn, doubleview-au, dakar-sn, uji-jp, medellin-co, north-patchogue-us, altamira-br, poza-rica-de-hidalgo-mx, luliang-cn, romano-d-ezzelino-it, townsville-au, masindi-ug, pyatigorsk-ru, tis-isat-et, melbourne-au, prague-cz, cangucu-br, merida-mx, ghormach-af, cornubia-au, kaduna-ng, encheng-cn, buenos-aires-ar, angola-us, cachoeirinha-br, tlalpan-mx, xining-cn, abalak-ru, newcastle-au, worcester-za, torun-pl, melqa-el-ouidane-ma, perth-au, londres-gb, el-bordo-ar, chicago-us, o-cho-dua-vn, alexandria-au, kakamega-ke, karawang-id, caracas-ve, air-force-academy-us, caraguatatuba-br, boulder-us, navi-mumbai-in, nykbing-falster-dk, wollongong-au, teshi-old-town-gh, varna-bg, misserete-bj, brisbane-au, voronezh-ru, tuparetama-br, san-antonio-us, thanh-phu-vn, cleveland-au, benin-city-ng, mudanjiang-cn, trujillo-pe, savannah-us-4656006, san-carlos-del-zulia-ve, bella-vista-do, zhangjiagang-cn, matlock-gb, port-moresby-pg, buea-cm, borshchahivka-ua, bereni-dialla-ci, adelaide-au, hambourg-de …
+Villes contrôlées : beihai-cn, fortaleza-br, frisco-us, barcelone-es, bumba-cd, pointe-noire-cg, krupina-sk, maymana-af, ulan-ude-ru, la-havane-cu, cursino-br, hezhou-cn, ensley-us, raceview-au, lower-hutt-nz, dianambroufla-ci, perth-au, moita-bonita-br, martapura-id, belem-br, scottsdale-us, milan-it, bukoba-tz, matola-mz, mallersdorf-pfaffenberg-de, migdal-haemeq-il, dordrecht-nl, ecatepec-de-morelos-mx, poa-br, istanbul-tr, walnut-creek-us, ngaio-nz, dunedin-nz, kestell-za, auckland-nz, san-jose-ar-3428928, sukawati-id, buenos-aires-ar, st-catharines-ca, varsovie-pl, al-mahallah-al-kubra-eg, le-cap-za, ringe-dk, vilholi-in, almetyevsk-ru, ciudad-juarez-mx, paulo-afonso-br, bayan-nur-cn, palm-desert-us, cable-beach-au, wellington-nz, feraoun-dz, adelaide-au, machagai-ar, ongole-in, maceio-br, villahermosa-mx, pest-hu, esna-eg, omdurman-sd, cerano-it, dastgerd-ir, a-coruna-es, san-diego-us, rio-branco-br, singapour-sg, downtown-fredericton-ca, matamata-nz, hamilton-nz, frischgewaagd-za, brisbane-au, assai-br, al-qurnah-iq, arequipa-pe, vallejo-us, hambourg-de, agadir-ma, ouagadougou-bf, sao-sebastiao-da-pedreira-pt, toshbuloq-uz …
 
-## 🟠 À corriger (1)
-
-### Texte rédigé qui parle d'une autre ville (1)
-- **Desnyanskyi (UA, desnyanskyi-ua)** : l'accroche cite Desna et pas Desnyanskyi : « Au bord de la Desna, cette ville ukrainienne réunit un Dytynets archéologique, des églises et des musées qui racontent une longue histoire. Ses rues calmes se d… »
-
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (10)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,8 +15,10 @@ Villes contrôlées : jodhpur-in, gerenzano-it, gold-coast-au, ikere-ekiti-ng, c
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (1)
-- **Rasapūdipalem (IN, rasapudipalem-in)** : « Une ville côtière indienne où les collines, les parcs et les sites militaires se côtoient, avec des points de vue sur la mer et une cuisine régionale très acces… »
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
 
 ## Notes
 
