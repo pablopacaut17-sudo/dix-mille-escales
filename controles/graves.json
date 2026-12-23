@@ -11,8 +11,15 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-23T19:35:29Z",
-   "graves": [],
+   "date": "2026-12-23T19:55:45Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : nombre d'habitants",
+     "ou": "Rio Novo (Brésil, petite)",
+     "detail": "réponse 40 706  fiche 8 518 → « Ipiaú · Brésil Ipiaú compte 40 706 habitants (2022) ; elle se classe 14 874ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Sig »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +28,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-23T19:35:29Z",
- "nb_graves": 0
+ "date": "2026-12-23T19:55:45Z",
+ "nb_graves": 1
 }
