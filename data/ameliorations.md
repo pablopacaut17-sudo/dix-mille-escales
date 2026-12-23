@@ -2,6 +2,9 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 23 décembre 2026 (19 h 45 UTC, veille des pannes graves)
+- Panne grave (contrôle questions-réponses de 14 h 07) : sur la fiche de Somerset (Pennsylvanie), « Combien d'habitants à Somerset ? » et « Quelle distance entre Paris et Somerset ? » répondaient pour Bellflower (Californie), dont un ancien nom GeoNames est « Somerset » et qui est plus peuplée. Correction (static/questions.js, preferePage) : dans la boîte d'une fiche, une ville trouvée seulement par un autre nom identique au nom de la ville de la page cède la place à la ville de la page (questions simples et questions à deux villes). Ailleurs, rien ne change.
+
 ## 23 décembre 2026 (13 h 40 UTC, veille des pannes graves)
 - Panne grave (contrôle questions-réponses de 11 h 30) : « Quel temps fait-il à Apprompron en mars ? » (et Starchiojd) répondait pour Mars (États-Unis), car le mois « mars » était pris pour la ville. Correction dans static/questions.js (trouverVilleIndex) : un nom de mois seul n'est pris pour une ville qu'en dernier recours, après les autres villes et les pays, et jamais devant la ville de la page. « Quel temps à Mars ? » donne toujours Mars. Question fixe ajoutée au testeur (Rome en mars).
 

@@ -1389,6 +1389,22 @@
 
   /* Deux villes dans la même question (« distance Paris Rome », « Séville ou Malaga en avril ? », « décalage horaire
      entre Paris et Tokyo ») : la réponse est calculée à partir des fiches des deux villes. */
+  // 23/12/2026 (contrôle questions-réponses, panne grave) : sur la fiche de Somerset (Pennsylvanie), « Combien d'habitants à
+  // Somerset ? » répondait pour Bellflower, dont un ancien nom (alias GeoNames) est « Somerset ». Dans la boîte d'une fiche, une
+  // ville trouvée seulement par un autre nom qui est aussi le nom de la ville de la page cède la place à la ville de la page.
+  var lignesPage = {};
+  function lignePage(vp) {
+    if (!vp || !index) return null;
+    if (!(vp in lignesPage)) { lignesPage[vp] = null; for (var i = 0; i < index.length; i++) if (index[i][1] === vp) { lignesPage[vp] = index[i]; break; } }
+    return lignesPage[vp];
+  }
+  function preferePage(r, q, vp) {
+    var p = r && vp && r[1] !== vp ? lignePage(vp) : null;
+    if (!p) return r;
+    var t = ' ' + norm(q) + ' ', np = norm(p[0]), nr = norm(r[0]);
+    if (np.length >= 3 && t.indexOf(' ' + np + ' ') > -1 && t.indexOf(' ' + nr + ' ') < 0 && np.indexOf(nr) < 0) return p;
+    return r;
+  }
   function deuxVilles(q, vp) {
     var mots = norm(q).split(' '), trouves = [], i = 0;
     while (i < mots.length && trouves.length < 3) {
@@ -1402,8 +1418,8 @@
     }
     if (vp) trouves = trouves.map(function (r) {  // homonyme de la ville de la page : la ville de la page (21/12/2026, Khorol’)
       var b = function (s) { return String(s || '').replace(/-[a-z]{2}(-\d+)?$/, ''); };
-      if (r[1] !== vp && b(r[1]) === b(vp)) { r = r.slice(); r[1] = vp; } return r;
-    });
+      if (r[1] !== vp && b(r[1]) === b(vp)) { r = r.slice(); r[1] = vp; } return preferePage(r, q, vp);
+    }).filter(function (r, i, l) { return !l.slice(0, i).some(function (x) { return x[1] === r[1]; }); });
     return trouves.length === 2 ? trouves : null;
   }
   var COMPARE = /(distance|km|kilometre|loin|combien de temps|duree|trajet|vol |en avion| ou | vs |versus|compar|difference|decalage|plus chaud|plus froid|plus de soleil|moins de pluie|plus de pluie|mieux|entre )/;
@@ -1597,7 +1613,8 @@
     function baseSlug(s) { return String(s || '').replace(/-[a-z]{2}(-\d+)?$/, ''); }
     function trouverVille(q) {
       var r = trouverVilleIndex(q);
-      if (r && parMois && villePage) return null;  // seul un nom de mois ressemble à une ville : c'est la ville de la page
+      if (r && parMois && villePage) return null;
+      r = preferePage(r, q, villePage);  // seul un nom de mois ressemble à une ville : c'est la ville de la page
       if (r && villePage && r[1] !== villePage && baseSlug(r[1]) === baseSlug(villePage)) {
         var x = r.slice(); x[1] = villePage; return x;
       }
