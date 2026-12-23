@@ -1,77 +1,119 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-22T19:39:33Z",
+ "date": "2026-12-23T01:42:36Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
-  "boutons touchés": 247,
+  "boutons touchés": 250,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "kyengera-ug",
-  "city-of-port-phillip-au",
-  "biltine-td",
-  "bornova-tr",
-  "kadikkad-in",
-  "hutchinson-us-5030977",
-  "jacksonville-us",
-  "quatro-barras-br"
+  "la-rioja-ar",
+  "east-hills-us",
+  "thai-nguyen-vn",
+  "san-miguel-de-allende-mx",
+  "bayeux-br",
+  "yangzhou-cn",
+  "marsa-matruh-eg",
+  "makongolosi-tz"
  ],
  "problemes": [
   {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "East Hills (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "San Miguel de Allende (Mexique, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : a (540 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Bayeux (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Yangzhou (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Marsá Maţrūḩ (Égypte, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 240 px : a (697 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/makongolosi-tz/lieux.json.gz"
+  },
+  {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+   "ou": "Makongolosi (Tanzanie, petite) [téléphone]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/makongolosi-tz/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/makongolosi-tz/lieux.json.gz"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Kyengera (Ouganda, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 185 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "City of Port Phillip (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Hutchinson (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Jacksonville (États-Unis, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Quatro Barras (Brésil, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [téléphone]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/makongolosi-tz/lieux.json.gz"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/makongolosi-tz/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [ordinateur]",
+   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/makongolosi-tz/lieux.json.gz"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/makongolosi-tz/lieux.json.gz"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Makongolosi (Tanzanie, petite) [ordinateur]",
+   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/makongolosi-tz/lieux.json.gz"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 5,
-  "a_surveiller": 2
+  "a_corriger": 9,
+  "a_surveiller": 5
  }
 }
