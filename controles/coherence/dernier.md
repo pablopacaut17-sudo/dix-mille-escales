@@ -1,15 +1,10 @@
-# Cohérence des données — 23/12/2026 00:49 UTC
+# Cohérence des données — 23/12/2026 06:40 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8543 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7492 distances de lieux.
 
-Villes contrôlées : nanganga-tz, gardony-hu, tlaquepaque-mx, milan-it, callao-pe, nova-iguacu-br, santiago-de-queretaro-mx, normanhurst-au, kidarakulam-in, meerut-in, al-khusus-eg, vilnius-lt, puthia-bd, kalispell-us, ballarat-au, kampala-ug, ladario-br, adelaide-au, bonaberi-cm, kahl-am-main-de, salem-us, stockholm-se, belem-br, punta-arenas-cl, fort-worth-us, melton-au, lidu-cn, hefei-cn, ota-ng, kerch-ua, yunlong-cn, bellflower-us, logan-city-au, dar-es-salaam-tz, poloni-br, perth-au, guerin-kouka-tg, novoivanovskoye-ru, miramar-us, saint-petersbourg-ru, guarulhos-br, teresina-br, new-york-us, chermside-west-au, kishorganj-bd, coimbatore-in, medina-estates-gh, west-bromwich-gb, beppu-jp, los-altos-us, darwin-au, ibadan-ng, lago-norte-br, sydney-au, betafo-mg, sturlic-ba, astoria-us, pest-hu, valencia-ve, bauru-br, ottawa-ca, marsden-au, barpali-in, luohe-cn, ilesa-ng, pock-pl, thanh-pho-ba-ria-vn, chapel-hill-us, mandurah-au, soweto-za, colonia-aurora-ar, melbourne-au, menzel-kamel-tn, zhmerynka-ua, guadalupe-mx, bruxelles-be, guayaquil-ec, pedreira-br, iztapalapa-mx, corrimal-au …
+Villes contrôlées : petrozavodsk-ru, ujkigyos-hu, nanchang-cn, touba-sn, drexel-heights-us, mukono-ug, tema-new-town-gh, cumana-ve, sofia-bg, lima-pe, hirado-jp, shailer-park-au, nizamabad-in, adelaide-au, la-havane-cu, metairie-us, santiago-br, port-moresby-pg, bolzano-it, rovenki-ru, mandalay-mm, alexandrie-eg, amherstview-ca, nansana-ug, lobogba-ci, macae-br, yekaterinburg-ru, goiania-br, seorinarayan-in, taringa-au, minato-city-jp, auckland-nz, leon-de-los-aldama-mx, miramar-mx, pedro-luro-ar, bendigo-au, cacak-rs, ust-katav-ru, maoming-cn, kano-ng, tara-hills-us, ondo-ng, tenenkou-ml, sao-jose-de-ribamar-br, rostov-on-don-ru, belo-horizonte-br, kharsawan-in, blaxland-au, yongan-cn, brisbane-au, zapopan-mx, garden-grove-us, reginopolis-br, hamilton-nz, villeurbanne-fr, harsefeld-de, zaozhuang-cn, monrovia-lr, azle-us, cotonou-bj, mkushi-zm, huaraz-pe, dublin-ie, barquisimeto-ve, fengrun-cn, wollstonecraft-au, lusail-qa, perth-au, san-diego-us, halifax-ca, salinera-colan-pe, manukau-city-nz, zenica-ba, baunatal-de, songjiang-cn, niamey-ne, schofield-wheeler-us, harar-et, kaoueni-yt, catanduva-br …
 
-## 🟠 À corriger (1)
-
-### Texte suspect dans les données (1)
-- **Téhéran (IR, teheran-ir)** : complet.guide.voir : gabarit non rempli ({{ … }}) — « et une zone de libre globe debout or fabriqués à partir de {{unité|34|kilogrammes}} d'or et un 51,366 étonnantes pierres »
-
-## 🟡 À surveiller (7)
+## 🟡 À surveiller (10)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -19,6 +14,11 @@ Villes contrôlées : nanganga-tz, gardony-hu, tlaquepaque-mx, milan-it, callao-
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
+
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
 
 ## Notes
 
