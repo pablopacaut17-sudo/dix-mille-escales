@@ -11,8 +11,15 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-23T11:18:29Z",
-   "graves": [],
+   "date": "2026-12-23T11:30:02Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : températures du mois",
+     "ou": "Apprompron (Côte d’Ivoire, petite)",
+     "detail": "« Quel temps fait-il à Apprompron en mars ? » : fiche 23.3 / 30.9 °C, réponse [8.0, -4.0]"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +28,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-23T11:18:29Z",
- "nb_graves": 0
+ "date": "2026-12-23T11:30:02Z",
+ "nb_graves": 1
 }
