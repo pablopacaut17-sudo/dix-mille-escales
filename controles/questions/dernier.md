@@ -1,19 +1,13 @@
-# Questions-réponses par ville — 23/12/2026 02:16 UTC
+# Questions-réponses par ville — 23/12/2026 11:18 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, shubra-al-khaymah-eg, duvall-us, tonala-mx, houston-us, szekesfehervar-hu, saint-petersbourg-ru, salvador-br, burwood-east-au, sao-francisco-de-assis-br, heimberg-ch
+Villes contrôlées : prague-cz, rome-it, trubchevsk-ru, darwin-au, touggourt-dz, awendo-ke, salto-br, le-caire-eg, red-bluff-us, barranquilla-co, nishio-jp, leverkusen-de
 
-## 🔴 Graves (1)
+## 🟠 À corriger (1)
 
-### Réponse fausse : monnaie (1)
-- **Saint-Pétersbourg (Russie, grande)** : « Quelle monnaie utilise-t-on à Saint-Pétersbourg ? » devrait citer RUB (rouble russe) → « Saint-Pétersbourg · Russie Monnaie de Saint-Pétersbourg · Musée · ★ incontournable date : 1724 La monnaie de Saint-Pétersbourg (Санкт-Петербургский монетный дво »
-
-## 🟠 À corriger (2)
-
-### Réponse qui ne parle pas de la ville demandée (2)
-- **Duvall (États-Unis, petite)** : « Quel temps fait-il à Duvall en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »
-- **Heimberg (Suisse, petite)** : « Quel temps fait-il à Heimberg en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »
+### Réponse qui ne parle pas de la ville demandée (1)
+- **Salto (Brésil, moyenne)** : « Que faire en 1 jour à Salto ? » → « Posez une question, par exemple « Faut-il un visa pour le Japon ? ». »
 
 ## Notes
 

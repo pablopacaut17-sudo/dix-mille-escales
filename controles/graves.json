@@ -11,15 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-23T02:16:30Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : monnaie",
-     "ou": "Saint-Pétersbourg (Russie, grande)",
-     "detail": "« Quelle monnaie utilise-t-on à Saint-Pétersbourg ? » devrait citer RUB (rouble russe) → « Saint-Pétersbourg · Russie Monnaie de Saint-Pétersbourg · Musée · ★ incontournable date : 1724 La monnaie de Saint-Pétersbourg (Санкт-Петербургский монетный дво »"
-    }
-   ],
+   "date": "2026-12-23T11:18:29Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -28,6 +21,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-23T10:48:24Z",
- "nb_graves": 1
+ "date": "2026-12-23T11:18:29Z",
+ "nb_graves": 0
 }

@@ -1,48 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-23T02:16:30Z",
+ "date": "2026-12-23T11:18:29Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "shubra-al-khaymah-eg",
-  "duvall-us",
-  "tonala-mx",
-  "houston-us",
-  "szekesfehervar-hu",
-  "saint-petersbourg-ru",
-  "salvador-br",
-  "burwood-east-au",
-  "sao-francisco-de-assis-br",
-  "heimberg-ch"
+  "prague-cz",
+  "rome-it",
+  "trubchevsk-ru",
+  "darwin-au",
+  "touggourt-dz",
+  "awendo-ke",
+  "salto-br",
+  "le-caire-eg",
+  "red-bluff-us",
+  "barranquilla-co",
+  "nishio-jp",
+  "leverkusen-de"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Duvall (États-Unis, petite)",
-   "detail": "« Quel temps fait-il à Duvall en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "Saint-Pétersbourg (Russie, grande)",
-   "detail": "« Quelle monnaie utilise-t-on à Saint-Pétersbourg ? » devrait citer RUB (rouble russe) → « Saint-Pétersbourg · Russie Monnaie de Saint-Pétersbourg · Musée · ★ incontournable date : 1724 La monnaie de Saint-Pétersbourg (Санкт-Петербургский монетный дво »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Heimberg (Suisse, petite)",
-   "detail": "« Quel temps fait-il à Heimberg en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
+   "ou": "Salto (Brésil, moyenne)",
+   "detail": "« Que faire en 1 jour à Salto ? » → « Posez une question, par exemple « Faut-il un visa pour le Japon ? ». »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 1,
-  "a_corriger": 2,
+  "grave": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
