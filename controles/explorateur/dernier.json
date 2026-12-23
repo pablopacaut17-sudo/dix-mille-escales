@@ -1,65 +1,77 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-23T10:48:24Z",
+ "date": "2026-12-23T18:07:22Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
-  "boutons touchés": 256,
+  "boutons touchés": 255,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "ruse-au",
-  "dar-naim-mr",
-  "guayaquil-ec",
-  "sydney-au",
-  "itabira-br",
-  "batam-id",
-  "naples-manor-us",
-  "tarsus-tr"
+  "yokote-jp",
+  "gold-coast-au",
+  "shenandoah-us",
+  "varsovie-pl",
+  "yichang-cn",
+  "zitong-cn",
+  "rionegro-co",
+  "perth-au"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Ruse (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Gold Coast (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Dar Naim (Mauritanie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 24 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Guayaquil (Équateur, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 255 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Itabira (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Batam (Indonésie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 259 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Naples Manor (États-Unis, petite) [téléphone]",
+   "ou": "Shenandoah (États-Unis, petite) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Varsovie (Pologne, grande) [téléphone]",
+   "detail": "la page dépasse de 14 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (564 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Varsovie (Pologne, grande) [téléphone]",
+   "detail": "onglet « À faire » : la page dépasse de 14 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (564 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Yichang (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Zitong (Chine, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Rionegro (Colombie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 189 px : a (456 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Perth (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -77,7 +89,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 6,
+  "a_corriger": 8,
   "a_surveiller": 2
  }
 }
