@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-23T18:07:22Z",
+ "date": "2026-12-23T19:16:44Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 255,
+  "sections repliables ouvertes": 2,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,81 +15,51 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "yokote-jp",
-  "gold-coast-au",
-  "shenandoah-us",
-  "varsovie-pl",
-  "yichang-cn",
-  "zitong-cn",
-  "rionegro-co",
-  "perth-au"
+  "nungua-gh",
+  "khanty-mansiysk-ru",
+  "joao-alfredo-br",
+  "walden-us",
+  "shibata-jp",
+  "heves-hu",
+  "sofia-bg",
+  "maceio-br"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Gold Coast (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Nungua (Ghana, petite) [téléphone]",
+   "detail": "onglet « Plus » : la page dépasse de 76 px : a (446 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Shenandoah (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "João Alfredo (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (459 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Varsovie (Pologne, grande) [téléphone]",
-   "detail": "la page dépasse de 14 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (564 px)"
+   "ou": "Walden (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Varsovie (Pologne, grande) [téléphone]",
-   "detail": "onglet « À faire » : la page dépasse de 14 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (564 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Yichang (Chine, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Zitong (Chine, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Rionegro (Colombie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 189 px : a (456 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Perth (Australie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Maceió (Brésil, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (934 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 8,
-  "a_surveiller": 2
+  "a_corriger": 4,
+  "a_surveiller": 1
  }
 }
