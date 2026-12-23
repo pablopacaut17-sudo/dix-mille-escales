@@ -1,29 +1,48 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-22T19:54:56Z",
+ "date": "2026-12-23T02:16:30Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "kyengera-ug",
-  "mandurah-au",
-  "biltine-td",
-  "bornova-tr",
-  "kadikkad-in",
-  "hutchinson-us-5030977",
-  "chicago-us",
-  "quatro-barras-br",
-  "korets-ua",
-  "cambridge-ca"
+  "barcelone-es",
+  "istanbul-tr",
+  "shubra-al-khaymah-eg",
+  "duvall-us",
+  "tonala-mx",
+  "houston-us",
+  "szekesfehervar-hu",
+  "saint-petersbourg-ru",
+  "salvador-br",
+  "burwood-east-au",
+  "sao-francisco-de-assis-br",
+  "heimberg-ch"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Duvall (États-Unis, petite)",
+   "detail": "« Quel temps fait-il à Duvall en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "Saint-Pétersbourg (Russie, grande)",
+   "detail": "« Quelle monnaie utilise-t-on à Saint-Pétersbourg ? » devrait citer RUB (rouble russe) → « Saint-Pétersbourg · Russie Monnaie de Saint-Pétersbourg · Musée · ★ incontournable date : 1724 La monnaie de Saint-Pétersbourg (Санкт-Петербургский монетный дво »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Heimberg (Suisse, petite)",
+   "detail": "« Quel temps fait-il à Heimberg en mars ? » → « Le Mars · États-Unis En mars au Mars : environ 8 °C l’après-midi et -4 °C la nuit, 40 mm de pluie. Voir le climat mois par mois Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
+  }
+ ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 0,
+  "grave": 1,
+  "a_corriger": 2,
   "a_surveiller": 0
  }
 }
