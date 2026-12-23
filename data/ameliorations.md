@@ -2,6 +2,9 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 23 décembre 2026 (13 h 40 UTC, veille des pannes graves)
+- Panne grave (contrôle questions-réponses de 11 h 30) : « Quel temps fait-il à Apprompron en mars ? » (et Starchiojd) répondait pour Mars (États-Unis), car le mois « mars » était pris pour la ville. Correction dans static/questions.js (trouverVilleIndex) : un nom de mois seul n'est pris pour une ville qu'en dernier recours, après les autres villes et les pays, et jamais devant la ville de la page. « Quel temps à Mars ? » donne toujours Mars. Question fixe ajoutée au testeur (Rome en mars).
+
 ## 21 décembre 2026 (21 h UTC, avec Pablo : « fais la 7 », c'est-à-dire tout ce qui restait)
 - **Eaux de baignade (France)** : nouveau robot robots/robot_baignade.py (groupe base, relu chaque semaine) : fichier national « Qualité des sites de baignade » de data.gouv.fr (données du ministère de la Santé, Licence Ouverte 2.0) avec coordonnées et classement officiel sur 4 saisons ; essai réel depuis GitHub : 3 340 sites (2 456 excellente, 565 bonne, 131 suffisante, 147 insuffisante, 41 non classés) ; fiches françaises : sites à moins de 10 km ; boîte : « qualité de l'eau de baignade à Biarritz » ; archivé. L'Europe hors France attend toujours une source joignable depuis GitHub.
 - **Pourboire et eau du robinet** : nouveau robot robots/robot_pourboire_eau.py (groupe base, 60 pays par passage) : phrases de l'article Wikivoyage du pays citées telles quelles, avec lien et licence (CC BY-SA 4.0) ; essai réel sur 12 pays : 6 phrases sur l'eau du robinet, 1 sur le pourboire (les petits articles en parlent peu) ; fiche d'identité et boîte à questions ; archivé. Rien n'est inventé : sans phrase trouvée, la boîte renvoie aux textes du guide.

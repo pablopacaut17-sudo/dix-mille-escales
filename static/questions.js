@@ -37,12 +37,21 @@
     }).catch(function () { cb('erreur'); });
   }
 
-  function trouverVilleIndex(q) {
+  // 23/12/2026 (contrôle questions-réponses) : « Quel temps fait-il à Apprompron en mars ? » répondait pour Mars (États-Unis) :
+  // un nom de mois seul n'est pris pour une ville qu'en dernier recours (après les autres villes et les pays), jamais devant
+  // la ville de la page (trouverVille)
+  var parMois = false;
+  function trouverVilleIndex(q) {  // parMois = vrai si la ville trouvée n'est qu'un nom de mois
+    parMois = false;
+    return trouverVilleIndex1(q, false) || trouverVilleIndex1(q, true);
+  }
+  function trouverVilleIndex1(q, mois) {
     var mots = norm(q).replace(/(^| )il y a \S+ (jours?|semaines?|mois|ans?|annees?)( |$)/, ' ').trim().split(' '), meilleur = null, long = 0;  // « il y a 3 ans » : pas la ville d'Ans (16/12/2026)
-    for (var i = 0; i < mots.length; i++) {
+    if (mois) { for (var i = 0; i < mots.length; i++) if (MOIS.indexOf(mots[i]) > -1 && noms[mots[i]]) { parMois = true; return noms[mots[i]]; } return null; }
+    for (i = 0; i < mots.length; i++) {
       for (var l = Math.min(5, mots.length - i); l >= 1; l--) {
         var g = mots.slice(i, i + l).join(' ');
-        if (l === 1 && (vide[g] || g.length < 3)) continue;
+        if (l === 1 && (vide[g] || g.length < 3 || MOIS.indexOf(g) > -1)) continue;
         if (noms[g] && (l > long || (l === long && poids(noms[g]) > poids(meilleur)))) { meilleur = noms[g]; long = l; break; }
       }
     }
@@ -1588,6 +1597,7 @@
     function baseSlug(s) { return String(s || '').replace(/-[a-z]{2}(-\d+)?$/, ''); }
     function trouverVille(q) {
       var r = trouverVilleIndex(q);
+      if (r && parMois && villePage) return null;  // seul un nom de mois ressemble à une ville : c'est la ville de la page
       if (r && villePage && r[1] !== villePage && baseSlug(r[1]) === baseSlug(villePage)) {
         var x = r.slice(); x[1] = villePage; return x;
       }

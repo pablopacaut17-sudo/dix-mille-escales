@@ -787,5 +787,16 @@
   "contient": [
    "Wikivoyage|guide"
   ]
+ },
+ {
+  "q": "Quel temps fait-il à Rome en mars ?",
+  "contient": [
+   "Rome",
+   "°C"
+  ],
+  "interdit": [
+   "Le Mars",
+   "États-Unis"
+  ]
  }
 ]
