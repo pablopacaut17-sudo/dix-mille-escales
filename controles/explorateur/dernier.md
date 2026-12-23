@@ -1,32 +1,26 @@
-# Explorateur du site (téléphone et ordinateur) — 23/12/2026 01:42 UTC
+# Explorateur du site (téléphone et ordinateur) — 23/12/2026 10:48 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 256 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : la-rioja-ar, east-hills-us, thai-nguyen-vn, san-miguel-de-allende-mx, bayeux-br, yangzhou-cn, marsa-matruh-eg, makongolosi-tz
+Villes contrôlées : ruse-au, dar-naim-mr, guayaquil-ec, sydney-au, itabira-br, batam-id, naples-manor-us, tarsus-tr
 
-## 🟠 À corriger (9)
+## 🟠 À corriger (6)
 
-### Débordement sur téléphone (390 px) (5)
-- **East Hills (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **San Miguel de Allende (Mexique, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 180 px : a (540 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **Bayeux (Brésil, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Yangzhou (Chine, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Marsá Maţrūḩ (Égypte, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 240 px : a (697 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+### Débordement sur téléphone (390 px) (6)
+- **Ruse (Australie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
+- **Dar Naim (Mauritanie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 24 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
+- **Guayaquil (Équateur, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 255 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Itabira (Brésil, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Batam (Indonésie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 259 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Naples Manor (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
 
-### Fichier introuvable (requête en échec) (4)
-- **Makongolosi (Tanzanie, petite) [téléphone]** : 404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/makongolosi-tz/lieux.json.gz
-- **Makongolosi (Tanzanie, petite) [téléphone]** : 404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/makongolosi-tz/lieux.json.gz
-- **Makongolosi (Tanzanie, petite) [ordinateur]** : 404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/makongolosi-tz/lieux.json.gz
-- **Makongolosi (Tanzanie, petite) [ordinateur]** : 404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/makongolosi-tz/lieux.json.gz
+## 🟡 À surveiller (2)
 
-## 🟡 À surveiller (5)
-
-### Fichier introuvable (requête en échec) (5)
-- **Makongolosi (Tanzanie, petite) [téléphone]** : 404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/makongolosi-tz/lieux.json.gz
-- **Makongolosi (Tanzanie, petite) [téléphone]** : 404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/makongolosi-tz/lieux.json.gz
+### Fichier introuvable (requête en échec) (1)
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
-- **Makongolosi (Tanzanie, petite) [ordinateur]** : 404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/makongolosi-tz/lieux.json.gz
-- **Makongolosi (Tanzanie, petite) [ordinateur]** : 404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/makongolosi-tz/lieux.json.gz
+
+### Bouton qui ne fait rien (1)
+- **Mon carnet [ordinateur]** : « Exporter mon carnet » touché : rien ne change sur la page
 
 ## Notes
 
