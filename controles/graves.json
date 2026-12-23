@@ -11,13 +11,19 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-23T11:30:02Z",
+   "date": "2026-12-23T14:07:42Z",
    "graves": [
     {
      "gravite": "grave",
-     "categorie": "Réponse fausse : températures du mois",
-     "ou": "Apprompron (Côte d’Ivoire, petite)",
-     "detail": "« Quel temps fait-il à Apprompron en mars ? » : fiche 23.3 / 30.9 °C, réponse [8.0, -4.0]"
+     "categorie": "Réponse fausse : nombre d'habitants",
+     "ou": "Somerset (États-Unis, petite)",
+     "detail": "réponse 79 190  fiche 6 032 → « Bellflower · États-Unis Bellflower compte 79 190 habitants (2020) ; elle se classe 7 990ᵉ ville du guide. Pas la réponse attendue ? ✨ Demand »"
+    },
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : distance depuis Paris",
+     "ou": "Somerset (États-Unis, petite)",
+     "detail": "à vol d'oiseau ≈ 6 227 km  réponse [9094.0  820.0] → « Paris · Bellflower Distance à vol d’oiseau entre Paris et Bellflower : 9 094 km. En avion  un vol direct dure environ 11 h 35 (estimation à  »"
     }
    ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
@@ -28,6 +34,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-23T12:34:12Z",
- "nb_graves": 1
+ "date": "2026-12-23T14:07:42Z",
+ "nb_graves": 2
 }
