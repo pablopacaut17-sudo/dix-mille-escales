@@ -1,83 +1,83 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-24T01:48:51Z",
+ "date": "2026-12-24T10:52:55Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 253,
+  "sections repliables ouvertes": 8,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "luis-eduardo-magalhaes-br",
-  "manille-ph",
-  "coimbra-br",
-  "suez-eg",
-  "sandalfoot-cove-us",
-  "wellington-nz",
-  "provo-us",
-  "cordoba-ar"
+  "bondoukou-ci",
+  "bayan-cn",
+  "queens-us",
+  "cuauhtemoc-mx",
+  "highland-heights-us",
+  "dombe-grande-ao",
+  "addis-abeba-et",
+  "auckland-nz"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Luis Eduardo Magalhães (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (420 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [téléphone]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Manille (Philippines, grande) [téléphone]",
-   "detail": "onglet « Manger » : la page dépasse de 16 px : a (438 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Bayan (Chine, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Coimbra (Brésil, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Queens (États-Unis, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Suez (Égypte, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 240 px : a (742 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Cuauhtémoc (Mexique, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Sandalfoot Cove (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Highland Heights (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Wellington (Nouvelle-Zélande, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 181 px : a (447 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Provo (États-Unis, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (406 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Addis-Abeba (Éthiopie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 247 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Bouton qui ne fait rien",
+   "ou": "Mon carnet [ordinateur]",
+   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 7,
-  "a_surveiller": 1
+  "a_corriger": 5,
+  "a_surveiller": 3
  }
 }
