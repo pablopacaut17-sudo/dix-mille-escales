@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-24T02:35:39Z",
+ "date": "2026-12-24T11:17:02Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "lima-pe",
-  "wollongong-au",
-  "miracema-do-tocantins-br",
-  "krasnoyarsk-ru",
-  "el-tigre-ve",
-  "busan-kr",
-  "melbourne-au",
-  "thirroul-au",
-  "guadalajara-mx",
-  "mombasa-ke"
+  "prague-cz",
+  "rome-it",
+  "betul-in",
+  "santo-domingo-de-los-colorados-ec",
+  "dalandzadgad-mn",
+  "sheraro-et",
+  "perth-au",
+  "new-york-us",
+  "xinyang-cn",
+  "uruoca-br",
+  "high-wycombe-gb",
+  "sun-prairie-us"
  ],
  "problemes": [],
  "corrige": [],
