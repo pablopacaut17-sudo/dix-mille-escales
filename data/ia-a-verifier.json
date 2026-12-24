@@ -268,10 +268,125 @@
    "q": "Faut-il laisser un pourboire à Apprompron ?",
    "slug": "apprompron-ci",
    "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Bagaha ?",
+   "slug": "bagaha-in",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Kigali ?",
+   "slug": "kigali-rw",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Elenzué ?",
+   "slug": "elenzue-ci",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Almora ?",
+   "slug": "almora-in",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Sydney ?",
+   "slug": "sydney-au",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Nungua ?",
+   "slug": "nungua-gh",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Khanty-Mansiysk ?",
+   "slug": "khanty-mansiysk-ru",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Sofia ?",
+   "slug": "sofia-bg",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Portland ?",
+   "slug": "portland-au",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Tongouolan ?",
+   "slug": "tongouolan-ci",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Il’skiy ?",
+   "slug": "ilskiy-ru",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Arana Hills ?",
+   "slug": "arana-hills-au",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Wollongong ?",
+   "slug": "wollongong-au",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Krasnoyarsk ?",
+   "slug": "krasnoyarsk-ru",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Melbourne ?",
+   "slug": "melbourne-au",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Thirroul ?",
+   "slug": "thirroul-au",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Betūl ?",
+   "slug": "betul-in",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Dalandzadgad ?",
+   "slug": "dalandzadgad-mn",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Sheraro ?",
+   "slug": "sheraro-et",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Perth ?",
+   "slug": "perth-au",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Bawshar ?",
+   "slug": "bawshar-om",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Brisbane ?",
+   "slug": "brisbane-au",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Sanaa ?",
+   "slug": "sanaa-ye",
+   "d": "2026-12-24"
   }
  ],
  "signalements": [],
- "maj": "2026-12-23T14:02:58Z",
+ "maj": "2026-12-24T14:05:47Z",
  "sans_reponse_traites": [
   [
    "",
