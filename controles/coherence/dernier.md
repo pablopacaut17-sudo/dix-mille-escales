@@ -1,10 +1,10 @@
-# Cohérence des données — 24/12/2026 06:50 UTC
+# Cohérence des données — 24/12/2026 15:58 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8013 distances de lieux.
+Durée : 1 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 246 fiches lues, 246 climats, 7521 distances de lieux.
 
-Villes contrôlées : xintian-cn, nongoa-gn, dunedin-nz, chicago-us, suzhou-cn-1793743, brossard-ca, nova-serrana-br, palmi-it, cite-soleil-ht, brinsmead-au, volgograd-ru, higashikurume-jp, montevideo-uy, toamasina-mg, shubra-al-khaymah-eg, remanso-br, besancon-fr, melbourne-au, phra-nakhon-th, big-bend-sz, canberra-au, san-diego-us, zhengzhou-cn, caledon-ca, kennedy-co, hedon-gb, syracuse-us, oxley-au, yekaterinburg-ru, surakarta-id, recife-br, bukama-cd, abobo-ci, serra-branca-br, fortechnyi-ua, auckland-nz, bela-in-10837461, el-haouaria-tn, toowoomba-au, ciudad-nezahualcoyotl-mx, xiamen-cn, fort-saskatchewan-ca, itaperuna-br, oria-it, reno-us, woonona-au, stockholm-se, watampone-id, cordoba-ar, tiebo-sn, khartoum-sd, leopoldina-br, korolev-ru, sydney-au, zaysan-kz, mansourah-dz, north-shore-nz, guadalajara-mx, vadodara-in, grove-hall-us, rancagua-cl, arcen-nl, tallahassee-us, rockhampton-au, copenhague-dk, changji-cn, guarulhos-br, tete-mz, pikine-sn, marmeleiro-br, vladimir-ru, adelaide-au, akhmeta-ge, diaguily-mr, darwin-au, santo-domingo-do, bazhong-cn, union-de-tula-mx, araure-ve, naro-it …
+Villes contrôlées : chitila-ro, rio-de-janeiro-br, orapa-bw, melbourne-au, jeju-city-kr, belgrade-rs, itumirim-br, las-vegas-us, terrace-end-nz, lusaka-zm, manhattan-us, park-hills-us, campo-limpo-br, piacenza-it, changshu-cn, matadi-cd, city-of-port-phillip-au, chak-thirty-one-eleven-left-pk, siegfriedviertel-de, guayaquil-ec, binji-ng, adelaide-au, hyesan-kp, moscou-ru, lencois-br, ciudad-acuna-mx, nerang-au, kaduna-ng, iztapalapa-mx, aberdeen-us-4452137, embu-das-artes-br, nippes-de, urumqi-cn, ashmun-eg, gold-coast-au, markaz-e-sayyidabad-af, havukoski-fi, quito-ec, ramu-ke, brisbane-au, nagaur-in, paris-fr, boa-vista-do-burica-br, orleans-ca, golden-square-au, onitsha-ng, queens-us, north-bay-shore-us, governador-valadares-br, solihull-gb, shangqiu-cn, sumbe-ao, tauranga-nz, amboli-in, rediu-ro, fortaleza-br, datta-ci, sydney-au, danshui-tw, pest-hu, moju-br, salvaleon-de-higuey-do, beaconsfield-au-8349207, jos-ng, merida-mx, lyndhurst-us, sullana-pe, katowice-pl, hohhot-cn, touggourt-dz, newcastle-au, bayandai-cn, peno-ru, lima-pe, niakaramandougou-ci, perth-au, varamin-ir, novosibirsk-ru, libertad-uy, brantford-ca …
 
-## 🟡 À surveiller (7)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -14,6 +14,14 @@ Villes contrôlées : xintian-cn, nongoa-gn, dunedin-nz, chicago-us, suzhou-cn-1
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
+
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+
+### Fichier de données introuvable (1)
+- **4 fiche(s) sur 250** : goiania-br, emkhuze-za, bably-ci, kajang-my (aucun des espaces de données ne répond pour ces villes)
 
 ## Notes
 
