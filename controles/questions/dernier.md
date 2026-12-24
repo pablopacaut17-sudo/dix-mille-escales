@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 24/12/2026 11:17 UTC
+# Questions-réponses par ville — 24/12/2026 11:28 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : prague-cz, rome-it, betul-in, santo-domingo-de-los-colorados-ec, dalandzadgad-mn, sheraro-et, perth-au, new-york-us, xinyang-cn, uruoca-br, high-wycombe-gb, sun-prairie-us
+Villes contrôlées : prague-cz, rome-it, bawshar-om, juazeiro-br, ban-ao-nang-th, zango-ng, brisbane-au, santiago-de-queretaro-mx, sanaa-ye, palmeirais-br, braunschweig-de, amityville-us
 
 ✅ Aucun problème trouvé.
 
