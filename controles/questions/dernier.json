@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-24T17:54:37Z",
+ "date": "2026-12-24T19:30:32Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "maile-za",
-  "geelong-au",
-  "hinthada-mm",
-  "long-beach-us",
-  "toronto-ca",
-  "kananga-cd",
-  "dublin-ie",
-  "vadodara-in",
-  "mokotow-pl",
-  "morogoro-tz"
+  "londres-gb",
+  "paris-fr",
+  "gretz-armainvilliers-fr",
+  "warnes-bo",
+  "khartoum-north-sd",
+  "kielce-pl",
+  "clearwater-us",
+  "mianwali-pk",
+  "ngongotaha-nz",
+  "wuhu-cn",
+  "al-ubur-eg",
+  "medellin-co"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Morogoro (Tanzanie, moyenne)",
-   "detail": "« Que faire en 1 jour à Morogoro ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
