@@ -1,42 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-24T12:42:45Z",
+ "date": "2026-12-24T22:06:25Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "new-york-us",
-  "montegranaro-it",
-  "buda-hu",
-  "bissau-gw",
-  "parana-ar",
-  "plattsburgh-us"
+  "salerno-it",
+  "debre-tabor-et",
+  "matola-mz",
+  "karaj-ir",
+  "rishra-in",
+  "ejea-de-los-caballeros-es"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Buda (moyenne)",
-   "detail": "4 608 Ko transférés (40 requêtes)  au-delà de 2500 Ko"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Chargement complet lent",
-   "ou": "Buda (moyenne)",
-   "detail": "6.8 s"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Bissau (moyenne)",
-   "detail": "3 437 Ko transférés (40 requêtes)  au-delà de 2500 Ko"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 1
+  "a_corriger": 0,
+  "a_surveiller": 0
  }
 }

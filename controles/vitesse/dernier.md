@@ -1,29 +1,20 @@
-# Vitesse et accessibilité (téléphone) — 24/12/2026 12:42 UTC
+# Vitesse et accessibilité (téléphone) — 24/12/2026 22:06 UTC
 
 Durée : 0 min. Vérifié : 10 pages mesurées.
 
-Villes contrôlées : new-york-us, montegranaro-it, buda-hu, bissau-gw, parana-ar, plattsburgh-us
+Villes contrôlées : salerno-it, debre-tabor-et, matola-mz, karaj-ir, rishra-in, ejea-de-los-caballeros-es
 
-## 🟠 À corriger (2)
-
-### Page trop lourde sur téléphone (2)
-- **Buda (moyenne)** : 4 608 Ko transférés (40 requêtes)  au-delà de 2500 Ko
-- **Bissau (moyenne)** : 3 437 Ko transférés (40 requêtes)  au-delà de 2500 Ko
-
-## 🟡 À surveiller (1)
-
-### Chargement complet lent (1)
-- **Buda (moyenne)** : 6.8 s
+✅ Aucun problème trouvé.
 
 ## Notes
 
-- Accueil : 1 158 Ko  15 requêtes  premier affichage 0.3 s  chargée en 2.0 s
-- Outils : 444 Ko  29 requêtes  premier affichage 0.2 s  chargée en 1.9 s
-- Planificateur d’itinéraire : 446 Ko  28 requêtes  premier affichage 0.3 s  chargée en 1.9 s
-- Destinations : 437 Ko  23 requêtes  premier affichage 0.1 s  chargée en 1.8 s
-- New York (grande) : 998 Ko  31 requêtes  premier affichage 0.3 s  chargée en 2.0 s
-- Montegranaro (petite) : 771 Ko  31 requêtes  premier affichage 0.1 s  chargée en 1.8 s
-- Buda (moyenne) : 4 608 Ko  40 requêtes  premier affichage 0.1 s  chargée en 6.8 s
-- Bissau (moyenne) : 3 437 Ko  40 requêtes  premier affichage 0.1 s  chargée en 1.8 s
-- Paraná (moyenne) : 794 Ko  36 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Plattsburgh (petite) : 694 Ko  32 requêtes  premier affichage 0.1 s  chargée en 1.8 s
+- Accueil : 1 158 Ko  15 requêtes  premier affichage 0.4 s  chargée en 2.2 s
+- Outils : 445 Ko  29 requêtes  premier affichage 0.2 s  chargée en 2.2 s
+- Planificateur d’itinéraire : 446 Ko  27 requêtes  premier affichage 0.2 s  chargée en 2.1 s
+- Destinations : 437 Ko  23 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Salerno (moyenne) : 1 207 Ko  40 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Debre Tabor (moyenne) : 1 116 Ko  31 requêtes  premier affichage 0.2 s  chargée en 1.9 s
+- Matola (grande) : 719 Ko  31 requêtes  premier affichage 0.3 s  chargée en 2.2 s
+- Karaj (grande) : 2 217 Ko  38 requêtes  premier affichage 0.1 s  chargée en 1.9 s
+- Rishra (moyenne) : 1 098 Ko  35 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Ejea de los Caballeros (petite) : 1 503 Ko  37 requêtes  premier affichage 0.2 s  chargée en 1.9 s
