@@ -1,26 +1,21 @@
-# Explorateur du site (téléphone et ordinateur) — 24/12/2026 10:52 UTC
+# Explorateur du site (téléphone et ordinateur) — 24/12/2026 17:54 UTC
 
-Durée : 13 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 254 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 251 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : bondoukou-ci, bayan-cn, queens-us, cuauhtemoc-mx, highland-heights-us, dombe-grande-ao, addis-abeba-et, auckland-nz
+Villes contrôlées : maile-za, mandurah-au, hinthada-mm, long-beach-us, new-york-us, kananga-cd, dublin-ie, vadodara-in
 
-## 🟠 À corriger (5)
+## 🟠 À corriger (4)
 
-### Débordement sur téléphone (390 px) (5)
-- **Bayan (Chine, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
-- **Queens (États-Unis, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Cuauhtémoc (Mexique, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Highland Heights (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Addis-Abeba (Éthiopie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 247 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+### Débordement sur téléphone (390 px) (4)
+- **Maile (Afrique du Sud, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 244 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
+- **Mandurah (Australie, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Long Beach (États-Unis, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Vadodara (Inde, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 146 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
 
-## 🟡 À surveiller (3)
+## 🟡 À surveiller (1)
 
-### Fichier introuvable (requête en échec) (2)
-- **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
+### Fichier introuvable (requête en échec) (1)
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
-
-### Bouton qui ne fait rien (1)
-- **Mon carnet [ordinateur]** : « Exporter mon carnet » touché : rien ne change sur la page
 
 ## Notes
 
