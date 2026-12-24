@@ -1,16 +1,19 @@
-# Explorateur du site (téléphone et ordinateur) — 23/12/2026 19:16 UTC
+# Explorateur du site (téléphone et ordinateur) — 24/12/2026 01:48 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 2 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
+Durée : 15 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 253 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : nungua-gh, khanty-mansiysk-ru, joao-alfredo-br, walden-us, shibata-jp, heves-hu, sofia-bg, maceio-br
+Villes contrôlées : luis-eduardo-magalhaes-br, manille-ph, coimbra-br, suez-eg, sandalfoot-cove-us, wellington-nz, provo-us, cordoba-ar
 
-## 🟠 À corriger (4)
+## 🟠 À corriger (7)
 
-### Débordement sur téléphone (390 px) (4)
-- **Nungua (Ghana, petite) [téléphone]** : onglet « Plus » : la page dépasse de 76 px : a (446 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **João Alfredo (Brésil, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (459 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **Walden (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Maceió (Brésil, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (934 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+### Débordement sur téléphone (390 px) (7)
+- **Luis Eduardo Magalhães (Brésil, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (420 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+- **Manille (Philippines, grande) [téléphone]** : onglet « Manger » : la page dépasse de 16 px : a (438 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+- **Coimbra (Brésil, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
+- **Suez (Égypte, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 240 px : a (742 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+- **Sandalfoot Cove (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
+- **Wellington (Nouvelle-Zélande, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 181 px : a (447 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+- **Provo (États-Unis, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (406 px), button.carnet-itin (445 px), a (552 px), button (652 px)
 
 ## 🟡 À surveiller (1)
 

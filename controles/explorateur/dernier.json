@@ -1,53 +1,71 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-23T19:16:44Z",
+ "date": "2026-12-24T01:48:51Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 2,
-  "boutons touchés": 252,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "nungua-gh",
-  "khanty-mansiysk-ru",
-  "joao-alfredo-br",
-  "walden-us",
-  "shibata-jp",
-  "heves-hu",
-  "sofia-bg",
-  "maceio-br"
+  "luis-eduardo-magalhaes-br",
+  "manille-ph",
+  "coimbra-br",
+  "suez-eg",
+  "sandalfoot-cove-us",
+  "wellington-nz",
+  "provo-us",
+  "cordoba-ar"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Nungua (Ghana, petite) [téléphone]",
-   "detail": "onglet « Plus » : la page dépasse de 76 px : a (446 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Luis Eduardo Magalhães (Brésil, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (420 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "João Alfredo (Brésil, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (459 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Manille (Philippines, grande) [téléphone]",
+   "detail": "onglet « Manger » : la page dépasse de 16 px : a (438 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Walden (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Coimbra (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Maceió (Brésil, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (934 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Suez (Égypte, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 240 px : a (742 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Sandalfoot Cove (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Wellington (Nouvelle-Zélande, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 181 px : a (447 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Provo (États-Unis, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (406 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -59,7 +77,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
+  "a_corriger": 7,
   "a_surveiller": 1
  }
 }
