@@ -1,10 +1,10 @@
-# Cohérence des données — 24/12/2026 15:58 UTC
+# Cohérence des données — 24/12/2026 21:40 UTC
 
-Durée : 1 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 246 fiches lues, 246 climats, 7521 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7899 distances de lieux.
 
-Villes contrôlées : chitila-ro, rio-de-janeiro-br, orapa-bw, melbourne-au, jeju-city-kr, belgrade-rs, itumirim-br, las-vegas-us, terrace-end-nz, lusaka-zm, manhattan-us, park-hills-us, campo-limpo-br, piacenza-it, changshu-cn, matadi-cd, city-of-port-phillip-au, chak-thirty-one-eleven-left-pk, siegfriedviertel-de, guayaquil-ec, binji-ng, adelaide-au, hyesan-kp, moscou-ru, lencois-br, ciudad-acuna-mx, nerang-au, kaduna-ng, iztapalapa-mx, aberdeen-us-4452137, embu-das-artes-br, nippes-de, urumqi-cn, ashmun-eg, gold-coast-au, markaz-e-sayyidabad-af, havukoski-fi, quito-ec, ramu-ke, brisbane-au, nagaur-in, paris-fr, boa-vista-do-burica-br, orleans-ca, golden-square-au, onitsha-ng, queens-us, north-bay-shore-us, governador-valadares-br, solihull-gb, shangqiu-cn, sumbe-ao, tauranga-nz, amboli-in, rediu-ro, fortaleza-br, datta-ci, sydney-au, danshui-tw, pest-hu, moju-br, salvaleon-de-higuey-do, beaconsfield-au-8349207, jos-ng, merida-mx, lyndhurst-us, sullana-pe, katowice-pl, hohhot-cn, touggourt-dz, newcastle-au, bayandai-cn, peno-ru, lima-pe, niakaramandougou-ci, perth-au, varamin-ir, novosibirsk-ru, libertad-uy, brantford-ca …
+Villes contrôlées : naurskaya-ru, redfern-au, iho-ng, coventry-gb, barcelone-es, brahmanan-di-bari-in, santa-cruz-de-la-sierra-bo, salta-ar, port-jefferson-us, dili-tl, hiroshima-jp, laval-ca, brazopolis-br, kendari-id, jijel-dz, zapopan-mx, aba-ng, perth-au, groesbeek-nl, moree-au, zalanga-ng, makhachkala-ru, nizhniy-novgorod-ru, al-khadir-ps, santiago-du-chili-cl, itapetininga-br, rio-cauto-cu, darwin-au, adana-tr, cuauhtemoc-mx, chiriguana-co, yazd-ir, richards-bay-za, brooklyn-us, dar-es-salaam-tz, sydney-au, letterkenny-ie, shell-cove-au, kiryandongo-refugee-camp-ug, piraeus-gr, samara-ru, pong-th, cali-co, valparaiso-de-goias-br, granite-city-us, wellington-nz, dongguan-cn, rochester-us-5043473, guapo-br, gunpo-kr, bouake-ci, montreal-ca, pretoria-za, adelaide-au, billerbeck-de, redwood-nz, goniri-ng, chamberi-es, dublin-ie, raipur-domana-in, asuncion-py, natal-br, aspen-woods-ca, newcastle-au, astana-kz, wichita-falls-us, nova-olinda-do-norte-br, deoli-in, kosti-sd, leon-de-los-aldama-mx, kisangani-cd, brisbane-au, okhotsk-ru, wetherill-park-au, zeribet-el-oued-dz, shevchenkivskyi-ua-13680601, sofia-bg, kamphaeng-phet-th, maceio-br, chimbote-pe …
 
-## 🟡 À surveiller (11)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,13 +15,8 @@ Villes contrôlées : chitila-ro, rio-de-janeiro-br, orapa-bw, melbourne-au, jej
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (3)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
-
-### Fichier de données introuvable (1)
-- **4 fiche(s) sur 250** : goiania-br, emkhuze-za, bably-ci, kajang-my (aucun des espaces de données ne répond pour ces villes)
+### Adresse d'une autre ville (code postal d'un autre département) (1)
+- **Paris 16 Passy (FR, paris-16-passy-fr)** : dormir « Hôtel Mercure Paris Boulogne Pont de Saint Cloud » : code postal 92100 (la ville est dans le 75)
 
 ## Notes
 
