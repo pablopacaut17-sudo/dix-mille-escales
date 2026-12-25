@@ -1,65 +1,71 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-24T19:12:11Z",
+ "date": "2026-12-25T01:43:32Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 2,
-  "boutons touchés": 248,
+  "sections repliables ouvertes": 12,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "gretz-armainvilliers-fr",
-  "warnes-bo",
-  "khartoum-north-sd",
-  "kielce-pl",
-  "clearwater-us",
-  "mianwali-pk",
-  "ngongotaha-nz",
-  "wuhu-cn"
+  "novosibirsk-ru",
+  "lenah-valley-au",
+  "kalisz-pl",
+  "metairie-us",
+  "caracas-ve",
+  "bozhou-cn",
+  "antsiranana-mg",
+  "brisbane-au"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Gretz-Armainvilliers (France, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 168 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [téléphone]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Warnes (Bolivie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 164 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Lenah Valley (Australie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Clearwater (États-Unis, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (496 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Metairie (États-Unis, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Mianwali (Pakistan, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Caracas (Venezuela, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 194 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Ngongotaha (Nouvelle-Zélande, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 181 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Wuhu (Chine, grande) [téléphone]",
+   "ou": "Bozhou (Chine, grande) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Antsiranana (Madagascar, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 40 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Brisbane (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -72,6 +78,6 @@
  "totaux": {
   "grave": 0,
   "a_corriger": 6,
-  "a_surveiller": 1
+  "a_surveiller": 2
  }
 }
