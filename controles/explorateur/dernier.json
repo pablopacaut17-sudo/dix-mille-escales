@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-25T11:00:32Z",
+ "date": "2026-12-25T17:21:06Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 14,
-  "boutons touchés": 253,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 249,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 112,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "peixe-br",
-  "zapopan-mx",
-  "maputo-mz",
-  "cali-co",
-  "guilin-cn",
-  "copenhague-dk",
-  "fandrandava-mg",
-  "puawy-pl"
+  "guarulhos-br",
+  "kalynivskyi-ua",
+  "havlickuv-brod-cz",
+  "roldanillo-co",
+  "manukau-city-nz",
+  "ash-sharqat-iq",
+  "buenavista-mx",
+  "ilheus-br"
  ],
  "problemes": [
   {
@@ -34,38 +34,38 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Peixe (Brésil, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (458 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Guarulhos (Brésil, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Zapopan (Mexique, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Havlíčkův Brod (Tchéquie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 254 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Maputo (Mozambique, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 217 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Cali (Colombie, grande) [téléphone]",
+   "ou": "Roldanillo (Colombie, petite) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Guilin (Chine, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Manukau City (Nouvelle-Zélande, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 181 px : a (460 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Fandrandava (Madagascar, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 40 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Buenavista (Mexique, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Ilhéus (Brésil, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
