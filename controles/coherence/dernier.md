@@ -1,19 +1,15 @@
-# Cohérence des données — 25/12/2026 16:01 UTC
+# Cohérence des données — 25/12/2026 21:40 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7929 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8408 distances de lieux.
 
-Villes contrôlées : san-fernando-de-apure-ve, kitale-ke, brisbane-au, arealva-br, la-havane-cu, argudan-ru, kananga-cd, bucarest-ro, iloilo-ph, kampung-bagan-my, yundum-gm, lake-munmorah-au, guarulhos-br, faisalabad-pk, novokuybyshevsk-ru, robinwood-us, chihuahua-mx, logan-city-au, lanus-ar, mushin-ng, melbourne-au, catanduvas-br-3466688, philadelphie-us, corridonia-it, niamey-ne, milan-it, ky-anh-vn, godo-jp, in-guezzam-dz, albion-park-au, maceio-br, zigong-cn, maidstone-gb, galvan-do, aurora-us, tauranga-nz, ocumare-del-tuy-ve, berrechid-ma, sydney-au, candelaria-ar, gustavo-adolfo-madero-mx, beringen-be, nairobi-ke, dublin-ie, krishnanagar-in, buzo-jp, madina-do-boe-gw, caulfield-au, santiago-du-chili-cl, bakou-az, bilbao-es, rock-springs-us, mercierhochelaga-maisonneuve-ca, christchurch-nz, ejido-ve, sabha-ly, perth-au, blauwgrond-sr, mexicali-mx, braunfels-de, alger-dz, chelyabinsk-ru, nagareyama-jp, tsuruta-jp, er-regueb-tn, raumati-beach-nz, maracaibo-ve, jiaxing-cn, seversk-ru, coram-us, burnaby-ca, wellington-nz, villa-lugano-ar, hoji-ya-henda-ao, auckland-nz, santa-maria-ar, monterrey-mx, miasskoye-ru, antananarivo-mg, budapest-hu …
+Villes contrôlées : leninsk-kuznetsky-ru, changzhi-cn, cordoba-ar, fort-worth-us, darwin-au, agano-jp, haymarket-au, villa-hills-us, khenichet-sur-ouerrha-ma, sydney-au, guarenas-ve, las-vegas-ve, yelahanka-in, ibadan-ng, kiev-ua, villa-nueva-gt, kaya-bf, murten-morat-ch, kielce-pl, kaohsiung-tw, porto-alegre-br, montreal-ca, manukau-city-nz, visnagar-in, ascot-au, germantown-us-5254218, mayuge-ug, brisbane-au, manacapuru-br, sao-miguel-arcanjo-br, jerusalem-il, ilorin-ng, moscou-ru, rosemontla-petite-patrie-ca, gweru-zw, dankov-ru, kyivskyi-ua, baoshan-cn, sao-paulo-br, puebla-mx, bendigo-au, yanggu-kr, lae-pg, miramar-cr, pearston-za, melbourne-au, dosquebradas-co, quiruvilca-pe, salatiga-id, addis-abeba-et, londres-gb, yautepec-mx, caala-ao, davydiv-ua, kalisz-pl, sanaa-ye, caracas-ve, zapopan-mx, townsville-au, wangmo-cn, redwood-park-au, beach-park-us, dzodze-gh, auckland-nz, araraquara-br, gamarra-co, gujrat-pk, mombasa-ke, birmingham-gb, detroit-us, mohammedia-ma, bernareggio-it, tychy-pl, almaty-kz, asuncion-py, chicago-us, central-coast-au, andarak-kg, south-coogee-au, ahwatukee-foothills-us …
 
-## 🟠 À corriger (3)
+## 🟠 À corriger (1)
 
-### Texte suspect dans les données (2)
-- **Rathdrum (US, rathdrum-us)** : randonnees[10].nom : « null » — « null »
-- **Rathdrum (US, rathdrum-us)** : complet.alentours[29].nom : « null » — « null »
+### Texte suspect dans les données (1)
+- **Almaty (KZ, almaty-kz)** : complet.guide.aller : gabarit non rempli ({{ … }}) — « ormation sur les vols). (dernière mise à jour : août 2018) {{Tableau des destinations | Aeroflot. (dernière mise à jour : »
 
-### Texte rédigé qui parle d'une autre ville (1)
-- **Quận Đức Thịnh (VN, quan-uc-thinh-vn)** : l'accroche cite Delta et pas Quận Đức Thịnh : « Sa Đéc, au cœur du delta du Mékong, se découvre à pied ou à vélo, entre maisons anciennes, parcs ombragés et marché aux fleurs. La ville garde un rythme calme e… »
-
-## 🟡 À surveiller (14)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -24,18 +20,8 @@ Villes contrôlées : san-fernando-de-apure-ve, kitale-ke, brisbane-au, arealva-
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (4)
-- **Paris 13e Arrondissement (FR, paris-13e-arrondissement-fr)** : manger « Le Schmilblick » : code postal 92120 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
-
-### Texte qui ne cite pas la ville (2)
-- **Madina do Boé (GW, madina-do-boe-gw)** : resume : « Boé est un des cinq secteurs appartenant à la région Gabú du Guinée-Bissau. En 2009, il comptait 10 957 habitants.… »
-- **Er Regueb (TN, er-regueb-tn)** : resume : « Regueb (arabe : الرڨاب) est une ville du centre de la Tunisie située à 37 kilomètres au sud-est de Sidi Bouzid. Elle constitue une municipal… »
-
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **Al Mawşil al Jadīdah (IQ, al-mawsil-al-jadidah-iq)** : « Mossoul compte plus de deux millions d'habitants et s'étend de part et d'autre du Tigre, avec un patrimoine religieux, historique et populaire qui se découvre à… »
+- **Detroit (US, detroit-us)** : « Entre parcs, jardins et îles au fil de la rivière, la ville se découvre surtout à pied et à vélo, au rythme de ses quartiers. Ses musées, ses galeries et ses ég… »
 
 ## Notes
 
