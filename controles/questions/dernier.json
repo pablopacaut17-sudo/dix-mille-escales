@@ -1,60 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-25T02:32:35Z",
+ "date": "2026-12-25T10:11:50Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "chak-one-hundred-forty-two-nine-left-pk",
-  "warrington-gb",
-  "punta-cana-do",
-  "mexicali-mx",
-  "bnei-brak-il",
-  "conakry-gn",
-  "armant-eg",
-  "piaseczno-pl",
-  "madrid-es",
-  "luxor-eg"
+  "prague-cz",
+  "rome-it",
+  "berea-us",
+  "kotri-pk",
+  "maastricht-nl",
+  "auckland-nz",
+  "novosibirsk-ru",
+  "votorantim-br",
+  "kampala-ug",
+  "cedar-rapids-us",
+  "tuiuti-br",
+  "kamensk-ru"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
-   "detail": "la fiche donne LYP Faisalabad International Airport → « Chak · Pakistan Aéroports les plus proches de Chak : Begum Nusrat Bhutto International Airport Sukkur (SKZ), 16 km Shaikh Zaid Airport (RYK), 153 km Shaheed Ben »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : nombre d'habitants",
-   "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
-   "detail": "réponse 40 000  fiche 6 465 → « Chak · Pakistan Chak compte 40 000 habitants ; elle se classe 15 135ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler u »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
-   "detail": "« Quelle distance entre Paris et Chak One Hundred Forty-two Nine Left ? » → « Paris · France Paris est à environ 0 km de Paris à vol d’oiseau, faisable en train ou en voiture. Pas la réponse attendue ? ✨ Demander à l’IA Signaler une erreur »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : distance depuis Paris",
-   "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
-   "detail": "à vol d'oiseau ≈ 6 135 km  réponse [0.0] → « Paris · France Paris est à environ 0 km de Paris à vol d’oiseau  faisable en train ou en voiture. Pas la réponse attendue ? ✨ Demander à l’I »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Luxor (Égypte, moyenne)",
-   "detail": "« Que faire en 1 jour à Luxor ? » : rien"
+   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
+   "ou": "Rome (Italie, grande)",
+   "detail": "« Que faire en 2 jours à Rome ? » ne cite que 0 des lieux attendus (colisee, vatican, trevi, pantheon, forum) → « Rome · Italie ½ journée 1 jour 2 jours 3 jours 🗺 Classique ☔ S’il pleut 🌙 Le soir 🧒 Avec des enfants Rome est une petite ville : une balade de quelques heures s »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 2,
-  "a_corriger": 3,
+  "grave": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
