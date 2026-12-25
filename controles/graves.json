@@ -11,8 +11,21 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-24T19:30:32Z",
-   "graves": [],
+   "date": "2026-12-25T02:32:35Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : nombre d'habitants",
+     "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
+     "detail": "réponse 40 000  fiche 6 465 → « Chak · Pakistan Chak compte 40 000 habitants ; elle se classe 15 135ᵉ ville du guide. Pas la réponse attendue ? ✨ Demander à l’IA Signaler u »"
+    },
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : distance depuis Paris",
+     "ou": "Chak One Hundred Forty-two Nine Left (Pakistan, petite)",
+     "detail": "à vol d'oiseau ≈ 6 135 km  réponse [0.0] → « Paris · France Paris est à environ 0 km de Paris à vol d’oiseau  faisable en train ou en voiture. Pas la réponse attendue ? ✨ Demander à l’I »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +34,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-25T01:43:32Z",
- "nb_graves": 0
+ "date": "2026-12-25T02:32:35Z",
+ "nb_graves": 2
 }
