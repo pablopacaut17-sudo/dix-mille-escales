@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-25T10:11:50Z",
+ "date": "2026-12-25T11:29:32Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "prague-cz",
   "rome-it",
-  "berea-us",
-  "kotri-pk",
-  "maastricht-nl",
-  "auckland-nz",
-  "novosibirsk-ru",
-  "votorantim-br",
-  "kampala-ug",
-  "cedar-rapids-us",
-  "tuiuti-br",
-  "kamensk-ru"
+  "peixe-br",
+  "ecatepec-de-morelos-mx",
+  "harare-zw",
+  "cali-co",
+  "guilin-cn",
+  "pest-hu",
+  "fandrandava-mg",
+  "puawy-pl",
+  "palmerston-au",
+  "geneve-ch"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
-   "ou": "Rome (Italie, grande)",
-   "detail": "« Que faire en 2 jours à Rome ? » ne cite que 0 des lieux attendus (colisee, vatican, trevi, pantheon, forum) → « Rome · Italie ½ journée 1 jour 2 jours 3 jours 🗺 Classique ☔ S’il pleut 🌙 Le soir 🧒 Avec des enfants Rome est une petite ville : une balade de quelques heures s »"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
