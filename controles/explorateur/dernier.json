@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-25T10:12:14Z",
+ "date": "2026-12-25T11:00:32Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 260,
+  "sections repliables ouvertes": 14,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "berea-us",
-  "kotri-pk",
-  "maastricht-nl",
-  "adelaide-au",
-  "nizhniy-novgorod-ru",
-  "votorantim-br",
-  "conakry-gn",
-  "cedar-rapids-us"
+  "peixe-br",
+  "zapopan-mx",
+  "maputo-mz",
+  "cali-co",
+  "guilin-cn",
+  "copenhague-dk",
+  "fandrandava-mg",
+  "puawy-pl"
  ],
  "problemes": [
   {
@@ -34,56 +34,50 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Berea (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (666 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Peixe (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (458 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Kotri (Pakistan, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Zapopan (Mexique, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Adelaide (Australie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (449 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Maputo (Mozambique, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 217 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Votorantim (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Cali (Colombie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Conakry (Guinée, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 235 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Guilin (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Cedar Rapids (États-Unis, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Fandrandava (Madagascar, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 40 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 6,
-  "a_surveiller": 3
+  "a_surveiller": 2
  }
 }
