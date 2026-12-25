@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-25T17:21:04Z",
+ "date": "2026-12-25T19:18:58Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "curitiba-br",
-  "kalynivskyi-ua",
-  "havlickuv-brod-cz",
-  "roldanillo-co",
-  "townsville-au",
-  "ash-sharqat-iq",
-  "buenavista-mx",
-  "ilheus-br",
-  "tiassale-ci",
-  "melbourne-us"
+  "londres-gb",
+  "paris-fr",
+  "volgograd-ru",
+  "careacu-br",
+  "lanus-ar",
+  "kato-polemidia-cy",
+  "louisville-us",
+  "solwezi-zm",
+  "achalpur-in",
+  "hamilton-nz",
+  "mafeteng-ls",
+  "heathmont-au"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Melbourne (États-Unis, petite)",
-   "detail": "« Que faire en 1 jour à Melbourne ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
