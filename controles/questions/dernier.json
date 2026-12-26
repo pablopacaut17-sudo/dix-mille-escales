@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-26T18:04:16Z",
+ "date": "2026-12-26T22:46:35Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "nizhniy-novgorod-ru",
-  "carrao-br",
-  "franco-da-rocha-br",
-  "dili-tl",
-  "maiduguri-ng",
-  "gamboula-cf",
-  "nagpur-in",
-  "champs-sur-marne-fr",
-  "rasra-in",
-  "ise-ekiti-ng"
+  "prague-cz",
+  "rome-it",
+  "santiago-de-tolu-co",
+  "perth-au",
+  "san-felipe-ve",
+  "edmonton-ca",
+  "pearland-us",
+  "cartagena-es",
+  "el-hed-dz",
+  "manaus-br",
+  "qianjiang-cn-8408334",
+  "villa-juarez-mx"
  ],
  "problemes": [],
  "corrige": [],

@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 26/12/2026 18:04 UTC
+# Questions-réponses par ville — 26/12/2026 22:46 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, nizhniy-novgorod-ru, carrao-br, franco-da-rocha-br, dili-tl, maiduguri-ng, gamboula-cf, nagpur-in, champs-sur-marne-fr, rasra-in, ise-ekiti-ng
+Villes contrôlées : prague-cz, rome-it, santiago-de-tolu-co, perth-au, san-felipe-ve, edmonton-ca, pearland-us, cartagena-es, el-hed-dz, manaus-br, qianjiang-cn-8408334, villa-juarez-mx
 
 ✅ Aucun problème trouvé.
 
