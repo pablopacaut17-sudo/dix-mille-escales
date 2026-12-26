@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-26T03:20:00Z",
+ "jour": "2026-12-26",
+ "fichiers": 19,
+ "octets": 2791892,
+ "changements": 21387,
+ "themes": {
+  "securite": "rien de changé",
+  "conseils_canada": "rien de changé",
+  "change_jour": "rien de changé",
+  "previsions": "3109 changées, 0 retirées, 164535 octets",
+  "urgences": "rien de changé",
+  "pratique": "rien de changé",
+  "formalites_jour": "rien de changé",
+  "cout_jour": "rien de changé",
+  "feries_releves": "rien de changé",
+  "visiteurs": "rien de changé",
+  "langues": "rien de changé",
+  "avis": "rien de changé",
+  "agglomerations": "rien de changé",
+  "specialites": "rien de changé",
+  "notoriete": "rien de changé",
+  "incontournables": "rien de changé",
+  "baignade": "rien de changé",
+  "pourboire_eau": "rien de changé",
+  "aeroports": "rien de changé",
+  "fetes_releves": "rien de changé",
+  "reseaux": "rien de changé",
+  "datatourisme": "1536 changées, 0 retirées, 2557944 octets",
+  "chiffres": "rien de changé",
+  "noms": "rien de changé",
+  "liens": "4469 changements, gardés dimanche (thème hebdomadaire)",
+  "photos": "rien de changé",
+  "encyclopedie": "rien de changé",
+  "guides": "rien de changé",
+  "histoires": "rien de changé",
+  "redaction": "16695 changées, 0 retirées, 51397 octets (résumé)",
+  "climat": "rien de changé",
+  "journaux": "47 changées, 0 retirées, 18016 octets"
+ },
+ "branche_octets": 577481964,
+ "depot_octets": 2792969216,
+ "alerte": "",
+ "historique": [
+  {
+   "date": "2026-12-21T02:36:38Z",
+   "jour": "2026-12-21",
+   "fichiers": 19,
+   "octets": 2516858,
+   "changements": 124995,
+   "branche_octets": 554728849,
+   "depot_octets": 2671313920
+  },
+  {
+   "date": "2026-12-21T22:16:24Z",
+   "jour": "2026-12-21",
+   "fichiers": 20,
+   "octets": 3696068,
+   "changements": 45188,
+   "branche_octets": 557608875,
+   "depot_octets": 2741800960
+  },
+  {
+   "date": "2026-12-22T04:09:19Z",
+   "jour": "2026-12-22",
+   "fichiers": 25,
+   "octets": 3155417,
+   "changements": 181648,
+   "branche_octets": 561306189,
+   "depot_octets": 2745975808
+  },
+  {
+   "date": "2026-12-22T20:01:41Z",
+   "jour": "2026-12-22",
+   "fichiers": 2,
+   "octets": 51863,
+   "changements": 16724,
+   "branche_octets": 564745007,
+   "depot_octets": 2774215680
+  },
+  {
+   "date": "2026-12-23T03:38:21Z",
+   "jour": "2026-12-23",
+   "fichiers": 38,
+   "octets": 4236763,
+   "changements": 59542,
+   "branche_octets": 564745842,
+   "depot_octets": 2774039552
+  },
+  {
+   "date": "2026-12-23T18:54:06Z",
+   "jour": "2026-12-23",
+   "fichiers": 2,
+   "octets": 707060,
+   "changements": 16697,
+   "branche_octets": 569308070,
+   "depot_octets": 2785280000
+  },
+  {
+   "date": "2026-12-24T03:41:09Z",
+   "jour": "2026-12-24",
+   "fichiers": 25,
+   "octets": 3540755,
+   "changements": 37375,
+   "branche_octets": 569963802,
+   "depot_octets": 2776141824
+  },
+  {
+   "date": "2026-12-24T18:50:19Z",
+   "jour": "2026-12-24",
+   "fichiers": 1,
+   "octets": 51398,
+   "changements": 16695,
+   "branche_octets": 573771876,
+   "depot_octets": 2794428416
+  },
+  {
+   "date": "2026-12-25T03:21:27Z",
+   "jour": "2026-12-25",
+   "fichiers": 23,
+   "octets": 3353398,
+   "changements": 33813,
+   "branche_octets": 573771876,
+   "depot_octets": 2785695744
+  },
+  {
+   "date": "2026-12-25T18:51:50Z",
+   "jour": "2026-12-25",
+   "fichiers": 3,
+   "octets": 52205,
+   "changements": 16697,
+   "branche_octets": 577481068,
+   "depot_octets": 2795650048
+  },
+  {
+   "date": "2026-12-26T03:20:00Z",
+   "jour": "2026-12-26",
+   "fichiers": 19,
+   "octets": 2791892,
+   "changements": 21387,
+   "branche_octets": 577481964,
+   "depot_octets": 2792969216
+  }
+ ]
+}
