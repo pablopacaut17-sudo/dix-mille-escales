@@ -1,0 +1,41 @@
+{
+ "accroche": "Villanueva compte environ 31 500 habitants et se découvre à pied, autour de ses deux parcs. C'est une étape à taille humaine, où l'on prend le temps de flâner et de se poser.",
+ "pourquoi": [
+  "Une ville d'environ 31 500 habitants, à taille humaine, que l'on peut parcourir à pied.",
+  "Deux parcs à visiter : le Parque Central de Villanueva et le Parque Morazán.",
+  "Une offre de restauration variée, du café à la tortillería, en passant par des pizzerias et des restaurants de poulet.",
+  "Un cadre simple pour observer le quotidien d'une ville hondurienne de taille modeste."
+ ],
+ "conseils": [
+  "Commencez votre visite par le Parque Central de Villanueva, point de repère évident pour s'orienter.",
+  "Le Parque Morazán n'apparaît qu'une seule fois dans votre parcours, même si les sources le citent deux fois.",
+  "Pour un café rapide, l'Expresso Americano est référencé comme café.",
+  "Pour un repas sur le pouce, la Tortilleria Bamba est référencée en restauration rapide.",
+  "Pour un repas assis, le Kamwang et le Gold Chicken Gold sont référencés comme restaurants.",
+  "Si vous cherchez des repères familiers, les enseignes Little Caesars, Pizza Hut, Wendy's et Dunkin' sont présentes en ville.",
+  "Vérifiez sur place les horaires d'ouverture de chaque établissement, les données disponibles ne les précisent pas.",
+  "Renseignez-vous localement sur les conditions de déplacement avant de vous éloigner du centre."
+ ],
+ "a_eviter": [
+  "Venir en attendant une liste de monuments : les lieux identifiés se limitent aux deux parcs.",
+  "Planifier un long séjour uniquement pour Villanueva, la ville se parcourt en une journée.",
+  "Vous fier à des horaires ou des tarifs supposés sans les vérifier sur place.",
+  "Dépendre d'un seul établissement pour vos repas, mieux vaut avoir plusieurs options en tête."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Villanueva, je ne peux donc pas indiquer la meilleure période. Avant de réserver, consultez des relevés météorologiques de la région pour choisir une saison adaptée à des visites en extérieur dans les parcs.",
+ "un_jour": [
+  "Matin : promenade dans le Parque Central de Villanueva.",
+  "Fin de matinée : visite du Parque Morazán.",
+  "Pause café à l'Expresso Americano.",
+  "Déjeuner rapide à la Tortilleria Bamba ou chez Wendy's.",
+  "Dîner au Kamwang ou au Gold Chicken Gold."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des deux parcs, le Parque Central de Villanueva puis le Parque Morazán, avec une pause à l'Expresso Americano.",
+  "Jour 2 : repas dans les enseignes présentes en ville, par exemple Pizza Gold, Pizza Hut, Little Caesars ou Dunkin', pour comparer les adresses et choisir ses favorites.",
+  "Jour 3 : temps libre et retour au calme dans les parcs, avec un dîner au Kamwang ou au Gold Chicken Gold avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes, qui aime flâner dans des parcs et observer la vie locale sans attentes touristiques particulières.",
+ "date": "2026-12-18T22:02:14Z",
+ "modele": "claude-haiku-5-5"
+}

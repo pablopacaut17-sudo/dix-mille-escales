@@ -1,0 +1,42 @@
+{
+ "accroche": "Mompós est une petite ville colombienne d'environ 30 000 habitants, où se succèdent parcs, places et monuments à taille humaine. Le voyageur qui prend le temps d'y flâner y trouve une ville calme, avec ses musées, sa mémoire locale et une cuisine régionale.",
+ "pourquoi": [
+  "Les parcs et places y sont nombreux : une vingtaine de lieux de ce type figure dans les faits, du Parque de la Libertad au Parque San Francisco en passant par le Parque de Bolívar.",
+  "Deux musées permettent de découvrir la ville par son histoire : la Casa de la Cultura et le Museo Cultural.",
+  "La ville garde la trace de sa mémoire à travers plusieurs lieux de commémoration, comme La Cruz de los Heroes, la Casa del Diablo et le Poema de Candelario Obeso.",
+  "Le Jardín el Cuchubo, espace naturel protégé, offre une respiration loin du centre.",
+  "La cuisine locale est accessible : restaurants régionaux, cafés et adresses italiennes ou chinoises permettent de varier les repas."
+ ],
+ "conseils": [
+  "Concentrez vos visites sur le centre, où se trouvent la plupart des parcs et des places : vous pourrez vous déplacer sans difficulté entre eux.",
+  "Les horaires d'ouverture des musées et des lieux de mémoire ne figurent pas dans les données disponibles ; vérifiez-les sur place avant de vous déplacer.",
+  "Pour le petit-déjeuner ou un café en matinée, Casa Sol de Agua propose café, petit-déjeuner, gâteaux et sandwichs.",
+  "Pour le déjeuner, les restaurants régionaux (Restaurante Tipico Local, Restaurante Local) proposent des formules « lonch » ou « almuerzo ». Demandez le menu « corriente », le plat du jour habituel dans ce type d'établissement.",
+  "Si vous souhaitez manger du poisson ou des plats plus simples le soir, Bahareque, restaurant-bar, propose poisson, burgers et pâtes.",
+  "Les parcs se prêtent aux pauses : le Parque Santo Domingo ou la Plaza de la Concepción sont de bons endroits pour s'asseoir entre deux visites.",
+  "Le Estadio de Beisbol Seis de Agosto témoigne de la place du baseball dans la vie locale ; si une rencontre s'y déroule pendant votre séjour, assistez-y.",
+  "Comme la ville compte peu d'habitants, demandez votre chemin aux habitants : ils connaissent les lieux et les adresses mieux que n'importe quelle carte."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires avant de partir : les informations disponibles ne les mentionnent pas, et un lieu fermé ne se devine pas.",
+  "Confondre les deux entrées « Restaurante Local » et les deux « Sol de Agua » : il s'agit d'établissements distincts, à identifier précisément avant de vous y rendre.",
+  "Se limiter au centre sans prendre le temps de découvrir le Jardín el Cuchubo, qui offre un cadre différent des parcs urbains.",
+  "Passer sans s'arrêter devant les lieux de mémoire comme La Cruz de los Heroes ou la Casa del Diablo : ce sont des repères importants de la ville.",
+  "Compter sur un paiement par carte partout : prévoyez de l'argent liquide pour les petits établissements et les restaurations rapides."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Mompós, et il n'est donc pas possible de recommander une saison précise à partir de ces données. Consultez des sources météorologiques fiables sur les mois que vous envisagez avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : commencez par le Parque Santo Domingo, puis visitez la Casa de la Cultura.",
+  "Milieu de journée : déjeunez au Restaurante Tipico Local, où le menu « corriente » vous permettra de goûter à la cuisine locale.",
+  "Après-midi : rendez-vous à la Plaza de Santa Barbara, puis à la Piedra de Bolívar.",
+  "Fin de journée : terminez par un passage au Parque de Bolívar, avant de dîner à la Cena Tipica."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des musées (Casa de la Cultura et Museo Cultural), puis promenade dans les parcs du centre, Parque de la Libertad et Parque San Francisco, et dîner au Restaurante Local.",
+  "Jour 2 : découverte des lieux de mémoire (La Cruz de los Heroes, Casa del Diablo, Poema de Candelario Obeso), suivie de la Plaza de Santa Barbara et de la Piedra de Bolívar, avec un déjeuner à Bahareque.",
+  "Jour 3 : journée plus libre consacrée au Jardín el Cuchubo, puis aux parcs restants (Parque La Granja, Parque Faciolince, Parque Plaza del Jazz), avec une pause glacée chez Delicias Chemy."
+ ],
+ "pour_qui": "Mompós conviendra surtout au voyageur curieux d'histoire locale et de vie de quartier, qui aime flâner d'une place à l'autre et goûter une cuisine simple.",
+ "date": "2026-12-18T22:04:34Z",
+ "modele": "claude-haiku-5-5"
+}

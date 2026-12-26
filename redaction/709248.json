@@ -1,0 +1,42 @@
+{
+ "accroche": "Fastiv, ville de l'oblast de Kiev mentionnée dès 1390, a pris son essor avec la voie ferrée construite en 1870, qui en a fait un important centre de transport à l'ouest de Kiev. Entre parcs, monuments et lieux de mémoire, c'est une étape qui se découvre à pied et sans hâte.",
+ "pourquoi": [
+  "Son histoire est longue : première mention dans les annales en 1390, droit de Magdebourg accordé en 1601, puis incorporation à l'Empire russe en 1793.",
+  "Ses lieux de mémoire sont nombreux, du Musée de local lore (Фастівський державний краєзнавчий музей) aux monuments dédiés aux tankistes, aux militaires tombés en Afghanistan ou aux liquidateurs de la catastrophe de Tchernobyl.",
+  "Ses espaces verts sont variés, avec plusieurs parcs, dont le parc «Європейський», le parc «Козацької слави» et le parc «Молодіжний», classé comme parc-monument de l'art des jardins.",
+  "Son patrimoine ferroviaire est visible sur place, avec la locomotive Ер 790-24 et le wagon-musée de l'Union de la UNR et de la ZUNR.",
+  "Les prix y sont modérés : l'indicateur disponible situe le niveau des prix à environ 40 % de celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le Musée de local lore (Фастівський державний краєзнавчий музей) : il donne le contexte historique de la ville et vous aidera à mieux comprendre les monuments que vous verrez ensuite.",
+  "Les enseignes et les noms des lieux sont en ukrainien. Apprendre à lire l'alphabet cyrillique vous facilitera beaucoup la vie pour trouver un café ou un restaurant.",
+  "Les monuments sont répartis dans toute la ville : prévoyez de vous déplacer à pied ou en taxi entre les sites plutôt que de tout vouloir voir en une heure.",
+  "Pour un café du matin, Hard Coffe, Don Coffe'On ou Піца Хата proposent une formule simple, adaptée à une pause rapide.",
+  "Pour un repas plus varié, Сан Анжело propose à la fois des pizzas, des pâtes, des burgers et une cuisine internationale, ce qui convient à tous les goûts d'un groupe.",
+  "Les bars sont très nombreux dans la liste des adresses disponibles. Si vous cherchez un dîner calme, privilégiez les restaurants comme Stara Praha ou Чилі Мілі.",
+  "Les horaires d'ouverture des musées, parcs et restaurants ne figurent pas dans les informations dont nous disposons : vérifiez-les sur place ou auprès de l'établissement avant de vous déplacer.",
+  "Avant de partir, renseignez-vous sur la situation sécuritaire actuelle auprès des autorités de votre pays, car les conditions de voyage peuvent évoluer rapidement en Ukraine."
+ ],
+ "a_eviter": [
+  "Visiter les sites liés au pogrom de 1919 ou aux exécutions de 1941 comme de simples décors : la ville a perdu une grande partie de sa population juive, et ces lieux demandent du recueillement.",
+  "Venir en plein hiver sans préparation : en janvier, la température maximale moyenne est de -2,7 °C, et les journées restent fraîches jusqu'en mars.",
+  "Planifier une sortie en juin sans parapluie : c'est le mois le plus arrosé de l'année, avec 76 mm de pluie en moyenne.",
+  "Compter sur les horaires habituels des lieux de mémoire ou des restaurants sans les vérifier, car ces informations ne sont pas disponibles dans nos données.",
+  "Limiter votre séjour à quelques heures : pour profiter pleinement des parcs et des monuments, mieux vaut prévoir au moins une journée complète."
+ ],
+ "quand_partir": "La saison la plus agréable va de mai à septembre, avec des températures maximales moyennes comprises entre 21 et 27 °C. Juin est le mois le plus pluvieux (76 mm en moyenne), tandis qu'avril est le plus sec (40 mm). En hiver, de décembre à février, les maximales restent négatives ou proches de zéro, ce qui ne convient qu'à un voyage très pensé pour le froid.",
+ "un_jour": [
+  "Matin : visite du Musée de local lore (Фастівський державний краєзнавчий музей), pour découvrir l'histoire de la ville.",
+  "Midi : déjeuner à Сан Анжело, qui propose pizzas, pâtes et cuisine internationale.",
+  "Après-midi : promenade vers le Курган Слави, puis le Меморіальний комплекс Воїнам-танкістам et le Пам'ятник Св. архангелу Михаїлу.",
+  "Fin de journée : détente dans le parc «Молодіжний», classé parc-monument de l'art des jardins."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte historique avec le Музей de local lore, le Курган Слави, le Меморіальний комплекс Воїнам-танкістам et le Пам'ятник Св. архангелу Михаїлу, puis un dîner à Stara Praha.",
+  "Jour 2 : journée dans les parcs, avec le parc «Європейський», le parc «Козацької слави», le Приміський парк, le parc «Молодіжний» et le square «Сонячний», en alternant avec des pauses à Hard Coffe ou Don Coffe'On.",
+  "Jour 3 : journée consacrée au patrimoine ferroviaire et aux monuments, avec la locomotive Ер 790-24, le Музей-вагон злуки УНР та ЗУНР et le Пам'ятник Тарасу Шевченку, suivis d'un déjeuner à Garlic House, qui propose une cuisine thaïe et régionale."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de mémoire, qui aime flâner dans les parcs et découvrir une ville ukrainienne loin des circuits touristiques habituels.",
+ "date": "2026-12-09T14:46:37Z",
+ "modele": "claude-haiku-5-5"
+}

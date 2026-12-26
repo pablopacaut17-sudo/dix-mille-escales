@@ -1,0 +1,41 @@
+{
+ "accroche": "Chodov est une ville tchèque d'environ 50 000 habitants, où l'on se promène entre château, parcs et jardins. Son offre de restaurants va des tables régionales aux pizzerias, en passant par la cuisine vietnamienne et les sushis.",
+ "pourquoi": [
+  "Le château de Chodov (Chodovská tvrz) et le parc qui entoure la tour d'eau (Park u Chodovské vodní tvrze) forment un premier contact agréable avec la ville.",
+  "Plusieurs jardins, dont la Zahrada mateřství, la Zahrada les Zora et la Komunitní zahrada Vidimova, offrent des espaces calmes à parcourir à pied.",
+  "Le Geopark Spořilov et le parc Křitinská se prêtent à une balade sans programme précis.",
+  "Les deux zoos, Divoká zahrada et Zoopark Milíčov, peuvent intéresser les voyageurs accompagnés d'enfants.",
+  "La cuisine régionale est bien représentée, avec notamment Pivstro u Petry, U Švehly et Jihoměstský pivovar."
+ ],
+ "conseils": [
+  "Prévoyez de la marche : les lieux à voir sont répartis entre le centre, les parcs et les jardins, et il vaut mieux organiser votre journée par secteur.",
+  "Pour le déjeuner ou le dîner, les adresses à tradition régionale sont nombreuses : Lokál U Zavadilů, u Krčáku, Na Sádce ou Selský Dvůr sont de bons points de départ.",
+  "Si vous voulez manger italien ou une pizza rapidement, Bella, Pizza U Hasičů et Allegria sont cités parmi les options.",
+  "Pour une pause sucrée ou un café, la Kavárna a cukrárna Proutěná propose glaces, gâteaux et gaufres.",
+  "Les restaurants de sushis (Fuji running sushi & wok) et vietnamiens (Chopsticks) offrent une alternative à la cuisine locale.",
+  "Vérifiez les horaires d'ouverture des zoos, des châteaux et des lieux de culte avant de vous déplacer, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Les mémorials (Památník obětí 2. světové války, Sbaleno na věčnost, Památník obětem dopravních nehod) se visitent avec recueillement ; prévoyez-les dans un moment calme de votre séjour.",
+  "Renseignez-vous sur les moyens de transport locaux avant votre arrivée, car les données disponibles ne les détaillent pas."
+ ],
+ "a_eviter": [
+  "Ne partez pas du principe que tous les lieux sont ouverts toute la journée ou le même jour de la semaine : contrôlez les horaires à l'avance.",
+  "Évitez de concentrer toutes vos visites sur un seul secteur : les parcs, les jardins et le centre sont dispersés.",
+  "Ne comptez pas uniquement sur la cuisine italienne : la table régionale est très présente dans la sélection de restaurants.",
+  "Ne négligez pas les mémorials en les traitant comme de simples curiosités ; ils méritent une visite attentive."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Chodov, il n'est donc pas possible de recommander une saison à partir de ces données. Consultez une source météorologique fiable pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Commencez par le Château de Chodov (Chodovská tvrz) puis flânez dans le parc Park u Chodovské vodní tvrze.",
+  "Déjeunez à Pivstro u Petry ou U Švehly, deux tables de cuisine régionale.",
+  "Rejoignez le Geopark Spořilov ou le parc Křitinská pour une marche dans la verdure.",
+  "Terminez la journée par une pause à la Kavárna a cukrárna Proutěná ou un dîner à Jihoměstský pivovar."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Château de Chodov (Chodovská tvrz) et du parc Park u Chodovské vodní tvrze, puis déjeuner à Pivstro u Petry et dîner à Lokál U Zavadilů.",
+  "Jour 2 : découverte du Geopark Spořilov et du parc Křitinská, suivie d'une visite à Divoká zahrada ou à Zoopark Milíčov, puis dîner à Allegria ou Bella.",
+  "Jour 3 : promenade dans les jardins (Zahrada mateřství, Zahrada les Zora, Komunitní zahrada Vidimova), visite des lieux de culte (Církev bratrská, svatá Anežka) et des mémorials (Památník obětí 2. světové války, Sbaleno na věčnost), puis dîner à Jihoměstský pivovar."
+ ],
+ "pour_qui": "Ce voyageur curieux de la vie locale, qui aime marcher dans les parcs et les jardins et prend le temps de découvrir une cuisine régionale sans chercher l'animation.",
+ "date": "2026-12-18T21:21:15Z",
+ "modele": "claude-haiku-5-5"
+}

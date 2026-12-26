@@ -1,0 +1,42 @@
+{
+ "accroche": "Fernley est une ville du comté de Lyon, dans le Nevada, fondée en 1904 et peuplée d'environ 22 895 habitants lors du recensement de 2020. On y vient pour une halte paisible, entre parcs, musée ferroviaire et tables très variées.",
+ "pourquoi": [
+  "Fondée en 1904, la ville garde un lien avec le rail, que l'on peut approfondir au Fernley and Lassen Railway Depot, classé comme musée.",
+  "Cinq parcs (Out-of-Town Park, In Town Park, Millennium Park, Fernley Main Street Park) offrent de nombreux espaces pour une pause en plein air.",
+  "Le choix de restaurants dépasse les enseignes de restauration rapide : cuisine américaine, mexicaine, chinoise, pizzas, hot-dogs et glaces artisanales figurent dans les adresses recensées.",
+  "Le climat est contrasté, avec des étés très chauds et des hivers frais, ce qui donne une ville à découvrir selon la saison."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture du musée et des parcs avant de partir, car nos données ne les précisent pas.",
+  "En été, les températures moyennes maximales dépassent 30 °C de juin à août : prévoyez les sorties tôt le matin ou en fin de journée, et emportez de l'eau.",
+  "Les pluies sont très rares en été, avec 4 à 7 mm par mois de juin à septembre, ce qui facilite les promenades dans les parcs.",
+  "Les hivers sont frais, avec des maximales moyennes de 4,5 à 7,5 °C de décembre à février : habillez-vous en conséquence.",
+  "Le niveau de prix est indiqué à 1,306 fois celui de la France : prévoyez un budget supérieur à celui que vous auriez en France.",
+  "Pour une cuisine différente des burgers, Yvonne's Hot Dogs et Steve's Homemade Ice Cream sont des adresses qui sortent du lot de la restauration rapide.",
+  "Pour un café, Freedom Espresso est répertorié parmi les cafés de la ville.",
+  "Nos données ne donnent pas d'adresses précises : utilisez une carte actualisée pour localiser les lieux."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en milieu de journée en été, quand la température moyenne maximale atteint 33,8 °C en juillet.",
+  "Supposer que les prix seront les mêmes qu'en France, alors que l'indice indiqué est supérieur.",
+  "Ne manger que dans des enseignes de restauration rapide, alors que plusieurs restaurants proposent une autre cuisine.",
+  "Sous-estimer le froid de l'hiver, avec des maximales moyennes autour de 5 °C en janvier et décembre.",
+  "Partir sans vérifier les horaires, faute de données fiables à ce sujet dans notre dossier."
+ ],
+ "quand_partir": "Le printemps (avril-mai, avec des maximales de 15,9 à 21,8 °C et environ 17 à 18 mm de pluie) et le début de l'automne (septembre, avec 26,7 °C en maximale moyenne et 4 mm de pluie) offrent des températures agréables. L'été est très chaud mais sec, tandis que décembre et janvier sont les mois les plus froids, avec les pluies les plus abondantes en décembre (31 mm).",
+ "un_jour": [
+  "Matin : promenade au Fernley Out-of-Town Park.",
+  "Midi : déjeuner chez Yvonne's Hot Dogs.",
+  "Début d'après-midi : visite du Fernley and Lassen Railway Depot, musée de la ville.",
+  "Fin d'après-midi : pause au Millennium Park ou au In Town Park.",
+  "Soir : dîner à La Fiesta (cuisine mexicaine) ou à All Points Bar and Grill (cuisine américaine), puis glace chez Steve's Homemade Ice Cream."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le Fernley Main Street Park, un café chez Freedom Espresso, puis dîner chez Louie's China Bistro.",
+  "Jour 2 : journée consacrée au Fernley and Lassen Railway Depot, suivie des parcs In Town Park et Millennium Park, et d'une glace chez Steve's Homemade Ice Cream.",
+  "Jour 3 : matinée au Fernley Out-of-Town Park, déjeuner à Round Table Pizza, puis dîner à China Chef ou au Wigwam avant de reprendre la route."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire ferroviaire et de vie de petite ville américaine, qui aime les promenades en plein air et les étapes simples sur la route.",
+ "date": "2026-12-10T00:17:55Z",
+ "modele": "claude-haiku-5-5"
+}

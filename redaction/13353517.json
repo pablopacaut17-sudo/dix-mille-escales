@@ -1,0 +1,40 @@
+{
+ "accroche": "Pudussery West est un village indien d'environ 20 000 habitants, dont on découvre surtout la vie à travers ses tables, ses cafés et ses bars. Les informations disponibles sont peu nombreuses, et ce guide se limite à ce qu'elles permettent de dire.",
+ "pourquoi": [
+  "Un village de taille modeste, où la vie quotidienne se remarque davantage que les attractions.",
+  "Une offre de restauration assez variée pour un village : cuisine régionale, cuisine asiatique, café, bar et restauration rapide.",
+  "Des prix nettement plus bas qu'en France : l'indice fourni les situe à environ 30 % du niveau français.",
+  "Un calendrier climatique assez lisible, avec une saison plus sèche de décembre à mars et des températures maximales moyennes comprises entre 27 °C et 35 °C toute l'année."
+ ],
+ "conseils": [
+  "Commencez par Hotel Prince, qui propose une cuisine régionale, pour goûter les plats de la région.",
+  "Vanitha Canteen propose une cuisine asiatique et constitue une bonne option pour un repas simple.",
+  "Kaappi, classé comme café, convient pour une pause au cours de la journée.",
+  "ZAM ZAM Family Restaurent figure aussi parmi les adresses à retenir pour un repas sur place.",
+  "Kedaram (L01), classé en restauration rapide, sert de solution si vous manquez de temps.",
+  "Ktdc beer wine est répertorié comme bar : c'est l'adresse à retenir pour une boisson en fin de journée, en vérifiant ses horaires sur place.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : renseignez-vous directement avant de vous déplacer.",
+  "Les prix étant bas par rapport à la France, prévoyez de la monnaie locale pour régler vos achats sans difficulté."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, de juin à juillet, lorsque les hauteurs de pluie moyennes atteignent 439 mm et 403 mm.",
+  "Compter sur des horaires sans les vérifier, car les données ne les précisent pas.",
+  "Espérer trouver ici une liste de sites à visiter : les informations disponibles n'en mentionnent aucun.",
+  "Sous-estimer la chaleur de février à avril, avec des maximales moyennes proches de 33 °C à 35 °C."
+ ],
+ "quand_partir": "Les mois de décembre et janvier sont les plus favorables, avec des pluies faibles (30 mm en décembre, 9 mm en janvier) et des maximales moyennes de 30 °C à 32,5 °C. Février et mars restent secs mais sont les plus chauds, avec des maximales moyennes proches de 35 °C. De juin à octobre, les pluies sont nettement plus abondantes.",
+ "un_jour": [
+  "Matin : prenez un café à Kaappi pour commencer la journée.",
+  "Midi : déjeunez à Vanitha Canteen, qui propose une cuisine asiatique.",
+  "Après-midi : faites une pause légère à Kedaram (L01), en restauration rapide.",
+  "Soir : dînez à Hotel Prince pour la cuisine régionale, puis terminez à Ktdc beer wine si vous souhaitez prendre un verre."
+ ],
+ "trois_jours": [
+  "Jour 1 : commencez par un café à Kaappi, puis déjeunez à Vanitha Canteen. Le reste de la journée se prépare sur place, les données ne listant pas de sites à visiter.",
+  "Jour 2 : dînez à Hotel Prince pour goûter la cuisine régionale, puis essayez ZAM ZAM Family Restaurent pour un autre repas sur place.",
+  "Jour 3 : gardez Kedaram (L01) pour une pause rapide, puis terminez la journée à Ktdc beer wine, en vérifiant les horaires au préalable."
+ ],
+ "pour_qui": "Le voyageur qui aime observer la vie quotidienne d'un village et découvrir ses tables locales, et qui accepte de construire son programme sur place.",
+ "date": "2026-12-09T23:55:10Z",
+ "modele": "claude-haiku-5-5"
+}

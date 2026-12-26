@@ -1,0 +1,43 @@
+{
+ "accroche": "Caotun, ville d'environ 97 000 habitants dans le centre de Taïwan, se parcourt entre temples, parcs et sommets accessibles à pied. On y mange bien dans de petites adresses locales, des raviolis de 八方雲集 aux pains farcis de 味中口包子.",
+ "pourquoi": [
+  "La liste de lieux combine temples, parcs, musées et sommets, ce qui permet de varier ses journées sans répéter les mêmes activités.",
+  "Le secteur 虎山 rassemble plusieurs sites : le musée 虎山藝術館, le parc 虎山公園, le belvédère 觀景台 et l'abri souterrain 虎山39號防空洞.",
+  "Les sommets 大虎山, 碧峰 et 茄荖山 invitent à des balades en hauteur, à faire entre deux visites en ville.",
+  "Le zoo 九九峰動物樂園 et le parc pour enfants 光華公園(兒童公園) rendent la ville agréable pour les familles.",
+  "La restauration locale est variée, des nouilles 南投意麵 au végétarien 禪意素食館, en passant par les desserts glacés de J一間冰品館."
+ ],
+ "conseils": [
+  "Pour les sommets, le sentier démarre au 虎山登山道入口 : prévoyez de l'eau, de bonnes chaussures et un plan de retour avant de partir.",
+  "Regroupez les visites du secteur 虎山 (musée, abri souterrain, belvédère, parc) dans une même demi-journée pour limiter les allers-retours.",
+  "Les temples 草屯敦和宮, 草屯紫微宮, 草屯新興宮 et 惠德宮 sont des lieux de culte en activité : tenue sobre, voix basse et prudence avec les photos pendant les cérémonies.",
+  "Le 草屯水車公園 et le 亭子 sont de bonnes pauses calmes entre deux visites.",
+  "八方雲集 figure à plusieurs reprises dans la liste : c'est une piste sûre pour des raviolis, à essayer au déjeuner.",
+  "Après une montée, la glace de J一間冰品館 fait une bonne récompense ; c'est une étape simple à intégrer à la fin d'une randonnée.",
+  "Les enseignes 星巴克, 麥當勞 et 肯德基 sont là si vous cherchez un repère familier, mais les adresses locales restent plus intéressantes pour découvrir la cuisine.",
+  "Beaucoup de lieux n'ont ici que leur nom en chinois : notez ou montrez les caractères (草屯, 虎山, 八方雲集) à vos interlocuteurs ou dans une application de carte."
+ ],
+ "a_eviter": [
+  "Ne pas partir vers les sommets sans eau ni plan de retour, en particulier si vous êtes seul.",
+  "Ne pas compter sur des horaires sans les vérifier : ils ne figurent pas dans les informations disponibles et peuvent changer.",
+  "Ne pas entrer dans les temples en tenue négligée ni filmer les rites sans demander l'autorisation.",
+  "Ne pas compter visiter tous les sites en une seule journée : la liste est longue et les déplacements prennent du temps.",
+  "Ne pas arriver sans noms en chinois, car la plupart des lieux ne sont signalés qu'en caractères."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent aucune normale climatique pour Caotun, donc ce guide ne peut pas recommander de mois précis. Consultez les moyennes mensuelles d'une source météorologique fiable avant de fixer vos dates, surtout si vous prévoyez des randonnées vers les sommets.",
+ "un_jour": [
+  "Matin : visite du temple 草屯敦和宮, puis du 草屯十九龍柱.",
+  "Fin de matinée : pause au 草屯水車公園.",
+  "Déjeuner : raviolis chez 八方雲集 ou nouilles chez 阿和擔仔麵.",
+  "Après-midi : musée 虎山藝術館, puis entrée du sentier au 虎山登山道入口 pour rejoindre 大虎山 si vous avez le temps et de l'eau.",
+  "Fin de journée : détente au 亭子, puis dîner à 梅園餡餅粥 ou 三角麵攤."
+ ],
+ "trois_jours": [
+  "Jour 1 : ville et temples. Visitez 草屯紫微宮, 草屯新興宮, 中興會堂, 草屯十九龍柱 et le parc 中山公園, puis dînez à 九號麵館.",
+  "Jour 2 : secteur 虎山. Parcourez le 虎山公園 et le 虎山親水公園, montez au 大虎山 par le 虎山登山道入口, puis visitez 虎山39號防空洞, 虎山藝術館 et le 觀景台.",
+  "Jour 3 : nature, famille et cuisine. Visitez le zoo 九九峰動物樂園, le 寶島時代村 et 蔡氏釀酒, puis terminez par le 禪意素食館 ou la glace de J一間冰品館."
+ ],
+ "pour_qui": "Ce guide conviendra surtout à un voyageur qui aime alterner marche en hauteur, temples et petites tables locales, et qui accepte de se débrouiller avec des noms en chinois.",
+ "date": "2026-12-18T20:43:26Z",
+ "modele": "claude-haiku-5-5"
+}

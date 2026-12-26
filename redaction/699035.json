@@ -1,0 +1,42 @@
+{
+ "accroche": "Novovolynsk est une ville de l'oblast de Volhynie, dans l'ouest de l'Ukraine, fondée au début des années 1950 pour les mineurs de charbon. Elle se découvre à travers ses monuments dédiés aux mineurs, aux bâtisseurs et aux liquidateurs de la catastrophe de Tchernobyl, son terril et ses parcs.",
+ "pourquoi": [
+  "La ville raconte une histoire industrielle singulière : née pour loger les travailleurs des mines de charbon, elle a traversé la dislocation de l'Union soviétique et une longue stagnation économique avant de se redresser.",
+  "Le Musée historique de Novovolynsk permet de comprendre ce parcours avant de parcourir la ville à pied.",
+  "Le monument à Taras Chevtchenko rappelle le lien de la ville avec l'écrivain ukrainien, auquel elle est dédiée par un mémorial.",
+  "Le sommet du terril de la mine n°2 offre un point de vue sur une ville façonnée par l'extraction du charbon.",
+  "Les prix y sont nettement plus bas qu'en France : le niveau général est d'environ 40 % de celui de l'Hexagone."
+ ],
+ "conseils": [
+  "Les noms des lieux et des établissements sont écrits en ukrainien ; préparez une application de traduction avec reconnaissance de caractères cyrilliques pour lire les panneaux et les menus.",
+  "Les cafés et restaurants sont nombreux en centre-ville : les établissements listés vont du café de quartier à la pizzeria, en passant par un restaurant de cuisine régionale et un restaurant ukrainien.",
+  "Le restaurant Мамина Кухня propose de la cuisine ukrainienne, une bonne entrée en matière pour goûter les plats du pays.",
+  "Le restaurant Діоніс combine cuisine régionale, burgers et café, pratique pour un déjeuner entre deux visites.",
+  "Les mois de mai à septembre sont les plus doux, avec des températures maximales entre 19 et 25 °C ; prévoyez un vêtement de pluie, car ces mois sont aussi les plus arrosés.",
+  "Pour les déplacements entre le centre et les sites plus éloignés, comptez sur la marche : la ville est assez compacte pour une visite à pied.",
+  "Les horaires d'ouverture des musées, parcs d'attractions et cafés ne figurent pas dans nos sources : vérifiez-les sur place avant de vous déplacer.",
+  "Avant tout départ, consultez les recommandations officielles de votre pays concernant l'Ukraine, dont la situation peut évoluer rapidement."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement : de décembre à février, les températures maximales restent autour de 0 °C, voire négatives.",
+  "Visiter les ruines du bâtiment ДВТ № 222 ВВУР sans prudence : ce sont des structures dégradées, à aborder avec précaution.",
+  "Partir sans vérifier la situation sécuritaire actuelle et les consignes de votre ministère des Affaires étrangères.",
+  "Ne pas prévoir de liquide ou de moyen de paiement adapté : vérifiez à l'avance les modes de paiement acceptés par les établissements."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de -1,6 °C en janvier à 24,9 °C en juillet, avec un hiver marqué. Les mois les plus doux, de mai à septembre, sont aussi les plus pluvieux, avec des pluies mensuelles entre 61 et 90 mm en mai, juin, juillet, août et septembre. Les mois de septembre et d'octobre, avec des maxima entre 12,8 et 19,5 °C, offrent un bon compromis.",
+ "un_jour": [
+  "Matinée au Нововолинський історичний музей (Musée historique de Novovolynsk) pour situer la fondation de la ville au début des années 1950 et son passé minier.",
+  "Visite à pied des monuments du centre : le monument aux Шахтарям (mineurs), celui aux Містобудівникам (bâtisseurs) et le monument Матері та дитині (mère et enfant).",
+  "Déjeuner au restaurant Діоніс (cuisine régionale) ou au Мамина Кухня (cuisine ukrainienne).",
+  "Après-midi au Міський парк культури та відпочинку (parc culturel et de loisirs), puis au Сквер ветеранів війни (square des vétérans).",
+  "Fin de journée au sommet du Терикон шахти №2 (terril de la mine n°2) pour le point de vue sur la ville, avant un café au Вернісаж."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Нововолинський історичний музей le matin, puis le mémorial Тарасу Шевченку, consacré à l'écrivain Taras Chevtchenko, et le monument Ліквідаторам катастрофи на Чорнобильській АЕС aux liquidateurs de Tchernobyl. Déjeuner au Мамина Кухня et café au Coffeeшка en fin de journée.",
+  "Jour 2 : matinée au Терикон шахти №2 (terril de la mine n°2), puis le Пам'ятник загиблих (monument aux disparus) et le Воїнам-прикордонникам (mémorial aux gardes-frontières). Déjeuner au Фелічіта, après-midi au Міський парк культури та відпочинку, et dîner à la pizzeria IQ Піца.",
+  "Jour 3 : découverte des ruines ДВТ № 222 ВВУР avec prudence, puis Містечко атракціонів (parc d'attractions) et Сквер ветеранів війни (square des vétérans). Pause au CREATIVE ou au KAVOMOL, puis dîner au Діоніс avant le départ."
+ ],
+ "pour_qui": "Ce voyage s'adresse aux voyageurs curieux d'histoire industrielle et de mémoire soviétique, qui acceptent une destination peu touristique et savent se débrouiller sans guide ni offre hôtelière abondante.",
+ "date": "2026-12-09T12:32:11Z",
+ "modele": "claude-haiku-5-5"
+}

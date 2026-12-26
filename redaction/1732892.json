@@ -1,0 +1,42 @@
+{
+ "accroche": "Batang Berjuntai est une ville d'environ 20 000 habitants où l'on vit au rythme de la vie locale, loin des circuits touristiques. Ses prix, qui seraient environ 41 % de ceux de la France, en font une étape agréable pour qui voyage avec un budget modéré.",
+ "pourquoi": [
+  "Les prix y sont nettement plus bas qu'en France, selon l'indice disponible, ce qui allège sensiblement le budget des repas et des dépenses courantes.",
+  "Avec une population d'environ 20 000 habitants, la ville offre une atmosphère à taille humaine, loin de l'agitation des grandes agglomérations.",
+  "Les températures maximales restent stables entre 30 et 32 °C toute l'année, ce qui permet de venir à presque n'importe quelle période.",
+  "La carte des restaurants mêle établissements locaux, comme le Restoran Nasi Korek et le Sinar Cahaya, et une enseigne internationale de restauration rapide, Burger King.",
+  "Pour un séjour calme et sans programme serré, la ville invite à la flânerie et à la découverte spontanée de son quotidien."
+ ],
+ "conseils": [
+  "Les prix étant d'environ 41 % de ceux de la France selon l'indice fourni, comptez un budget quotidien nettement plus léger qu'en Europe, sans rien présumer de tarifs précis.",
+  "Les mois de juillet et de février sont les moins arrosés, avec respectivement 135 mm et 156 mm de pluie en moyenne.",
+  "Décembre, novembre et avril sont les mois les plus pluvieux (402 mm, 354 mm et 316 mm), à éviter si vous tenez à de longues sorties à pied.",
+  "Il pleut en moyenne plus de vingt jours par mois la plupart de l'année : un imperméable ou un petit parapluie dans le sac sera utile en permanence.",
+  "Les températures sont élevées toute l'année, avec des maximales autour de 30 à 32 °C : privilégiez des vêtements légers et respirants.",
+  "Les faits dont nous disposons ne recensent pas de sites touristiques précis : renseignez-vous sur place auprès de votre hébergement pour trouver ce qui mérite une visite.",
+  "Les horaires d'ouverture des restaurants ne sont pas connus de nos sources : vérifiez-les avant de vous déplacer, surtout pour un repas tardif.",
+  "Le Burger King constitue un repère facile à identifier pour un repas rapide ou une pause à l'abri de la chaleur."
+ ],
+ "a_eviter": [
+  "Planifier un séjour de plusieurs jours en novembre ou décembre sans tenir compte des fortes pluies attendues.",
+  "Compter sur des sorties en plein air sous la pluie : la fréquence des jours pluvieux est élevée toute l'année.",
+  "Partir du principe qu'une ville de cette taille offre une vie nocturne ou culturelle étendue : les informations disponibles ne le confirment pas.",
+  "Sous-estimer la chaleur en pensant qu'elle baisse en saison fraîche : les maximales restent autour de 30 °C tout au long de l'année.",
+  "Se rendre dans un restaurant sans avoir vérifié qu'il est ouvert au moment voulu."
+ ],
+ "quand_partir": "Les températures maximales sont presque constantes entre 30 et 32 °C toute l'année, donc la saison influe surtout sur la pluie. Juillet (135 mm, 17 jours de pluie) et février (156 mm, 20 jours) sont les mois les plus favorables, tandis que décembre (402 mm) et novembre (354 mm) sont les plus arrosés.",
+ "un_jour": [
+  "Déjeuner au Restoran Nasi Korek, établissement local situé à Batang Berjuntai.",
+  "Pause dans l'après-midi au Sinar Cahaya pour goûter à une autre adresse de la ville.",
+  "Balade à pied dans la ville pour observer son quotidien, en privilégiant les moments où il ne pleut pas.",
+  "Dîner ou pause rapide au Burger King, un repère simple pour terminer la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du quotidien de la ville à pied, puis déjeuner au Restoran Nasi Korek.",
+  "jour 2 : Journée plus tranquille, avec un repas au Sinar Cahaya et une pause au Burger King si besoin de se restaurer rapidement.",
+  "jour 3 : Dernière balade légère en fin de matinée, en tenant compte des averses fréquentes, avant le départ."
+ ],
+ "pour_qui": "Le voyageur autonome, au budget modéré, qui apprécie les villes calmes et la vie locale plus que les grands sites touristiques.",
+ "date": "2026-12-09T23:59:08Z",
+ "modele": "claude-haiku-5-5"
+}

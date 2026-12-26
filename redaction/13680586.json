@@ -1,0 +1,44 @@
+{
+ "accroche": "Shelādiz, ville irakienne d'environ 50 000 habitants, se découvre à pied, entre ses parcs, ses sommets et ses cafés. C'est une escale pour les voyageurs qui aiment préparer leur visite et prendre le temps de flâner.",
+ "pourquoi": [
+  "Les parcs sont nombreux (Kaskati, Dreamrose, le jardin Baxçe) et offrent des pauses au calme au fil de la journée.",
+  "Les sommets Girê Kola et Girê Reza permettent de sortir de la ville pour une marche.",
+  "Les ruines appelées Geology figurent parmi les sites à voir et donnent un point d'intérêt historique à la visite.",
+  "La liste des cafés et des glaciers est fournie, ce qui rend la flânerie et les pauses gourmandes faciles à organiser.",
+  "Le niveau des prix est d'environ la moitié de celui de la France selon l'indice disponible, ce qui laisse un budget confortable."
+ ],
+ "conseils": [
+  "Plusieurs lieux apparaissent sous des graphies différentes (Kaskati, Keskati, kaskati, کەسکاتی) : elles renvoient vraisemblablement au même parc, mais vérifiez-le sur la carte avant de vous déplacer.",
+  "Les enseignes sont souvent en écriture kurde ou arabe. Repérez les mots utiles : « Restaurant », « Café », « Glacier » et « Bar » apparaissent aussi en caractères latins sur plusieurs établissements.",
+  "Pour un kebab ou une cuisine kurde, XARNGEHA GARA est signalé comme restaurant de poulet, kebab et plats kurdes.",
+  "Pour des pizzas et des burgers, Pizza For You est indiqué ; pour une cuisine régionale accompagnée d'un café, Zee Cafe est cité.",
+  "Pour les glaces, les adresses signalées sont Chinar Sweet, RONAHI SWEETS, apple sweets et Tezyatîyên ROS.",
+  "Si vous visez les sommets, privilégiez la matinée ou la fin de journée, surtout entre mai et septembre où les températures maximales montent à plus de 26 °C.",
+  "Les horaires des lieux ne sont pas connus ici : renseignez-vous sur place avant de planifier une sortie.",
+  "Pour une soirée, le Chrani est signalé comme bar, et le restaurant Mer figure aussi dans les adresses recensées.",
+  "Le budget reste modeste : prévoyez de tester plusieurs cafés et glaciers plutôt qu'une seule grande table."
+ ],
+ "a_eviter": [
+  "Sortir en plein après-midi d'été : les températures maximales atteignent environ 38 °C en juillet.",
+  "Sous-estimer le froid de l'hiver, avec une température maximale de 5,8 °C en janvier.",
+  "Organiser des randonnées en mars ou avril, mois les plus pluvieux (61 mm en mars, 56 mm en avril).",
+  "Vous fier à un seul nom de lieu sans contrôle sur carte, car plusieurs appellations se répètent.",
+  "Confondre un glacier avec un restaurant : les deux types d'établissements figurent séparément dans les adresses."
+ ],
+ "quand_partir": "Mai et octobre semblent les mois les plus doux, avec des maximales d'environ 26 °C en mai et 24 °C en octobre et peu de pluie (31 mm et 30 mm). De juin à septembre, il fait très chaud (jusqu'à 38 °C) mais il pleut presque jamais. De décembre à mars, les températures sont fraîches et les pluies plus fréquentes.",
+ "un_jour": [
+  "Matin : parc Kaskati, puis le jardin Baxçe.",
+  "Midi : déjeuner à XARNGEHA GARA (kebab et cuisine kurde) ou à Zee Cafe.",
+  "Après-midi : ruines de Geology, puis le site Tourist area.",
+  "Fin de journée : marche jusqu'au sommet Girê Kola ou Girê Reza.",
+  "Soirée : glace chez Chinar Sweet ou RONAHI SWEETS."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs Kaskati, Dreamrose et jardin Baxçe, avec une pause au Mix House Cafe & Rest.",
+  "jour 2 : sommets Girê Kola et Girê Reza, puis les sites Havîngeha Vîn et Hez Haws, en évitant les heures les plus chaudes.",
+  "jour 3 : ruines de Geology, Tourist area et Seyrangeha Latka ; déjeuner au Vin ou à Zee Cafe, glace chez apple sweets."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime les escales hors des circuits classiques, les promenades dans les parcs et les tables simples, avec un budget modéré.",
+ "date": "2026-12-09T12:29:45Z",
+ "modele": "claude-haiku-5-5"
+}

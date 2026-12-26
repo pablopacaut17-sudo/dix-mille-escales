@@ -1,0 +1,41 @@
+{
+ "accroche": "Taiz, ville yéménite d'environ 940 600 habitants, se découvre à pied, entre un château, un musée et une couronne de sommets qui entourent l'agglomération. Prends le temps de lire la ville depuis ses hauteurs et de t'arrêter devant ses monuments.",
+ "pourquoi": [
+  "Le Château de Qahira (قلعة القاهرة) et le Musée national de Taiz (متحف تعز الوطني) donnent un premier aperçu de la ville et de son passé.",
+  "Les sommets qui l'entourent, comme le Jabal Wa'il, le Jabal Suwayd ou le Jabal al-Junayd, offrent des points de vue sur l'agglomération.",
+  "Les monuments répartis dans la ville, du Grand Portail (الباب الكبير) au Palais républicain (القصر الجمهوري), permettent de structurer tes déplacements.",
+  "Les adresses pour manger sont variées, des restaurants aux cafés et à la restauration rapide, ce qui facilite les journées de visite."
+ ],
+ "conseils": [
+  "Le Château de Qahira figure deux fois dans les données : il s'agit du même lieu, inscris-le une seule fois dans ton itinéraire.",
+  "Nombreux sont les sommets autour de Taiz : choisis-en deux ou trois selon ta condition physique plutôt que de vouloir tous les gravir.",
+  "Plusieurs monuments sont désignés par le mot جولة (jawla, carrefour ou rond-point) : repère-les sur une carte plutôt que de chercher un bâtiment isolé.",
+  "Note les noms en arabe : les montrer ou les lire sur place est souvent plus efficace que la transcription pour demander son chemin.",
+  "Vérifie les horaires d'ouverture du musée et du château auprès de sources récentes, car les faits disponibles ne les précisent pas.",
+  "Avant de partir, renseigne-toi sur la situation de sécurité auprès des autorités de ton pays et adapte ton programme en conséquence.",
+  "Pour un repas simple entre deux visites, la restauration rapide (food station, بوفية الروضة) et les cafés (مقهى ات نت) sont des options pratiques.",
+  "Le Hôtel Al Burj al-Dhahabi (فندق البرج الذهبي) est signalé comme site à voir : c'est un bon repère pour te situer en ville."
+ ],
+ "a_eviter": [
+  "Vouloir gravir tous les sommets en une seule journée, au risque de t'épuiser avant les monuments du centre.",
+  "Partir sans avoir vérifié les horaires des lieux à visiter, faute d'information fiable dans les données disponibles.",
+  "Chercher un bâtiment derrière chaque nom « جولة » : ces lieux sont avant tout des points de repère urbains.",
+  "Ignorer la situation sécuritaire locale au moment de planifier ton séjour.",
+  "Compter deux fois le Château de Qahira dans ton programme, puisqu'il est listé deux fois."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Taiz, si bien qu'aucune saison ne peut être recommandée ici en toute rigueur. Avant de fixer tes dates, consulte des données météorologiques récentes pour la ville, en particulier si tu prévois de monter vers les sommets.",
+ "un_jour": [
+  "Matin : visite du Château de Qahira (قلعة القاهرة), puis du Musée national de Taiz (متحف تعز الوطني).",
+  "Midi : déjeuner au Restaurant Hadramout (مطعم حضرموت).",
+  "Après-midi : passage par le Grand Portail (الباب الكبير), puis le Palais républicain (القصر الجمهوري).",
+  "Fin de journée : pause au Café At Net (مقهى ات نت) avant de rejoindre ton hébergement, par exemple l'Hôtel Al Burj al-Dhahabi (فندق البرج الذهبي)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Château de Qahira (قلعة القاهرة) le matin, Musée national de Taiz (متحف تعز الوطني) l'après-midi, dîner au Restaurant Al-Shibani (مطعم الشيباني).",
+  "Jour 2 : montée vers le Jabal Wa'il et le Jabal Suwayd, en ne gravissant que ceux qui conviennent à ta forme, déjeuner au Restaurant Ream (مطعم ريم), puis retour par le Jabal al-Junayd si le temps le permet.",
+  "Jour 3 : journée en ville à travers les monuments, avec le Palais républicain (القصر الجمهوري), le Grand Portail (الباب الكبير), la jawla Saba (جولة سبأ) et la jawla des Frères (جولة الأخوة), et un repas rapide au Food Station."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime la marche et les montées, et qui préfère comprendre une ville à partir de ses repères et de ses points de vue plutôt que par un parcours balisé.",
+ "date": "2026-12-18T20:08:13Z",
+ "modele": "claude-haiku-5-5"
+}

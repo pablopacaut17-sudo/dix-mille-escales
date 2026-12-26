@@ -1,0 +1,42 @@
+{
+ "accroche": "Kastanayevo est une ville d'environ 20 000 habitants, où les cafés et les restaurants proposent une cuisine variée à des prix nettement inférieurs à ceux de la France. Le centre de visite repose sur quelques musées et sites à voir, faciles à relier dans une même journée.",
+ "pourquoi": [
+  "Les prix sont sensiblement plus bas qu'en France : le niveau général est d'environ 46 % du niveau français, ce qui rend les repas et les cafés abordables.",
+  "La liste de lieux à visiter combine musées, sites et mémoriaux, de quoi occuper une ou deux journées sans longs trajets.",
+  "L'offre gastronomique est variée, des cafés de quartier aux restaurants japonais, azerbaïdjanais ou de fruits de mer.",
+  "Le musée-panorama « Бородинская битва » et le musée de la Victoire offrent une approche historique assez complète.",
+  "Pour qui aime les villes de taille modeste, Kastanayevo permet de se déplacer à pied et de prendre le temps dans les cafés."
+ ],
+ "conseils": [
+  "Prévoyez de l'argent liquide et vérifiez à l'avance si les établissements acceptent les cartes, les informations disponibles ne permettant pas de le garantir.",
+  "Pour les repas économiques, les enseignes de restauration rapide (burgers, pizzas, poulet) sont nombreuses et simples à trouver.",
+  "Pour un déjeuner plus posé, le restaurant Atlantica (fruits de mer) et Бутчер (grillades) sont de bons choix dans la liste.",
+  "Les cafés comme Mendia, Surf Coffee, Bodro Coffee ou Штолле font de bonnes haltes entre deux visites.",
+  "Pensez à vous habiller en couches : les températures varient fortement d'une saison à l'autre, et l'hiver est très froid.",
+  "Le climat impose des vêtements imperméables de novembre à mars, mois où les jours de pluie ou de neige sont fréquents.",
+  "Pour une soirée tranquille, le bar Инициатива figure parmi les adresses proposées.",
+  "Réservez vos visites de musées à la journée, en gardant une marge pour les déplacements entre les sites."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas l'hiver sans équipement adapté : janvier et février ont des maxima négatifs et les journées sont courtes.",
+  "Ne partez pas sans vérifier les adresses : plusieurs entrées de la liste (panorama de Borodino, Mosfilm, jardin botanique de l'MGU) sont des établissements moscovites ; confirmez leur localisation avant de tracer votre itinéraire.",
+  "Évitez de compter uniquement sur les restaurations rapides pour tous vos repas, la ville offrant d'autres types de tables.",
+  "Ne sous-estimez pas la pluie en été et en automne : juillet est le mois le plus arrosé, avec 74 mm, et décembre compte 15 jours de pluie.",
+  "Évitez de multiplier les visites de musées le même jour, ce qui fatigue vite et empêche d'apprécier les collections."
+ ],
+ "quand_partir": "La période la plus agréable se situe entre mai et juin, puis en septembre, avec des maxima compris entre environ 17 et 23 °C. Juillet est le mois le plus chaud (25,7 °C en moyenne), mais aussi le plus pluvieux. Les mois d'hiver, de décembre à mars, sont très froids, avec des maxima autour de -4 °C.",
+ "un_jour": [
+  "Matin : visite de la Galerie XXI века, pour commencer la journée dans un cadre culturel.",
+  "Midi : déjeuner au restaurant Atlantica (fruits de mer) ou au Бакинский бульвар (cuisine azerbaïdjanaise).",
+  "Après-midi : visite du musée-panorama « Бородинская битва », puis du Musée de la Victoire.",
+  "Fin de journée : pause au café Mendia ou Bodro Coffee, puis dîner à la pizzeria Папа Джонс."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée à la Galerie XXI века, déjeuner au restaurant Тануки (japonais), après-midi au musée-panorama « Бородинская битва ». Soirée au bar Инициатива.",
+  "jour 2 : visite du Musée de la Victoire et du Musée G.O.R.A., déjeuner au restaurant Бутчер (grillades), après-midi consacrée au Mémorial M. V. Lomonosov. Pause au café Штолле.",
+  "jour 3 : matinée au jardin botanique de l'MGU, puis visite du site de Mosfilm et du musée associé. Déjeuner au café Surf Coffee et dîner au restaurant Atlantica."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire et de musées, qui apprécient les villes de taille modeste, les tables variées et les budgets maîtrisés.",
+ "date": "2026-12-10T00:00:33Z",
+ "modele": "claude-haiku-5-5"
+}

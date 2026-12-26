@@ -1,0 +1,41 @@
+{
+ "accroche": "Maghull, ville d'environ 27 000 habitants, se découvre à pied, au fil de ses nombreux parcs, de ses églises et de ses adresses de quartier. C'est une escapade tranquille, qui se prête bien à la flânerie.",
+ "pourquoi": [
+  "La ville compte de nombreux espaces verts, de Dodds Park à Fernbank Park en passant par Mersey Park, qui permettent des promenades variées.",
+  "La réserve naturelle de Lunt Meadows offre une parenthèse plus sauvage pour qui aime la marche et l'observation de la nature.",
+  "Melling Mount, répertorié comme sommet, ajoute une étape en hauteur à votre itinéraire.",
+  "Le site archéologique de Saint Helen's Well et le Sefton War Memorial donnent une dimension historique à la visite.",
+  "La variété des lieux de restauration, du pub britannique à la cuisine asiatique en passant par la cuisine méditerranéenne, permet de varier les plaisirs de table."
+ ],
+ "conseils": [
+  "Les parcs sont répartis dans toute la ville : organisez votre journée par secteur plutôt que de les enchaîner au hasard.",
+  "Les horaires d'ouverture des églises ne figurent pas dans nos données : renseignez-vous avant de vous y rendre.",
+  "Pour un déjeuner en plein air, Greggs, Subway ou Bernie's Sandwich Bar & Deli Too se prêtent bien à un pique-nique dans un parc.",
+  "Le Maghull Premier Fish Bar propose du fish and chips, un classique à tester en fin de journée.",
+  "Pour un café pendant la visite, The Coffee Carriage, One Central Bar ou Costa font office de haltes simples.",
+  "Le Neptune Beerhouse et The Hare & Hounds sont des adresses pour prendre un verre après la promenade.",
+  "Lors de la visite des lieux de culte, comme St James ou Our Lady's Catholic Church, respectez le calme des lieux et les éventuelles célébrations en cours.",
+  "Renseignez-vous sur les conditions d'accès à la réserve de Lunt Meadows avant de partir, car ces informations ne figurent pas dans nos données."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires précis : ni les ouvertures des églises ni celles des restaurants ne sont connues ici avec certitude.",
+  "Ignorer la météo, alors que parcs, réserve naturelle et sommet se parcourent en extérieur.",
+  "Vouloir tout voir en une seule étape : les parcs et les églises sont dispersés, il faut prévoir plusieurs arrêts.",
+  "Se fier aux seules étiquettes : une mention « café » ou « pub » ne dit pas tout de l'offre ni du service."
+ ],
+ "quand_partir": "Les données dont nous disposons ne comprennent pas de normales climatiques pour Maghull, et aucune saison ne peut donc être recommandée sur ce seul fondement. Avant de partir, consultez les prévisions pour la période choisie, surtout si vous comptez marcher dans les parcs ou à Lunt Meadows.",
+ "un_jour": [
+  "Matin : promenade dans Dodds Park ou Moss Park Playing Field.",
+  "Midi : pique-nique avec un sandwich de Greggs ou de Bernie's Sandwich Bar & Deli Too.",
+  "Après-midi : visite du Sefton War Memorial, puis de Saint Helen's Well.",
+  "Fin de journée : verre au Neptune Beerhouse ou au The Frank Hornby, avec un fish and chips au Maghull Premier Fish Bar en option."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs urbains, avec Dodds Park, Fernbank Park et Mersey Park, puis dîner au The Running Horses.",
+  "Jour 2 : nature et hauteur, avec la réserve Lunt Meadows Nature Reserve et Melling Mount, et un repas au Packet Steamer ou au Furusato Bar & Grill.",
+  "Jour 3 : patrimoine et églises, avec Saint Helen's Well, le Sefton War Memorial, St James, St Andrew et St Peter, puis un café à One Central Bar."
+ ],
+ "pour_qui": "Ce voyage convient surtout à ceux qui aiment la marche tranquille entre parcs, églises et adresses de quartier, plus qu'à ceux qui cherchent une liste de monuments à cocher.",
+ "date": "2026-12-18T22:19:51Z",
+ "modele": "claude-haiku-5-5"
+}

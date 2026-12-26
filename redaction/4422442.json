@@ -1,0 +1,43 @@
+{
+ "accroche": "Columbus, ville de 23 168 habitants fondée en 1821 dans le Mississippi, est le siège du comté de Lowndes. Entre parcs, falaise, présence aéronautique et tables variées, elle se découvre à son rythme.",
+ "pourquoi": [
+  "Lee Park, Bartons Bluff et Propst Park offrent des lieux de promenade variés, entre parcs et falaise.",
+  "La ville a connu un tramway à traction électrique entre 1906 et 1922, un témoignage de son histoire urbaine.",
+  "Columbus abrite un aéroport civil (UBS) et une base aérienne (CBL) qui accueille les quartiers de l'Air Education and Training Command et du 14th Flying Training Wing.",
+  "La version militaire de l'hélicoptère léger BK 117 y est produite par American Eurocopter, filiale d'EADS Amérique du Nord, ce qui donne à la ville une identité industrielle singulière.",
+  "Avec une population modeste, la ville reste à taille humaine, loin de l'agitation des grandes métropoles."
+ ],
+ "conseils": [
+  "Le niveau des prix est environ 30 % plus élevé qu'en France (indice 1,306) : prévoyez votre budget en conséquence.",
+  "Les chaînes de restauration rapide sont très présentes (Burger King, McDonald's, Chick-fil-A, Subway, Wendy's, Sonic, entre autres) et conviennent aux repas rapides entre deux visites.",
+  "Pour un café, Gratia Artisanal Eatery figure parmi les adresses citées.",
+  "Pour la cuisine mexicaine, El Patron et Tampico Bay sont les deux adresses retenues dans les faits.",
+  "Pour un petit-déjeuner ou un repas à l'américaine, Waffle House et Cracker Barrel sont les adresses à privilégier.",
+  "Le tramway électrique n'est plus en service d'après les dates connues (1906-1922) : considérez-le comme un élément d'histoire plutôt que comme un moyen de transport.",
+  "Ne confondez pas les deux aéroports : UBS désigne l'aéroport civil, CBL la base aérienne militaire, dont l'accès n'est pas libre.",
+  "Les parcs se prêtent bien à une visite en matinée, avant la chaleur de l'été."
+ ],
+ "a_eviter": [
+  "Réduire la visite à la restauration rapide : les parcs et la falaise méritent du temps.",
+  "Venir en plein été sans précaution : en juillet et août, les températures maximales moyennes dépassent 33 °C.",
+  "Sous-estimer le coût du séjour, les prix étant nettement supérieurs à ceux de la France.",
+  "Espérer prendre le tramway, dont les dates connues s'arrêtent en 1922.",
+  "Confondre l'aéroport civil (UBS) avec la base militaire (CBL)."
+ ],
+ "quand_partir": "Le printemps, en avril et mai, offre des maximales moyennes de 23 à 27 °C. Octobre, avec ses maximales moyennes de 25 °C et ses 96 mm de pluie, est l'autre période agréable. Juillet et août dépassent 33 °C en moyenne, et février reste le mois le plus arrosé avec 149 mm.",
+ "un_jour": [
+  "Matin : marche à Lee Park.",
+  "Midi : déjeuner à Gratia Artisanal Eatery (café) ou dans une adresse de restauration rapide.",
+  "Après-midi : promenade à Propst Park.",
+  "Fin d'après-midi : découverte de la falaise de Bartons Bluff.",
+  "Soir : dîner à El Patron ou Tampico Bay."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée à Lee Park, déjeuner à Gratia Artisanal Eatery, soirée à Tampico Bay.",
+  "Jour 2 : matinée à Bartons Bluff, après-midi à Propst Park, dîner à El Patron.",
+  "Jour 3 : petit-déjeuner à Waffle House ou Cracker Barrel, puis découverte de l'histoire de la ville (fondation en 1821, tramway électrique de 1906 à 1922) et de son activité aéronautique, avec son aéroport civil UBS et sa base militaire CBL."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et d'aéronautique, qui apprécie les promenades en parcs et les villes de taille modeste.",
+ "date": "2026-12-09T22:36:10Z",
+ "modele": "claude-haiku-5-5"
+}

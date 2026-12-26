@@ -1,0 +1,42 @@
+{
+ "accroche": "Osiedle Kosmonautów rassemble une dizaine de parcs, plusieurs mémoriaux et quelques lieux de culture, le tout à une échelle qui se parcourt à pied ou à vélo. Prenez le temps de flâner entre les espaces verts et les stèles, puis de vous arrêter pour manger sans vous presser.",
+ "pourquoi": [
+  "La densité d'espaces verts est remarquable : Park Zachodni, Park Popowicki, Park Tysiąclecia, Park Leonarda ou encore park Maślicki offrent chacun une ambiance différente.",
+  "Les nombreux mémoriaux, dont ceux consacrés à Jan Paweł II, au Platan papieski ou aux prisonniers de Gross-Rosen, donnent au quartier une dimension historique et commémorative très présente.",
+  "Le Muzeum Śląska Wrocław et le Lapidarium offrent un complément culturel intéressant pour qui aime les musées et l'histoire régionale.",
+  "Les amateurs de nature trouveront le Las Pilczycki, réserve naturelle, et la Górka Szczepińska, un sommet accessible depuis la ville.",
+  "Les prix y sont sensiblement plus bas qu'en France, avec un niveau moyen d'environ 68 % de celui de l'Hexagone, ce qui rend les repas et les sorties très abordables."
+ ],
+ "conseils": [
+  "Pour la restauration, la sélection est large mais très orientée vers la pizza et la restauration rapide ; si vous cherchez une cuisine polonaise, Rodzinna, Meet & Eat. ou Duży Pokój sont des adresses à tester.",
+  "Pour un déjeuner ou un dîner plus varié, Sphinx et Migliori proposent respectivement une cuisine internationale et italienne, tandis que Petra Gyros convient à une pause rapide.",
+  "Pour une pause gourmande, Świat Lodów propose glaces et petit-déjeuner, et El Gato est une bonne option pour un café entre deux visites.",
+  "Si vous êtes amateur de fruits de mer, Pan Fisz est l'adresse de la liste à privilégier.",
+  "Les parcs se prêtent bien à une promenade lente : prévoyez de la marche et des chaussures confortables, surtout pour le Las Pilczycki et la Górka Szczepińska.",
+  "Le Park Zachodni et le Park Popowicki sont de bons points de départ pour une matinée tranquille, avant de rejoindre les sites plus urbains.",
+  "Les mémoriaux sont dispersés dans le quartier : regroupez-les par secteur pour éviter les allers-retours inutiles.",
+  "Vérifiez les horaires des musées et des sites avant de partir, ces informations pouvant varier selon les saisons."
+ ],
+ "a_eviter": [
+  "Ne pas réduire votre séjour aux restaurants de type pizzeria : la liste propose d'autres styles, notamment polonais et international, à découvrir.",
+  "Ne pas traverser les grands parcs sans eau ni vêtements de pluie en été, car juillet est le mois le plus arrosé de l'année.",
+  "Ne pas survoler les mémoriaux : plusieurs d'entre eux rappellent des pans douloureux de l'histoire et méritent un temps de lecture et de recueillement.",
+  "Ne pas planifier de sorties nature sans chaussures adaptées, notamment en période de pluie, lorsque les sentiers peuvent être boueux.",
+  "Ne pas compter sur des horaires figés : vérifiez les heures d'ouverture des musées, du Lapidarium et des restaurants avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures agréables, autour de 19 à 23 °C en mai-juin et de 20 °C en septembre, pour des promenades dans les parcs. Juillet et août sont les plus chauds, avec près de 26 °C, mais aussi les plus pluvieux en juillet (84 mm). L'hiver, de décembre à février, reste très froid avec des maximales proches de 1 à 3 °C.",
+ "un_jour": [
+  "Matinée au Park Zachodni, puis Muzeum Śląska Wrocław pour une visite culturelle.",
+  "Déjeuner à Rodzinna ou Duży Pokój, cuisine polonaise.",
+  "Après-midi consacré aux mémoriaux du quartier, comme le Platan papieski et le Mémorial Jan Paweł II, avant de rejoindre le Lapidarium.",
+  "Pause glace à Świat Lodów, puis dîner chez Migliori ou Sphinx."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre de vie du quartier avec le Park Zachodni, le Muzeum Śląska Wrocław et un dîner à Rodzinna.",
+  "Jour 2 : journée nature avec le Park Popowicki, le Las Pilczycki et la Górka Szczepińska, suivie d'un déjeuner à Pan Fisz si vous aimez les fruits de mer, puis d'un café à El Gato.",
+  "Jour 3 : parcours des mémoriaux (Mémorial Jan Paweł II, Platan papieski, Pamięci księdza Szczepana Zielińskiego), visite du Lapidarium, puis dernier repas à Sphinx ou Migliori."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et de mémoire, aux amateurs de parcs et de promenades tranquilles, et à ceux qui recherchent une découverte abordable et peu touristique.",
+ "date": "2026-12-10T00:29:49Z",
+ "modele": "claude-haiku-5-5"
+}

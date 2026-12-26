@@ -1,0 +1,43 @@
+{
+ "accroche": "Silistra, ville de près de 30 000 habitants au nord-est de la Bulgarie, s'étend sur la rive sud du Danube, là où la frontière avec la Roumanie quitte le fleuve pour rejoindre la mer Noire. Son passé, des Goths de 376 aux troupes soviétiques de 1944, se lit encore dans sa forteresse, ses monuments et ses musées.",
+ "pourquoi": [
+  "Une ville de frontière : Silistra est au bord de la Dobrogée, plateau partagé entre la Bulgarie et la Roumanie, et la frontière commence à sa sortie est.",
+  "Une histoire superposée : Byzantins, Bulgares, Pétchénègues, Ottomans, Russes puis Roumains ont tour à tour tenu la ville, et chacun y a laissé sa trace.",
+  "Des vestiges concentrés : la forteresse ottomane restaurée, la muraille sud, une tombe romaine et les hauteurs de l'Arab-Tabia se visitent sans grands déplacements.",
+  "Une vie culturelle plus riche qu'attendu pour une ville de cette taille : deux théâtres, dont un spécialisé pour les enfants, une galerie et deux musées, l'un archéologique et l'autre ethnographique.",
+  "Des prix nettement plus bas qu'en France : l'indice fourni (0,305) situe le niveau des prix à une fraction de celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le musée historique installé dans la forteresse ottomane : il vous donnera les repères nécessaires pour comprendre les sièges successifs de la ville.",
+  "Gardez un moment pour le parc du Danube, au bord du fleuve : c'est l'endroit où l'on sent le mieux la position frontalière de Silistra.",
+  "La plupart des enseignes de restaurants et de cafés sont en alphabet cyrillique : notez les noms avant de partir pour les retrouver facilement.",
+  "Pour un café, les établissements Бохеми et Сити sont cités dans les sources ; pour un repas régional, Sladost, Monica et le Restaurant Hotel Baden.",
+  "Pour une restauration rapide, Hesburger et GO skara sont les deux adresses de ce type répertoriées.",
+  "Les monuments sont nombreux et dispersés : les statues de Levski, de Tolstoï ou du tsar Boris III se croisent au fil d'une promenade en ville.",
+  "Renseignez-vous sur les horaires des musées et de la forteresse avant de venir, ces informations ne figurant pas dans les données disponibles.",
+  "Si vous voulez voir le char soviétique exposé comme mémorial au bord du Danube, prévoyez-le dans le même itinéraire que le parc.",
+  "Avant une éventuelle traversée vers la Roumanie, vérifiez les conditions de passage de la frontière : elle se situe à la sortie est de la ville."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans anticiper la chaleur : en juillet et août, les températures maximales moyennes avoisinent 31 à 32 °C, et mieux vaut visiter la forteresse tôt le matin ou en fin de journée.",
+  "Traiter la forteresse ottomane comme un simple monument : elle est restaurée et abrite un musée qui mérite du temps.",
+  "Ne voir que l'histoire ancienne : les vestiges romains et thraces côtoient des monuments soviétiques et des stèles plus récentes, qui racontent aussi la ville.",
+  "Négliger les noms en cyrillique : sans eux, il est difficile de retrouver les cafés et restaurants cités.",
+  "Ne pas se renseigner sur les horaires des musées et des sites avant de se déplacer."
+ ],
+ "quand_partir": "De mai à octobre, les maximales moyennes dépassent 23 °C, avec un pic à 31,6 °C en août, ce qui rend les visites en extérieur plus agréables tôt le matin ou en fin de journée. Avril-mai et septembre-octobre offrent des températures plus douces, autour de 17 à 25 °C, avec des précipitations modérées. En hiver, de décembre à février, les maximales restent entre 3 et 6 °C, avec 33 à 48 mm de pluie par mois.",
+ "un_jour": [
+  "Matin : le parc du Danube (Дунавски парк), au bord du fleuve, pour commencer la journée face à la frontière.",
+  "Fin de matinée : le Musée régional historique (Регионален исторически музей Силистра) pour les repères historiques de la ville.",
+  "Après-midi : la forteresse Medjidie Tabia (Крепост Меджиди Табия), puis le sommet de l'Arab-Tabia et l'espace naturel protégé de Medjit tabia.",
+  "Fin de journée : la galerie artistique (Худжествена галерия), avant un dîner au Restaurant Hotel Baden ou chez Sladost."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le parc du Danube, le Musée régional historique, le Musée historique de Silistra et la galerie artistique, puis la statue de Vasil Levski.",
+  "Jour 2 : journée dans les fortifications avec la forteresse Medjidie Tabia, l'Arab-Tabia, l'espace naturel protégé de Medjit tabia, la muraille sud et la tombe romaine, avec une pause déjeuner chez Monica.",
+  "Jour 3 : parcours des monuments commémoratifs, dont le monument aux soldats, le monument des partisans et le Tu-134, puis un dernier café au Бохеми ou au Сити avant de quitter la ville."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de frontières, qui aime les vestiges, les monuments commémoratifs et les villes calmes où le coût de la vie reste bas.",
+ "date": "2026-12-09T17:30:36Z",
+ "modele": "claude-haiku-5-5"
+}

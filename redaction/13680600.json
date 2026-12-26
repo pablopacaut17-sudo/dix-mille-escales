@@ -1,0 +1,42 @@
+{
+ "accroche": "Kholodna Hora est une station de la ligne 1 du métro de Kharkiv, mise en service en 1975, dans un quartier où l'on peut combiner musées de plein air, jardins et adresses simples pour manger. Le service y est arrêté ou perturbé depuis 2022, il faut donc préparer son itinéraire à pied ou en surface.",
+ "pourquoi": [
+  "La station date de 1975 et appartient à la ligne Kholodnohirsko-Zavodska, un témoin concret de l'histoire des transports de Kharkiv.",
+  "Le quartier réunit plusieurs musées consacrés au chemin de fer, à la médecine d'urgence et à la vie locale, ce qui permet de comprendre la ville par ses institutions.",
+  "Le Jardin botanique de l'université Karazine et le zoo offrent des espaces verts où marcher hors du bruit urbain.",
+  "Plusieurs parcs et squares, comme le Sквер Незалежності et le Гончарівський сквер, invitent à des pauses tranquilles entre deux visites.",
+  "Les rames et véhicules exposés en plein air, locomotives, bus et wagon de passagers, donnent un contact direct avec l'histoire technique de la région."
+ ],
+ "conseils": [
+  "Ne comptez pas sur le métro : le service est arrêté ou perturbé depuis l'invasion de 2022. Renseignez-vous sur place avant de construire votre journée autour de la station.",
+  "Le Musée de l'histoire du chemin de fer du Sud (Музей історії Південної залізниці) et son voisin consacré à l'histoire et à la technique ferroviaires se visitent naturellement dans la même matinée.",
+  "Plusieurs sites sont en plein air : prévoyez des chaussures confortables et des vêtements adaptés à la météo du moment.",
+  "Le Jardin botanique de l'université Karazine (Ботанічний сад ХНУ ім. В. Н. Каразіна) se prête à une promenade lente, idéale pour une demi-journée calme.",
+  "Pour une pause ou un repas, le Fat Goose Pub propose une cuisine variée, des burgers aux plats régionaux, et Old Tiflis sert une cuisine géorgienne.",
+  "Le Батоно Буба et le café Mokka offrent des haltes simples pour se reposer entre deux étapes.",
+  "Le niveau des prix est, selon nos données, environ 40 % de celui de la France : les repas et cafés restent abordables.",
+  "Avant de partir, vérifiez la situation de sécurité et les consignes en vigueur, car la ville a été touchée par la guerre et la situation peut évoluer rapidement."
+ ],
+ "a_eviter": [
+  "Organiser votre trajet autour du métro sans vérifier : la station est arrêtée ou perturbée depuis 2022.",
+  "Vous limiter aux seuls musées : la plupart des sites marquants du quartier sont des mémoriaux et des monuments en plein air, à découvrir à pied.",
+  "Visiter les espaces extérieurs sans regarder la météo : les mois de juin et juillet sont les plus pluvieux, avec environ 64 et 67 mm.",
+  "Prévoir une visite d'hiver sans équipement chaud : en janvier et février, les températures maximales moyennes restent sous zéro.",
+  "Partir sans consulter l'état actuel de la sécurité, des transports et des ouvertures des lieux culturels."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril-mai et septembre-octobre, avec des maximales moyennes de 13,9 °C en avril, 21,1 °C en mai, 21,6 °C en septembre et 12,7 °C en octobre. Juillet et août sont les mois les plus chauds, avec des maximales autour de 28 à 29 °C, tandis que décembre à février affichent des maximales négatives. Juin et juillet sont les plus arrosés, avec 64 et 67 mm de pluie en moyenne.",
+ "un_jour": [
+  "Commencez à la station Kholodna Hora, puis visitez le Музей історії Південної залізниці et le Музей історії і техніки Південної залізниці.",
+  "Continuez vers les locomotives et véhicules exposés en plein air, comme le Паротяг ФД20-2238 et le Паротяг Еу 677-49.",
+  "Passez par le Сквер Незалежності pour une pause au calme.",
+  "Terminez le repas au Fat Goose Pub ou chez Old Tiflis."
+ ],
+ "trois_jours": [
+  "Jour 1 : Station Kholodna Hora et découverte des musées ferroviaires, Музей історії Південної залізниці et Музей історії і техніки Південної залізниці, puis les locomotives et le wagon exposés en plein air, dont le Пасажирський вагон. Dîner au Fat Goose Pub.",
+  "Jour 2 : Matinée au Ботанічний сад ХНУ ім. В. Н. Каразіна, puis Харківський зоопарк l'après-midi. Pause au café Mokka ou chez Вітамін, et dîner chez Батоно Буба ou Old Tiflis.",
+  "Jour 3 : Visite de la Обласна художня галерея « Мистецтво Слобожанщини », puis promenade dans le Гончарівський сквер et le Сквер Незалежності. Terminez par les mémoriaux du quartier, comme le Пам'ятник Василеві Каразіну, avant un dernier repas à Шашличний Двір."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire, de mémoire et de vie locale, qui acceptent d'explorer à pied une ville marquée par la guerre et de vérifier leur itinéraire à l'avance.",
+ "date": "2026-12-09T10:03:31Z",
+ "modele": "claude-haiku-5-5"
+}

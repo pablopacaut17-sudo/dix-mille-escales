@@ -1,0 +1,40 @@
+{
+ "accroche": "Avec un peu plus de 34 000 habitants, Smíchov, en Tchéquie, réunit une grande variété de musées, de la bière tchèque à l'histoire de la Terre en passant par le Royaume des chemins de fer. Entre brasseries régionales, pizzerias et cafés, c'est une étape qui se prête autant à la découverte qu'à la pause gourmande.",
+ "pourquoi": [
+  "Une belle diversité de musées, du Czech Beer Museum au Musée de l'histoire de la Terre, en passant par le Royaume des chemins de fer et le musée Mucha.",
+  "Des lieux de culte qui témoignent de l'histoire juive, comme la Pinkasova synagoga et la Španělská synagoga, à visiter avec recueillement.",
+  "Une cuisine tchèque à découvrir dans des restaurants régionaux comme Ferdinanda, Kyvadlo ou Pivnice U Švejků.",
+  "Une offre gourmande variée, des pizzerias italiennes à la raclette suisse de Raclettka, en passant par les tapas de Palo Verde.",
+  "Des musées qui se prêtent à des visites à votre rythme, sans programme trop serré."
+ ],
+ "conseils": [
+  "Vérifiez l'emplacement de chaque lieu avant de planifier vos journées : la liste mêle des adresses qui ne se trouvent pas forcément dans le même quartier.",
+  "Pour goûter la cuisine tchèque, privilégiez les restaurants régionaux plutôt que la restauration rapide, très présente dans la liste.",
+  "Pivovar Národní réunit barbecue, burgers et café, une option pratique si vous voulez une table polyvalente.",
+  "Pour une pause sucrée ou un thé, Kofarna Café propose gâteaux et thés, et Café Sladkovský est adapté aux petits-déjeuners et aux pancakes.",
+  "Les synagogues et le Muzeum Karlova mostu méritent un temps calme : évitez de les enchaîner juste avant un autre musée.",
+  "Les horaires et tarifs ne figurant pas dans les informations disponibles, consultez les sites officiels de chaque établissement avant de partir.",
+  "Si vous voyagez en famille, le Royaume des chemins de fer et le Museum of Bricks Praha offrent des visites plus ludiques que la plupart des musées de la liste."
+ ],
+ "a_eviter": [
+  "Se contenter des enseignes de restauration rapide (McDonald's, KFC, Burger King) alors que la liste propose des tables régionales et italiennes.",
+  "Supposer que tous les lieux cités sont à Smíchov sans vérifier leur adresse.",
+  "Planifier une visite sans consulter les horaires d'ouverture, qui ne figurent pas dans les données disponibles.",
+  "Enchaîner plusieurs musées sans pause, au risque de ne rien retenir de l'ensemble."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les informations fournies, je ne peux donc pas recommander une saison en m'appuyant sur des données chiffrées. Avant de fixer vos dates, consultez des sources météo fiables pour la période visée, puis adaptez la part de visites intérieures (musées, restaurants) selon le temps attendu.",
+ "un_jour": [
+  "Matin : commencer par le Royaume des chemins de fer ou le Czech Beer Museum.",
+  "Midi : déjeuner à Ferdinanda ou Kyvadlo pour goûter la cuisine tchèque.",
+  "Après-midi : visiter le Muzeum Legií ou la Galerie Leica, selon votre intérêt.",
+  "Fin de journée : dîner à Pivovar Národní ou Palo Verde, selon l'envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de l'histoire locale avec le Chlupáčovo muzeum historie Země, le Národní technické muzeum et le Muzeum Legií, puis dîner à Pivnice U Švejků.",
+  "Jour 2 : parcours de mémoire et d'art avec la Pinkasova synagoga, la Španělská synagoga, la Národní galerie v Praze - Šternberský palác et le Museum Kampa, suivi d'un café à Kofarna Café.",
+  "Jour 3 : journée plus ludique avec le Museum of Bricks Praha, le Muzeum pražských pověstí a strašidel et le musée Mucha, avant un dernier repas à Raclettka ou à La Mouka."
+ ],
+ "pour_qui": "Voyageur curieux de musées variés et de cuisine tchèque, qui aime alterner visites culturelles et pauses gourmandes dans des cafés.",
+ "date": "2026-12-18T21:51:30Z",
+ "modele": "claude-haiku-5-5"
+}

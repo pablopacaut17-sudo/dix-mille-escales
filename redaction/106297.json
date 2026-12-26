@@ -1,0 +1,40 @@
+{
+ "accroche": "Hafar Al-Batin, ville d'Arabie saoudite de 271 642 habitants, se découvre surtout à travers ses parcs et ses tables de quartier. Le voyageur qui prend le temps de flâner y trouvera des espaces verts variés et une cuisine de poulet, de shawarma, de pizzas et de restauration rapide.",
+ "pourquoi": [
+  "Les parcs offrent des ambiances différentes, du jardin de quartier حديقة الدانة حي الربوة au parc حديقة العزيزية en passant par بودل لاند.",
+  "La مزرعة الشيخ وليد, classée parmi les parcs, propose un cadre plus champêtre qui change du rythme urbain.",
+  "La diversité des adresses permet de passer des restaurants de riz et de poulet comme الناضج à la cuisine irakienne de مطعم برنون العراقي.",
+  "Une ville de plus de 270 000 habitants offre une vie urbaine réelle, loin des circuits pensés pour les visiteurs."
+ ],
+ "conseils": [
+  "Les lieux sont référencés sous leur nom arabe : notez ou montrez ces noms en arabe à un chauffeur ou à un passant plutôt que de vous fier à une transcription.",
+  "Les faits ne précisent ni horaires ni tarifs : vérifiez-les sur place avant de vous déplacer, notamment pour les parcs et la ferme.",
+  "Pour un repas rapide, les enseignes ماكدونالدز et هرفي proposent des burgers, tandis que الطازج et توب تشكن sont spécialisés dans le poulet.",
+  "Pour goûter des plats plus typiques, فلافل ثمار (falafels, sandwichs) et شاورجي فرع الواحة (shawarma) sont de bons choix.",
+  "Pour une pause sucrée ou fraîche, دندورما ايسكريم وعصائر propose glaces et jus, et أوها est un café.",
+  "Le restaurant عصير فروتي se prête à une pause jus de fruits entre deux visites.",
+  "Certains noms apparaissent en double dans les sources : un seul établissement, هرفي, est retenu ici pour éviter les confusions.",
+  "Les données ne contiennent pas d'informations sur les transports entre les lieux : prévoyez de confirmer les trajets avant de partir."
+ ],
+ "a_eviter": [
+  "Planifier une journée sans vérifier les horaires d'ouverture des parcs et des restaurants, qui ne figurent pas dans les données disponibles.",
+  "Vous fier uniquement à la translittération des noms : une adresse peut être mal retrouvée sans son nom arabe.",
+  "Enchaîner les visites sans tenir compte des trajets entre les parcs et les restaurants.",
+  "Vous limiter aux enseignes de restauration rapide alors que la ville compte des tables locales variées."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Hafar Al-Batin : cette rubrique ne peut donc pas être établie à partir de ces seules données. Avant de fixer vos dates, consultez des relevés météo mensuels de la ville, qui vous aideront à choisir les moments les plus agréables pour les sorties en plein air.",
+ "un_jour": [
+  "Matinée au parc حديقة الدانة حي الربوة, dans le quartier de الربوة.",
+  "Déjeuner au restaurant الناضج (riz et poulet) ou au الطازج (poulet en restauration rapide).",
+  "Après-midi au parc حديقة العزيزية, puis pause glace ou jus chez دندورما ايسكريم وعصائر.",
+  "Dîner chez شاورجي فرع الواحة (shawarma) ou au مطعم برنون العراقي."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des parcs urbains حديقة الدانة حي الربوة et حديقة العزيزية, avec une pause au café أوها.",
+  "Jour 2 : découverte de بودل لاند et de la مزرعة الشيخ وليد, puis dîner au مطعم زيماس.",
+  "Jour 3 : tour des tables de la ville, de فلافل ثمار et بيتزا اليوم à توب تشكن, en passant par مطعم الشيخ فؤاد et مطعم تسالي شرارة."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie urbaine saoudienne ordinaire, qui aime flâner dans les parcs, s'attabler dans les restaurants de quartier et découvrir la cuisine locale plutôt que les monuments.",
+ "date": "2026-12-18T20:18:02Z",
+ "modele": "claude-haiku-5-5"
+}

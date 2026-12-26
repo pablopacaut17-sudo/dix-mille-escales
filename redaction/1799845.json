@@ -1,0 +1,41 @@
+{
+ "accroche": "Nanping est une ville chinoise d'environ 33 000 habitants, où les saisons marquent fortement le quotidien : étés chauds et très pluvieux, hivers frais et secs. Les faits disponibles ne décrivent ni ses sites ni ses adresses, mais ils suffisent à bien préparer un séjour.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 33 000 habitants, qui permet une découverte à pied et sans longs trajets.",
+  "Un coût de la vie nettement inférieur à la France : l'indice fourni place les prix à environ 62 % du niveau français.",
+  "Des hivers frais mais secs, avec des maxima moyens autour de 9 °C en décembre et janvier et environ 25 mm de pluie par mois.",
+  "Un contraste saisonnier net, qui fait de chaque période de l'année une expérience très différente."
+ ],
+ "conseils": [
+  "Les données disponibles ne citent aucun site, hébergement ni adresse : préparez votre liste de lieux à partir de sources locales récentes et vérifiez les horaires sur place.",
+  "Le budget est modéré : avec des prix à environ 62 % du niveau français, la marge est confortable pour les repas et les transports, sans que cet indice remplace une vérification sur place.",
+  "En hiver, prévoyez des vêtements chauds : en janvier, la température maximale moyenne tourne autour de 8,6 °C.",
+  "En été, emportez un vêtement de pluie : juin enregistre en moyenne 216 mm, le mois le plus arrosé de l'année.",
+  "Pendant les grosses chaleurs de juillet, dont le maximum moyen atteint 29,7 °C, organisez vos sorties importantes tôt le matin ou en fin de journée.",
+  "De décembre à février, les pluies sont les plus faibles, avec environ 24 à 26 mm par mois : c'est la période la plus favorable aux déplacements à pied.",
+  "Entre mai et septembre, la pluie dépasse 130 mm par mois : gardez une marge dans votre programme pour les jours de averses.",
+  "Dans une ville d'environ 33 000 habitants, certains services spécialisés peuvent être moins nombreux que dans les grandes agglomérations : anticipez vos besoins (change, réservations, transports)."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans préparation, car la combinaison de maxima proches de 30 °C et de pluies abondantes peut peser sur un séjour.",
+  "Partir en hiver avec une garde-robe légère : les températures maximales moyennes de décembre et janvier restent autour de 9 °C.",
+  "Se fier à une liste de lieux venue d'ailleurs : les faits ne décrivent pas la ville, il faut donc vérifier adresses et horaires directement.",
+  "Sous-estimer la pluie du printemps : avril compte environ 111 mm et mai environ 162 mm."
+ ],
+ "quand_partir": "Les normales placent l'hiver, de décembre à février, dans une fraîcheur sèche, avec des maxima autour de 9 à 12 °C et environ 25 mm de pluie par mois. Octobre et novembre offrent une transition plus douce, avec des maxima moyens de 20,4 °C en octobre et 15,4 °C en novembre, et des pluies qui diminuent (109 mm puis 51 mm). Juin à août sont les mois les plus chauds et les plus pluvieux, à réserver aux voyageurs qui acceptent la chaleur et l'humidité.",
+ "un_jour": [
+  "Les faits ne citant aucun lieu précis, ce programme ne propose que des types d'étapes à identifier sur place : matin, commencez par une promenade à pied dans le centre-ville, avant la chaleur si vous êtes en été.",
+  "Milieu de matinée : choisissez un lieu de culture ou un marché local repéré dans une source récente, pour observer le quotidien de la ville.",
+  "Midi : déjeunez dans un établissement fréquenté par les habitants, où les prix, selon l'indice disponible, restent nettement inférieurs au niveau français.",
+  "Après-midi : prévoyez une pause abritée si une averse est annoncée, puis reprenez la découverte des quartiers à pied.",
+  "Fin de journée : terminez par une promenade calme, en vérifiant au préalable les horaires des lieux que vous souhaitez visiter."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et découverte du centre-ville à pied, en vérifiant les services de base (change, transports, réservations) au premier contact.",
+  "Jour 2 : journée consacrée aux lieux de culture et aux marchés repérés dans vos sources, en privilégiant les horaires matinaux si vous voyagez en été.",
+  "Jour 3 : temps libre pour les quartiers moins fréquentés, un repas tranquille et un départ organisé en tenant compte de la pluie éventuelle."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, qui aime découvrir une ville chinoise à taille humaine hors des circuits habituels et accepte de préparer son séjour en amont.",
+ "date": "2026-12-09T16:40:16Z",
+ "modele": "claude-haiku-5-5"
+}

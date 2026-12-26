@@ -1,0 +1,40 @@
+{
+ "accroche": "Xinxing est une ville chinoise de taille modeste, d'environ 97 500 habitants, facile à appréhender à pied. Les données disponibles sont peu détaillées, mais elles dessinent un voyage de saison, avec des étés chauds et pluvieux et des hivers frais et secs.",
+ "pourquoi": [
+  "Une ville de taille modeste (environ 97 500 habitants), plus simple à découvrir qu'une grande métropole.",
+  "La cuisine régionale, avec le 牛肉面 (nouilles au bœuf), dont notre fiche recense un restaurant.",
+  "Un coût de la vie nettement inférieur à celui de la France : le niveau des prix atteint environ 62 % de celui du pays, selon l'indice disponible.",
+  "Des saisons bien marquées : printemps et automne doux, été chaud et humide, hiver frais et sec."
+ ],
+ "conseils": [
+  "Privilégiez la fin du printemps (avril-mai) ou le début de l'automne (octobre) : les températures moyennes y sont douces, de 14,9 à 22,2 °C.",
+  "En hiver, les maxima moyens oscillent entre 1 et 4,6 °C de décembre à février : prévoyez des vêtements chauds.",
+  "En été, les moyennes dépassent 26 °C de juin à août : organisez vos sorties tôt le matin ou en fin de journée.",
+  "Emportez un parapluie ou un imperméable si vous venez en été, car juillet (101 mm) et août (97 mm) sont les mois les plus arrosés.",
+  "Si vous venez entre novembre et février, la pluie se fait rare (2 à 13 mm par mois), ce qui facilite les déplacements à pied.",
+  "Goûtez le 牛肉面 sur place : c'est la spécialité régionale recensée dans nos sources.",
+  "Notez les noms en caractères chinois des plats et des lieux pour les montrer au personnel, les informations en français étant rares sur cette ville.",
+  "Vérifiez horaires et adresses sur place avant de vous déplacer, car notre documentation ne les précise pas."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie, alors que juillet et août cumulent près de 200 mm.",
+  "Sous-estimer le froid de l'hiver, avec des maxima qui restent autour de 1 à 4,6 °C en décembre-février.",
+  "Bâtir une journée entière autour de lieux non vérifiés, car nos sources ne recensent qu'un seul lieu de restauration.",
+  "Arriver sans aucun repère en caractères chinois, dans une ville où la documentation en français est limitée."
+ ],
+ "quand_partir": "Les mois les plus agréables sont avril-mai, avec des maxima de 17,8 à 22,2 °C, et octobre, à environ 14,9 °C. Novembre à février est la période la plus sèche, mais aussi la plus fraîche, avec des maxima inférieurs à 9 °C.",
+ "un_jour": [
+  "Matin : arrivée et promenade à pied dans la ville, en gardant à l'esprit la saison choisie pour adapter vos vêtements.",
+  "Midi : déjeuner de 牛肉面, la spécialité régionale, dans le restaurant recensé dans notre fiche.",
+  "Après-midi : exploration libre des rues, sans itinéraire imposé, pour sentir le rythme d'une ville de taille modeste.",
+  "Soir : dîner à prix modérés, le niveau des prix étant environ 38 % inférieur à celui de la France."
+ ],
+ "trois_jours": [
+  "jour 1 : installation, découverte du centre à pied et déjeuner de 牛肉面 dans le restaurant recensé.",
+  "jour 2 : journée libre pour explorer les quartiers à votre rythme, en sortant tôt le matin si vous venez en été.",
+  "jour 3 : dernier repas au restaurant recensé, puis temps libre avant le départ, en vérifiant les horaires de transport sur place."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise pour se débrouiller hors des sentiers balisés, qui apprécie la cuisine régionale et les villes de taille modeste.",
+ "date": "2026-12-09T09:47:22Z",
+ "modele": "claude-haiku-5-5"
+}

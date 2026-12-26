@@ -1,0 +1,35 @@
+{
+ "accroche": "Les faits fournis pour Nawá, ville syrienne d'environ 47 000 habitants, ne décrivent ni lieux, ni adresses, ni horaires, ce qui ne permet pas de bâtir un guide fiable. Ils indiquent seulement un climat très contrasté et un coût de la vie nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Le climat est très marqué : les températures maximales moyennes dépassent 34 °C de juin à septembre, avec un pic de 36,9 °C en juillet, alors qu'elles restent autour de 13 à 16 °C en décembre-février.",
+  "Les pluies sont concentrées en hiver, avec environ 50 à 60 mm en décembre, janvier et février, contre 0 à 1 mm en juillet et août.",
+  "D'après l'indicateur fourni, le niveau des prix atteint environ 42 % de celui de la France, ce qui laisse supposer un budget quotidien nettement plus léger."
+ ],
+ "conseils": [
+  "Avant toute décision, consultez les avis de voyage officiels de votre pays : les faits fournis ne disent rien de la situation sécuritaire, et elle conditionne tout le reste.",
+  "Vérifiez auprès des autorités consulaires les exigences de visa et la validité de vos documents, car aucune information à ce sujet ne figure dans les données.",
+  "Prévoyez un budget inférieur à celui de la France, en gardant à l'esprit que l'indicateur fourni est une moyenne et non un tarif précis.",
+  "De juin à septembre, évitez les sorties en milieu de journée, quand les normales dépassent 33 °C.",
+  "De novembre à février, prévoyez une protection contre la pluie et des vêtements chauds pour les soirées.",
+  "Les données ne précisent pas le nombre de jours de pluie : ne tirez pas de conclusion sur la fréquence des averses, seulement sur les volumes mensuels.",
+  "Les faits ne décrivent ni transports, ni hébergements, ni services : renseignez-vous sur place ou auprès de sources récentes avant de partir."
+ ],
+ "a_eviter": [
+  "Partir sans avoir consulté les recommandations de sécurité officielles et l'actualité locale.",
+  "Sortir en plein après-midi en été, quand les températures maximales moyennes dépassent 34 °C.",
+  "Venir en hiver sans protection contre la pluie, de décembre à février.",
+  "Se fier à ce texte pour choisir des lieux ou des horaires : aucun n'est fourni dans les faits."
+ ],
+ "quand_partir": "Les mois les plus doux sont mars-avril, avec des maximales de 19,7 à 24,7 °C et peu de pluie, puis octobre-novembre, où la chaleur recule progressivement. Juin à septembre dépassent en moyenne 33 °C, et décembre à février sont les mois les plus pluvieux.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu, site ni adresse : aucun programme d'une journée ne peut être proposé sans inventer des éléments."
+ ],
+ "trois_jours": [
+  "jour 1 : aucun lieu n'est fourni pour composer un programme ; commencez par vérifier la situation sécuritaire et les conditions d'entrée.",
+  "jour 2 : aucun lieu n'est fourni ; ce jour pourrait être consacré à la découverte locale avec un guide ou une personne sur place.",
+  "jour 3 : aucun lieu n'est fourni ; prévoyez une marge pour les imprévus liés à la chaleur ou aux déplacements."
+ ],
+ "pour_qui": "Un voyageur expérimenté, habitué aux destinations peu documentées et aux zones à risque, qui aura déjà consulté les conseils officiels de sécurité.",
+ "date": "2026-12-09T14:25:16Z",
+ "modele": "claude-haiku-5-5"
+}

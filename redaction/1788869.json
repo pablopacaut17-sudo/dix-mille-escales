@@ -1,0 +1,39 @@
+{
+ "accroche": "Shangmei est une petite ville chinoise d'environ 75 000 habitants, qui se découvre au fil de ses deux repères recensés : une tour et le parc qui porte son nom. C'est une escale à taille humaine, où prendre le temps.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 75 000 habitants selon les données disponibles, où l'on peut flâner sans programme chargé.",
+  "La 北塔 (Tour du Nord), identifiée comme lieu à voir dans nos données, constitue le point d'intérêt principal de la ville.",
+  "Le 北塔公园, un parc qui porte le même nom que la tour, offre un espace de promenade qui complète la visite.",
+  "Une destination adaptée à qui souhaite découvrir une ville chinoise moins fréquentée, loin de l'agitation des grands centres."
+ ],
+ "conseils": [
+  "Les deux seuls lieux recensés dans nos données, la 北塔 et le 北塔公园, forment un itinéraire simple à combiner dans une même demi-journée.",
+  "Vérifiez les horaires d'ouverture de la tour et du parc avant de partir, car ces informations ne figurent pas dans nos données.",
+  "Renseignez-vous sur d'éventuels tarifs d'entrée auprès de sources à jour, car nous n'en disposons pas.",
+  "Notez les noms en chinois, 北塔 et 北塔公园, pour pouvoir les montrer sur votre téléphone ou à un passant lorsque vous demandez votre chemin.",
+  "Téléchargez une carte hors ligne de la ville avant votre arrivée, la couverture réseau pouvant varier selon les quartiers.",
+  "Vérifiez à l'avance les moyens de paiement acceptés sur place, pour ne pas vous retrouver sans solution.",
+  "Le parc se prête à une pause calme, à condition de choisir une journée où la météo est favorable.",
+  "Hors des deux lieux cités, peu de repères sont disponibles : prévoyez de vous renseigner sur place pour compléter votre séjour."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires de la tour et du parc avant de vous déplacer, faute d'information fiable dans nos données.",
+  "Vous fier à des tarifs ou à des informations anciennes : confirmez toujours les données auprès de sources actuelles.",
+  "Partir sans carte hors ligne ni notes en chinois, la signalétique et les échanges pouvant être principalement en chinois."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Shangmei, et nous ne pouvons donc pas recommander une saison précise. Avant de fixer vos dates, consultez les moyennes mensuelles d'une source météorologique fiable, car le parc se visite en plein air.",
+ "un_jour": [
+  "Matin : rendez-vous à la 北塔 (Site à voir) et prenez le temps de la visite, après avoir vérifié les horaires.",
+  "Midi : pause à proximité, au gré de vos envies, les adresses de restauration n'étant pas renseignées dans nos données.",
+  "Après-midi : promenade dans le 北塔公园 (Parc), à votre rythme.",
+  "Fin de journée : flânerie libre dans la ville, pour découvrir ce qui n'est pas répertorié ici."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la 北塔 (Site à voir) puis promenade dans le 北塔公园 (Parc), les deux lieux recensés dans nos données.",
+  "jour 2 : journée libre pour explorer la ville à pied et découvrir ses quartiers au gré de vos envies, sans programme imposé faute de données supplémentaires.",
+  "jour 3 : retour au parc pour un moment calme, ou temps libre avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime les petites villes, les escales tranquilles et l'exploration à son propre rythme, sans attendre une longue liste de grands sites.",
+ "date": "2026-12-18T20:55:05Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Carrefour entre la grande plaine hongroise et les Carpates occidentales, Miskolc a construit sa place sur l'industrie lourde et le commerce. Une occupation humaine attestée depuis 70 000 ans, des églises de plusieurs confessions et des musées variés attendent le voyageur qui prend le temps de la parcourir.",
+ "pourquoi": [
+  "Une histoire d'une profondeur rare : les recherches archéologiques montrent des traces paléolithiques, et les premiers occupants connus furent les Cotini, une tribu celte.",
+  "Un patrimoine religieux très varié, des églises réformées et évangéliques à l'église orthodoxe de la Sainte-Trinité, en passant par la Deszkatemplom et la cathédrale de l'Assomption.",
+  "Des musées qui couvrent des champs inattendus, du Musée Herman Ottó au Musée de la poste Teletár, en passant par le Musée de l'histoire du théâtre et des acteurs.",
+  "Une ville qui se découvre à pied, entre le sommet de l'Avas, ses parcs et ses mémoriaux.",
+  "Des prix nettement inférieurs à ceux de la France : selon les données disponibles, le niveau y est d'environ 0,68 fois celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le Herman Ottó Múzeum, qui possède plusieurs sites, dont le bâtiment d'exposition Pannon-tenger Kiállítóépület, et une collection minéralogique.",
+  "Le château de Diósgyőr, voisin de la ville, est lié à l'histoire royale de Miskolc : prévoyez-y une demi-journée pour l'explorer à votre rythme.",
+  "Montez au sommet de l'Avas pour voir l'Avasi harangtorony, et profitez de la colline pour la visite de l'Avasi református templom.",
+  "Pour goûter la cuisine régionale, le Kispipa Halászcsárda et le Szent Kristóf - Magyar Rostélyos Étterem sont tous deux cités comme restaurants régionaux.",
+  "Pour le lángos, friand local, adressez-vous à Lángos Láz, A-Vasaló Bisztró ou Lángos Tanya, qui le proposent en restauration rapide.",
+  "Pour une pause café, Cafe Frei et Paris Kávézó sont de bons points de départ entre deux visites.",
+  "Les parcs Greutter-kert et Szent Imre tér offrent un calme bienvenu au milieu de la journée.",
+  "Si vous aimez la nature, la réserve du Dr. Adorján Imre Fenyőkert mérite un détour.",
+  "En soirée, le Szomjas Szerda (pub) et le Villanyrendőr Sörbár (bar) permettent de prolonger la soirée.",
+  "Vérifiez les horaires d'ouverture des musées et des églises avant de partir, car ces informations ne figurent pas dans ce guide."
+ ],
+ "a_eviter": [
+  "Ne réduire Miskolc ni à son passé industriel ni à une simple étape : son histoire remonte aux Celtes puis aux premières occupations hongroises.",
+  "Ne pas partir en hiver sans équipement chaud, puisque la température maximale moyenne de janvier n'atteint que 0,4 °C.",
+  "Ne pas vouloir tout voir en une seule journée : les églises, mémoriaux et musées sont nombreux et demandent plusieurs demi-journées.",
+  "Ne pas se rendre dans la ville sans avoir vérifié les horaires et les conditions d'accès, qui ne figurent pas dans les informations de ce guide.",
+  "Ne pas ignorer la pluie estivale : juin et juillet sont parmi les mois les plus arrosés, avec 79 et 83 mm en moyenne."
+ ],
+ "quand_partir": "Les normales climatiques vont de 0,4 °C de température maximale moyenne en janvier à 27,8 °C en juillet. Les pluies sont les plus marquées de mai à juillet, avec 73 à 83 mm par mois, tandis que le printemps et l'automne, avec des maximales autour de 17 °C en avril et 15 °C en octobre, offrent des conditions plus douces pour marcher.",
+ "un_jour": [
+  "Matin : visite du Herman Ottó Múzeum, puis du bâtiment d'exposition Pannon-tenger Kiállítóépület, rattaché au même musée.",
+  "Midi : déjeuner au Kispipa Halászcsárda, restaurant de cuisine régionale.",
+  "Après-midi : montée vers l'Avas, avec l'Avasi harangtorony et l'Avasi református templom.",
+  "Fin de journée : pause au Greutter-kert ou au Szent Imre tér, puis dîner au Szent Kristóf - Magyar Rostélyos Étterem."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville, avec la Miskolci Galéria, le Herman Ottó Múzeum, la Szent Anna-templom, la cathédrale de l'Assomption, puis une pause au Szent Imre tér et au Greutter-kert.",
+  "Jour 2 : l'Avas et la nature, avec le sommet de l'Avas, l'Avasi harangtorony, la Deszkatemplom et la réserve du Dr. Adorján Imre Fenyőkert, avant un déjeuner au Lángos Láz.",
+  "Jour 3 : histoire et mémoire, avec le château de Diósgyőr, le Bárczay-kastély, le Színháztörténeti és Színészmúzeum, le Teletár Postamúzeum et le mémorial de Petőfi Sándor, puis un dîner au Palmiye Török Étterem ou au Szomjas Szerda."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de patrimoine religieux et de musées, qui aime marcher et découvrir une ville à son rythme avec un budget mesuré.",
+ "date": "2026-12-19T03:20:48Z",
+ "modele": "claude-haiku-5-5"
+}

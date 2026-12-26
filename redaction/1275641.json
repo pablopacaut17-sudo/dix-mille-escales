@@ -1,0 +1,41 @@
+{
+ "accroche": "Bilāsipāra est une ville indienne d'environ 38 000 habitants, à une échelle bien plus humaine que les grandes métropoles du pays. Elle convient à qui veut découvrir l'Inde à un rythme lent et à petit budget.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on peut prendre le temps d'observer la vie quotidienne sans être submergé par l'agitation des grands centres.",
+  "Un coût de la vie nettement inférieur à celui de la France : l'indice disponible place les prix à environ 30 % du niveau français.",
+  "Une période agréable de novembre à février, avec des températures maximales autour de 21 à 26 °C et très peu de pluie.",
+  "Une destination qui invite à un séjour sans programme figé, en laissant place aux découvertes faites au fil des rues."
+ ],
+ "conseils": [
+  "Les données disponibles ne détaillent ni sites, ni adresses, ni horaires : avant de partir, consultez une source locale récente (office de tourisme, carte actualisée, habitants) pour bâtir votre programme.",
+  "Prévoyez de la petite monnaie, car avec des prix bas, de nombreux achats du quotidien se règlent en espèces.",
+  "Emportez des vêtements légers pour la saison chaude d'avril à mai, où les maximales dépassent 33 °C.",
+  "Gardez une veste légère pour les soirées de décembre et janvier, où les maximales descendent vers 21 à 22 °C.",
+  "Sortez tôt le matin pendant la saison chaude, quand la chaleur n'a pas encore atteint son maximum, et réservez les heures centrales à l'ombre.",
+  "Protégez vos affaires et votre matériel électronique de l'humidité pendant la mousson, de juin à septembre, quand les cumuls mensuels dépassent 300 mm.",
+  "Apprenez quelques formules de politesse dans la langue locale : elles facilitent largement les échanges au quotidien.",
+  "Demandez toujours la permission avant de photographier une personne, et adoptez une tenue respectueuse dans les espaces publics."
+ ],
+ "a_eviter": [
+  "Arriver pendant la mousson (juin à septembre) sans plan de repli, car les précipitations sont abondantes, avec un pic à 419 mm en juillet.",
+  "Prévoir des sorties à pied en plein après-midi d'avril ou de mai, lorsque les maximales atteignent environ 33 à 34 °C.",
+  "Partir sans rien vérifier sur place : les informations disponibles ne mentionnent ni hébergements ni services, et ceux-ci doivent être confirmés avant l'arrivée.",
+  "Se fier au niveau de prix comme à une garantie : c'est une moyenne, et certaines dépenses peuvent dépasser ce que l'on avait anticipé."
+ ],
+ "quand_partir": "Les meilleures conditions se trouvent de novembre à février, avec des maximales autour de 21 à 26 °C et des cumuls de pluie faibles, inférieurs à 15 mm par mois. Mars est déjà plus chaud (environ 31 °C) et avril-mai sont les mois les plus chauds, avec des maximales proches de 34 °C. La mousson, de juin à septembre, apporte les plus fortes précipitations de l'année, jusqu'à 419 mm en juillet.",
+ "un_jour": [
+  "Matin : arrivée et premier café dans un lieu repéré sur place, avant que la chaleur ne monte en saison chaude.",
+  "Fin de matinée : balade à pied dans le centre, sans itinéraire fixe, pour observer la vie quotidienne de la ville.",
+  "Midi : déjeuner dans une adresse choisie sur place, à des prix nettement inférieurs à ceux pratiqués en France.",
+  "Après-midi : pause à l'ombre pendant les heures les plus chaudes, puis visite d'un lieu identifié auprès d'un habitant ou d'un office de tourisme.",
+  "Soir : retour tranquille en fin de journée, lorsque l'air se rafraîchit."
+ ],
+ "trois_jours": [
+  "jour 1 : installation, puis découverte à pied du centre-ville et de ses rues principales, en prenant le temps de s'arrêter.",
+  "jour 2 : exploration des quartiers proches de l'hébergement, sans programme chargé, avec une pause déjeuner sur place.",
+  "jour 3 : retour vers un endroit apprécié la veille, temps de discussion avec les habitants si l'occasion se présente, puis préparation du départ."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et patient, qui cherche une Inde calme et abordable, et qui accepte de préparer son séjour lui-même sans guide détaillé.",
+ "date": "2026-12-09T15:42:42Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Wisch, petite ville néerlandaise d'environ 19 500 habitants, se découvre à un rythme tranquille, entre une galerie d'atelier et deux réserves naturelles. Le voyageur qui aime les cafés de quartier et les adresses sans prétention y trouvera de quoi remplir quelques journées.",
+ "pourquoi": [
+  "La Schilderatelier Rick Kup est une galerie d'atelier, ce qui offre un contact plus direct avec l'art qu'un parcours de musée.",
+  "Les réserves naturelles de Hoenderbosch et de Tandembos permettent de se rapprocher de la nature sans quitter la ville.",
+  "La carte mêle restaurants néerlandais, cuisine de poisson, tapas et friture de cafétaria, ce qui laisse le choix selon l'envie du moment.",
+  "Les cafés, du pub 't Centrum au Cafe Halfweg, composent une vie de quartier à taille humaine.",
+  "La taille modeste de la ville rend la visite facile à organiser, sans programme chargé."
+ ],
+ "conseils": [
+  "Les horaires de la galerie et des restaurants ne figurent pas dans les informations disponibles : vérifiez-les auprès des établissements avant de vous déplacer.",
+  "Pour un dîner au Bij Ons, qui propose tapas et poisson, mieux vaut prendre contact à l'avance pour éviter les déconvenues.",
+  "Pour un repas rapide, la Cafetaria De Vos et 't Smikkeltje proposent une cuisine de friture ou régionale.",
+  "Pour goûter la cuisine néerlandaise, 't Pannekoekhuis est l'adresse à retenir.",
+  "Pour une pause, plusieurs cafés se partagent le centre : 't molentje, Koffieboerderij Groot-Nibbelink, Natuurlijk BUITEN et Cafe Halfweg.",
+  "Les noms des établissements sont néerlandais : quelques mots de néerlandais, ou une application de traduction, faciliteront la lecture des menus.",
+  "Pour les réserves naturelles, prévoyez des chaussures adaptées au terrain et des vêtements selon la météo du jour.",
+  "Renseignez-vous sur les moyens de paiement acceptés par chaque établissement avant de commander."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la galerie et les deux réserves demandent chacune du temps.",
+  "Compter sur des horaires sans les avoir vérifiés, faute d'informations précises dans les données disponibles.",
+  "Confondre la restauration rapide, comme la friture de la Cafetaria De Vos, avec un dîner au restaurant.",
+  "S'attendre à l'animation d'une grande ville : Wisch compte environ 19 500 habitants."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Wisch, je ne peux donc pas indiquer de mois idéal sur une base chiffrée. Consultez un service météorologique néerlandais avant de fixer vos dates. Le choix dépendra surtout de votre envie de longues promenades dans les réserves naturelles.",
+ "un_jour": [
+  "Matin : visite de la Schilderatelier Rick Kup, galerie d'atelier.",
+  "Midi : déjeuner à 't Pannekoekhuis, cuisine néerlandaise.",
+  "Après-midi : promenade à la réserve naturelle de Hoenderbosch.",
+  "Fin d'après-midi : pause au café 't molentje.",
+  "Soir : dîner au Bij Ons, tapas et poisson."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la Schilderatelier Rick Kup le matin, déjeuner à 't Smikkeltje, dîner au Bij Ons.",
+  "jour 2 : promenade à Hoenderbosch, pause à Koffieboerderij Groot-Nibbelink, dîner à De Vos eten & drinken.",
+  "jour 3 : découverte de la réserve Tandembos, déjeuner à Eethuis 't Hoentje, verre au pub 't Centrum ou au Cafe Halfweg."
+ ],
+ "pour_qui": "Le voyageur calme qui aime l'art dans des lieux intimes, les promenades en nature et les cafés de quartier.",
+ "date": "2026-12-18T23:04:10Z",
+ "modele": "claude-haiku-5-5"
+}

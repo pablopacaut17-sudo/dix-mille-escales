@@ -1,0 +1,42 @@
+{
+ "accroche": "Krabi est une petite ville côtière du sud de la Thaïlande, posée entre rivières, canaux, mangroves et falaises de calcaire sur la mer d'Andaman. Elle sert de porte d'entrée vers de nombreuses îles, mais elle mérite qu'on s'y arrête pour elle-même.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 31 000 habitants, où l'on peut se déplacer sans difficulté et prendre son temps.",
+  "Un cadre naturel singulier, où mangroves, canaux et falaises de calcaire entourent la ville.",
+  "Un point de départ pour explorer des îles comme Ko Lanta, les îles Phi Phi ou Ko Phuket.",
+  "Des prix nettement plus bas qu'en France : le niveau général y est d'environ 40 % de celui de la France.",
+  "Une offre de restauration variée, de la cuisine thaïe aux pizzas, grillades et pâtisseries de café."
+ ],
+ "conseils": [
+  "Consacre une demi-journée aux deux musées de la ville, le Musée des perles d'Andaman (พิพิธภัณฑ์ลูกปัดอันดามัน) et la Galerie d'art Andaman (หอศิลป์อันดามัน), avant de t'aventurer vers les sites naturels.",
+  "Le soir, la rue piétonne de Krabi (ถนนคนเดินกระบี่) est l'endroit idéal pour flâner et dîner sur le pouce.",
+  "Pour un petit-déjeuner ou une pause l'après-midi, le Pakarang Vintage Bookstore and Café propose crêpes, pancakes et thé dans une ambiance calme.",
+  "Goûte à la cuisine isan au ร้านอีสานส้มตำ หัวสะพาน, réputé pour ses grillades, ses plats de poisson et ses spécialités régionales.",
+  "Les parcs urbains (สวนสาธารณะธารา, สวนจ้าฟ้า, สวน ก.ไก่) permettent de se détendre entre deux visites, sans se déplacer loin.",
+  "Si tu veux voir les grottes, le Small Bat Cave et le ถ้ำเขาขนาบน้ำ sont sur la liste des sites à voir de la ville.",
+  "Pour rejoindre les îles, compare les options de bateau au moment de ton arrivée, car les horaires et tarifs ne sont pas précisés ici.",
+  "Les tarifs étant modérés, un budget confortable permet de multiplier les excursions et les repas en ville."
+ ],
+ "a_eviter": [
+  "Confondre Krabi avec ses îles : la ville est une base de départ, et elle mérite un séjour propre si tu t'y arrêtes.",
+  "Arriver sans préparer le trajet vers les îles, en particulier pendant la saison des pluies où le programme peut être moins prévisible.",
+  "Partir en pleine saison humide (septembre et octobre) en attendant un temps stable : ce sont les mois les plus arrosés de l'année.",
+  "Ignorer la cuisine de rue et les petites adresses, qui font une part importante de l'expérience locale.",
+  "Prévoir un budget en euros comme en France : les prix locaux sont nettement plus bas."
+ ],
+ "quand_partir": "De janvier à avril, la saison est nettement plus sèche : février est le mois le moins arrosé, avec environ 25 mm de pluie, et mars et avril restent modérés. De mai à novembre, les précipitations augmentent fortement, avec un pic en septembre (environ 326 mm) et octobre (environ 317 mm). Les températures maximales moyennes restent entre 28 et 31 °C toute l'année, si bien que la saison se choisit surtout selon la pluie.",
+ "un_jour": [
+  "Matin : visite du Musée des perles d'Andaman (พิพิธภัณฑ์ลูกปัดอันดามัน) puis de la Galerie d'art Andaman (หอศิลป์อันดามัน).",
+  "Midi : pause au Pakarang Vintage Bookstore and Café pour un repas léger, crêpes ou thé.",
+  "Après-midi : balade sur le chemin de la mangrove (ทางเดินป่าชายเลน), puis détente dans le parc Thara (สวนสาธารณะธารา).",
+  "Soirée : dîner au ร้านอาหารใบเตย (cuisine thaïe, poisson, nouilles), puis flânerie sur la rue piétonne de Krabi (ถนนคนเดินกระบี่)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville, avec les musées (Musée des perles d'Andaman et Galerie d'art Andaman), la rue piétonne le soir et les repas au Pakarang Vintage Bookstore and Café et au ร้านอีสานส้มตำ หัวสะพาน.",
+  "Jour 2 : excursion vers une île depuis Krabi, par exemple Ko Lanta ou les îles Phi Phi, en vérifiant sur place les départs de bateaux.",
+  "Jour 3 : journée nature et grottes, avec le Small Bat Cave, le ถ้ำเขาขนาบน้ำ, les sites Cro-magnon Man Intersection et Smilodon Intersection, puis une pause dans le parc KoGai (สวน ก.ไก่) ou le parc Chaofa (สวนจ้าฟ้า)."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner musées, cuisine de rue, balades dans la nature et excursions vers les îles, avec un budget modéré.",
+ "date": "2026-12-09T17:03:19Z",
+ "modele": "claude-haiku-5-5"
+}

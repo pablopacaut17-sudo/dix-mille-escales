@@ -1,0 +1,41 @@
+{
+ "accroche": "Yatsuomachi-higashikumisaka est une localité japonaise d'environ 22 200 habitants, à taille humaine. Entre six musées et huit parcs recensés, elle se découvre à pied, sans précipitation.",
+ "pourquoi": [
+  "Six musées sont recensés pour une localité de cette taille, dont un consacré au papier washi (桂樹舍和紙文庫) et un autre à la ville des pentes (坂のまち美術館).",
+  "Les huit parcs répertoriés, comme 城ケ山公園 ou 八尾西山公園, permettent d'alterner visites intérieures et pauses en plein air.",
+  "Le niveau des prix est d'environ 0,85 par rapport à la France, soit une dépense sensiblement plus modérée pour le voyageur.",
+  "Le musée 富山市八尾曳山展示館, dont le nom mentionne la ville de Toyama, offre un point d'entrée sur le patrimoine local."
+ ],
+ "conseils": [
+  "Dans nos données, tous les noms de lieux ne figurent qu'en japonais : notez les caractères avant de partir pour pouvoir les montrer ou les rechercher sur place.",
+  "Le seul restaurant recensé est 静香 : renseignez-vous sur ses horaires et sur la possibilité de réserver avant de vous y rendre, car ces informations ne sont pas dans nos données.",
+  "Regroupez les musées par secteur plutôt que de les enchaîner au hasard, afin de limiter les déplacements.",
+  "Prévoyez un parapluie : les précipitations sont importantes en janvier (189 mm), en juillet (242 mm) et en décembre (227 mm).",
+  "Les parcs sont idéaux pour faire une pause entre deux visites, par exemple au parc 清流パーク ou à せせらぎ広場.",
+  "Si le papier vous intéresse, inscrivez en priorité la 桂樹舍和紙文庫 à votre programme.",
+  "Habillez-vous en couches en hiver : la température maximale moyenne de janvier n'atteint que 1,8 °C.",
+  "Avec des prix proches de 15 % en dessous du niveau français, un budget modeste suffit pour les visites et les repas."
+ ],
+ "a_eviter": [
+  "Compter sur une offre de restauration variée : un seul restaurant figure dans nos données.",
+  "Venir en plein hiver sans équipement chaud, alors que la température maximale moyenne tombe à 1,8 °C en janvier et à 2,8 °C en février.",
+  "Ignorer la saison des pluies de juillet, le mois le plus arrosé de l'année avec 242 mm.",
+  "Enchaîner les six musées sans pause, au risque de se lasser ; mieux vaut en garder deux ou trois par jour.",
+  "Partir sans avoir noté les noms en japonais, puisque nos données ne les donnent que sous cette forme."
+ ],
+ "quand_partir": "Mai est le mois le moins arrosé de l'année (118 mm), avec une température maximale moyenne de 19,9 °C, ce qui en fait une période agréable pour les promenades. Avril et octobre, avec des maximales de 14,1 °C et 18,0 °C, sont aussi des options confortables. Août est le mois le plus chaud (28,1 °C), mais il s'accompagne de nombreuses précipitations.",
+ "un_jour": [
+  "Matin : commencer par la 八尾おわら資料館 (Musée) pour une première approche du lieu.",
+  "Fin de matinée : rejoindre la 坂のまち美術館 (Musée), puis la 桂樹舍和紙文庫 (Musée) consacrée au papier washi.",
+  "Déjeuner au restaurant 静香, après avoir vérifié ses horaires.",
+  "Après-midi : pause au 城ケ山公園 (Parc), puis visite de la 本法寺博物館 (Musée) en fin de journée."
+ ],
+ "trois_jours": [
+  "jour 1 : consacrer la journée aux musées, de la 八尾おわら資料館 (Musée) à la 桂樹舍和紙文庫 (Musée), en passant par la 八尾美術保存展示館 (Musée) et la 坂のまち美術館 (Musée).",
+  "jour 2 : parcourir les parcs, notamment la 八尾西山公園 (Parc), la 八尾町民ひろば (Parc), le 清流パーク (Parc) et l'せせらぎ広場 (Parc), avec un déjeuner au restaurant 静香.",
+  "jour 3 : visiter la 富山市八尾曳山展示館（越中八尾観光会館） (Musée) et la 本法寺博物館 (Musée), puis compléter la découverte par les parcs restants, comme le サンパーク (Parc) ou la 新上野団地公園 (Parc)."
+ ],
+ "pour_qui": "Le voyageur curieux de musées de quartier et de lieux à taille humaine, qui aime flâner entre parcs et visites tranquilles, sans chercher l'animation des grandes villes.",
+ "date": "2026-12-09T23:00:25Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Greenvale, ville australienne d'environ 21 000 habitants, se découvre à pied, de parc en parc. Entre réserves naturelles, jardins et vestiges de bâtiments anciens, elle se prête à une visite lente et sans programme serré.",
+ "pourquoi": [
+  "Les données recensent une trentaine d'espaces verts, parcs et réserves, ce qui permet de multiplier les balades sans revenir sur ses pas.",
+  "Gellibrand Hill est signalé comme belvédère, une bonne occasion d'embrasser la ville et ses environs d'un seul regard.",
+  "Les ruines de Cumberland, de Dundonald et l'ancien sanatorium de Greenvale offrent une lecture plus historique du lieu.",
+  "Les réserves naturelles de Woodlands et le Greenvale Reservoir Park offrent un contact plus direct avec la nature.",
+  "Les jardins Primary Garden et Environment Garden ajoutent une dimension paysagère à la visite."
+ ],
+ "conseils": [
+  "Les lieux sont répartis sur toute la ville : repérez-les sur une carte et regroupez les parcs par secteur pour éviter les allers-retours.",
+  "Beaucoup de noms signalent leur nature (Reserve, Walkway, Close, Linear Trail) : ces mots aident à situer un espace sur une carte avant de partir.",
+  "Le Greenvale Drive Linear Trail apparaît à plusieurs reprises dans les données ; vérifiez sur place s'il s'agit d'un même cheminement ou de tronçons distincts.",
+  "Le Greenvale Reservoir Park figure à la fois comme parc et comme réserve naturelle : c'est un même lieu que l'on peut aborder sous deux angles.",
+  "Les ruines se visitent comme des vestiges : ne vous attendez pas à des bâtiments restaurés, et renseignez-vous sur leur accès avant de vous y rendre.",
+  "Pour un déjeuner rapide entre deux balades, Subway, Red Rooster ou Hungry Jack's font l'affaire ; pour une pause plus posée, Canteen ou Ichi Sushi.",
+  "Pour une pause entre deux parcs, Starbucks ou Sharetea (bubble tea) conviennent bien.",
+  "Les adresses précises des restaurants ne figurent pas dans nos données : localisez-les sur une carte avant de partir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : avec une trentaine d'espaces répertoriés, mieux vaut choisir quelques secteurs.",
+  "Confondre le Greenvale Reservoir Park (parc) avec la réserve naturelle du même nom, ou les différents segments du Linear Trail.",
+  "Partir sans avoir repéré les accès aux ruines, dont les données ne précisent pas les conditions de visite.",
+  "Improviser ses repas sans avoir localisé les adresses : elles ne figurent pas dans nos données."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Greenvale, et aucune recommandation saisonnière ne peut donc être établie ici. Avant d'organiser des balades en extérieur, consultez les prévisions météo et les informations officielles de la région.",
+ "un_jour": [
+  "Matinée : monter à Gellibrand Hill pour profiter du belvédère.",
+  "Mi-journée : rejoindre le Greenvale Reservoir Park, puis la réserve naturelle qui porte le même nom.",
+  "Déjeuner : Canteen, Subway ou Red Rooster selon l'envie.",
+  "Après-midi : enchaîner les ruines de Cumberland, Dundonald et l'ancien sanatorium de Greenvale, en vérifiant leurs accès sur carte.",
+  "Fin de journée : passer par Primary Garden ou Environment Garden, avec une pause à Sharetea."
+ ],
+ "trois_jours": [
+  "Jour 1 : Gellibrand Hill, Greenvale Reservoir Park, Greenvale Gardens Reserve et Drummond Reserve, pour découvrir les espaces les plus variés.",
+  "Jour 2 : les ruines de Cumberland, Dundonald et l'ancien sanatorium de Greenvale, complétées par Napoli Park et Greenvale Recreation Reserve.",
+  "Jour 3 : Woodlands Historic Park, Woodlands Heritage Park (Swain Street), Back Paddock, puis les jardins Primary Garden et Environment Garden pour clore le séjour."
+ ],
+ "pour_qui": "Ce séjour convient aux promeneurs et aux amateurs d'histoire locale, qui aiment flâner de parc en parc et s'intéresser aux vestiges.",
+ "date": "2026-12-18T22:51:06Z",
+ "modele": "claude-haiku-5-5"
+}

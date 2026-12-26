@@ -1,0 +1,41 @@
+{
+ "accroche": "Seveso, commune lombarde d'un peu plus de 22 700 habitants, se découvre au fil de ses parcs, de sa villa, de ses églises et de ses monuments. C'est une ville à parcourir lentement, en alternant promenades vertes, visites patrimoniales et pauses dans les cafés.",
+ "pourquoi": [
+  "Les parcs y sont nombreux et variés, du Parco delle rose au Parco Naturale Bosco delle Querce, en passant par le Parco Borromeo et les Giardini Pubblici.",
+  "Le patrimoine bâti mérite le détour, avec la Villa Antona Traversi, le Palazzo Arese Borromeo et plusieurs églises à découvrir.",
+  "Le Museo didattico del Legno, au caractère pédagogique, est une visite plus originale que les sites habituels.",
+  "L'offre de restauration est variée, des pizzerias aux restaurants japonais et chinois, en passant par les cafés et les pubs.",
+  "La liste de lieux à voir est assez riche pour occuper au moins trois journées."
+ ],
+ "conseils": [
+  "Le Parco delle rose figure deux fois dans nos données : il s'agit d'un seul lieu, à ne pas compter double dans votre itinéraire.",
+  "Les nombreux monuments aux morts (Monumento ai caduti, Targa, Lapide, Ossario) se visitent rapidement ; prévoyez-les en chemin plutôt que comme des étapes à part entière.",
+  "La Villa Antona Traversi et le Parco Borromeo peuvent se faire dans la même matinée.",
+  "Pour un déjeuner simple, Da Aldo 4 et Pizza Ok sont listés comme pizzerias ou restauration rapide ; pour du poisson, essayez L'osteria del pesce ou Madre Terra.",
+  "Pour une pause café, Snail bar torrefazione et Caffè 1940 sont les adresses de la liste.",
+  "Si vous voyagez avec des enfants, le Museo didattico du Legno et la Cittadella dei Ragazzi sont à considérer.",
+  "Certaines églises portent des noms proches (Beata Vergine Immacolata apparaît en deux entrées) : vérifiez l'adresse exacte avant de vous y rendre.",
+  "Les horaires d'ouverture des églises, musées et parcs ne figurent pas dans nos données : renseignez-vous sur place ou auprès de la mairie."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte une quarantaine d'entrées, dont beaucoup de parcs et de mémoriaux.",
+  "Partir sans avoir vérifié les horaires et l'accès des sites, car ces informations ne sont pas disponibles dans nos données.",
+  "Oublier le Lazzaretto, classé parmi les ruines : renseignez-vous sur son accessibilité avant de prévoir de le visiter.",
+  "Chercher une cuisine uniquement locale : la liste mêle pizzerias, burgers, cuisine japonaise et chinoise."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Seveso, nous ne pouvons donc pas recommander une saison à partir de chiffres. Consultez un service météorologique avant de fixer vos dates, car les sites de plein air comme le Parco Borromeo, le Parco Naturale Bosco delle Querce ou l'Oasi agricola del Meredo dépendent directement du temps.",
+ "un_jour": [
+  "Matin : promenade au Parco delle rose, puis au Parco Borromeo.",
+  "Fin de matinée : Villa Antona Traversi, puis Palazzo Arese Borromeo.",
+  "Déjeuner : Madre Terra pour le poisson, ou Pizzium pour une pizza et une cuisine régionale.",
+  "Après-midi : Museo didattico del Legno, puis une pause au Snail bar torrefazione ou au Caffè 1940."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et détente, avec le Parco delle rose, le Parco Borromeo, le Parco Arese et les Giardini Pubblici ; déjeuner à Hambù ou Piada & Burger.",
+  "jour 2 : patrimoine et mémoire, avec la Villa Antona Traversi, le Palazzo Arese Borromeo, la Chiesa di San Vittore, le Santuario del Santo Crocefisso et le Monumento Ossario ai Caduti Medesi ; dîner à L'osteria del pesce ou à la Corte di Santo Stefano.",
+  "jour 3 : nature et curiosités, avec le Parco Naturale Bosco delle Querce, l'Oasi agricola del Meredo, le Museo didattico del Legno et l'Aeritalia G.91Y ; dîner à Il Laghetto ou à Sakura."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine local et de promenades en parc, qui aime prendre son temps et découvrir une ville à taille humaine.",
+ "date": "2026-12-18T22:42:13Z",
+ "modele": "claude-haiku-5-5"
+}

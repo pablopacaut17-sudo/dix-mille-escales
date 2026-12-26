@@ -1,0 +1,40 @@
+{
+ "accroche": "Flint, au Royaume-Uni, compte environ 26 000 habitants et se découvre plutôt comme une ville d'étape pour l'histoire. Entre plusieurs châteaux, des vestiges romains et des collines aménagées en parc, elle offre de quoi remplir une journée ou deux.",
+ "pourquoi": [
+  "Les châteaux y sont nombreux pour une ville de cette taille : Castell y Fflint, Hen Blas et Motte and Bailey Castle.",
+  "Les vestiges romains sont regroupés en plusieurs sites : Pentre Ffwrndan Roman Site, Roman Burial Ground et Site of Roman lead furnace.",
+  "Pen-goch Hill et Cornist Park offrent des espaces verts pour une pause entre deux visites.",
+  "L'offre de pubs et de cafés est variée, avec quelques adresses plus inattendues comme le restaurant thaïlandais ThaiDee."
+ ],
+ "conseils": [
+  "Prévoyez les sites romains dans un même itinéraire plutôt que de les disperser au fil de la journée.",
+  "Le Roman Burial Ground apparaît deux fois dans nos informations : vérifiez l'emplacement exact avant de partir pour ne pas vous tromper d'entrée.",
+  "Les horaires d'ouverture des châteaux et des sites ne figurent pas dans nos données : consultez-les avant de vous déplacer.",
+  "Pour un déjeuner rapide, Greggs et Subway proposent des sandwichs ; pour un repas plus posé, ThaiDee et The Old Bank sont les restaurants recensés.",
+  "The Fry Inn sert du fish and chips, une bonne occasion de goûter un classique britannique.",
+  "Les cafés Temptations et The Old Court House Cafe conviennent à une pause entre deux visites.",
+  "Les pubs sont nombreux, du George & Dragon au Royal Oak en passant par The Ship : choisissez-en un selon l'ambiance recherchée.",
+  "Pen-goch Hill et Cornist Park se prêtent à une pause en plein air ; prévoyez des chaussures confortables si vous comptez marcher."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir les visites sans vérifier les horaires, qui ne figurent pas dans nos informations.",
+  "Ne pas vouloir tout voir en une demi-journée : les châteaux et les sites romains méritent chacun du temps.",
+  "Ne pas oublier que la liste recense surtout pubs et restauration rapide : réserver quelques adresses à l'avance évite les mauvaises surprises.",
+  "Ne pas confondre les deux entrées du Roman Burial Ground, listées à l'identique dans nos données."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne comportent pas de normales climatiques pour Flint, et nous ne pouvons donc pas recommander une saison en nous fondant sur des chiffres. Avant de fixer vos dates, consultez les prévisions et les données météo de la région, surtout si vous comptez passer une part importante de votre temps en extérieur, sur Pen-goch Hill ou à Cornist Park.",
+ "un_jour": [
+  "Matin : visite de Castell y Fflint (Château), puis de Hen Blas (Château).",
+  "Midi : déjeuner à The Old Bank ou à ThaiDee.",
+  "Après-midi : découverte de Motte and Bailey Castle, puis de Pentre Ffwrndan Roman Site.",
+  "Fin de journée : pause à Pen-goch Hill ou à Cornist Park, avant un verre au George & Dragon ou au Royal Oak."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des châteaux, Castell y Fflint, Hen Blas et Motte and Bailey Castle, avec un déjeuner à ThaiDee.",
+  "Jour 2 : parcours des sites romains, Pentre Ffwrndan Roman Site, Roman Burial Ground et Site of Roman lead furnace, avec une pause au café Temptations.",
+  "Jour 3 : temps en plein air à Pen-goch Hill et à Cornist Park, puis dernier repas au Old Court House Cafe ou au Yacht."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire ancienne et de sites médiévaux, qui aime compléter ses visites par des promenades en plein air et des pauses dans des pubs de quartier.",
+ "date": "2026-12-18T22:22:10Z",
+ "modele": "claude-haiku-5-5"
+}

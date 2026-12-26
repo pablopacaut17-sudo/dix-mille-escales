@@ -1,0 +1,42 @@
+{
+ "accroche": "Capitale politique de la République serbe de Bosnie, Banja Luka a été fondée à l'époque romaine sous le nom de Castra, et son sol porte des traces qui remontent à la Préhistoire. Ville moderne et verte, reconstruite en partie après le tremblement de terre de 1969, elle se découvre à pied, entre forteresse, parcs, musées et belvédères.",
+ "pourquoi": [
+  "Une histoire superposée : occupée dès la Préhistoire, puis installée autour du camp romain de Castra, la ville est devenue au XVIe siècle la capitale du pachalik de Bosnie, dans l'Empire ottoman.",
+  "Une ville moderne et verte, qui offre de nombreux espaces verts et des parcs où s'arrêter entre deux visites.",
+  "Des points de vue accessibles depuis la ville, avec les belvédères de Šibovi et plusieurs sommets, comme Starčevica, Čermet, Kovčin ou Orlovača.",
+  "Un centre culturel important, avec des musées (Muzej Republike Srpske, musée d'art contemporain, musée du sport) et plusieurs galeries.",
+  "Des prix nettement plus bas qu'en France, les tarifs étant en moyenne proches de la moitié de ceux pratiqués en France."
+ ],
+ "conseils": [
+  "Commencez par la forteresse Kastel, en plein centre-ville : c'est là qu'ont été mis au jour les vestiges les plus anciens de la région, et elle permet de comprendre la géographie du lieu.",
+  "Consacrez une matinée au site archéologique de Gornji Šeher, faubourg de Banja Luka où les Romains exploitaient déjà des sources thermales.",
+  "Pour une pause verte, rejoignez le Park Sime Miljuša ou l'Univerzitetski grad, deux parcs qui se prêtent bien à la flânerie.",
+  "Les cafés tiennent une place importante dans la vie locale : Manja pour les gâteaux et les glaces, Fabrika Coffee, Akademija ou Gotiva knedle.",
+  "Pour goûter une cuisine régionale, Zlatna Kruna propose des spécialités balkaniques et des grillades, et la Krčma « Zdravo lav » est une autre adresse de restaurant à retenir.",
+  "Si vous préférez l'italien, Don Sergio, Marco Polo, Marcello ou San Remo proposent pâtes et pizzas.",
+  "Plusieurs monuments sont des mémoriaux liés à des épisodes tragiques du XXe siècle ; prenez le temps de lire les inscriptions et de les visiter avec recueillement.",
+  "Vérifiez les horaires des musées et des églises avant de partir, car les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Chercher une vieille ville médiévale aux ruelles serrées : la ville a été partiellement détruite en 1969 et offre aujourd'hui le visage d'une cité moderne.",
+  "Grimper sur les sommets en plein été sans prévoir d'eau et de protection : en juillet et en août, les maxima moyens dépassent 29 °C.",
+  "Oublier que Banja Luka est le siège des institutions de la République serbe de Bosnie : la ville a un rôle politique et culturel propre, qu'il vaut la peine de comprendre.",
+  "Traverser les mémoriaux sans les regarder : ce sont des lieux de mémoire, à aborder avec respect.",
+  "Planifier la journée sans marge : les horaires des musées et des sites ne figurent pas dans les informations disponibles, il faut donc les vérifier sur place."
+ ],
+ "quand_partir": "Les maxima moyens vont de 3,7 °C en janvier à 29,6 °C en août. Mai et juin (21,7 °C et 26 °C), puis septembre et octobre (23,1 °C et 17,5 °C), offrent des températures douces pour marcher en ville et monter sur les sommets. Les pluies sont réparties sur toute l'année, avec des pics en mai (91 mm) et en septembre (87 mm).",
+ "un_jour": [
+  "Matin : visite de la forteresse Kastel, au centre-ville, puis découverte des vestiges archéologiques de la région.",
+  "Fin de matinée : promenade au site archéologique de Gornji Šeher, faubourg où les Romains exploitaient des sources thermales.",
+  "Déjeuner : cuisine locale à Zlatna Kruna, ou pizza et pâtes à San Remo selon l'envie.",
+  "Après-midi : visite du Muzej Republike Srpske, puis détente au Park Sime Miljuša avant un café à Fabrika Coffee."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville, avec la forteresse Kastel et le Muzej Republike Srpske, puis le musée d'art contemporain et la Galerija Kević ; en fin de journée, la cathédrale catholique Saint-Bonaventure et la cathédrale du Christ-Sauveur (Hram Hrista Spasitelja).",
+  "jour 2 : Gornji Šeher et son site archéologique le matin, l'Univerzitetski grad et le Park Sime Miljuša l'après-midi, avec une halte gourmande chez Manja ou Gotiva knedle.",
+  "jour 3 : belvédère de Šibovi et sommets de Starčevica, Čermet, Kovčin ou Orlovača selon le temps disponible, puis le Kristov kip ; dîner à Marco Polo ou Krčma « Zdravo lav »."
+ ],
+ "pour_qui": "Voyageur curieux d'histoire et d'urbanisme, qui aime marcher, profiter des points de vue et des musées, et qui apprécie une ville verte à petit budget.",
+ "date": "2026-12-19T02:56:25Z",
+ "modele": "claude-haiku-5-5"
+}

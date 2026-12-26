@@ -1,0 +1,44 @@
+{
+ "accroche": "Smolyanskyi est une ville minière d'Ukraine, dont le paysage est marqué par les terrils de ses anciennes mines de charbon. Entre églises, parcs, musées ferroviaires et cafés de quartier, elle se visite à un rythme calme et tourné vers le quotidien local.",
+ "pourquoi": [
+  "Les terrils, nombreux dans les faits, donnent à la ville une silhouette singulière et témoignent de son passé minier.",
+  "Les lieux de culte sont variés : cathédrale de la Protection de la Vierge, églises Saint-Vladimir, Saint-Pierre-et-Paul et Saint-Nicolas, ainsi qu'une église catholique romaine du Christ-Roi.",
+  "Les musées consacrés au transport ferroviaire et à la technique militaire soviétique offrent un regard concret sur l'histoire industrielle de la région.",
+  "Les parcs (Pouchkine, Gorodok, celui des Transformers) permettent une pause agréable entre deux visites.",
+  "Le niveau des prix est, d'après les données disponibles, d'environ 40 % de celui de la France, ce qui rend le séjour économique."
+ ],
+ "conseils": [
+  "Avant tout déplacement, vérifiez la situation sécuritaire actuelle auprès des recommandations officielles de votre pays, qui peuvent évoluer rapidement.",
+  "Les horaires d'ouverture des églises et des musées ne figurent pas dans les données disponibles : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Les terrils sont des structures instables : restez sur les chemins praticables et ne grimpez pas sur les pentes friables.",
+  "Prévoyez des chaussures adaptées à la marche sur terrain irrégulier, en particulier pour le parc Gorodok et les abords des terrils.",
+  "Pour les églises, couvrez-vous les épaules et les genoux, et restez discret pendant les offices.",
+  "Le déjeuner est un bon moment pour goûter la cuisine locale : plusieurs établissements proposent des plats régionaux, comme Dacha ou Shashlychnyi dvorik.",
+  "Pour un repas rapide, Bourgernaya ou Chelentano (pizzas) font office de solutions simples.",
+  "Pour un verre en soirée, les pubs Kara-bala et Mani-mani sont cités parmi les adresses de la ville.",
+  "Si vous n'avez pas de voiture, les distances entre les principaux lieux sont à vérifier sur une carte avant de planifier vos trajets."
+ ],
+ "a_eviter": [
+  "Se rendre dans la région sans avoir vérifié la situation sécuritaire et les conseils officiels de votre pays : la situation peut changer très vite.",
+  "Escalader les terrils ou s'aventurer sur les zones industrielles abandonnées, par prudence et par respect des lieux.",
+  "Planifier une visite des musées ou des églises sans avoir confirmé les horaires, qui ne sont pas indiqués dans les données disponibles.",
+  "Vouloir tout voir en une seule journée : les lieux sont dispersés, et une visite trop serrée ne laisse pas le temps de profiter des parcs et des églises.",
+  "Photographier des installations industrielles, des sites militaires ou des infrastructures sensibles sans demander l'autorisation."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des températures agréables, autour de 22 à 23 °C en moyenne maximale, avec des précipitations modérées. Juin est le mois le plus pluvieux (59 mm en moyenne), tandis que juillet et août sont les plus chauds, avec environ 30 °C en moyenne maximale. Les mois de décembre à février sont froids, avec des maximales proches de 0 °C ou négatives.",
+ "un_jour": [
+  "Matin : visite de la cathédrale de la Protection de la Vierge (Катедральний Собор Покрови Пресвятої Богородиці).",
+  "Mi-journée : promenade au parc Pouchkine (Парк Пушкіна), puis déjeuner à Dacha ou Shashlychnyi dvorik.",
+  "Début d'après-midi : découverte du musée du transport ferroviaire (Музей залізничного транспорту) et de la stèle à l'horloge (Стелла с часами).",
+  "Fin d'après-midi : observation des terrils depuis les abords sécurisés, comme celui de la mine Pролетарська (Терикон шахти «Пролетарська»).",
+  "Soirée : verre au pub Kara-bala (Кара-бала)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des églises du centre, dont la cathédrale de la Protection de la Vierge, l'église Saint-Vladimir (Свято-Владимирский храм), l'église Saint-Pierre-et-Paul (Свято-Петро-Павловский храм) et l'église Saint-Nicolas (Свято-Миколаївський храм). Déjeuner à Katran, puis soirée à Mani-mani.",
+  "Jour 2 : journée consacrée aux terrils et aux parcs. Observation des terrils des mines Smolianka, Kuibychevska et Panfilovska depuis des points accessibles, puis promenade au parc Gorodok et au parc des Transformers. Déjeuner à Chardonnay (Шарм) ou Chertdak (Чердак), selon les disponibilités.",
+  "Jour 3 : musées et technique militaire. Visite du musée de la technique ferroviaire (Музей залізничної техніки), puis découverte des équipements militaires soviétiques exposés en plein air. Pause au parc Pouchkine, puis déjeuner et fin de séjour au café King life ou Rendez-vous (Рандеву)."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire industrielle et de villes peu touristiques, qui accepte de se renseigner en amont sur la sécurité et les horaires.",
+ "date": "2026-12-19T03:48:57Z",
+ "modele": "claude-haiku-5-5"
+}

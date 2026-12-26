@@ -1,0 +1,42 @@
+{
+ "accroche": "Cartierville, quartier de Montréal posé au bord de la rivière des Prairies, conserve le souvenir de trois villages, d'un tramway et d'une vocation de villégiature. On y vient pour flâner entre une multitude de parcs, prendre un café ou dîner à des tables venues de plusieurs horizons.",
+ "pourquoi": [
+  "Le quartier compte un grand nombre d'espaces verts, du Parc Belmont au Parc du Bois-Franc, qui invitent à la promenade sans programme fixe.",
+  "Son histoire se lit dans le paysage : trois villages au XIXe siècle, la ligne de tramway Millen, puis un secteur de villégiature au début du XXe siècle.",
+  "La cuisine de quartier est variée, des petits-déjeuners aux grillades, en passant par les cuisines syrienne, ouïghoure, turque ou indienne.",
+  "Le Centre d'exposition Lethbridge et Verticale - Centre d'artistes offrent une pause culturelle dans un cadre résidentiel.",
+  "Le parc-nature du Bois-de-Saraguay, à l'ouest, permet une marche plus calme, à l'écart de l'animation des artères."
+ ],
+ "conseils": [
+  "Le boulevard Gouin reprend l'ancien chemin de la côte du Bord-de-l'eau, l'axe qui reliait autrefois les villages installés au bord de la rivière : il vaut la peine d'être parcouru pour comprendre le secteur.",
+  "Les parcs se succèdent dans tout le quartier. Choisissez-en quelques-uns selon votre envie plutôt que de chercher à tous les voir.",
+  "Le Parc Belmont, ouvert en 1923, est un bon point de départ pour découvrir le secteur.",
+  "Pour un petit-déjeuner, Ben & Florentine est cité pour cet usage ; pour un café et un gâteau, Chocomax et Café Dépôt sont de bonnes adresses.",
+  "Selon l'indice disponible, les prix sont légèrement supérieurs à ceux de la France (environ 9 % de plus) : prévoyez votre budget en conséquence.",
+  "Au Vieux Duluth pour les grillades ou St-Hubert Express pour le poulet offrent des repas simples et rapides.",
+  "Vérifiez les horaires du Centre d'exposition Lethbridge et de Verticale avant de vous déplacer, car ils ne sont pas précisés dans les informations dont nous disposons.",
+  "En hiver, la moyenne des températures maximales de janvier est d'environ -6 °C : prévoyez des vêtements chauds et adaptés au froid."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des parcs est longue, mieux vaut en choisir quelques-uns et prendre le temps de s'y arrêter.",
+  "Venir en plein hiver sans équipement adapté, la température moyenne de janvier étant d'environ -6 °C.",
+  "S'attendre à l'animation d'un centre-ville : Cartierville est avant tout un quartier résidentiel.",
+  "Confondre le quartier avec la ville d'origine : Cartierville a été érigée en ville en 1912, avant son annexion à Montréal, sanctionnée en 1916.",
+  "Partir en août sans parapluie : c'est le mois le plus arrosé des normales, avec 130 mm de pluie."
+ ],
+ "quand_partir": "Les normales dessinent un été chaud, avec des maxima d'environ 23 à 25 °C de juin à août, mais aussi les mois les plus pluvieux, avec 124 mm en juin et 130 mm en août. Septembre affiche un maximum moyen de 20,4 °C et le plus petit nombre de jours de pluie de l'année (8), tandis que mai, avec 18,4 °C et 11 jours de pluie, reste agréable. Ce sont donc ces deux mois de transition qui conviennent le mieux à la marche entre les parcs.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Ben & Florentine, puis promenade au Parc Belmont.",
+  "Midi : pause au Centre d'exposition Lethbridge ou à Verticale - Centre d'artistes, selon les horaires du jour.",
+  "Après-midi : marche vers le parc-nature du Bois-de-Saraguay, à l'ouest du quartier.",
+  "Soirée : dîner à l'Istanbul Rumeli Restaurant ou au Restaurant Miran, qui sert une cuisine ouïghoure."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et vie de quartier. Parc Harris, Parc Saint-Laurent, Parc Cousineau, puis la Place publique J.-Armand-Bombardier, avant un dîner à Rosso Cielo.",
+  "Jour 2 : art et histoire locale. Centre d'exposition Lethbridge, Verticale - Centre d'artistes, marche le long du boulevard Gouin, puis Halte-des-Prairies et Parc de Louisbourg.",
+  "Jour 3 : nature et gourmandise. Parc du Bois-de-Saraguay, Parc du Bois-Franc et Square du Petit-Prince, avec un déjeuner au Kebeh Kebab Restaurent Syrien et un café à Chocomax."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime marcher entre les parcs, goûter à des cuisines variées et préfère les découvertes tranquilles aux grands monuments.",
+ "date": "2026-12-09T16:16:35Z",
+ "modele": "claude-haiku-5-5"
+}

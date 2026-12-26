@@ -1,0 +1,43 @@
+{
+ "accroche": "Dushan est une ville chinoise d'environ 80 000 habitants, où l'on découvre un quotidien loin des grands circuits. Entre parcs, un musée et une géologie locale à explorer, elle se prête à une visite tranquille et attentive.",
+ "pourquoi": [
+  "Elle sort des itinéraires touristiques habituels et permet de voir une ville chinoise à taille humaine.",
+  "Le parc 大塘边公园 offre un lieu de promenade pour une pause au calme dans la ville.",
+  "Le musée 独山古风博物院 donne un aperçu de la culture locale pour qui s'intéresse à l'histoire.",
+  "Le parc géologique 独山大河口地质公园 permet de combiner une sortie de plein air et une approche du paysage local.",
+  "La scène culinaire associe salons de thé, restaurants de cuisine régionale et restaurants de hot pot, de quoi goûter à plusieurs ambiances."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en caractères chinois (大塘边公园, 独山古风博物院, 独山大河口地质公园) afin de les montrer à un chauffeur ou à un passant.",
+  "Les faits disponibles ne détaillent ni les horaires ni les tarifs : vérifiez-les sur place avant de vous déplacer.",
+  "Pour un premier contact avec la ville, commencez par le parc 大塘边公园, qui se prête à une promenade sans programme précis.",
+  "Réservez une demi-journée pour le musée 独山古风博物院 et prenez le temps de lire les explications, souvent données en chinois.",
+  "Le parc géologique 独山大河口地质公园 se visite idéalement en journée, avec des chaussures adaptées à la marche.",
+  "Faites une pause au salon de thé 八角亭茶楼 : c'est un bon moyen de vous reposer entre deux visites.",
+  "Pour le dîner, le restaurant 独山大饭店 propose de la cuisine régionale et du hot pot, pratique si vous voulez goûter plusieurs plats à table.",
+  "Pensez à utiliser une application de traduction pour les menus et les échanges, peu de supports étant indiqués en français ou en anglais.",
+  "Gardez de l'argent liquide et vérifiez à l'avance les modes de paiement acceptés dans les établissements que vous souhaitez fréquenter."
+ ],
+ "a_eviter": [
+  "Venir sans noter les noms en chinois : sans eux, il devient difficile de se faire comprendre ou de demander son chemin.",
+  "Planifier toute la visite sans marge : les horaires des lieux ne figurent pas dans les faits et peuvent varier.",
+  "Concentrer tout son temps sur un seul parc : la ville offre plusieurs lieux différents à combiner.",
+  "Compter sur une seule adresse pour se restaurer : mieux vaut prévoir deux ou trois options selon l'heure et l'envie."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour Dushan, je ne peux donc pas recommander une saison en particulier. Consultez des données météorologiques récentes avant de fixer vos dates, en particulier pour les visites en plein air comme le parc géologique.",
+ "un_jour": [
+  "Matin : promenade au parc 大塘边公园 pour commencer la journée au calme.",
+  "Fin de matinée : visite du musée 独山古风博物院.",
+  "Midi : déjeuner au restaurant 独山大饭店, qui propose de la cuisine régionale.",
+  "Après-midi : excursion au parc géologique 独山大河口地质公园.",
+  "Fin de journée : pause thé au salon 八角亭茶楼."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de la ville avec le parc 大塘边公園, puis déjeuner au restaurant 独山大饭店 et pause thé au 八角亭茶楼.",
+  "jour 2 : visite du musée 独山古风博物院 le matin, puis après-midi libre pour flâner dans la ville et goûter à une cuisine de votre choix.",
+  "jour 3 : journée consacrée au parc géologique 独山大河口地质公园, avec un dernier dîner dans un restaurant de votre choix."
+ ],
+ "pour_qui": "Dushan conviendra surtout au voyageur curieux, qui aime découvrir une ville chinoise hors des circuits classiques et qui accepte de se débrouiller avec peu de repères en français ou en anglais.",
+ "date": "2026-12-18T20:52:01Z",
+ "modele": "claude-haiku-5-5"
+}

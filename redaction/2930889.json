@@ -1,0 +1,41 @@
+{
+ "accroche": "Ellwangen est une ville allemande d'environ 25 000 habitants, à taille humaine, où l'on peut tout parcourir à pied. Ses saisons bien marquées, des hivers froids aux étés doux, permettent de choisir son moment selon le type de séjour souhaité.",
+ "pourquoi": [
+  "Une ville de taille modeste (25 001 habitants) où l'on prend vite ses repères et où les distances restent courtes.",
+  "Des saisons bien tranchées : des hivers froids, avec 2 °C de température maximale moyenne en janvier, et des étés doux, avec 24,2 °C en juillet.",
+  "Des mois de printemps relativement secs : avril est le mois le moins arrosé, avec 47 mm de pluie en moyenne.",
+  "Un niveau de prix proche de celui de la France (indice 1,048), ce qui rend le budget facile à anticiper."
+ ],
+ "conseils": [
+  "Prévoyez un budget légèrement supérieur à celui de la France : l'indice de prix est de 1,048, soit environ 5 % de plus.",
+  "Emportez des vêtements chauds si vous venez en hiver : la température maximale moyenne tombe à 2 °C en janvier et reste sous 3,5 °C jusqu'en février.",
+  "Glissez un parapluie et une veste imperméable dans votre valise, car il pleut chaque mois de l'année, avec 89 mm en mai comme en juillet.",
+  "Privilégiez les chaussures confortables et étanches, la ville se visite essentiellement à pied.",
+  "Les informations dont je dispose ne détaillent pas les lieux à visiter : préparez votre programme sur place, en vous renseignant auprès de l'office de tourisme local.",
+  "Vérifiez les horaires d'ouverture des lieux qui vous intéressent le jour même, car ils peuvent varier selon la saison.",
+  "Au printemps et en été, gardez une part de flexibilité dans votre emploi du temps, car les mois de mai, juin et juillet sont souvent pluvieux.",
+  "Pour une ville de cette taille, prenez le temps de flâner plutôt que de chercher à tout voir en une seule journée."
+ ],
+ "a_eviter": [
+  "Sous-estimer le froid en hiver : en janvier, la température maximale moyenne n'atteint que 2 °C.",
+  "Organiser un programme entièrement en plein air sans plan de repli en cas de pluie, surtout en mai et en juillet (89 mm chacun).",
+  "Prévoir un budget identique à celui de la France, alors que les prix sont en moyenne environ 5 % plus élevés.",
+  "Partir sans avoir vérifié les horaires des lieux visités, qui peuvent changer selon les jours et les saisons.",
+  "Venir en janvier ou en février en comptant sur de longues journées de promenade à l'extérieur."
+ ],
+ "quand_partir": "Les mois les plus doux vont de juin à septembre, avec des températures maximales moyennes comprises entre 19,4 °C et 24,2 °C. Avril est le mois le plus sec (47 mm), tandis que mai et juillet sont les plus pluvieux (89 mm chacun). Pour éviter le froid, mieux vaut ne pas venir entre décembre et février, lorsque les maximales restent sous 3,5 °C.",
+ "un_jour": [
+  "Matin : parcourir le centre à pied, la ville étant de taille modeste et facile à explorer sans itinéraire imposé.",
+  "Midi : prendre un repas sur place, en gardant en tête que les prix sont un peu plus élevés qu'en France.",
+  "Après-midi : visiter les lieux qui vous intéressent le plus, en vérifiant leurs horaires la veille ou le jour même.",
+  "Fin de journée : revenir sur ses pas pour découvrir la ville sous un autre angle, à un rythme tranquille."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis découverte du centre-ville à pied pour prendre ses repères.",
+  "jour 2 : journée consacrée aux visites qui vous intéressent, en privilégiant les créneaux secs si vous venez en avril ou en septembre.",
+  "jour 3 : balade libre et dernières visites, avec une marge de sécurité en cas de pluie, particulièrement fréquente en mai et en juillet."
+ ],
+ "pour_qui": "Le voyageur qui aime les villes de taille modeste, se déplace volontiers à pied et prend le temps de flâner en adaptant son séjour aux saisons.",
+ "date": "2026-12-09T21:51:37Z",
+ "modele": "claude-haiku-5-5"
+}

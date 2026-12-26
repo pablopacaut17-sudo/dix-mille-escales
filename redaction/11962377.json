@@ -1,0 +1,42 @@
+{
+ "accroche": "Casa Verde est un district de la zone nord de São Paulo, majoritairement de classe moyenne, où l'on trouve musées, parcs et une cuisine variée, du barbecue brésilien à la cuisine nordestine en passant par les sushis. Son nom vient d'une vieille histoire de « filles de la maison verte » que les habitants n'ont jamais tout à fait oubliée.",
+ "pourquoi": [
+  "Le quartier réunit plusieurs musées et lieux culturels, dont le Memorial da América Latina, le Museu das Culturas Indígenas et le Pavilhão da Criatividade Darcy Ribeiro.",
+  "Il sert de point de transition entre les régions de Santana et de Freguesia do Ó, ce qui permet de découvrir une partie de la zone nord de la ville sans se perdre dans les grands axes.",
+  "Le Jardim São Bento, cité parmi les quartiers les plus nobles de la zone nord, offre un aperçu de la vie résidentielle de la ville.",
+  "L'histoire locale, des propriétés d'Amador Bueno à la lotissement de Vila Tietê en 1913 puis 1897 selon les sources, donne une lecture intéressante de la croissance de São Paulo.",
+  "Les prix y sont inférieurs au niveau français, avec un indice d'environ 0,6 par rapport à la France selon les données disponibles."
+ ],
+ "conseils": [
+  "Le quartier n'a pas de station de métro : pour rejoindre le centre, prenez le bus jusqu'au terminus Casa Verde, avenue Engenheiro Caetano Álvares, ou marchez jusqu'aux stations Santana (ligne 1 - Bleue) ou Palmeiras-Barra Funda (ligne 3 - Rouge).",
+  "Le Memorial da América Latina est un bon point de départ : il rassemble plusieurs facettes du lieu, musée et espace de promenade, et vous permet de comprendre le contexte latino-américain avant d'explorer les autres sites.",
+  "Pour un déjeuner typique, le Casa do Norte, présent en deux adresses dans les données, propose une cuisine régionale nordestine. Le Fogão Churrascaria ou le Restaurante Pimentas Grill conviennent si vous cherchez un barbecue.",
+  "Les Esfiha Yamadijan et Lig Esfiha offrent une cuisine arabe simple et rapide, pratique entre deux visites.",
+  "Le Café Colombiano est une halte agréable pour une pause café entre deux musées.",
+  "Les parcs et places du secteur, comme le Parque da Água Branca et la Praça Comunidade Água Branca, se prêtent bien à une promenade en fin de journée.",
+  "Pour une sortie le soir, le Bar Brahma Aeroclube et l'Ikedaya Japanese bar, un pub japonais, figurent parmi les adresses listées.",
+  "Vérifiez les horaires d'ouverture des musées et du Parque da Água Branca avant de vous déplacer, les données disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Compter sur le métro pour se déplacer à l'intérieur du quartier : aucune station ne s'y trouve, il faut passer par le bus ou la marche jusqu'aux stations voisines.",
+  "Planifier un programme de plein air en pleine saison des pluies : janvier, février et mars cumulent les précipitations les plus fortes de l'année.",
+  "Se fier aveuglément à la catégorie « glacier » attribuée au Campo Nevado dans les données : vérifiez sur place ce que propose exactement ce lieu avant de vous y rendre.",
+  "Négliger les réservations pour les restaurants les plus fréquentés en fin de semaine, sans avoir vérifié les modalités à l'avance."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus frais, avec des températures maximales autour de 22 °C et les précipitations les plus faibles, notamment juillet avec environ 19 mm sur 3 jours pluvieux. Décembre à mars sont plus chauds, avec des maximales proches de 27 °C et des pluies abondantes, janvier étant le mois le plus arrosé avec 243 mm. Les mois de mai et de septembre offrent un bon compromis, avec des températures encore douces et peu de pluie.",
+ "un_jour": [
+  "Matin : visite du Memorial da América Latina, puis de la Galeria Marta Tabra de Arte Latino-Americana.",
+  "Midi : déjeuner au Casa do Norte, cuisine régionale nordestine.",
+  "Après-midi : promenade au Parque da Água Branca, puis pause à la Praça Comunidade Água Branca.",
+  "Fin de journée : passage à la Passarela Cultural, puis à la Escola de Samba Rosas de Ouro.",
+  "Soir : verre au Bar Brahma Aeroclube."
+ ],
+ "trois_jours": [
+  "Jour 1 : Memorial da América Latina le matin, Galeria Marta Tabra de Arte Latino-Americana l'après-midi, dîner au Fogão Churrascaria.",
+  "Jour 2 : Museu das Culturas Indígenas, Pavilhão da Criatividade Darcy Ribeiro et Memorial da pessoa com deficiência, déjeuner à la Casa Do Norte Alto Santo, fin de journée à la Biblioteca Narbal Fontes.",
+  "Jour 3 : Parque da Água Branca et Parque Jardim das Perdizes, Praça João Máximo et Praça Solidária, dîner à l'Esfiha Yamadijan, soirée à la Passarela Cultural et à l'Escola de Samba Rosas de Ouro."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de vie urbaine ordinaire, qui apprécient les musées, les parcs de quartier et la cuisine populaire, plutôt qu'aux visiteurs à la recherche d'un centre touristique très animé.",
+ "date": "2026-12-09T10:24:39Z",
+ "modele": "claude-haiku-5-5"
+}

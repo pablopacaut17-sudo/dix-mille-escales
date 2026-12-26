@@ -1,0 +1,42 @@
+{
+ "accroche": "Darsi est un village de l'Inde dont les données disponibles décrivent surtout le climat et le coût de la vie, sans détailler ses sites. Les conseils qui suivent s'appuient uniquement sur ces informations.",
+ "pourquoi": [
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 30 % de celui de la France.",
+  "La saison la plus douce va de décembre à mars, avec peu de pluie (entre 5 et 15 mm par mois) et des températures maximales d'environ 28 à 34 °C.",
+  "Avec une population d'environ 33 400 habitants, le séjour sera surtout une occasion de découvrir la vie locale au quotidien.",
+  "Le lieu se prête à un voyage simple et sans programme chargé, en prenant le temps d'observer le rythme local."
+ ],
+ "conseils": [
+  "Visez la période de décembre à mars, quand les températures sont les plus supportables et les pluies les plus faibles.",
+  "En avril et mai, les maximales dépassent 39 °C : planifiez vos sorties tôt le matin et en fin de journée.",
+  "Pendant les mois chauds, prévoyez des vêtements légers, un chapeau et une réserve d'eau suffisante.",
+  "De juin à octobre, la saison des pluies est marquée, surtout en août, septembre et octobre : gardez un plan B pour vos journées.",
+  "Les données ne mentionnent ni hébergements ni adresses : réservez ou renseignez-vous avant le départ.",
+  "Les horaires d'ouverture ne figurent pas dans les faits : demandez-les sur place pour chaque lieu qui vous intéresse.",
+  "Les normales climatiques sont des moyennes : vérifiez les prévisions récentes avant de partir.",
+  "Pour vos déplacements, interrogez les habitants sur les moyens de transport disponibles, les informations en ligne étant limitées ici.",
+  "Comparez vos dépenses avec l'indice de prix fourni, qui reste une moyenne générale."
+ ],
+ "a_eviter": [
+  "Programmer de longues marches en plein après-midi en avril ou en mai, lorsque les températures maximales atteignent environ 40 °C.",
+  "Partir en pleine mousson, en août ou en septembre, sans souplesse dans votre itinéraire.",
+  "Arriver sans hébergement réservé ni repères sur place, les données ne fournissant pas d'adresses.",
+  "Sous-estimer la chaleur de mars, dont la maximale moyenne atteint près de 38 °C.",
+  "Juger la ville uniquement à partir d'un indice moyen de prix, sans vérifier les coûts réels de vos dépenses."
+ ],
+ "quand_partir": "Les normales indiquent un pic de chaleur en avril et mai, avec des maximales jusqu'à 40,1 °C en mai, puis une saison des pluies marquée d'août à octobre, avec 131 à 140 mm par mois. Décembre à mars offre les conditions les plus douces, avec des précipitations faibles et des températures modérées. Novembre reste praticable, avec environ 57 mm de pluie.",
+ "un_jour": [
+  "Les données fournies ne citent aucun lieu précis : repérez sur place les sites à visiter et leurs horaires.",
+  "Matin tôt : profitez de la fraîcheur relative pour sortir et explorer le village à pied.",
+  "Milieu de journée : faites une pause à l'ombre, les températures pouvant dépasser 30 °C même en hiver.",
+  "Fin d'après-midi : reprenez vos découvertes et observez la vie locale quand la chaleur baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et promenade matinale pour prendre la mesure du village et de son rythme.",
+  "jour 2 : journée d'exploration à pied tôt le matin, avec une pause au frais pendant les heures les plus chaudes et une sortie en fin de journée.",
+  "jour 3 : temps libre pour revenir sur les lieux qui vous ont marqué, en ajustant votre programme à la météo du moment."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux de la vie locale, à l'aise avec des infrastructures touristiques limitées et qui voyage hors saison de mousson.",
+ "date": "2026-12-09T16:33:34Z",
+ "modele": "claude-haiku-5-5"
+}

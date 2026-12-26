@@ -1,0 +1,41 @@
+{
+ "accroche": "Hanam, ville de la province du Gyeonggi au sud-est de Séoul, se parcourt facilement grâce à la ligne 5 du métro. Entre parcs, sommets, musées et cafés, elle offre une escapade calme à deux pas de la capitale.",
+ "pourquoi": [
+  "La ville est desservie par la ligne 5 du métro de Séoul, ce qui rend l'accès depuis la capitale simple et direct.",
+  "Les parcs y sont nombreux, du Miseo Hangang Park au Misa Hosu Park, en passant par le Gildong Park et le Myeongil Geunrin Park.",
+  "Les sommets Geomdansan (검단산) et Ilja-san (일자산) offrent des balades accessibles au cœur de la ville.",
+  "Le Musée d'histoire de Hanam (하남역사박물관) et le Hangang Museum (한강뮤지엄) permettent de compléter la visite par la culture locale.",
+  "Les prix sont dans l'ensemble inférieurs à ceux de la France, avec un niveau estimé à environ 75 % de ceux pratiqués en France."
+ ],
+ "conseils": [
+  "Prenez la ligne 5 du métro de Séoul pour rejoindre Hanam : c'est le moyen le plus direct pour circuler entre la capitale et la ville.",
+  "Le parc Misa Hangang (미사한강공원) et le Misa Hosu Park (미사호수공원) se prêtent bien à une promenade en fin de journée, en particulier au printemps ou en automne.",
+  "Pour les amateurs de jardins, le Japanese Garden (일본정원) et le Urban Agriculture Park (도시농업공원) constituent deux étapes complémentaires.",
+  "Le Ilja-san Herb Astronomy Park (일자산허브천문공원) mêle nature et observation du ciel, à associer à la montée vers le sommet Ilja-san.",
+  "Les jardins potagers municipaux, comme celui de Pungsan (풍산텃밭), offrent un aperçu de la vie quotidienne des habitants.",
+  "Pour déjeuner, le restaurant de nouilles Dongdong Noodle House (동동국수집) et le restaurant de tteokbokki Gamtan Tteokbokki (감탄떡볶이) sont cités parmi les adresses coréennes de la ville.",
+  "Pour une pause en fin de journée, le Café Gate (카페게이트) et les cafés Starbucks sont présents en nombre dans la ville.",
+  "Si vous voulez manger du poisson, le restaurant Bada Saengsan Hoemani (바다생산 회마니) à la station Misa, spécialisé en fruits de mer, est une option à considérer."
+ ],
+ "a_eviter": [
+  "Ne prévoyez pas une visite en juillet ou en août si vous craignez la pluie : ce sont les mois les plus arrosés, avec environ 300 mm de pluie et 18 jours de pluie chacun.",
+  "Ne comptez pas uniquement sur les sommets en plein été : les températures moyennes maximales dépassent 29 °C et l'effort devient pénible.",
+  "Évitez de confondre les lieux portant le même nom de commerce, comme les nombreux Starbucks de la ville : précisez toujours l'adresse ou la station avant de vous déplacer.",
+  "Ne planifiez pas une journée en extérieur sans vérifier la météo locale en hiver, où les moyennes de température maximale tombent à environ 2 °C en janvier."
+ ],
+ "quand_partir": "Le printemps, de mars à mai, et l'automne, en octobre, offrent les températures les plus agréables pour les parcs et les sommets, avec des maximales comprises entre environ 12 °C et 22 °C au printemps et près de 19 °C en octobre. Les mois de juin à septembre sont les plus chauds et les plus pluvieux, avec un pic de pluie en juillet et août. L'hiver est sec mais froid, avec des maximales autour de 2 à 5 °C en janvier et février.",
+ "un_jour": [
+  "Commencez la matinée au Musée d'histoire de Hanam (하남역사박물관), puis rejoignez le parc Misa Hangang (미사한강공원).",
+  "Déjeunez au restaurant Dongdong Noodle House (동동국수집) ou au Gamtan Tteokbokki (감탄떡볶이).",
+  "Dans l'après-midi, montez au sommet Geomdansan (검단산) ou Ilja-san (일자산), puis visitez l'Ilja-san Herb Astronomy Park (일자산허브천문공원).",
+  "Terminez la journée au Hangang Museum (한강뮤지엄) ou au Misa Hosu Park (미사호수공원), avant un café au Café Gate (카페게이트)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Visite culturelle. Matinée au Musée d'histoire de Hanam (하남역사박물관), puis le Hangang Museum (한강뮤지엄). Déjeuner au Dongdong Noodle House (동동국수집). Après-midi au Gwangju Hyanggyo (광주향교), site archéologique, puis le Japanese Garden (일본정원).",
+  "Jour 2 : Nature et sommets. Montée au Geomdansan (검단산) ou au Seungsangsan (승상산). Après-midi à l'Ilja-san Herb Astronomy Park (일자산허브천문공원) et au Urban Agriculture Park (도시농업공원). Dîner au restaurant Gamtan Tteokbokki (감탄떡볶이).",
+  "Jour 3 : Parcs et détente. Matinée au Misa Hangang Park (미사한강공원) et au Misa Hosu Park (미사호수공원). Déjeuner au restaurant de fruits de mer Bada Saengsan Hoemani (바다생산 회마니) à la station Misa. Après-midi au Gildong Park (길동공원) ou au Myeongil Geunrin Park (명일근린공원), puis un café avant de repartir."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui souhaitent une escapade calme, avec de la marche, des parcs et des sommets, à proximité de Séoul.",
+ "date": "2026-12-19T02:48:00Z",
+ "modele": "claude-haiku-5-5"
+}

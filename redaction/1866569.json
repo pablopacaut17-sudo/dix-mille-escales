@@ -1,0 +1,41 @@
+{
+ "accroche": "Yŏnan-ŭp est une ville de taille modeste, d'environ 22 665 habitants, en Corée du Nord. Les données disponibles décrivent surtout son climat marqué par les saisons, et ce guide s'en tient à ce qui est vérifié.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 22 665 habitants, loin de l'échelle d'une capitale.",
+  "Des écarts de température nets entre l'hiver, avec des maximales moyennes de 0,2 °C en janvier, et l'été, avec 27,7 °C en août.",
+  "Des intersaisons agréables : en mai, juin, septembre et octobre, les maximales moyennes vont d'environ 18 à 25 °C.",
+  "Des hivers secs, puisque décembre, janvier et février cumulent chacun moins de 25 mm de pluie.",
+  "Un voyage pensé selon la saison, pour qui s'intéresse à un territoire au fil des mois."
+ ],
+ "conseils": [
+  "Les normales mensuelles donnent la tendance : prévoyez des températures très basses en hiver et nettement plus élevées en été.",
+  "Si la pluie vous gêne, évitez juillet et août, les deux mois les plus arrosés, avec 286 mm en juillet et 238 mm en août.",
+  "Emportez des vêtements superposables : l'écart entre janvier et août dépasse 27 °C en moyenne des maximales.",
+  "Avril et novembre sont des mois de transition, avec des maximales moyennes de 14,7 °C et 10,1 °C ; prévoyez des couches pour les journées fraîches.",
+  "Vérifiez les conditions d'accès avant de partir. Les données dont nous disposons ne décrivent ni démarches ni règles, et ce guide ne peut donc pas les détailler : passez par des sources officielles et des organisateurs spécialisés.",
+  "Ne vous fiez pas à des adresses, horaires ou tarifs trouvés ailleurs sans les recouper : aucun élément de ce type n'est repris ici.",
+  "Pour le budget, faites-vous confirmer par votre organisateur ce qui est inclus, car nos données ne contiennent aucun prix.",
+  "Gardez en tête la taille modeste de la ville : les services et les distances ne seront probablement pas comparables à ceux d'une grande ville."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans prévoir la pluie : juillet et août concentrent plus de la moitié des précipitations annuelles reprises dans les normales.",
+  "Sous-estimer l'hiver, où les maximales moyennes restent proches de 0 °C en janvier.",
+  "Se fier à une seule source d'information, alors que les données disponibles ne couvrent ni les lieux, ni les horaires, ni les tarifs.",
+  "Improviser le programme sans l'avoir confirmé en amont avec votre organisateur."
+ ],
+ "quand_partir": "Les meilleures périodes sont celles où les températures restent modérées et les pluies faibles : octobre, avec 18,0 °C de maximale moyenne et 42 mm de pluie, et mai-juin, avec des maximales de 20,9 à 25,4 °C. Les mois d'hiver sont secs mais froids, avec des maximales moyennes entre 0,2 et 2,6 °C, tandis que juillet et août sont chauds et très pluvieux.",
+ "un_jour": [
+  "Matin : aucun lieu n'étant mentionné dans les faits vérifiés, réservez cette étape à la confirmation du parcours avec votre organisateur.",
+  "Midi : prévoyez un repas à l'heure de votre choix, en tenant compte des informations fournies sur place.",
+  "Après-midi : consacrez ce temps à la découverte de la ville à pied, en restant dans le cadre prévu par votre organisateur.",
+  "Fin de journée : gardez de la marge pour les imprévus et rentrez avant la nuit."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et prise de contact avec votre organisateur, pour valider le programme, les horaires et les règles sur place, faute d'éléments vérifiés dans nos données.",
+  "Jour 2 : découverte de la ville selon le parcours convenu, en portant une tenue adaptée à la température du moment.",
+  "Jour 3 : temps libre pour revenir sur ce qui vous a marqué, puis départ en ayant vérifié les formalités de sortie auprès de votre organisateur."
+ ],
+ "pour_qui": "Un voyageur patient et bien préparé, qui accepte un cadre organisé et s'intéresse davantage au territoire et aux saisons qu'à une liste de sites à cocher.",
+ "date": "2026-12-09T22:48:56Z",
+ "modele": "claude-haiku-5-5"
+}

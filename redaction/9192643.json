@@ -1,0 +1,43 @@
+{
+ "accroche": "Yamata, ville japonaise d'environ 19 700 habitants, se découvre surtout à travers ses nombreux jardins, ses parcs et ses vestiges de châteaux. C'est une escapade calme, loin des itinéraires habituels.",
+ "pourquoi": [
+  "Les jardins thématiques sont nombreux et variés, des jardins de camélias (椿園) et d'érables (カエデ園) aux jardins de cerisiers (桜) et de pruniers (梅林).",
+  "Les vestiges historiques offrent une lecture du passé local, avec les ruines des châteaux de 山田城跡 et 山崎城跡 et celles du four à tuiles de 大谷瓦窯跡.",
+  "Plusieurs points de vue permettent de profiter du paysage, notamment le 北展望所, le belvédère 福寿草 et le sommet du 高根山.",
+  "La nature est accessible à pied, avec le Parc forestier national Musashi Kyūryō et la zone de protection 森林公園環境保全地区.",
+  "Les prix sont plus doux qu'en France : l'indice fourni place le niveau des prix à environ 85 % de celui de la France, soit une quinzaine de pour cent de moins."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en japonais ; notez-les en caractères ou montrez-les à l'écran pour vous faire comprendre sur place.",
+  "Vérifiez les horaires d'ouverture des jardins, du musée et des parcs avant de partir, car ils ne sont pas précisés ici.",
+  "Les jardins spécialisés (cerisiers, pruniers, pivoines, camélias, érables) n'ont pas les mêmes périodes de floraison : choisissez votre saison selon ce que vous voulez voir.",
+  "Pour une pause rapide, les options vont de la restauration rapide (スシロー, ミスタードーナツ) au café (スターバックス) ; pour un moment plus posé, le 丘の上のカフェHeuvel est une bonne halte.",
+  "Les repas au restaurant sont un peu moins chers qu'en France, ce qui permet de varier les adresses sans trop dépenser.",
+  "Prévoyez des chaussures confortables : plusieurs lieux sont des parcs, des sentiers forestiers ou des sites en hauteur.",
+  "Emportez de l'eau et un chapeau si vous venez en été, quand les températures dépassent régulièrement 25 °C.",
+  "Gardez un parapluie en saison des pluies, notamment de juillet à octobre, période où les précipitations mensuelles sont les plus élevées.",
+  "Les lieux étant éloignés les uns des autres, prévoyez un itinéraire par secteur plutôt que de les enchaîner au hasard."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : le nombre de jardins et de parcs demande du temps, surtout si vous voulez vous arrêter.",
+  "Venir en septembre sans prévoir de pluie : c'est le mois le plus arrosé, avec 201 mm en moyenne.",
+  "Arriver en plein été sans prévoir de pauses à l'ombre : en août, la température maximale moyenne atteint 30,2 °C.",
+  "Oublier de vérifier les horaires avant de partir, en particulier pour le musée et les sites de plein air.",
+  "Ne pas noter les noms en japonais des lieux, ce qui complique les demandes de renseignements sur place."
+ ],
+ "quand_partir": "Avril-mai et novembre semblent les périodes les plus agréables, avec des températures maximales moyennes allant de 14,7 °C à 22,8 °C et des pluies comprises entre 76 et 126 mm selon les normales. Juillet et août sont les mois les plus chauds, autour de 29 à 30 °C, tandis que septembre est le plus arrosé. Janvier et février restent frais, avec des maximales de l'ordre de 6 à 7 °C.",
+ "un_jour": [
+  "Matin : visite du 日本庭園 (Jardin), puis flânerie au 椿園 (Jardin).",
+  "Midi : pause au 丘の上のカフェHeuvel (Café).",
+  "Après-midi : découverte des ruines du 山田城跡 (Château), puis du 記念塔 (Monument).",
+  "Fin de journée : vue depuis le 北展望所 (Belvédère)."
+ ],
+ "trois_jours": [
+  "Jour 1 : jardins de fleurs, selon la saison : 桜(花木園), 梅林(花木園) et 東松山ぼたん園 (Jardin), complétés par le 東松山市農林公園 (Parc).",
+  "Jour 2 : nature et histoire : Parc forestier national Musashi Kyūryō (Parc), 森林公園環境保全地区 (Réserve naturelle), 山崎城跡 (Château), 大谷瓦窯跡 (Ruines) et le sommet du 高根山 (Sommet).",
+  "Jour 3 : jardins à thème et musée : 滑川町エコミュージアムセンター (Musée), ハーブガーデン (Jardin), 蓮池 (Belvédère), 湿地性植物園 (Jardin) et 水生植物の池 (Jardin), avec un déjeuner à 中華レストランセドレ (Restaurant) ou chez スシロー (Restauration rapide)."
+ ],
+ "pour_qui": "Le voyageur curieux de jardins, de nature et d'histoire locale, qui aime flâner à son rythme loin des grands flux touristiques.",
+ "date": "2026-12-10T00:09:53Z",
+ "modele": "claude-haiku-5-5"
+}

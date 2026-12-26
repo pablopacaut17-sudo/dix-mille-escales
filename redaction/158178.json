@@ -1,0 +1,42 @@
+{
+ "accroche": "Katesh est une petite ville tanzanienne d'environ 21 500 habitants, où le rythme est celui d'une ville à taille humaine. Les prix y sont nettement plus bas qu'en France, ce qui en fait une étape agréable pour un séjour prolongé sans grand budget.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 21 500 habitants, où l'on peut se repérer à pied sans effort.",
+  "Des températures stables toute l'année, avec des maximales moyennes comprises entre 24,6 °C en juillet et 28,5 °C en octobre.",
+  "Un niveau de prix d'environ 38 % de celui de la France, selon l'indice disponible, ce qui allège nettement le budget quotidien.",
+  "Une longue saison sèche de juin à septembre, où les précipitations mensuelles restent faibles, entre 2 et 7 mm.",
+  "Deux bars recensés, Starlight bar et Capricorn Bar, pour prolonger la journée en soirée."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent que deux bars : demandez sur place les autres adresses utiles, en particulier pour manger, car nos relevés n'en mentionnent aucune.",
+  "Les horaires d'ouverture des deux bars ne sont pas connus ici : renseignez-vous avant de vous déplacer pour éviter de vous retrouver devant une porte fermée.",
+  "Avec un niveau de prix à environ 38 % de celui de la France, un budget calculé à partir des habitudes françaises sera largement surestimé ; vérifiez toutefois sur place les moyens de paiement acceptés.",
+  "Pour les déplacements, les mois de janvier, avril et mars sont les plus arrosés (128, 120 et 115 mm en moyenne) : prévoyez un imperméable et des chaussures qui supportent la boue.",
+  "Les maximales dépassent 25 °C presque toute l'année : privilégiez les sorties matinales et les activités extérieures en fin de journée, quand la chaleur baisse.",
+  "Emportez une protection solaire et de l'eau, notamment en octobre et en novembre, mois où les températures maximales sont les plus élevées.",
+  "Les relevés ne fournissent pas le nombre de jours de pluie : ne vous fiez qu'aux cumuls mensuels pour organiser vos journées.",
+  "Dans une ville de cette taille, demandez à votre hébergement ou aux habitants comment se déplacer et quels sont les lieux à voir : cela vaut souvent mieux qu'une liste trop fournie."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans plan B, surtout en janvier et en avril, mois où les cumuls dépassent 100 mm.",
+  "Planifier une soirée sans vérifier les horaires des bars, qui ne figurent pas dans nos relevés.",
+  "Sous-estimer la chaleur d'octobre, mois le plus chaud de l'année avec une maximale moyenne de 28,5 °C.",
+  "Compter uniquement sur les deux adresses citées : elles ne donnent qu'un aperçu limité de la ville.",
+  "Calculer son budget à la française, alors que le niveau des prix est nettement inférieur."
+ ],
+ "quand_partir": "La période la plus sèche va de juin à septembre, avec des cumuls mensuels de 2 à 7 mm, sauf mai (45 mm) en limite. Juillet est le mois le plus frais (maximale moyenne de 24,6 °C) et le plus sec, tandis qu'octobre est le plus chaud (28,5 °C). Les mois de janvier, mars et avril sont les plus pluvieux et sont à éviter si vous voulez limiter les contraintes météo.",
+ "un_jour": [
+  "Matinée : flânez dans la ville à pied et demandez aux habitants les lieux qui valent le détour, nos faits ne recensant pas de sites touristiques.",
+  "Midi : prenez le temps d'un repas tranquille, en vous renseignant sur place sur les adresses ouvertes à cette heure.",
+  "Après-midi : faites une pause au Capricorn Bar, en profitant de la fin de journée avant que la chaleur ne retombe.",
+  "Soir : terminez la journée au Starlight bar, après avoir vérifié ses horaires d'ouverture."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier tour à pied pour vous repérer dans la ville, en demandant les adresses utiles à votre hébergement.",
+  "Jour 2 : journée libre pour explorer les quartiers à la rencontre des habitants, en évitant les heures les plus chaudes, puis soirée au Starlight bar ou au Capricorn Bar.",
+  "Jour 3 : dernière matinée pour approfondir ce qui vous a plu, puis pause au Capricorn Bar avant le départ."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur autonome et curieux de la vie locale, qui accepte une ville peu documentée et qui apprécie un budget modéré.",
+ "date": "2026-12-09T23:18:59Z",
+ "modele": "claude-haiku-5-5"
+}

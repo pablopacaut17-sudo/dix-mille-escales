@@ -1,0 +1,43 @@
+{
+ "accroche": "Fardis est une ville de plus de 181 000 habitants, située dans la province d'Alborz au pied des monts Elbourz. On y découvre une succession de parcs et de jardins, à parcourir au fil de la journée.",
+ "pourquoi": [
+  "La ville s'étend au pied des monts Elbourz, qui en forment l'arrière-plan.",
+  "Les parcs y sont nombreux et variés, de la « بوستان » au « پارک کودک », idéaux pour flâner.",
+  "Les jardins portant le nom de « باغ تالار » offrent un autre visage de la vie locale.",
+  "La vie quotidienne se découvre en marchant entre cafés, boulangeries de quartier et restaurants.",
+  "Les cafés, pizzerias, fast-foods et restaurants persans permettent de varier les plaisirs de table."
+ ],
+ "conseils": [
+  "Presque tous les lieux sont désignés en persan : montrez leur nom écrit en alphabet persan à votre interlocuteur plutôt que de compter sur une traduction.",
+  "Les parcs sont très nombreux ; choisissez-en quelques-uns et prenez le temps de les explorer plutôt que de tous les parcourir.",
+  "Certains lieux sont signalés comme « Jardin » et d'autres comme « Parc » : les premiers se prêtent davantage à une pause calme sous les arbres.",
+  "Les cafés et restaurants sont nombreux ; alternez les pizzerias, les fast-foods et les restaurants persans pour goûter à des registres différents.",
+  "Les données disponibles ne mentionnent ni horaires ni adresses précises : vérifiez-les sur place avant de vous déplacer.",
+  "Les tarifs ne figurent pas dans les informations disponibles ; renseignez-vous sur place avant de commander ou de réserver.",
+  "En période chaude, les parcs constituent une bonne pause pour se mettre à l'abri de la chaleur de l'après-midi.",
+  "Au moment de la saison des pluies, pensez à un parapluie ou à un imperméable, surtout en octobre et novembre."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans vêtements chauds : en janvier, la température maximale moyenne est de -1,6 °C.",
+  "Visiter en plein été à midi sans eau ni pause à l'ombre, alors que la température maximale moyenne atteint près de 27 °C en juillet.",
+  "Partir en octobre ou novembre sans protection contre la pluie, les mois les plus arrosés.",
+  "Compter sur des noms en français : la plupart des lieux ne sont indiqués qu'en persan.",
+  "Planifier une visite sans vérifier au préalable les horaires d'ouverture, qui ne figurent pas dans les données."
+ ],
+ "quand_partir": "Les normales indiquent des hivers froids, avec des températures maximales négatives en janvier et des précipitations abondantes de novembre à mars. Mai et juin sont les mois les plus agréables, avec des températures maximales de 17,9 °C puis 24,2 °C et des précipitations faibles, de 17 mm puis 12 mm. Les mois de juillet et d'août sont chauds et peu pluvieux, avec des maximales moyennes autour de 26 à 27 °C.",
+ "un_jour": [
+  "Matin : commencer par le « پارک شهرداری » (parc) pour une promenade tranquille.",
+  "Fin de matinée : rejoindre le « پارک منظریه » (parc) et profiter de la vue sur le paysage.",
+  "Déjeuner : goûter au « کباب ساطوری بناب آیلار » (kebab) ou au « حسین سمبوسه » (cuisine persane).",
+  "Après-midi : prendre le temps dans le « باغ آقایی » (jardin), un lieu propice au repos.",
+  "Fin de journée : une glace au « لبنیات وبستنی عمو امین » ou un café au « کافه تیام »."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourir les parcs « پارک زیتون », « پارک هنر » et « پارک کاج », en ponctuant la journée par des pauses à l'ombre.",
+  "Jour 2 : visiter les jardins « باغ ویلای ارمغان » et « باغ تالار سرو », puis faire une pause au « کافه دژاوو » ou à la « قهوه فیسا ».",
+  "Jour 3 : déjeuner au « رستوران سنتی ایساتیس » ou au « رستوران کوهسنگی », dîner au « رستوران آقا بزرگ » ou à la « پیتزا فرهاد », et prendre le temps de regarder les monts Elbourz qui bordent la ville."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, qui aime flâner dans les parcs, goûter une cuisine simple et découvrir une ville iranienne loin des itinéraires les plus fréquentés.",
+ "date": "2026-12-19T03:09:22Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Haïssyn est une petite ville de l'oblast de Vinnytsia, centre administratif de son raïon, où se lisent une histoire marquée par une forte présence juive au XIXe siècle et une mémoire civile et militaire bien visible. Loin des circuits habituels, elle se parcourt sans hâte et se découvre à travers ses monuments, ses mémoriaux et ses cafés.",
+ "pourquoi": [
+  "Une ville peu fréquentée, dont l'histoire est documentée : fondée vers 1600, dotée de privilèges urbains en 1744 selon le droit de Magdebourg, elle devient chef-lieu d'ouïezd en 1795.",
+  "Un passé industriel et communautaire perceptible : au recensement de 1897, elle comptait 9 367 habitants, dont 55,5 % de juifs, et neuf établissements industriels.",
+  "Une concentration de monuments variés, des hommages civils aux mémoriaux de véhicules et d'avion (GAZ-51, ZiS-3, MiG-15), qui racontent la mémoire locale du XXe siècle.",
+  "Des prix nettement plus bas qu'en France : l'indice fourni (0,405, la France servant de référence à 1) situe le niveau des prix à environ 40 % du niveau français."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en ukrainien, en cyrillique : notez-les dans cette graphie pour les retrouver sur une carte ou pour demander votre chemin.",
+  "La ville porte deux noms, Гайсин en ukrainien et Гайсин en russe, transcrits ici Haïssyn ; attendez-vous à une ville où l'on peut se faire comprendre en ukrainien ou en russe.",
+  "Le parc Bohdan Khmelnytsky est le lieu idéal pour commencer votre visite et observer la vie locale.",
+  "Pour une pause, les cafés cités ne manquent pas : Едельвейс, Твоя кава, Zefirka, gUys in cUp ou Food Mix offrent des options variées.",
+  "Pour manger vite, le kebab Döner Маркет et le Шаурмен sont des adresses de restauration rapide repérées.",
+  "Vérifiez la situation sécuritaire auprès des recommandations officielles de votre pays avant tout départ, et renseignez-vous sur les conditions d'accès.",
+  "La 59e brigade motorisée est stationnée dans la ville depuis 2014 : restez discret près des installations militaires et ne photographiez pas les sites de ce type.",
+  "En hiver, les maxima tombent autour de -2 °C ; prévoyez des vêtements chauds et des chaussures adaptées aux trottoirs.",
+  "En juin, la pluie atteint 81 mm en moyenne : emportez un imperméable si vous voyagez en début d'été.",
+  "Les mémoriaux civils et de liquidateurs de Tchernobyl sont des lieux de recueillement : adoptez une tenue et un comportement respectueux."
+ ],
+ "a_eviter": [
+  "Visiter en plein hiver sans équipement adapté, alors que les températures moyennes restent négatives en janvier et février.",
+  "Partir sans avoir consulté les recommandations de sécurité officielles, ni préparé un plan de repli.",
+  "Photographier les installations militaires ou s'attarder près des sites liés à la brigade stationnée sur place.",
+  "Supposer les horaires d'ouverture des cafés, musées ou monuments : ces informations n'ont pas été vérifiées et peuvent changer.",
+  "Confondre les noms de lieux et de cafés en cyrillique, ce qui complique les recherches et les demandes d'orientation."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maxima moyens d'environ 27,5 °C et 27,7 °C, mais juin est aussi le mois le plus pluvieux, avec 81 mm. Mai (20,7 °C, 60 mm) et septembre (21,4 °C, 51 mm) offrent des températures douces pour marcher en ville. Janvier et février restent froids, avec des maxima proches de -2 °C.",
+ "un_jour": [
+  "Commencer par le Parc de la culture et du repos Bohdan Khmelnytsky, pour une première promenade au calme.",
+  "Voir les monuments à Taras Chevtchenko, à Bohdan Khmelnytsky et le monument de la Vache, qui rythment les déplacements dans la ville.",
+  "Visiter le mémorial militaire avec le GAZ-51, le ZiS-3 et le MiG-15, puis le monument aux civils fusillés.",
+  "Découvrir l'histoire locale au Musée d'histoire locale, en fin de matinée ou d'après-midi.",
+  "Faire une pause au café Едельвейс ou Твоя кава, puis terminer la soirée au pub Пивний Живі."
+ ],
+ "trois_jours": [
+  "jour 1 : parc Bohdan Khmelnytsky, monuments à Taras Chevtchenko et à Bohdan Khmelnytsky, déjeuner au café Едем, puis flânerie autour du monument de la Vache.",
+  "jour 2 : mémorial militaire (GAZ-51, ZiS-3, MiG-15), monument aux civils fusillés, mémorial aux liquidateurs de Tchernobyl, puis soirée au café Рандеву.",
+  "jour 3 : Musée d'histoire locale, mémorial à la Centurie céleste (Небесній Сотні), pause au café Смаколик et temps libre pour découvrir les autres cafés, dont Food Mix ou Супутник."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire du XXe siècle et de villes peu touristiques, à l'aise pour s'organiser en autonomie et pour se renseigner en amont sur la situation sécuritaire.",
+ "date": "2026-12-09T18:36:59Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,37 @@
+{
+ "accroche": "Nithari est une ville indienne d'un peu plus de 50 000 habitants. Les informations disponibles ne décrivent que quelques adresses où se restaurer, de la pause café à la cantine, ce qui suffit à composer une halte gourmande.",
+ "pourquoi": [
+  "Vous y trouverez une offre de restauration variée, des cafés aux cantines en passant par la restauration rapide.",
+  "Cafe Masti permet une pause café dans la journée.",
+  "Les cantines Nescafe et Amul offrent un format simple pour manger sur le pouce.",
+  "Good Food Kitchen et Tadka cafe complètent l'éventail des options de restauration rapide."
+ ],
+ "conseils": [
+  "Commencez par Cafe Masti pour une première pause café et un repérage du quartier.",
+  "Les cantines Nescafe et Amul sont le bon choix si vous cherchez un repas simple et rapide.",
+  "Good Food Kitchen et Tadka cafe, classés en restauration rapide, conviennent si votre emploi du temps est serré.",
+  "Les horaires d'ouverture et les prix ne figurant pas dans les données disponibles, vérifiez-les sur place avant de vous déplacer.",
+  "Alternez entre cafés et cantines pour goûter à différents types d'établissements en peu de temps.",
+  "Demandez sur place les spécialités du jour, les cantines changeant souvent leur offre."
+ ],
+ "a_eviter": [
+  "Organiser votre séjour autour de sites touristiques : aucun lieu de visite n'est répertorié dans les informations disponibles.",
+  "Vous fier à des horaires ou des tarifs supposés : ces données manquent et doivent être confirmées sur place.",
+  "Enchaîner les repas sans pause : le choix de cafés et de cantines se prête mieux à des haltes espacées."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour Nithari, je ne peux donc pas recommander une saison en m'appuyant sur des données. Renseignez-vous sur les conditions météorologiques locales avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : pause café à Cafe Masti.",
+  "Midi : repas rapide à la Nescafe canteen ou à l'Amul Canteen.",
+  "Après-midi : halte à Tadka cafe.",
+  "Soir : repas à Good Food Kitchen, en restauration rapide."
+ ],
+ "trois_jours": [
+  "jour 1 : pause café à Cafe Masti, puis repas à la Nescafe canteen.",
+  "jour 2 : repas à l'Amul Canteen, puis halte à Tadka cafe.",
+  "jour 3 : repas à Good Food Kitchen, puis retour sur l'adresse qui vous a le plus plu."
+ ],
+ "pour_qui": "Le voyageur de passage qui aime découvrir une ville par sa table, avec des adresses simples et sans attente d'un programme de grands sites touristiques.",
+ "date": "2026-12-18T21:20:35Z",
+ "modele": "claude-haiku-5-5"
+}

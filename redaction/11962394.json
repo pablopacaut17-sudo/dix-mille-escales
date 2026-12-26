@@ -1,0 +1,39 @@
+{
+ "accroche": "Ces faits ne décrivent pas une seule ville de façon cohérente : Belém est annoncée au Brésil, mais la plupart des lieux et adresses cités (Mooca, Tatuapé, Brás, Museu da Imigração do Estado de São Paulo) appartiennent à São Paulo, et la population indiquée (55 785) ne correspond pas à Belém. Ce guide ne peut donc pas être rédigé avec fiabilité avant vérification des données.",
+ "pourquoi": [
+  "Les données climatiques et tarifaires fournies sont exploitables, car elles semblent propres à une seule ville et se rapportent à Belém.",
+  "Le niveau de prix indiqué, environ 60 % du niveau français, donne une idée du budget restauration à prévoir.",
+  "La liste de restaurants fournie propose une grande variété de cuisines régionales, portugaises, arabes et de pizzerias.",
+  "Plusieurs musées et parcs figurent dans la liste, ce qui permet de prévoir des visites variées une fois leur localisation confirmée."
+ ],
+ "conseils": [
+  "Avant de réserver quoi que ce soit, vérifiez dans une source officielle que les lieux cités se trouvent bien à Belém (Pará) et non à São Paulo.",
+  "Le chiffre de population (55 785 habitants) est très inférieur à celui de Belém ; confirmez-le auprès d'une source démographique récente avant de le citer.",
+  "Les noms de quartiers Mooca, Tatuapé et Brás renvoient à São Paulo : si vous visez Belém, ne les utilisez pas comme repères pour vos déplacements.",
+  "Les mois les plus pluvieux, de décembre à mars selon les normales fournies, demandent de prévoir des vêtements imperméables et de caler vos visites en plein air sur les mois plus secs.",
+  "Pour manger, les noms de restaurants fournis sont utiles mais leurs adresses et horaires ne figurent pas dans les données : vérifiez-les sur place ou en ligne.",
+  "Les restaurants signalés comme pizzerias ou burgers sont nombreux ; si vous cherchez la cuisine locale, privilégiez ceux notés « régionale » ou « caseira ».",
+  "Les parcs et musées listés ne sont pas accompagnés d'horaires ni de tarifs : prévoyez de les consulter avant votre visite.",
+  "Pour les déplacements, aucune information sur les transports n'est fournie : renseignez-vous localement avant de partir."
+ ],
+ "a_eviter": [
+  "Partir sur la foi de ce guide sans avoir vérifié la localisation des lieux, qui semble mêler Belém et São Paulo.",
+  "Planifier une visite en plein air pendant les mois de décembre à mars sans prévoir de solution en cas de pluie.",
+  "Compter sur des horaires ou des tarifs non vérifiés pour les musées et restaurants cités."
+ ],
+ "quand_partir": "Selon les normales fournies, les mois de mai à septembre sont les plus secs, avec 19 à 39 mm de pluie et 3 à 7 jours de pluie par mois, et des températures maximales autour de 22 à 24 °C. Les mois de décembre à mars sont les plus pluvieux (136 à 243 mm) et les plus chauds, avec des maximales de 27 °C environ.",
+ "un_jour": [
+  "Commencez par le Museu dos Transportes Públicos Gaetano Ferolla, puis le Catavento Cultural e Educacional (à confirmer : ces deux musées pourraient ne pas se trouver dans la même ville).",
+  "Poursuivez par une pause dans le Parque do Belém ou la Praça Vicente Matheus, selon leur emplacement réel.",
+  "Déjeunez à la Hospedaria ou au Restaurante Girassol, deux adresses de cuisine régionale.",
+  "Terminez l'après-midi au Museu da Imigração do Estado de São Paulo, si vous êtes bien à São Paulo."
+ ],
+ "trois_jours": [
+  "jour 1 : Visite du Museu dos Transportes Públicos Gaetano Ferolla et du Catavento Cultural e Educacional, puis dîner au Espetinho ou au Novo Azul (cuisine régionale).",
+  "jour 2 : Promenade au Parque Piqueri et au Parque do Belém, déjeuner au Brás Grill ou à la Estância Caipira (buffet régional, mineira), et fin de journée à la Praça Vicente Matheus.",
+  "jour 3 : Visite du Museu da Imigração do Estado de São Paulo, déjeuner à la Casa Santos (cuisine portugaise et régionale), et soirée au Sextou (bar, café)."
+ ],
+ "pour_qui": "Ce guide conviendra surtout à un voyageur qui aime les musées et les parcs et qui vérifiera lui-même les informations avant de partir.",
+ "date": "2026-12-09T11:56:20Z",
+ "modele": "claude-haiku-5-5"
+}

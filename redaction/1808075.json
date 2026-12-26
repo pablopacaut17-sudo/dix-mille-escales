@@ -1,0 +1,41 @@
+{
+ "accroche": "Honglu est une petite ville chinoise d'environ 21 600 habitants, qui se parcourt à un rythme calme, loin de l'agitation des grandes agglomérations. Son climat très contrasté et ses prix nettement inférieurs à ceux de la France en font une étape à prendre le temps de découvrir.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 21 600 habitants, où l'on peut circuler sans la densité des grandes métropoles chinoises.",
+  "Un niveau de prix bien inférieur à celui de la France : selon l'indicateur disponible, il atteint environ 62 % du niveau français.",
+  "Des hivers doux et secs, avec une température maximale moyenne d'environ 11 °C en janvier et des pluies limitées à 23 mm.",
+  "Des étés chauds, avec des maximales moyennes dépassant 30 °C de juin à août, pour les voyageurs qui apprécient la chaleur."
+ ],
+ "conseils": [
+  "Privilégiez la fin de l'été ou l'automne si vous souhaitez éviter à la fois la chaleur et les pluies les plus fortes.",
+  "Emportez un vêtement imperméable ou un parapluie pour la période de juin, le mois le plus arrosé avec environ 187 mm de pluie en moyenne.",
+  "Prévoyez des vêtements légers pour l'été, car les maximales moyennes de juillet et août avoisinent ou dépassent 32 °C.",
+  "Ajoutez une veste chaude dans vos bagages pour les mois de décembre à février, où les maximales moyennes restent autour de 11 à 15 °C.",
+  "Votre budget peut être plus léger qu'en France : le niveau de prix est en moyenne plus bas, ce qui vous laisse de la marge pour les repas et l'hébergement.",
+  "Vérifiez avant le départ les hébergements, les transports et les horaires, car ces informations ne figurent pas dans les données dont nous disposons et peuvent avoir changé.",
+  "Faites écrire le nom de votre hébergement et de votre destination en caractères chinois, pour pouvoir les montrer aux chauffeurs de taxi et aux personnes que vous croiserez.",
+  "Téléchargez une carte hors ligne et un traducteur avant de partir, par précaution, afin de ne pas dépendre d'une connexion en route.",
+  "Prévoyez de la monnaie locale pour vos premières dépenses, en particulier dans les petits commerces et les établissements modestes."
+ ],
+ "a_eviter": [
+  "Arriver en plein été sans préparer la chaleur : juillet et août affichent les maximales moyennes les plus élevées de l'année.",
+  "Sous-estimer les pluies de juin, mois le plus arrosé, et ne rien prévoir de couvert pour les journées humides.",
+  "Partir sans aucun repère en chinois : dans une ville de cette taille, mieux vaut préparer quelques mots ou une aide écrite.",
+  "Organiser une journée entière en extérieur pendant les heures les plus chaudes de l'été, en particulier l'après-midi."
+ ],
+ "quand_partir": "Les normales suggèrent que la fin de l'été et l'automne offrent un bon compromis : en novembre, la maximale moyenne est d'environ 18 °C pour 40 mm de pluie, et en octobre d'environ 23 °C pour 90 mm. Le printemps, notamment en mars, reste également envisageable, avec une maximale moyenne d'environ 20 °C. De juin à août, les pluies sont les plus fortes et les températures dépassent 30 °C, ce qui demande davantage de préparation.",
+ "un_jour": [
+  "Matinée : parcourir les rues du centre-ville à pied pour prendre la mesure de la ville et de son rythme, avant que la chaleur ne monte en été.",
+  "Midi : déjeuner dans un établissement local, où les prix sont en moyenne plus modérés qu'en France.",
+  "Après-midi : profiter d'un espace ouvert ou d'un temps de repos à l'ombre si vous êtes là entre mai et septembre, périodes les plus chaudes.",
+  "Fin de journée : revenir à pied ou par les transports locaux, en vérifiant leurs horaires sur place avant de partir."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation à l'hébergement et première promenade à pied dans le centre-ville pour repérer les quartiers.",
+  "Jour 2 : journée consacrée à la découverte des rues et des marchés de proximité, en profitant des matinées fraîches pendant la saison chaude.",
+  "Jour 3 : journée libre pour flâner, faire des achats à petits prix et prendre le temps de se reposer avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec l'imprévu et la barrière de la langue, qui cherche une ville modeste et peu coûteuse plutôt qu'une destination aux visites organisées.",
+ "date": "2026-12-09T23:15:18Z",
+ "modele": "claude-haiku-5-5"
+}

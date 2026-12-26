@@ -1,0 +1,43 @@
+{
+ "accroche": "Villa Ortúzar est l'un des quarante-huit quartiers de Buenos Aires. Entre galeries, musées aux thèmes très variés et cafés où s'attarder, c'est un quartier à parcourir à pied, sans hâte.",
+ "pourquoi": [
+  "Les musées y couvrent des sujets très différents, de l'art espagnol à la photographie, en passant par l'histoire, l'accordéon et le football.",
+  "La scène des galeries d'art est représentée, avec notamment la galerie Ruth Benzacar.",
+  "L'offre de cafés et de salons de thé est variée, de Starbucks à Tea Connection, en passant par des adresses plus locales comme Club Milanesa.",
+  "La cuisine est diversifiée : pizzerias, cuisine japonaise chez Nobiru, milanesas et picadas au Club Milanesa.",
+  "Selon l'indicateur de prix fourni, le niveau des prix est d'environ 60 % de celui de la France, ce qui rend les repas et les cafés plus abordables."
+ ],
+ "conseils": [
+  "Combinez musées et cafés dans une même demi-journée pour ne pas multiplier les allers-retours entre les lieux.",
+  "Café Martínez revient très souvent dans la sélection de cafés : c'est une adresse pratique pour une pause entre deux visites, mais alternez avec un salon de thé comme Tea Connection.",
+  "Pour un repas argentin simple, Club Milanesa propose milanesas, picadas et sandwichs.",
+  "Si vous voulez sortir de la cuisine locale, Nobiru propose une cuisine japonaise et La Farola de Urquiza une carte internationale.",
+  "Les horaires et les tarifs des musées ne figurent pas dans les données disponibles : vérifiez-les auprès de chaque lieu avant de partir.",
+  "Au vu du niveau de prix, prévoyez un budget confortable pour les repas et les cafés, sans craindre un surcoût par rapport à la France.",
+  "Regroupez les musées à thème historique, comme le Museo Ana Frank et le Museo Histórico Sarmiento, dans une même matinée.",
+  "Si le football vous intéresse, El Templo del Fútbol figure parmi les musées recensés et mérite une place dans votre itinéraire.",
+  "En mars, le mois le plus arrosé, emportez un parapluie et gardez une alternative couverte pour votre programme.",
+  "En juin et juillet, emportez un vêtement chaud : les températures maximales moyennes tournent autour de 14 °C."
+ ],
+ "a_eviter": [
+  "Partir en mars sans prévoir d'alternative : c'est le mois le plus pluvieux, avec 191 mm de pluie en moyenne et 10 jours de pluie.",
+  "Sous-estimer le froid de l'hiver austral : en juin et juillet, les maximales moyennes restent autour de 14 °C.",
+  "Enchaîner les cafés sans varier : mieux vaut alterner entre des chaînes comme Starbucks, des salons de thé et des adresses plus locales.",
+  "Compter sur des horaires sans les vérifier : ils ne figurent pas dans les données disponibles, et les musées peuvent avoir des jours de fermeture."
+ ],
+ "quand_partir": "Les mois les plus doux vont de novembre à février, avec des maximales moyennes de 25 à 29 °C, janvier étant le plus chaud. Les mois les plus frais, de mai à août, affichent des maximales autour de 14 à 17 °C, et juin et juillet sont aussi les mois les plus secs (27 et 42 mm). Mars concentre les pluies les plus fortes de l'année.",
+ "un_jour": [
+  "Matinée : visite du Museo de Arte Español Enrique Larreta, puis du Museo Casa de Yrurtia.",
+  "Déjeuner : Club Milanesa pour des milanesas et des picadas, ou La Farola de Urquiza pour une carte internationale.",
+  "Après-midi : galerie Ruth Benzacar, puis Museo Fotográfico Simik.",
+  "Fin de journée : pause à Tea Connection ou au Café Martínez."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Museo Ana Frank et au Museo Histórico Sarmiento, déjeuner à Torino Norte pour une pizza, après-midi au Museo Nacional del Hombre.",
+  "jour 2 : galerie Ruth Benzacar et Museo de Arte Español Enrique Larreta le matin, Museo Casa de Yrurtia dans l'après-midi, puis El Templo del Fútbol, avec un dîner à Nobiru.",
+  "jour 3 : Museo Anconetani del Acordeón et Museo Fotográfico Simik, pause au Caffe Nascosto, dîner à Accademia Della Pizza ou à El Imperio de la Pizza."
+ ],
+ "pour_qui": "Le voyageur curieux de musées variés, de galeries et de cafés, qui préfère flâner à pied dans un quartier de Buenos Aires plutôt que de multiplier les grands sites.",
+ "date": "2026-12-09T22:52:52Z",
+ "modele": "claude-haiku-5-5"
+}

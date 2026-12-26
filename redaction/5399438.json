@@ -1,0 +1,42 @@
+{
+ "accroche": "Studio City est un quartier de Los Angeles, niché dans la vallée de San Fernando, où l'on passe des studios de télévision aux canyons boisés en quelques minutes. Entre parcs, belvédères et cafés, c'est une adresse qui se découvre à pied et à petite allure.",
+ "pourquoi": [
+  "Le quartier porte ce nom depuis les années 1920 et reste lié au cinéma et à la télévision : les anciens studios de Mack Sennett sont aujourd'hui utilisés par CBS.",
+  "Plusieurs séries y ont été tournées, dont Malcolm, dont la maison se trouvait au 12334 Cantura Street.",
+  "Les réserves naturelles, comme Fryman Canyon Park, Coldwater Canyon Park ou Wilacre Park, offrent des balades en milieu sauvage à quelques pas des rues résidentielles.",
+  "Les belvédères (Dead Man Overlook, Autry Overlook, Barbara Fine Overlook, Nancy Hoover Pohl Overlook) permettent de prendre de la hauteur sur la vallée.",
+  "La Los Angeles River traverse le quartier avec ses allées piétonnes, idéales pour une promenade plus tranquille."
+ ],
+ "conseils": [
+  "Pour une première approche, commencez par Fryman Canyon Park, qui se trouve dans le quartier et combine nature et vues.",
+  "Le centre commercial Ventura/Laurel Canyon est un bon point de repère pour se restaurer ou se ravitailler avant une balade.",
+  "Les cafés sont nombreux dans le quartier (Blue Bottle Coffee, Phil'z Coffee, M Street Coffee, entre autres) : profitez-en pour alterner pauses et déambulations.",
+  "Pour un déjeuner plus posé, Seoul Bistro (coréenne) et Gokoku Vegetarian Ramen Shop (japonaise, végétarienne) figurent parmi les adresses à considérer.",
+  "Les parcs de quartier, comme Valley Village Park, North Hollywood Park ou Studio City Recreation Center, conviennent bien à une pause à l'ombre.",
+  "Le quartier est résidentiel : lorsque vous passez devant une maison de série télévisée, restez discret et respectueux des habitants.",
+  "Prévoyez un budget un peu plus élevé qu'en France : d'après l'indice fourni, les prix sont environ 30 % supérieurs à ceux pratiqués en France.",
+  "Les amateurs de lecture trouveront une adresse à Barnes & Noble, et les amateurs d'art pourront flâner sur le Radford Art Walk."
+ ],
+ "a_eviter": [
+  "Partir en pleine journée en plein été : en août, les températures moyennes maximales atteignent 32 °C, et la marche dans les canyons devient vite éprouvante.",
+  "Venir en hiver sans prévoir la pluie : décembre et février sont les mois les plus arrosés, avec respectivement 134 mm et 110 mm de précipitations en moyenne.",
+  "Supposer que tout sera bon marché : l'indice de prix est supérieur d'environ 30 % à celui de la France.",
+  "Se rendre à la maison de Malcolm comme à un site touristique : c'est une habitation privée, et il vaut mieux la regarder de la rue sans gêner les riverains.",
+  "Vouloir tout voir en une seule journée : les réserves naturelles et les belvédères demandent du temps et répartis sur plusieurs secteurs."
+ ],
+ "quand_partir": "Les mois les plus secs vont d'avril à octobre, avec seulement 1 à 2 jours de pluie par mois en moyenne pendant cette période. Mai et juin offrent des maximales modérées, autour de 25 à 28 °C, tandis que juillet et août sont les plus chauds, avec jusqu'à 32 °C. De novembre à mars, les pluies sont plus fréquentes, surtout en décembre et février.",
+ "un_jour": [
+  "Matin : marche à Fryman Canyon Park, puis montée vers l'un des belvédères, comme Dead Man Overlook.",
+  "Midi : déjeuner à Mendocino Farms ou Tendergreens, puis passage par le centre commercial Ventura/Laurel Canyon.",
+  "Après-midi : balade le long de la Los Angeles River et pause au Studio City Recreation Center ou à Valley Village Park.",
+  "Fin de journée : café à Blue Bottle Coffee ou Phil'z Coffee, puis dîner au Pitfire Artisan Pizza."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des canyons avec Fryman Canyon Park, Coldwater Canyon Park et Wilacre Park, puis déjeuner au Laurel Tavern ou au Hugo's.",
+  "Jour 2 : tour des belvédères (Autry Overlook, Barbara Fine Overlook, Nancy Hoover Pohl Overlook), suivi d'une pause au Joyce Lipkis Garden et d'un dîner chez Seoul Bistro.",
+  "Jour 3 : promenade le long de la Los Angeles River, visite du Radford Art Walk et de l'Amelia Earhart Memorial, puis une halte à Barnes & Noble avant le dîner au Original Thai (Noho) Restaurant."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment marcher dans la nature, prendre de la hauteur sur les paysages et découvrir un Los Angeles plus résidentiel, loin du tourisme de masse.",
+ "date": "2026-12-09T16:25:00Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Cầu Giấy est un district urbain de la province de Hanoï, dans le delta du Fleuve Rouge, où se succèdent musées, pagodes et cafés. C'est une base calme et bien desservie pour explorer la capitale vietnamienne à son rythme.",
+ "pourquoi": [
+  "Le district concentre un nombre inhabituel de musées, du Musée Ho Chi Minh au Musée de Hanoï, en passant par le Musée d'Ethnologie du Viêt Nam et le Musée des beaux-arts du Viêt Nam.",
+  "L'histoire récente du pays y est très présente, avec la Prison Hoa Lo et le Mausolée de Hô Chi Minh, ainsi que le Musée Chiến thắng B52.",
+  "Les lieux de culte offrent une belle diversité, de la Pagode Môt Côt à la Chùa Trấn Quốc, en passant par le Đền Quán Thánh et la Thánh đường Hồi giáo Al-Noor.",
+  "Les amateurs de galeries et de livres trouveront de quoi occuper un après-midi, avec la Lunet Art Galerie, la Nguyen Art Gallery et la Rue des livres.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni le situe à 0,378 fois le niveau français, ce qui rend les journées de visite particulièrement abordables."
+ ],
+ "conseils": [
+  "Pour les sites historiques, comme le Mausolée de Hô Chi Minh ou la Cité impériale de Thang Long, vérifiez les horaires d'ouverture sur place ou auprès de la structure, car ils peuvent changer.",
+  "Regroupez vos visites par thème : les musées militaires (Musée de la Chiến thắng B52, Musée de la Force aérienne et aviation, Musée des chars) sont proches les uns des autres dans le district.",
+  "Prévoyez une pause café au cours de la journée : le district compte de nombreux cafés, de Highlands Coffee à Cà Phê Cốt Dừa Cô Hạnh, qui réussissent bien le café glacé et les desserts.",
+  "Pour un déjeuner local, Phở Gia Truyền propose une cuisine vietnamienne régionale, simple et rapide, idéale entre deux visites.",
+  "Le Lotte Skywalk offre une vue sur la ville : c'est une bonne option pour terminer la journée, en vérifiant en amont les conditions de visite.",
+  "Les jardins et parcs, comme le Parc Gò Đống Đa ou le Đầm Đông, sont des pauses agréables pour se reposer entre deux musées, en particulier en saison fraîche.",
+  "Le Musée Ho Chi Minh et le Mausolée se visitent dans le même secteur : organisez-les dans la même demi-journée pour limiter les déplacements.",
+  "Le niveau de prix étant modéré, n'hésitez pas à essayer plusieurs adresses de café et de restauration rapide plutôt que de vous limiter à une seule."
+ ],
+ "a_eviter": [
+  "Visiter le district en pleine saison des pluies, de juin à septembre, quand les cumuls mensuels dépassent 300 mm et que l'on compte jusqu'à 25 jours de pluie.",
+  "Prévoir une visite dense en plein après-midi de juillet ou d'août, quand les températures maximales moyennes atteignent 32 à 33 °C.",
+  "Enchaîner trop de musées dans la même journée : la concentration de sites historiques demande du temps pour être appréciée.",
+  "Négliger les lieux de culte en tenue trop légère : respectez les usages des pagodes et des temples, qui restent des lieux de recueillement.",
+  "Se fier uniquement à une carte pour estimer les distances entre les sites : vérifiez les trajets à l'avance pour bien organiser vos journées."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux de la saison fraîche et sèche : en décembre, la pluie moyenne n'est que de 18 mm pour 5 jours de pluie, avec des maximales autour de 22 °C, et janvier offre des conditions similaires. Novembre, avec 26,5 °C et 57 mm de pluie, reste également confortable. La période de juin à septembre, avec des maximales de 32 à 33 °C et les plus fortes pluies de l'année, est la moins favorable pour les visites à pied.",
+ "un_jour": [
+  "Matin : visite du Musée Ho Chi Minh, puis du Mausolée de Hô Chi Minh, dans le même secteur.",
+  "Midi : déjeuner au Phở Gia Truyền, cuisine vietnamienne régionale simple et rapide.",
+  "Début d'après-midi : découverte de la Prison Hoa Lo et du Musée de Hanoï.",
+  "Fin d'après-midi : pause dans le Parc Gò Đống Đa ou au Đầm Đông, puis café au Highlands Coffee ou à Cà Phê Cốt Dừa Cô Hạnh.",
+  "Soirée : dîner au NYC Pizza ou au Nhà Hàng King BBQ, selon l'envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Musée Ho Chi Minh et au Mausolée de Hô Chi Minh, puis Prison Hoa Lo et Musée de Hanoï, avec déjeuner au Phở Gia Truyền.",
+  "Jour 2 : Musée d'Ethnologie du Viêt Nam et Musée des beaux-arts du Viêt Nam, suivis d'une pause à la Lunet Art Galerie ou à la Nguyen Art Gallery, puis la Rue des livres et le Parc Gò Đống Đa.",
+  "Jour 3 : Cité impériale de Thang Long, Đền Quán Thánh, Chùa Trấn Quốc et Đình Ngọc Hà, avec un déjeuner au Nhà Hàng Chay Cực Lạc et une fin de journée au Lotte Skywalk."
+ ],
+ "pour_qui": "Ce district s'adresse surtout aux voyageurs curieux d'histoire et de musées, qui apprécient les visites tranquilles, les cafés et les pauses dans les parcs, et qui cherchent un budget modéré.",
+ "date": "2026-12-19T02:41:24Z",
+ "modele": "claude-haiku-5-5"
+}

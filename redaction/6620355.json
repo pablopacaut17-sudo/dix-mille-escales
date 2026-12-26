@@ -1,0 +1,44 @@
+{
+ "accroche": "Bowthorpe est un village britannique d'environ 20 000 habitants, où les parcs, les jardins et les réserves naturelles occupent une place centrale. Entre deux promenades le long des marais, on peut aussi pousser la porte d'une galerie, d'un musée scientifique ou visiter les ruines d'une église.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux : parcs, jardins communautaires et réserves naturelles comme Sweet Briar Marsh, Bowthorpe Marsh ou Wensum Local Nature Reserve.",
+  "Le Sainsbury Museum and Art Centre et l'Explorazone Science Discovery Lab offrent une alternative culturelle et scientifique à la promenade en plein air.",
+  "Les ruines de Saint Michael and All Angels et le belvédère The Prospect ajoutent une dimension patrimoniale et panoramique au séjour.",
+  "Le cadre est celui d'un village calme, adapté à un voyage sans programme chargé.",
+  "La variété des lieux de restauration, des pubs aux restaurants chinois, permet de manger sans se contraindre à un seul type de cuisine."
+ ],
+ "conseils": [
+  "Prévoyez un budget un peu plus élevé qu'en France : selon l'indice fourni, le niveau des prix est d'environ 16 % supérieur à celui de la France.",
+  "La liste des lieux contient des doublons : Sweet Briar Marsh apparaît deux fois et Garden of Remembrance est signalé comme mémorial et comme jardin. Vérifiez l'adresse exacte avant de vous déplacer.",
+  "Plusieurs parcs portent le nom Hampden View (Park, Activity Park, Play Park, Junior Park, Square) : ils sont regroupés dans le même secteur, ce qui permet de les enchaîner facilement.",
+  "Pour un repas plus local, privilégiez les pubs comme The Cherry Tree, The Norkie, The Bush ou The Harte of Costessey, ou le Clocktower pour sa cuisine régionale.",
+  "Les restaurants de restauration rapide sont nombreux (Dellacasa, Friends Take Away, Avenue Fish, Chicken & Pizza Place) si vous avez besoin d'un repas rapide entre deux visites.",
+  "Pour un café, le Sportscafé et le Starbucks figurent parmi les options proposées.",
+  "Les horaires et tarifs des musées, de la galerie et des sites ne figurent pas dans mes données : renseignez-vous sur place ou sur leurs canaux officiels avant de partir.",
+  "Dans les réserves et les marais, prévoyez des chaussures adaptées et un imperméable, les pluies étant fréquentes toute l'année.",
+  "Les parcs et les jardins se visitent facilement à pied ; emportez de quoi pique-niquer si vous souhaitez passer la journée en extérieur."
+ ],
+ "a_eviter": [
+  "Se fier à la liste sans vérifier les doublons, notamment pour Sweet Briar Marsh et Garden of Remembrance.",
+  "Compter sur un budget identique à celui de la France, les prix étant environ 16 % plus élevés.",
+  "Venir sans imperméable : les précipitations mensuelles atteignent 50 à 70 mm la plupart du temps.",
+  "Limiter ses repas aux enseignes de restauration rapide alors que pubs et restaurants régionaux sont aussi proposés.",
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et de la galerie, que je ne peux pas vous indiquer."
+ ],
+ "quand_partir": "Les mois les plus doux sont juillet et août, avec des maximales autour de 21 à 22 °C, tandis que janvier est le mois le plus froid (6,5 °C en moyenne maximale). Avril est le mois le plus sec (38 mm de pluie), alors que juillet et octobre sont parmi les plus arrosés (72 mm chacun), ce qui rend le printemps et le début de l'été particulièrement agréables pour les parcs et les réserves.",
+ "un_jour": [
+  "Matinée à la galerie Sainsbury Museum and Art Centre, puis visite de l'Explorazone Science Discovery Lab.",
+  "Promenade dans la réserve Sweet Briar Marsh, en prenant le temps d'observer les marais.",
+  "Déjeuner au pub The Cherry Tree ou au Clocktower pour goûter à la cuisine locale.",
+  "Après-midi aux ruines de Saint Michael and All Angels, puis halte au belvédère The Prospect.",
+  "Fin de journée dans un parc, par exemple Earlham Park ou Bowthorpe Park."
+ ],
+ "trois_jours": [
+  "jour 1 : Journée consacrée aux musées et à l'art : Sainsbury Museum and Art Centre, Explorazone Science Discovery Lab, puis Crafts and Gifts et Saint Michael's Cottage Crafts pour découvrir l'artisanat local.",
+  "jour 2 : Journée nature : Bowthorpe Marsh, Sweet Briar Marsh et Wensum Local Nature Reserve, avec une pause au Garden of Remembrance et un dîner au Norkie.",
+  "jour 3 : Journée parcs et jardins : Earlham Park, The Woodlands Park, Sycamore Crescent Wood, Dutch Garden et Marlpit Community Garden, avant de finir au Norfolk Showground."
+ ],
+ "pour_qui": "Ce village conviendra surtout au voyageur curieux de nature, de promenades tranquilles et de petits musées, qui préfère un rythme calme à une ville animée.",
+ "date": "2026-12-09T23:59:44Z",
+ "modele": "claude-haiku-5-5"
+}

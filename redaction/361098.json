@@ -1,0 +1,43 @@
+{
+ "accroche": "Al ‘Idwah est une petite ville d'Égypte d'environ 26 000 habitants, où le temps est chaud presque toute l'année et où les prix sont nettement plus bas qu'en France. Faute de données détaillées sur ses sites, ce guide s'en tient à ce qui est vérifiable : le climat, le coût de la vie et des conseils pour bien s'organiser.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 26 000 habitants, où l'on peut se déplacer sans la densité d'une grande métropole.",
+  "Un budget sur place très modeste : le niveau des prix est d'environ un cinquième de celui de la France.",
+  "Un temps très sec toute l'année, avec des précipitations quasi nulles, ce qui laisse de nombreuses journées sans pluie.",
+  "Un contraste saisonnier net, avec des hivers doux et des étés très chauds, qui permet de choisir la période selon ses préférences."
+ ],
+ "conseils": [
+  "Les faits disponibles ne citent ni monument, ni musée, ni adresse : avant de partir, consultez une source à jour (office de tourisme, carte, avis récents) pour repérer ce qui est ouvert.",
+  "Les horaires d'ouverture ne figurent pas dans nos données et peuvent changer : vérifiez-les sur place plutôt que de planifier votre journée sur des suppositions.",
+  "Avec des prix environ cinq fois inférieurs à ceux de la France, un budget modeste suffit, mais gardez une marge pour les imprévus.",
+  "De juin à août, les maximales moyennes dépassent 35 °C : emportez de l'eau, un chapeau et de la crème solaire.",
+  "Pendant les mois les plus chauds, sortez tôt le matin ou en fin d'après-midi, et gardez la mi-journée pour l'intérieur et l'ombre.",
+  "Il pleut très peu : inutile de prévoir un équipement imperméable, mais une chemise légère couvrant les épaules est préférable au soleil.",
+  "En décembre et janvier, les maximales moyennes tournent autour de 19 à 20 °C et les soirées sont plus fraîches : une veste légère suffit.",
+  "Dans une ville de cette taille, un contact local (hôtel, connaissance, personne rencontrée sur place) est précieux pour les trajets et les adresses.",
+  "Prévoyez des espèces en petites coupures, la carte bancaire n'étant pas forcément acceptée partout dans une petite localité."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans préparation, alors que les maximales moyennes de juin à août atteignent 38 °C ou plus.",
+  "Sortir à midi pendant les mois chauds, à l'heure où la chaleur est la plus forte.",
+  "Calculer son budget sur les prix français : le coût de la vie est nettement plus bas, mais des dépenses imprévues restent possibles.",
+  "Négliger l'eau et la protection solaire, même en dehors des pics de chaleur.",
+  "Arriver sans adresse ni contact local, faute d'informations détaillées sur les lieux à visiter."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux de l'hiver et du début du printemps : de décembre à mars, les maximales moyennes vont de 18,8 °C en janvier à 26,1 °C en mars. De mai à septembre, les maximales dépassent 35 °C, avec un pic de 38,8 °C en juillet, et il pleut très peu toute l'année, si bien que la saison se choisit surtout selon la chaleur que l'on supporte.",
+ "un_jour": [
+  "Tôt le matin, avant la chaleur, flâner dans les rues de la ville pour en prendre le rythme.",
+  "Matinée : repérer, avant de sortir, les lieux ouverts ce jour-là, en demandant à l'hôtel ou à un habitant, car nos données n'en citent aucun.",
+  "Mi-journée : pause à l'intérieur, à l'ombre, si la saison est chaude.",
+  "Fin d'après-midi : reprendre la promenade et échanger avec les habitants pour découvrir la ville.",
+  "Soirée : dîner à petit prix, le niveau des prix étant bas."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, puis prise de contact avec l'hôtel ou un habitant pour obtenir une liste de lieux à voir et leurs horaires.",
+  "jour 2 : promenade matinale dans les rues de la ville, pause à l'ombre à midi, retour en fin de journée.",
+  "jour 3 : journée libre pour un déplacement vers les environs, à définir sur place, puis départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, autonome et patient, qui aime découvrir une petite ville hors des circuits touristiques et sait s'organiser sans guide détaillé.",
+ "date": "2026-12-09T18:30:01Z",
+ "modele": "claude-haiku-5-5"
+}

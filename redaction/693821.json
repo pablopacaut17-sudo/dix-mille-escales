@@ -1,0 +1,42 @@
+{
+ "accroche": "Sykhiv réunit plusieurs églises, des musées consacrés à Ivan Franko et Mykhailo Hrouchevsky, et une belle série de mémoriaux. Entre réserve naturelle, grotte de Miel et cafés où l'on s'attarde, la ville se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Le patrimoine religieux est riche, avec la Церква Св. Софії-Премудрості Божої, l'église Saint-Michel-Archange et le Храм Пресвятої Трійці parmi les lieux à voir.",
+  "Les amateurs de nature trouveront la réserve « Львівський », la Медова печера et la réserve botanique « Винники ».",
+  "Le jardin botanique de l'université Ivan Franko offre une pause verte, loin de l'agitation des rues.",
+  "Les mémoriaux sont nombreux et variés, de Taras Chevtchenko à Pablo Picasso en passant par les aviateurs américains et les Français.",
+  "Le niveau de prix est nettement inférieur à celui de la France : selon les données, il atteint environ 40 % du niveau français."
+ ],
+ "conseils": [
+  "Les noms de lieux figurent en ukrainien : notez-les en cyrillique sur votre téléphone pour les montrer aux chauffeurs de taxi ou aux passants.",
+  "Le musée Ivan Franko apparaît deux fois dans les données : renseignez-vous sur place pour savoir s'il s'agit de deux établissements distincts.",
+  "La Medova pechera est listée à la fois comme grotte et comme site géologique protégé : il s'agit probablement d'un seul lieu vu sous deux angles.",
+  "Pour un déjeuner local, le Trapezna UKU propose une cuisine régionale, dans un cadre de café.",
+  "Les cafés et les pizzerias dominent la liste des adresses de restauration, avec quelques options de kebab et de restauration rapide si vous voulez manger vite.",
+  "Les sites aux noms d'animaux (Лама, Носуха, Круки, В'єтнамська свиня) se prêtent bien à une balade photo entre deux visites.",
+  "Prévoyez de la marche : les lieux sont dispersés et certains se regroupent par thème, religieux, naturel ou commémoratif.",
+  "Vérifiez les horaires d'ouverture avant de partir, car ce guide ne dispose d'aucune information sur ce point."
+ ],
+ "a_eviter": [
+  "Venir en été sans imperméable : juin et juillet sont les mois les plus arrosés, avec environ 90 mm de pluie.",
+  "Partir en hiver sans équipement chaud : de décembre à février, les maxima restent entre -1,1 °C et 1,1 °C.",
+  "Confondre les deux entrées du musée Ivan Franko sans vérifier ce qu'elles recouvrent.",
+  "Enchaîner les églises sans pause : les lieux de culte et les musées se succèdent, mieux vaut alterner avec les espaces naturels.",
+  "Supposer que tous les lieux sont ouverts en permanence, faute d'horaires dans les données disponibles."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maxima de 19,9 °C en mai et de 25,2 °C en juillet et août. Juin et juillet sont les plus pluvieux (90 et 87 mm), tandis que septembre, à 20 °C et 60 mm de pluie, offre un bon compromis. De décembre à février, les températures restent proches de zéro.",
+ "un_jour": [
+  "Matin : le Храм Різдва Пресвятої Богородиці, puis la Церква Св. Софії-Премудрості Божої.",
+  "Midi : déjeuner au Trapezna UKU ou dans un café de votre choix.",
+  "Après-midi : le Музей Івана Франка, puis le Музей Михайла Грушевського.",
+  "Fin de journée : le Ботанічний сад ЛНУ ім. І. Франка, pour une pause au calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre religieux et scientifique, avec le Храм Пресвятої Трійці, l'église Saint-Michel-Archange et le Музей науки.",
+  "Jour 2 : la nature, avec la réserve « Львівський », la Медова печера et la réserve botanique « Винники ».",
+  "Jour 3 : la mémoire de la ville, avec les mémoriaux à Taras Chevtchenko, Marko Chachkevytch, Pablo Picasso, aux aviateurs américains et aux Français, puis le Monument à la Mère de Dieu."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine religieux et d'histoire, qui aime flâner à pied entre musées, espaces verts et mémoriaux.",
+ "date": "2026-12-19T03:22:30Z",
+ "modele": "claude-haiku-5-5"
+}

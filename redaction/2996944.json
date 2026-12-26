@@ -1,0 +1,41 @@
+{
+ "accroche": "Lyon se découvre par couches : une colline romaine, un Vieux Lyon inscrit au patrimoine de l'UNESCO, des musées qui racontent la soie, le cinéma et la Résistance. Au confluent du Rhône et de la Saône, la ville se goûte autant qu'elle se regarde.",
+ "pourquoi": [
+  "Le Vieux Lyon est inscrit au patrimoine de l'UNESCO, et la ville conserve des traces de son passé de capitale des Gaules, visibles au musée Lugdunum et dans ses théâtres romains.",
+  "La cuisine lyonnaise, ancienne et riche en spécialités locales, fait de Lyon une capitale mondiale de la gastronomie, et le SIRHA, salon mondial des métiers de bouche, s'y tient chaque année.",
+  "Le cinéma est né ici : les frères Lumière ont inventé le cinématographe dans le quartier de Monplaisir, et le festival Lumière, grand festival grand public, se tient chaque année en octobre.",
+  "Lyon a été une ville de soie et de canuts, et son histoire ouvrière et industrielle se lit encore dans la Maison des Canuts et dans les musées consacrés à la Résistance.",
+  "Le nombre et la variété des musées et des galeries, du patrimoine romain à l'art contemporain en passant par les sciences, permettent de composer des visites très différentes d'un jour à l'autre."
+ ],
+ "conseils": [
+  "Associez la colline de Fourvière et le Vieux Lyon : c'est sur cette colline que l'on a retrouvé des milliers d'amphores, témoins d'un ancien relais de commerce du vin.",
+  "Pour l'histoire romaine, Lugdunum Musée et Théâtres Romains permet de relier les vestiges à la Lugdunum fondée en 43 av. J.-C.",
+  "Choisissez un fil conducteur plutôt que de tout vouloir voir : antiquité, soie, cinéma, Résistance ou art contemporain donnent chacun une visite cohérente.",
+  "Pour une pause au vert, les squares et parcs de la ville, comme le Square du Béguin, le Square Louis Blanc, le Parc de Champvert ou le Jardin du Château, se prêtent bien à une halte entre deux musées.",
+  "Pour un déjeuner de cuisine régionale, Toï Toï Le Zinc est indiqué dans les adresses de la ville ; Les Dimanches chez Lou convient pour une pause café.",
+  "Les familles et les curieux de sciences peuvent associer le Musée de l'Illusion, Science Expériences, Mini World Lyon et l'Aquarium de Lyon.",
+  "Les prix se situent, selon les données disponibles, au niveau de la moyenne française : prévoyez votre budget en conséquence, sans comparer à d'autres grandes villes.",
+  "Le Bieristan, pub de la ville, peut servir de point de départ pour une soirée après une journée de visites."
+ ],
+ "a_eviter": [
+  "Réduire Lyon à son centre patrimonial : la ville compte aussi des musées dans d'autres quartiers, comme le Musée des Confluences ou le Musée de l'informatique du centre de calcul de l'IN2P3.",
+  "Oublier que Lyon est historiquement une ville industrielle : la vallée de la chimie, au sud de l'agglomération le long du fleuve, en témoigne.",
+  "Ignorer la saison : en octobre, les normales affichent 107 mm de pluie, le mois le plus arrosé de l'année.",
+  "Vouloir tout voir en une journée : la liste des lieux est longue, et des visites trop serrées réduisent le plaisir de chaque étape."
+ ],
+ "quand_partir": "Les mois les plus modérés sont le printemps et le début de l'automne : en avril, la température moyenne maximale est de 16,4 °C pour 9 jours de pluie. Août est le mois le plus chaud (28,6 °C en moyenne maximale) mais aussi le plus sec, avec 48 mm sur 6 jours de pluie. Janvier est le mois le plus frais, avec 6,7 °C en moyenne maximale.",
+ "un_jour": [
+  "Matin : Lugdunum Musée et Théâtres Romains, puis la colline de Fourvière.",
+  "Midi : déjeuner à Toï Toï Le Zinc, pour la cuisine régionale.",
+  "Après-midi : promenade dans le Vieux Lyon, patrimoine de l'UNESCO, puis visite des Musées Gadagne.",
+  "Fin d'après-midi : Maison des Canuts, pour comprendre l'histoire de la soie lyonnaise."
+ ],
+ "trois_jours": [
+  "Jour 1 : Antiquité et Vieux Lyon. Lugdunum Musée et Théâtres Romains, colline de Fourvière, Vieux Lyon (UNESCO), Musées Gadagne.",
+  "Jour 2 : Industrie, soie et Résistance. Maison des Canuts, Centre d'Histoire de la Résistance et de la Déportation, Mémorial National de la Prison de Montluc, puis le Musée des Confluences. Dîner à La Storia nostra ou Fratelli Parisi, deux restaurants italiens.",
+  "Jour 3 : Cinéma et arts. Institut Lumière, quartier de Monplaisir (berceau du cinématographe), Musée Cinéma & Miniature, Institut d'art contemporain, puis détente au Parc de Champvert."
+ ],
+ "pour_qui": "Les voyageurs curieux d'histoire, d'art contemporain et de cuisine, qui aiment passer d'un musée à une bonne table sans quitter la ville.",
+ "date": "2026-12-19T02:00:47Z",
+ "modele": "claude-haiku-5-5"
+}

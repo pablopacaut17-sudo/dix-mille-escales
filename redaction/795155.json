@@ -1,0 +1,41 @@
+{
+ "accroche": "Kesklinn, le centre-ville de Tallinn, réunit en quelques quartiers une concentration remarquable de musées, de galeries et de cafés. C'est un bon point de départ pour comprendre l'Estonie sans se déplacer beaucoup.",
+ "pourquoi": [
+  "La densité de musées est remarquable : l'histoire estonienne, l'art, la photographie, la marine, la médecine ou les jeux vidéo y ont chacun leur établissement.",
+  "Le Musée de l'histoire estonienne et le Tallinna Linnamuuseum permettent de replacer la ville dans son histoire avant de visiter le reste.",
+  "Les galeries, comme Alla gallery, Kai kunstikeskus ou la Tallinna Linnagalerii, offrent des expositions variées à petite échelle.",
+  "Le Kumu kunstimuuseum et le Musée d'art de Kadriorg réunissent de grandes collections d'art estonien et européen.",
+  "Les prix sont sensiblement plus bas qu'en France, d'environ 14 %, ce qui rend les repas et les cafés agréables à multiplier."
+ ],
+ "conseils": [
+  "Pensez à réserver une journée pour le Musée de l'histoire estonienne : c'est le fil conducteur qui rend le reste de la visite plus lisible.",
+  "Les noms des musées sont parfois proches : il existe à la fois un KGB Museum et des KGB vangikongid. Vérifiez l'intitulé exact avant de vous y rendre, car ils ne traitent pas forcément du même aspect.",
+  "Les musées consacrés à l'occupation et au KGB traitent d'un passé lourd. Prévoyez-les en milieu de séjour plutôt qu'en fin de journée.",
+  "Le Fotografiska et le Fotomuuseum constituent une bonne alternative si vous avez peu de temps : ce sont deux visites distinctes, faciles à enchaîner avec un café.",
+  "Pour les familles ou les curieux de sciences, Energia Avastuskeskus, PROTO Avastustehas et le Lennusadam offrent des visites plus interactives.",
+  "Consultez les horaires d'ouverture de chaque établissement avant de partir, car ils varient souvent d'un lieu à l'autre et d'une saison à l'autre.",
+  "Pour une pause sucrée, Pannkoogimaja (crêpes) et Tallinn Bubblewaffle (gaufres) sont deux adresses simples et bien identifiées dans les faits disponibles.",
+  "Pour un repas plus consistant, Restoran Moon propose une cuisine régionale et Ocean 11 une sélection de fruits de mer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte plus de quarante lieux, et la plupart méritent du temps.",
+  "Enchaîner uniquement des musées d'histoire sans pause : alterner avec une galerie ou un café rend la visite plus agréable.",
+  "Se fier uniquement aux intitulés pour distinguer les lieux : deux établissements portent des noms proches, et certaines enseignes apparaissent deux fois dans les listes.",
+  "Oublier de vérifier les horaires en basse saison : les établissements peuvent avoir des plages d'ouverture réduites hors été."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec une température maximale moyenne proche de 21 °C, mais aussi parmi les plus pluvieux, avec environ 65 à 72 mm de pluie par mois. Mai et septembre offrent un compromis, avec des maxima autour de 13 °C en mai et de 16 °C en septembre, et des pluies comprises entre 48 et 57 mm. Les mois d'hiver, de décembre à mars, sont nettement plus froids, avec des maxima négatifs en janvier et février.",
+ "un_jour": [
+  "Matin : Musée de l'histoire estonienne pour replacer la ville dans son histoire.",
+  "Mi-journée : Tallinna Linnamuuseum, puis déjeuner à Restoran Moon ou Pelmen Käsitöö Kohvik.",
+  "Après-midi : Kumu kunstimuuseum ou Musée d'art de Kadriorg, selon vos goûts.",
+  "Fin de journée : Église Saint-Nicolas, puis une pause à Pannkoogimaja ou Caffeine."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée de l'histoire estonienne, Tallinna Linnamuuseum, Okupatsioonide muuseum, déjeuner à Restoran Moon, puis Église Saint-Nicolas.",
+  "Jour 2 : Kumu kunstimuuseum, Musée d'art de Kadriorg, Fotografiska, Alla gallery, dîner à Ocean 11 ou Bruxx.",
+  "Jour 3 : Energia Avastuskeskus, PROTO Avastustehas, Lennusadam, LVLup! interaktiivne videomängude muuseum, puis une pause à Tallinn Bubblewaffle."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et d'art, qui aiment passer d'un musée à une galerie puis à un café, et qui apprécient un budget modéré.",
+ "date": "2026-12-09T11:03:15Z",
+ "modele": "claude-haiku-5-5"
+}

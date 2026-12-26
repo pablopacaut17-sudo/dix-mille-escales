@@ -1,0 +1,41 @@
+{
+ "accroche": "Zehlendorf est un quartier résidentiel aisé de Berlin, situé dans l'arrondissement de Steglitz-Zehlendorf et éloigné du centre. Ancien district de Berlin-Ouest pendant la séparation de la ville, il se visite à un rythme calme, entre musées, bibliothèque, galeries et tables variées.",
+ "pourquoi": [
+  "Le quartier offre un contraste net avec l'animation du centre berlinois, avec un caractère résidentiel et paisible.",
+  "Son passé est lisible dans la ville : le Musée des Alliés et le Heimatmuseum Zehlendorf racontent son histoire, de la division de Berlin à l'histoire locale.",
+  "Les amateurs d'art trouvent plusieurs adresses, du Kunsthaus der Achim Freyer Stiftung à la galerie Fluentum, en passant par la Ruine der Künste.",
+  "La présence de mémoriaux individuels, portant les noms d'habitants, invite à un temps de recueillement et de lecture.",
+  "La diversité des tables, de la cuisine italienne à la cuisine thaïe en passant par la cuisine balkanique, permet de varier les repas sans quitter le quartier."
+ ],
+ "conseils": [
+  "Le quartier est éloigné du centre : prévoyez de vous y rendre à une heure précise et de réserver votre journée plutôt que de le visiter entre deux arrêts.",
+  "Le Museumsdorf Düppel est un musée de plein air au sens où l'indique son nom ; prévoyez du temps pour y déambuler plutôt qu'une simple visite rapide.",
+  "Vérifiez les horaires d'ouverture de chaque musée et galerie sur place ou sur leurs supports officiels avant de partir, car ils ne sont pas précisés ici.",
+  "Pour une pause sucrée, Tillmann's Café Krone (café, gâteaux) et la Berliner Genussmanufaktur (glaces) figurent parmi les adresses à noter.",
+  "Si vous cherchez un repas plus copieux, Gasthaus Kronprinz et Fischerhütte proposent la cuisine allemande, et BLOCK HOUSE les grillades.",
+  "Pour la cuisine italienne, Trattoria Toscana, Trattoria Romana, Trattoria Da Remo II et Restaurant Marinella sont cités parmi les adresses du quartier.",
+  "Le niveau des prix est légèrement supérieur à celui de la France (indice 1,048) : prévoyez un budget un peu plus élevé que chez vous.",
+  "Habillez-vous en couches : les températures moyennes varient fortement d'une saison à l'autre, et la pluie peut survenir toute l'année."
+ ],
+ "a_eviter": [
+  "Ne prévoyez pas un simple passage express : le quartier se découvre mieux en prenant le temps, d'autant qu'il est éloigné du centre.",
+  "Ne vous fiez pas à des horaires supposés : vérifiez-les directement, notamment pour les petits musées et les galeries.",
+  "Ne partez pas en plein hiver sans équipement adapté : en janvier, la température maximale moyenne n'atteint que 4,6 °C.",
+  "Évitez de négliger la pluie en juillet, mois le plus arrosé avec environ 92 mm, même si les températures sont agréables."
+ ],
+ "quand_partir": "Les mois de mars et septembre sont les plus secs en nombre de jours de pluie, avec respectivement 8 et 7 jours de pluie en moyenne. Juin et juillet affichent des maximales moyennes d'environ 24,7 °C, tandis que janvier et décembre restent autour de 4,6 à 4,7 °C.",
+ "un_jour": [
+  "Commencez par le Heimatmuseum Zehlendorf pour découvrir l'histoire locale du quartier.",
+  "Poursuivez vers la Haus am Waldsee, musée situé dans un cadre boisé selon son nom.",
+  "Prenez le temps de la Philologische Bibliothek, site à voir du quartier.",
+  "Déjeunez à la Fischerhütte ou au Gasthaus Kronprinz, puis finissez la journée par une glace à la Berliner Genussmanufaktur."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de l'histoire, avec le Musée des Alliés et le Heimatmuseum Zehlendorf, suivis d'un dîner à la Trattoria Toscana.",
+  "Jour 2 : journée culturelle avec le Kunsthaus der Achim Freyer Stiftung, la galerie Fluentum et la Ruine der Künste, puis une pause à Tillmann's Café Krone.",
+  "Jour 3 : escapade autour du Museumsdorf Düppel et de la Haus am Waldsee, avec un repas chez bei Branka ou au Saigon BBQ selon vos envies."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et d'art, qui apprécient les quartiers résidentiels calmes et prennent le temps de se déplacer à l'écart du centre.",
+ "date": "2026-12-09T12:04:34Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Bignay Uno est une ville philippine d'environ 22 400 habitants, où la chaleur reste élevée toute l'année. Pour qui cherche une étape modeste et abordable, elle se découvre au rythme de ses saisons des pluies.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 22 400 habitants, qui permet de se déplacer sans l'agitation d'une grande métropole.",
+  "Des températures maximales moyennes comprises entre 26,7 °C et 32,1 °C selon les mois, sans véritable saison froide.",
+  "Un niveau de prix qui, selon l'indice disponible, atteint environ 43 % de celui de la France, ce qui allège le budget.",
+  "Une période relativement sèche de mars à mai, plus favorable aux journées passées dehors."
+ ],
+ "conseils": [
+  "Visez la période de mars à mai : les cumuls de pluie y sont les plus faibles de l'année, avec un minimum d'environ 91 mm en avril.",
+  "De juin à décembre, les pluies deviennent abondantes, avec plus de 200 mm par mois : prévoyez un équipement imperméable et gardez de la souplesse dans votre programme.",
+  "Décembre est le mois le plus arrosé, avec environ 388 mm de pluie en moyenne : c'est la période à éviter pour les activités en plein air.",
+  "Les températures restent élevées toute l'année : sortez tôt le matin ou en fin de journée, et buvez régulièrement.",
+  "Pour estimer votre budget, partez de l'indice fourni : les prix y sont en moyenne un peu plus de deux fois inférieurs à ceux de la France.",
+  "Gardez de la monnaie locale pour les petites dépenses plutôt que de supposer que tous les commerces acceptent la carte bancaire.",
+  "Dans une ville de cette taille, prévoyez des trajets courts et renseignez-vous sur place sur les moyens de transport disponibles.",
+  "Horaires et adresses évoluent : vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Arriver en décembre sans équipement contre la pluie, puisque c'est le mois le plus arrosé de l'année.",
+  "Planifier de longues sorties en extérieur en milieu de journée d'avril à juin, quand la moyenne des températures maximales dépasse 30 °C.",
+  "Compter sur des horaires ou des adresses sans les vérifier au moment de votre visite.",
+  "Attendre d'une ville de 22 000 habitants les mêmes services qu'une grande métropole."
+ ],
+ "quand_partir": "Mars à mai sont les mois les moins arrosés, avec des cumuls compris entre 91 et 163 mm, même si avril est déjà très chaud, avec une moyenne maximale de 32,1 °C. De juin à décembre, les pluies dépassent 200 mm par mois, avec un pic de 388 mm en décembre. Janvier et février, avec des cumuls entre 134 et 144 mm, offrent un compromis.",
+ "un_jour": [
+  "Matin : partez tôt, avant la chaleur, pour marcher dans les quartiers que vous croiserez et observer la vie locale.",
+  "Mi-journée : pause à l'ombre et repas dans un lieu simple, les prix étant environ 43 % de ceux pratiqués en France selon l'indice.",
+  "Après-midi : consacrez-la à un déplacement court dans les environs, en privilégiant les heures les plus fraîches.",
+  "Fin de journée : retour au frais avant la tombée de la nuit, pour profiter des températures encore douces."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis découverte à pied de la ville en matinée, avant la chaleur de l'après-midi.",
+  "jour 2 : matinée de déplacement vers les alentours, pause à l'ombre à mi-journée, retour en fin de journée.",
+  "jour 3 : journée plus libre, consacrée aux échanges avec les habitants, à un repas local et au repos."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec une ville modeste et peu documentée, qui aime flâner, s'adapter à la chaleur et voyager avec un budget mesuré.",
+ "date": "2026-12-09T22:55:26Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Kidarakulam, ville indienne d'environ 29 600 habitants, se découvre à un rythme posé : on y vient pour flâner, manger au fil des adresses et profiter de prix nettement plus doux qu'en France. Les données disponibles sont modestes, et ce guide s'en tient à ce qu'elles permettent de dire.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à l'échelle humaine, qui compte environ 29 600 habitants.",
+  "Un niveau de prix bien inférieur à celui de la France, à environ 0,3 fois le niveau français selon les données disponibles.",
+  "Une sélection de restaurants aux ambiances variées, de la boulangerie au lieu dédié au thé, pour composer plusieurs repas différents.",
+  "Un parc, le Playground, pour une pause au grand air entre deux déambulations.",
+  "Une période relativement sèche de janvier à mars, qui permet de sortir à pied plus facilement."
+ ],
+ "conseils": [
+  "Les données ne donnent aucun horaire : vérifiez sur place l'ouverture de chaque établissement avant de vous déplacer.",
+  "Répartissez vos repas entre les cinq adresses référencées pour goûter plusieurs ambiances sans revenir sans cesse au même endroit.",
+  "Pour un petit-déjeuner ou une pause sucrée, Surya Bakery est la piste la plus naturelle au regard de son nom.",
+  "Les modes de paiement ne figurent pas dans nos données : gardez de la petite monnaie et demandez avant de commander.",
+  "Le faible niveau de prix permet de multiplier les pauses gourmandes sans compter, mais gardez un budget souple plutôt qu'une liste de tarifs supposés.",
+  "Les informations sur les transports et les trajets manquent ici : demandez à votre hébergement ou aux habitants les moyens de vous déplacer.",
+  "Le Playground se prête à une pause à l'ombre en fin de journée, quand la chaleur baisse.",
+  "Habillez-vous léger et prévoyez de l'eau : les températures maximales moyennes dépassent 27 °C toute l'année.",
+  "Avant de partir en juin ou en octobre, consultez les prévisions : ce sont les mois les plus arrosés."
+ ],
+ "a_eviter": [
+  "Venir en octobre sans marge de flexibilité, car c'est le mois le plus pluvieux avec 291 mm de pluie moyenne.",
+  "Caler vos repas sur des horaires habituels sans les vérifier, faute d'information fiable dans nos données.",
+  "Construire la journée autour de longues visites : la liste de lieux à voir est très courte.",
+  "Sortir en pleine chaleur de l'après-midi sans protection, les maximales moyennes oscillant autour de 28 à 33 °C.",
+  "Calquer votre budget sur les références françaises : les prix y sont nettement plus bas."
+ ],
+ "quand_partir": "Janvier, février et mars sont les mois les moins pluvieux, avec en moyenne 16, 21 et 53 mm de pluie. Mars est aussi le mois le plus chaud, avec une température maximale moyenne de 32,8 °C. Juin et octobre, avec 249 et 291 mm, sont les plus arrosés, et les températures restent comprises entre 27 et 33 °C toute l'année.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Surya Bakery.",
+  "Fin de matinée : promenade au Playground, en profitant de l'ombre.",
+  "Déjeuner : au Thanal Restaurent Nettayam ou au Rajeev restaurant.",
+  "Après-midi : pause à tea junction, puis flânerie libre dans la ville.",
+  "Soir : dîner au Ruchiyidam pour clore la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et première découverte à pied, avec une pause au Playground en fin d'après-midi, puis un café à tea junction.",
+  "Jour 2 : journée consacrée à la table, avec un déjeuner au Thanal Restaurent Nettayam et un dîner au Ruchiyidam, en gardant du temps pour flâner entre les deux.",
+  "Jour 3 : petit-déjeuner à Surya Bakery, retour au Playground si vous l'appréciez, puis temps libre pour improviser selon ce que vous aurez découvert sur place."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux et patient, qui aime flâner, tester les restaurants au fil de ses envies et découvrir une ville de taille moyenne sans attendre de grands monuments.",
+ "date": "2026-12-09T17:28:37Z",
+ "modele": "claude-haiku-5-5"
+}

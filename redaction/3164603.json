@@ -1,0 +1,40 @@
+{
+ "accroche": "Venise est une ville de Vénétie, en Italie, qui compte un peu plus de 51 000 habitants. Ce chiffre suffit à donner une idée de sa taille : on s'y déplace surtout à pied, au rythme des habitants.",
+ "pourquoi": [
+  "Sa taille modeste permet de voir beaucoup de choses sans longs trajets.",
+  "La ville appartient à l'Italie, et son identité propre se lit dans chaque quartier.",
+  "Une visite hors des zones les plus fréquentées laisse le temps d'observer la vie locale.",
+  "Le voyage se prête aux flâneries sans programme trop chargé."
+ ],
+ "conseils": [
+  "Prévoyez de bonnes chaussures : les déplacements se font essentiellement à pied.",
+  "Quittez de temps en temps les axes les plus fréquentés pour découvrir des rues plus calmes.",
+  "Vérifiez les horaires des établissements avant de vous déplacer, ces informations n'étant pas fournies ici.",
+  "Gardez une marge de temps pour vos trajets, car il est facile de se perdre dans les petites rues.",
+  "Prenez le temps de vous asseoir dans un café ou sur une place pour observer le quotidien.",
+  "Renseignez-vous sur les moyens de transport locaux avant votre arrivée.",
+  "Privilégiez une visite répartie sur plusieurs jours plutôt qu'une course d'une seule journée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, ce qui oblige à courir d'un endroit à l'autre.",
+  "Ne rester que dans les zones les plus touristiques sans explorer le reste de la ville.",
+  "Arriver sans avoir vérifié les horaires d'ouverture des sites que l'on souhaite visiter.",
+  "Se fier uniquement à un plan détaillé sans prévoir de temps pour se perdre volontairement."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies, je ne peux donc pas recommander une saison en m'appuyant sur des données vérifiées. Consultez des relevés météorologiques fiables avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : commencer par une promenade à pied dans un quartier calme, loin des axes principaux.",
+  "Milieu de matinée : s'arrêter dans un café ou sur une petite place pour observer la vie locale.",
+  "Midi : déjeuner dans un établissement fréquenté par les habitants plutôt que dans un lieu destiné aux visiteurs.",
+  "Après-midi : flâner dans les rues au hasard, en gardant du temps pour se perdre.",
+  "Fin de journée : revenir vers un point de repère connu pour rentrer sans difficulté."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte à pied des quartiers principaux, avec une pause dans un café pour prendre ses repères.",
+  "Jour 2 : exploration des zones plus résidentielles et des rues éloignées des circuits habituels, à un rythme lent.",
+  "Jour 3 : retour sur les endroits appréciés les jours précédents, sans programme strict, puis temps libre pour les derniers achats ou souvenirs."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux qui aiment marcher, observer le quotidien et prendre leur temps.",
+ "date": "2026-12-18T20:04:16Z",
+ "modele": "claude-haiku-5-5"
+}

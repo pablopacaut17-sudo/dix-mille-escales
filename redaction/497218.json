@@ -1,0 +1,43 @@
+{
+ "accroche": "Semikarakorsk est une petite ville de l'oblast de Rostov, née d'une stanitsa cosaque fondée sur les rives du Don, et qui conserve les traces d'une forteresse khazare voisine. Elle se visite au rythme tranquille d'une ville de province, entre parcs, mémoriaux et cafés.",
+ "pourquoi": [
+  "Le site de l'ancienne forteresse, monument de la culture archéologique Saltovo-Mayak de l'âge du fer, rattache la ville à une histoire bien plus ancienne que sa fondation.",
+  "L'histoire de la stanitsa Semikarakorskaïa, fondée par des Cosaques du Don et connue depuis 1672, se lit dans son déplacement à plusieurs reprises à cause des crues du Don, jusqu'à son implantation actuelle en 1845.",
+  "La réserve naturelle du Урочище « Сусарево » offre une échappée vers la nature à proximité de la ville.",
+  "Les mémoriaux, nombreux pour une ville de cette taille, donnent un aperçu de la mémoire locale, des guerres à l'histoire soviétique.",
+  "Les prix pratiqués sont nettement plus bas qu'en France : le niveau général est d'environ 46 % de celui de la France selon l'indice fourni."
+ ],
+ "conseils": [
+  "Les noms des lieux sont écrits en cyrillique : enregistrez-les en russe dans une application de traduction ou montrez-les à votre interlocuteur pour éviter les malentendus.",
+  "Pour le centre, les parcs (Городской Парк, Сквер) se prêtent bien à une pause entre deux visites, surtout en saison chaude.",
+  "Le « Подвесной мост » est un lieu de détente signalé comme parc : prévoyez-y un moment pour marcher au bord de l'eau.",
+  "Pour un repas sur le pouce, la Шашлычная « Три медведя » et la Закусочная Роза sont classées en restauration rapide.",
+  "Pour un repas plus posé, le restaurant « Казачья пристань » se distingue par son nom, qui évoque la tradition cosaque de la ville.",
+  "Les cafés (Лазурное, Центральное, Астория, Яблочко, Эдем кафе) sont nombreux ; c'est une bonne façon de s'arrêter entre deux visites.",
+  "Le Усадьба Юзефова, classé café, peut être un bon choix si vous souhaitez un lieu au cadre plus particulier.",
+  "Si vous voyagez avec des enfants, le Акварель детское кафе figure dans la liste des établissements."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver : en janvier, la température maximale moyenne n'atteint que -1,2 °C.",
+  "Sous-estimer les crues : l'histoire de la stanitsa montre que le Don a imposé plusieurs déplacements, ce qui rend prudent de se renseigner sur la situation du fleuve avant de longer ses berges au printemps.",
+  "Ne pas vérifier les horaires des musées et mémoriaux sur place : ces données ne sont pas fournies ici et peuvent varier.",
+  "Compter sur une offre très large de restaurants : la liste de référence compte une quinzaine d'adresses, il vaut donc mieux prévoir plusieurs options.",
+  "Oublier la chaleur de l'été : juillet et août dépassent 31 °C en moyenne maximale, il faut donc sortir tôt ou en fin de journée."
+ ],
+ "quand_partir": "Les meilleures périodes sont la fin du printemps et le début de l'automne : en mai, la température maximale moyenne atteint 23,4 °C, et en septembre 24,4 °C, pour des précipitations modérées (51 mm en mai, 35 mm en septembre). Juillet et août sont les mois les plus chauds, avec des maximales moyennes d'environ 32 °C, tandis que l'hiver est très froid.",
+ "un_jour": [
+  "Commencez par la visite du Musée, pour comprendre l'histoire de la stanitsa et de la ville.",
+  "Poursuivez vers les mémoriaux du centre, notamment celui dédié aux soldats tombés pendant la Grande Guerre patriotique et celui dédié à Lénine.",
+  "Déjeunez au restaurant « Казачья пристань » ou à la Шашлычная « Три медведя » selon votre envie.",
+  "Dans l'après-midi, flânez dans le Городской Парк ou le Сквер, puis rejoignez le « Подвесной мост » pour une pause au bord de l'eau.",
+  "Terminez la journée par un café, par exemple le Центральное ou la Веранда кафе."
+ ],
+ "trois_jours": [
+  "Jour 1 : Visite du centre, avec le Musée et les mémoriaux (Войнам, павшим в годы Великой Отечественной Войны ; В.И. Ленину), puis déjeuner au restaurant « Казачья пристань ».",
+  "Jour 2 : Journée dans la nature avec la réserve naturelle du Урочище « Сусарево », suivie d'une pause au Подвесной мост et d'un dîner dans l'un des cafés de la liste (Астория ou Палермо).",
+  "Jour 3 : Visite des mémoriaux restants (Ликвидаторам-чернобыльцам, Войнам-интернационалистам, Бюст Н.С. Арабского, Жертвам геноцида армянского народа), puis flânerie dans les parcs et temps libre au Усадьба Юзефова."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de patrimoine régional, qui apprécie la découverte d'une ville de province loin des circuits habituels.",
+ "date": "2026-12-09T22:25:27Z",
+ "modele": "claude-haiku-5-5"
+}

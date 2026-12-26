@@ -1,0 +1,41 @@
+{
+ "accroche": "Au pied du mont Song, Songyang est une ville d'environ 62 000 habitants, entourée de sommets, de falaises et de parcs. Entre randonnées, temples anciens et lieux de savoir, elle se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Les sommets qui entourent la ville, du 浮丘峰 au 万岁峰 en passant par le 石幔峰 et le 虎头峰, offrent de quoi marcher plusieurs jours.",
+  "Le 嵩山地质博物馆 aide à comprendre le relief qui domine la région avant de le parcourir.",
+  "Le 嵩阳书院 et le 中岳庙 donnent une dimension historique à la visite.",
+  "Les parcs, du 嵩阳公园 au 棋盘山公园, ménagent des pauses entre deux étapes.",
+  "Les prix sont nettement plus bas qu'en France : l'indicateur disponible situe le niveau à environ 0,62 fois celui de la France."
+ ],
+ "conseils": [
+  "Commencez la journée par le 嵩阳书院 et le 中岳庙, puis consacrez l'après-midi aux sommets, quand la chaleur est moins forte en mai ou en octobre.",
+  "Le 万岁峰小道 est signalé comme dangereux : renoncez-y si vous n'êtes pas sûr de vous, et choisissez un autre itinéraire.",
+  "En été, emportez de l'eau et un chapeau pour les longues montées, car les maximales dépassent 30 °C de juin à août.",
+  "Prévoyez un vêtement de pluie en juillet et en août, les deux mois les plus arrosés de l'année.",
+  "Montrez le nom des lieux écrit en caractères chinois aux chauffeurs de taxi ou aux personnes que vous croisez, la plupart des noms n'étant donnés que dans cette écriture.",
+  "Le 水饺刀削面 propose une cuisine chinoise, à privilégier pour un vrai repas local ; la pizzeria et le McDonald's sont des solutions de dépannage.",
+  "Si la pluie s'invite, le 少林古兵器博物馆 et le 嵩山地质博物馆 permettent de garder un programme intéressant à l'abri."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans prévoir à la fois la chaleur et les fortes pluies de juillet et d'août.",
+  "S'engager sur le 万岁峰小道, signalé comme dangereux, sans évaluer ses propres capacités.",
+  "Approcher le bord des falaises comme le 鹰愁崖 sans prudence.",
+  "Limiter ses repas aux seules options les plus simples : le 水饺刀削面 vaut la peine d'être essayé.",
+  "Organiser toute la visite autour des sommets sans réserver une demi-journée pour les musées et les temples."
+ ],
+ "quand_partir": "Avril, mai et octobre offrent des températures douces (de 20,7 °C en octobre à 28,4 °C en mai) et des pluies modérées (de 40 à 66 mm). Juillet et août, avec des maximales autour de 31 à 33 °C et plus de 130 mm de pluie par mois, sont les moins adaptés à la marche. Décembre et janvier sont froids, avec des maximales autour de 4 à 6 °C, mais peu arrosés.",
+ "un_jour": [
+  "Matin : visite du 嵩阳书院, site à voir.",
+  "Midi : déjeuner au 水饺刀削面, restaurant chinois.",
+  "Après-midi : découverte du 中岳庙.",
+  "Fin de journée : promenade dans le 嵩阳公园."
+ ],
+ "trois_jours": [
+  "Jour 1 : 嵩阳书院, 中岳庙 et promenade dans le 嵩阳公园.",
+  "Jour 2 : randonnée vers les sommets 浮丘峰 et 遇圣峰, avec la découverte de la falaise 鹰愁崖, en évitant le 万岁峰小道.",
+  "Jour 3 : 嵩山地质博物馆, 少林古兵器博物馆, puis le 大周封祀坛公园, le 登封市文化公园 et le 棋盘山公园 selon le temps."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux randonneurs et aux curieux d'histoire qui apprécient une ville modeste, peu touristique et à prix bas, avec une bonne part de marche en montagne.",
+ "date": "2026-12-09T11:24:55Z",
+ "modele": "claude-haiku-5-5"
+}

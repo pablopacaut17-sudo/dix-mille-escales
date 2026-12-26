@@ -1,0 +1,44 @@
+{
+ "accroche": "Szigetszentmiklós, commune du comitat de Pest, se découvre à pied, entre parcs entretenus, petits musées et espaces animaliers. C'est une étape calme, où l'on prend le temps de flâner.",
+ "pourquoi": [
+  "La ville compte plus d'une dizaine de parcs, du Gondozott park, « sok paddal » (riche en bancs), au Kéktó Szabadidőpark en passant par le Kőpark et le Városháza park.",
+  "Les musées sont variés : exposition Baktay Ervin consacrée aux Indiens et aux cowboys, Maison du patrimoine allemand, Collection d'histoire locale, ou encore musée de la fabrication automobile Csepel.",
+  "Les amoureux de la nature trouveront deux zoos (Lepkekert et Pónifarm) et la réserve naturelle Soroksári-Duna hókonyai Helyi TT.",
+  "La table est accessible : selon l'indice fourni, les prix sont d'environ 68 % du niveau français.",
+  "Entre cuisine hongroise, lángos et pâtisseries, on peut bien manger sans dépenser beaucoup."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de chaque lieu avant de programmer vos visites.",
+  "Plusieurs sites sont des parcs : prévoyez des chaussures confortables et de quoi vous abriter du soleil en été.",
+  "Pour un déjeuner rapide et typiquement local, le Tenisz Büfé Lángosos sert des lángos, ces galettes frites hongroises.",
+  "Pour une cuisine hongroise plus posée, le Kisduna étterem est une adresse à retenir, et le Várhelyi Vendéglő ou le Fancsek Vendéglő sont d'autres options de restaurants traditionnels.",
+  "Les amateurs de pâtisserie iront au Semler Cukrászda, qui propose aussi cafés et glaces, ou au Valentino cukrászda.",
+  "Pour une soirée plus animée, le Zúzmara et le Gubi kocsma sont des pubs à considérer.",
+  "Avec les enfants, le Lepkekert et le Pónifarm constituent des arrêts faciles à intégrer dans la journée.",
+  "Le Szánkózódomb, colline de luge, n'a d'intérêt qu'en période de neige : renseignez-vous sur les conditions avant de vous y rendre.",
+  "Le Szerelemlakat est un site à voir rapidement, facile à associer à une promenade dans le centre."
+ ],
+ "a_eviter": [
+  "Prévoir la visite de tous les musées et zoos en une seule journée : mieux vaut les répartir et vérifier les horaires à l'avance.",
+  "Venir en plein été sans prévoir d'ombre ni d'eau : juillet atteint en moyenne 29,5 °C.",
+  "Ignorer la saison des pluies : mai est le mois le plus arrosé, avec 84 mm réparties sur 12 jours.",
+  "Traiter le Soroksári-Duna comme un simple espace de promenade : il s'agit d'une réserve naturelle, où l'on respecte la faune et la flore.",
+  "Se limiter aux parcs : les musées et les sites mémoriels, comme le Trianoni emlékmű ou le mémorial József Attila, donnent une autre lecture de la ville."
+ ],
+ "quand_partir": "Juin et septembre-octobre offrent les conditions les plus agréables : juin est le mois le moins pluvieux en nombre de jours (6 jours de pluie pour 49 mm), et octobre reste doux avec 16,9 °C de maximale moyenne. Juillet et août sont les plus chauds, avec des maximales autour de 29 °C. Les mois d'hiver, dont janvier et décembre, sont frais, avec des maximales voisines de 5 °C.",
+ "un_jour": [
+  "Commencer la matinée au Lepkekert (Zoo), puis rejoindre le Pónifarm (Zoo) pour une visite plus calme avec des enfants.",
+  "Déjeuner au Tenisz Büfé Lángosos, avec des lángos, ou au Kisduna étterem pour une cuisine hongroise plus complète.",
+  "Visiter le Baktay Ervin Indián és Cowboy Kiállítás et le Német Nemzetiségi Tájház, deux musées complémentaires.",
+  "Se promener ensuite dans le Kéktó Szabadidőpark ou le Régi strand, anciens espaces de baignade transformés en parc.",
+  "Terminer par une pause au Semler Cukrászda, avant une soirée au Gubi kocsma ou au Zúzmara."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte des zoos et des parcs, avec le Lepkekert (Zoo), le Pónifarm (Zoo), puis le Kéktó Szabadidőpark et le Gondozott park, sok paddal.",
+  "jour 2 : Parcours culturel avec le Baktay Ervin Indián és Cowboy Kiállítás, la Maison du patrimoine allemand (Német Nemzetiségi Tájház), la Helytörténeti Gyűjtemény et le Csepel Autó gyártmánymúzeum, complétés par le Trianoni emlékmű, le mémorial József Attila et le Szovjet katonai emlékmű.",
+  "jour 3 : Matinée nature à la réserve Soroksári-Duna hókonyai Helyi TT, puis retour en ville par le Szerelemlakat, le Sziget színház park et le Városháza park, avec un dîner au Bíbor Liliom Étterem ou au Milano ételbár."
+ ],
+ "pour_qui": "Les familles avec enfants et les voyageurs curieux de la vie locale, qui aiment les parcs, les petits musées et une cuisine accessible, trouveront ici le plus de plaisir.",
+ "date": "2026-12-09T21:55:53Z",
+ "modele": "claude-haiku-5-5"
+}

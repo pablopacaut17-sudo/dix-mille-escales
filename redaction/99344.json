@@ -1,0 +1,44 @@
+{
+ "accroche": "Al Hindīyah, ville irakienne d'environ 140 000 habitants, se visite à une échelle humaine : un belvédère, une route vers Al-Hilla, deux monuments et une belle variété de grillades et de cafés. Les noms des lieux sont donnés ici en arabe, comme on les trouve sur place.",
+ "pourquoi": [
+  "La ville compte environ 140 000 habitants, assez pour avoir une vie urbaine réelle et assez peu pour que les déplacements restent simples.",
+  "Le belvédère منطقة الكوي est le premier lieu à voir, et il permet de prendre la mesure de la ville.",
+  "Le مسجد وحسينية كنوش et la بيت ابو رياض الجمعيه زياره offrent deux monuments à découvrir, l'un religieux, l'autre domestique.",
+  "La liste de restaurants est nombreuse et penche vers la viande grillée : kebabs, tikka, poulet et boucheries-restaurants.",
+  "Les prix sont nettement plus bas qu'en France, avec un niveau d'environ la moitié de celui de la France, ce qui rend les repas et les cafés très abordables."
+ ],
+ "conseils": [
+  "Montrez le nom arabe du lieu à votre interlocuteur plutôt que sa transcription : c'est la façon la plus sûre de vous faire comprendre.",
+  "Prévoyez un budget repas modeste : le niveau des prix est d'environ la moitié de celui de la France.",
+  "Pour un déjeuner de grillades, مطعم الروان السياحي et كباب ازهر آل عنبر sont deux options parmi les plus clairement identifiées dans nos relevés.",
+  "Pour une pause entre deux visites, le café مزاج كافيه est le lieu idéal, et il figure dans la liste.",
+  "Si vous cherchez du poulet plutôt que de la viande rouge, دجاج الصيد (دجاج حي) est l'adresse à noter.",
+  "Pour un repas rapide, همبركر عمو ابو زهراء fait office de restauration rapide sur votre trajet.",
+  "Les horaires d'ouverture des monuments et des restaurants ne figurent pas dans nos données : renseignez-vous sur place avant de partir, pour ne pas vous déplacer en vain.",
+  "Organisez vos visites en fin de journée ou tôt le matin, car la chaleur est très forte une bonne partie de l'année (voir ci-dessous).",
+  "Emportez de l'eau et prévoyez des pauses à l'ombre dès que la température monte."
+ ],
+ "a_eviter": [
+  "Sortir en milieu de journée de juin à août, périodes où les maxima moyens dépassent 43 °C.",
+  "Ignorer la pluie de novembre à janvier : elle atteint 19 à 28 mm par mois, ce qui peut rendre certains trajets moins commodes.",
+  "Compter sur des horaires sans les vérifier : nos données ne les indiquent pas.",
+  "Construire un programme trop chargé : les lieux à voir recensés sont peu nombreux, et une journée suffit pour les découvrir.",
+  "Repartir sans avoir goûté aux grillades : c'est l'une des spécialités les plus représentées dans les adresses recensées."
+ ],
+ "quand_partir": "Mars et avril sont les mois les plus agréables, avec des maxima de 25 à 31 °C et peu de pluie (20 mm puis 18 mm). Novembre reste doux (23,8 °C) mais plus arrosé (22 mm), tandis que de juin à août les maxima dépassent 43 °C sans une goutte de pluie, ce qui rend les visites difficiles.",
+ "un_jour": [
+  "Matin : visite du belvédère منطقة الكوي, pour prendre la mesure de la ville avant de la parcourir.",
+  "Midi : déjeuner de grillades au مطعم الروان السياحي ou au كباب ازهر آل عنبر.",
+  "Début d'après-midi : visite de la بيت ابو رياض الجمعيه زياره.",
+  "Fin d'après-midi : découverte du مسجد وحسينية كنوش.",
+  "Soirée : pause au café مزاج كافيه avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : belvédère منطقة الكوي le matin, puis بيت ابو رياض الجمعيه زياره l'après-midi, et dîner au مطعم دربونة اهلنا.",
+  "jour 2 : route du الطريق الى الحلة le matin, déjeuner au مطعم ابو اثير (مشويات تكه وكباب), puis مسجد وحسينية كنوش en fin de journée.",
+  "jour 3 : journée consacrée à la table, avec le مطعم القنديل, la قصابية اسامة, عباس القصاب, ابو محمد الكصاب, le مطعم كباب et le دجاج الصيد (دجاج حي), et une pause au café مزاج كافيه."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie locale, du patrimoine religieux et domestique et de la cuisine de grillades, qui aime se déplacer sans circuit balisé et qui accepte de s'organiser autour de la chaleur.",
+ "date": "2026-12-19T03:29:59Z",
+ "modele": "claude-haiku-5-5"
+}

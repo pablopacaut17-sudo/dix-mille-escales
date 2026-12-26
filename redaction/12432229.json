@@ -1,0 +1,43 @@
+{
+ "accroche": "Sudoeste/Octagonal est un quartier d'environ 44 000 habitants où l'on vient autant pour ses musées et ses places ombragées que pour sa cuisine variée. Le rythme y est calme, à la mesure d'une vie de quartier brésilien.",
+ "pourquoi": [
+  "Le Memorial JK figure dans la liste à la fois comme musée et comme monument, ce qui en fait un point de départ idéal pour comprendre la ville.",
+  "Le Parque da Cidade Dona Sarah Kubitschek offre un grand espace vert pour marcher ou se détendre loin des rues animées.",
+  "Les petites places du quartier, comme la Praça da Paroquia Santa Teresinha ou la Praça Enfermeira Anna Nery, se prêtent aux pauses sans programme.",
+  "La table est variée : pastel, burgers, bistrot, cuisine japonaise, libanaise, argentine ou régionale, selon l'envie du moment.",
+  "Selon les données disponibles, les prix se situent à environ 60 % du niveau français, ce qui rend les repas et les cafés plus abordables."
+ ],
+ "conseils": [
+  "Commencez par le Memorial JK, puis enchaînez avec le Museu da Imprensa si le cœur vous en dit, les deux étant proches dans la liste des lieux à voir.",
+  "Réservez le Parque da Cidade pour le matin ou la fin de journée, en particulier entre août et octobre, quand la chaleur est la plus forte.",
+  "Emportez de l'eau et une protection solaire, car les journées chaudes sont fréquentes et les lieux de plein air offrent peu d'ombre.",
+  "Pour un petit-déjeuner ou un café, Saboretto Cafés Especiais propose aussi sandwichs et crêpes, et Belini Café est une bonne alternative.",
+  "Pour un repas rapide, la Pastelaria do beto propose pastels, sandwichs et espetinhos, tandis que l'Açaí Artesanal convient à une pause fraîche.",
+  "Si vous aimez la cuisine japonaise, Hajime et Restaurante Goemon sont tous deux listés dans cette catégorie.",
+  "Pour un dîner plus posé, La Fleur Bistrô, Brasiliano ou Rossoni sont à considérer selon que vous préférez le bistrot ou la cuisine régionale.",
+  "Pour la bière, le Camberra Cervejas Especiais est un pub à retenir en fin de journée.",
+  "Vérifiez les horaires d'ouverture des musées, églises et lieux de spectacle avant de vous déplacer, car ces informations ne figurent pas dans nos données."
+ ],
+ "a_eviter": [
+  "Sortir en plein midi sans protection pendant la saison chaude, les températures maximales moyennes atteignant 30 à 32 °C d'août à octobre.",
+  "Venir sans parapluie entre novembre et mars, période où les cumuls mensuels sont de 180 mm et plus.",
+  "Supposer que tous les lieux sont ouverts en permanence ou aux mêmes heures ; vérifiez-le sur place avant de partir.",
+  "Planifier une visite de tous les sites en une seule journée, les déplacements entre parcs, musées et places prenant du temps."
+ ],
+ "quand_partir": "Les mois les plus secs sont juin et juillet, avec seulement 5 mm et 2 mm de pluie en moyenne, et mai reste peu arrosé avec 25 mm. Août et septembre sont plus chauds, avec des maximales moyennes de 30 à 32 °C, mais les pluies y restent faibles. Novembre à mars sont les mois les plus pluvieux, avec des cumuls de 180 à 221 mm.",
+ "un_jour": [
+  "Matin : visite du Memorial JK, musée puis monument.",
+  "Midi : déjeuner simple à la Pastelaria do beto ou à l'Açaí Artesanal.",
+  "Après-midi : promenade au Parque da Cidade Dona Sarah Kubitschek, en évitant la chaleur de midi.",
+  "Fin d'après-midi : pause à la Praça da Paroquia Santa Teresinha, puis visite de l'Igrejinha Nossa Senhora de Fátima.",
+  "Soir : dîner à La Fleur Bistrô ou chez Brasiliano, puis verre au Camberra Cervejas Especiais."
+ ],
+ "trois_jours": [
+  "Jour 1 : Memorial JK, Museu da Imprensa, café au Saboretto Cafés Especiais, puis soirée tranquille dans le quartier.",
+  "Jour 2 : Parque da Cidade Dona Sarah Kubitschek, Bosque 101 et les places Praça SRI 02 et Praça Enfermeira Anna Nery, avec déjeuner au Caminito Parrilla et dîner au Peixe na Rede.",
+  "Jour 3 : Arena BRB Nilson Nelson, Memorial dos Povos Indígenas, Eduardo e Mônica, Obelisco Militar de Brasília et Igrejinha Nossa Senhora de Fátima, avant un dernier dîner chez Rossoni."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de vie de quartier, qui aime flâner sur les places, goûter une cuisine variée et profiter de prix modérés.",
+ "date": "2026-12-09T14:43:58Z",
+ "modele": "claude-haiku-5-5"
+}

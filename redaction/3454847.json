@@ -1,0 +1,45 @@
+{
+ "accroche": "Fondée en 1858 dans l'État du Minas Gerais, Passos se découvre à pied, de place en place. Ses nombreux petits parcs, ses pizzerias, ses churrascarias et ses glaciers composent une vie de quartier simple et abordable.",
+ "pourquoi": [
+  "Passos a été fondée en 1858 et s'étend sur 1 339 km² dans l'État du Minas Gerais, ce qui laisse de la place pour sortir du centre.",
+  "Le réseau de places et de petits parcs invite à flâner de l'une à l'autre et à observer la vie locale.",
+  "La cuisine est variée, des pizzerias et restaurants japonais aux churrascarias, en passant par les pâtisseries de pão de queijo.",
+  "Les prix sont nettement plus bas qu'en France : l'indicateur fourni situe le niveau à environ 60 % du niveau français.",
+  "La ville convient à qui recherche une escapade sans programme chargé, plutôt qu'une succession de monuments."
+ ],
+ "conseils": [
+  "Avec un niveau de prix d'environ 60 % de celui de la France, le budget pour les repas et les sorties reste mesuré.",
+  "Pour un repas rapide, les snacks comme Oba oba lanchonete, Água na Boca ou Hakuna Batata offrent un format léger.",
+  "Goûtez le pão de queijo chez Delícias do Pão de Queijo, un bon arrêt pour une pause entre deux visites.",
+  "Pour un repas plus copieux, la Churrascaria Gaúcha est une option à réserver aux appétits importants.",
+  "Un jus chez Vitamina Central ou une glace chez Mangutti ou Sorveteria Gelatto rafraîchit bien les après-midi chauds.",
+  "Pour une soirée, Bar do Limão et Bar do Osmar figurent parmi les adresses citées.",
+  "Les places sont nombreuses et souvent petites : prévoyez de marcher, et de regrouper vos visites par quartier.",
+  "Certaines entrées apparaissent en double dans les données ; vérifiez l'emplacement exact avant de partir.",
+  "Les fiches disponibles ne donnent ni horaires ni tarifs : renseignez-vous sur place avant chaque sortie.",
+  "Prévoyez un parapluie si vous venez entre novembre et mars, période des pluies les plus fortes."
+ ],
+ "a_eviter": [
+  "Planifier des visites en extérieur pendant les mois les plus pluvieux, de novembre à mars, sans solution de repli.",
+  "Compter sur des horaires ou des prix précis : aucune donnée fiable de ce type n'est disponible.",
+  "Prendre chaque entrée de la liste pour une attraction touristique : certaines ne relèvent pas du tourisme.",
+  "Chercher des monuments ou des musées : les données ne mentionnent que des parcs, des places et des restaurants.",
+  "Sous-estimer la chaleur de septembre et octobre, où les températures maximales atteignent environ 30 °C."
+ ],
+ "quand_partir": "Les mois les plus secs vont de juin à août, avec 11 à 17 mm de pluie par mois et des maximales de 24 à 28 °C. Septembre et octobre sont les plus chauds, autour de 30 °C, mais les pluies reprennent dès octobre avec 107 mm. De novembre à mars, les précipitations dépassent 160 mm par mois.",
+ "un_jour": [
+  "Matin : flâner dans l'Área Verde (Parc), puis passer à la Praça Santa Helena (Parc).",
+  "Midi : déjeuner à la Churrascaria Gaúcha.",
+  "Après-midi : découvrir la Praça Lúcio Bittencourt (Parc) et le Pomar (Parc).",
+  "Fin d'après-midi : s'arrêter à la Praça São Francisco (Parc).",
+  "Soirée : finir avec une glace à la Sorveteria Gelatto."
+ ],
+ "trois_jours": [
+  "jour 1 : Centre-ville. Área Verde (Parc), Praça Santa Helena (Parc), Praça Lúcio Bittencourt (Parc), Praça São Francisco (Parc) et Praça da Capela (Parc), avec un déjeuner à la Pizzaria Carraro.",
+  "jour 2 : Pomars et places de quartier. Pomar da Dona Elza (Parc), Pomar da Francez (Parc), Praça Trindade (Parc), Praça Borsari (Parc) et Praça Uberlandia (Parc), puis un dîner au Bar do Osmar.",
+  "jour 3 : Quartiers périphériques. Parque Sabiá (Parc), Pequena praça Sabia (Parc), Parque Área Verde Vila Formosa (Parc), les places du Bairro Vila Rica et le Parque de Exposições Adolfo Coelho (Parc), avec un déjeuner au Kampai Ima."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, à l'aise à pied, qui préfère les places, les parcs et la cuisine de quartier à une liste de monuments.",
+ "date": "2026-12-19T03:48:48Z",
+ "modele": "claude-haiku-5-5"
+}

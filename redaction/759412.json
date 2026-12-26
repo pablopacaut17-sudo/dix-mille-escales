@@ -1,0 +1,43 @@
+{
+ "accroche": "Siedlce, ville de l'est de la Pologne dans la voïvodie de Mazovie, se découvre à pied, entre parcs, monuments et mémoire d'une histoire lourde. C'est une étape calme, rythmée par l'université et propice à la flânerie.",
+ "pourquoi": [
+  "Un réseau de parcs et de squares à traverser à pied, du Park Aleksandria au Skwer Niepodległości en passant par le Stary Park.",
+  "Une grande densité de mémoriaux, qui retracent l'histoire de la ville jusqu'aux drames de la Seconde Guerre mondiale.",
+  "Deux réserves naturelles à portée de marche, les Stawy Siedleckie et le Jeziorko Żytnia, pour respirer loin du centre.",
+  "Une vie universitaire réelle, Siedlce étant le siège de l'université de Siedlce.",
+  "Des prix abordables : d'après les données disponibles, le niveau de prix est d'environ deux tiers de celui de la France."
+ ],
+ "conseils": [
+  "Les deux musées, le Muzeum Diecezjalne w Siedlcach et le Muzeum Regionalne w Siedlcach, complètent bien une balade en ville. Leurs horaires ne figurent pas dans les données disponibles : vérifiez-les sur place avant de vous déplacer.",
+  "Les mémoriaux sont répartis dans toute la ville. Prévoyez un parcours à pied qui les relie plutôt que de les voir isolément.",
+  "Prenez le temps de lire les inscriptions des monuments dédiés aux victimes, comme le Skwer Pamięci Ofiar Zbrodni Katyńskiej ou le Pomnik ku czci rozstrzelanych przez hitlerowców. Chacun rappelle un épisode précis.",
+  "Pour une cuisine régionale, Kochanówka et Zaścianek Polski sont les adresses à privilégier. Bar Omega et Bar Pod Papugami proposent une cuisine polonaise plus simple.",
+  "Pour une pause café, la Kawiarnia Siedlecka et le Coffee&Tea House sont sur la liste des adresses disponibles.",
+  "La Piwiarnia Królewska est un pub qui propose aussi du café et des grillades, pratique pour un dîner détendu.",
+  "Si vous cherchez une cuisine différente, le Halong (vietnamien) et le Thai & Sushi Park (thaïlandais et sushis) offrent une alternative aux plats polonais.",
+  "Pour les réserves naturelles, prévoyez des vêtements adaptés à la saison, car les écarts de température entre les mois sont marqués."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans préparation : en janvier, la température maximale moyenne tombe à -1,7 °C.",
+  "Réduire la visite aux monuments : les parcs et les squares méritent un vrai temps de promenade.",
+  "Passer devant les mémoriaux sans s'y arrêter. Plusieurs rappellent l'occupation allemande, dont la déportation des juifs du ghetto vers le camp de Treblinka à partir d'août 1942.",
+  "Compter sur des horaires sans les vérifier, car ils ne sont pas précisés dans les données disponibles.",
+  "Sous-estimer la pluie de mai à août : chaque mois de cette période dépasse 65 mm de précipitations en moyenne."
+ ],
+ "quand_partir": "Mai, juin et septembre offrent les températures les plus douces, avec des maximales moyennes situées entre environ 19 et 23 °C. Juillet est le mois le plus chaud, avec une maximale moyenne de 26,1 °C, mais il figure aussi parmi les plus arrosés. De décembre à février, les maximales moyennes restent sous 1 °C.",
+ "un_jour": [
+  "Commencez par le Park Aleksandria, puis rejoignez le Stary Park à pied.",
+  "Passez au Muzeum Regionalne w Siedlcach pour replacer la ville dans son histoire.",
+  "Poursuivez vers le Pomnik Tadeusza Kościuszki et le Pomnik Wolności, deux monuments du centre.",
+  "Déjeunez à Kochanówka ou à Zaścianek Polski pour goûter la cuisine régionale.",
+  "Terminez par une pause au Coffee&Tea House ou à la Kawiarnia Siedlecka."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et centre-ville. Matinée au Stary Rynek, au Skwer Niepodległości et au Park Aleksandria, puis au Stary Park. Dîner à la Piwiarnia Królewska.",
+  "jour 2 : mémoire de la ville. Visite du Muzeum Diecezjalne w Siedlcach et du Muzeum Regionalne w Siedlcach, puis les mémoriaux du Skwer Pamięci Ofiar Zbrodni Katyńskiej, du Pomnik ku czci rozstrzelanych przez hitlerowców et du Pomnik Jana Pawła II. Déjeuner au Bar Omega, fin d'après-midi à la Kolumna toskańska.",
+  "jour 3 : nature et retour. Matinée à la réserve naturelle des Stawy Siedleckie, puis au Jeziorko Żytnia. Déjeuner au Thai & Sushi Park ou au Halong avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de mémoire, qui aime marcher, lire les monuments et découvrir une ville polonaise loin des circuits touristiques habituels.",
+ "date": "2026-12-09T10:33:19Z",
+ "modele": "claude-haiku-5-5"
+}

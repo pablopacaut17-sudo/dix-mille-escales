@@ -1,0 +1,43 @@
+{
+ "accroche": "Oust-Katav est une petite ville de l'oblast de Tcheliabinsk, fondée en 1758, nichée dans une vallée où se succèdent une vieille ville et trois quartiers plus récents. Sur les rochers, les sommets et les parcs qui l'entourent, on mesure vite ce que l'Oural offre hors des grandes routes.",
+ "pourquoi": [
+  "La vieille ville occupe une vallée, ce qui donne à la ville une géographie lisible : on comprend vite comment elle s'est développée autour de son noyau ancien.",
+  "Les sommets Шихан, Могильная et Кладеная offrent des points de vue sur le paysage local et sont le cœur des sorties en plein air.",
+  "Les falaises Скала Медведь et Камень Любви, ainsi que le site сплав старт, permettent de compléter une journée consacrée à la nature.",
+  "Les parcs Победы et Кондрина offrent des espaces de promenade pour se reposer entre deux excursions.",
+  "La ville se trouve près du chemin de fer Transsibérien et de la route fédérale M5 Oural, ce qui en fait une étape possible pour qui traverse la région."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en cyrillique dans les sources : écrivez-les en russe sur votre téléphone ou faites-les noter avant de partir, cela facilitera les demandes de direction.",
+  "Prévoyez une tenue adaptée aux écarts de température : en janvier, les maximales moyennes tombent autour de -11 °C, alors qu'en juillet elles dépassent 23 °C.",
+  "Pour les sommets, emportez de bonnes chaussures et de l'eau, car les trajets se font en extérieur et les conditions changent vite selon la saison.",
+  "Le site сплав старт suggère une activité liée au rafting ou au départ de descente en eau : renseignez-vous sur place avant de vous engager.",
+  "Les cafés Русь et Ноян sont cités comme adresses où faire une pause ; pour un repas plus rapide, Sushi Moji est mentionné comme restauration rapide.",
+  "Selon l'indicateur de niveau de prix fourni, la ville serait environ deux fois moins chère que la France : prévoyez un budget modéré pour la nourriture et les petites dépenses.",
+  "Les trois quartiers MKR 1, MKR 2 et MKR 3 sont plus récents que la vieille ville : une promenade entre ces deux parties permet de voir l'évolution urbaine.",
+  "Vérifiez les horaires d'ouverture des cafés et des sites avant de vous déplacer, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Arriver sans avoir noté en cyrillique les noms des lieux et des cafés, ce qui complique les déplacements.",
+  "Partir en excursion sur les sommets ou les falaises sans équipement adapté, surtout hors des mois d'été.",
+  "Sous-estimer le froid de l'hiver, avec des températures maximales moyennes en dessous de -9 °C de novembre à février.",
+  "Prévoir une visite en juin sans parapluie : c'est le mois où les précipitations moyennes sont les plus élevées, avec 81 mm.",
+  "Compter sur des informations précises d'horaires ou de tarifs sans les vérifier sur place."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux où les maximales restent douces, de mai à septembre, avec des températures moyennes entre 15 et 24 °C environ. Juillet est le mois le plus chaud, avec une maximale moyenne de 23,6 °C, tandis que juin est le plus arrosé avec 81 mm de pluie. De novembre à mars, les maximales restent négatives ou proches de zéro, ce qui réserve la visite aux voyageurs qui acceptent le froid.",
+ "un_jour": [
+  "Matin : commencer par la vieille ville, dans la vallée, puis rejoindre le parc Победы.",
+  "Midi : pause au café Русь ou Ноян.",
+  "Après-midi : monter vers le sommet Шихан ou Кладеная pour le point de vue, selon votre forme physique.",
+  "Fin d'après-midi : passer par la Скала Медведь, puis par le Камень Любви.",
+  "Soirée : dîner à Sushi Moji ou retour vers le parc Кондрина pour une dernière promenade."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de la vieille ville dans la vallée, puis promenade au parc Победы et pause au café Русь.",
+  "jour 2 : randonnée vers les sommets Шихан, Могильная et Кладеная, avec retour par les falaises Скала Медведь et Камень Любви.",
+  "jour 3 : visite du site сплав старт, puis traversée des quartiers MKR 1, MKR 2 et MKR 3 et dernier repas au café Ноян avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de l'Oural et des villes peu touristiques, qui aime combiner promenades urbaines et randonnées modérées sur les sommets et falaises de la région.",
+ "date": "2026-12-09T21:50:17Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,33 @@
+{
+ "accroche": "Les faits fournis ne suffisent pas à rédiger un guide fiable sur Hyde Park : on sait seulement qu'il s'agit d'une localité des États-Unis d'environ 26 893 habitants. Ce qui suit signale ce qui manque plutôt que de combler les vides par des suppositions.",
+ "pourquoi": [
+  "Les faits fournis ne décrivent ni l'ambiance, ni le patrimoine, ni les activités du lieu, donc aucune raison d'y aller ne peut être établie à partir de ces seules données.",
+  "Le nom « Hyde Park » désigne plusieurs localités et quartiers aux États-Unis, ce qui rend impossible de savoir de quel endroit il s'agit exactement.",
+  "Une fiche qui indiquerait uniquement le nom, le pays et la population ne permet pas de juger de l'intérêt touristique d'une ville."
+ ],
+ "conseils": [
+  "Précisez d'abord l'État ou la région concernés, car « Hyde Park » existe dans plusieurs endroits des États-Unis.",
+  "Vérifiez la source et la date du chiffre de population (26 893 habitants), qui peut évoluer d'un recensement à l'autre.",
+  "Ajoutez des faits vérifiés sur les lieux emblématiques, les quartiers et les transports avant de planifier un séjour.",
+  "Fournissez les normales climatiques de la localité pour pouvoir conseiller une période de visite.",
+  "Consultez l'office de tourisme local ou le site officiel de la municipalité pour les horaires, tarifs et accès actuels.",
+  "Pour un séjour, vérifiez les moyens de transport disponibles depuis la grande ville la plus proche, les informations fournies ne les mentionnant pas."
+ ],
+ "a_eviter": [
+  "Réserver un hébergement ou un transport sans avoir confirmé de quel « Hyde Park » il s'agit.",
+  "Se fier à des chiffres de population anciens sans les recouper avec une source officielle.",
+  "Supposer qu'un lieu célèbre d'un autre « Hyde Park » se trouve dans celui visé."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie, donc aucune période de visite ne peut être recommandée à partir des faits disponibles. Les données mensuelles de température et de précipitations de la localité permettraient de répondre à cette question.",
+ "un_jour": [
+  "Impossible de proposer un programme d'une journée : aucun lieu précis n'est cité dans les faits fournis. Des informations sur les sites, quartiers ou attractions de la localité sont nécessaires."
+ ],
+ "trois_jours": [
+  "Jour 1 : non proposable, les faits ne citent aucun lieu à visiter.",
+  "Jour 2 : non proposable, les faits ne citent aucun lieu à visiter.",
+  "Jour 3 : non proposable, les faits ne citent aucun lieu à visiter."
+ ],
+ "pour_qui": "Ce guide ne peut pas encore orienter un type de voyageur, faute de faits suffisants sur la localité ; il faudra d'abord compléter les données.",
+ "date": "2026-12-18T22:20:15Z",
+ "modele": "claude-haiku-5-5"
+}

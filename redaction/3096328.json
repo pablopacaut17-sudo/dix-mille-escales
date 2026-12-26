@@ -1,0 +1,42 @@
+{
+ "accroche": "Kęty, ville polonaise d'environ 19 000 habitants, se découvre à pied, entre églises, musées et parcs. Son offre de restauration, des cafés aux pizzerias en passant par les pubs, permet de ponctuer la visite sans programme serré.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 19 000 habitants, où l'on peut circuler sans hâte d'un lieu à l'autre.",
+  "Un patrimoine religieux notable, avec quatre églises répertoriées, dont celles consacrées à sainte Marguerite et sainte Catherine, à la Sainte Trinité et à l'Immaculée Conception.",
+  "Des lieux de mémoire, comme la Tombe du Soldat inconnu et le monument consacré à la Confédération de Bar, qui témoignent de l'histoire locale.",
+  "Une série de parcs variés, du Park Lipowy au Tajemniczy Ogród en passant par le Park Dziewońskiego, le Ogród Miodowy et la Radosna Szkoła.",
+  "Une cuisine éclectique : polonaise, italienne, poisson, grill, kebab et glaces figurent parmi les options répertoriées."
+ ],
+ "conseils": [
+  "Les quatre églises et le monument de saint Jean Kanty se regroupent bien dans une demi-journée de visite, mais vérifiez leurs horaires sur place, car ils ne figurent pas dans nos relevés.",
+  "Les horaires d'ouverture des musées, de la Salle de tradition du groupe opérationnel « Kęty » et des autres sites ne sont pas connus ici : renseignez-vous avant de vous déplacer.",
+  "Le château de Bułowice (Zamek Bulowicki) et le manoir fortifié de Czaniec (Dwór obronny w Czańcu) demandent une préparation : leur localisation précise et leur accès ne sont pas détaillés dans nos relevés, donc organisez votre trajet à l'avance.",
+  "Les parcs se prêtent aux pauses entre deux visites ; le Park Lipowy et le Park Dziewońskiego sont de bons points de repli.",
+  "Pour un repas soigné, Osteria et Na Językach proposent cuisine polonaise et italienne, tandis que Relax se distingue par son offre de poisson.",
+  "Pour une pause rapide, u Pajdy et delikatesy Euro servent kebab, Ice Spot des glaces et Wild Bean Cafe propose café.",
+  "Pour la soirée, les pubs Stylowa, Faraon et Pod Strzechą, ainsi que le bar Kameleon, offrent des options différentes.",
+  "Les horaires des restaurants et cafés ne figurent pas dans nos relevés : vérifiez-les avant de vous y rendre, surtout en soirée."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires d'ouverture sans les vérifier, car aucune information à ce sujet n'est disponible dans nos relevés.",
+  "Limiter sa journée aux seuls lieux de culte : les musées et les parcs complètent utilement le parcours.",
+  "Passer devant la Tombe du Soldat inconnu sans marquer une pause, alors qu'elle fait partie des lieux de mémoire de la ville.",
+  "Partir pour les sites les plus éloignés sans avoir cherché au préalable comment s'y rendre."
+ ],
+ "quand_partir": "Les faits dont je dispose ne contiennent aucune donnée de normales climatiques pour Kęty, je ne peux donc pas recommander une saison en m'appuyant sur des chiffres. Consultez un service météorologique officiel pour la période envisagée avant de fixer vos dates, en particulier si vous prévoyez de longues promenades dans les parcs.",
+ "un_jour": [
+  "Matinée : visite du Muzeum im. Aleksandra Kłosińskiego, puis de l'église sainte Marguerite et sainte Catherine.",
+  "Fin de matinée : recueillement devant la Tombe du Soldat inconnu, puis passage par le monument consacré à la Confédération de Bar.",
+  "Midi : déjeuner chez Osteria ou Na Językach.",
+  "Après-midi : promenade au Park Lipowy, puis halte au Ice Spot ou au Wild Bean Cafe.",
+  "Soirée : verre au pub Stylowa ou au Kameleon."
+ ],
+ "trois_jours": [
+  "Jour 1 : les églises. Église de la Sainte Trinité, église de l'Immaculée Conception, église saint Jean Kanty à Kęty et église sainte Marguerite et sainte Catherine, complétées par le monument à saint Jean Kanty. Dîner chez Relax ou Osteria.",
+  "Jour 2 : la mémoire et les musées. Muzeum im. Aleksandra Kłosińskiego, Salle de tradition du groupe opérationnel « Kęty », Stolarnia et monument de la Confédération de Bar, en terminant par la Tombe du Soldat inconnu. Déjeuner chez Mimoza, puis soirée au Faraon ou au Pod Strzechą.",
+  "Jour 3 : châteaux et parcs. Château de Bułowice et manoir fortifié de Czaniec, si l'accès est confirmé, puis retour par le Park Dziewońskiego, le Tajemniczy Ogród, l'Ogród Miodowy et la Radosna Szkoła. Dîner chez Buon Giorno ou Nocny Marek II."
+ ],
+ "pour_qui": "Ce voyageur qui aime les petites villes calmes, les églises, l'histoire locale et les flâneries dans les parcs, et qui apprécie de passer sans programme serré d'un café à un restaurant.",
+ "date": "2026-12-18T23:06:08Z",
+ "modele": "claude-haiku-5-5"
+}

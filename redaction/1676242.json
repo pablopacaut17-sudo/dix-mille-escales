@@ -1,0 +1,42 @@
+{
+ "accroche": "Hengchun est une petite ville d'environ 30 000 habitants, au sud de Taïwan, où l'on circule à pied entre parcs, portes anciennes et petits restaurants. Elle se découvre mieux lentement, en prenant le temps de s'arrêter dans les cafés et les échoppes du centre.",
+ "pourquoi": [
+  "Le site d'Ajia's home, lié au tournage du film Kaiji Qihao (海角七號), permet de voir un lieu associé à l'une des œuvres les plus connues de Taïwan.",
+  "Les portes de ville, à l'ouest (西門) et à l'est (東門), rappellent l'organisation historique de la cité et se visitent en quelques minutes.",
+  "Le parc du Ministère de la Culture (石牌公園) et le parc municipal n°3 offrent des pauses agréables au milieu de la ville.",
+  "Le zoo de cerfs de Lujing (鹿境梅花鹿生態園區) est une halte distincte du reste du programme pour qui voyage avec des enfants.",
+  "La variété de la restauration, des brioches vapeur aux grillades et au fruits de mer, permet de manger à toute heure sans longues déambulations."
+ ],
+ "conseils": [
+  "Le nom de chaque lieu est donné en chinois suivi de sa traduction ; montrez le caractère chinois à votre interlocuteur ou sur votre téléphone pour vous faire comprendre plus facilement.",
+  "Plusieurs lieux apparaissent deux fois dans la liste (Beimen 北門 et les ruines de briqueterie Lianfu 聯福磚窯), ce qui ne signifie pas qu'il faille les chercher à deux endroits différents : vérifiez l'adresse avant de vous déplacer.",
+  "Pour les cafés, l'option 恆春信用組合 et 肥春號站前店 sont deux adresses distinctes à repérer selon votre trajet, la seconde étant signalée comme proche de la gare.",
+  "Pour un repas rapide et typique, 八方雲集 (dumplings) et 臭脯餅 (cuisine chinoise de rue) sont des choix simples, sans réservation indiquée dans les faits.",
+  "Si vous aimez les grillades, 武方牛排 figure parmi les restaurants spécialisés ; comptez sur une cuisine de type steakhouse plutôt que sur une simple restauration rapide.",
+  "Le sommet de Chiniuling (赤牛嶺) demande un peu de marche : prévoyez de l'eau et des chaussures adaptées.",
+  "Les horaires d'ouverture, les tarifs et les jours de fermeture ne figurent pas dans les données disponibles : appelez ou consultez les pages officielles avant de vous déplacer pour éviter les mauvaises surprises.",
+  "Pour le zoo de cerfs, le temps de visite est à évaluer sur place ; combinez-le avec le parc du Ministère de la Culture si vous êtes dans la même zone."
+ ],
+ "a_eviter": [
+  "Planifier une visite sans vérifier les horaires, faute de données fiables sur les ouvertures des sites et des restaurants.",
+  "Compter parcourir la ville en un temps très court : les lieux sont dispersés (portes, parcs, sommet, ruines) et demandent des déplacements.",
+  "Négliger le nom chinois des lieux, qui est souvent la seule référence fiable sur place.",
+  "Aller au sommet de Chiniuling sans préparation, malgré sa simple altitude apparente dans les données."
+ ],
+ "quand_partir": "Les normales climatiques mensuelles n'ayant pas été fournies dans les faits vérifiés, aucune saison précise ne peut être recommandée ici. Consultez les moyennes météorologiques officielles de Taïwan avant de fixer vos dates, et prévoyez un plan de repli en intérieur en cas de mauvais temps.",
+ "un_jour": [
+  "Commencez par la porte ouest (西門), puis la porte est (東門) pour situer le centre ancien.",
+  "Poursuivez vers le parc du Ministère de la Culture (恆春鎮石牌公園) et le parc municipal n°3 (恆春鎮第三號公園) pour une pause à l'ombre.",
+  "Déjeunez à 八方雲集 ou 臭脯餅, selon votre envie de cuisine chinoise rapide.",
+  "Visitez le site d'Ajia's home (阿嘉的家), lieu de tournage de Kaiji Qihao (海角七號), en fin d'après-midi.",
+  "Terminez par un dîner à 武方牛排 ou 雲鶴拉麵 selon votre appétit."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du centre historique avec les portes ouest (西門) et est (東門), le parc du Ministère de la Culture (恆春鎮石牌公園) et le parc municipal n°3 (恆春鎮第三號公園), puis dîner à 好好吃飯.",
+  "jour 2 : Visite du zoo de cerfs de Lujing (鹿境梅花鹿生態園區), puis les ruines de la briqueterie Lianfu (聯福磚窯), la stèle 禁自盡圖賴碑 et l'ancien site de Beimen (北門), avec pause café au 肥春號站前店.",
+  "jour 3 : Ascension du sommet Chiniuling (赤牛嶺) en matinée, visite du site d'Ajia's home (阿嘉的家), et déjeuner à 輝哥生魚片 ou 39焗烤家族 恆春店 avant de repartir."
+ ],
+ "pour_qui": "Ce voyage convient surtout à celui qui aime flâner dans une petite ville tranquille, s'intéresser à son histoire et à ses lieux de cinéma, et qui apprécie de manger local sans programme trop serré.",
+ "date": "2026-12-18T22:08:46Z",
+ "modele": "claude-haiku-5-5"
+}

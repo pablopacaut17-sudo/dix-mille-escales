@@ -1,0 +1,43 @@
+{
+ "accroche": "Ryōgoku se découvre à pied, au fil de parcs, de collines et de lieux de mémoire, loin des circuits habituels. C'est une ville à taille humaine, où l'on prend le temps de flâner entre deux repas simples.",
+ "pourquoi": [
+  "Une ville à l'échelle humaine, où l'essentiel se visite sans se presser.",
+  "Un réseau de parcs variés, de la colline de ひこうきの丘 aux espaces de jeux de 両国児童遊園, pour des pauses calmes.",
+  "Des mémoriaux comme 富里牧羊場跡 et 空の安全, qui offrent une lecture locale du territoire.",
+  "Une cuisine accessible, du ramen chez くるまやラーメン aux plats chinois de バーミヤン, à un niveau de prix d'environ 15 % inférieur à celui de la France selon l'indice fourni."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements superposables : les températures moyennes maximales vont de 9,4 °C en janvier à 32,6 °C en août.",
+  "Emportez un parapluie en septembre, le mois le plus pluvieux des normales (202 mm sur 14 jours de pluie).",
+  "Regroupez vos visites par parcs et gardez de la marge pour vous asseoir, comme dans les espaces verts de さくらの丘公園.",
+  "Pour un déjeuner rapide, ほっともっと propose une restauration japonaise simple, idéale entre deux visites.",
+  "Pour un repas plus posé, くるまやラーメン sert des ramen et FUWARI est une adresse à noter pour dîner sur place.",
+  "Vérifiez les horaires des lieux et des restaurants avant de partir, car ces informations ne figurent pas dans les données de ce guide.",
+  "En plein été, privilégiez les visites tôt le matin ou en fin de journée, quand la chaleur est moins forte.",
+  "Dans les mémoriaux, adoptez une attitude calme et respectueuse, qui convient aussi aux abords des parcs."
+ ],
+ "a_eviter": [
+  "Visiter en septembre sans protection contre la pluie, mois où les précipitations sont les plus abondantes.",
+  "Sous-estimer la chaleur de juillet et d'août, où les maximales dépassent 31 °C.",
+  "Traiter les mémoriaux comme de simples parcs de passage, alors qu'ils demandent un moment de recueillement.",
+  "Ne compter que sur la restauration rapide, en oubliant de goûter aux adresses plus posées.",
+  "Partir sans vérifier les horaires d'ouverture, faute d'information fiable dans ce guide."
+ ],
+ "quand_partir": "Novembre est un bon compromis : 17,4 °C en moyenne maximale, 79 mm de pluie répartis sur 7 jours seulement. Janvier et février sont les mois les plus secs (35 mm et 54 mm), mais les après-midi restent frais, autour de 9 à 11 °C. Avril, avec 19,6 °C et 12 jours de pluie, reste une période agréable pour marcher dans les parcs.",
+ "un_jour": [
+  "Matin : une première promenade à さくらの丘公園, puis la colline de ひこうきの丘.",
+  "Fin de matinée : une halte au parc 三里塚第1公園.",
+  "Déjeuner : ramen chez くるまやラーメン ou plat chinois chez バーミヤン.",
+  "Après-midi : recueillement au site de 富里牧羊場跡, puis au mémorial 空の安全.",
+  "Fin de journée : détente au parc 富里中央公園."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des parcs さくらの丘公園, ひこうきの丘 et 三里塚第1公園, avec un déjeuner chez くるまやラーメン.",
+  "Jour 2 : visite des mémoriaux 富里牧羊場跡 et 空の安全, suivie de 富里市営運動場 et d'une pause à 両国児童遊園.",
+  "Jour 3 : matinée libre dans 富里中央公園, déjeuner rapide chez ほっともっt, puis dîner à FUWARI avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de vie locale, qui aiment les promenades tranquilles, les lieux de mémoire et les repas simples, y compris les familles avec de jeunes enfants.",
+ "note_verification": "Attention : le nom « Ryōgoku » ne correspond pas aux lieux fournis. Les noms 三里塚 et 富里 (avec le chiffre de population) renvoient plutôt à la ville de Tomisato, dans la préfecture de Chiba, et non au quartier de Ryōgoku à Tokyo. Les faits doivent être vérifiés avant publication.",
+ "date": "2026-12-09T12:32:27Z",
+ "modele": "claude-haiku-5-5"
+}

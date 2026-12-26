@@ -1,0 +1,42 @@
+{
+ "accroche": "Bandar-e Kangān, ville iranienne d'environ 60 000 habitants, se découvre d'abord par ses nombreux parcs, dont certains sont au bord de la mer, et par une offre de cafés, de glaciers et de restaurants assez variée. Venez de préférence en hiver ou au printemps, quand les températures restent supportables.",
+ "pourquoi": [
+  "Les parcs forment l'ossature de la visite : une dizaine d'espaces verts sont répertoriés, du parc de la palmeraie (پارک نخلستان) au parc pour enfants (پارک کودک).",
+  "Plusieurs parcs sont côtiers, comme le parc côtier Imam Reza (پارک ساحلی امام رضا(ع)) ou le parc côtier (بوستان ساحلی), ce qui offre des promenades en bord de mer.",
+  "Le village touristique Marjan (دهکده گردشکری مرجان) est un site dédié aux visiteurs, à intégrer à une journée au bord de l'eau.",
+  "La scène gourmande est dense pour une ville de cette taille : une dizaine d'adresses de restaurants, près d'une demi-douzaine de cafés et de glaciers, et plusieurs options de restauration rapide.",
+  "Une ville à taille humaine, où l'on peut passer d'un parc à un café en quelques trajets, sans longues distances à planifier."
+ ],
+ "conseils": [
+  "Organisez vos sorties de parc tôt le matin ou en fin de journée : les maximales dépassent 37 °C de mai à octobre et atteignent 40 à 41 °C de juin à août.",
+  "Pour un repas local, le restaurant traditionnel Nakhoda (رستوران سنتی ناخدا) est l'adresse la plus proche de l'esprit cuisine du pays, tandis que le restaurant et vente à emporter Dârchin (رستوران و بیرون بر دارچین) propose un menu plus large, de la grillade à la pizza.",
+  "Pour une pause fraîche, les glaciers Nemat (بستنی نعمت) et Kenartakhteh (بستنی کنارتخته) sont cités parmi les adresses à glaces, et le café Limer (کافه لیمر) figure parmi les cafés.",
+  "Le complexe alimentaire Haft Khan Kangan (مجموعه غذایی هفت خوان کنگان) est une option à noter si vous souhaitez un restaurant plus étoffé pour un dîner.",
+  "Les noms des lieux figurent en persan dans nos données : notez-les dans leur graphie d'origine pour les montrer sur place ou les chercher sur une carte.",
+  "L'indice de niveau de prix fourni (4,6 par rapport à la France) n'est pas détaillé : ne le lisez pas comme un tarif et vérifiez les prix sur place.",
+  "Les mois les plus doux, de décembre à mars (environ 20 à 22 °C), sont les plus agréables pour marcher longuement dans les parcs."
+ ],
+ "a_eviter": [
+  "Prévoir une promenade en plein après-midi d'été : les températures moyennes maximales dépassent 40 °C de juin à août.",
+  "Partir en novembre ou en janvier sans protection contre la pluie, ces mois étant les plus arrosés (33 mm en novembre, 35 mm en janvier).",
+  "Se fier à l'indice de prix comme à une liste de tarifs : son unité n'est pas précisée.",
+  "Supposer les horaires d'ouverture des parcs, cafés et restaurants : ces informations ne figurent pas dans nos données, vérifiez-les sur place.",
+  "Se limiter à la restauration rapide : une bonne part des adresses listées sont des restaurants ou des cafés, à varier au fil du séjour."
+ ],
+ "quand_partir": "Les températures les plus fortes vont de mai à octobre, avec des maximales de 37 à 41 °C entre juin et août, période à éviter pour les activités en extérieur. Les mois les plus doux se situent de décembre à mars, entre 20 et 26 °C de maximales. Les précipitations sont concentrées de novembre à février, avec 27 à 35 mm par mois.",
+ "un_jour": [
+  "Matin : promenade au parc de la palmeraie (پارک نخلستان), avant que la chaleur ne monte.",
+  "Déjeuner au restaurant traditionnel Nakhoda (رستوران سنتی ناخدا).",
+  "Début d'après-midi : retour vers le parc côtier Imam Reza (پارک ساحلی امام رضا(ع)) pour une pause au bord de la mer.",
+  "Goûter : glace chez Nemat (بستنی نعمت) ou au glacier Kenartakhteh (بستنی کنارتخته).",
+  "Dîner au restaurant Dârchin (رستوران و بیرون بر دارچین) ou au complexe Haft Khan Kangan (مجموعه غذایی هفت خوان کنگان)."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs urbains, dont le parc de la palmeraie (پارک نخلستان), le parc Laleh (بوستان لاله) et le parc du 17 Shahrivar (بوستان هفدهم شهریور), à parcourir de préférence le matin, puis dîner au restaurant Taabak (رستوران تابک).",
+  "Jour 2 : journée au bord de l'eau, avec le parc côtier Imam Reza (پارک ساحلی امام رضا(ع)), le parc Delphin (بوستان دلفین) et le village touristique Marjan (دهکده گردشکری مرجان), puis dîner au restaurant Sangar (رستوران سنگار).",
+  "Jour 3 : temps de flânerie entre cafés et restaurants : café Ghahveh Talkh (قهوه تلخ), café de glaces (کافه بستنی), restaurant Nagsh-e Jahan (رستوران نقش جهان) et restaurant Zeytoon (رستوران زیتون)."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, qui aime flâner dans les parcs, découvrir des cuisines de quartier et séjourner dans une ville de taille moyenne, à condition d'accepter les fortes chaleurs de l'été.",
+ "date": "2026-12-09T11:35:53Z",
+ "modele": "claude-haiku-5-5"
+}

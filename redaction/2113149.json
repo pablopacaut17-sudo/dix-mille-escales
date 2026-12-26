@@ -1,0 +1,40 @@
+{
+ "accroche": "Ajiki compte environ 20 000 habitants et se prête à un séjour calme, à taille humaine. Ses saisons bien marquées et ses restaurants de ramen et de cuisine japonaise permettent d'organiser des journées simples et agréables.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 20 000 habitants, pour un séjour calme et sans foule.",
+  "Une bonne occasion de goûter des ramen, avec deux adresses citées dans les données : ラーメンラーメン et さど.",
+  "Des prix inférieurs à ceux de la France : le niveau de prix est d'environ 85 % de celui de l'Hexagone, soit environ 15 % de moins.",
+  "Des saisons nettement contrastées, de janvier (environ 9,4 °C en moyenne maximale) à août (environ 32,6 °C), qui donnent un visage différent à la ville selon la période."
+ ],
+ "conseils": [
+  "Les ramen sont une bonne base pour un déjeuner rapide : ラーメンラーメN et さど figurent toutes deux dans les données, ce qui permet de comparer.",
+  "Pour un dîner plus varié, 夢庵 est cité dans les données comme restaurant de cuisine japonaise, et apparaît deux fois dans la liste.",
+  "Prévoyez un parapluie de mai à septembre, période la plus arrosée : 193 mm en mai, 202 mm en septembre.",
+  "En janvier et février, il pleut peu (35 mm et 54 mm), mais il fait frais : emportez des couches chaudes.",
+  "En été, les après-midi sont très chauds (environ 32 °C en juillet et août) : privilégiez les sorties tôt le matin ou en fin de journée.",
+  "Le budget est sensiblement plus léger qu'en France, ce qui rend les repas au restaurant accessibles.",
+  "Les horaires et jours de fermeture des restaurants ne figurent pas dans nos données : vérifiez-les avant de vous déplacer.",
+  "Les données ne précisent pas les moyens de transport disponibles : renseignez-vous avant le départ pour organiser vos trajets."
+ ],
+ "a_eviter": [
+  "Partir en septembre sans protection contre la pluie, mois le plus arrosé de l'année avec 202 mm sur 14 jours.",
+  "Compter sur un climat doux toute l'année : l'écart entre le mois le plus froid et le mois le plus chaud dépasse 20 °C.",
+  "Organiser de longues balades en plein midi en été, quand les températures maximales avoisinent 32 °C.",
+  "Se fier uniquement à la liste de restaurants : vérifiez horaires et disponibilités avant de vous y rendre."
+ ],
+ "quand_partir": "Novembre semble le mois le plus équilibré, avec environ 17,4 °C en moyenne maximale et 79 mm de pluie réparties sur 7 jours. Janvier et février sont les plus secs, au prix d'un froid plus marqué, tandis que l'été est chaud et que l'automne et le printemps sont souvent arrosés.",
+ "un_jour": [
+  "Matin : petit-déjeuner puis première promenade à pied dans la ville, plus agréable avant la chaleur de la journée en été.",
+  "Midi : déjeuner de ramen à ラーメンラーメン ou à さど.",
+  "Après-midi : marche libre dans la ville ; en cas de pluie, privilégiez les moments à l'intérieur.",
+  "Soirée : dîner de cuisine japonaise chez 夢庵."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, découverte de la ville à pied et dîner de ramen à さど.",
+  "Jour 2 : journée de flânerie au rythme local, déjeuner chez ラーメンラーメン et dîner chez 夢庵, en gardant un parapluie à portée de main si la météo l'exige.",
+  "Jour 3 : matinée libre pour une dernière promenade avant le départ, avec un ultime repas de ramen pour comparer les adresses."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie quotidienne japonaise, qui apprécient les petites villes calmes, la cuisine simple et les budgets modérés.",
+ "date": "2026-12-09T23:55:25Z",
+ "modele": "claude-haiku-5-5"
+}

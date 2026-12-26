@@ -1,0 +1,41 @@
+{
+ "accroche": "Burton est une cité du comté de Genesee, dans le Michigan, qui compte près de 30 000 habitants. Ses parcs et sa scène de restauration, très variée entre burgers, cuisine chinoise et brasserie, en font une étape simple et agréable.",
+ "pourquoi": [
+  "Burton offre cinq parcs publics à découvrir, dont Cook Park, Kelley Lake Park, Fireman's Park, Atherton East Park et Settlement Park.",
+  "La ville est située dans le comté de Genesee, au cœur de l'État du Michigan, ce qui en fait une halte facile à intégrer dans un itinéraire régional.",
+  "La restauration y est variée, avec des burgers, des pizzas, de la cuisine chinoise, des sandwichs et des cafés de chaîne ou indépendants.",
+  "Burton est une cité fondée en 1831, ce qui en fait un lieu au passé ancien dans le contexte américain.",
+  "Le Redline Brewing Company et The Machine Shop permettent de prendre un verre le soir."
+ ],
+ "conseils": [
+  "Les faits disponibles ne précisent ni les horaires ni les transports : vérifiez-les avant de partir, surtout si vous voulez enchaîner plusieurs parcs dans la journée.",
+  "Pour un déjeuner rapide, les enseignes de restauration rapide sont nombreuses ; pour un repas plus posé, privilégiez The Red Baron ou Applebee's.",
+  "Empress of China propose une cuisine chinoise et des cocktails tiki, une bonne option si vous voulez changer des habitudes américaines.",
+  "Starlite's Original Burger and Coney Shop est un restaurant à retenir pour un burger sur place.",
+  "Les cafés (Starbucks, Tim Hortons, Biggby Coffee) sont bien représentés si vous cherchez une pause entre deux visites.",
+  "Les prix sont plus élevés qu'en France : l'indice fourni est de 1,306 (France = 1), prévoyez donc un budget en conséquence.",
+  "Les normales climatiques indiquent des hivers très froids ; habillez-vous en couches si vous venez entre novembre et mars.",
+  "Les noms de parcs ne sont pas accompagnés de détails sur leurs équipements : renseignez-vous à l'avance si une activité précise vous intéresse."
+ ],
+ "a_eviter": [
+  "Venir l'hiver sans équipement adapté, les températures moyennes maximales descendant jusqu'à -1,8 °C en janvier.",
+  "Ne compter que sur les restaurants de chaîne : la ville propose aussi des adresses plus variées, comme Empress of China ou The Red Baron.",
+  "Oublier que les prix sont environ 30 % plus élevés qu'en France selon l'indice fourni, ce qui peut déséquilibrer un petit budget.",
+  "Planifier une visite sans vérifier les horaires des lieux et des restaurants, dont les faits ne donnent pas les détails."
+ ],
+ "quand_partir": "Les mois les plus doux sont mai à septembre, avec des maximales moyennes entre 20 °C et 27,4 °C en juillet. Les précipitations restent assez régulières toute l'année, entre 53 et 102 mm par mois, avec un pic en mai. Les mois de janvier à mars sont les plus froids, avec des maximales proches de 0 °C.",
+ "un_jour": [
+  "Matin : promenade à Cook Park, puis visite de Kelley Lake Park.",
+  "Midi : déjeuner chez Starlite's Original Burger and Coney Shop.",
+  "Après-midi : détente à Atherton East Park, puis pause café chez Biggby Coffee.",
+  "Soir : dîner chez Empress of China, suivi d'un verre au Machine Shop."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée à Cook Park et Kelley Lake Park, déjeuner chez Starlite's Original Burger and Coney Shop, dîner chez Empress of China.",
+  "Jour 2 : visite de Fireman's Park et Atherton East Park, déjeuner au Red Baron, soirée au Machine Shop.",
+  "Jour 3 : découverte de Settlement Park, pause au Redline Brewing Company, dîner chez Applebee's avant le départ."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de la vie quotidienne des villes américaines moyennes, qui apprécient les parcs, les cafés et une restauration variée sans grande animation touristique.",
+ "date": "2026-12-09T17:42:16Z",
+ "modele": "claude-haiku-5-5"
+}

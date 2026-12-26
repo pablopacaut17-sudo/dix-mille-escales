@@ -1,0 +1,42 @@
+{
+ "accroche": "Hashtsāl est une ville indienne d'environ 177 000 habitants, où parcs de quartier, vestiges anciens et petites tables se succèdent. C'est une étape pour qui aime flâner entre les espaces verts, les sites archéologiques et les pauses café.",
+ "pourquoi": [
+  "Les données recensent plusieurs dizaines d'espaces verts, du Rose Park au Shankar Garden, qui offrent des pauses agréables entre deux visites.",
+  "Les sites archéologiques Chhota Qutub Minar, Dalans et Hathi Khana donnent un aperçu du passé de la ville.",
+  "Dilli Haat figure parmi les sites à voir signalés dans les données.",
+  "Les mémoriaux Ashfaq Ullah Khan et Samadhi Sthal Sri Chandra Singh Pradhan invitent au recueillement.",
+  "L'éventail de tables, des glaciers aux restaurants indiens, permet de manger simplement au fil de la journée."
+ ],
+ "conseils": [
+  "Plusieurs noms sont génériques : « Public Park » apparaît à plusieurs reprises et « Cafe Coffee Day » figure deux fois. Repérez l'adresse exacte sur une carte avant de vous déplacer, car les données ne donnent aucune adresse.",
+  "Aucun horaire d'ouverture n'est fourni : vérifiez sur place ou auprès de votre hébergement les heures d'accès aux monuments et sites archéologiques.",
+  "Certains noms sont écrits en devanagari ; copiez-les dans une application de carte pour les retrouver facilement.",
+  "Pour une glace, Rajyogi Kulfi Bhandar et Giani Ice cream sont répertoriés comme glaciers.",
+  "Pour un repas tardif, BAR OF BURGER est indiqué ouvert 24/7.",
+  "Pour un déjeuner indien, Khan Chacha, Raju Chur Chur Naan et Mr. Southwala figurent parmi les adresses listées.",
+  "Pour une pause café, Keventers et Coffee House Bindapur sont mentionnés.",
+  "Les parcs se prêtent bien aux intervalles entre les visites : alternez monuments et espaces verts plutôt que d'enchaîner une seule catégorie.",
+  "Au mémorial Samadhi Sthal et au Ashfaq Ullah Khan, adoptez une tenue et une attitude sobres, comme dans tout lieu de recueillement."
+ ],
+ "a_eviter": [
+  "Se fier aux noms génériques sans vérifier leur localisation, notamment pour les parcs à répétition.",
+  "Partir sans confirmer les horaires des monuments et sites archéologiques, dont aucun n'est précisé ici.",
+  "Compter sur les restaurants de la liste sans vérifier qu'ils sont toujours ouverts : aucune date de mise à jour n'est fournie.",
+  "Oublier les sites historiques au profit des seuls parcs, alors que monuments et sites archéologiques sont présents dans les données."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Hashtsāl, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez les normales mensuelles de température et de précipitations avant de fixer vos dates, surtout si vous prévoyez de longues visites en extérieur.",
+ "un_jour": [
+  "Matin : Chhota Qutub Minar, puis les sites archéologiques Hathi Khana et Dalans.",
+  "Midi : déjeuner chez Khan Chacha ou Mr. Southwala, deux restaurants de cuisine indienne.",
+  "Après-midi : visite de Dilli Haat, site à voir de la ville.",
+  "Fin de journée : pause glacée chez Giani Ice cream ou Rajyogi Kulfi Bhandar, puis promenade au Rose Park ou au Shankar Garden."
+ ],
+ "trois_jours": [
+  "jour 1 : sites archéologiques Chhota Qutub Minar, Hathi Khana et Dalans, puis Dilli Haat en fin d'après-midi.",
+  "jour 2 : parcs Rose Park, Janak Vatika, Shankar Garden et Chota Park A, avec une pause café chez Keventers.",
+  "jour 3 : mémoriaux Ashfaq Ullah Khan et Samadhi Sthal Sri Chandra Singh Pradhan, repas à Talli Station Janakpuri ou chez Raju Chur Chur Naan, et dernière glace chez Giani Ice cream."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime les espaces verts, les sites archéologiques et les pauses café ou glacées au fil de la journée.",
+ "date": "2026-12-18T20:25:42Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,38 @@
+{
+ "accroche": "Kostiantynivka n'est pas aujourd'hui une destination de voyage. Les faits disponibles décrivent une ville où les combats se poursuivent en 2026, et dont la population est tombée à 2 500 habitants.",
+ "pourquoi": [
+  "Son histoire industrielle, de la fondation en 1812 à la transformation en cité industrielle au début du XXe siècle, éclaire le développement de l'Ukraine orientale.",
+  "Le passage de la métallurgie du fer et du zinc à la fabrication du verre à l'époque soviétique illustre le rôle économique de la région de Donetsk.",
+  "Les nombreux mémoriaux recensés dans les faits témoignent de la mémoire locale des conflits du XXe siècle, et se consultent utilement à distance."
+ ],
+ "conseils": [
+  "Ne vous rendez pas sur place : les faits indiquent que la ville est disputée entre les armées russe et ukrainienne.",
+  "Consultez les recommandations actuelles de votre ministère des Affaires étrangères concernant l'Ukraine avant toute décision de déplacement.",
+  "Les lieux et établissements cités dans les faits (parcs, musée, restaurants) ne sont pas confirmés comme ouverts ou accessibles.",
+  "Les niveaux de prix indiqués ne reflètent pas la situation actuelle et ne doivent pas servir de base à un budget.",
+  "Pour suivre la situation, privilégiez des sources d'information recoupées, car les déclarations des belligérants divergent.",
+  "Si vous avez des proches sur place, les canaux officiels d'assistance consulaire restent la voie la plus fiable."
+ ],
+ "a_eviter": [
+  "Vous rendre sur place dans une zone de combats active.",
+  "Vous fier à des adresses ou horaires anciens sans vérification récente.",
+  "Accepter sans vérification la version des événements de septembre 2023, qui a été contestée par une enquête journalistique.",
+  "Considérer la prise de la ville annoncée par le ministère russe de la Défense comme établie, car l'armée ukrainienne la dément."
+ ],
+ "quand_partir": "Les normales climatiques fournies vont de -2,6 °C de température maximale en janvier à 29,9 °C en juillet et août, avec des précipitations régulières toute l'année. Ces données ne permettent cependant pas de recommander une période, la situation sécuritaire étant le facteur déterminant.",
+ "un_jour": [
+  "Lire la chronologie de la ville : fondation en 1812 par Nomikossov, raccordement ferroviaire en 1870, statut de commune urbaine en 1926 puis de ville en 1932.",
+  "Étudier le rôle industriel de la ville à l'époque soviétique, avec la métallurgie du fer et du zinc et la fabrication du verre.",
+  "Consulter à distance les informations sur le Mémorial aux 13 fusillés et le Mémorial aux journalistes disparus, cités dans les faits.",
+  "Parcourir les sources sur le Musée municipal de l'histoire locale, sans programmer de visite.",
+  "Vérifier les informations les plus récentes auprès de sources officielles avant de conclure."
+ ],
+ "trois_jours": [
+  "jour 1 : lire l'histoire de la fondation en 1812 à la ville industrielle du XXe siècle, à partir des faits disponibles.",
+  "jour 2 : se documenter sur la frappe de missile du 6 septembre 2023 et sur les deux versions contestées de l'événement.",
+  "jour 3 : suivre l'évolution du contrôle de la ville à travers des sources recoupées, en gardant à l'esprit les versions divergentes."
+ ],
+ "pour_qui": "Cette lecture s'adresse aux lecteurs curieux d'histoire industrielle et de l'Ukraine orientale, qui souhaitent comprendre la ville à distance, sans projet de déplacement.",
+ "date": "2026-12-09T11:04:53Z",
+ "modele": "claude-haiku-5-5"
+}

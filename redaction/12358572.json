@@ -1,0 +1,41 @@
+{
+ "accroche": "Jiuhe est une ville chinoise de taille modeste, d'environ 23 700 habitants, où le rythme se lit surtout dans les saisons : printemps et automne doux, été chaud et très arrosé. Le séjour se prépare autant avec la météo qu'avec la curiosité.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on peut se repérer sans se perdre dans une immense agglomération.",
+  "Un coût de la vie nettement inférieur à celui de la France : le niveau des prix y est estimé à environ 62 % de celui de la France.",
+  "Des saisons bien marquées, qui permettent de choisir sa période selon ce qu'on recherche : la douceur du printemps, la fraîcheur de l'automne ou un hiver sec.",
+  "Pour qui préfère l'observation du quotidien à une liste de sites à cocher : une ville de cette taille laisse de la place à la vie locale."
+ ],
+ "conseils": [
+  "Les données disponibles ne détaillent ni sites, ni adresses, ni horaires : préparez votre itinéraire avec des sources récentes et locales avant de partir.",
+  "Le budget est un atout, mais prévoyez une marge pour les imprévus, car le niveau de prix n'est qu'une moyenne indicative.",
+  "Privilégiez avril-mai ou octobre-novembre, quand les températures maximales moyennes se situent entre 13 °C et 22 °C.",
+  "Emportez un équipement contre la pluie de juin à septembre, mois où les cumuls mensuels dépassent 130 mm.",
+  "En hiver, les précipitations sont faibles mais les maximales restent sous 12 °C : prévoyez des couches chaudes.",
+  "Les jours de pluie ne sont pas renseignés dans les données : fiez-vous aux cumuls mensuels pour anticiper, et gardez des plans de repli.",
+  "Apprenez quelques formules de base en chinois, car hors des grands centres l'anglais est souvent moins répandu.",
+  "Vérifiez à l'avance les moyens de paiement acceptés sur place et les horaires des services, que les faits ne précisent pas."
+ ],
+ "a_eviter": [
+  "Venir en juillet ou août sans protection contre la pluie : ce sont les mois les plus arrosés, avec 229 mm en juillet et 215 mm en août.",
+  "Se fier à un seul jour de météo : les normales ne disent rien de la répartition des jours de pluie.",
+  "Sous-estimer le froid de janvier : même peu arrosée, la ville n'atteint en moyenne que 9 °C de maximale.",
+  "Se fier au seul niveau des prix pour établir son budget, sans marge pour les dépenses imprévues.",
+  "Partir sans préparer son itinéraire, les données ne mentionnant aucun lieu précis à visiter."
+ ],
+ "quand_partir": "Les mois les plus agréables selon les normales sont avril-mai et octobre-novembre : les maximales y restent modérées et les pluies moins fortes qu'en été. Juin à septembre est la période la plus chaude (maximales autour de 20 à 23 °C), mais aussi la plus arrosée, avec un pic en juillet. Décembre à février est sec mais frais.",
+ "un_jour": [
+  "Matin : rejoindre le centre et repérer les grands axes de la ville pour se situer.",
+  "Fin de matinée : observer la vie de quartier et les commerces, en profitant des prix modérés pour un déjeuner sur place.",
+  "Après-midi : marcher dans les rues les plus animées, en gardant une solution de repli abritée si la pluie s'installe.",
+  "Fin de journée : revenir sur les endroits qui vous ont plu, à l'heure où la ville se calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier tour du centre pour prendre ses repères.",
+  "Jour 2 : exploration des quartiers et de la vie locale, en adaptant le programme à la météo du moment.",
+  "Jour 3 : journée libre pour revisiter les lieux appréciés, ou explorer les environs si les transports le permettent."
+ ],
+ "pour_qui": "Un voyageur autonome et curieux, à l'aise dans une ville peu touristique, qui cherche un budget maîtrisé et accepte une météo contrastée.",
+ "date": "2026-12-09T22:23:27Z",
+ "modele": "claude-haiku-5-5"
+}

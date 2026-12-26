@@ -1,0 +1,42 @@
+{
+ "accroche": "Evka-Üç, ville turque d'environ 20 600 habitants, se découvre à pied entre jardins, parcs et petits musées. C'est une escale à taille humaine, où l'on prend le temps de flâner puis de s'arrêter dans un café ou une pide.",
+ "pourquoi": [
+  "Une ville à taille humaine, dont les principaux lieux se parcourent à pied sans longs trajets.",
+  "Un ensemble de petits musées, du Musée d'histoire naturelle de l'université Ege au Musée des arts du papier et du livre, en passant par le Musée des arts traditionnels installé dans le Mattheys Köşkü.",
+  "Des jardins et des parcs nombreux, comme le Jardin botanique et herbier, le jardin Edward Whittall, le parc Prof. Dr. Fevzi Önder ou le Koruluk.",
+  "Une cuisine variée et simple, entre restaurants turcs, cafés, pideries, boulangeries à börek, kebabs et burgers.",
+  "Des prix nettement inférieurs à ceux de la France : selon l'indice fourni, ils atteignent environ 54 % du niveau français."
+ ],
+ "conseils": [
+  "Commencez la journée par les jardins, idéalement tôt le matin, car la Botanik Bahçesi ve Herbaryum et le jardin Edward Whittall se prêtent bien à une même promenade.",
+  "Les musées sont de petite taille et se visitent facilement entre deux étapes. Les horaires ne figurant pas dans les informations disponibles, vérifiez-les sur place avant de vous déplacer.",
+  "Pour une pide ou un börek à midi, Marka Pide, Halk Sofrası et Bülent Börekçilik sont des adresses à retenir.",
+  "Pour un repas rapide, Komagene propose des kebabs, tandis qu'Ohannes Burger et Burger King servent des burgers.",
+  "Si vous aimez les mantı, goûtez-les au Manti Evi, qui figure parmi les cafés de la ville.",
+  "Pour une pause en fin de matinée ou l'après-midi, Mühendislik Kafe, Vebaş, Özsüt Cafe ou Huzur Cafe offrent des options pour s'asseoir.",
+  "Les parcs Canım Öğretmenim Parkı et Uğur Mumcu Parkı sont de bons endroits pour une halte au calme entre deux visites.",
+  "Avec des prix environ moitié moindres qu'en France, votre budget repas et boissons restera modéré."
+ ],
+ "a_eviter": [
+  "Sortir en plein après-midi en été : les températures maximales moyennes dépassent 37 °C en juillet et en août.",
+  "Venir en hiver sans prévoir de pluie, car janvier est le mois le plus arrosé avec environ 124 mm.",
+  "Partir sans vérifier les horaires des musées, qui ne sont pas précisés dans les informations disponibles.",
+  "Confondre les deux « Evka 3 Parkı » ou les deux « Atatürk Büstü » de la liste : certains lieux y figurent deux fois, sous une graphie légèrement différente.",
+  "Penser que tous les restaurants proposent de la cuisine turque : la sélection mêle aussi burgers, kebabs et cafés."
+ ],
+ "quand_partir": "Le printemps et l'automne sont les périodes les plus confortables : mai (26,1 °C en moyenne) et juin (32,4 °C), puis septembre (31,3 °C) et octobre (24,5 °C) offrent des températures agréables et des pluies modérées. Juillet et août dépassent 37 °C en moyenne et sont très secs, avec seulement 4 mm de pluie. De décembre à février, les maximales restent entre 10 et 12 °C, avec les pluies les plus fortes, de 93 à 124 mm par mois.",
+ "un_jour": [
+  "Matin : visite de la Botanik Bahçesi ve Herbaryum, puis promenade dans le jardin Edward Whittall.",
+  "Midi : déjeuner à Marka Pide ou à Halk Sofrası.",
+  "Après-midi : visite de l'Ege Üniversitesi Tabiat Tarihi Müzesi et du Musée des arts du papier et du livre (Kağıt ve Kitap Sanatları Müzesi).",
+  "Fin de journée : pause au parc Prof. Dr. Fevzi Önder ou au parc Uğur Mumcu, puis dîner à Hükümdar ou à Villa levante."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et mémoire. Visite de l'Arkas Deniz Tarih Müzesi (Viktor Whitalle Evi) et du Musée des arts traditionnels (Mattheys Köşkü), puis passage devant les monuments à Atatürk et le Monument à la Femme inconnue (Meçhul Kadın Anıtı). Café à Özsüt Cafe ou Huzur Cafe.",
+  "Jour 2 : jardins et parcs. Matinée à la Botanik Bahçesi ve Herbaryum et au jardin Edward Whittall, déjeuner à Komagene ou Ohannes Burger, après-midi au parc Prof. Dr. Fevzi Önder, au parc Uğur Mumcu et au Koruluk.",
+  "Jour 3 : quartier et cuisine locale. Visite de l'Ege Üniversitesi Kağıt ve Kitap Sanatları Müzesi et de l'Ege Üniversitesi Tabiat Tarihi Müzesi, pause au Canım Öğretmenim Parkı et à l'Evka 3 Parkı, puis déjeuner à Bülent Börekçilik ou au Manti Evi, et dernier café à Mühendislik Kafe ou Vebaş."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de petites villes, de musées de taille modeste et de jardins, qui aime flâner à pied et goûter une cuisine simple à petit budget.",
+ "date": "2026-12-09T23:41:56Z",
+ "modele": "claude-haiku-5-5"
+}

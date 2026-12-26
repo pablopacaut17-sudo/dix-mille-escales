@@ -1,0 +1,41 @@
+{
+ "accroche": "Aksaï est une ville de l'oblast de Rostov, fondée au XVIe siècle par les Cosaques, dont l'histoire se lit dans ses noms successifs et ses nombreux monuments. Elle se découvre au fil de ses musées, de ses parcs et de ses mémoriaux.",
+ "pourquoi": [
+  "Son histoire est longue : fondée dans la seconde moitié du XVIe siècle par les Cosaques, la ville a porté plusieurs noms avant de prendre celui d'Aksaïskaïa en 1791.",
+  "Les musées sont concentrés dans la ville, avec notamment le Военно-исторический музей et les musées Таможенная Застава et Почтовая станция.",
+  "Les mémoriaux sont nombreux et variés, des monuments militaires aux hommages aux ouvriers, aux médecins et aux anciens combattants.",
+  "Les sites archéologiques, comme le Kobyakovo Gorodishche et le Скифский курган, offrent un contrepoint à la ville moderne.",
+  "Les espaces verts sont bien représentés, entre la площадь Ленина, le Парк культуры и отдыха, le Парк Менделеева et plusieurs squares."
+ ],
+ "conseils": [
+  "Avant de partir, notez que la liste des lieux à voir contient plusieurs doublons : le Скифский курган, le Парк культуры и отдыха et l'Аллея почетных граждан apparaissent chacun deux fois, il ne faut donc pas les compter comme des sites distincts.",
+  "Les mémoriaux sont nombreux et dispersés ; regroupez-les par secteur plutôt que de les visiter au hasard.",
+  "Le centre administratif du raïon d'Aksaï est un bon point de départ pour organiser vos visites.",
+  "Pour les repas, la liste propose une grande variété, des cafés comme Время пончиков ou Белый Сай aux restaurants comme Иверия ou Купец.",
+  "Si vous recherchez une cuisine locale ou régionale, Дым и Мясо et Наше кафе proposent des plats de ce type selon les informations disponibles.",
+  "Les prix paraissent nettement inférieurs à ceux de la France : l'indice fourni est de 0,462 par rapport au niveau français.",
+  "Le Parc Менделеева et le Сквер Платова se prêtent à une pause entre deux visites.",
+  "Pour les déplacements, vérifiez sur place les moyens de transport, qui ne figurent pas dans les faits fournis."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement : les températures moyennes maximales de décembre à février restent proches de zéro, voire négatives en janvier.",
+  "Vouloir tout voir en une journée : le nombre de mémoriaux et de parcs impose de choisir.",
+  "Compter les doublons de la liste comme des lieux distincts, ce qui gonflerait artificiellement le nombre de sites à visiter.",
+  "Visiter les mémoriaux sans comprendre leur contexte : plusieurs sont liés à la Seconde Guerre mondiale, à Tchernobyl ou aux conflits contemporains."
+ ],
+ "quand_partir": "Les températures maximales moyennes sont les plus élevées en juillet (31,9 °C) et en août (31,8 °C), et les plus basses en janvier (-1,1 °C). Le printemps (mai-juin) et l'automne (septembre-octobre) offrent des températures plus douces, et les précipitations sont plus faibles en août (29 mm) qu'en janvier (52 mm).",
+ "un_jour": [
+  "Commencer par le Военно-исторический музей, puis les musées Таможенная Застава et Почтовая станция.",
+  "Poursuivre vers la площадь Ленина et le Парк культуры и отдыха.",
+  "Faire une pause au Парк Менделеева ou au Сквер Платова.",
+  "Terminer par le Скифский курган, en tenant compte de sa présence sur la liste comme mémorial et site archéologique."
+ ],
+ "trois_jours": [
+  "Jour 1 : découvrir l'histoire de la ville avec le Военно-исторический музей, les musées Таможенная Застава et Почтовая станция, puis le Скифский курган.",
+  "Jour 2 : se consacrer aux mémoriaux, notamment le Мемориальный комплекс, le Погибшим казакам, les hommages aux ликвидаторам-чернобыльцам et aux участникам боевых действий, puis le Зенитное орудие на базе ЗИС.",
+  "Jour 3 : profiter des espaces verts avec la площадь Ленина, le Парк культуры и отдыха, les Лебеди, le Парк Менделеева et le Сквер Чернышевского, avec une étape au Kobyakovo Gorodishche."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui s'intéresse à l'histoire cosaque, militaire et soviétique, et qui aime les mémoriaux et les sites archéologiques plus que les grandes attractions touristiques.",
+ "date": "2026-12-09T15:32:02Z",
+ "modele": "claude-haiku-5-5"
+}

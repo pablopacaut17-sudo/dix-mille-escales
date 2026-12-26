@@ -1,0 +1,44 @@
+{
+ "accroche": "Farum, commune danoise d'environ 20 000 habitants, se découvre à pied entre sites archéologiques, parcs, jardins et sculptures. Une escale calme qui mêle histoire locale, nature et tables variées.",
+ "pourquoi": [
+  "Les sites archéologiques sont nombreux, dont Kaffehøj, Kakaohøj, Tehøj, Grettes Høj et Ryethøj, et se prêtent à une promenade de quelques heures.",
+  "Les parcs et jardins sont variés, du Kommandørlunden au Insekthave en passant par le Skovhave, le Blomsterhave ou le Farum Park.",
+  "Deux musées éclairent des aspects différents de la localité : le Værløse Museum et l'Immigrantmuseet.",
+  "Les belvédères Vulkanen et Den Gamle Golfbane, ainsi que celui de Ryethøj, offrent des points de vue à intégrer à votre parcours.",
+  "L'offre de restauration est diversifiée, de la cuisine régionale de Tante Maren aux sushis, à la cuisine indienne d'Om Indisk ou à l'italienne de Ristorante Atlantico."
+ ],
+ "conseils": [
+  "Organisez vos visites archéologiques en une seule boucle à pied plutôt qu'en étapes isolées, car les sites sont répartis dans la commune.",
+  "Plusieurs sites portent des numéros Oldtidsstier.dk (Grethesholm 17, Stenalderboplads 11) : consultez ce site avant de partir pour mieux vous repérer.",
+  "Le nom Stavnsholtstriben figure à la fois comme jardin et comme parc : vérifiez sur place ce qui vous attend.",
+  "Les mémoriaux Frihedskæmperstenen 15. april 1945, Genforeningssten, Valdemarstenen et Peter Lassen se visitent facilement en complément d'une balade.",
+  "Pour un déjeuner rapide, la ville compte beaucoup de pizzerias et de restaurants de burgers ; pour un repas plus posé, privilégiez Tante Maren ou Ristorante Atlantico.",
+  "Pour une pause café, Joe & The Juice, Café Kaiser et Spisehuset sont des options proches de l'offre de restauration.",
+  "Deux restaurants de sushis portent le nom de Værløse (Chopsticks et Yoshimi) : utile si votre itinéraire passe par ce secteur.",
+  "Les trois églises, Farum Kirke, Værløse Kirke et Stavnsholtkirken, peuvent s'intégrer à une journée de découverte du patrimoine local.",
+  "Vérifiez les horaires d'ouverture des musées, du zoo Skolelandbruget et des églises avant de vous déplacer, car les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir repéré les lieux sur une carte, car les sites sont dispersés et certains noms se ressemblent, comme les différents Ryethøj.",
+  "Ne pas supposer que tous les lieux nommés Værløse se trouvent dans le même secteur que ceux de Farum.",
+  "Ne pas limiter votre séjour à la restauration rapide, la ville offrant aussi des tables régionales et des restaurants asiatiques ou italiens.",
+  "Ne pas négliger les sites archéologiques en les prenant pour de simples collines : ils sont identifiés comme tels et se visitent à pied.",
+  "Ne pas oublier de vérifier les horaires et les conditions d'accès avant de vous rendre aux musées, au zoo ou aux églises."
+ ],
+ "quand_partir": "Les normales climatiques ne figurant pas dans les faits vérifiés, aucune saison ne peut être recommandée sur cette base. Vérifiez la météo avant le départ, car la plupart des lieux, sites archéologiques, jardins et belvédères, se parcourent en plein air.",
+ "un_jour": [
+  "Matin : visitez le Værløse Museum, puis l'Immigrantmuseet.",
+  "Fin de matinée : parcourez les sites archéologiques Kaffehøj, Kakaohøj et Tehøj.",
+  "Déjeuner : arrêtez-vous à Tante Maren pour une cuisine régionale, ou à Spisehuset pour une formule plus simple.",
+  "Après-midi : promenez-vous au Farum Skulpturpark, puis au Kommandørlunden ou au Skovhave.",
+  "Fin de journée : montez au belvédère Vulkanen pour la vue."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et mémoire. Visitez le Værløse Museum et l'Immigrantmuseet, puis les mémoriaux Frihedskæmperstenen 15. april 1945, Genforeningssten, Valdemarstenen et Peter Lassen.",
+  "Jour 2 : archéologie. Suivez les sites Grethesholm Oldtidsstier.dk 17 et Stenalderboplads Oldtidsstier.dk 11, puis Kaffehøj, Kakaohøj, Tehøj, Grettes Høj et Ryethøj, avec le belvédère de Ryethøj.",
+  "Jour 3 : nature et patrimoine. Découvrez le Farumgård, le Farum Kirke, le Skallepanden, le Krogvadparken, le Farum Park, les jardins Blomsterhave et Insekthave, le Fiskebækbroen et le belvédère Vulkanen, en terminant par le zoo Skolelandbruget si votre emploi du temps le permet."
+ ],
+ "pour_qui": "Un voyageur curieux d'histoire locale et d'archéologie, qui aime flâner dans les parcs et les jardins et qui apprécie les découvertes tranquilles plutôt que les grands sites touristiques.",
+ "date": "2026-12-18T22:57:31Z",
+ "modele": "claude-haiku-5-5"
+}

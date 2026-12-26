@@ -1,0 +1,41 @@
+{
+ "accroche": "Shashamane, ville d'Éthiopie d'environ 208 400 habitants, se découvre au fil de ses rues, de ses tables et de quelques lieux à visiter. Ce guide repose sur un nombre limité de repères vérifiés, ce qui invite à flâner et à demander son chemin sur place.",
+ "pourquoi": [
+  "Une ville de plus de 200 000 habitants, à découvrir hors des parcours habituels.",
+  "Le Black Lion Museum, pour une première approche de la ville à travers ses collections.",
+  "Le melala park, un espace vert où faire une pause entre deux visites.",
+  "Une variété de tables : café africain, restaurants éthiopiens et régionaux, et une adresse de pizza.",
+  "Des hôtels qui proposent aussi un restaurant, pratiques si vous y logez."
+ ],
+ "conseils": [
+  "Vérifiez l'orthographe des enseignes avant de demander votre chemin, car plusieurs noms sont écrits de façon approximative dans nos données (« restuarant », « toilt », « Emi Pizsa »).",
+  "Les horaires d'ouverture ne figurent pas dans nos données : renseignez-vous sur place ou par téléphone avant de vous déplacer.",
+  "Les tarifs ne sont pas précisés non plus ; prévoyez un budget souple et demandez le prix avant de commander.",
+  "Le moyen de paiement accepté par chaque établissement n'étant pas connu, gardez de l'argent liquide sur vous.",
+  "Pour un repas typiquement éthiopien, le restaurant Bolt est une adresse à tester en premier.",
+  "Le café ዮርዲ ቡና, classé africain, convient bien à une pause dans la journée.",
+  "Commencez par le musée pour mieux situer la ville avant de partir à la découverte des tables.",
+  "Les hôtels Rift valey et home land proposent un restaurant : une solution simple si vous cherchez un lieu proche de votre hébergement."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires précis sans les avoir vérifiés, puisqu'ils ne sont pas connus ici.",
+  "Vous fier uniquement aux noms affichés : certaines enseignes sont orthographiées de manière inhabituelle.",
+  "Partir sans adresse exacte en main, les adresses n'étant pas fournies dans nos données.",
+  "Prévoir un programme trop chargé : la liste des lieux est courte, mieux vaut alterner visites et pauses."
+ ],
+ "quand_partir": "Les données disponibles ne contiennent pas de normales climatiques pour Shashamane, nous ne pouvons donc pas recommander une saison précise. Consultez une source météorologique récente avant de fixer vos dates, et gardez une marge dans votre programme pour les visites en plein air comme le parc.",
+ "un_jour": [
+  "Matinée : visite du Black Lion Museum pour une première approche de la ville.",
+  "Midi : déjeuner au restaurant Bolt, cuisine éthiopienne.",
+  "Après-midi : promenade et pause au melala park.",
+  "Fin de journée : café ዮርዲ ቡና, ou dîner à Emi Pizsa si vous préférez la pizza."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Black Lion Museum le matin, puis pause au café ዮርዲ ቡና, et dîner au restaurant Bolt.",
+  "Jour 2 : matinée au melala park, déjeuner au restuarant (cuisine régionale), après-midi au Kaaffee fi reestooraantii raani, et dîner à Emi Pizsa.",
+  "Jour 3 : découverte des tables proches de vos hôtels, avec le Shashamane Hilwa Restaurant, le Rift valey hotel, le home land hotel et le café toilt, selon vos envies et vos horaires."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec l'improvisation, qui préfère découvrir une ville hors des grands circuits en demandant son chemin et en goûtant la cuisine locale.",
+ "date": "2026-12-18T20:22:20Z",
+ "modele": "claude-haiku-5-5"
+}

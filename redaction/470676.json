@@ -1,0 +1,43 @@
+{
+ "accroche": "Viazma, ville de l'oblast de Smolensk, porte la mémoire de deux batailles : celle de novembre 1812, pendant la retraite de l'armée napoléonienne, et celle de 1941, sur la route de Moscou. Entre mémoriaux, parcs et quais, c'est une étape qui se lit comme un chapitre d'histoire.",
+ "pourquoi": [
+  "Le champ de bataille de 1812 est au cœur du récit local : le 3 novembre, l'armée russe et l'arrière-garde de Davout s'affrontèrent, et la ville fut incendiée par les Français.",
+  "La Seconde Guerre mondiale laisse aussi sa trace, avec une défense de la ville face aux manœuvres en direction de Moscou et une occupation nazie d'octobre 1941 à mars 1943.",
+  "Les monuments sont nombreux et variés, de la tour Spasskaïa aux mémoriaux installés dans les rues, comme le char T-34 ou l'avion exposés en plein air.",
+  "Les parcs (Central, Karl Marx, Nakhimov, Zagorodny) et les quais offrent des pauses agréables entre deux visites.",
+  "Le coût de la vie y est nettement plus bas qu'en France : d'après l'indice comparatif disponible, les prix atteignent environ 46 % du niveau français."
+ ],
+ "conseils": [
+  "Commencez par le monument « Воинам 1812 года » et celui du régiment Pernovsky : ce dernier rappelle que son régiment fut le premier à entrer dans la ville le soir du 3 novembre 1812.",
+  "Les mémoriaux portent des noms en cyrillique. Enregistrez la carte de la ville hors ligne et notez les noms en russe avant de partir, cela facilitera vos repérages.",
+  "Le Musée municipal (Городской музей) donne un contexte utile pour relier les différentes périodes de l'histoire locale.",
+  "Le Musée Sergueï Essenine est un bon complément si vous vous intéressez à la littérature russe.",
+  "Pour un repas simple, la cantine de l'usine (Столовая машзавода) relève de la restauration rapide ; pour la cuisine russe, Pelmechka (Пельмешка) est une adresse de café à essayer.",
+  "Pour goûter une cuisine régionale, le café Akolitsa (Аколiца) est indiqué dans les faits comme spécialisé dans ce registre.",
+  "Les restaurants Prague (Прага) et Kupetcheski (Купеческий) offrent une formule plus posée pour un dîner.",
+  "Les sites liés à la cérémonie franco-russe du 13 février 2021 rappellent les fouilles menées sur les restes de soldats des deux armées ; cela mérite d'être évoqué avec respect pendant votre visite."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : les maximales de janvier et février restent autour de -6 °C.",
+  "Oublier un imperméable en juin ou juillet, les mois les plus arrosés avec 93 mm de pluie chacun.",
+  "Confondre les deux batailles : 1812 et 1941 ont chacune leurs monuments et leur récit, et il est utile de les distinguer.",
+  "Limiter la visite à un seul site : les mémoriaux sont répartis dans toute la ville et les parcs méritent un temps à part.",
+  "Traverser les mémoriaux sans prendre le temps de lire les inscriptions, qui sont souvent le meilleur moyen de comprendre le lieu."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes vont de 17,8 °C en mai à 23,4 °C en juillet, ce qui rend les promenades dans les parcs et sur les quais agréables. Juin et juillet sont les mois les plus pluvieux, avec 93 mm chacun, à garder en tête pour les visites en plein air. De novembre à mars, les maximales restent proches de zéro ou négatives, ce qui convient mieux à une visite des musées et des monuments couverts.",
+ "un_jour": [
+  "Matin : monument « Воинам 1812 года » puis monument au régiment Pernovsky, pour découvrir les lieux de la bataille de 1812.",
+  "Midi : tour Spasskaïa (Спасская башня), puis Musée municipal (Городской музей).",
+  "Déjeuner : café Pelmechka (Пельмешка) pour la cuisine russe, ou Akolitsa (Аколiца) pour la cuisine régionale.",
+  "Après-midi : Parc Central (Центральный парк) ou Parc Karl Marx (Парк К. Маркса), puis mémorial à Sergueï Essenine.",
+  "Fin de journée : promenade sur la Naberejnaïa (Набережная), le quai de la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique, tour Spasskaïa, Musée municipal et monuments de 1812, avec le soir un dîner au restaurant Prague (Прага).",
+  "Jour 2 : mémoire de la Seconde Guerre mondiale, avec le char T-34, l'avion et le square des héros de la Première Guerre mondiale (Сквер героев Первой мировой войны), suivis du monument au régiment Pernovsky et d'une pause à la cantine de l'usine (Столовая машзавода).",
+  "Jour 3 : musées et parcs, avec le Musée Essenine, le mémorial à Mikhaïl Boulgakov, le parc Nakhimov (Нахимовский парк) et le parc Zagorodny (Загородный парк), en terminant sur les quais."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire militaire et de mémoire, qui aime les villes peu fréquentées, prend le temps de lire les inscriptions et apprécie flâner dans les parcs.",
+ "date": "2026-12-09T11:58:04Z",
+ "modele": "claude-haiku-5-5"
+}

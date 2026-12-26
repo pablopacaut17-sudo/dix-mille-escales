@@ -1,0 +1,44 @@
+{
+ "accroche": "Campo de Ourique est une freguesia de Lisbonne où l'on vit au rythme des cafés de quartier, des pâtisseries et des musées de poche. C'est une bonne base pour découvrir la ville sans la foule des grands axes touristiques.",
+ "pourquoi": [
+  "Le quartier concentre une grande variété de musées, du Musée archéologique du Carmo au Musée de la marionnette, en passant par la Casa Fernando Pessoa et le Musée Medeiros e Almeida.",
+  "On peut y manger à toute heure, du petit-déjeuner au dîner, avec des adresses portugaises (Padaria do Povo, Taberna Anti Dantas, Pap'Açorda) et des tables indiennes, népalaises ou tibétaines.",
+  "Le château de São Jorge et son belvédère se trouvent dans la liste des sites à voir, ce qui permet de combiner une visite culturelle avec une vue sur la ville.",
+  "Les prix y sont sensiblement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 79 % de celui de la France.",
+  "Le quartier compte environ 22 140 habitants, ce qui lui donne un caractère résidentiel, loin de l'ambiance d'un centre-ville saturé."
+ ],
+ "conseils": [
+  "Regroupez les musées par proximité plutôt que de les enchaîner au hasard, car la liste est longue et certains sont petits : une demi-journée suffit pour un musée de taille modeste.",
+  "Vérifiez les horaires et les jours de fermeture de chaque musée avant de partir, car ces informations ne sont pas fournies ici et varient souvent.",
+  "Pour le petit-déjeuner ou le brunch, le Nicolau Cafe et le Tanoa Café sont cités pour ce type de repas, ce qui permet de commencer la journée sans précipitation.",
+  "Les pastéis de nata se trouvent à la Fábrica da Nata et à la Pastelaria Bénard ; goûtez-les tièdes au comptoir de l'une de ces adresses.",
+  "Pour un déjeuner portugais simple, la Padaria do Povo et l'O Pastelinho de Benfica offrent une cuisine régionale sans prétention.",
+  "Si vous aimez les fruits de mer, le Monte Mar Lisboa est référencé pour cette spécialité, à réserver de préférence à l'avance.",
+  "Prévoyez des chaussures confortables : le quartier se parcourt à pied et le château de São Jorge demande une montée.",
+  "Le Dois Corvos Cervejaria, classé comme bar portugais, convient bien pour une pause en fin d'après-midi autour d'une bière.",
+  "Les restaurants indiens (Zaafran, Gurkha) et tibétain (Os Tibetanos) apportent une alternative à la cuisine portugaise pour un dîner différent."
+ ],
+ "a_eviter": [
+  "Vouloir visiter tous les musées en une seule journée, ce qui conduit à une fatigue qui gâche la découverte.",
+  "Venir en plein mois d'août sans prévoir de protection contre le soleil : la température moyenne maximale atteint 29,1 °C et il ne tombe pratiquement jamais de pluie.",
+  "Planifier des visites en extérieur en décembre sans alternative : c'est le mois le plus pluvieux, avec 110 mm sur 11 jours de pluie.",
+  "Compter uniquement sur les enseignes internationales (McDonald's, Burger King, Starbucks) pour les repas, alors que le quartier offre des adresses locales bien plus intéressantes.",
+  "Oublier de réserver pour les restaurants les plus appréciés, comme le Monte Mar Lisboa, surtout le week-end."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent un bon compromis : les températures maximales vont de 23,4 °C à 25,9 °C, avec peu de pluie en mai et en juin (18 mm et 22 mm). Juillet et août sont les plus chauds (environ 29 °C) et presque secs, ce qui convient aux voyageurs qui supportent bien la chaleur. L'hiver, de novembre à mars, est plus doux mais plus humide, avec des maximales entre 15 °C et 18,5 °C et des pluies fréquentes.",
+ "un_jour": [
+  "Matin : visite du Musée archéologique du Carmo, puis petit-déjeuner au Nicolau Cafe.",
+  "Midi : déjeuner à la Padaria do Povo ou à la Taberna Anti Dantas.",
+  "Début d'après-midi : montée au Castelo de São Jorge, avec arrêt au Miradouro do Castelo de São Jorge pour la vue.",
+  "Fin d'après-midi : visite de la Casa Fernando Pessoa.",
+  "Soirée : dîner au Pap'Açorda, puis verre au Dois Corvos Cervejaria."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner au Tanoa Café, puis visite du Museu Arqueológico do Carmo et du Musée de la marionnette. Déjeuner à l'O Pastelinho de Benfica, puis après-midi libre et dîner au Zaafran.",
+  "Jour 2 : matinée au Castelo de São Jorge et au belvédère, puis visite de l'Aqueduto das Águas Livres. Déjeuner à la Padaria do Povo et goûter à la Fábrica da Nata, avant la Casa Fernando Pessoa en fin d'après-midi.",
+  "Jour 3 : visite du Musée Medeiros e Almeida et de l'Atelier-Museu Júlio Pomar, puis déjeuner au Monte Mar Lisboa si vous souhaitez des fruits de mer. Après-midi au Jardin zoologique de Lisbonne, et dîner au Os Tibetanos pour finir sur une note différente."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et de cuisine de quartier, qui aiment flâner à pied et prendre leur temps plutôt que de suivre un programme serré.",
+ "date": "2026-12-09T23:01:42Z",
+ "modele": "claude-haiku-5-5"
+}

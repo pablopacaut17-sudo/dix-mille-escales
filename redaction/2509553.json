@@ -1,0 +1,42 @@
+{
+ "accroche": "Villanueva de la Serena compte 25 759 habitants et se découvre à pied, de place en place et de parc en parc. Entre deux haltes, on y trouve de quoi prendre un café, dîner à la japonaise ou à l'italienne et terminer la soirée dans un bar.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on passe facilement d'un espace vert à l'autre sans avoir besoin d'un programme chargé.",
+  "Une succession de places et de petits parcs, de la Plaza de los Comendadores à la Plaza de Salamanca, pour s'arrêter quand l'envie vient.",
+  "Le Paseo del Ferrocarril, parc linéaire qui se parcourt en longueur et se prête à une balade sans itinéraire précis.",
+  "Quelques éléments de patrimoine, comme l'Iglesia de Nuestra Señora de la Asunción et les ruines de la Capilla de Santa Isabel.",
+  "Une offre de restauration variée, qui mêle cuisine japonaise, italienne et asiatique, cafés, bars et pubs."
+ ],
+ "conseils": [
+  "Le Parque de la Constitución est un bon point de départ pour vous repérer dans la ville.",
+  "Plusieurs espaces portent des noms voisins, comme la Plaza de la Marina et le Parque de la Marina : vérifiez leur emplacement sur votre carte avant de partir.",
+  "Pour une pause café, la liste propose la Cafetería San Francisco, Te ï luna et Traviata.",
+  "Pour une cuisine italienne, Pomodoro et Pizza Italia figurent parmi les adresses relevées ; pour l'asiatique, Tsuna Asia Fusión et Wok Man.",
+  "Pour une soirée, les bars Unicornio, Desigual et La dehesa sont cités, tandis que Sevebrau Tavern est un pub.",
+  "Si vous cherchez une solution rapide, Becada, Burger King et McDonald's relèvent de la restauration rapide.",
+  "Nos informations ne donnent ni horaires ni tarifs : renseignez-vous sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "L'Iglesia de Nuestra Señora de la Asunción est un lieu de culte : adoptez une attitude et une tenue respectueuses lors de votre visite."
+ ],
+ "a_eviter": [
+  "Confondre les espaces aux noms proches, comme la Plaza de la Marina et le Parque de la Marina.",
+  "Vouloir tout voir en une seule journée, alors que la liste compte une vingtaine de places et de parcs.",
+  "Partir sans vérifier les horaires des lieux de culte et des restaurants, que nos informations ne précisent pas.",
+  "Choisir une adresse au hasard sans regarder sa catégorie : la liste mêle pubs, cafés, bars et fast-foods."
+ ],
+ "quand_partir": "Les faits réunis ne comportent pas de normales climatiques, il n'est donc pas possible d'indiquer en toute rigueur la meilleure saison pour venir. Avant de réserver, consultez des données météorologiques fiables, car la plupart des visites se font à pied entre les places et les parcs.",
+ "un_jour": [
+  "Commencez par le Parque de la Constitución, puis flânez jusqu'à la Plaza de los Comendadores.",
+  "Poursuivez vers la Plaza de Salamanca et la Plaza de Cervantes, en passant par les places de la liste.",
+  "Visitez l'Iglesia de Nuestra Señora de la Asunción, puis les ruines de la Capilla de Santa Isabel.",
+  "Faites une pause à la Cafetería San Francisco ou à Traviata, puis dînez chez Pomodoro ou Tsuna Asia Fusión.",
+  "Terminez la soirée au Unicornio ou à la Sevebrau Tavern."
+ ],
+ "trois_jours": [
+  "jour 1 : les places du centre, avec le Parque de la Constitución, la Plaza de Hungría, la Plaza de Juan XXIII et la Plaza de los Conquistadores ; dîner chez Pomodoro.",
+  "jour 2 : parcs et promenade, avec le Paseo del Ferrocarril, le Parque de Triana, le Parque de « El Rodeo » et la Plaza de Cervantes ; pause à Traviata et déjeuner chez Wok Man.",
+  "jour 3 : patrimoine et détente, avec l'Iglesia de Nuestra Señora de la Asunción, la Capilla de Santa Isabel, le Parque Avenida de los Deportes et la Plaza de Rafael Alberti ; soirée à La dehesa ou chez Abako."
+ ],
+ "pour_qui": "Ce voyageur appréciera surtout une ville qui se parcourt à pied, entre places et parcs, et qui se prête à une découverte tranquille et sans programme strict.",
+ "date": "2026-12-18T22:25:19Z",
+ "modele": "claude-haiku-5-5"
+}

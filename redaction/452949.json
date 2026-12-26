@@ -1,0 +1,43 @@
+{
+ "accroche": "Oudomlia, ville de l'oblast de Tver, est née autour d'une gare ferroviaire et s'est développée avec la centrale nucléaire de Kalinine, construite à 3 km au nord. Ses musées, ses parcs et ses monuments se découvrent à pied, sans précipitation.",
+ "pourquoi": [
+  "Le paysage urbain raconte l'histoire industrielle de la ville, de la gare de Troitsa à la centrale nucléaire mise en service en 1985.",
+  "Le musée de краеведческий (histoire locale) et le musée de la garnison des pompiers permettent de comprendre la vie de la ville.",
+  "Les parcs Venetsianov, de la Victoire et Pioner offrent des espaces verts où l'on peut marcher entre deux visites.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice est d'environ 0,46 de celui de la France, ce qui rend les repas et cafés abordables.",
+  "La vie de quartier se laisse observer dans les cafés et restaurants, où l'offre va de la cuisine russe aux pizzas, sushis et shawarma."
+ ],
+ "conseils": [
+  "Les enseignes et les lieux sont signalés en cyrillique : enregistrez leurs noms russes avant de partir, car les faits disponibles ne donnent pas d'adresses ni de transcriptions.",
+  "Le monument au peintre A. G. Venetsianov est proche du parc qui porte son nom, ce qui permet de combiner les deux en une seule promenade.",
+  "Le musée d'histoire locale est un bon point de départ pour comprendre le rôle de la gare et de la centrale dans la ville.",
+  "Pour la centrale de Kalinine, renseignez-vous sur place avant de vous y rendre : les faits ne précisent pas les conditions d'accès au site.",
+  "Le parc Pioner et l'Allée des vétérans sont des espaces calmes, adaptés à une pause loin du centre.",
+  "Pour une pause repas, les cafés Варим тепло, Кафе Удомля et Белая ночь figurent parmi les adresses les plus simples à intégrer à une journée de visite.",
+  "Si vous cherchez une soirée, le Бункер клуб est répertorié comme bar ; prévoyez de vérifier ses horaires avant de vous déplacer.",
+  "Les jours de semaine sont à privilégier pour les visites de musées, mais les faits ne donnent pas d'horaires : contrôlez-les avant le départ."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement : janvier affiche une température maximale moyenne de -7,4 °C.",
+  "Oublier un parapluie en été : juillet est le mois le plus arrosé, avec environ 109 mm de pluie.",
+  "Compter uniquement sur les noms en alphabet latin : la plupart des lieux sont désignés en cyrillique dans les sources disponibles.",
+  "Supposer que la centrale nucléaire est accessible librement : ne planifiez pas une visite sans information officielle.",
+  "Se fier aux seules listes de lieux pour organiser la journée : certains établissements n'ont pas d'horaires ni d'adresses dans les faits fournis."
+ ],
+ "quand_partir": "De juin à août, les températures maximales moyennes vont de 19,8 à 22,7 °C, ce qui rend la marche et les parcs agréables. Ces mois sont aussi les plus pluvieux, avec jusqu'à 109 mm en juillet, donc prévoyez des vêtements de pluie. En hiver, de décembre à février, les maximales restent négatives, autour de -5 à -7 °C.",
+ "un_jour": [
+  "Matin : visite du Удомельский краеведческий музей pour découvrir l'histoire de la ville.",
+  "Fin de matinée : promenade au Парк Венецианова et devant le monument à l'artiste A. G. Венецианов.",
+  "Midi : déjeuner au Варим тепло ou au Кафе Удомля.",
+  "Après-midi : détour par le Парк Победы, puis par le mémorial Атом.",
+  "Soir : verre au Бункер клуб, bar référencé dans les faits."
+ ],
+ "trois_jours": [
+  "jour 1 : Musée d'histoire locale (Удомельский краеведческий музей), monument Воинам-удомельцам, puis mémorial В.И. Ленин, et déjeuner au Кафе Удомля.",
+  "jour 2 : Парк Венецианова avec le monument à A. G. Венецианов, Парк Победы, Аллея Ветеранов, et dîner au Чердак ou au Шерлок.",
+  "jour 3 : Музей Удомельского гарнизона пожарной охраны, parc Пионер, mémorial Строительство Калининской АЭС depuis l'extérieur, et dernier repas au Русский стиль."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire industrielle et de vie de province russe, qui aiment marcher dans les parcs et découvrir des cafés sans chercher de grands sites touristiques.",
+ "date": "2026-12-09T16:47:21Z",
+ "modele": "claude-haiku-5-5"
+}

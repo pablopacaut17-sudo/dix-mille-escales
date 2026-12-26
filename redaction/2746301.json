@@ -1,0 +1,25 @@
+{
+ "accroche": "Tilburg est une ville des Pays-Bas qui compte 221 947 habitants. Les faits vérifiés disponibles sont trop peu nombreux pour décrire ses lieux, ses saisons ou ses usages sans rien inventer.",
+ "pourquoi": [
+  "Tilburg se situe aux Pays-Bas et compte 221 947 habitants, ce qui la place parmi les villes du pays.",
+  "Les données disponibles ne précisent ni lieux, ni activités, ni hébergements : ces raisons restent à documenter avant toute recommandation."
+ ],
+ "conseils": [
+  "Avant de partir, vérifier auprès de sources fiables les lieux, les transports et les horaires, qui ne figurent pas dans les faits fournis."
+ ],
+ "a_eviter": [
+  "Se fier à des recommandations non vérifiées, car les faits fournis ne contiennent ni adresses, ni horaires, ni prix."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie, cette rubrique ne peut donc pas être renseignée à partir des faits disponibles. Il faudra consulter des données météorologiques vérifiées avant de choisir une période.",
+ "un_jour": [
+  "Aucun lieu n'est cité dans les faits fournis : aucun programme d'une journée ne peut être proposé en l'état."
+ ],
+ "trois_jours": [
+  "jour 1 : aucun lieu documenté dans les faits fournis.",
+  "jour 2 : aucun lieu documenté dans les faits fournis.",
+  "jour 3 : aucun lieu documenté dans les faits fournis."
+ ],
+ "pour_qui": "Le voyageur qui souhaite un guide complet devra attendre des données vérifiées supplémentaires avant qu'une recommandation précise puisse être faite.",
+ "date": "2026-12-18T20:21:14Z",
+ "modele": "claude-haiku-5-5"
+}

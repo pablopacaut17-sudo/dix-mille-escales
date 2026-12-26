@@ -1,0 +1,44 @@
+{
+ "accroche": "Youkaichi se découvre à pied, entre sites archéologiques, lieux de mémoire et petits parcs de quartier. C'est une ville de taille modeste où l'on alterne visites historiques, belvédères et tables variées.",
+ "pourquoi": [
+  "Les tumulus et sites archéologiques, comme 北山古墳, 延命山古墳, 山の神古墳 et 壺焼谷遺跡, donnent un fil historique à la visite.",
+  "Le lieu de culte 太郎坊宮 (阿賀神社) et le jardin 松尾大社庭園 offrent des pauses calmes au cœur de la journée.",
+  "Les musées sont variés : 近江鉄道ミュージアム pour le chemin de fer, 東近江市立近江商人郷土館 pour l'histoire des marchands, et 愛知川用水資料館 pour l'eau d'irrigation.",
+  "Les sommets 箕作山, 岩戸山 et 赤神山, ainsi que le belvédère 延命公園展望所, permettent de prendre de la hauteur sur la ville.",
+  "L'offre de restauration est large, avec sushis, udon, ramen, yakiniku et cuisine italienne."
+ ],
+ "conseils": [
+  "Si vous aimez le train, commencez par le 近江鉄道ミュージアム, qui se prête bien à une visite en début de séjour.",
+  "Prévoyez des chaussures confortables : plusieurs sites sont des sommets, des tumulus ou des sentiers de nature.",
+  "Les lieux de mémoire, stèles et monuments sont souvent petits : regroupez-les par quartier plutôt que de les enchaîner au hasard.",
+  "Les parcs 川合寺公園, 堺町公園 et 外町公園 sont de bonnes pauses entre deux visites en centre-ville.",
+  "Pour un repas rapide, 丸亀製麺 (udon) et 塩元帥 (ramen) répondent à une envie simple ; 'ほていどん' est une autre option de type noodle.",
+  "Pour un dîner plus posé, la liste comprend des restaurants de sushis (海座), de yakiniku (大陸園, MAWARI) et de cuisine française (ぎんぎん).",
+  "Les bars しずく et 田吾作 sont cités si vous souhaitez prolonger la soirée.",
+  "Les faits ne précisent ni horaires ni jours d'ouverture : vérifiez-les sur place ou auprès des établissements avant de vous déplacer.",
+  "La plupart des noms sont en japonais : notez-les en caractères pour les montrer à un passant ou à un taxi."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les sites sont nombreux et dispersés, et chacun demande du temps.",
+  "Traiter l'イシモチソウ群生地 comme un parc ordinaire : c'est une réserve naturelle, et il faut s'y comporter en conséquence.",
+  "Se présenter en visiteur pressé dans un lieu de culte comme 太郎坊宮 : ce sont des lieux de recueillement avant tout.",
+  "Partir sans avoir vérifié les horaires des musées et sites, qui ne figurent pas dans les informations disponibles.",
+  "Ignorer les sites archéologiques au profit des seuls monuments : ce sont souvent les plus riches en contexte historique."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent pas de normales climatiques pour Youkaichi, je ne peux donc pas recommander une saison à partir de données chiffrées. Consultez les prévisions avant le départ et prévoyez des vêtements adaptés, car une part importante de la visite se fait en extérieur, sur des sommets, des sites archéologiques et dans les parcs.",
+ "un_jour": [
+  "Matin : commencez par le 近江鉄道ミュージアM, puis rendez-vous au 東近江市立近江商人郷土館 pour replacer la ville dans son histoire marchande.",
+  "Fin de matinée : visitez les sites archéologiques 北山古墳 et 延命山古墳, à la suite l'un de l'autre.",
+  "Déjeuner : 丸亀製麺 pour un udon rapide, ou 塩元帥 si vous préférez les ramen.",
+  "Après-midi : rejoignez le lieu de culte 太郎坊宮 (阿賀神社), puis le jardin 松尾大社庭園 pour une pause plus calme.",
+  "Fin de journée : montez au 延命公園展望所 pour la vue, puis dînez à 海座 ou à MAWARI selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et histoire. Visitez 八日市町道路元標, 聖徳太子幼少時の像, 旧中山道, 南小学校跡, 明治天皇北町屋御休所 et 愛知川用水資料館, puis terminez au 東近江市立近江商人郷土館.",
+  "Jour 2 : sommets et nature. Consacrez la journée à 箕作山, 岩戸山, 赤神山, 夫婦岩 et l'イシモチソウ群生地, en ajoutant les sites archéologiques 壺焼谷遺跡 et 山の神古墳 si le temps le permet.",
+  "Jour 3 : lieux de culte, parcs et musées. Passez par 太郎坊宮, 玉水之池, 松尾大社庭園 et 猿の檻, puis par les parcs 川合寺公園, 川合寺草の根広场, 堺町公園 et 外町公園, avant de finir au 近江鉄道ミュージアム."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de petits sites, qui aime marcher, découvrir des monuments discrets et sortir des circuits touristiques habituels.",
+ "date": "2026-12-18T20:37:38Z",
+ "modele": "claude-haiku-5-5"
+}

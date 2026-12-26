@@ -1,0 +1,44 @@
+{
+ "accroche": "Érd, ville de plus de 62 000 habitants du comitat de Pest, au centre de la Hongrie, a une histoire qui remonte à la préhistoire. Entre patrimoine ottoman, mémoire du XXe siècle et nature accessible, elle se découvre à son rythme.",
+ "pourquoi": [
+  "Une histoire très ancienne : des fouilles ont attesté un habitat sur le site d'Erda datant d'au moins 50 000 ans, et la ville est mentionnée dans des documents dès 1243.",
+  "Un passé ottoman encore lisible dans l'histoire locale : de 1543 à 1684, la ville était sous domination ottomane et portait alors le nom de Hamzabeg.",
+  "Une nature variée : la réserve Czabai Kert, la grotte Diósdi Római-barlang, la vallée de Fundoklia et le sommet Anna-hegy figurent parmi les lieux à voir.",
+  "Une mémoire du XXe siècle richement marquée, avec de nombreux mémoriaux, dont plusieurs consacrés à 1956 et un dédié aux victimes de la Seconde Guerre mondiale.",
+  "Une table abordable : selon les données disponibles, le niveau des prix est d'environ 0,68 fois celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le Magyar Földrajzi Múzeum, puis enchaînez avec le Rádió- és Televíziómúzeum si vous aimez les musées thématiques.",
+  "Les mémoriaux sont nombreux et plusieurs portent le même intitulé (plusieurs « 1956-os emlékmű »). Repérez-les sur une carte avant de partir pour ne pas vous perdre entre eux.",
+  "Pour la nature, la réserve Kaptárkő et le site Gyurgyalagtelep, dont le nom évoque une colonie de guêpiers, se prêtent bien à une balade à la journée.",
+  "Les grottes Diósdi Római-barlang et Bányabarlang ne sont pas assorties d'horaires dans nos données : vérifiez les conditions de visite sur place avant de vous déplacer.",
+  "Pour une soirée détendue, les pubs Borgödör, Irish Dog ou Poirot Belga söröző & pub sont des adresses ancrées dans la vie locale.",
+  "Pour un café et une pâtisserie, la Pékanyu műhelye est citée dans les lieux à essayer.",
+  "Pour un déjeuner rapide, l'Adriamo pizzéria propose pizzas, soupes et desserts, et la Legendás Diósdi Halsütő se concentre sur le poisson.",
+  "Le niveau de prix étant environ deux tiers de celui de la France, il est facile de tester plusieurs adresses dans la même journée.",
+  "Emportez les noms hongrois des lieux, ou leurs graphies sur une carte, car les panneaux et les indications peuvent être uniquement en hongrois."
+ ],
+ "a_eviter": [
+  "Ne pas supposer que le château fort et la mosquée construits par les Turcs sont encore visibles : les faits fournis ne le précisent pas, renseignez-vous avant de partir.",
+  "Ne pas vous fier à des horaires de visite supposés : aucun horaire n'est donné ici, et les sites comme les grottes peuvent avoir des conditions particulières.",
+  "Ne pas arriver en mai sans protection contre la pluie : c'est le mois le plus arrosé, avec 84 mm réparties sur 12 jours de pluie.",
+  "Ne pas sous-estimer la chaleur estivale : de juin à août, les températures maximales moyennes dépassent 27 °C.",
+  "Ne pas tout concentrer sur une seule journée : la liste des lieux à voir est longue, et plusieurs sites méritent du temps."
+ ],
+ "quand_partir": "Les normales montrent des températures maximales moyennes de 27,5 à 29,5 °C de juin à août, alors qu'elles descendent à 5 °C environ en janvier et décembre. Les mi-saisons, avril et octobre notamment, offrent des maxima autour de 16 à 17 °C, plus doux que l'hiver. Mai est le mois le plus pluvieux (84 mm, 12 jours de pluie), tandis que février est le plus sec (27 mm).",
+ "un_jour": [
+  "Matin : visite du Magyar Földrajzi Múzeum, puis du Rádió- és Televíziómúzeum.",
+  "Midi : déjeuner à la Branco Steak House pour des grillades, ou à l'Adriamo pizzéria pour une pizza.",
+  "Après-midi : promenade à la réserve Czabai Kert, puis découverte du site Kaptárkő.",
+  "Fin d'après-midi : montée au sommet Anna-hegy, puis passage par la vallée de Fundoklia.",
+  "Soirée : verre au Borgödör ou à l'Irish Dog."
+ ],
+ "trois_jours": [
+  "jour 1 : Histoire et mémoire. Visite des musées (Magyar Földrajzi Múzeum, Rádió- és Televíziómúzeum, Magyar Épületgépészeti Múzeum), puis tour des mémoriaux du centre, dont ceux de 1956 et de la Seconde Guerre mondiale.",
+  "jour 2 : Nature et souterrains. Réserves Czabai Kert et Kaptárkő, grotte Diósdi Római-barlang, vallée de Fundoklia et sommet Anna-hegy, avec une pause au Madárparadicsom si le temps le permet.",
+  "jour 3 : Sites singuliers et table locale. Découverte du Mátyás király vadászkastélya, du Kutyavár et de l'ancienne Régi trafóház, puis dîner au Varázs Terasz ou au Arany Főnix Korlátlon Fogyasztás Grill és Wok Étterem, et café à la Pékanyu műhelye."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de mémoire, qui aime explorer une ville hongroise à son rythme, entre musées, nature et petites adresses de quartier.",
+ "date": "2026-12-09T11:24:50Z",
+ "modele": "claude-haiku-5-5"
+}

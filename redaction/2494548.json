@@ -1,0 +1,36 @@
+{
+ "accroche": "Hammamet compte environ 28 500 habitants, ce qui en fait une ville à taille humaine. Les faits disponibles sont peu nombreux, mais trois cafés y sont recensés, et ce sont de bons points de départ pour la découvrir.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 28 536 habitants selon les données disponibles.",
+  "Trois cafés recensés, qui permettent de faire des pauses et d'observer la vie locale.",
+  "Un programme simple à construire autour de quelques étapes, sans nécessiter de longs déplacements entre les lieux cités."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et moyens de transport n'ayant pas été fournis, vérifiez-les sur place ou auprès d'une source fiable avant de partir.",
+  "Les adresses exactes des trois cafés ne figurent pas dans les données : renseignez-vous sur place ou consultez une carte récente avant de vous y rendre.",
+  "Le Café soufi, le Cafe Hamla Yacine et le Café Bakhja forment un itinéraire possible pour une première journée de découverte.",
+  "Avant votre départ, confirmez le pays de destination, car les données indiquent l'Algérie alors que Hammamet se situe en Tunisie.",
+  "Pour choisir vos dates, consultez des statistiques climatiques officielles, car aucune normale n'a été fournie ici.",
+  "Dans un café, prendre le temps de s'asseoir et d'observer est la meilleure façon de sentir le rythme de la ville."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié le pays et la localisation exacte de la destination.",
+  "Compter sur des horaires d'ouverture qui n'ont pas été confirmés.",
+  "Limiter son séjour aux seuls cafés, faute de données sur d'autres lieux : prévoyez de vous renseigner sur place."
+ ],
+ "quand_partir": "Aucune normale climatique n'ayant été fournie, cette rubrique ne peut pas s'appuyer sur des données vérifiées. Consultez des statistiques climatiques officielles pour choisir des dates adaptées à la saison qui vous convient.",
+ "un_jour": [
+  "Matin : prendre un premier café au Café soufi.",
+  "Midi : poursuivre la découverte par une pause au Cafe Hamla Yacine.",
+  "Fin de journée : terminer au Café Bakhja pour observer la vie locale."
+ ],
+ "trois_jours": [
+  "jour 1 : commencer par le Café soufi, puis flâner dans la ville à pied.",
+  "jour 2 : retrouver le Cafe Hamla Yacine pour une pause, et compléter la découverte par les renseignements obtenus sur place, les faits ne citant pas d'autres lieux.",
+  "jour 3 : terminer au Café Bakhja, les autres visites ne pouvant pas être proposées faute de données."
+ ],
+ "pour_qui": "Le voyageur qui apprécie les pauses en café et la découverte d'une ville modeste, et qui est prêt à préparer lui-même ses informations pratiques.",
+ "note_verification": "Les données fournies indiquent l'Algérie comme pays de Hammamet, or cette ville se situe en Tunisie. Cette information doit être vérifiée avant toute utilisation.",
+ "date": "2026-12-18T22:13:27Z",
+ "modele": "claude-haiku-5-5"
+}

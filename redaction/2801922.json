@@ -1,0 +1,43 @@
+{
+ "accroche": "Binche, ville belge de 32 030 habitants, se découvre à pied entre collégiale, basilique, beffroi et châteaux. Entre patrimoine religieux, mémoire et espaces verts, elle offre un séjour sobre et varié.",
+ "pourquoi": [
+  "Un patrimoine religieux et civil dense, de la Collégiale Saint-Ursmer à la Basilique Notre-Dame de Bonne-Espérance, en passant par le Beffroi de Binche.",
+  "Une série de châteaux à découvrir, du Château de la Hutte au Château de Clerfayt, sans oublier les ruines du Château de Marie de Hongrie.",
+  "Une vie mémorielle marquée, avec de nombreux mémoriaux et monuments, dont la Fontaine de l'Indépendance.",
+  "Des musées et sites variés : MUMASK, Musée Gallo-Romain de Waudrez, Galerie Chevalier, et les Caves Bette, site archéologique.",
+  "Des points de vue depuis le Mont de la Justice et le belvédère du Rond-point d'Épinois, ainsi que des parcs pour une pause, comme le Parc Charles Derbaix."
+ ],
+ "conseils": [
+  "Regroupez vos visites par thème (religieux, musées, châteaux, mémoire) pour limiter les allers-retours dans la journée.",
+  "Vérifiez les horaires et les jours d'ouverture des musées, galeries et châteaux avant de partir : ils ne figurent pas dans les informations disponibles ici.",
+  "Pour les sommets et le belvédère, prévoyez des chaussures adaptées et consultez la météo la veille.",
+  "Aux ruines du Château de Marie de Hongrie, restez sur les cheminements prévus et soyez prudent sur les parties abîmées.",
+  "Pour un repas posé, L'Oliveraie propose une cuisine régionale, La Bottega des fruits de mer, et Sakura une cuisine japonaise.",
+  "Pour une soirée, Le Rusbi et Les Pélissiers sont des bars de la ville.",
+  "Pour une pause rapide et peu coûteuse, les sandwicheries et la restauration rapide sont nombreuses, notamment Cocotte, Au vieux Binche et La Croissanterie.",
+  "Combinez les mémoriaux (André Boussart, Charles Deliège, René Legaux) avec la Fontaine de l'Indépendance pour un parcours cohérent à pied.",
+  "Les squares et parcs (Square du Centenaire, Square des Droits de l'Homme, Parc communal) offrent des haltes agréables entre deux visites."
+ ],
+ "a_eviter": [
+  "Enchaîner les repas rapides : la ville propose aussi des restaurants plus posés, à réserver pour le midi ou le soir.",
+  "Partir sans vérifier les horaires des musées et châteaux, dont les informations pratiques ne sont pas connues ici.",
+  "Vous engager sur les sommets ou dans les ruines sans équipement adapté ou en dehors des sentiers.",
+  "Confondre les lieux de mémoire : plusieurs monuments et mémoriaux ont des noms proches, mieux vaut vérifier l'emplacement exact avant de partir."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques, aucune saison ne peut donc être recommandée sur cette base. Pour les parcours en extérieur (sommets, belvédère, ruines, parcs), consultez les prévisions les jours précédant votre visite, et prévoyez un jour de repli pour les musées et églises.",
+ "un_jour": [
+  "Matin : visite de la Collégiale Saint-Ursmer, puis de la Basilique Notre-Dame de Bonne-Espérance.",
+  "Midi : déjeuner à L'Oliveraie, restaurant à cuisine régionale.",
+  "Début d'après-midi : découverte du MUMASK, puis du Musée Gallo-Romain de Waudrez.",
+  "Fin d'après-midi : promenade au Parc Charles Derbaix, puis passage par la Fontaine de l'Indépendance.",
+  "Soirée : verre au Rusbi ou aux Pélissiers, puis dîner à La Bottega ou chez Sakura."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Beffroi de Binche, Collégiale Saint-Ursmer, Basilique Notre-Dame de Bonne-Espérance, Église Sainte-Marie, Fontaine de l'Indépendance, et halte au Square du Centenaire.",
+  "Jour 2 : musées et patrimoine archéologique. MUMASK, Musée Gallo-Romain de Waudrez, Galerie Chevalier, Caves Bette et Ancien Pont, avec un repas à Pizza e Pomodoro ou Mille Luce selon l'envie.",
+  "Jour 3 : châteaux, nature et mémoire. Château de la Hutte, Château de Priches, Château de Marie de Hongrie, Mont de la Justice, belvédère du Rond-point d'Épinois, Mémorial André Boussart, puis Parc communal de Binche."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de patrimoine, qui aime marcher, alterner visites de sites et pauses dans les parcs, et ne cherche pas une ville touristique animée.",
+ "date": "2026-12-18T22:00:45Z",
+ "modele": "claude-haiku-5-5"
+}

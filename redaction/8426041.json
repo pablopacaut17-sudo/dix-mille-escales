@@ -1,0 +1,43 @@
+{
+ "accroche": "Entre parcs, églises et musées, la ville se découvre tranquillement, à pied. Elle réunit patrimoine religieux, art moderne, traditions populaires et une cuisine qui va des tables régionales aux pizzerias.",
+ "pourquoi": [
+  "Le Park Oliwski im. Adama Mickiewicza offre un espace de promenade pour faire une pause entre deux visites.",
+  "La Bazylika Archikatedralna Trójcy Świętej intéressera particulièrement les amateurs d'architecture religieuse.",
+  "Le Muzeum Narodowe w Gdańsku - Oddział Sztuki Nowoczesnej et le Muzeum Etnograficzne permettent de combiner art moderne et traditions populaires.",
+  "Selon l'indice fourni, le niveau des prix atteint environ 68 % de celui de la France, ce qui rend les repas et les visites plus abordables.",
+  "La carte des restaurants est variée : poisson, cuisine régionale polonaise, dumplings, cuisine végétale, pizzas et cafés."
+ ],
+ "conseils": [
+  "Réservez une matinée pour le parc et la basilique, deux lieux qui se complètent bien dans la même balade.",
+  "Vérifiez les horaires des musées avant de partir, car ils ne figurent pas dans ces fiches.",
+  "Les belvédères Pachołek et Widok I. Dwór I offrent des points de vue : privilégiez-les par temps clair.",
+  "Pour un repas régional, Karczma Polska Zagroda et le Bar mleczny Kmar sont deux adresses classées en cuisine polonaise.",
+  "Pour du poisson, Bar Przystań ; pour une pause sucrée, MiniŚwiat propose glaces, gaufres et sandwichs.",
+  "Le café Kotka Cafe, aussi appelé Kocia Kawiarnia, est une adresse à part, centrée sur les chats.",
+  "Si vous voulez manger végétarien, Faloviec kuchnia roślinna propose une cuisine entièrement végétale.",
+  "Les adresses de pizza sont nombreuses : Palec Do Budki, Palec Do Budki 3.0, Pizzeria 105 et Tutti Santi.",
+  "Vérifiez l'adresse exacte de chaque lieu avant de partir, car les fiches associent le nom Przymorze Wielkie à des sites désignés à Gdańsk."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir vérifié les horaires des musées et de la basilique.",
+  "Ne pas se limiter aux chaînes de restauration rapide : trois McDonald's figurent dans la liste, alors que la ville propose aussi des tables régionales et de la cuisine de la mer.",
+  "Ne pas sous-estimer la pluie en juillet, mois le plus arrosé avec 86 mm en moyenne.",
+  "Ne pas venir en hiver sans équipement chaud : en janvier, la température maximale moyenne n'atteint que 0,8 °C."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus doux, avec des maxima moyens d'environ 21 °C, mais juillet est aussi le mois le plus pluvieux (86 mm). Mai, juin et septembre offrent des températures agréables, entre 14 et 21 °C, et avril est le mois le plus sec (36 mm). Janvier et février, avec des maxima voisins de 1 °C, sont les plus froids.",
+ "un_jour": [
+  "Matin : promenade au Park Oliwski im. Adama Mickiewicza.",
+  "Fin de matinée : visite de la Bazylika Archikatedralna Trójcy Świętej.",
+  "Déjeuner : Karczma Polska Zagroda, pour la cuisine régionale.",
+  "Après-midi : Muzeum Narodowe w Gdańsku - Oddział Sztuki Nowoczesnej ou Muzeum Archidiecezjalne w Gdańsku, selon vos goûts.",
+  "Fin de journée : arrêt au Pachołek ou au Widok I. Dwór I pour le point de vue."
+ ],
+ "trois_jours": [
+  "Jour 1 : Muzeum Etnograficzne et Muzeum Archidiecezjalne w Gdańsku, puis dîner à Grulle, restaurant polonais.",
+  "Jour 2 : Park Oliwski im. Adama Mickiewicza, Palmiarnia, puis les belvédères Pachołek et Widok I. Dwór I, avec une pause au café MiniŚwiat.",
+  "Jour 3 : mémorial W Hołdzie Bohaterom, Muzeum Narodowe w Gdańsku - Oddział Sztuki Nowoczesnej, puis dîner au Manekin ou chez Mandu, pour les dumplings."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de patrimoine religieux, d'art et de traditions populaires, qui aime les promenades dans les parcs et les tables abordables.",
+ "date": "2026-12-09T22:07:16Z",
+ "modele": "claude-haiku-5-5"
+}

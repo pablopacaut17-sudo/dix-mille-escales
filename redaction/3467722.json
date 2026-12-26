@@ -1,0 +1,42 @@
+{
+ "accroche": "Campo Limpo est un district de la Zone sud de São Paulo, né de fermes, de poteries et de petites colonies japonaises, italiennes et portugaises, dont l'histoire se lit encore dans ses rues. Loin des itinéraires du centre, il offre une succession de places, de parcs et de belvédères, avec une cuisine de quartier variée.",
+ "pourquoi": [
+  "Le quartier est une porte d'entrée sur la vie résidentielle de São Paulo, loin des circuits touristiques habituels.",
+  "Ses nombreuses places et ses parcs, du Parque Burle Marx au Parque Santo Dias, permettent de marcher et de se poser à l'ombre des arbres.",
+  "Ses belvédères, comme le Mirante Ibirapuera et le Mirante da Coca-Cola, offrent des points de vue sur la ville.",
+  "Son histoire, de la Fazenda Pombinhos aux usines Poliquima, Metafil et Sharp, se lit encore dans le paysage urbain.",
+  "Les prix y sont nettement plus bas qu'en France, le niveau général étant environ 0,6 fois le niveau français."
+ ],
+ "conseils": [
+  "Concentrez vos visites sur quelques secteurs : les lieux sont dispersés, et un trajet en voiture ou en VTC entre deux places fait gagner beaucoup de temps.",
+  "Commencez les promenades tôt le matin ou en fin d'après-midi, quand la chaleur des mois d'été est moins forte.",
+  "Prévoyez un vêtement de pluie entre décembre et mars, période où les averses sont les plus fréquentes.",
+  "Pour un déjeuner régional, le Restaurante Feijão de Corda et le Bom Prato figurent parmi les adresses cités dans les faits.",
+  "Pour un dîner plus festif, la Costelaria Rancho do Vinho propose une cuisine brésilienne au grill.",
+  "Les amateurs de poisson et de fruits de mer peuvent tenter le Bar do Peixe do Buchada.",
+  "Pour une pause sucrée, la Dondas Sorveteria e Lanchonete est une option simple et rapide.",
+  "Les églises São Judas Tadeu et São José Operário, construites dans les années 1960, sont des repères importants pour le quartier et valent un arrêt."
+ ],
+ "a_eviter": [
+  "Venir pour une vie nocturne ou un quartier animé de type touristique : Campo Limpo est avant tout un quartier résidentiel.",
+  "Partir en pleine saison des pluies sans prévoir de plan B pour les visites en plein air, surtout en janvier.",
+  "Vous attendre à trouver une activité sur l'ancien site de l'usine Akzo, resté inoccupé depuis la fin des années 1990.",
+  "Mettre sur le même plan les chaînes de restauration rapide et les adresses régionales : mieux vaut réserver vos repas plus élaborés pour les second.",
+  "Enchaîner trop de places dans une même journée : elles se ressemblent et se visitent mieux en petits groupes."
+ ],
+ "quand_partir": "Les mois les plus chauds sont janvier, février et mars, avec des températures maximales autour de 27 à 28 °C, mais aussi les plus pluvieux : janvier cumule environ 243 mm de pluie sur 25 jours. Juin et juillet sont les mois les plus frais, autour de 22 °C, et les plus secs, juillet ne comptant que 19 mm de pluie sur 3 jours. Mai, août et septembre offrent un bon compromis entre douceur et peu de pluie.",
+ "un_jour": [
+  "Matin : promenade au Parque Burle Marx, puis une halte à la Praça Francisco de Holanda 1.",
+  "Midi : déjeuner au Restaurante Feijão de Corda.",
+  "Après-midi : montée au Mirante Ibirapuera, puis visite du Mirante da Coca-Cola.",
+  "Fin de journée : dessert à la Dondas Sorveteria e Lanchonete."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et places de Morumbi et Panamby, avec le Parque Morumbi Sul, le Villagio Panamby, le Parque das Hortências et la Praça Amador Augusto, puis déjeuner au Bom Prato.",
+  "jour 2 : belvédères et curiosités, avec le Lice Hill, le Mirante Ibirapuera, le Mirante da Coca-Cola, la Pedra Musical et la Casa de Pedra, puis dîner à la Costelaria Rancho do Vinho.",
+  "jour 3 : histoire et quartier, avec le Parque Chácara do Jóquei, dont le nom évoque l'ancienne chácara du Jockey Club, le Parque Santo Dias, le Viveiro Municipal, les églises São Judas Tadeu et São José Operário, et un repas au Bar do Peixe do Buchada."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux qui aime marcher dans les parcs, observer la vie de quartier et découvrir une cuisine populaire loin des circuits touristiques.",
+ "date": "2026-12-19T02:52:30Z",
+ "modele": "claude-haiku-5-5"
+}

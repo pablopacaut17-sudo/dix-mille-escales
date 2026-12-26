@@ -1,0 +1,42 @@
+{
+ "accroche": "Kangāvar est une ville de 51 352 habitants, à l'ouest de l'Iran, dans la province de Kermanshah, dont l'histoire remonte au Ier siècle. Entre parcs urbains, site archéologique et sites liés au temple d'Artémis, elle se visite à un rythme calme.",
+ "pourquoi": [
+  "Son histoire est ancienne : la première mention de la ville, sous le nom de konkobar, date du Ier siècle, chez Isidor de Charax.",
+  "Elle était proche de la grande ville d'Ectabane, ce qui en fait une étape cohérente pour qui s'intéresse à l'Iran antique.",
+  "Le site archéologique de Karhane et le site intitulé « معبد آناهیتا » (temple d'Anahita) donnent un point d'ancrage concret à cette histoire.",
+  "La ville compte une dizaine de parcs répartis dans son tissu urbain, ce qui permet de flâner entre deux visites.",
+  "Les lieux où manger sont variés, des glaciers aux restaurants, en passant par une boulangerie qui prépare du pain sangak."
+ ],
+ "conseils": [
+  "Plusieurs entrées se répètent dans les données disponibles, notamment le parc Madar (پارک مادر) et le parc Andisheh (پارک اندیشه) : vérifiez leur emplacement exact avant de planifier votre trajet.",
+  "Les noms de lieux ne sont fournis qu'en persan. Enregistrez-les dans votre téléphone en écriture persane pour les montrer à un chauffeur ou à un passant.",
+  "Le temple d'Artémis, cité dans l'histoire de la ville, est mentionné comme l'un de ses grands monuments ; le site listé sous le nom d'Anahita est à relier à cette mémoire, sans qu'on puisse affirmer ici qu'il s'agit du même édifice.",
+  "Pour le site archéologique de Karhane, prévoyez d'emblée de le classer parmi les visites à part, car les données ne précisent ni accès ni horaires.",
+  "Les parcs sont le meilleur refuge aux heures chaudes de l'été : privilégiez-les en fin de journée ou le matin.",
+  "Pour le déjeuner, goûtez le pain sangak de la boulangerie Khazaei (نانوایی سنگگی خزایی), une halte simple et typique.",
+  "Pour une pause fraîche, la glacerie Yekta (بستنی فروشی یکتا) est une étape légère entre deux visites.",
+  "Les restaurants Arg (تالار ارگ) et Rose (تالار پذیرایی رز) sont de bonnes options pour un repas assis ; un kebab de rue (کبابی) convient pour manger vite."
+ ],
+ "a_eviter": [
+  "Visiter les sites en plein après-midi d'été : les températures moyennes de juillet atteignent 36,7 °C.",
+  "Compter sur des horaires ou des tarifs : ces informations ne sont pas disponibles dans les éléments vérifiés, il faut les confirmer sur place.",
+  "Se fier uniquement à la liste des parcs sans vérifier : certains apparaissent deux fois, ce qui peut créer de la confusion sur le terrain.",
+  "Venir en plein hiver sans prévoir de vêtements chauds : janvier affiche une température maximale moyenne de 4,6 °C."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux où la chaleur reste modérée et les pluies faibles : mai (25 °C environ, 20 mm de pluie) et octobre (22 °C, 24 mm). Juin est déjà chaud (32,7 °C), et juillet et août dépassent 35 °C, avec des pluies presque nulles. Les hivers sont froids, avec des maximales autour de 4 à 7 °C en janvier et février.",
+ "un_jour": [
+  "Matin : commencer par le site archéologique de Karhane, avant que la chaleur ne monte.",
+  "Mi-journée : déjeuner au pain sangak de la boulangerie Khazaei (نانوایی سنگگی خزایی).",
+  "Début d'après-midi : visite du site lié à Anahita (معبد آناهیتا), en lisant l'histoire de la ville et le temple d'Artémis cité dans les sources.",
+  "Fin d'après-midi : promenade dans le parc Madar (پارک مادر) ou le parc Shahed (پارک شاهد).",
+  "Soirée : glace à la glacerie Yekta (بستنی فروشی یکتا), puis dîner au restaurant Arg (تالار ارگ)."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du passé de la ville. Site archéologique de Karhane le matin, puis site lié au temple d'Anahita (معبد آناهیتا) l'après-midi, et dîner au restaurant Rose (تالار پذیرایی رز).",
+  "jour 2 : journée dans les parcs. Parc Shahed (پارک شاهد) et parc Golestan (پارک گلستان) en alternance avec des pauses à la glacerie Yekta (بستنی فروشی یکتا), et pain sangak le midi.",
+  "jour 3 : quartiers et parcs plus calmes. Parc Kuhestan (پارک کوهستان), parc Khorram (پارک خرم) et parc Fadak (پارک فدک), avec un kebab de rue (کبابی) pour le dernier repas."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire ancienne et de sites moins fréquentés, qui aime la marche tranquille et les repas simples, et qui accepte de préparer lui-même ses informations pratiques.",
+ "date": "2026-12-09T12:21:48Z",
+ "modele": "claude-haiku-5-5"
+}

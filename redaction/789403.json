@@ -1,0 +1,42 @@
+{
+ "accroche": "Kochani, ville de Macédoine du Nord d'un peu plus de 34 000 habitants, se découvre à un rythme tranquille, entre parcs, monuments et cafés où l'on prend le temps. C'est une étape sans grands gestes, idéale pour ralentir.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec un peu plus de 34 000 habitants, que l'on parcourt à pied sans se presser.",
+  "Une succession de parcs et de monuments qui permet d'associer promenade et découverte de l'histoire locale.",
+  "Des cafés et restaurants variés, où l'on peut s'attabler sans dépenser beaucoup.",
+  "Un niveau de prix nettement inférieur à celui de la France, à peu près la moitié selon l'indice disponible."
+ ],
+ "conseils": [
+  "Commencez par les parcs : ils structurent la ville et offrent des pauses agréables entre deux visites.",
+  "Les noms des lieux sont écrits en alphabet cyrillique. Notez-les à l'avance, en version transcrite si possible, pour repérer les panneaux et demander votre chemin.",
+  "Le musée Ловен Дом mérite une visite si vous aimez les collections locales. Ses horaires ne figurent pas dans nos informations : vérifiez-les sur place.",
+  "Pour un déjeuner rapide, la sandwicherie Сендвичара Азман propose sandwichs et burgers, une option simple et pratique.",
+  "Les cafés sont nombreux en centre-ville, comme Класик, Пролет ou Delikates Cafe. Ils se prêtent bien à une pause entre deux promenades.",
+  "Le budget reste modéré : le niveau de prix est environ la moitié de celui de la France, ce qui facilite les repas et les petites dépenses.",
+  "Combinez les visites : parcs et monuments le matin, cafés et restaurants l'après-midi ou en fin de journée.",
+  "Prévoyez de la monnaie locale pour les petites dépenses, et vérifiez à l'avance les modes de paiement acceptés.",
+  "Emportez une tenue adaptée à la saison : les écarts de température entre l'hiver et l'été sont importants."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans préparation : en janvier, la température maximale moyenne n'atteint que 2 °C, avec 48 mm de pluie.",
+  "Sortir en milieu de journée en plein été : juillet et août dépassent 28 °C de maximale moyenne. Mieux vaut profiter des parcs tôt le matin ou en fin d'après-midi.",
+  "Traverser la ville sans repères écrits : les noms étant en cyrillique, préparez une liste des lieux que vous voulez voir.",
+  "Compter sur ce guide pour les horaires exacts : ils n'y figurent pas, vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois de mai, juin, septembre et octobre offrent des températures maximales moyennes agréables, de 16 à 24 °C environ selon le mois. Juin est le mois le plus arrosé, avec 73 mm de pluie, tandis que juillet et août sont les plus chauds, autour de 28 °C.",
+ "un_jour": [
+  "Matin : promenade dans le Парк на Револуцијата (parc de la Révolution), un bon point de départ.",
+  "Visite des monuments : Споменик на слободата (monument de la liberté), puis le Споменик на Никола Карев et le monument des frères Cyrille et Méthode.",
+  "Déjeuner simple à la Сендвичара Азман, pour sandwichs et burgers sans attendre longtemps.",
+  "Après-midi au musée Ловен Дом, puis détente dans le parc Асном.",
+  "Fin de journée dans un café du centre, comme Класик ou Delikates Cafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : parc de la Révolution, monument de la liberté, monument de Никола Карев, puis pause au café Класик.",
+  "Jour 2 : parc Локубија, parc Асном, parc près du Хемиското, puis dîner au restaurant Пролет et café à Delikates Cafe.",
+  "Jour 3 : musée Ловен Дом, monument de Љупчо Сантов, monument des frères Cyrille et Méthode, puis dîner au Balkanlux et halte à la Bakery Kamel."
+ ],
+ "pour_qui": "Ce voyageur qui aime flâner au fil des parcs et des cafés, s'intéresse à l'histoire locale et préfère les découvertes tranquilles à un programme chargé.",
+ "date": "2026-12-09T16:21:53Z",
+ "modele": "claude-haiku-5-5"
+}

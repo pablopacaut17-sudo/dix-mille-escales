@@ -1,0 +1,41 @@
+{
+ "accroche": "Les faits fournis désignent une ville italienne de 44 222 habitants, mais tous les lieux cités (musée du Cénacle, Mudec, Museo San Siro, Musée diocésain) sont présentés comme milanais : ce guide suit donc cette liste et signale ce qui manque. Musées de design, de sciences et de cultures du monde, et une table qui va de la pizza au ramen en passant par les osterie régionales.",
+ "pourquoi": [
+  "La Triennale Design Museum, le Museo delle Arti Decorative et le Studio Museo Achille Castiglioni forment un parcours cohérent pour qui s'intéresse à la création et au design.",
+  "Le Musée du cénacle Léonard de Vinci et le Museo Nazionale Scienza e Tecnologia Leonardo da Vinci permettent de suivre la trace de Léonard entre peinture et inventions.",
+  "Le Mudec, consacré aux cultures, et la galerie EF Arte ouvrent un regard sur des univers artistiques plus éloignés de la tradition européenne.",
+  "Le Museo degli Strumenti Musicali et le Museo Pietà Rondanini s'adressent à des visiteurs qui aiment les objets rares et les œuvres plus confidentielles.",
+  "La liste de restaurants est variée, entre pizzerias, trattorias, osterie régionales, cuisine géorgienne, latino-américaine et ramen."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et jours de fermeture ne figurent pas dans les faits : vérifiez-les sur les sites officiels avant de partir.",
+  "Les lieux cités sont identifiés comme milanais alors que la ville est nommée Bande Nere : confirmez la destination exacte avant de réserver billets et hébergement.",
+  "Regroupez les musées par thème pour limiter les trajets : design (Triennale, Arti Decorative, Castiglioni), sciences et musique (Scienza e Tecnologia, Strumenti Musicali), cultures (Mudec).",
+  "Deux lieux liés à Léonard de Vinci figurent dans la liste ; prévoyez deux créneaux distincts plutôt que de les enchaîner dans la même demi-journée.",
+  "Pour un déjeuner rapide entre deux visites, le Flower Burger, le Puccia's Brothers ou le Big Store de Milàn répondent à ce besoin.",
+  "Pour goûter une cuisine régionale, l'Officina del riso, l'Osteria Milanese Oss Bus et le Pizzium figurent parmi les adresses proposées.",
+  "Plusieurs pizzerias sont citées (Spontini, Fabbrica, I Capatosta, Rossopomodoro, Napoli1820) : renseignez-vous sur les réservations, les faits ne les précisent pas.",
+  "Le Museo Martinitt e Stelline et le Museo San Siro sont des étapes plus thématiques : gardez-les pour une journée où vous n'avez pas prévu de grands musées."
+ ],
+ "a_eviter": [
+  "Enchaîner tous les musées sur une seule journée, surtout avec des thèmes aussi différents que le design et la musique.",
+  "Partir sans avoir vérifié les horaires d'ouverture, qui ne figurent pas dans les données disponibles.",
+  "Ignorer le décalage entre le nom de la ville et les lieux décrits, et réserver sans contrôle.",
+  "Choisir un restaurant uniquement d'après sa proximité, sans avoir vérifié qu'il correspond à vos envies (pizza, régional, cuisine du monde)."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une saison à partir de données chiffrées. Le choix dépendra surtout de vos dates et des périodes d'ouverture des musées, à vérifier avant le départ.",
+ "un_jour": [
+  "Matin : Triennale Design Museum, puis Museo delle Arti Decorative.",
+  "Midi : déjeuner à l'Osteria Milanese Oss Bus, restaurant de cuisine régionale.",
+  "Après-midi : Mudec, consacré aux cultures, puis la galerie EF Arte.",
+  "Fin de journée : Studio Museo Achille Castiglioni si le temps le permet, avant un dîner à la Pizzeria Spontini."
+ ],
+ "trois_jours": [
+  "jour 1 : design et création. Triennale Design Museum, Museo delle Arti Decorative, Studio Museo Achille Castiglioni, dîner à la Trattoria Aurora.",
+  "jour 2 : Léonard de Vinci et la musique. Musée du cénacle Léonard de Vinci, Museo Nazionale Scienza e Tecnologia Leonardo da Vinci, Museo degli Strumenti Musicali, dîner via Pasteria.",
+  "jour 3 : cultures et petits musées. Mudec, EF Arte, Musée diocésain de Milan, Museo Pietà Rondanini, Studio Museo Francesco Messina, Museo Martinitt e Stelline, Museo San Siro, dîner au Pizzium."
+ ],
+ "pour_qui": "Le voyageur curieux de design, de sciences et d'histoire de l'art, qui aime alterner visites de musées et tables simples et variées.",
+ "date": "2026-12-18T21:30:49Z",
+ "modele": "claude-haiku-5-5"
+}

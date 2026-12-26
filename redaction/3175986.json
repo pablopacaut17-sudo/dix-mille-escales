@@ -1,0 +1,41 @@
+{
+ "accroche": "Gorizia, ville italienne d'un peu plus de 34 000 habitants, se lit à deux voix : musées, églises et mémoriaux portent des noms italiens comme slovènes. Entre parcs, sommets à explorer et musées thématiques, elle se découvre à son rythme.",
+ "pourquoi": [
+  "Le double héritage linguistique donne au parcours une saveur singulière, car les inscriptions alternent entre italien et slovène.",
+  "Les nombreux mémoriaux dédiés à des personnalités locales, de Simon Gregorčič à Ljubka Šorli, invitent à découvrir une mémoire très ancrée dans la ville.",
+  "Des musées inattendus, comme le Museo del Contrabbando, le musée de la frontière ou la collection de motos de course TOMOS, sortent des circuits habituels.",
+  "Plusieurs sommets, dont le Rafut, le Markov hrib, le Šober et le Strmec, offrent des balades hors du centre-ville.",
+  "Une vingtaine d'adresses entre cafés, bars à glaces et restaurants régionaux permettent de faire des pauses agréables."
+ ],
+ "conseils": [
+  "Commencez par le Parco urbano del Castello et le Rafutski park si vous aimez les espaces verts, ils se prêtent bien à une pause en plein air.",
+  "Préparez-vous à lire des noms en slovène sur de nombreux lieux, comme le Muzej Tihotapstva ou la Škrabčeva knjižnica, ce qui fait partie du caractère de la ville.",
+  "Les deux églises paroissiales, celle de l'Annonciation et celle de saint Pierre, complètent utilement la visite du centre, aux côtés de la Chiesa Maria Santissima Regina.",
+  "Pour une glace, Caffe Caffe, Press Bar et la Sladoledarna Malinca figurent parmi les adresses citées.",
+  "Pour manger dans une cuisine régionale, Restavracija Presta, Gostilnica pr' Mikiju et madonca Rooms & Restaurant sont de bons choix.",
+  "Associez le Muzej Državna meja na Goriškem et le Museo del Contrabbando, qui se répondent sur le thème de la frontière et de ses usages.",
+  "Les horaires et jours d'ouverture ne figurent pas dans les données disponibles : vérifiez-les sur place ou auprès des lieux avant de vous déplacer.",
+  "Prévoyez de bonnes chaussures si vous souhaitez gravir les sommets de la liste, car les parcours ne sont pas décrits dans les faits."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste compte une quarantaine de lieux, et plusieurs mémoriaux se succèdent vite.",
+  "Partir sans vérifier les horaires, car aucune information fiable à ce sujet n'est disponible dans les faits réunis.",
+  "Penser que tout sera en italien : beaucoup de noms de lieux et de mémoriaux sont en slovène.",
+  "Limiter vos repas à la restauration rapide, alors que plusieurs restaurants régionaux sont répertoriés."
+ ],
+ "quand_partir": "Les faits vérifiés fournis ne contiennent pas de normales climatiques pour Gorizia, je ne peux donc pas désigner une meilleure saison à partir de ces données. Consultez les normales mensuelles d'un service météorologique officiel avant de choisir vos dates, surtout si vous comptez marcher jusqu'aux sommets.",
+ "un_jour": [
+  "Matin : Parco urbano del Castello, puis Vila Rafut et Rafutski park.",
+  "Midi : déjeuner à Restavracija Presta ou à Gostilnica pr' Mikiju.",
+  "Après-midi : Muzej Državna meja na Goriškem, puis Muzej Tihotapstva / Museo del Contrabbando.",
+  "Fin d'après-midi : Škrabčeva knjižnica, suivie d'un café à Caffe Dolce Vita - Kavarna."
+ ],
+ "trois_jours": [
+  "jour 1 : centre et églises. Župnijska cerkev Marijinega oznanjenja, Župnjiska cerkev svetega Petra, Chiesa Maria Santissima Regina, Xcenter (Galerie), Perla Casino, puis une glace à Caffe Caffe.",
+  "jour 2 : histoire et frontière. Mesto na meji, Muzej Državna meja na Goriškem, Šempeter in okolica med prvo svetovno vojno, Lokomotiva JŽ 118-005, Ikarus et le Spomenik braniteljem slovenske samostojnosti, avec un dîner au Ristorante Pizzeria Piccola Capri.",
+  "jour 3 : nature et mémoire. Rafut, Markov hrib, Šober, Strmec et Kostanjevica selon votre forme, Rafutski park, Zbirka tekmovalnih motorjev TOMOS, puis un verre à Vogal bar ou un repas à Restavracija Vrtnica."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de frontières, qui aime marcher, découvrir des musées atypiques et flâner entre cafés et mémoriaux.",
+ "date": "2026-12-18T21:52:47Z",
+ "modele": "claude-haiku-5-5"
+}

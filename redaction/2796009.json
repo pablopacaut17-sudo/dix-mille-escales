@@ -1,0 +1,41 @@
+{
+ "accroche": "Herentals, ville belge d'un peu plus de 25 000 habitants, se parcourt à pied entre églises, parcs et petits musées. C'est une halte paisible où l'on prend le temps de flâner d'un lieu à l'autre.",
+ "pourquoi": [
+  "Le centre se découvre à pied, avec plusieurs églises, dont la Sint-Waldetrudiskerk et la Sint-Jan de Doperkerk, et le parc du Begijnhof.",
+  "La ville compte une belle variété d'espaces verts, du Stadspark à la réserve naturelle de Langendonk en passant par de petits espaces de jeux.",
+  "Les musées et la galerie, comme le Kasteel Le Paige et le Art Center Hugo Voeten, offrent des visites courtes et variées.",
+  "Les mémoriaux du Boerenkrijgmonument, de Frans Van Loy et de Léon Puyenbroeck rappellent l'histoire locale au fil de la promenade.",
+  "L'offre de cafés, de pubs et de restaurants est large, avec des cuisines japonaise, italienne et brasserie."
+ ],
+ "conseils": [
+  "Les lieux de culte sont nombreux (Sint-Waldetrudiskerk, Sint-Jan de Doperkerk, Sint-Antoniuskerk, Sint-Catharinakerk). Choisissez-en deux ou trois plutôt que de tous les enchaîner.",
+  "Beaucoup de noms de lieux sont néerlandais. Une application de traduction sur votre téléphone vous aidera à lire les menus et les panneaux.",
+  "Pour une pause rapide, les friteries Frituur De Nete et Frituur Marist sont citées parmi les options de restauration.",
+  "Tasse Tout est indiqué pour le petit-déjeuner ou le brunch, ce qui en fait un bon point de départ pour la journée.",
+  "La Bovenpoort, porte de ville, sert de repère pratique pour vous situer dans la ville.",
+  "Le Speelterrein Molekens et le Kollekesplein sont des arrêts agréables si vous voyagez avec des enfants.",
+  "Les horaires des musées, des églises et des restaurants ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer.",
+  "Les trois mémoriaux se prêtent à une courte pause en marchant, sans nécessiter de détour important."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte plus de vingt lieux, et il vaut mieux en choisir une poignée.",
+  "Supposer que tous les lieux ouvrent tous les jours et aux mêmes heures, faute d'information fiable sur les horaires.",
+  "Ne manger que dans les friteries : les autres options vont du sushi à la pizza en passant par la cuisine italienne et la brasserie."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Herentals, donc aucune période ne peut être recommandée sur cette base. Les lieux de plein air, comme les parcs, la réserve de Langendonk ou le belvédère De Toeristentoren, se visitent plus agréablement par temps sec, à consulter sur une prévision récente.",
+ "un_jour": [
+  "Matin : visite de la galerie Huis van Tichelen, puis du Art Center Hugo Voeten.",
+  "Fin de matinée : pause au Begijnhofpark, puis découverte de la Sint-Waldetrudiskerk.",
+  "Midi : déjeuner au Tasse Tout ou à la friterie Frituur Marist.",
+  "Après-midi : promenade au Stadspark Herentals, puis montée au belvédère De Toeristentoren.",
+  "Soir : verre au pub De Papekelders ou au Bar Bier."
+ ],
+ "trois_jours": [
+  "Jour 1 : Centre-ville. Galerie Huis van Tichelen, Art Center Hugo Voeten, Begijnhofpark, Sint-Waldetrudiskerk, puis dîner chez Yuki ou Kazuki Sushi.",
+  "Jour 2 : Patrimoine et mémoire. Kasteel Le Paige, Le paige park, Het Wevershuis, Molenwaterhof, la Bovenpoort, puis les trois mémoriaux (Boerenkrijgmonument, Frans Van Loy, Léon Puyenbroeck).",
+  "Jour 3 : Nature et détente. Réserve naturelle de Langendonk, Stadspark Herentals, Kollekesplein, Speelterrein Molekens, belvédère De Toeristentoren, et soirée au pub De Papekelders."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher à son rythme, visiter églises, musées et mémoriaux, puis se poser dans un café ou un parc.",
+ "date": "2026-12-18T22:24:33Z",
+ "modele": "claude-haiku-5-5"
+}

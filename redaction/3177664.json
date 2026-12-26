@@ -1,0 +1,43 @@
+{
+ "accroche": "Cusano est une ville italienne d'environ 19 000 habitants, où parcs, villas, églises et musées se répartissent sur un territoire à taille humaine. On y vient pour flâner entre les espaces verts, visiter un musée consacré au jouet et un autre à la photographie, puis dîner sans se presser.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec près de 19 000 habitants, qui permet de découvrir son patrimoine sans programme trop chargé.",
+  "Une belle présence de parcs urbains, comme le Parco Ariosto, le Parco Giacomo Matteotti, le Parco di Villa Gioiosa ou le Parco Anderson.",
+  "Des lieux culturels plus inattendus : le MUNAF, Museo Nazionale di Fotografia, et le Museo del Giocattolo e del Bambino.",
+  "Un patrimoine religieux et architectural varié, du Palazzo Omodei à la Torre dell'acquedotto, en passant par plusieurs églises paroissiales.",
+  "Une offre de restauration assez large, avec des pizzerias, des adresses italiennes et quelques tables japonaises ou chinoises."
+ ],
+ "conseils": [
+  "Si vous voyagez en famille, commencez par le Museo del Giocattolo e del Bambino et Bì La fabbrica del gioco e delle arti, deux lieux liés au jeu et à l'enfance.",
+  "La Villa Ghirlanda Silva et le Parco di Villa Ghirlanda se visitent facilement dans une même promenade.",
+  "Pour une balade plus calme, associez les Orti Bassini, jardin, au Parco della Balossa, réserve naturelle.",
+  "Le Belvedere constitue un point d'arrêt utile pour un coup d'œil d'ensemble sur la ville.",
+  "Les horaires d'ouverture ne figurent pas dans nos informations : vérifiez-les avant chaque visite, notamment pour les musées.",
+  "Pour un déjeuner rapide, la Pizzeria San Pietro ou La Sfinge sont classées en restauration rapide ; pour un repas plus posé, essayez Ristorante La Baitella, de cuisine régionale, ou l'Osteria dell'Orologio.",
+  "Pour la cuisine asiatique, Kyoto et Prosperità proposent une cuisine japonaise, Prosperità ajoutant la cuisine chinoise.",
+  "Pour les amateurs de viande, le Ristorante Steak-house da Lory est classé pour ses grillades."
+ ],
+ "a_eviter": [
+  "Supposer que les sites sont ouverts à toute heure : les horaires ne sont pas connus à partir de nos données, et les musées comme les églises peuvent avoir des plages de visite limitées.",
+  "Limiter votre visite aux seuls monuments : les parcs et les réserves naturelles occupent une place importante dans la ville.",
+  "Confondre les réserves naturelles, comme le Parco Nord Milano ou le Parco della Balossa, avec de simples espaces urbains : respectez les sentiers et les consignes sur place.",
+  "Partir sans consulter la météo du jour : plusieurs lieux sont en plein air, et nos données ne fournissent pas de normales climatiques.",
+  "Entrer dans les églises sans tenue décente : ce sont des lieux de culte en activité, et plusieurs sont fréquentés par les paroissiens."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Cusano, il est donc impossible de recommander une saison à partir de ces données. Vérifiez la prévision quelques jours avant votre départ, car une grande partie de la visite se fait en extérieur, dans les parcs et sur les sites de plein air.",
+ "un_jour": [
+  "Matin : visite du Museo del Giocattolo e del Bambino, puis du MUNAF, Museo Nazionale di Fotografia.",
+  "Midi : déjeuner au Ristorante La Baitella, de cuisine régionale.",
+  "Début d'après-midi : promenade à la Villa Ghirlanda Silva, puis dans le Parco di Villa Ghirlanda.",
+  "Fin d'après-midi : détente aux Orti Bassini, puis montée au Belvedere pour une vue sur la ville.",
+  "Soir : dîner à l'Osteria dell'Orologio, restaurant italien."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique, avec le Palazzo Omodei, la Torre dell'acquedotto, l'église paroissiale de Sant'Ambrogio et l'église paroissiale de San Martino e l'Immacolata, puis le Mémorial Ai Caduti delle Guerre. Dîner à l'Osteria dell'Orologio.",
+  "Jour 2 : journée consacrée à la culture et à l'enfance, avec Bì La fabbrica del gioco e delle arti, le Museo del Giocattolo e del Bambino, le MUNAF et la Villa Ghirlanda Silva. Dîner chez Kyoto, restaurant japonais.",
+  "Jour 3 : balade nature avec le Parco della Balossa, le Parco Nord Milano, les Orti Bassini, le Parco Chico Mendez et le Parco Anderson, avec une étape au Belvedere. Dîner au Ristorante Steak-house da Lory."
+ ],
+ "pour_qui": "Les familles avec enfants, les amateurs de photographie et de patrimoine religieux, et les voyageurs qui apprécient les balades dans les parcs et les petites villes.",
+ "date": "2026-12-18T23:08:43Z",
+ "modele": "claude-haiku-5-5"
+}

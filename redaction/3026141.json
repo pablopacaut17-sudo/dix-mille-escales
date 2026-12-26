@@ -1,0 +1,43 @@
+{
+ "accroche": "Châtellerault compte un peu plus de 37 000 habitants et se parcourt entièrement à pied, d'un musée à un jardin, d'un pont Henri IV à une église. Ses parcs, ses mémoriaux et ses deux musées s'enchaînent facilement sur une ou deux journées.",
+ "pourquoi": [
+  "La ville est de taille humaine, avec un peu plus de 37 000 habitants, ce qui rend les déplacements simples à pied.",
+  "Deux musées, Le Grand Atelier et l'Hôtel Sully, offrent de quoi occuper une journée culturelle sans se presser.",
+  "Les parcs et jardins sont nombreux, du Parc du Château au Jardin du Directeur en passant par le Parc Aristide Briand et le Jardin des délices.",
+  "Les mémoriaux et monuments sont nombreux et répartis dans la ville, du Monument aux morts à l'Esplanade François Mitterrand.",
+  "Les Tours Vilmouth, qui abritent un belvédère, et la Commanderie d'Ozon, un château, ajoutent une dimension patrimoniale au parcours."
+ ],
+ "conseils": [
+  "Commencez par les deux musées, Le Grand Atelier et l'Hôtel Sully, pour avoir une vue d'ensemble de la ville avant de flâner.",
+  "Les parcs se succèdent : gardez le Parc du Château ou le Square Gambetta pour une pause entre deux visites.",
+  "Les Tours Vilmouth offrent un belvédère : c'est un bon point de vue à réserver pour la fin de votre parcours.",
+  "Pour un déjeuner à la française, La Ferme Saint-Jacques, L'EntrActe ou la Brasserie Chez Julien font partie des adresses citées.",
+  "Si vous cherchez autre chose qu'un plat traditionnel, Faya propose de la cuisine japonaise et La Marmite berbère de la cuisine orientale.",
+  "Les trois églises, Saint-Jacques, Saint-Jean-Baptiste et Saint-Jean-l'Évangéliste, se visitent aisément dans la même promenade, en gardant une tenue respectueuse.",
+  "Pour un verre en soirée, le Café de l'Industrie, pub, ou Le Balto, bar, sont les adresses à retenir.",
+  "Les horaires d'ouverture des musées, églises et belvédère ne figurent pas dans nos informations : renseignez-vous avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des mémoriaux, parcs et monuments est longue, il vaut mieux étaler la visite.",
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et du belvédère, qui ne sont pas indiqués ici.",
+  "Ne visiter que les enseignes de restauration rapide alors que plusieurs restaurants traditionnels et spécialisés sont proposés.",
+  "Traiter les mémoriaux comme un simple décor de promenade : ce sont des lieux de recueillement, à aborder avec retenue.",
+  "Négliger les parcs en pensant que la ville n'a que des monuments : ils occupent une place importante dans le parcours."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Châtellerault, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez les normales climatiques de Météo-France avant de fixer vos dates, et choisissez en fonction de votre intérêt pour les espaces de plein air, puisque plusieurs parcs et jardins sont au programme.",
+ "un_jour": [
+  "Matin : visite du musée Le Grand Atelier.",
+  "Midi : déjeuner à La Ferme Saint-Jacques ou à L'EntrActe.",
+  "Après-midi : visite de l'Hôtel Sully, puis promenade au Jardin des délices.",
+  "Fin d'après-midi : montée aux Tours Vilmouth pour le belvédère, puis passage par le Pont Henri IV.",
+  "Soir : verre au Café de l'Industrie ou au Balto."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours mémoriel au centre, avec le Monument aux morts de Châtellerault, l'Esplanade François Mitterrand, la Porte Ste Catherine - Jeanne d'Arc, le Monument du centenaire de la Révolution et le monument Liberté.",
+  "jour 2 : patrimoine religieux et verts, avec les églises Saint-Jacques, Saint-Jean-Baptiste et Saint-Jean-l'Évangéliste, la Commanderie d'Ozon, puis le Parc du Château et le Parc Aristide Briand.",
+  "jour 3 : musées et jardins, avec Le Grand Atelier, l'Hôtel Sully, le Jardin du Directeur, le Square Édith Cresson et le Pré de l'Assesseur, avant un dîner à La Marmite berbère ou chez Faya."
+ ],
+ "pour_qui": "Un voyageur curieux de patrimoine et de mémoire, qui préfère flâner dans les jardins et les squares plutôt qu'enchaîner les sites à grande échelle.",
+ "date": "2026-12-18T21:45:27Z",
+ "modele": "claude-haiku-5-5"
+}

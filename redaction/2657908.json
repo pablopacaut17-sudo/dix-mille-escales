@@ -1,0 +1,43 @@
+{
+ "accroche": "Au bord du lac de Zoug, la ville garde l'empreinte de son histoire mouvementée, du château des Habsbourg à la tour de la Zytturm et son horloge astronomique. Petite ville de 30 542 habitants, elle se visite à pied en prenant le temps de regarder le lac.",
+ "pourquoi": [
+  "La Zytturm, tour de ville surmontée d'une horloge astronomique, est l'emblème de Zoug et le point de repère idéal pour commencer la visite.",
+  "Le Burg Zug et le Museum Burg Zug permettent de relier l'histoire médiévale de la ville, marquée par la domination des Habsbourg puis son passage à la Confédération en 1352.",
+  "Les musées sont nombreux pour une ville de cette taille : préhistoire, beaux-arts, histoire de la ville et du canton, pêche, et la Kunsthaus Zug.",
+  "La gastronomie locale a une identité claire, avec la tourte au kirsch, les filets de poisson à la zougoise et le kirsch de Zoug protégé par une AOP.",
+  "Le lac et les réserves naturelles comme le Sumpf ou le Choller offrent des balades simples, à quelques pas du centre."
+ ],
+ "conseils": [
+  "Commencez par la Zytturm, puis rejoignez les quais : c'est le meilleur moyen de comprendre la configuration de la ville entre la vieille ville et le lac.",
+  "Pour goûter le kirsch, cherchez le label Zuger Kirsch / Rigi Kirsch AOP, qui garantit l'origine de la production.",
+  "Essayez la tourte au kirsch, spécialité de Zoug, et les champignons à la sauce verte, plat régional souvent présent dans les restaurants de la ville.",
+  "Le Museum für Urgeschichte et le Museum Burg Zug se complètent bien : l'un remonte à la préhistoire, l'autre à l'histoire médiévale et locale.",
+  "Le site de la Vorstadtkatastrophe rappelle l'éboulement de la rive du 5 juillet 1887, qui fit onze morts et explique pourquoi cette rive est restée inconstructible.",
+  "Pour une pause en ville, la Confiserie-Café Speck Göbli est une adresse simple pour un café ou une pâtisserie, et l'Intermezzo propose glaces et crêpes.",
+  "Le Robert-Fellmann Park, le Seebad Seeliken et le Rössliwiese sont des espaces verts pratiques pour une halte au calme entre deux visites.",
+  "Si vous voulez une vue dégagée, le Guggi et le Blasenberg 740m sont signalés comme belvédères et monument, à intégrer dans une demi-journée de marche."
+ ],
+ "a_eviter": [
+  "Ne pas confondre la ville de Zoug, chef-lieu du canton, avec le canton lui-même : les lieux à visiter se trouvent surtout dans la ville.",
+  "Ne pas partir sans vêtements adaptés : les températures moyennes vont de 1,3 °C en janvier à 21,3 °C en juillet, avec de fortes variations selon la saison.",
+  "Ne pas négliger la pluie en fin d'été : août est le mois le plus arrosé avec 158 mm en moyenne, contre 75 mm en février.",
+  "Ne pas oublier que les prix sont nettement plus élevés qu'en France, avec un niveau environ 1,46 fois supérieur, notamment dans les restaurants.",
+  "Ne pas aborder à la légère l'histoire récente de la ville : la fusillade du 27 septembre 2001 dans la salle du Parlement cantonal reste un événement marquant pour les habitants, et le Mémorial Attentat Zug 2001 en témoigne."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des températures moyennes maximales comprises entre 15,6 °C en mai et 21,3 °C en juillet, ce qui rend le printemps et l'été agréables pour marcher au bord du lac. Les mois de juin à août sont les plus humides avec des cumuls mensuels de 146 à 158 mm, à prendre en compte dans l'organisation des visites en extérieur. Les mois de décembre à février, avec des maxima autour de 1 à 2 °C, sont plus frais et demandent surtout des journées tournées vers les musées.",
+ "un_jour": [
+  "Matin : la Zytturm et la vieille ville, puis le Burg Zug et le Museum Burg Zug.",
+  "Midi : déjeuner au Brasserie Löwen, qui propose cuisine française, régionale et poisson, ou au Elefant, restaurant régional et café.",
+  "Début d'après-midi : visite du Museum für Urgeschichte ou de la Kunsthaus Zug, selon vos centres d'intérêt.",
+  "Fin d'après-midi : balade le long des quais jusqu'au Seebad Seeliken, puis le site de la Vorstadtkatastrophe pour comprendre l'histoire de la rive.",
+  "Soirée : dîner à la Lokal97, restaurant régional et italien, puis dessert à l'Intermezzo."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec la Zytturm, le Burg Zug, le Museum Burg Zug et la Maison communale, puis une balade sur les quais jusqu'à la Vorstadtkatastrophe.",
+  "Jour 2 : musées et culture avec le Museum für Urgeschichte, la Kunsthaus Zug, le Fischereimuseum et le Musée historico-culturel de la ville et du canton de Zoug, avec une pause à la Confiserie-Café Speck Göbli.",
+  "Jour 3 : nature et belvédères avec le Sumpf, le Choller, le Robert-Fellmann Park et le Guggi, avant un dernier repas de spécialités locales comme les filets de poisson à la zougoise et la tourte au kirsch."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs d'histoire, de musées et de balades tranquilles au bord du lac, qui apprécient une ville compacte et une cuisine régionale bien identifiée.",
+ "date": "2026-12-09T17:13:24Z",
+ "modele": "claude-haiku-5-5"
+}

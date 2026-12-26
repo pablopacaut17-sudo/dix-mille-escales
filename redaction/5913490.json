@@ -1,0 +1,41 @@
+{
+ "accroche": "Calgary, qui compte 1 306 784 habitants selon les faits vérifiés, réunit une dizaine de galeries, des musées très variés et de nombreux parcs. Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.",
+ "pourquoi": [
+  "La scène artistique est dense, avec plus d'une dizaine de galeries, de l'art contemporain de Contemporary Calgary aux collections de la Moonstone Creation Native Gallery.",
+  "Les musées couvrent des sujets très différents : aviation au Hangar Flight Museum, musique au National Music Centre, sciences au TELUS Spark Science Centre et histoire militaire aux Military Museums.",
+  "La nature est accessible depuis la ville, avec l'Inglewood Bird Sanctuary and Nature Centre, l'Inglewood Wildland Park, Edworthy Park et Saint Patrick's Island.",
+  "Le Calgary Zoo et le TELUS Spark Science Centre offrent des sorties adaptées aux familles.",
+  "La culture du café est très présente, avec des adresses comme The Roasterie, Monogram Coffee ou Good Earth Cafe."
+ ],
+ "conseils": [
+  "Les galeries sont nombreuses et souvent modestes : prévoyez de les visiter en petits groupes plutôt que de toutes les enchaîner dans la même journée.",
+  "Inglewood Bird Sanctuary and Nature Centre et Inglewood Wildland Park sont deux lieux distincts ; combinez-les dans un même quartier pour gagner du temps.",
+  "Edworthy Park apparaît deux fois dans les listes de référence : un seul passage suffit, mais il mérite une demi-journée pour être parcouru tranquillement.",
+  "Le Glenbow Museum et le National Music Centre se visitent bien l'un après l'autre si vous aimez l'histoire et la musique.",
+  "Pour une pause entre deux visites, les cafés sont nombreux, comme Philosafy Coffee, I Love You Coffee Shop ou Semantics Cafe.",
+  "Si vous voyagez avec de jeunes enfants, le TELUS Spark Science Centre et le Calgary Zoo sont deux sorties naturellement complémentaires.",
+  "Pour un repas plus soigné en soirée, Milestones, Famoso Neapolitan Pizzeria ou Pulcinella figurent parmi les restaurants de la sélection.",
+  "Vérifiez les horaires et les conditions de visite de chaque lieu avant de partir, car ces informations ne figurent pas dans les faits fournis."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue et chaque visite demande du temps.",
+  "Réduire Calgary à son centre : les parcs et réserves naturelles font partie de l'expérience de la ville.",
+  "Confondre les deux sites Inglewood : le sanctuaire ornithologique et le parc sauvage ne sont pas le même endroit.",
+  "Partir sans vérifier les horaires d'ouverture des musées, galeries et du zoo, qui ne sont pas indiqués ici."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Calgary, il n'est donc pas possible de recommander une saison précise à partir de ces seules données. Consultez les données météorologiques officielles avant de fixer vos dates, car une partie de la visite se fait en plein air dans les parcs et les réserves, tandis que les musées et galeries sont couverts.",
+ "un_jour": [
+  "Commencez le matin au Devonian Gardens, puis rejoignez à pied ou en transport le Glenbow Museum pour une visite de l'histoire régionale.",
+  "Déjeunez au Good Earth Cafe ou chez Monogram Coffee, deux adresses de café bien situées dans la sélection.",
+  "L'après-midi, consacrez du temps aux galeries comme Contemporary Calgary ou la Alberta Craft Gallery.",
+  "Terminez la journée à Edworthy Park pour une promenade au calme avant le dîner à Milestones ou chez Hana Sushi."
+ ],
+ "trois_jours": [
+  "Jour 1 : culture et musique. Matinée au National Music Centre, déjeuner au PIKNIC CAFE, puis Glenbow Museum et Contemporary Calgary dans l'après-midi, avec un dîner chez Marko's Kitchen.",
+  "Jour 2 : sciences et nature. Journée au TELUS Spark Science Centre et au Calgary Zoo, suivie d'une fin d'après-midi à l'Inglewood Bird Sanctuary and Nature Centre et d'un dîner chez Pathway Burgers & Momos.",
+  "Jour 3 : histoire et galeries. Visite du Hangar Flight Museum et des Military Museums, puis Saint Mary's Cathedral, le Confluence Historic Site & Parkland et les galeries Dean Miller Fine Arts Gallery ou Loch Gallery, avant un dernier repas chez Pulcinella."
+ ],
+ "pour_qui": "Le voyageur curieux de culture et de nature, qui aime alterner galeries, musées et promenades dans les parcs, et qui apprécie une vie de café très présente.",
+ "date": "2026-12-18T20:06:32Z",
+ "modele": "claude-haiku-5-5"
+}

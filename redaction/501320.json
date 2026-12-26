@@ -1,0 +1,44 @@
+{
+ "accroche": "Rochal, peu éloignée de Moscou, est une ville née en 1916 au milieu de forêts et de plaines marécageuses. Marquée par son usine de poudre puis par son combinat chimique, elle se tourne aujourd'hui vers le tourisme.",
+ "pourquoi": [
+  "Une ville proche de Moscou, dans un paysage de forêts et de plaines marécageuses, qui change agréablement du rythme de la capitale.",
+  "Un héritage industriel singulier : l'usine de poudre fondée en 1914 a donné naissance au Combinat chimique de Rochal, dont les vieux bâtiments, aujourd'hui en ruine, racontent une autre époque.",
+  "Des sites inattendus, du parc de mégalithes à l'observatoire circulaire en passant par le labyrinthe Nikolaevsky.",
+  "Une histoire locale visible dans les noms : la ville a d'abord porté celui de Krestov Brod avant de prendre celui du bolchévik Semion Rochal, et son parc en garde la trace.",
+  "Des prix qui restent modérés : l'indice fourni place le niveau des prix à environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Rochal se découvre à un rythme tranquille : mieux vaut choisir quelques sites par jour que tenter de tout voir d'un coup.",
+  "Les noms des sites et des cafés ne sont donnés qu'en cyrillique. Gardez une application de traduction ou notez les noms en russe pour les montrer ou les demander sur place.",
+  "Pour manger sans dépenser beaucoup, les cafés et cafétérias de la ville, comme la Столовая ou le Кафе-столовая г. Рошаль, sont une bonne option ; pour une restauration rapide, le Моккано propose aussi des sushis.",
+  "Le parc «Крестов брод» porte le nom de la fondation d'origine de la ville : c'est un bon point de départ pour comprendre son histoire.",
+  "Le mémorial «Герои гражданской войны охраняют социалистическое строительство» rend hommage aux héros de la guerre civile et se visite facilement à pied dans la journée.",
+  "Habillez-vous par couches : le climat est marqué par des hivers froids et des étés chauds.",
+  "Prévoyez des chaussures fermes et imperméables, car l'environnement de plaine marécageuse peut rendre certains chemins glissants.",
+  "Le territoire de l'ancien combinat abrite encore plusieurs entreprises : restez sur les zones ouvertes au public et respectez les lieux de travail.",
+  "Les lieux de bord de l'eau, comme les Черные лодки Мещёры, se prêtent bien à une promenade lente, en dehors des heures les plus chaudes de l'été."
+ ],
+ "a_eviter": [
+  "Venir en attendant une offre touristique étoffée : la ville commence seulement à se tourner vers le tourisme.",
+  "S'aventurer dans les bâtiments en ruine du vieux combinat, qui sont dangereux.",
+  "Voyager en plein hiver sans équipement adapté, les températures maximales moyennes descendant jusqu'à -7,7 °C en janvier.",
+  "Oublier le cyrillique : la plupart des noms de sites et de cafés ne sont disponibles qu'en russe.",
+  "Sous-estimer les pluies d'été : juin et juillet sont les mois les plus arrosés, avec respectivement 79 et 75 mm en moyenne."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes vont de 18,6 °C en mai à 24,6 °C en juillet, ce qui rend les promenades agréables. Juin et juillet sont aussi les mois les plus pluvieux, avec 79 et 75 mm, donc un imperméable est indispensable. En hiver, de décembre à février, les maximales moyennes restent entre -5,1 °C et -7,7 °C.",
+ "un_jour": [
+  "Matinée : promenade dans le parc «Крестов брод», premier repère pour comprendre l'histoire de la ville.",
+  "Fin de matinée : visite du mémorial « Герои гражданской войны охраняют социалистическое строительство ».",
+  "Déjeuner dans un café simple, comme la Столовая ou le Кафе-столовая г. Рошаль.",
+  "Après-midi : exploration du Николаевский лабиринт, puis du Парк мегалитов.",
+  "Fin de journée : passage à la Круговая обсерватория, si le ciel le permet."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte de l'histoire de la ville avec le parc «Крестов брод» et le mémorial « Герои гражданской войны охраняют социалистическое строительство », puis déjeuner dans un café de la ville.",
+  "jour 2 : journée consacrée aux sites insolites, avec le Парк мегалитов, le Николаевский лабиринт et la Круговая обсерватория, en prenant le temps entre chaque étape.",
+  "jour 3 : promenade vers les Черные лодки Мещёры, puis pause dans les cafés de la ville comme Кантри, Катюша ou Экспресс, avant de terminer par une marche autour des abords de l'ancien combinat, en restant sur les zones ouvertes."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle et de lieux peu fréquentés, qui aime explorer hors des circuits habituels et accepte un confort touristique encore modeste.",
+ "date": "2026-12-09T23:07:19Z",
+ "modele": "claude-haiku-5-5"
+}

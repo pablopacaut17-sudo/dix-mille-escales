@@ -1,0 +1,44 @@
+{
+ "accroche": "Kenscoff est une commune du département de l'Ouest, aujourd'hui faubourg de Port-au-Prince, qui a gardé son identité propre. On y vient pour gravir le Morne Calebasse, visiter deux forts et goûter la cuisine régionale.",
+ "pourquoi": [
+  "Kenscoff, commune de l'Ouest, se situe à la périphérie immédiate de la capitale tout en gardant son identité de commune à part entière.",
+  "Le sommet du Morne Calebasse est le lieu le plus marquant de la sélection de sites à voir.",
+  "Les forts Jacques et Alexandre peuvent être associés dans une même journée de visite.",
+  "La Winne Farm est à la fois un site à visiter et un lieu où se restaurer.",
+  "La table régionale est variée, des grillades du Vert d'Or aux plats de La Kay Krist Kapab."
+ ],
+ "conseils": [
+  "Privilégiez la saison la plus sèche : les mois de janvier à mars sont ceux où il pleut le moins.",
+  "Prévoyez des vêtements légers et un imperméable pour les mois les plus arrosés, en particulier octobre, mai et août.",
+  "Pour des grillades, dirigez-vous vers Le Vert d'Or ; pour un café rapide, le Wynne Farm Snack Bar fait l'affaire.",
+  "Les relevés orthographient différemment le site « Winne Farm » et le snack-bar « Wynne Farm » : confirmez sur place que vous êtes au bon endroit.",
+  "Le Florville figure deux fois dans nos relevés : vérifiez ses coordonnées avant de vous déplacer.",
+  "Le Cafe Grill de Mission Baptiste convient pour une restauration rapide entre deux visites.",
+  "Oberj et Sesanet sont référencés comme restaurants sans autre précision : renseignez-vous sur place sur ce qu'ils proposent.",
+  "Selon l'indice fourni, les prix sont environ 12 % plus élevés qu'en France ; prévoyez votre budget en conséquence.",
+  "Consultez les recommandations officielles et à jour sur la sécurité en Haïti avant de partir."
+ ],
+ "a_eviter": [
+  "Planifier vos sorties en pleine saison des pluies, notamment en octobre (75 mm), août (64 mm) ou mai (62 mm).",
+  "Sous-estimer la chaleur : les températures maximales dépassent 29 °C toute l'année et atteignent 32,3 °C en juillet.",
+  "Budgéter comme en France : l'indice de prix est d'environ 1,12 par rapport à la France.",
+  "Vous fier à une seule source pour les noms et adresses : plusieurs entrées sont à confirmer sur place.",
+  "Partir sans vous informer de la situation sécuritaire actuelle du pays."
+ ],
+ "quand_partir": "Les mois les plus secs sont janvier à mars, avec 16 à 24 mm de pluie par mois et des températures maximales autour de 29 à 30 °C. Octobre est le mois le plus arrosé (75 mm), suivi d'août (64 mm) et de mai (62 mm). Juillet est le mois le plus chaud, avec une moyenne maximale de 32,3 °C.",
+ "un_jour": [
+  "Montée jusqu'au sommet du Morne Calebasse.",
+  "Visite du Fort Jacques.",
+  "Visite du Fort Alexandre.",
+  "Déjeuner au Vert d'Or, réputé pour ses grillades.",
+  "Après-midi à la Winne Farm, avec une pause au Wynne Farm Snack Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : montée au sommet du Morne Calebasse, puis déjeuner au Vert d'Or et dîner à Oberj.",
+  "Jour 2 : visite des forts Jacques et Alexandre, avec une pause rapide au Cafe Grill de Mission Baptiste.",
+  "Jour 3 : découverte de la Winne Farm, un café au Wynne Farm Snack Bar, et dernier repas à La Kay Krist Kapab pour la cuisine régionale."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner visites de sites et tables locales, qui accepte un climat chaud et pluvieux, et qui prend le temps de se renseigner sérieusement sur la sécurité avant de partir.",
+ "date": "2026-12-09T15:01:02Z",
+ "modele": "claude-haiku-5-5"
+}

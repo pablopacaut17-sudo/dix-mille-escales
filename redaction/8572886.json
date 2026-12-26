@@ -1,0 +1,43 @@
+{
+ "accroche": "Sakuradai, établissement humain de 25 537 habitants, se découvre à un rythme calme, entre musées de quartier, parcs et adresses variées pour manger. C'est une escale à prendre sans programme trop chargé, en flânant d'un lieu à l'autre.",
+ "pourquoi": [
+  "Une dizaine de lieux à voir, dont six musées, trois parcs et un site dédié aux loisirs créatifs, ce qui permet de remplir une journée sans programme serré.",
+  "Des musées très différents les uns des autres : beaux-arts avec le musée 熊谷守一美術館 et 光が丘美術館, histoire locale avec 山崎記念中野区立歴史民俗資料館, sciences et éducation avec 板橋区立教育科学館.",
+  "Une offre de restauration assez large, entre enseignes nationales connues comme Mos Burger, Sushiro ou Coco's et adresses plus particulières, comme le tsukemen de Last boss, la cuisine chinoise de 祥龍房 ou les sushis de 寿司龍.",
+  "Des prix sensiblement inférieurs à ceux de la France : selon l'indice fourni, le niveau des prix est d'environ 0,85 fois celui de la France, soit environ 15 % de moins.",
+  "Une ville à taille humaine, où les parcs et les musées se trouvent à l'écart de l'agitation des grands centres."
+ ],
+ "conseils": [
+  "Les horaires et jours de fermeture des musées ne figurent pas dans nos données : vérifiez-les sur place ou sur le site de chaque établissement avant de vous déplacer.",
+  "Pour une pause rapide, les cafés sont nombreux dans la liste : Starbucks, Tully's et Doutor, auxquels s'ajoutent des cafés de chaînes moins connues.",
+  "Pour un déjeuner ou un dîner plus posé, misez sur 寿司龍 pour les sushis, 祥龍房 pour la cuisine chinoise ou Last boss pour un tsukemen.",
+  "Les trois parcs, 豊玉公園, 氷川台さくら公園 et 練馬区立こどもの森, conviennent bien à une pause entre deux visites, et le dernier est particulièrement adapté aux familles.",
+  "Le site Hobby Center Kato, indiqué comme site à voir, peut plaire à qui aime les maquettes et les loisirs créatifs.",
+  "Comme les prix sont plus bas qu'en France, le budget repas et café reste léger, ce qui permet de multiplier les essais.",
+  "Les noms des lieux sont donnés en japonais : notez-les en caractères pour les montrer à vos interlocuteurs ou les rechercher sur une carte.",
+  "Les espaces verts se visitent facilement en alternance avec les musées, ce qui rythme bien une journée."
+ ],
+ "a_eviter": [
+  "Ne pas construire une journée autour de plusieurs musées sans avoir vérifié leurs horaires, car ils peuvent fermer certains jours.",
+  "Ne pas venir en plein été sans prévoir la chaleur : juillet et août affichent des maxima moyens d'environ 32 °C.",
+  "Ne pas oublier un parapluie en mai et en septembre, les mois les plus arrosés, avec respectivement 193 mm et 202 mm de pluie.",
+  "Ne pas se limiter aux enseignes de restauration rapide : plusieurs adresses plus particulières figurent dans la liste et valent le détour.",
+  "Ne pas partir sans une carte ou une application indiquant les noms en japonais, les informations pratiques étant limitées dans nos données."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril, octobre et novembre, avec des maxima moyens entre 17 et 22 °C environ. Novembre est un bon compromis, avec 79 mm de pluie réparties sur 7 jours, contre 15 jours pluvieux en mai. Juillet et août, avec des maxima autour de 32 °C et des pluies fréquentes, sont les mois les plus exigeants.",
+ "un_jour": [
+  "Matin : visite du 熊谷守一美術館, puis du 光が丘美術館 si le temps le permet.",
+  "Midi : déjeuner chez Last boss pour un tsukemen, ou au 祥龍房 pour la cuisine chinoise.",
+  "Après-midi : promenade au 豊玉公園 ou au 氷川台さくら公園, deux espaces verts pour se reposer.",
+  "Fin d'après-midi : passage au 唐澤博物館 ou au 練馬区立美術館, selon leurs horaires du jour.",
+  "Soir : dîner au 寿司龍 pour les sushis, ou chez Sushiro pour une formule plus simple."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées d'art et de patrimoine, avec le 熊谷守一美術館, le 光が丘美術館, le 練馬区立美術館 et le 唐澤博物館, en intercalant des pauses dans les cafés de la ville.",
+  "Jour 2 : journée consacrée aux sciences, à l'histoire et aux loisirs, avec le 板橋区立教育科学館, le 山崎記念中野区立歴史民俗資料館 et le Hobby Center Kato, suivis d'un dîner au 祥龍房.",
+  "Jour 3 : temps de détente dans les parcs, 練馬区立こどもの森, 豊玉公園 et 氷川台さくら公園, avec un déjeuner chez Last boss et un dernier repas au 寿司龍."
+ ],
+ "pour_qui": "Le voyageur curieux de musées de quartier et de cuisine de proximité, qui aime flâner dans une ville à taille humaine sans itinéraire trop serré.",
+ "date": "2026-12-09T18:41:30Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Zavety Il'icha est une petite ville russe d'environ 20 000 habitants, où l'on découvre un quotidien loin des circuits touristiques. Ses parcs, sa datcha-musée et ses nombreux mémoriaux en font une halte calme et instructive.",
+ "pourquoi": [
+  "Visiter la Дача Струковых (Musée), une datcha transformée en musée, pour approcher la vie domestique et l'histoire locale.",
+  "Marcher dans le Лесопарк Северный (Parc), un espace de verdure à deux pas du centre pour respirer loin de l'agitation.",
+  "Se recueillir devant les nombreux mémoriaux de la ville, dont le Мемориал воинской славы (Mémorial de gloire militaire) et le Памятник солдату (Monument au soldat).",
+  "Goûter à une cuisine variée, entre cantine russe, cafés et restaurants, sans que les prix ne dépassent ceux de la France (l'indice local est de 0,462 par rapport à la France).",
+  "Profiter d'une ville à taille humaine, où les lieux à visiter se trouvent relativement proches les uns des autres."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en cyrillique (par exemple Лесопарк Северный) : c'est le moyen le plus sûr de les montrer à un chauffeur ou à un passant.",
+  "Commencez la journée par la Дача Струковых (Musée) et le Лесопарк Северный, qui se prêtent bien à une visite tranquille avant les repas.",
+  "Prévoyez un budget modeste : l'indice de prix de 0,462 par rapport à la France indique que la vie y coûte environ deux fois moins cher qu'en France.",
+  "Pour une pause déjeuner simple et rapide, la Столовая (Café, cuisine russe) est un choix classique, tandis que le Раздолье (Restaurant) convient pour un repas plus posé.",
+  "Pour un café en journée, le Симфония кофе (Café) et la Мельница (Café) offrent un cadre agréable pour se reposer entre deux visites.",
+  "Si vous aimez les sushis pour un repas rapide, Up Sushi et Sushi Love (Restauration rapide) sont deux options à essayer.",
+  "Habillez-vous en couches et prévoyez des vêtements chauds et imperméables selon la saison, car les hivers sont très froids et les mois de novembre à décembre sont humides.",
+  "Dans la ville, prenez le temps de visiter les mémoriaux à pied : leur emplacement en fait des étapes naturelles d'une promenade.",
+  "Renseignez-vous sur place pour les horaires d'ouverture du musée et des parcs, qui peuvent varier selon la saison."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : les températures maximales de janvier et février restent négatives (environ -4 °C).",
+  "Planifier une visite en juillet sans parapluie : c'est le mois le plus pluvieux de l'année, avec environ 74 mm de pluie.",
+  "Oublier que la ville est petite : il est inutile de vouloir tout voir en quelques heures sans prévoir de pauses entre les lieux.",
+  "Ne pas noter les noms en cyrillique, ce qui complique les déplacements et les échanges dans une ville où l'anglais est probablement peu pratiqué.",
+  "Négliger les mémoriaux, qui occupent une place importante dans le paysage urbain et méritent d'être visités avec respect."
+ ],
+ "quand_partir": "Les mois les plus agréables sont juin à septembre, avec des maximales comprises entre 17 °C et 26 °C. Septembre offre un bon compromis, avec 8 jours de pluie et 40 mm de précipitations, contre 11 jours de pluie en juin. Les mois de décembre à février, avec des maximales négatives, demandent un équipement chaud.",
+ "un_jour": [
+  "Matin : visite de la Дача Струковых (Musée) pour découvrir la maison et son histoire.",
+  "Midi : déjeuner à la Столовая (Café, russian) ou au Раздолье (Restaurant), selon l'envie de simplicité ou de repas plus calme.",
+  "Après-midi : promenade dans le Лесопарк Северный (Parc), à pied, pour se détendre au milieu des arbres.",
+  "Fin d'après-midi : recueillement au Мемориал воинской славы (Mémorial de gloire militaire) puis au Памятник солдату (Monument au soldat).",
+  "Soirée : pause dans un café comme la Мельница (Café) ou le Симфония кофе (Café) avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec la Дача Струковых (Musée) le matin, puis déjeuner au Раздолье (Restaurant) et après-midi libre pour flâner dans la ville.",
+  "Jour 2 : journée consacrée au Лесопарк Северный (Parc), avec une pause au Симфония кофе (Café) ou à la Мельница (Café), puis retour en ville pour un dîner chez Up Sushi ou Sushi Love.",
+  "Jour 3 : parcours des mémoriaux, du В. И. Ленину (Mémorial) au Мемориал воинской славы (Mémorial de gloire militaire) et au Памятник солдату (Monument au soldat), avec une dernière pause à la Столовая (Café, russian)."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire et de vie locale, qui apprécient les petites villes calmes, les musées de taille modeste et les promenades en nature.",
+ "date": "2026-12-10T00:00:20Z",
+ "modele": "claude-haiku-5-5"
+}

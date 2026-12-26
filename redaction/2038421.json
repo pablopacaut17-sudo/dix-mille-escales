@@ -1,0 +1,39 @@
+{
+ "accroche": "Bayan est une ville chinoise de taille modeste, d'environ 55 000 habitants, où les parcs constituent l'essentiel des lieux à découvrir. Les informations vérifiées sont peu nombreuses, et ce guide s'en tient donc à ce qu'elles permettent d'affirmer.",
+ "pourquoi": [
+  "Bayan compte environ 55 000 habitants, ce qui en fait une ville à taille humaine, loin de l'agitation des grandes métropoles chinoises.",
+  "Le parc Wenhua (文化公园, littéralement « parc de la culture ») offre un premier lieu de promenade au cœur de la ville.",
+  "Le parc Xijiao (西郊公园) propose une autre ambiance de flânerie, en dehors du parc Wenhua.",
+  "La place du parc Xijiao (西郊公园广场) permet de prolonger la visite au-delà du parc, dans un espace ouvert."
+ ],
+ "conseils": [
+  "Les noms des lieux sont écrits en caractères chinois ; notez-les en idéogrammes (文化公园, 西郊公园, 西郊公园广场) pour pouvoir les montrer à un passant ou à un chauffeur.",
+  "Une application de traduction avec reconnaissance de l'écriture est utile pour lire les panneaux et les indications sur place.",
+  "Les horaires d'ouverture des parcs ne figurent pas dans les données : vérifiez-les avant de vous déplacer.",
+  "Les parcs se prêtent à une visite à pied ; prévoyez des chaussures confortables et de quoi vous hydrater.",
+  "Commencez la visite par le parc Wenhua, puis rejoignez le parc Xijiao pour comparer les deux ambiances.",
+  "Terminez par la place du parc Xijiao, un espace de transition idéal pour une pause avant de repartir.",
+  "Gardez le temps de vous perdre dans les rues autour des parcs : c'est souvent là que la vie locale se voit le mieux."
+ ],
+ "a_eviter": [
+  "Vouloir visiter Bayan sans avoir préparé les noms en chinois, ce qui complique les échanges hors des lieux les plus fréquentés.",
+  "Arriver aux parcs sans avoir vérifié leurs horaires, faute d'information fiable à ce sujet dans ce guide.",
+  "Penser que la ville se résume aux trois lieux cités : les données disponibles sont limitées et ne couvrent pas toute son offre.",
+  "Planifier une journée entière sur les seuls parcs sans marge pour des imprévus ou une pause."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Bayan : aucune saison ne peut donc être recommandée ici en toute rigueur. Consultez un service météorologique officiel avant de fixer vos dates, et prévoyez une marge pour adapter une visite en plein air.",
+ "un_jour": [
+  "Matin : entrée dans le parc Wenhua (文化公园) pour une première promenade.",
+  "Milieu de journée : pause, puis trajet vers le parc Xijiao (西郊公园).",
+  "Après-midi : déambulation dans le parc Xijiao, au rythme de la marche.",
+  "Fin de journée : détente sur la place du parc Xijiao (西郊公园广场)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du parc Wenhua (文化公园) et flânerie dans les rues voisines.",
+  "Jour 2 : visite du parc Xijiao (西郊公园), en prenant le temps de comparer l'ambiance avec le premier parc.",
+  "Jour 3 : retour sur la place du parc Xijiao (西郊公园广场) et temps libre pour revenir sur les lieux appréciés."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime flâner dans les parcs urbains et découvrir une ville chinoise de taille modeste, loin des grands circuits touristiques.",
+ "date": "2026-12-18T21:14:30Z",
+ "modele": "claude-haiku-5-5"
+}

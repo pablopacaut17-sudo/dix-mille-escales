@@ -1,0 +1,43 @@
+{
+ "accroche": "Winter Gardens est une census-designated place du comté de San Diego, en Californie, qui se découvre à un rythme calme. Ses parcs, son sommet et son musée se prêtent à des journées simples, ponctuées de pauses gourmandes.",
+ "pourquoi": [
+  "La ville compte plusieurs parcs, dont Northcote Park, River View Park et Albert Van Zanten Park, où l'on peut faire une pause loin de l'agitation.",
+  "Rattlesnake Mountain offre une sortie en hauteur pour qui aime marcher et profiter d'un point de vue.",
+  "Le Gillespie Field Annex, classé comme musée, permet d'ajouter une dimension culturelle à la visite.",
+  "Le choix de restauration est varié, du café à la pizza en passant par le tex-mex, le kebab et les glaces.",
+  "Le climat est doux une bonne partie de l'année, avec des étés chauds et secs."
+ ],
+ "conseils": [
+  "Les lieux recensés sont peu nombreux : mieux vaut construire votre visite autour de quelques points forts que chercher une longue liste d'attractions.",
+  "Notez l'orthographe exacte des parcs, car Shadow Hill Park et Shadow Hills Park figurent tous deux dans les données.",
+  "Pour le café du matin, Starbucks est présent à plusieurs reprises, mais Kaffee Meister constitue une autre option.",
+  "Pour un repas plus posé que le fast-food, Ace New York Giant Pizza Bar & Lounge est le seul établissement de type restaurant de la liste.",
+  "Pour un dessert, Menchie's propose du frozen yogurt et DQ Grill & Chill des glaces.",
+  "Pour une fin de journée, le Neon Moon Bar est la seule adresse de type bar recensée.",
+  "Les prix sont en moyenne environ 30 % supérieurs à ceux de la France selon l'indice disponible : prévoyez votre budget en conséquence.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "En été, emportez de l'eau et une protection solaire, car les températures moyennes maximales dépassent 28 °C de juillet à septembre."
+ ],
+ "a_eviter": [
+  "Éviter les sorties en plein milieu de journée de juillet à septembre, quand les maxima moyens atteignent 28 à 29 °C.",
+  "Ne pas partir sans avoir vérifié les horaires des lieux, qui ne sont pas indiqués ici.",
+  "Ne pas confondre Shadow Hill Park et Shadow Hills Park, deux entrées distinctes dans les données.",
+  "Ne pas sous-estimer le coût des repas et des sorties, nettement plus élevé qu'en France.",
+  "Ne pas compter sur une offre culturelle dense : le seul musée recensé est le Gillespie Field Annex."
+ ],
+ "quand_partir": "Avril, mai, octobre et novembre offrent des maxima moyens de 20 à 24 °C avec des pluies modérées, ce qui en fait les mois les plus confortables. Juillet et août sont très secs mais dépassent 28 °C en moyenne, tandis que décembre à février apportent davantage de pluie (41 à 55 mm) pour des maxima autour de 17 °C.",
+ "un_jour": [
+  "Matin : visite du Gillespie Field Annex (Musée) pour une première étape culturelle.",
+  "Midi : déjeuner rapide chez DQ Grill & Chill ou Subway, ou pizza à l'Ace New York Giant Pizza Bar & Lounge.",
+  "Après-midi : promenade au Northcote Park ou au River View Park.",
+  "Fin de journée : ascension du Rattlesnake Mountain, puis verre au Neon Moon Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : Gillespie Field Annex (Musée), Northcote Park, un café chez Starbucks et un repas à l'Ace New York Giant Pizza Bar & Lounge.",
+  "Jour 2 : Rattlesnake Mountain, Sky Ranch Park, un café chez Kaffee Meister et un dessert chez Menchie's.",
+  "Jour 3 : River View Park, Albert Van Zanten Park, Bostonia Park et Shadow Hill Park, avant de terminer au Neon Moon Bar."
+ ],
+ "pour_qui": "Ce voyageur appréciera les promenades calmes, les petites excursions et les pauses simples, et saura composer lui-même son programme autour d'une offre volontairement modeste.",
+ "date": "2026-12-09T23:40:56Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "El Pedregal, ville péruvienne d'environ 20 000 habitants, se découvre au fil d'une longue promenade ponctuée de monuments, de mémoriaux et de parcs. Entre sculptures d'animaux et figures de dinosaures, elle réserve une flânerie inattendue, prolongée par une cuisine péruvienne bien représentée.",
+ "pourquoi": [
+  "Une ville à taille humaine, peuplée d'environ 20 000 habitants, où l'on peut tout parcourir à pied.",
+  "Une grande concentration de monuments et de sculptures, des figures d'animaux aux dinosaures, à découvrir au fil des rues.",
+  "Une série de mémoriaux, dont les quatre Ailes Nord, Sud, Est et Ouest, qui structurent la visite.",
+  "Plusieurs parcs et jardins, comme le Parque de la Luna, le Parque del Caminante ou le Flor de Lurin, pour faire une pause entre deux visites.",
+  "Une offre de restauration variée, du ceviche à la pizza, en passant par les spécialités de poulet."
+ ],
+ "conseils": [
+  "Prévoyez de la marche : la liste compte une quarantaine de lieux, et les monuments se découvrent mieux à pied qu'en visite éclair.",
+  "Commencez par la Plaza Los Colonos, un point de départ simple pour organiser le reste de votre parcours.",
+  "Alternez monuments, mémoriaux et parcs pour ne pas enchaîner les sculptures sans pause.",
+  "Pour un déjeuner typique, la Cevicheria El Retorno ou R. Mistura figurent parmi les adresses à tester.",
+  "Le nom Los Cariocos apparaît deux fois dans nos sources : vérifiez l'adresse exacte avant de vous y rendre.",
+  "Les horaires et tarifs ne figurant pas dans nos informations, renseignez-vous sur place avant de partir.",
+  "Pour une boisson en fin de journée, le bar Asumare Frutal est une option repérée.",
+  "Les jardins Flor de Fuego et Flor de Lurin se prêtent bien à une halte entre deux monuments."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : la liste compte une quarantaine de lieux, dont plusieurs séries de sculptures similaires.",
+  "Partir sans avoir vérifié les horaires et tarifs, qui ne figurent pas dans nos informations.",
+  "Confondre les catégories : monuments, mémoriaux, parcs et jardins n'ont pas le même intérêt, et il est préférable de les alterner.",
+  "Se fier à une seule adresse de restaurant sans en comparer deux ou trois, surtout si vous cherchez un plat précis."
+ ],
+ "quand_partir": "Les normales climatiques n'étant pas fournies dans nos données, nous ne pouvons pas indiquer la meilleure saison pour El Pedregal. Consultez des données météo récentes avant de fixer vos dates, surtout si vous comptez passer de longues heures dehors devant les monuments et dans les parcs.",
+ "un_jour": [
+  "Matin : Plaza Los Colonos, puis le monument Juan Velasco Alvarado.",
+  "Fin de matinée : les mémoriaux Ala Norte, Ala Sud, Ala Est et Ala Oeste.",
+  "Déjeuner : Cevicheria El Retorno ou Restaurant Sabor y Color.",
+  "Après-midi : Parque de la Luna et Parque del Caminante, avec une halte au Flor de Fuego ou au Flor de Lurin.",
+  "Fin de journée : une boisson au bar Asumare Frutal."
+ ],
+ "trois_jours": [
+  "Jour 1 : Plaza Los Colonos, Juan Velasco Alvarado et les quatre Ailes (Nord, Sud, Est, Ouest), puis dîner à Los Saurios ou El Fogon Marino.",
+  "Jour 2 : les monuments à figures animales (Portal Solar, Caballito de Paso, Las Llamitas, Ave del Sur, El kero), puis les dinosaures (Tiranosaurio Rex, Dino Tobogan, Triceratop et leurs versions 2), avec un déjeuner à Polleria Rolos.",
+  "Jour 3 : l'Estadio Miguel Grau, Miguel Grau Seminario, Hombre Natural, Los Gallitos, Ave Ansestral, Las Manitos, Santa Rosa et Trabajador Majeño, puis les parcs Plaza El Pionero et Parque Futuro Majes ; dernier repas au Restaurante El Rey ou à La Cascada."
+ ],
+ "pour_qui": "Ce voyageur curieux, qui aime marcher, découvrir des sculptures et des mémoriaux au fil des rues et goûter la cuisine péruvienne.",
+ "date": "2026-12-18T22:59:28Z",
+ "modele": "claude-haiku-5-5"
+}

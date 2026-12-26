@@ -1,0 +1,42 @@
+{
+ "accroche": "San José de Ocoa est l'une des 32 provinces de la République dominicaine, et son chef-lieu, qui porte le même nom, compte environ 21 000 habitants. C'est une étape à taille humaine, où l'on mange régional dans des adresses simples.",
+ "pourquoi": [
+  "Un chef-lieu à taille humaine : avec environ 21 000 habitants, la ville se parcourt facilement à pied.",
+  "Une cuisine régionale : Comedor Gregorina et Hotel Restaurante El Barcon sont signalés comme des adresses de cuisine régionale.",
+  "Une province au centre du pays : elle est entourée de cinq voisines, Azua à l'ouest, La Vega et Monseñor Nouel au nord, San Cristóbal à l'est et Peravia au sud.",
+  "Des prix modérés : selon l'indice fourni, le niveau des prix atteint environ la moitié de celui de la France."
+ ],
+ "conseils": [
+  "Budgétez vos repas sur la base d'environ la moitié des prix français, l'indice de niveau des prix étant de 0,503 par rapport à la France.",
+  "Commencez par Comedor Gregorina pour goûter la cuisine régionale, la première adresse de la liste.",
+  "Gardez La cocina de Mabel pour un second repas, afin de comparer les tables de la ville.",
+  "Pour un verre en soirée, Arturas Super Frias est référencé comme bar.",
+  "Si vous voulez combiner logement et restauration, l'Hotel Restaurante El Barcon réunit les deux sous un même nom.",
+  "Les informations disponibles sur la ville sont limitées : vérifiez horaires et disponibilités sur place avant de compter sur une adresse précise.",
+  "Prenez en compte la saison des pluies, notamment de mai à novembre, lorsque vous organisez vos déplacements à pied.",
+  "Pour élargir votre séjour, la province voisine d'Azua se trouve à l'ouest, celle de Peravia au sud.",
+  "Ne confondez pas la province et son chef-lieu : le nom San José de Ocoa désigne les deux, ce qui peut prêter à confusion dans les indications."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison humide sans prévoir de pluie : novembre (70 mm), août (69 mm) et octobre (66 mm) sont parmi les mois les plus arrosés.",
+  "Confondre la province, qui compte 32 provinces dans le pays, avec le seul chef-lieu.",
+  "Calculer votre budget sur les prix français : ils sont en moyenne environ deux fois plus élevés.",
+  "Surcharger votre programme : la ville est petite et ses adresses connues sont peu nombreuses dans ce guide.",
+  "Partir sans vérifier les adresses et leurs horaires sur place, faute d'informations détaillées."
+ ],
+ "quand_partir": "Les mois de janvier à mars sont les plus secs, avec environ 20 à 23 mm de pluie mensuelle, et des températures maximales autour de 26,5 à 27,8 °C. De mai à novembre, les précipitations sont nettement plus fortes, jusqu'à 70 mm en novembre, pour des maximales qui atteignent 29 °C en août.",
+ "un_jour": [
+  "Arrivée au chef-lieu San José de Ocoa, puis promenade à pied dans cette ville d'environ 21 000 habitants.",
+  "Déjeuner à Comedor Gregorina, pour une cuisine régionale.",
+  "Pause l'après-midi à l'Hotel Restaurante El Barcon.",
+  "Verre en soirée à Arturas Super Frias, bar de la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée à San José de Ocoa, promenade à pied dans le chef-lieu, déjeuner à Comedor Gregorina, puis soirée à Arturas Super Frias.",
+  "jour 2 : journée consacrée à la découverte de la province, en repérant ses voisines Azua à l'ouest, Peravia au sud et San Cristóbal à l'est, avec dîner à La cocina de Mabel au retour.",
+  "jour 3 : dernier repas à Comedor Gregorina ou à l'Hotel Restaurante El Barcon, puis départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie ordinaire dominicaine, qui apprécie les petites villes, la cuisine locale et les prix modérés, et qui accepte de préparer son séjour avec peu d'informations touristiques.",
+ "date": "2026-12-09T23:27:01Z",
+ "modele": "claude-haiku-5-5"
+}

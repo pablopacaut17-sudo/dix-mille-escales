@@ -1,0 +1,42 @@
+{
+ "accroche": "Fedorovskiy, ville russe d'environ 23 000 habitants, se découvre à son rythme, entre parcs, mémoriaux et cafés de quartier. C'est une escale calme, loin des circuits touristiques habituels.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on prend le temps de flâner entre ses espaces verts et ses lieux de mémoire.",
+  "Sept lieux à découvrir, entre parcs comme le Лесной парк et mémoriaux comme la Капсула времени.",
+  "Des mémoriaux, dont la Качалка et le monument Всем погибшим воинам за Отечество, qui témoignent de la mémoire locale.",
+  "Dix-sept adresses de cafés, pubs et bars pour faire une pause et observer la vie locale.",
+  "Un coût de la vie nettement plus bas qu'en France, avec un niveau de prix d'environ 46 % du niveau français."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements très chauds pour l'hiver : en janvier, les températures maximales moyennes descendent à -19,6 °C.",
+  "Au printemps et à l'automne, emportez une tenue en couches, car les maximales passent vite de 0 °C à près de 10 °C.",
+  "Les parcs sont les plus agréables de juin à août, avec des maximales de 17 à 21 °C, mais pensez à un parapluie : ce sont aussi les mois les plus arrosés.",
+  "Pour un déjeuner rapide, Pizza Hans propose de la restauration rapide, tandis que les cafés offrent un choix plus large pour s'asseoir.",
+  "Pour prendre un verre le soir, le bar Шульц et le pub Космос sont des adresses à privilégier.",
+  "Avec des prix aussi bas qu'en France, il est facile de tester plusieurs cafés au cours d'un même séjour.",
+  "Notez les noms en cyrillique avant de partir : les avoir sous la main facilite les échanges sur place.",
+  "Accordez du temps aux mémoriaux, qui se visitent sans hâte et méritent qu'on s'y arrête."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : de décembre à février, les maximales restent autour de -16 °C.",
+  "Sous-estimer la pluie en été : août est le mois le plus arrosé avec 115 mm, suivi de juin avec 110 mm.",
+  "Se fier à des horaires supposés : les heures d'ouverture des adresses ne figurent pas dans nos données, vérifiez-les sur place.",
+  "Limiter sa visite au centre sans prendre le temps des parcs, qui font partie intégrante de la ville."
+ ],
+ "quand_partir": "La période la plus agréable s'étend de fin mai à août, lorsque les maximales dépassent 9,9 °C et atteignent 20,9 °C en juillet. Juin et août sont toutefois les mois les plus pluvieux, avec 110 et 115 mm. De décembre à février, les températures maximales restent entre -16 °C et -20 °C.",
+ "un_jour": [
+  "Commencer la matinée au Лесной парк, puis flâner dans le Сквер имени Виктора Петровича Федорова.",
+  "Visiter la Качалка, puis le mémorial Всем погибшим воинам за Отечество et la Капсула времени.",
+  "Passer par le Мечта Федоровского et le Сквер имени В.И.Муравленко.",
+  "Déjeuner à Pizza Hans ou au café Радуга.",
+  "Terminer la journée au pub Космос ou au bar Шульц."
+ ],
+ "trois_jours": [
+  "jour 1 : Matinée au Лесной парк et promenade dans le Сквер имени Виктора Петровича Федорова, puis déjeuner au café Каспий et pause au café Белая Русь.",
+  "jour 2 : Visite de la Качалка, du mémorial Всем погибшим воинам за Отечество et de la Капсула времени, suivie d'un dîner au café Versal.",
+  "jour 3 : Découverte du Мечта Федоровского et du Сквер имени В.И.Муравленко, déjeuner au café Легенда, et soirée au pub Пивная заправка."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie quotidienne russe, qui apprécient les petites villes calmes, les espaces verts et les cafés sans prétention.",
+ "date": "2026-12-09T22:30:41Z",
+ "modele": "claude-haiku-5-5"
+}

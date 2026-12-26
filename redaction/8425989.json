@@ -1,0 +1,41 @@
+{
+ "accroche": "Ołbin offre un ensemble inattendu de musées, de galeries et de sites à voir, de l'Hala Stulecia au Jardin botanique, avec des restaurants polonais, tchèques et asiatiques. Le niveau des prix y est sensiblement plus bas qu'en France, ce qui permet de multiplier les visites sans compter.",
+ "pourquoi": [
+  "La densité de musées est remarquable : on y trouve des musées de la nature, de l'archéologie, de l'ethnographie, du théâtre, de la poste et des télécommunications, ou encore de la pharmacie.",
+  "Les amateurs d'art contemporain peuvent enchaîner plusieurs galeries, comme la Galeria SiC!, la Galeria Neonów, la BWA Wrocław Główny ou la Folta Collection.",
+  "Les sites à voir, l'Hala Stulecia et l'Ogród Botaniczny, offrent de belles promenades en dehors du centre.",
+  "Les familles trouveront de quoi occuper une journée entière avec le ZOO Wrocław, le Hydropolis et le musée des jeux vidéo Gry i Komputery Minionej Ery.",
+  "Les prix sont environ un tiers moins élevés qu'en France (indice 0,684), ce qui rend les repas et les visites accessibles."
+ ],
+ "conseils": [
+  "Prévoyez de la cuisine polonaise dans les adresses simples : le restaurant Pierogarnia Rynek 26 est spécialisé dans les pierogi, et Spiż propose une carte polonaise plus complète.",
+  "Pour un repas plus varié, Bernard associe cuisine tchèque, polonaise et régionale, tandis que Česká se consacre à la cuisine tchèque.",
+  "Pour une pause légère, le Czajownia est un salon de thé à l'ambiance paisible, et le Green Caffè Nero convient pour un café rapide.",
+  "Les amateurs de cuisine asiatique ont le choix entre Ha-Noi (vietnamienne, fruits de mer) et Woo Thai (thaïe).",
+  "Les musées sont nombreux mais certains sont petits : regroupez les visites par thème ou par secteur pour gagner du temps.",
+  "Les galeries et musées ont des horaires propres à chacun ; vérifiez-les sur place avant de vous déplacer, car ces informations ne figurent pas dans notre fiche.",
+  "Certaines institutions portent le nom de Wrocław (ZOO Wrocław, BWA Wrocław Główny), signe que le quartier fait partie d'une ville plus vaste : utilisez-le comme point de repère pour vos trajets.",
+  "Les marchés et la gastronomie locale se découvrent mieux à pied : privilégiez la marche pour relier les musées et les galeries entre eux."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la densité des musées impose de choisir deux ou trois institutions par jour.",
+  "Négliger les musées en hiver : les mois froids sont l'occasion idéale de visiter les lieux couverts.",
+  "Se fier uniquement à l'idée que tous les lieux sont proches : les sites comme l'Hala Stulecia ou le ZOO demandent un trajet dédié.",
+  "Partir sans prévoir de vêtements de pluie en juillet, le mois le plus arrosé de l'année."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juin, juillet et août, avec des maximales autour de 23 à 26 °C, mais juillet est aussi le mois le plus pluvieux (84 mm). Mai et septembre offrent des températures douces, autour de 19 à 20 °C, avec des pluies modérées. De novembre à mars, les températures restent froides, sous les 8 °C, mais la visite des musées et des galeries reste très agréable.",
+ "un_jour": [
+  "Matin : visite de l'Hala Stulecia et de ses environs.",
+  "Midi : déjeuner à la Pierogarnia Rynek 26 pour goûter les pierogi.",
+  "Après-midi : découverte de l'Ogród Botaniczny, puis visite du Muzeum Przyrodnicze.",
+  "Fin de journée : pause au Czajownia avant de dîner chez Woo Thai ou Ha-Noi."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musées de la nature et de la science : Muzeum Przyrodnicze, Hydropolis et Ogród Botaniczny, suivis d'un dîner à Spiż.",
+  "Jour 2 : Sites et musées d'histoire : Hala Stulecia, Pawilon Czterech Kopuł, Muzeum Archeologiczne et Muzeum Militariów, avec un déjeuner chez Bernard.",
+  "Jour 3 : Art contemporain et loisirs : Galeria SiC!, Galeria Neonów, BWA Wrocław Główny et Folta Collection, puis le ZOO Wrocław en fin d'après-midi, avant un dîner à la Czajownia ou chez Masala."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et d'art contemporain, qui apprécient de passer d'une institution à l'autre à pied en goûtant une cuisine variée à petits prix.",
+ "date": "2026-12-09T17:03:13Z",
+ "modele": "claude-haiku-5-5"
+}

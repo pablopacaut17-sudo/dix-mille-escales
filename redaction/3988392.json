@@ -1,0 +1,43 @@
+{
+ "accroche": "Rosarito est une station balnéaire de l'État de Basse-Californie, au nord-ouest du Mexique, dont l'histoire remonte à une mission fondée à la fin du XVIIIe siècle. Entre parcs nombreux, musées, cafés et tables de fruits de mer, elle offre un séjour tranquille au bord du Pacifique.",
+ "pourquoi": [
+  "Elle est une station balnéaire : la vie de la ville s'organise autour de la mer et de ses soirées animées.",
+  "Les parcs y sont nombreux, du Parque Metropolitano Wuacatay au Parque Emiliano Zapata, ce qui permet de multiplier les pauses à l'ombre.",
+  "Son histoire se lit dans son nom, né d'« El Rosario », et dans la mission San Arcangelo de la Frontera qui est à l'origine de la localité.",
+  "La scène culinaire mêle cuisine régionale, fruits de mer et petits cafés de quartier, avec des adresses pour tous les budgets.",
+  "Les prix y sont, selon les données disponibles, d'environ 0,7 fois le niveau français, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Comptez les étapes de la journée à partir du centre : la ville se parcourt bien à pied entre parcs et cafés, mais prévoyez un moyen de déplacement pour les endroits plus éloignés.",
+  "Commencez la journée par un petit-déjeuner dans l'une des adresses dédiées au brunch, comme Fat Cat Pancake House, avant la chaleur de midi.",
+  "Pour un déjeuner de fruits de mer, Restaurante Pelicanos et Rock Lobster figurent parmi les adresses citées pour cette spécialité.",
+  "Les tacos se mangent aussi bien sur le pouce que assis : Tacos Manuel et Make Taco sont deux adresses mexicaines bien identifiées.",
+  "Pour un café posé avec un livre, Monociclo Libros & Café réunit ces deux usages dans un même lieu.",
+  "Si vous aimez la sortie du soir, La Escondida Antro Bar & Mucho Karaoke et Solazo Bar sont listés parmi les bars de la ville.",
+  "Le Museo de Letras et l'IMAC sont deux musées à intégrer à une journée plus calme, entre deux parcs.",
+  "Vérifiez les horaires des musées, restaurants et bars avant de vous déplacer : ces informations ne figurent pas dans nos données et peuvent changer."
+ ],
+ "a_eviter": [
+  "Éviter de programmer les visites en plein après-midi d'été : les températures maximales dépassent couramment 28 °C de juillet à septembre.",
+  "Ne pas partir sans protection solaire, surtout si vous passez la journée en extérieur dans les parcs ou sur la plage.",
+  "Ne pas supposer que tous les lieux sont ouverts en continu : vérifiez les horaires à l'avance, car nous ne les connaissons pas précisément.",
+  "Ne pas réduire votre séjour à un seul lieu : la ville compte beaucoup de parcs et d'adresses variées qui méritent qu'on y revienne.",
+  "Ne pas venir en plein hiver sans prévoir des vêtements chauds pour les soirées, les températures maximales descendant à environ 17 °C en janvier."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de fin de printemps et de début d'automne : en mai, la température maximale moyenne atteint 22,2 °C pour seulement 7 mm de pluie. Juillet et août sont les mois les plus chauds, avec des maximales autour de 29 °C et des pluies très faibles. Les mois d'hiver, de décembre à février, sont plus frais et plus arrosés, avec jusqu'à 55 mm de pluie en février.",
+ "un_jour": [
+  "Matinée : petit-déjeuner à Fat Cat Pancake House, puis promenade dans le Parque Emiliano Zapata.",
+  "Midi : visite du Museo de Letras, dans l'attente d'une pause plus calme.",
+  "Début d'après-midi : déjeuner de fruits de mer au Restaurante Pelicanos.",
+  "Fin d'après-midi : pause café à Monociclo Libros & Café, puis découverte du Parque Metropolitano Wuacatay.",
+  "Soirée : verre au Solazo Bar ou karaoké à La Escondida Antro Bar & Mucho Karaoke."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis déjeuner aux Tacos Manuel et promenade dans le Parque las Cruces. Dîner à El Nido, adresse de cuisine régionale et mexicaine.",
+  "jour 2 : matinée au Museo de Letras et à l'IMAC, puis déjeuner de fruits de mer à Rock Lobster. Après-midi libre au Parque Emiliano Zapata, puis café au Starbucks ou au Cafeteria Iluzion.",
+  "jour 3 : petit-déjeuner à Fat Cat Pancake House, visite du Centro cultural et du Parque Metropolitano Wuacatay. Déjeuner à Acua Baja Bar & Mar et soirée au Solazo Bar avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment les villes balnéaires détendues, la cuisine simple et conviviale, les parcs et les découvertes culturelles à petite échelle.",
+ "date": "2026-12-09T09:40:48Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Foggy Bottom réunit six grands musées, de l'art américain à l'histoire naturelle, et une offre de restauration allant des cafés de quartier aux tables de fine dining. Le quartier se prête à une journée où visites et pauses gourmandes alternent.",
+ "pourquoi": [
+  "Le quartier concentre plusieurs musées consacrés à l'art, à l'histoire et aux cultures américaines, dont la National Portrait Gallery et le National Museum of Women in the Arts.",
+  "La diversité culinaire est réelle : cuisine chinoise, indienne, africaine, fruits de mer et cuisine américaine contemporaine figurent parmi les adresses citées.",
+  "Les cafés et boulangeries sont nombreux, ce qui facilite les pauses entre deux visites.",
+  "Le quartier permet de passer d'une institution culturelle à une table sans programme trop chargé."
+ ],
+ "conseils": [
+  "Regroupez vos visites par thème (art, histoire, sciences) pour limiter la fatigue et les allers-retours.",
+  "Pour un déjeuner rapide, Jetties et Call Your Mother Deli proposent sandwichs et soupes.",
+  "Pearl's Bagels est une option simple pour un petit-déjeuner avant les musées.",
+  "Bindaas pour la cuisine indienne et Mariscos 1133 pour les fruits de mer offrent un contraste agréable au fil de la semaine.",
+  "Busboys and Poets apparaît deux fois dans les adresses retenues, avec des descriptions différentes : choisissez selon que vous voulez un sandwich ou un repas complet.",
+  "Tatte Bakery & Cafe figure également deux fois dans la liste ; vérifiez la bonne adresse avant de vous déplacer.",
+  "Founding Farmers & Distillers est une bonne option pour un repas américain plus posé.",
+  "Pour un dîner plus soigné, Ten Ten West End propose une cuisine américaine contemporaine, et Swahili Village une cuisine africaine en fine dining."
+ ],
+ "a_eviter": [
+  "Enchaîner les musées sans pause : intercalez un café ou un déjeuner entre deux visites.",
+  "Ne réduire votre repas qu'aux restaurants de restauration rapide, alors que la liste propose des options bien plus variées.",
+  "Vous fier à des horaires anciens : vérifiez-les directement avant de vous déplacer.",
+  "Vous fier à une seule adresse pour une enseigne qui apparaît plusieurs fois dans la liste sans contrôler laquelle correspond à votre envie."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour ce quartier, je ne peux donc pas indiquer de période plus favorable qu'une autre. Consultez les données météo mensuelles avant de fixer vos dates, surtout si vous prévoyez de nombreux déplacements à pied entre les musées.",
+ "un_jour": [
+  "Matin : visite de la Smithsonian American Art Museum.",
+  "Midi : déjeuner au Founding Farmers & Distillers, ou pause au Pavilion Café.",
+  "Après-midi : visite de la National Portrait Gallery, puis café chez La Colombe Coffee Roasters.",
+  "Soirée : dîner au Mariscos 1133 ou au Ten Ten West End."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la Smithsonian American Art Museum et de la National Portrait Gallery, avec un déjeuner au Pavilion Café et un café à La Colombe Coffee Roasters.",
+  "Jour 2 : visite du Musée national d'histoire naturelle et du Musée national d'histoire américaine, avec un déjeuner chez Jetties et un dîner à Bindaas.",
+  "Jour 3 : visite du National Museum of the American Latino et du National Museum of Women in the Arts, avec un petit-déjeuner chez Pearl's Bagels et un dîner au Ten Ten West End."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de gastronomie variée, qui aime alterner visites culturelles et pauses cafés ou repas sur le pouce.",
+ "date": "2026-12-18T22:45:58Z",
+ "modele": "claude-haiku-5-5"
+}

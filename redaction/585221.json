@@ -1,0 +1,43 @@
+{
+ "accroche": "Quba est une petite ville de 22 405 habitants, où mosquées, hammam, musées et parcs se trouvent à quelques pas les uns des autres. On peut la découvrir tranquillement, à pied, en prenant le temps de s'arrêter dans un café.",
+ "pourquoi": [
+  "Le patrimoine religieux y est concentré : la Hacı Cəfər Məscidi et la Cümə Məscidi comptent parmi les lieux de culte cités dans nos fiches.",
+  "Le Hündür Kümbəzli Hamam, les Mikva Sloboda et Mikva Qurşum, ainsi que le Mikve Ritual Hamam, témoignent de la présence de la communauté juive de montagne dans la ville.",
+  "Le Quba Tarix və Etnoqrafiya muzeyi et le Dağ yəhudilərin muzeyi permettent de compléter la visite par l'histoire et l'ethnographie locales.",
+  "Les parcs (Dədə Qorqut Parkı, Meydan Parkı, Nizami Parki, Heydər Parkı) offrent des pauses agréables entre deux visites.",
+  "La ville se parcourt sans effort, ce qui convient à une découverte lente et sans programme serré."
+ ],
+ "conseils": [
+  "Les horaires et tarifs des lieux ne figurent pas dans nos fiches : renseignez-vous sur place avant de vous déplacer, notamment pour les musées et le hammam.",
+  "Pour les mosquées et le hammam, adoptez une tenue couvrante et discrète, et demandez avant de photographier l'intérieur.",
+  "La fiche « Dağ yəhudilərin muzeyi » apparaît à la fois comme lieu de culte et comme musée : vérifiez sur place ce qu'il en est vraiment avant d'y consacrer du temps.",
+  "Pour les repas, Xəngəlxana et Lüks Dönər Evi conviennent à une pause rapide, tandis que Mahir Restoran et Buta Restoran permettent un repas plus posé.",
+  "Les cafés Kafe Nikat (Teahouse), Diyar kafe et Napoleon Kafe sont idéaux pour une pause entre deux visites ou en fin de journée.",
+  "Les deux restaurants de type Şadlıq Sarayı, Mübarək Şadlıq Sarayı et Üç Gözəl Şadlıq Sarayı, sont à réserver pour un repas plus festif ; renseignez-vous sur leurs conditions d'accueil avant de vous y rendre.",
+  "Groupez les lieux de culte le matin, puis consacrez l'après-midi aux musées et aux parcs, pour éviter les allers-retours inutiles.",
+  "Prenez le temps de visiter le Dədə Qorqut (Mémorial) et le Dədə Qorqut Parkı qui se trouvent dans le même secteur de la liste."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture : ces informations ne figurent pas dans nos fiches et peuvent varier.",
+  "Confondre les deux fiches du Dağ yəhudilərin muzeyi, classées l'une en lieu de culte, l'autre en musée, sans vérifier leur nature sur place.",
+  "Prévoir une visite trop chargée : les lieux sont nombreux pour une petite ville, et une demi-journée par grand ensemble suffit pour les apprécier.",
+  "Visiter les lieux de culte sans tenue adaptée ni discrétion, ce qui serait mal perçu par les fidèles et le personnel.",
+  "Compter sur un repas à n'importe quelle heure sans vérifier : mieux vaut repérer à l'avance l'adresse choisie parmi nos fiches."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Quba, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez une source météorologique fiable pour les mois envisagés, puis adaptez votre programme entre visites en intérieur et promenades dans les parcs.",
+ "un_jour": [
+  "Matin : visite de la Hacı Cəfər Məscidi, puis de la Cümə Məscidi.",
+  "Fin de matinée : découverte du Hündür Kümbəzli Hamam.",
+  "Midi : déjeuner à Mahir Restoran ou à Buta Restoran.",
+  "Après-midi : visite du Quba Tarix və Etnoqrafiya muzeyi, puis du Dağ yəhudilərin muzeyi.",
+  "Fin de journée : promenade dans le Dədə Qorqut Parkı et pause au Napoleon Kafe."
+ ],
+ "trois_jours": [
+  "jour 1 : lieux de culte et patrimoine religieux. Matin à la Hacı Cəfər Məscidi et à la Cümə Məscidi, puis Hündür Kümbəzli Hamam et Mikve Ritual Hamam dans l'après-midi, avec un café à Diyar kafe.",
+  "jour 2 : mémoire et histoire. Matin au Quba Tarix və Etnoqrafiya muzeyi et au Dağ yəhudilərin muzeyi, puis Mikva Sloboda et Mikva Qurşum l'après-midi, et un repas à Xəngəlxana ou Lüks Dönər Evi selon l'envie.",
+  "jour 3 : parcs et pauses. Matin au Dədə Qorqut (Mémorial) et au Dədə Qorqut Parkı, puis Meydan Parkı et Nizami Parki, avec un dernier repas à Üç Gözəl Şadlıq Sarayı ou à Mübarək Şadlıq Sarayı et une pause finale au Kafe Nikat."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de patrimoine religieux et d'histoire locale, qui aime flâner à pied, prendre son temps et découvrir une petite ville sans programme trop chargé.",
+ "date": "2026-12-18T22:44:12Z",
+ "modele": "claude-haiku-5-5"
+}

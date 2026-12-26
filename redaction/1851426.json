@@ -1,0 +1,41 @@
+{
+ "accroche": "Sumoto est une ville de 42 094 habitants où le château, les collines boisées du Sanbuzan et les nombreux parcs se trouvent à quelques minutes les uns des autres. Elle se visite à pied, au rythme d'une petite ville japonaise, avec de bonnes occasions de manger et de flâner.",
+ "pourquoi": [
+  "Le château de Sumoto (洲本城) est le point d'intérêt principal de la ville, et il se combine facilement avec le musée voisin consacré à l'histoire et à la culture de la région.",
+  "Le Sanbuzan (三熊山) offre plusieurs accès, avec un sommet, un point de départ de randonnée et des lieux de repos comme le parc Mikuma Ikoi-ga-oka.",
+  "Les « Huit vues de Sumoto » (洲本八景) proposent des points de vue sur le port et la baie, comme la vue sur la grande plage de Ohama et celle sur la marina.",
+  "La densité de parcs, de squares et d'espaces verts, du parc Shioya Ryokuchi au parc Kyoko, en fait une ville agréable pour une promenade tranquille.",
+  "Pour un visiteur amateur de culture populaire, le mémorial Dragon Quest (ドラゴンクエスト 記念碑) ajoute une note inattendue au parcours."
+ ],
+ "conseils": [
+  "Commencez par le musée (洲本市立淡路文化史料館) pour comprendre le contexte historique avant de monter au château.",
+  "Le château et le Sanbuzan se visitent bien ensemble : prévoyez de combiner le château avec le départ de randonnée du Sanbuzan.",
+  "Vérifiez les horaires d'ouverture du musée et du château sur place ou sur leurs sites officiels avant de vous déplacer, car les informations de ce guide ne les précisent pas.",
+  "Pour une pause sans programme, le parc de la place de la bibliothèque (洲本図書館広場) et le parc du château (洲本城 公園) sont des endroits calmes.",
+  "Une foot bath (足湯) est signalée dans le parc du port (埠頭 公園) : une halte simple et peu coûteuse après une marche.",
+  "Pour le déjeuner ou le dîner, le restaurant Awajigochisokan Mikunikuni (淡路ごちそう館 御食国) et l'établissement de fruits de mer Tako-hana (海の幸・お食事処多幸花) sont des valeurs sûres pour goûter la cuisine locale.",
+  "Si vous cherchez un café, juju et HIRAMATSUGUMI sont cités parmi les adresses de la ville.",
+  "Les enseignes de sushis et de restauration rapide sont nombreuses (Kappa Sushi, Hama Sushi, Gusto, etc.), pratiques pour un repas rapide ou tardif."
+ ],
+ "a_eviter": [
+  "Ne pas réserver votre temps uniquement pour le château : la ville compte de nombreux espaces verts et points de vue qui méritent une demi-journée.",
+  "Ne pas partir pour la randonnée du Sanbuzan sans avoir vérifié la météo du jour et votre tenue, les informations disponibles ne donnant pas de détails sur le sentier.",
+  "Ne pas compter sur les horaires d'ouverture de ce guide : ils ne figurent pas dans les données, il faut les vérifier avant de vous déplacer.",
+  "Ne pas se limiter aux enseignes de chaîne : plusieurs adresses indépendantes (cuisine de fruits de mer, noodles, yakitori, sushis de quartier) donnent un meilleur aperçu de la vie locale."
+ ],
+ "quand_partir": "Les données dont nous disposons ne contiennent pas de normales climatiques pour Sumoto, et il serait donc imprudent de désigner une saison idéale. Consultez les moyennes mensuelles de température et de précipitations avant de fixer vos dates, surtout si vous prévoyez de monter au Sanbuzan.",
+ "un_jour": [
+  "Matin : visite du musée Awaji Bunka Shiryokan (洲本市立淡路文化史料館), puis montée au château de Sumoto (洲本城).",
+  "Midi : pause au parc du château (洲本城 公園) ou sur la place de la bibliothèque (洲本図書館広場), puis déjeuner au restaurant Awajigochisokan Mikunikuni (淡路ごちそう館 御食国).",
+  "Après-midi : départ de randonnée au pied du Sanbuzan (三熊山 登山口), montée au sommet (三熊山), puis halte au parc Mikuma Ikoi-ga-oka (三隈いこいヶ丘).",
+  "Fin de journée : vue sur la marina depuis le point Sumoto Hassei 2 (洲本八景２ マリーナを展望), puis dîner à l'établissement de fruits de mer Tako-hana (海の幸・お食事処多幸花)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte du centre historique avec le musée (洲本市立淡路文化史料館), le château (洲本城) et son ancienne porte, la porte Hamate (洲本城 濱手御門跡), puis le parc du château (洲本城 公園) et un dîner à la pizzeria juju ou à la cuisine du restaurant Time after Time.re.",
+  "Jour 2 : Journée consacrée au Sanbuzan, avec le départ de randonnée (三熊山 登山口), le sommet (三熊山), le sommet Kakegyusan (掛牛山), l'ancien champ de courses (三熊山競馬場跡) et le parc Mikuma Ikoi-ga-oka (三隈いこいヶ丘). Terminer par la vue sur la grande plage Ohama (洲本八景１ 大浜を大観).",
+  "Jour 3 : Matinée dans les parcs de l'est et du sud, comme le parc Shioya (塩屋緑地;塩屋公園), le parc Kyoko (炬口公園) et la place Mikuni Maesaki (御食国前広場), puis visite du mémorial Dragon Quest (ドラゴンクエスト 記念碑), avant de déjeuner à la maison de sushis Kanesu (金酢寿司店) ou à Aoi Sushi (葵寿司)."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de patrimoine local et de paysages urbains, qui aime marcher, grimper à des points de vue et flâner dans les parcs.",
+ "date": "2026-12-18T21:34:39Z",
+ "modele": "claude-haiku-5-5"
+}

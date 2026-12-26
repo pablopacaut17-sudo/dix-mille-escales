@@ -1,0 +1,41 @@
+{
+ "accroche": "Sultonobod est une ville ouzbèke de taille modeste, d'environ 20 000 habitants, qui se parcourt à un rythme posé. Ses tables régionales et ses étés très chauds demandent un peu de préparation, mais récompensent le voyageur curieux.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 20 000 habitants, pour découvrir la vie locale sans se perdre dans l'immensité d'une grande métropole.",
+  "Une cuisine régionale à goûter, avec le КАТуЛА, café de cuisine régionale, et le Неъмат чукур, restaurant ouzbek qui propose notamment des kebabs.",
+  "Des prix nettement plus bas qu'en France : selon l'indice fourni, le niveau des prix serait d'environ 38 % de celui de la France.",
+  "Un climat très contrasté, avec des hivers frais, des étés chauds et des intersaisons plus douces, qui permet de choisir sa période de visite."
+ ],
+ "conseils": [
+  "Prévoyez un budget nettement inférieur à celui d'un séjour équivalent en France, l'indice de prix étant d'environ 0,38 par rapport à la France.",
+  "Pour un repas copieux dans un cadre ouzbek, privilégiez le Неъмат чукур ; pour une pause plus légère, le КАТуЛА est le choix le plus adapté.",
+  "Les deux adresses de restauration sont connues sous leurs noms en cyrillique : notez-les avant de partir pour pouvoir les retrouver et les montrer à un passant.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "En été, de juin à août, les maximales moyennes dépassent 31 °C : sortez tôt le matin ou en fin de journée, et gardez de l'eau et un chapeau sur vous.",
+  "De décembre à février, les maximales moyennes restent entre 5 et 8 °C : prévoyez une veste chaude pour vos déambulations.",
+  "Les pluies sont plus marquées de janvier à avril, avec 18 à 29 mm par mois : un imperméable léger suffit en intersaison.",
+  "Dans une ville de cette taille, demander son chemin à un passant reste souvent la solution la plus simple."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans adapter son programme, alors que la maximale moyenne de juillet atteint 34,4 °C.",
+  "Sous-estimer le froid de l'hiver, la maximale moyenne de janvier n'étant que de 5,6 °C.",
+  "Visiter en mars, le mois le plus arrosé de l'année avec 29 mm de pluie en moyenne.",
+  "Partir sans noter les noms des restaurants en cyrillique, ce qui complique la recherche sur place.",
+  "Compter sur des horaires supposés : les données dont nous disposons ne les précisent pas."
+ ],
+ "quand_partir": "Septembre et octobre sont les meilleures périodes : septembre combine une maximale moyenne de 27,5 °C et seulement 4 mm de pluie, tandis qu'octobre descend à 19,4 °C pour 16 mm. Avril et mai offrent aussi des températures douces (20,2 °C puis 26,0 °C), avec davantage de pluie, tandis que juillet et août, avec des maximales supérieures à 33 °C, conviennent surtout aux voyageurs qui supportent bien la chaleur.",
+ "un_jour": [
+  "Matin : profitez de la fraîcheur pour flâner dans la ville, sans programme fixe, en particulier avant la chaleur de l'été.",
+  "Midi : déjeunez au КАТуЛА, café qui propose une cuisine régionale, pour une pause simple au cœur de la journée.",
+  "Après-midi : faites une pause à l'ombre, surtout de juin à août, quand les températures moyennes dépassent 30 °C.",
+  "Soir : dînez au Неъмат чукур, restaurant ouzbek où goûter aux kebabs."
+ ],
+ "trois_jours": [
+  "jour 1 : Arrivée et première promenade dans la ville, à votre rythme, puis dîner au Неъмат чукур pour une première approche de la cuisine ouzbèke régionale.",
+  "jour 2 : Matinée de flânerie tôt, avant la chaleur, puis déjeuner au КАТуЛА ; l'après-midi, repos à l'ombre, en particulier en été.",
+  "jour 3 : Dernière marche matinale dans la ville avant le départ, en vérifiant au préalable les horaires de vos adresses de repas."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec les petites villes et les imprévus, qui apprécie la cuisine régionale et accepte de vérifier lui-même les informations pratiques sur place.",
+ "date": "2026-12-10T00:01:17Z",
+ "modele": "claude-haiku-5-5"
+}

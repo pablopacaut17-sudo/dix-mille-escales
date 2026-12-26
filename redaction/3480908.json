@@ -1,0 +1,41 @@
+{
+ "accroche": "La Asunción, capitale de l'État de Nueva Esparta, se découvre entre une place centrale, un château et les sommets qui entourent la ville. Elle convient à qui veut combiner visites culturelles et marche en hauteur, sans programme trop chargé.",
+ "pourquoi": [
+  "Capitale de l'État de Nueva Esparta et chef-lieu de la municipalité d'Arismendi, la ville offre un bon point d'ancrage pour comprendre la région.",
+  "Les cerros qui entourent La Asunción mènent à plusieurs sommets et à des belvédères, comme le Mirador El Portachuelo.",
+  "Le Castillo Santa Rosa et la Plaza Bolívar permettent d'aborder le patrimoine et la vie du centre-ville.",
+  "Le Monumento a la Batalla de Matasiete rappelle un épisode de l'histoire locale, à relier au parc naturel voisin.",
+  "Le Laberinto Tropical offre une halte verte au cœur de la ville."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et conditions d'accès des lieux cités ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Pour les sommets comme le Cerro La Llanada, le Topo Guacuco, le Cerro Cocheima ou le Cerro Occidental, partez tôt le matin, quand il fait encore relativement frais.",
+  "Emportez de l'eau et une protection solaire : les températures maximales tournent autour de 27 à 29 °C toute l'année.",
+  "De juin à octobre, prévoyez un imperméable ou une veste légère, car les pluies sont fréquentes.",
+  "Le Monumento Natural Cerros Guayamurí y Matasiete, classé parc national, se combine naturellement avec le Monumento a la Batalla de Matasiete, qui porte le même nom de lieu.",
+  "Pour un déjeuner rapide, La Guachafita (burgers) fait l'affaire ; La Guillermina et El Jardín méritent une halte plus longue.",
+  "Réservez la visite du Castillo Santa Rosa pour le début ou la fin de journée, aux heures les plus fraîches."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies, de juin à septembre, quand les cumuls mensuels dépassent 135 mm.",
+  "Sous-estimer la chaleur en milieu de journée, les maximales dépassant 27 °C presque toute l'année.",
+  "Vous engager sur les sommets par temps de pluie : mieux vaut attendre une accalmie que de vous retrouver mouillé en hauteur.",
+  "Vous fier à des informations anciennes sur les horaires : confirmez-les auprès des lieux avant de partir."
+ ],
+ "quand_partir": "Les mois les plus secs vont de janvier à avril, février et mars étant les plus clément, avec 25 et 31 mm de pluie en moyenne. De mai à octobre, les pluies s'intensifient, jusqu'à 171 mm en juillet. Les températures maximales restent stables, entre 26 et 29 °C tout au long de l'année.",
+ "un_jour": [
+  "Matin : Plaza Bolívar, pour un premier regard sur le centre-ville.",
+  "Fin de matinée : Castillo Santa Rosa.",
+  "Midi : déjeuner à La Guillermina ou à El Jardín.",
+  "Après-midi : Museo Vial de Margarita, puis Laberinto Tropical.",
+  "Fin de journée : Mirador El Portachuelo pour le panorama sur la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville, avec la Plaza Bolívar, le Castillo Santa Rosa et le Museo Vial de Margarita, puis dîner à La Guachafita.",
+  "jour 2 : nature et belvédères, avec le Laberinto Tropical, le Mirador El Portachuelo et le Cerro La Llanada.",
+  "jour 3 : sommets et mémoire, avec le Monumento Natural Cerros Guayamurí y Matasiete, le Monumento a la Batalla de Matasiete, puis un repas à El Jardín."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher jusqu'aux belvédères et alterner musées, patrimoine historique et sommets.",
+ "date": "2026-12-09T16:11:10Z",
+ "modele": "claude-haiku-5-5"
+}

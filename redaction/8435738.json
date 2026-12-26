@@ -1,0 +1,41 @@
+{
+ "accroche": "Haabersti est l'un des huit arrondissements de Tallinn, à découvrir au rythme d'un quartier où se mêlent parcs, jardins et musées. Entre zoo, musée en plein air et baie de Kopli, on y trouve de quoi occuper plusieurs journées calmes.",
+ "pourquoi": [
+  "Le district offre une grande variété d'espaces verts, des parcs comme Männi park ou Charlottentali park aux jardins communautaires.",
+  "Le Tallinna loomaaed (zoo) et le Laste loomaaed (zoo pour enfants) en font une bonne destination pour les familles.",
+  "L'Eesti Vabaõhumuuseum, le musée en plein air estonien, permet de découvrir l'histoire du pays en extérieur.",
+  "Le Stroomi rannapark et la baie de Kopli (Kopli laht) offrent des balades près de l'eau.",
+  "Les prix y sont légèrement inférieurs à ceux de la France, environ 14 % de moins selon les données disponibles."
+ ],
+ "conseils": [
+  "Le district est assez étendu : prévoyez de choisir deux ou trois lieux par demi-journée plutôt que de tout vouloir voir d'un coup.",
+  "Le zoo principal et le musée en plein air sont des lieux qui demandent du temps ; réservez-leur une matinée chacun.",
+  "Pour un déjeuner simple, les enseignes Hesburger sont nombreuses dans le quartier, et plusieurs cafés et restaurants régionaux sont listés, comme Männi Kohvik ou Meze.",
+  "Si vous aimez les pâtisseries ou un café pris sur le pouce, la boulangerie-café Pagaripoisid est une option pratique.",
+  "Pour varier les saveurs, vous trouverez des adresses ukrainiennes (Hutorok), italiennes (Rucola), asiatiques (Chow King) et françaises (Café Lyon).",
+  "Le Tildri jaapanipärane minimets, une mini-forêt de style japonais, se prête à une pause calme entre deux visites.",
+  "Le Linnuvaatlustorn, un belvédère d'observation des oiseaux, est une étape agréable si vous aimez les points de vue tranquilles.",
+  "Prévoyez des vêtements chauds et imperméables selon la saison, les précipitations étant présentes toute l'année."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner tous les lieux de la liste en une seule journée : les distances et la diversité des sites rendent ce rythme épuisant.",
+  "Venir sans vêtements adaptés : les températures moyennes descendent sous zéro en hiver et les pluies sont régulières.",
+  "Se contenter des enseignes de restauration rapide : les cafés et restaurants régionaux de la liste offrent davantage de découvertes.",
+  "Oublier les zones naturelles : les parcs et la baie de Kopli sont plus agréables à explorer à pied qu'en vue rapide depuis une voiture."
+ ],
+ "quand_partir": "Les mois les plus doux sont juin à août, avec des maximales moyennes allant de 15,9 °C en juin à 20 °C en juillet. Les précipitations restent présentes toute l'année, avec des pics en octobre (72 mm) et août (69 mm). De novembre à mars, les maximales moyennes restent proches de zéro, avec un minimum de -1,9 °C en février.",
+ "un_jour": [
+  "Matin : visite du Tallinna loomaaed (zoo), l'un des principaux lieux du district.",
+  "Midi : déjeuner au Männi Kohvik, restaurant de cuisine régionale.",
+  "Début d'après-midi : visite de l'Arvutimuuseum, le musée de l'informatique.",
+  "Fin de journée : promenade au Stroomi rannapark puis à la baie de Kopli (Kopli laht)."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Tallinna loomaaed, après-midi au Laste loomaaed, dîner au Café Lyon ou au Meze.",
+  "Jour 2 : visite de l'Eesti Vabaõhumuuseum, puis halte au Linnuvaatlustorn pour le point de vue, déjeuner au Hutorok ou au Rucola.",
+  "Jour 3 : promenade dans les parcs Männi park, Charlottentali park et Kadaka mets, pause au Tildri jaapanipärane minimets, fin de journée au Stroomi rannapark et à la baie de Kopli."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux familles avec enfants, aux amateurs de nature urbaine et de jardins, ainsi qu'aux voyageurs curieux de musées et de vie de quartier plutôt que de monuments.",
+ "date": "2026-12-09T12:21:11Z",
+ "modele": "claude-haiku-5-5"
+}

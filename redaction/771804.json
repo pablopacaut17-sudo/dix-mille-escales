@@ -1,0 +1,43 @@
+{
+ "accroche": "Gorlice, ville de Pologne d'environ 28 600 habitants, se découvre à pied entre églises catholiques, orthodoxes et synagogues, monuments et petites collines. Son passé pétrolier et sa mémoire juive se lisent dans ses musées, ses cimetières et ses rues.",
+ "pourquoi": [
+  "Le patrimoine religieux y est varié, avec une église catholique, une cerkiew, un sobór, plusieurs lieux de culte et des synagogues.",
+  "Le passé pétrolier est bien documenté, avec le Skansen Przemysłu Naftowego « Magdalena » et la kapliczka qui revendique la première lampe à pétrole de rue au monde.",
+  "Le Cmentarz żydowski et les deux sites de synagogue rappellent une histoire juive locale qui mérite d'être lue sur place.",
+  "Les nombreux monuments et mémoriaux, de Mikołaj Kopernik à Janusz Korczak, retracent une histoire régionale et nationale dense.",
+  "Les sommets de Zamkowa Góra, Łysa Góra et Parkowa offrent des buts de promenade proches du centre, et le Park Miejski im. Wojciecha Biechońskiego complète ces balades."
+ ],
+ "conseils": [
+  "Commencez par le centre et les lieux de culte, qui se parcourent à pied. Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "La synagogue de la rue Strażacka est listée à part de la synagogue principale. Prévoyez de les distinguer dans votre parcours plutôt que de les considérer comme un seul site.",
+  "Le cimetière juif est un lieu de recueillement. Adoptez une tenue et un comportement respectueux.",
+  "Le Skansen « Magdalena » mérite une visite dédiée, distincte de celle du Muzeum Regionalne PTTK. Les deux se complètent pour comprendre l'histoire de la région.",
+  "Les noms des monuments sont en polonais. Notez-les ou utilisez une carte avec les noms locaux pour vous repérer plus facilement.",
+  "Pour un déjeuner simple, le Bar mleczny Wojtek et le Bar na rogu u Kopka sont des adresses citées. Pour la cuisine régionale, Pod Kogutkiem et Dark-Pub sont à considérer.",
+  "Les amateurs de pizza ont le choix entre Pizzeria Klitka u Witka, Da Grasso et Mała Italia.",
+  "Pour une pause sucrée ou un café, Lody Bonano et Kawiarnia Kawka sont des adresses à noter."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas une journée trop serrée sans vérifier les horaires des musées et lieux de culte, qui ne figurent pas dans nos données.",
+  "Ne traitez pas les deux synagogues comme une seule étape : elles sont listées séparément, avec une adresse distincte pour l'une d'elles.",
+  "Ne traitez pas le cimetière juif ni les mémoriaux comme de simples décors. Ce sont des lieux de mémoire.",
+  "Avant de partir vers les collines, renseignez-vous sur les chemins d'accès. Nos données ne les décrivent pas.",
+  "Ne comptez pas sur des indications de prix pour votre budget : nos données n'en contiennent aucune."
+ ],
+ "quand_partir": "Les normales climatiques de Gorlice ne figuraient pas dans les faits vérifiés, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez les températures et les précipitations mensuelles avant de fixer vos dates, surtout si vous comptez gravir les collines ou flâner dans les parcs.",
+ "un_jour": [
+  "Matin : visite du Muzeum Regionalne PTTK, puis de la Galeria Sztuki Dwór Karwacjanów pour compléter l'histoire régionale.",
+  "Midi : déjeuner au Pod Kogutkiem ou au Dark-Pub, deux restaurants régionaux cités dans nos données.",
+  "Après-midi : parcours des lieux de culte, de la Kapliczka Jezusa Frasobliwego au Sobór pw. Świętej Trójcy, en passant par le Kościół pw. Narodzenia Najświętszej Marii Panny.",
+  "Fin d'après-midi : visite du Skansen Przemysłu Naftowego « Magdalena ».",
+  "Soirée : pause glacée chez Lody Bonano."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et patrimoine religieux. Kapliczka Jezusa Frasobliwego, Kościół pw. Narodzenia Najświętszej Marii Panny, Cerkiew pw. Przemienienia Pańskiego, Sobór pw. Świętej Trójcy, Św. Jan Nepomucen, puis le Pomnik Mikołaja Kopernika.",
+  "Jour 2 : musées et mémoire locale. Muzeum Regionalne PTTK, Skansen « Magdalena », Galeria Sztuki Dwór Karwacjanów, Pomnik Bohaterów Ziemi Gorlickiej, puis détente au Park Miejski im. Wojciecha Biechońskiego.",
+  "Jour 3 : mémoire juive et collines. Synagoga w Gorlicach, Synagoga (ul. Strażacka), Cmentarz żydowski, puis montée vers Zamkowa Góra ou Łysa Góra, avec un déjeuner au Bar mleczny Wojtek."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de patrimoine multiculturel, qui aime les promenades à pied entre monuments, musées et petites collines.",
+ "date": "2026-12-18T22:13:25Z",
+ "modele": "claude-haiku-5-5"
+}

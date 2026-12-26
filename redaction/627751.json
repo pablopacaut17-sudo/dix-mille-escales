@@ -1,0 +1,43 @@
+{
+ "accroche": "Kalinkavitchy, ville de la voblast de Homiel, s'est développée autour de sa gare, ouverte en 1882, qui en a fait un important carrefour ferroviaire. Ses nombreux mémoriaux, de l'occupation nazie à la libération, en font une étape où l'histoire se lit dans chaque place.",
+ "pourquoi": [
+  "Une ville née du rail : ouverte en 1882, sa gare a donné une forte impulsion au développement de la localité, qui était au début du XXe siècle un important carrefour ferroviaire.",
+  "Une histoire de la Seconde Guerre mondiale visible dans la ville, avec plus d'une dizaine de mémoriaux et monuments recensés, dont plusieurs consacrés aux résistants et aux soldats tombés lors de la libération.",
+  "Un contraste apaisé entre le recueillement des lieux de mémoire et la vie de café, avec une vingtaine d'adresses de restauration recensées, du café de quartier à la pizzeria.",
+  "Des prix nettement inférieurs à ceux de la France : l'indice fourni, 0,387 par rapport à la France, indique un budget de voyage modéré.",
+  "Des matériels historiques en plein air à photographier, comme le char T-34, la locomotive Er-772 ou la VAZ-2101, classés comme sites à voir."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en biélorusse ou en russe ; les mentions « Mémorial », « Monument » ou « Parc » dans la liste vous aideront à vous repérer avant de chercher les inscriptions.",
+  "Pour découvrir l'histoire ferroviaire, commencez par la gare et la locomotive Er-772, qui rappellent le rôle de la ville dans le réseau.",
+  "Pour un repas régional, orientez-vous vers Tabriz, Sibirskoe siyanie ou Rendez-vous, signalés pour leur cuisine régionale.",
+  "Pour un repas rapide ou un dépannage, les enseignes de restauration rapide ne manquent pas : KFC, Nravizza pizza ou KASE.PIZZA figurent dans les adresses recensées.",
+  "Les cafés sont le cœur de la vie locale : Кофейня Чикаго, Coffeeshop Company ou Блин лайн sont de bonnes haltes entre deux visites.",
+  "Le niveau de prix étant bas par rapport à la France, prévoyez tout de même un petit budget pour les imprévus, sans vous attendre à des tarifs français.",
+  "Le parc municipal (Гарадскі парк) offre une pause agréable entre deux visites, surtout les jours de beau temps.",
+  "Vérifiez les horaires des sites, musées et établissements avant de partir : ces informations ne figurent pas dans nos données et peuvent varier."
+ ],
+ "a_eviter": [
+  "Traiter la visite comme une simple promenade touristique : la ville a connu une exécution de masse de sa population juive le 20 septembre 1941, et les mémoriaux méritent du recueillement.",
+  "Ignorer la saison des pluies d'été : juillet est le mois le plus arrosé, avec 89 mm de précipitations.",
+  "Venir en hiver sans préparation : de décembre à février, les températures maximales restent négatives, jusqu'à -3,9 °C en janvier.",
+  "Supposer que les enseignes et les menus sont en français ou en anglais : la plupart sont en cyrillique, et il est utile de préparer une application de traduction.",
+  "Organiser son itinéraire sans vérifier les horaires à l'avance, faute d'information fiable dans nos données."
+ ],
+ "quand_partir": "La période la plus douce va de mai à septembre, avec des maxima mensuels entre 19,6 °C en mai et 26,2 °C en juillet et août. Juillet est le mois le plus pluvieux (89 mm), tandis que août est plus sec (56 mm). De décembre à février, les maxima restent sous zéro, ce qui impose des vêtements très chauds.",
+ "un_jour": [
+  "Matin : à la gare, dont l'ouverture en 1882 a marqué le développement de la ville, puis devant la locomotive Er-772.",
+  "Fin de matinée : visite des mémoriaux de la guerre, dont Брацкая магіла, Ахвярам фашызму et Вечны агонь.",
+  "Midi : déjeuner à Tabriz ou au Sibirskoe siyanie pour goûter à la cuisine régionale.",
+  "Après-midi : promenade dans le parc municipal (Гарадскі парк), puis photos du char T-34 et de la VAZ-2101.",
+  "Fin de journée : pause café à Кофейня Чикаго ou au Coffeeshop Company."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la gare et du rôle ferroviaire de la ville, avec la locomotive Er-772, le char T-34 et la VAZ-2101, puis dîner dans une adresse de restauration rapide ou un café du centre.",
+  "Jour 2 : parcours des mémoriaux liés à la Seconde Guerre mondiale, dont Брацкая магіла, Воінам-танкістам, Помнік невядомаму салдату, Ахвярам фашызму, Штап подпольной организации 1941-1943гг. et Падпольшчыкам і партызанам, avec déjeuner au Rendez-vous ou chez Tabriz.",
+  "Jour 3 : détente au Гарадскі парк, visite du monument à l'avion MiG-15 et du chêne « contemporain de la ville », puis temps libre dans les cafés, par exemple Блин лайн, Coffeeshop Company ou Кофейня Чикаго."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire ferroviaire et de la Seconde Guerre mondiale, qui apprécie les lieux de mémoire, les cafés de quartier et un budget modéré.",
+ "date": "2026-12-09T15:54:00Z",
+ "modele": "claude-haiku-5-5"
+}

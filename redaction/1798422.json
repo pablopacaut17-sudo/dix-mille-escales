@@ -1,0 +1,43 @@
+{
+ "accroche": "Puyang Chengguanzhen est une ville de taille modeste, d'environ 105 000 habitants, où la vie quotidienne se voit sans effort. Ses parcs, ses sites anciens et ses petites adresses de restauration se découvrent à pied, au rythme des habitants.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on voit la vie locale plutôt que des circuits organisés.",
+  "Une quinzaine de lieux répartis entre parcs, sites et monuments, dont le site Xishuipo et la stèle Longbei.",
+  "Des espaces verts variés, du parc national de zone humide de la rivière Jintang au parc de la culture du dragon.",
+  "Une cuisine de restaurants simples à des prix nettement inférieurs à ceux de la France, le niveau moyen des prix étant d'environ 62 % du niveau français.",
+  "Un séjour hors des sentiers battus, idéal pour qui veut découvrir une ville chinoise de province sans la foule des grandes métropoles."
+ ],
+ "conseils": [
+  "Le budget est confortable : les prix sont en moyenne d'environ 62 % du niveau français, ce qui rend les repas et les boissons très abordables.",
+  "Les noms des lieux et des restaurants n'existent souvent qu'en caractères chinois : notez-les ou montrez-les sur votre téléphone pour vous faire comprendre sans difficulté.",
+  "Pour une pause rapide, l'enseigne Mixue (蜜雪冰城) propose cafés, glaces et bubble tea, une halte pratique entre deux visites.",
+  "Le restaurant 老蒋凉皮 est un bon choix pour goûter une cuisine simple et locale, à midi comme pour un repas léger.",
+  "Le restaurant 江南汤包铺 est indiqué pour goûter des plats de soupe et de raviolis, une spécialité qui se prête bien à une découverte gourmande.",
+  "Pour un dîner convivial, le restaurant 二鹏烧烤 propose une cuisine de type grillades, adaptée au retour en fin de journée.",
+  "Les parcs se prêtent à des promenades longues : prévoyez de la marche à l'ombre, surtout si vous visitez plusieurs parcs dans la même journée.",
+  "Le restaurant 传统壮馍 offre une autre option de cuisine traditionnelle à goûter pendant votre séjour."
+ ],
+ "a_eviter": [
+  "Sortir en plein après-midi d'été : la température moyenne maximale atteint 34,4 °C en juillet comme en juin.",
+  "Partir en juillet ou août sans protection contre la pluie, ces mois cumulant plus de 130 mm de précipitations.",
+  "Confondre les entrées : le lieu 城隍庙 est classé parc dans les faits, alors que 城隍庙-四牌楼 est classé monument.",
+  "Arriver sans avoir noté les noms en chinois, très peu de panneaux étant susceptibles d'être traduits dans les faits disponibles.",
+  "Supposer des horaires d'ouverture : ils ne figurent pas dans les informations disponibles, il faut donc les vérifier sur place."
+ ],
+ "quand_partir": "Avril et octobre offrent les conditions les plus douces, avec des températures maximales moyennes d'environ 24 °C en avril et 22 °C en octobre, et des précipitations modérées. Juillet et août sont les mois les plus chauds et les plus arrosés, avec plus de 130 mm de pluie par mois. Les hivers sont froids, avec une température maximale moyenne de 3,7 °C en janvier.",
+ "un_jour": [
+  "Matin : visite du site 西水坡遗址, classé site à voir dans les faits.",
+  "Midi : déjeuner au restaurant 老蒋凉皮 ou 江南汤包铺.",
+  "Après-midi : promenade au parc 龙文化公园, puis au parc national de zone humide 金堤河国家湿地公园.",
+  "Fin d'après-midi : pause boisson à l'enseigne 蜜雪冰城.",
+  "Soir : dîner au restaurant 二鹏烧烤."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec la stèle 龙碑, le château 帝舜宫 et le monument 城隍庙-四牌楼, puis déjeuner au restaurant 江南汤包铺.",
+  "Jour 2 : journée d'histoire avec le site 西水坡遗址, le mémorial 回銮碑 et le cimetière des martyrs 濮阳市烈士陵园, puis dîner au restaurant 二鹏烧烤.",
+  "Jour 3 : journée de détente dans les espaces verts, avec le parc 金堤河国家湿地公园, le parc 濮阳县奥林匹克运动公园 et la place 龙苑广场, en ponctuant la visite de haltes au restaurant 老蒋凉皮 et à l'enseigne 蜜雪冰城."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime flâner dans une ville chinoise hors des grands itinéraires, marcher dans les parcs et goûter une cuisine de rue sans gros budget.",
+ "date": "2026-12-09T09:33:04Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Polonne est une ville de l'oblast de Khmelnytskyï, dans l'ouest de l'Ukraine, dont l'histoire remonte à 996 et s'est longtemps organisée autour de son château. Elle invite surtout à une visite lente, entre patrimoine religieux, parc urbain et lieux de mémoire.",
+ "pourquoi": [
+  "Son histoire est longue : la ville est attestée depuis 996 et a obtenu des privilèges urbains selon le droit de Magdebourg.",
+  "L'église Sainte-Anne (Костел св. Анни), monument d'architecture de 1607, est le principal site architectural recensé.",
+  "Le parc de Polonne (Полонський парк) offre un espace de promenade au cœur de la ville.",
+  "La ville fait partie de l'histoire de la communauté juive d'Ukraine, et ses lieux de mémoire permettent de la comprendre sur place.",
+  "Les prix y sont nettement plus bas qu'en France : le niveau des prix est d'environ 40 % de celui de la France selon les données disponibles."
+ ],
+ "conseils": [
+  "Prévoyez une visite à pied : les principaux lieux listés se trouvent dans la ville elle-même, et le parc se découvre bien en marchant.",
+  "Les inscriptions sont en ukrainien (Полонне) et en russe (Полонное) ; avoir les noms dans les deux alphabets vous aidera à lire les panneaux et à vous orienter.",
+  "Ayez sur vous du liquide en hryvnias : les prix étant bas, les petites dépenses se règlent facilement en espèces.",
+  "Polonne est située sur la ligne de chemin de fer Chepetivka – Berdytchiv ; renseignez-vous sur les correspondances avant de partir, car la ville n'est pas un grand nœud ferroviaire.",
+  "Le patrimoine de la ville est en partie lié à la mémoire de la Shoah : les mémoriaux demandent une attitude recueillie, et il est utile de connaître leur histoire avant d'y aller.",
+  "Pour vous restaurer, les établissements recensés vont du restaurant au café et au bar : Асторія et Наш світ sont classés comme restaurants, Затишок et Казанова comme cafés.",
+  "Pensez à vérifier la situation sécuritaire et les recommandations de votre ministère des Affaires étrangères avant tout déplacement en Ukraine, la situation pouvant évoluer rapidement.",
+  "Le château, mentionné dans les faits sous le sigle БТШ, est lié au Moyen Âge de la ville ; ses vestiges sont à vérifier sur place."
+ ],
+ "a_eviter": [
+  "Venir en pensant trouver une offre touristique structurée : les informations disponibles sur les sites sont limitées, il faut prévoir de se renseigner sur place.",
+  "Traiter les mémoriaux comme de simples monuments : les lieux liés aux exécutions de 1941-1942 appellent le respect et une lecture attentive des inscriptions.",
+  "Arriver sans anticiper les transports : la desserte ferroviaire est limitée à une seule ligne, et les horaires doivent être vérifiés à l'avance.",
+  "Sous-estimer la chaleur estivale ou le froid hivernal : les écarts saisonniers sont marqués, avec des températures maximales de -2,5 °C en janvier et de 25,3 °C en juillet.",
+  "Oublier que les noms de lieux changent selon les langues : sur place, les repères peuvent être en ukrainien ou en russe, il est donc utile de noter les deux formes."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des températures maximales autour de 20 °C, avec des précipitations modérées (72 mm en mai, 51 mm en septembre). Juin et juillet sont les mois les plus chauds et les plus arrosés, avec respectivement 88 mm et 84 mm de pluie. Les mois d'hiver, de décembre à février, sont froids, avec des maximales négatives.",
+ "un_jour": [
+  "Matin : promenade dans le parc de Polonne (Полонський парк) pour commencer la journée à votre rythme.",
+  "Fin de matinée : visite de l'église Sainte-Anne (Костел св. Анни), monument d'architecture de 1607.",
+  "Midi : déjeuner au restaurant Асторія ou dans un café comme Затишок.",
+  "Après-midi : découverte des monuments dédiés à Leşia Ukrainka et à Taras Chevtchenko, puis du château (БТШ) et des vestiges de son histoire médiévale.",
+  "Fin de journée : recueillement au mémorial de la fosse commune des Juifs fusillés (Братська могила розстріляних євреїв), en prenant le temps de lire les inscriptions."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville à pied, avec le parc de Polonne (Полонський парк), l'église Sainte-Anne (1607) et le centre historique, puis dîner au restaurant Наш світ.",
+  "Jour 2 : journée consacrée à l'histoire, avec la visite du château (БТШ), du mémorial de la fosse commune des Juifs fusillés et du mémorial de la Libération (Вічна слава воїну-визволителю м. Полонного), en lisant les repères historiques qui retracent les événements de 1648, 1918-1920 et 1941-1944.",
+  "Jour 3 : temps libre pour les monuments restants (Тарасові Шевченку, Леся Українка, mémorial IS-2, monument du Moulin), suivi d'un moment détendu dans un café comme Казанова ou Стате місто avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de patrimoine, qui aime découvrir une ville moins fréquentée à pied et prendre le temps de comprendre sa mémoire.",
+ "date": "2026-12-09T23:36:46Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Nogent-sur-Oise, ville française de près de 20 000 habitants, se découvre à pied entre églises, musées et parcs. Ses châteaux voisins et sa quinzaine d'espaces verts en font une halte simple à organiser.",
+ "pourquoi": [
+  "Le patrimoine religieux est dense, avec une dizaine de lieux de culte d'époques et de confessions différentes, de l'église Notre-Dame au temple protestant.",
+  "Les châteaux des environs, comme ceux de Montataire, de Vaux ou de Monchy-Saint-Éloi, offrent des visites variées sans quitter le secteur.",
+  "Le Musée Gallé-Juillet et la Maison de la Faïence permettent de mieux comprendre l'histoire locale, complétée par le jardin du musée.",
+  "Les vestiges plus anciens, comme le cimetière mérovingien et la maison troglodyte de Pierre l'Hermite, ajoutent une dimension archéologique inattendue.",
+  "La restauration est variée, avec des tables italiennes, grecques, indiennes, turques, libanaises, thaïes et régionales, en plus des enseignes de restauration rapide."
+ ],
+ "conseils": [
+  "Les horaires et tarifs ne figurent pas dans les informations disponibles : vérifiez-les auprès de chaque lieu avant de vous déplacer.",
+  "Regroupez les visites par secteur : les châteaux de Montataire (le château et le petit château) se visitent naturellement ensemble.",
+  "La façade du château de Sarcus ne constitue que des ruines : inutile d'y chercher un château complet.",
+  "Pour les églises, prévoyez de les voir à l'extérieur si elles sont fermées, plusieurs étant des lieux de culte en activité.",
+  "Le Jardin du Musée se prête bien à une pause juste après la visite du Musée Gallé-Juillet.",
+  "Pour varier les repas, privilégiez Seson (cuisine régionale) ou Bayti (libanaise) plutôt que les enseignes de restauration rapide.",
+  "Les parcs sont nombreux et de tailles variées : le Parc de la Ville et le Parc de l'Île Saint-Maurice sont de bons points de départ pour une promenade.",
+  "Le cimetière mérovingien est un site archéologique : adoptez une attitude respectueuse et ne le traitez pas comme un simple espace vert."
+ ],
+ "a_eviter": [
+  "Ne pas confondre le Château de Montataire et le Petit Château de Montataire, qui sont deux lieux distincts.",
+  "Ne pas réserver tout votre temps aux restaurants de restauration rapide, alors que la ville propose une cuisine plus variée.",
+  "Ne pas supposer que tous les lieux sont ouverts en permanence : les horaires ne sont pas précisés dans les faits disponibles.",
+  "Ne pas traiter le cimetière mérovingien comme un parc ordinaire, car c'est un site archéologique."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison précise sans inventer d'informations. Consultez les données d'un service météorologique officiel avant de fixer vos dates, en particulier si vous souhaitez profiter des parcs et des visites extérieures.",
+ "un_jour": [
+  "Commencez par le Musée Gallé-Juillet, puis prenez le temps de flâner dans le jardin du musée.",
+  "Poursuivez avec la Maison de la Faïence, pour compléter la découverte de l'histoire locale.",
+  "Visitez l'église Notre-Dame, puis le temple protestant pour comparer deux lieux de culte.",
+  "Déjeunez à Seson pour goûter la cuisine régionale.",
+  "Terminez l'après-midi par une promenade au Parc de la Ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée Gallé-Juillet, jardin du musée, Maison de la Faïence, puis les églises Notre-Dame et Saint-Médard.",
+  "Jour 2 : Château de Montataire et Petit Château de Montataire, Château de Vaux, Château de Monchy-Saint-Éloi, façade du Château de Sarcus, et la Maison Troglodyte de Pierre l'Hermite.",
+  "Jour 3 : Cimetière mérovingien, Parc de l'Île Saint-Maurice, Coulée Verte et Parc Lavoisier, avec un déjeuner chez Bayti et un dîner à L'Olympe."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de patrimoine discret, qui aime flâner dans les parcs et découvrir des églises et des châteaux moins connus.",
+ "date": "2026-12-18T23:02:53Z",
+ "modele": "claude-haiku-5-5"
+}

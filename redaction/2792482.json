@@ -1,0 +1,40 @@
+{
+ "accroche": "Leuven, ville de plus de cent mille habitants en Belgique, offre une succession de musées, d'églises et de cafés à parcourir à pied. Sa carte gastronomique va de la cuisine régionale aux adresses japonaises, vietnamiennes, thaïes ou indiennes.",
+ "pourquoi": [
+  "Le Sint-Pieterskerk, un lieu de culte à voir au cœur de la visite.",
+  "Cinq musées aux thèmes variés, du M-Museum au Museum voor Dierkunde, pour occuper plusieurs demi-journées.",
+  "Une vraie diversité de tables, de la cuisine belge et régionale aux restaurants asiatiques, japonais et indiens.",
+  "Un grand nombre de cafés, pratiques pour une pause entre deux visites."
+ ],
+ "conseils": [
+  "Les faits dont je dispose ne donnent ni horaires ni tarifs : vérifiez-les sur place ou auprès de chaque établissement avant de programmer votre journée.",
+  "Regroupez les musées par secteur plutôt que de passer d'un bout à l'autre de la ville, en vous renseignant d'abord sur leurs emplacements exacts.",
+  "Pour un repas rapide et typiquement belge, les friteries comme la Frituur Station Heverlee ou Pepas répondent à ce besoin.",
+  "Si vous cherchez une cuisine régionale, Het Seinhuis et Lunch Garden sont tous deux recensés comme restaurants régionaux.",
+  "Pour une pause sucrée, CHOCOlatte combine chocolat, café et thé dans un même établissement.",
+  "Les amateurs de cuisine asiatique ont le choix entre plusieurs adresses : Wok Dynasty, Mama Wong, Khin, Wabi Sabi ou Asian Bowl, selon l'envie du moment.",
+  "Pour les sushis, comparez Samourai et Hinata Sushi, toutes deux répertoriées pour cette spécialité.",
+  "Réservez à l'avance si vous voulez être certain d'avoir une table, en particulier dans les restaurants les plus demandés."
+ ],
+ "a_eviter": [
+  "Planifier un musée sans avoir vérifié ses horaires d'ouverture, puisque ces informations ne figurent pas dans les données disponibles.",
+  "Concentrer tout votre temps sur un seul type de cuisine alors que la ville propose des restaurants très variés.",
+  "Confondre les cafés et les restaurants : plusieurs établissements sont classés uniquement comme cafés, sans offre de repas détaillée.",
+  "Oublier de prévoir une pause dans votre journée, en enchaînant visites et déplacements sans transition."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Leuven, je ne peux donc pas indiquer la meilleure saison sur des bases chiffrées. Consultez des relevés météo officiels de la Belgique avant de fixer vos dates, en particulier si vous comptez passer beaucoup de temps en extérieur.",
+ "un_jour": [
+  "Matin : visite du Sint-Pieterskerk, puis découverte à pied des environs de l'église.",
+  "Midi : pause dans un restaurant régional comme Het Seinhuis ou Lunch Garden.",
+  "Après-midi : visite du M-Museum ou du Scouts- en Gidsenmuseum, selon vos centres d'intérêt.",
+  "Fin de journée : café chez Koffie en Staal ou Madmum, puis dîner chez Domus pour la cuisine belge."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Sint-Pieterskerk le matin, puis du M-Museum l'après-midi, avec un dîner au Domus.",
+  "jour 2 : journée consacrée au Museum voor Dierkunde et au Parcum, avec déjeuner au Lunch Garden et pause à CHOCOlatte.",
+  "jour 3 : visite du Scouts- en Gidsenmuseum le matin, puis repas asiatique chez Wok Dynasty ou Mama Wong avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra particulièrement aux amateurs de musées et de cuisines variées qui apprécient de flâner d'un café à l'autre.",
+ "date": "2026-12-18T20:41:02Z",
+ "modele": "claude-haiku-5-5"
+}

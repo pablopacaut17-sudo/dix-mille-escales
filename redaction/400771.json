@@ -1,0 +1,44 @@
+{
+ "accroche": "Moḩammad Shahr se découvre à pied, de parc en jardin et de café en restaurant, loin des itinéraires touristiques classiques. C'est une escale idéale pour flâner au rythme de la vie locale.",
+ "pourquoi": [
+  "La ville compte une vingtaine d'espaces verts répertoriés, dont پارک لاله, پارک پردیس et بوستان حافظ, qui offrent de nombreuses haltes tranquilles.",
+  "Les jardins باغ گردو et باغ تالار دربندی invitent à des pauses calmes, loin de l'agitation des rues.",
+  "Le Mémorial مزار پنج شهید گمنام et le Musée کاخ مروارید donnent un aperçu de la mémoire et du patrimoine local.",
+  "La scène des cafés et restaurants est variée, entre cafés de quartier, pizzeria, kebabs et cuisine persane.",
+  "Le serveur de la ville, avec sa pâtisserie au café کافه صالح et son petit-déjeuner au سلف صبحانه محمد شهر, permet de commencer la journée comme les habitants."
+ ],
+ "conseils": [
+  "Réservez les promenades dans les parcs pour le matin ou la fin d'après-midi, surtout en été, quand les températures dépassent largement les 30 °C.",
+  "Commencez la journée au سلف صبحانه محمد شهر, un bon moyen de partir du bon pied avant de sillonner la ville.",
+  "Pour un café accompagné d'un dessert, essayez کافه صالح, l'une des adresses les plus citées de la liste.",
+  "Pour un repas plus consistant, les kebabs de کباب‌سرا کندو ou de کباب بناب آناتا sont de bonnes options.",
+  "Goûtez la cuisine persane traditionnelle au دیزی‌سرای شمس خاتون, un restaurant spécialisé dans ce plat.",
+  "Gardez une pizzeria comme PIZZARIUM_1 en option de repli si vous voulez une pause plus légère.",
+  "Prévoyez un parapluie ou un imperméable entre octobre et novembre, mois les plus arrosés de l'année.",
+  "Emportez des couches chaudes pour l'hiver, car les après-midi de janvier ne dépassent guère 4 °C en moyenne.",
+  "Visitez la serre گلخانه فاخر pour une parenthèse verte, et la rue شارع شهرداری pour une balade urbaine."
+ ],
+ "a_eviter": [
+  "Planifier des visites en plein après-midi d'été, lorsque les maximales moyennes atteignent 32 à 34 °C en juillet et août.",
+  "Partir en automne sans protection contre la pluie, alors que octobre et novembre comptent parmi les mois les plus pluvieux.",
+  "Venir en hiver en tenue légère : les maximales moyennes restent proches de 4 à 6 °C de décembre à février.",
+  "Compter sur des horaires précis sans les vérifier sur place, car aucune information d'horaire n'est disponible dans les faits fournis.",
+  "Dépendre d'un seul lieu pour manger : mieux vaut repérer deux ou trois adresses et s'adapter à l'humeur du moment."
+ ],
+ "quand_partir": "Le printemps, en mai notamment (environ 24 °C et 20 mm de pluie), et le début de l'automne, en septembre (environ 28 °C pour 28 mm), offrent les conditions les plus agréables. L'été est très chaud mais peu pluvieux, tandis que l'hiver est froid et l'automne le plus humide.",
+ "un_jour": [
+  "Petit-déjeuner au سلف صبحانه محمد شهر, puis balade vers le jardin باغ گردو.",
+  "Recueillement au Mémorial مزار پنج شهید گمنام.",
+  "Déjeuner de cuisine iranienne au چلومشتی.",
+  "Après-midi à la serre گلخانه فاخر, puis promenade dans le parc پارک آزادگان.",
+  "Fin de journée au café کافه ۶۶ pour observer la vie du quartier."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et verdure, avec پارک آزادگان, پارک پردیس et پارک فدک, en privilégiant les heures fraîches.",
+  "Jour 2 : patrimoine et jardins, avec باغ تالار دربندی, le Musée کاخ مروارید, la rue شارع شهرداری et le Mémorial مزار پنج شهید گمنام.",
+  "Jour 3 : gourmandise et détente, avec un café au کافه ارکیده, un kebab à کباب‌سرا کندو, une pizza chez PIZZARIUM_1, puis une fin de journée au پارک لاله."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime flâner dans les parcs, prendre son temps dans les cafés et découvrir une cuisine locale sans chercher le spectaculaire.",
+ "date": "2026-12-19T03:45:53Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Annino est un établissement humain de Russie d'environ 30 000 habitants, où l'on trouve surtout des parcs, des étangs et des lieux de mémoire. C'est une destination pour flâner et prendre le temps, plutôt que pour multiplier les visites de monuments.",
+ "pourquoi": [
+  "Plus d'une dizaine d'espaces verts, du Parc Битца au Аннинский лесопарк en passant par le Ботанический сад ВИЛАР, offrent de quoi marcher et se détendre.",
+  "Huit mémoriaux, dont plusieurs consacrés à la Великая Отечественная война, invitent au recueillement et à la découverte de l'histoire locale.",
+  "Le manoir Знаменское-Садки ajoute un site patrimonial à la promenade.",
+  "La restauration y est variée, avec des tables uzbèke, japonaise, russe et des cafés, en plus des enseignes de restauration rapide.",
+  "Selon l'indice fourni, le niveau des prix est d'environ 0,462 par rapport à la France, ce qui rend le séjour économique."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur plutôt que de passer d'un parc à l'autre au hasard, pour gagner du temps et de l'énergie.",
+  "En été, les températures sont agréables mais les pluies sont fréquentes : emportez un imperméable, surtout en juillet, mois le plus arrosé avec 87 mm.",
+  "En hiver, les maximales moyennes descendent à -7 °C en janvier : prévoyez des couches chaudes, des gants et des chaussures adaptées à la neige.",
+  "Les enseignes de restauration rapide sont très nombreuses ; pour goûter la cuisine locale, réservez vos repas aux adresses plus typiques comme Ёлки-Палки ou Теремок.",
+  "Pour une pause sucrée ou un café, Шоколадница et Штолле sont parmi les adresses citées dans les faits.",
+  "Pour un repas ouzbek, la Чайхона №1 est une option qui sort des chaînes habituelles.",
+  "Les noms de lieux sont en cyrillique : notez-les dans cet alphabet pour pouvoir les montrer aux chauffeurs ou aux passants.",
+  "Les mémoriaux sont des lieux de recueillement : adoptez une tenue et un comportement sobres.",
+  "Le manoir Знаменское-Садки se prête bien à une sortie de demi-journée entre deux visites de parcs."
+ ],
+ "a_eviter": [
+  "Se contenter des enseignes de restauration rapide, très présentes dans la liste des adresses, et passer à côté des tables locales.",
+  "Venir en plein hiver sans équipement adapté, les températures moyennes étant négatives de novembre à mars.",
+  "Oublier l'imperméable en été, saison où les pluies sont les plus fortes.",
+  "Charger le programme de trop de sites en une seule journée, la ville se découvrant mieux à rythme lent.",
+  "Traiter les mémoriaux comme de simples décors photographiques, alors qu'ils sont dédiés à des événements historiques précis."
+ ],
+ "quand_partir": "Les maximales moyennes vont de -7,2 °C en janvier à 23,8 °C en juillet, avec un net contraste entre hiver et été. Les mois de mai, juin, août et septembre offrent des températures plus douces pour les promenades dans les parcs. Juillet est le mois le plus pluvieux, avec 87 mm de précipitations.",
+ "un_jour": [
+  "Matin : promenade dans le Парк Битца, puis dans l'Аннинский лесопарк.",
+  "Fin de matinée : recueillement à l'Аллея Воинской Славы, dans le cadre des mémoriaux.",
+  "Midi : déjeuner à la Чайхона №1 pour goûter une cuisine ouzbèke.",
+  "Après-midi : visite du Ботанический сад ВИЛАР.",
+  "Fin de journée : détente au Парк «Варшавские пруды» ou au Парк Каскад Кировоградских прудов."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs Битца, Аннинский лесопарк, Бутовский парк et Фруктовый парк, avec un déjeuner à la Чайхона №1.",
+  "Jour 2 : mémoriaux Аллея Воинской Славы, Дмитрию Донскому, Павшим воинам 1941-1945 годах et Братская могила русских воинов, погибших в 1812 г., puis visite de la Усадьба Знаменское-Садки.",
+  "Jour 3 : Ботанический сад ВИЛАР, Покровский парк, Народный парк et Сквер «Школьный», avec un repas à Ёлки-Палки et une pause à la Шоколадница."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, qui aime les promenades dans la nature et les quartiers hors des circuits touristiques classiques, et qui apprécie un budget modéré.",
+ "date": "2026-12-09T17:21:53Z",
+ "modele": "claude-haiku-5-5"
+}

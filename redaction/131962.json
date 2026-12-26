@@ -1,0 +1,42 @@
+{
+ "accroche": "Harsīn est le chef-lieu d'un département du sud-est de la province de Kermanshah, posé dans une plaine à plus de 1 500 mètres d'altitude. Ville d'environ 58 000 habitants, elle se découvre à pied, de parc en parc, avec une sortie vers son sommet.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 58 000 habitants, qui permet de circuler à pied entre ses lieux.",
+  "Un cadre de plaine à plus de 1 500 mètres d'altitude, qui se traduit par des températures très contrastées entre hiver et été.",
+  "Huit parcs publics à parcourir, du parc Kakavan au parc Imam Ali, pour voir la vie urbaine au quotidien.",
+  "Une sortie vers le sommet دیوانگە, qui change du rythme de la ville.",
+  "Une adresse de restauration retenue dans nos données : le restaurant Said."
+ ],
+ "conseils": [
+  "En juillet, la température maximale moyenne atteint 36,9 °C : sortez tôt le matin ou en fin de journée et gardez de l'eau à portée de main.",
+  "En hiver, la moyenne des maxima tombe à 4,8 °C en janvier : prévoyez une veste chaude et des couches superposables.",
+  "De mars à avril et de novembre à décembre, les pluies sont régulières : un imperméable est plus utile qu'un parapluie.",
+  "Juillet et août sont quasiment secs : la protection solaire compte davantage que la protection contre la pluie.",
+  "Les parcs sont répartis dans la ville : deux ou trois par demi-journée suffisent largement pour les apprécier.",
+  "Les noms de lieux sont donnés en persan : notez-les dans cette écriture pour les montrer à un chauffeur ou à un passant.",
+  "Nos données ne précisent ni les horaires ni les conditions d'accès au sommet ni au restaurant : renseignez-vous sur place avant de partir.",
+  "Le niveau des prix est indiqué à 4,6 par rapport à la France, sans précision de base : prenez-le comme un ordre d'idée et non comme un tarif."
+ ],
+ "a_eviter": [
+  "Programmer une marche vers le sommet en plein après-midi d'été, alors que les maxima dépassent 35 °C.",
+  "Venir en hiver sans vêtements chauds, les températures moyennes restant basses de novembre à mars.",
+  "Enchaîner les huit parcs dans la même journée, ce qui fatigue sans permettre de vraiment les apprécier.",
+  "Partir sans noter les noms de lieux en persan, ce qui complique les échanges sur place.",
+  "Supposer que les horaires sont ceux d'une grande ville : ils ne figurent pas dans nos données et doivent être vérifiés."
+ ],
+ "quand_partir": "Les mois de mai et d'octobre offrent des moyennes autour de 23 à 25 °C, avec des pluies modérées de 21 à 28 mm, ce qui les rend agréables pour marcher. Juillet et août dépassent 35 °C en moyenne et sont presque secs, tandis que janvier descend à 4,8 °C de maximum avec 42 mm de pluie.",
+ "un_jour": [
+  "Matin : montée vers le sommet دیوانگە, de préférence avant la chaleur si vous voyagez en été.",
+  "Midi : déjeuner au restaurant Said.",
+  "Après-midi : promenade dans le parc Kakavan (پارک کاکاوەن).",
+  "Fin d'après-midi : détente dans le parc Shahr (پارک شهر) pour clore la journée."
+ ],
+ "trois_jours": [
+  "jour 1 : sommet دیوانگە le matin, puis parc Kakavan (پارک کاکاوەن) l'après-midi.",
+  "jour 2 : parc Shahr (پارک شهر), parc Ayatollah Taleghani (پارک آیت الله طالقانی) et déjeuner au restaurant Said.",
+  "jour 3 : parc Daneshjou (پارک دانشجو), parc Basij (پارک بسیج), parc Golestan (پارک گلستان), parc Velayat (پارک ولایت) et parc Imam Ali (پارک امام علی علیه السلام), à répartir selon l'heure et la météo."
+ ],
+ "pour_qui": "Le voyageur curieux qui veut découvrir une ville iranienne du quotidien, à pied et au fil de ses parcs, et qui accepte de s'organiser sans disposer d'informations détaillées sur place.",
+ "date": "2026-12-09T11:47:33Z",
+ "modele": "claude-haiku-5-5"
+}

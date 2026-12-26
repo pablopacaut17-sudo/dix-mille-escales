@@ -1,0 +1,41 @@
+{
+ "accroche": "Wacheng Neighborhood, localité chinoise d'environ 67 000 habitants, se découvre à un rythme qui laisse place à l'observation de la vie quotidienne. Les données disponibles sont sobres, mais elles dessinent des saisons très marquées et un coût de la vie nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 67 000 habitants, où le quotidien est plus facile à saisir qu'au cœur d'une grande métropole.",
+  "Un budget contenu : le niveau des prix atteint environ 62 % de celui de la France, selon l'indicateur disponible.",
+  "Des saisons contrastées, avec des printemps et des automnes doux et des étés chauds et humides.",
+  "Des hivers froids mais peu pluvieux : janvier et décembre ne cumulent qu'environ 20 mm de pluie."
+ ],
+ "conseils": [
+  "Visez avril ou octobre : les maximales tournent autour de 22 à 24 °C et les pluies restent modérées, à environ 51 et 52 mm.",
+  "Prévoyez un budget en gardant à l'esprit que les prix sont, en moyenne, environ 40 % inférieurs à ceux de la France, sans que cela garantisse le tarif de chaque prestation.",
+  "En été, emportez un vrai équipement contre la pluie : juillet est le mois le plus arrosé, avec 201 mm, et août en reçoit encore 135 mm.",
+  "De juin à août, les maximales dépassent 31 °C : sortez tôt le matin ou en fin de journée, et gardez les heures les plus chaudes pour une pause à l'abri.",
+  "En hiver, habillez-vous en couches : les maximales ne dépassent guère 10 °C de décembre à février, et les matinées sont probablement plus fraîches encore.",
+  "Les données ne décrivent ni les sites, ni les transports, ni les services touristiques : préparez votre itinéraire avec des informations locales récentes avant de partir.",
+  "Ménagez une marge dans votre programme pour les imprévus, surtout en saison des pluies intenses."
+ ],
+ "a_eviter": [
+  "Organiser un séjour en juillet sans prévoir les fortes pluies, qui atteignent en moyenne 201 mm sur le mois.",
+  "Planifier des sorties en plein après-midi d'été, alors que les maximales avoisinent 33 °C.",
+  "Partir sans itinéraire vérifié, faute d'informations fiables sur les lieux et les déplacements dans les faits disponibles.",
+  "Sous-estimer le froid de l'hiver sous prétexte que la pluie y est faible : les températures restent basses.",
+  "Se fier au seul indice de prix moyen pour estimer le coût d'un hébergement ou d'un repas en particulier."
+ ],
+ "quand_partir": "Les normales décrivent des hivers frais, avec des maximales de 5,8 à 9,8 °C de décembre à février, et des étés chauds, de 31,9 à 33,3 °C de juin à août, marqués par une forte saison des pluies en juillet. Avril et octobre, avec des maximales autour de 22 à 24 °C et environ 50 mm de pluie, offrent le meilleur compromis.",
+ "un_jour": [
+  "Matin : partir à pied depuis votre point d'arrivée pour repérer les rues principales et prendre la mesure de la taille de la ville.",
+  "Milieu de matinée : vous arrêter dans un lieu où vivent les habitants, en observant le rythme du quartier plutôt qu'en suivant une liste de visites.",
+  "Midi : déjeuner dans une adresse fréquentée par les habitants, où le budget restera nettement inférieur à celui d'une ville française.",
+  "Après-midi : poursuivre la promenade à votre rythme, en gardant un créneau libre pour les averses si la saison est pluvieuse.",
+  "Fin de journée : revenir vers votre hébergement avant la nuit, en tenant compte des horaires de transport à vérifier sur place."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, et premier tour à pied pour se repérer dans la ville et noter les points de transport à vérifier sur place.",
+  "jour 2 : journée consacrée à un autre secteur de la ville, en partant tôt pour profiter de la fraîcheur du matin, puis pause à l'abri pendant les heures les plus chaudes si vous êtes en été.",
+  "jour 3 : temps plus libre pour revenir sur les lieux qui vous ont plu, faire des achats et prendre le temps d'observer la vie locale avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime découvrir une ville peu décrite dans les guides grand public, dispose d'un budget modéré et accepte de préparer son séjour en amont.",
+ "date": "2026-12-09T11:06:40Z",
+ "modele": "claude-haiku-5-5"
+}

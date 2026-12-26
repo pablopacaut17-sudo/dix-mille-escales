@@ -1,0 +1,41 @@
+{
+ "accroche": "Ali est une ville indienne d'environ 27 000 habitants, où les espaces verts sont nombreux et forment l'essentiel de ce qu'on peut y voir. On la découvre à pied, de parc en parc, avec quelques bonnes adresses pour se restaurer entre deux promenades.",
+ "pourquoi": [
+  "La liste des lieux à voir compte une quarantaine d'entrées, presque toutes des parcs, du Peer Baba Park au jungle park en passant par l'Eco Park de la NTPC.",
+  "Le Netaji Subhash Sports Complex, le Millenium Ground et le playfield offrent des espaces dédiés au sport, à découvrir en dehors des circuits habituels.",
+  "La table y est variée, avec de la cuisine indienne chez Haldiram ou Sab ki rasoi, des pizzas, des shawarmas, des pâtisseries et un café.",
+  "Avec 27 169 habitants, Ali reste une ville à taille humaine, où les trajets entre les lieux cités restent accessibles à pied pour qui aime marcher."
+ ],
+ "conseils": [
+  "Préparez une carte avant de partir, car plusieurs noms se répètent dans la liste, comme NTPC Park, DDA Park ou Park 2, et certaines entrées sont génériques, comme local park.",
+  "Pour goûter la pâtisserie locale, Aggarwal sweets et Lovekush sweets sont cités dans les données, à côté de Murliwala Aggrawal.",
+  "Pour une cuisine indienne, Handi et Jai Bharat Restaurant figurent dans la liste, Handi étant aussi indiqué comme proposant une cuisine chinoise.",
+  "Pour un repas rapide, Chatkara Fast Food, Food tree et P3 pizza pastry pasta sont les options les plus simples.",
+  "Pour la cuisine du sud de l'Inde, le South Indian Food Jai Jagannath Restaurent est la seule adresse de ce type dans la liste.",
+  "Prévoyez de longues promenades à pied entre les parcs, qui sont répartis sur l'ensemble de la ville.",
+  "Les données ne donnent ni horaires ni tarifs : renseignez-vous sur place avant de vous déplacer.",
+  "Si vous cherchez une pause, nescafe est répertorié comme café."
+ ],
+ "a_eviter": [
+  "Se fier aux seuls noms génériques : local park apparaît à plusieurs reprises, et sans carte il est impossible de savoir lequel est lequel.",
+  "Compter sur des horaires ou des tarifs précis, car aucune information fiable de ce type n'est disponible ici.",
+  "Chercher des musées ou des monuments : les faits ne mentionnent que des parcs, des restaurants et un café.",
+  "Consacrer toute une journée à un seul parc alors que la liste en propose une quarantaine, il vaut mieux en combiner plusieurs."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Ali, je ne peux donc pas indiquer de meilleure saison à partir de ces données. Renseignez-vous auprès de sources météorologiques avant de fixer vos dates, surtout si vous comptez passer beaucoup de temps dehors dans les parcs.",
+ "un_jour": [
+  "Matin : promenade au Peer Baba Park, puis au Shaheed Bhagat Singh Park.",
+  "Midi : déjeuner chez Haldiram ou au Jai Bharat Restaurant.",
+  "Début d'après-midi : pause dans le Sambandh Vatika ou le Tikona Park.",
+  "Fin d'après-midi : visite du Netaji Subhash Sports Complex pour voir les installations sportives.",
+  "Soirée : dîner chez Sab ki rasoi ou chez Handi, puis dessert chez Aggarwal sweets."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours à pied entre le Peer Baba Park, le Shaheed Bhagat Singh Park, l'Arpan Vihar Park et l'Ambedkar Park, selon votre rythme.",
+  "jour 2 : journée nature et sport avec le NTPC Eco Park, le jungle park, l'eco park et le Netaji Subhash Sports Complex, avec un déjeuner chez Faruk Shawarma Point ou Chatkara Fast Food.",
+  "jour 3 : journée cuisine et pâtisseries avec Aggarwal sweets, Lovekush sweets, Murliwala Aggrawal et le South Indian Food Jai Jagannath Restaurent, puis une pause café chez nescafe et une dernière promenade au Model Park ou au Fountain Park."
+ ],
+ "pour_qui": "Ali conviendra surtout au voyageur curieux de la vie d'une ville indienne de taille moyenne, qui aime marcher de parc en parc et manger sur place sans itinéraire touristique balisé.",
+ "date": "2026-12-18T22:19:11Z",
+ "modele": "claude-haiku-5-5"
+}

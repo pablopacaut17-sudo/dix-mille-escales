@@ -1,0 +1,43 @@
+{
+ "accroche": "Princeton, ville d'environ 29 600 habitants, se découvre à pied, entre églises, jardins et un réseau dense de parcs et de réserves naturelles. Le séjour mêle histoire militaire, promenades au calme et tables très variées.",
+ "pourquoi": [
+  "Le Princeton Battlefield State Park et le Princeton Battle Monument rappellent un épisode militaire qui a marqué la ville.",
+  "La Princeton University Chapel et All Saints' Episcopal Church offrent des haltes paisibles au cœur de la ville.",
+  "Institute Woods, Van Dyke Wright Park ou Billy Johnson Mountain Lakes Nature Preserve permettent de marcher longuement dans des espaces naturels.",
+  "Le Morven Museum et le Stony Brook Swinging Bridge ajoutent une dimension culturelle et ludique à la visite.",
+  "La diversité des tables, de la cuisine grecque d'Olives à la cuisine coréenne de Ficus, rend les repas variés d'un jour à l'autre."
+ ],
+ "conseils": [
+  "Commencez par Palmer Square Green ou Cannon Green pour prendre le rythme de la ville.",
+  "Pour le Princeton Battlefield State Park, réservez du temps pour le Princeton Battle Monument et le Heritage Tour - 19, qui complètent le récit des combats.",
+  "Les amateurs de nature trouveront dans John Witherspoon Woods et Institute Woods des sentiers propices à la marche tranquille.",
+  "Les horaires du Morven Museum et des églises ne figurent pas dans les faits : vérifiez-les avant de vous déplacer.",
+  "Pour un café, Small World Coffee ou illy Coffee At Earth's End offrent une alternative aux enseignes internationales.",
+  "Pour un déjeuner rapide, Tacoria et Alfalfa sont des adresses de restauration rapide, l'une mexicaine, l'autre spécialisée en salades.",
+  "Pour un dîner plus posé, Teresa's Cafe & Wine Bar propose une cuisine italienne et Mi Espana une cuisine espagnole.",
+  "Les amateurs de pizza ont plusieurs options, parmi lesquelles Pizza Den, Conte's Pizza & Bar et Nomad.",
+  "Tiger Park et Lake Field sont des espaces verts où faire une pause au grand air entre deux visites."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste compte plus de quarante lieux, dont une grande majorité de parcs et de réserves.",
+  "Partir sans vérifier les horaires des musées et des églises, qui ne sont pas indiqués dans les faits disponibles.",
+  "Se contenter de la restauration rapide : prenez plutôt le temps d'un repas assis chez Olives ou Ficus.",
+  "Choisir au hasard entre les deux Starbucks de la liste, alors qu'un café comme Small World Coffee offre une ambiance différente.",
+  "Traiter Princeton comme une simple ville de passage et négliger ses espaces verts, qui sont au cœur de son identité."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Princeton, je ne peux donc pas recommander une saison à partir de données vérifiées. Avant de partir, consultez les normales mensuelles de température et de précipitations de la station météo la plus proche, et adaptez votre choix aux sentiers et aux parcs que vous souhaitez parcourir.",
+ "un_jour": [
+  "Matin : visite du Princeton Battlefield State Park, puis du Princeton Battle Monument.",
+  "Midi : déjeuner chez Olives (cuisine grecque) ou chez Ficus (cuisine coréenne).",
+  "Après-midi : visite du Morven Museum, puis découverte du Stony Brook Swinging Bridge.",
+  "Fin de journée : promenade à Palmer Square Green ou Cannon Green, avec un café à Small World Coffee."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre historique autour de la Princeton University Chapel et de All Saints' Episcopal Church, puis déjeuner chez Teresa's Cafe & Wine Bar.",
+  "jour 2 : journée militaire et naturelle, avec le Princeton Battlefield State Park, le Princeton Battle Monument, le Heritage Tour - 19, puis une marche à Institute Woods.",
+  "jour 3 : parcs et culture, avec le Morven Museum, le Stony Brook Swinging Bridge, Mi Espana pour le dîner et une dernière promenade à Cannon Green."
+ ],
+ "pour_qui": "Le voyageur qui aime marcher dans les parcs et les réserves, s'intéresse à l'histoire militaire et prend plaisir à découvrir des cuisines variées, à son propre rythme.",
+ "date": "2026-12-18T22:09:21Z",
+ "modele": "claude-haiku-5-5"
+}

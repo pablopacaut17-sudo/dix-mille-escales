@@ -1,0 +1,41 @@
+{
+ "accroche": "Śrem, petite ville de Grande-Pologne à 45 kilomètres au sud de Poznań, sur les rives de la Warta, a traversé les siècles entre marchands drapiers, insurrections et occupations. Aujourd'hui, ses musées, ses parcs et ses réserves naturelles en font une halte calme et instructive.",
+ "pourquoi": [
+  "L'histoire de la ville est dense : fondée en 1253 sur la rive gauche de la Warta, elle a connu un âge d'or drapier avant le XVIIe siècle, puis les insurrections du XIXe siècle et la guerre.",
+  "Le Muzeum Śremskie et l'Izba Pamieci ks. Piotra Wawrzyniaka permettent de replacer cette mémoire locale dans son contexte.",
+  "Les parcs sont nombreux pour une ville de 12,37 km² : le Park Śremskich Odlewników, le Miejski Park Ekologiczny im. Włodzimierza Puchalskiego et le Park Miejski im. Powstańców Wielkopolskich.",
+  "Les deux réserves naturelles, Bagienko et Kocanki, offrent une approche plus sauvage du territoire.",
+  "Le Śremskie ZOO réunit des animaux de ferme et d'autres espèces, alpagas, paons, émeus, moutons camerounais ou carpes dorées, pour une visite plus familiale."
+ ],
+ "conseils": [
+  "Le nom allemand de la ville, Schrimm, apparaît encore dans l'histoire locale : il sert de repère si vous lisez des documents anciens.",
+  "Les mémoriaux sont nombreux et parfois discrets : prenez le temps de lire les inscriptions, comme celle du Pomnik Ofiar Katynia ou celle du Krzyż Powstania Wielkopolskiego.",
+  "Pour la cuisine régionale, Abisynka et Nova Sytuacja sont les deux adresses de la liste indiquées comme telles.",
+  "Pour une pause plus tranquille, Stare Kasyno, Cafe Ole ou Bistro na Talerzu sont des restaurants à privilégier selon les faits disponibles.",
+  "Si vous aimez les bars, la Piwiarnia « Kurant » est référencée comme bar.",
+  "Les noms de lieux sont en polonais : une application de traduction ou une carte bilingue vous facilitera la lecture des panneaux.",
+  "Vérifiez les horaires d'ouverture du musée, du zoo et des réserves avant de vous déplacer, ces informations ne figurent pas dans nos données.",
+  "Pour rejoindre ou quitter Śrem, les données ne précisent pas les liaisons : renseignez-vous sur place ou avant le départ."
+ ],
+ "a_eviter": [
+  "Prévoir la visite en plein hiver sans protection : les températures maximales moyennes de janvier ne dépassent pas 0,7 °C.",
+  "Négliger la pluie estivale : juillet est le mois le plus arrosé, avec environ 78 mm.",
+  "Traiter Śrem comme une simple étape : la ville se découvre à pied, et ses lieux sont assez proches les uns des autres pour une journée complète.",
+  "Passer sans lire les mémoriaux : de nombreux monuments rappellent les épisodes de guerre et d'insurrection de la ville."
+ ],
+ "quand_partir": "Les mois les plus doux sont mai, juin, août et septembre, avec des maxima moyens compris entre 19,7 °C et 25,8 °C. Juillet est le mois le plus chaud, avec 26,1 °C en moyenne, mais aussi le plus pluvieux. L'hiver, de novembre à mars, reste froid, avec des maxima moyens sous 8 °C.",
+ "un_jour": [
+  "Matin : visite du Muzeum Śremskie, puis de l'Izba Pamieci ks. Piotra Wawrzyniaka.",
+  "Midi : déjeuner à Abisynka ou Nova Sytuacja, deux restaurants à la cuisine régionale.",
+  "Début d'après-midi : promenade au Park Śremskich Odlewników, dont le monument rappelle la création du parc.",
+  "Fin d'après-midi : détente au Park Miejski im. Powstańców Wielkopolskich, puis dîner à Don Giovanni Trattoria ou à Trattoria Roma."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et histoire. Visite du Muzeum Śremskie et de l'Izba Pamieci ks. Piotra Wawrzyniaka, puis lecture des mémoriaux, dont le Pomnik Ofiar Katynia, le Pomnik Żołnierza Polskiego et le Krzyż Powstania Wielkopolskiego. Dîner à Stare Kasyno ou Cafe Ole.",
+  "Jour 2 : parcs et nature. Promenade au Miejski Park Ekologiczny im. Włodzimierza Puchalskiego, puis à l'Aleja platanowa w Psarskiem. Après-midi aux réserves naturelles Bagienko et Kocanki. Fin de journée à la Piwiarnia « Kurant ».",
+  "Jour 3 : zoo et excursion. Matinée au Śremskie ZOO, qui accueille alpagas, paons, émeus et autres animaux. Dans l'après-midi, excursion vers Poznań, située à environ 45 kilomètres au nord, avant de revenir dîner à Bistro na Talerzu ou à Pizzeria Tropicana."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire locale et de petites villes polonaises, qui aime marcher dans les parcs, observer la nature et prendre le temps de lire les mémoriaux.",
+ "date": "2026-12-09T17:15:45Z",
+ "modele": "claude-haiku-5-5"
+}

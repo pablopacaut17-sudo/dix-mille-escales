@@ -1,0 +1,41 @@
+{
+ "accroche": "Datong se découvre à pied, au rythme de ses rues, et à un coût inférieur à celui de la France : le niveau général des prix y atteint environ 62 % du niveau français. Des hivers froids et des étés pluvieux font aussi du choix de la saison une décision importante.",
+ "pourquoi": [
+  "Le budget y est nettement plus léger qu'en France, avec un niveau de prix d'environ 62 % du niveau français.",
+  "Les saisons sont très contrastées, ce qui donne à chaque période de l'année une atmosphère différente.",
+  "La ville se parcourt bien à pied, en prenant le temps d'observer la vie quotidienne plutôt qu'en enchaînant les visites.",
+  "C'est une destination adaptée à ceux qui acceptent de préparer un peu leur voyage plutôt que de tout attendre sur place."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les informations pratiques les plus récentes sur les transports, les horaires et les démarches administratives, qui peuvent changer.",
+  "Gardez de la monnaie locale en petites coupures pour les achats courants, les petites dépenses et les trajets.",
+  "Prévoyez des vêtements chauds pour l'hiver, car les températures maximales de janvier ne dépassent guère 8 °C en moyenne.",
+  "Emportez un vêtement de pluie ou un parapluie pour l'été, en particulier de juin à septembre, quand les précipitations mensuelles sont les plus élevées.",
+  "En hiver, les mois de décembre à février sont très secs, mais l'air froid rend les sorties longues moins agréables : planifiez les activités en plein jour.",
+  "Pour les déplacements à pied, portez des chaussures confortables et stables, les rues pouvant être humides après la pluie.",
+  "Si vous ne parlez pas le chinois, notez l'adresse de votre hébergement en caractères chinois pour pouvoir la montrer aux chauffeurs et aux passants.",
+  "Prévoyez une marge de temps pour chaque déplacement, plutôt que de caler plusieurs rendez-vous dans la même demi-journée."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, de juin à août, sans prévoir de plan de repli à l'intérieur en cas d'averses prolongées.",
+  "Sous-estimer le froid de janvier et de décembre, en partant avec une garde-robe d'été ou de mi-saison.",
+  "Compter uniquement sur les paiements par carte, alors que la monnaie et les petites coupures restent utiles au quotidien.",
+  "Chercher à tout voir en une journée : mieux vaut un rythme lent, avec quelques étapes choisies à l'avance."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de printemps et d'automne, où les températures maximales restent entre 16 et 25 °C environ, avec des pluies plus modérées en mars et en octobre. L'été est chaud (près de 28 °C en juillet), mais c'est aussi la période la plus arrosée, avec plus de 200 mm en juin. Janvier et février sont très froids, avec des maximales autour de 8 à 11 °C, mais relativement secs.",
+ "un_jour": [
+  "Matin : commencez par une marche dans le quartier où vous logez, pour repérer les rues, les marchés et les commerces les plus utiles.",
+  "Milieu de matinée : prenez le temps de vous asseoir dans un lieu ouvert au public et d'observer le rythme de la ville.",
+  "Midi : déjeunez dans un établissement fréquenté par les habitants, en privilégiant les plats du jour.",
+  "Après-midi : consacrez-la à une visite à pied de quelques lieux que vous aurez choisis avant le départ, en évitant d'en prévoir plus de deux ou trois.",
+  "Fin de journée : rentrez avant la nuit, surtout en hiver où le soleil se couche tôt et où les températures baissent vite."
+ ],
+ "trois_jours": [
+  "Jour 1 : installez-vous et explorez le quartier de votre hébergement à pied, en vous familiarisant avec les transports et les commerces de proximité.",
+  "Jour 2 : consacrez la journée à deux ou trois visites choisies à l'avance, en gardant une pause au milieu de l'après-midi.",
+  "Jour 3 : réservez la matinée à une dernière promenade sans programme, puis prenez le temps de préparer votre départ et vos derniers achats."
+ ],
+ "pour_qui": "Le voyageur autonome et patient, qui aime marcher, observer la vie locale et profiter d'un budget modéré plutôt que de suivre un programme de sites à cocher.",
+ "date": "2026-12-09T12:23:36Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Protvino est née en 1960 autour d'un grand laboratoire de physique des particules, et son histoire scientifique reste visible dans le paysage urbain. Entre mémoriaux discrets, parc et rivière, c'est une étape tranquille pour qui s'intéresse à la science soviétique et russe.",
+ "pourquoi": [
+  "La ville est née d'un projet scientifique : sa construction est liée à un grand laboratoire de physique des particules commencé en 1958.",
+  "L'accélérateur U-70 de l'Institut de physique des hautes énergies, mis en service en 1967, a été le plus grand du monde à son lancement, un fait qui donne du sens à une visite.",
+  "Les mémoriaux, dont une tour de char T-34-76, rappellent la mémoire militaire locale et se visitent facilement à pied.",
+  "Protvino est une ville modeste et calme, loin des grands flux touristiques, où l'on peut prendre le temps de flâner.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice de niveau des prix est d'environ 0,46 par rapport à la France."
+ ],
+ "conseils": [
+  "Les noms des lieux et des établissements sont en russe ; prévoyez une application de traduction ou une copie de leurs noms en cyrillique pour vous repérer.",
+  "Le cœur de la visite tient en un jour de marche : les mémoriaux et le parc se succèdent sans longs trajets, ce qui laisse de la place pour les pauses.",
+  "Pour les repas, les cafés sont nombreux et variés, et l'on trouve aussi des restaurations rapides et des pubs.",
+  "Le restaurant Малибу propose une carte très étendue, de la cuisine russe aux plats asiatiques et italiens, pratique si les goûts du groupe diffèrent.",
+  "Pour une pause à l'écart du centre, le café Кафе в соснах (« café dans les pins ») et le Русский чай sont de bons repères.",
+  "Le niveau des prix étant bas, un repas dans un café reste une dépense modeste ; le budget se gère donc facilement.",
+  "Avant le départ, vérifiez les horaires et l'ouverture des mémoriaux et des sites, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Protvino ne se parcourt pas comme une ville touristique classique : comptez sur la découverte sur place plutôt que sur une liste de curiosités à cocher."
+ ],
+ "a_eviter": [
+  "Venir en pensant trouver une offre hôtelière ou des services de type grande métropole : la ville est petite, et il vaut mieux anticiper l'hébergement.",
+  "Partir sans vêtements chauds en hiver : janvier affiche une température maximale moyenne de -7,2 °C.",
+  "Oublier le parapluie en été : juillet est le mois le plus arrosé, avec 84 mm de pluie en moyenne.",
+  "Limiter sa visite au centre sans aller voir les sites plus éloignés comme les ruines de la Юрятинская мельница ou le Кислинский перекат, qui donnent une autre image de la ville.",
+  "Compter uniquement sur la carte de paiement sans vérifier à l'avance ; les petits établissements peuvent fonctionner différemment."
+ ],
+ "quand_partir": "Les mois les plus agréables vont de mai à septembre, avec des maximales moyennes allant de 18,5 °C en mai à 23,9 °C en juillet. Juillet est aussi le mois le plus pluvieux (84 mm), ce qui invite à prévoir une protection contre la pluie. Janvier et février, avec des maximales négatives, sont à réserver aux voyageurs qui aiment l'hiver russe.",
+ "un_jour": [
+  "Commencer par la tour du char Т-34-76 (mémorial), témoin du souvenir militaire local.",
+  "Poursuivre vers le mémorial au héros-tankiste Лавриненко Д.Ф. et la ligne de défense « Рубеж обороны ».",
+  "Faire une pause à midi au café Столовая N1 ou au Кафе в соснах.",
+  "Découvrir le parc Мирабель, puis le site de la Мельница купцов Бобровых.",
+  "Terminer par un dîner au Малибу, dont la carte est très variée."
+ ],
+ "trois_jours": [
+  "Jour 1 : Histoire et sciences. Partez à la découverte de l'histoire de la ville, fondée en 1960 pour le laboratoire de physique des particules, dont l'accélérateur U-70 fut le plus grand du monde en 1967. Terminez la journée par un café au Русский чай.",
+  "Jour 2 : Mémoire et patrimoine. Parcourez les mémoriaux : la tour du char T-34-76, le monument à Лавриненко, la ligne « Рубеж обороны », le mémorial П. М. Голубицкому et la girouette (« Флюгер »). Déjeunez au Столовая N1 et finissez au Абриколь pour un moment plus calme.",
+  "Jour 3 : Nature et rivière. Visitez le parc Мирабель, puis les ruines de la Юрятинская мельница et le Кислинский перекат. Gardez de la souplesse dans le programme, la météo pouvant changer, puis dînez au Малибу avant de repartir."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux curieux d'histoire des sciences et aux voyageurs qui apprécient les villes calmes, hors des circuits touristiques, et prêts à se débrouiller avec la langue.",
+ "date": "2026-12-09T15:47:32Z",
+ "modele": "claude-haiku-5-5"
+}

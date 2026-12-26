@@ -1,0 +1,42 @@
+{
+ "accroche": "Anié, ville togolaise d'environ 37 400 habitants, se découvre d'abord à table et dans ses bars, au rythme de la vie locale. Les informations disponibles étant limitées, la meilleure façon de la connaître reste de flâner et de demander sur place.",
+ "pourquoi": [
+  "Une ville de taille modeste, où la vie locale se lit plus facilement que dans une grande métropole.",
+  "Un coût de la vie nettement inférieur à la France : le niveau des prix est estimé à environ 44 % du niveau français.",
+  "Une offre de restauration variée, des cafétérias aux bars-restaurants en passant par la restauration rapide et les pubs.",
+  "Une saison sèche marquée de novembre à février, plus confortable pour les sorties.",
+  "Une destination peu documentée, qui récompense la curiosité et les échanges avec les habitants."
+ ],
+ "conseils": [
+  "Les données réunies ne recensent aucun monument ni site touristique : renseignez-vous sur place, auprès de votre hébergement ou des habitants, pour construire vos journées.",
+  "Les adresses citées couvrent cafétérias, bars-restaurants, restauration rapide et pubs : choisissez selon l'heure du repas et l'ambiance recherchée.",
+  "Avec des prix estimés à environ 44 % de ceux de la France, le budget se gère facilement, mais comparez tout de même avant de commander.",
+  "Les horaires ne figurent pas dans nos données : vérifiez l'ouverture de chaque établissement avant de vous déplacer, surtout le soir.",
+  "Pour un déjeuner rapide, la restauration de type Ets Djignon & Bar est la solution la plus simple.",
+  "Gardez un peu d'argent liquide pour les petites dépenses, les paiements n'étant pas forcément possibles partout.",
+  "De mai à octobre, les cumuls mensuels atteignent ou dépassent 150 mm : prévoyez un imperméable et un plan B pour vos sorties.",
+  "En février et mars, les températures maximales tournent autour de 33 °C : planifiez les déplacements en matinée ou en fin de journée.",
+  "Les bars et pubs sont nombreux parmi les adresses recensées : c'est un bon point de départ pour rencontrer des habitants."
+ ],
+ "a_eviter": [
+  "Vous fier à des horaires non vérifiés : rien ne garantit qu'un établissement soit ouvert au moment prévu.",
+  "Chercher un programme de monuments : les données disponibles n'en mentionnent aucun.",
+  "Sortir en pleine chaleur de l'après-midi en février ou mars, lorsque les maximales atteignent 33 °C.",
+  "Venir en pleine saison des pluies sans contretemps prévu, notamment de juillet à septembre, où les cumuls dépassent 220 mm par mois."
+ ],
+ "quand_partir": "La période la plus sèche va de novembre à février, avec des cumuls mensuels inférieurs à 25 mm, décembre étant le mois le moins arrosé. Novembre à janvier offrent des maximales autour de 31 °C, plus supportables que février et mars, qui approchent 33 °C. De juillet à septembre, les pluies dépassent 220 mm par mois, ce qui en fait la période la plus humide.",
+ "un_jour": [
+  "Déjeuner à la Cafétéria Barbongout (restaurant), pour un repas posé en milieu de journée.",
+  "Faire une pause rapide à l'Ets Djignon & Bar (restauration rapide) si vous êtes pressé.",
+  "Passer au Bar restaurant Believe, qui propose également de la restauration rapide, pour un en-cas différent.",
+  "Dîner à la Cafétéria Yovo (restaurant), puis finir la soirée au Bar Experodas (pub)."
+ ],
+ "trois_jours": [
+  "Jour 1 : déjeuner à la Cafétéria Barbongout, puis dîner à la Cafétéria Yovo, pour prendre le rythme de la ville.",
+  "Jour 2 : pause rapide à l'Ets Djignon & Bar le midi, puis soirée au Bar Mawena Ambassade des Grands (pub).",
+  "Jour 3 : restauration rapide au Bar restaurant Believe, puis dernière soirée au Bar Experodas (pub) avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux, attentif au coût de la vie et aux échanges informels, qui préfère les rencontres de quartier aux visites de monuments.",
+ "date": "2026-12-09T15:46:45Z",
+ "modele": "claude-haiku-5-5"
+}

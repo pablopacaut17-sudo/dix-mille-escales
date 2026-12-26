@@ -1,0 +1,40 @@
+{
+ "accroche": "Sol-Iletsk, ville de l'oblast d'Orenbourg fondée comme village cosaque, doit son nom au sel gemme exploité dans son sous-sol. C'est aussi une station thermale où l'on vient pour les bains de boue, de sel et de saumure.",
+ "pourquoi": [
+  "La ville associe une histoire ancienne, de la fondation cosaque du XVIIe siècle aux renommages successifs du XIXe et de 1945, à une identité liée à l'exploitation du sel.",
+  "Sa vocation de station thermale, avec ses eaux minérales, ses bains de boue, de sel et de saumure et ses traitements à base de lait fermenté, en fait une destination de cure plutôt que de visite express.",
+  "Les parcs et squares de la ville, comme le parc des Mineurs ou le parc Persiyanova, offrent des lieux de promenade et de mémoire répartis dans le centre.",
+  "Les prix y sont nettement plus bas qu'en France : selon l'indicateur fourni, le niveau des prix atteint environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Les hivers sont très froids, avec des températures moyennes maximales autour de -10 °C en janvier : prévoyez des vêtements chauds si vous venez entre novembre et mars.",
+  "Les étés sont chauds, avec des maximales moyennes proches de 28 à 30 °C en juin, juillet et août ; munissez-vous de protection contre le soleil et d'eau.",
+  "Les mois de mai et de septembre offrent des températures plus douces, plus adaptées à la découverte à pied de la ville et de ses parcs.",
+  "Les pluies sont réparties tout au long de l'année, avec des totaux mensuels compris entre 20 et 38 mm : une veste imperméable reste utile en toute saison.",
+  "Si vous venez pour une cure, renseignez-vous à l'avance sur les soins proposés, car les faits disponibles ne détaillent ni les établissements ni leurs horaires.",
+  "Le parc des Mineurs (парк Горняков) et le mémorial de la Victoire (Мемориал Победы) se visitent facilement dans la même promenade.",
+  "Pour les repas, le complexe de loisirs « Зодиак » (Zodiak) propose une grande variété de cuisine, des grillades aux sushis et aux pizzas.",
+  "Pour un café ou une pause sucrée, les établissements « Уют » (Ouyout) et « Старая мельница » (Vieux moulin) sont cités parmi les adresses à découvrir."
+ ],
+ "a_eviter": [
+  "Venir sans vêtements adaptés au froid de l'hiver, avec des températures pouvant descendre nettement sous zéro.",
+  "Sous-estimer la chaleur estivale, avec des maximales moyennes proches de 30 °C en juillet.",
+  "Partir du principe que tous les établissements sont ouverts aux mêmes heures : les horaires ne sont pas connus ici, vérifiez-les sur place.",
+  "Planifier une cure sans réserver à l'avance, les disponibilités des établissements thermaux n'étant pas précisées."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des maximales modérées, entre environ 21 et 23 °C, et sont les plus agréables pour marcher dans les parcs. L'été, de juin à août, est chaud, avec des maximales de 28 à 30 °C, tandis que l'hiver, de décembre à février, descend autour de -8 à -10 °C en moyenne maximale.",
+ "un_jour": [
+  "Matin : commencez par le mémorial à Lénine (В.И. Ленин) et le mémorial au fondateur de la forteresse (« Углицкий и Рычков »).",
+  "Mi-journée : poursuivez par le parc Persiyanova (Персиянова) puis le square des révolutionnaires (сквер борцам революции).",
+  "Après-midi : rendez-vous au parc des Mineurs (парк Горняков) puis au mémorial de la Victoire (Мемориал Победы).",
+  "Soirée : dînez au complexe « Зодиак » (Zodiak) ou prenez un verre au bar « Пародиз » (Paradiz)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte historique avec le mémorial à Lénine, le mémorial au fondateur de la forteresse et le square Lénine (сквер Ленина), puis un dîner au complexe « Зодиак » (Zodiak).",
+  "Jour 2 : promenade dans les parcs, le parc Persiyanova, le square des révolutionnaires, le parc des Mineurs et le square des vétérans d'Afghanistan (Сквер Афганцев), avec une pause au café « Армения » (Armenia) ou à « Ереван Сити » (Erevan City).",
+  "Jour 3 : temps consacré au thermalisme, aux bains de boue, de sel ou de saumure, suivi du mémorial de la Victoire et d'un dernier repas à la pizzeria « Додо Пицца » (Dodo Pizza) ou à « Олива » (Oliva)."
+ ],
+ "pour_qui": "Le voyageur qui aime les villes d'histoire modeste, les parcs et les pauses bien-être, et qui apprécie de découvrir une ville russe hors des circuits touristiques.",
+ "date": "2026-12-09T18:05:13Z",
+ "modele": "claude-haiku-5-5"
+}

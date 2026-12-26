@@ -1,0 +1,41 @@
+{
+ "accroche": "Bellinzona est une ville suisse d'environ 43 000 habitants, assez petite pour se parcourir à pied d'un bout à l'autre. Les informations vérifiées sur elle sont peu nombreuses, donc ce guide reste volontairement général et ne cite aucun lieu précis.",
+ "pourquoi": [
+  "Sa taille humaine, avec environ 43 000 habitants, permet de circuler sans fatigue et sans planification compliquée.",
+  "Elle offre un dépaysement suisse à échelle réduite, loin de l'effet de foule des grandes villes du pays.",
+  "Une ville de cette taille laisse davantage de place à la flânerie et aux rencontres sans programme rigide.",
+  "Elle convient bien à une escale ou à un séjour court, pour découvrir la vie quotidienne d'une agglomération suisse de taille moyenne."
+ ],
+ "conseils": [
+  "Vérifiez avant de partir les horaires d'ouverture des lieux qui vous intéressent, car ils ne sont pas connus ici et peuvent varier selon la saison.",
+  "Dans une ville de cette taille, la marche est souvent le moyen le plus simple de tout voir ; prévoyez des chaussures confortables.",
+  "Renseignez-vous sur place auprès de l'office de tourisme pour obtenir les plans, les circuits et les informations à jour.",
+  "Consultez les horaires des transports publics avant vos déplacements vers les environs, surtout le dimanche et en soirée.",
+  "Pour les paiements, vérifiez à l'avance les moyens acceptés par les commerces et prévoyez une solution de secours.",
+  "Si vous voyagez en famille ou avec des enfants, repérez à l'avance les espaces ouverts où vous pourrez souffler.",
+  "Laissez de la marge dans votre journée : une ville calme se visite mieux sans enchaînement serré.",
+  "Notez le numéro de votre hébergement et son adresse exacte avant de sortir, pour faciliter vos trajets de retour."
+ ],
+ "a_eviter": [
+  "Organiser votre journée sans vérifier les horaires d'ouverture, qui peuvent être plus restreints que dans une grande ville.",
+  "Compter sur des transports fréquents à toute heure sans avoir consulté les horaires locaux.",
+  "Négliger la préparation d'un programme pour une ville modeste, au risque de manquer des créneaux d'ouverture.",
+  "Réserver un hébergement sans vérifier son emplacement par rapport au centre et aux gares."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Bellinzona, je ne peux donc pas recommander une saison sur une base vérifiée. Consultez les données météo officielles pour les mois envisagés avant de réserver, et prévoyez des vêtements adaptés à des écarts de température possibles.",
+ "un_jour": [
+  "Matin : parcourez le centre à pied pour prendre la mesure de la ville et de son rythme.",
+  "Fin de matinée : arrêtez-vous dans un café ou un commerce local pour observer la vie quotidienne.",
+  "Midi : déjeunez dans un établissement repéré à l'avance ou choisi sur place, en vérifiant les horaires.",
+  "Après-midi : explorez à pied les quartiers que vous n'avez pas encore vus, sans itinéraire trop serré.",
+  "Soirée : rentrez tôt si les transports ou les commerces ferment tôt, en vérifiant les horaires à l'avance."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement, puis promenade à pied dans le centre et premier repérage des transports.",
+  "jour 2 : journée consacrée à la découverte de la ville, avec visite des lieux ouverts (à vérifier) et pause prolongée dans un lieu de votre choix.",
+  "jour 3 : sortie dans les environs si les transports le permettent, puis retour à l'hébergement en laissant une marge pour le départ."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime les villes à taille humaine, la marche et la découverte à son rythme.",
+ "date": "2026-12-18T21:32:46Z",
+ "modele": "claude-haiku-5-5"
+}

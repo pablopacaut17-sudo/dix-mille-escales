@@ -1,0 +1,42 @@
+{
+ "accroche": "Zheleznogorsk-Ilimskiy est une ville russe d'environ 28 000 habitants, où l'on trouve plusieurs musées, des mémoriaux et des espaces verts. C'est une étape pour qui souhaite découvrir une ville russe moyenne, loin des grands circuits.",
+ "pourquoi": [
+  "La ville compte plusieurs mémoriaux et monuments, dont un monument aux partisans d'Ilim et une stèle du combinat KGOK, qui permettent de comprendre son histoire locale.",
+  "Le musée d'histoire locale (Краеведческий музей) donne un aperçu du passé de la région, et le musée portant le nom de M.K. Yangel offre un second regard sur son histoire.",
+  "Les parcs Лесная сказка et la base de ski Лыжная база offrent des espaces de promenade et d'activités de plein air.",
+  "La restauration est variée, des sushis aux pizzas, en passant par une cantine à cuisine régionale et un pub.",
+  "La taille modeste de la ville rend les déplacements simples et permet de voir l'essentiel en peu de temps."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en cyrillique : notez-les ou montrez-les écrits en cyrillique à un chauffeur de taxi ou à un passant pour vous faire comprendre.",
+  "Les faits dont je dispose ne donnent ni horaires ni tarifs : vérifiez-les sur place ou auprès de l'établissement avant de vous déplacer, surtout pour les musées et la base de ski.",
+  "Le musée Yangel et le Краеведческий музей se visitent bien dans la même journée, car ils offrent deux angles complémentaires sur la ville.",
+  "Pour la cuisine régionale, la 6-я столовая est la cantine la plus directement signalée comme telle ; c'est une bonne option pour un déjeuner simple.",
+  "Pour un repas plus léger ou un moment au calme, les cafés Минутка et Социальный приют sont des options à considérer.",
+  "Pour une soirée, le pub Разливное пиво et le bar Каспий sont des lieux à privilégier.",
+  "Si vous aimez les sushis, Осако propose à la fois sushis et pizza, ce qui convient à un groupe aux goûts différents.",
+  "Prévoyez de régler vos repas en espèces si vous n'êtes pas certain des moyens de paiement acceptés : cette information ne figure pas dans les faits, il vaut donc mieux la vérifier."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et des parcs, dont les faits ne précisent rien.",
+  "Confondre les deux entrées « Мемориал » et les deux « Столовая » de la liste : les faits ne donnent pas de détail permettant de les distinguer, donc renseignez-vous sur place.",
+  "Compter sur l'anglais ou le français dans les commerces et les restaurants : prévoyez une application de traduction ou quelques mots en russe.",
+  "Planifier tout votre séjour autour du ski ou des parcs sans vérifier leur fonctionnement selon la saison."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour la ville, je ne peux donc pas recommander une période précise. Consultez avant le départ les données météorologiques de Zheleznogorsk-Ilimskiy auprès d'une source fiable, et renseignez-vous sur l'ouverture des parcs et de la base de ski selon la saison.",
+ "un_jour": [
+  "Matin : visite du Краеведческий музей pour découvrir l'histoire locale.",
+  "Début d'après-midi : visite du Музей имени Янгеля, consacré à M.K. Yangel.",
+  "Milieu d'après-midi : recueillement devant le Памятник Илимским партизанам puis la Стелла КГОК.",
+  "Fin de journée : promenade au parc Лесная сказка.",
+  "Soirée : dîner à Руслан ou à Осако selon vos envies."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Краеведческий музей, après-midi au Музей имени Янгеля, puis visite du Памятник Илимским партизанам et de la Стелла КГОК.",
+  "jour 2 : promenade au parc Лесная сказка, puis découverte de la base de ski Лыжная база, en vérifiant au préalable son fonctionnement selon la saison ; déjeuner à la 6-я столовая.",
+  "jour 3 : journée libre entre les cafés Минутка et Социальный приют, le restaurant Пекин ou la Блинная, et une fin de séjour au pub Разливное пиво ou au bar Каспий."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire locale et de lieux de mémoire, qui aime découvrir une ville russe hors des circuits touristiques et qui accepte de s'orienter avec quelques mots de russe.",
+ "date": "2026-12-18T22:13:40Z",
+ "modele": "claude-haiku-5-5"
+}

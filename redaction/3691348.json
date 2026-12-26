@@ -1,0 +1,42 @@
+{
+ "accroche": "Tingo María est une ville péruvienne de 53 177 habitants, où l'on peut combiner un jardin botanique, deux points de vue et une cuisine régionale variée. Elle se prête à un séjour simple, à pied et à rythme tranquille.",
+ "pourquoi": [
+  "Le Jardín Botanico est listé comme site à voir, ce qui en fait une étape naturelle pour une première découverte de la ville.",
+  "Le Mirador Jacintillo offre un belvédère pour prendre du recul sur les environs.",
+  "La Bella Durmiente est un sommet à inscrire dans un programme de randonnée ou de promenade.",
+  "La liste de restaurants est diversifiée : cuisine régionale, péruvienne, pizzas, poissons et fruits de mer, glaces et cafés.",
+  "Avec une population de 53 177 habitants, la ville reste à taille humaine pour s'y déplacer."
+ ],
+ "conseils": [
+  "Commencez la journée par le Jardín Botanico, avant la chaleur de la mi-journée si le temps le permet.",
+  "Pour une cuisine locale, le Restaurante Panchito Falcón est indiqué comme restaurant de cuisine régionale et péruvienne.",
+  "Si vous aimez les produits de la mer, la Cevicheria Puerto Callao est référencée pour le poisson et les fruits de mer.",
+  "Pour une pause sucrée, la Heladeria ROTSI propose des glaces, et le Vero's ou la Panadería y café sont des cafés à considérer.",
+  "Pour manger vite, les Polleria roma et Polleria ruben sont identifiées comme restauration rapide.",
+  "Les fiches fournies ne donnent ni horaires ni adresses : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Le PASONKI TINGO MARIA combine régionale, pizza et café, pratique si les membres du groupe ont des envies différentes.",
+  "Pour un repas végétarien, un restaurant nommé « vegetariano » figure dans la liste, mais il apparaît deux fois : vérifiez l'adresse exacte avant de partir."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des sites, qui ne figurent pas dans les données disponibles.",
+  "Vous fier au seul nom d'un restaurant : les indications de type (café, pizza, poisson) sont plus utiles pour choisir.",
+  "Vous rendre dans un restaurant « vegetariano » sans confirmer lequel, puisque le nom apparaît deux fois.",
+  "Organiser une sortie en plein air sans consulter la météo actuelle, faute de données climatiques dans les faits fournis."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Tingo María, il est donc impossible de recommander une saison précise sur cette seule base. Consultez avant votre départ une source météorologique fiable pour la période envisagée, en particulier si vous prévoyez de monter au Mirador Jacintillo ou à La Bella Durmiente.",
+ "un_jour": [
+  "Matin : visite du Jardín Botanico, site à voir de la ville.",
+  "Midi : déjeuner au Restaurante Panchito Falcón, cuisine régionale et péruvienne.",
+  "Après-midi : montée jusqu'au Mirador Jacintillo pour profiter du belvédère.",
+  "Fin de journée : pause à la Heladeria ROTSI ou au Vero's pour un café ou une glace.",
+  "Soir : dîner à la Cevicheria Puerto Callao si vous souhaitez goûter poisson et fruits de mer."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du Jardín Botanico le matin, puis déjeuner au Restaurante Panchito Falcón et temps libre en ville, avec un café à la Panadería y café.",
+  "Jour 2 : visite du Mirador Jacintillo, déjeuner au Recreo Alaska (cuisine régionale), puis après-midi libre pour goûter une glace à la Heladeria ROTSI.",
+  "Jour 3 : ascension vers La Bella Durmiente si les conditions le permettent, puis dîner au Rancho Grande ou à La Finca Sevillano selon vos envies, avant votre départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux qui aiment les jardins, les points de vue et la cuisine locale, et qui sont prêts à s'informer eux-mêmes sur les horaires et la météo.",
+ "date": "2026-12-18T21:16:54Z",
+ "modele": "claude-haiku-5-5"
+}

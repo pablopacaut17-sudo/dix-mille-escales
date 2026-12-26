@@ -1,0 +1,39 @@
+{
+ "accroche": "El Hermel est une ville libanaise d'environ 22 250 habitants, à découvrir à un rythme tranquille, loin des grands axes touristiques. Les informations vérifiées sur la ville sont peu nombreuses, et ce guide s'en tient strictement à ce qu'elles permettent d'affirmer.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 22 250 habitants, où l'on peut se déplacer sans se perdre dans l'anonymat d'une grande métropole.",
+  "Une occasion de découvrir le Liban hors des itinéraires les plus fréquentés.",
+  "Des adresses variées, de la restauration rapide au restaurant en passant par le café, pour rythmer une journée sur place.",
+  "Un bon point de départ pour observer la vie quotidienne d'une ville libanaise de taille modeste."
+ ],
+ "conseils": [
+  "Les informations disponibles ne précisent ni adresses détaillées ni horaires d'ouverture : renseignez-vous sur place ou par téléphone avant de vous déplacer.",
+  "Pour un repas rapide, le restaurant Ya Hala se prête à une pause sans cérémonie entre deux visites.",
+  "Le Studio 57 est une bonne option si vous souhaitez un repas assis, plus posé, en fin de journée.",
+  "Le Café Passion convient à une pause au milieu de la journée, pour souffler et observer la ville.",
+  "Dans une ville de cette taille, les recommandations des habitants sont souvent les plus utiles : n'hésitez pas à leur demander leurs adresses favorites.",
+  "Les prix et les modes de paiement n'étant pas documentés ici, prévoyez de quoi payer en espèces et comparez sur place.",
+  "Gardez une marge de temps : sans programme détaillé, la journée se construit au fil des rencontres et des découvertes."
+ ],
+ "a_eviter": [
+  "Compter sur une liste complète de sites à visiter : les faits vérifiés ne mentionnent ni monuments ni musées.",
+  "Supposer des horaires d'ouverture : ils ne sont pas connus ici et peuvent varier d'un jour à l'autre.",
+  "Arriver sans plan pour les repas : avec seulement trois adresses recensées, mieux vaut en repérer une à l'avance.",
+  "Confondre restauration rapide et restaurant : cette différence change le temps qu'il faut prévoir pour chaque repas."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, je ne peux pas recommander de saison en m'appuyant sur des données vérifiées. Avant de organiser votre déplacement, consultez des relevés météo récents pour la région et adaptez votre programme à la période choisie.",
+ "un_jour": [
+  "Matin : une pause au Café Passion pour prendre le rythme de la ville.",
+  "Midi : déjeuner rapide au restaurant Ya Hala.",
+  "Après-midi : promenade à pied dans la ville, à votre rythme, en profitant de sa taille modeste.",
+  "Soir : dîner au Studio 57."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis première découverte de la ville et une pause au Café Passion pour repérer les lieux.",
+  "Jour 2 : journée de déambulation à pied, déjeuner rapide au restaurant Ya Hala, puis dîner au Studio 57.",
+  "Jour 3 : retour à l'adresse qui vous aura le plus plu pour un dernier repas, flânerie libre et préparation du départ."
+ ],
+ "pour_qui": "Ce voyage s'adressera surtout au voyageur curieux, qui aime flâner dans une petite ville libanaise et accepte de construire sa journée sur place faute d'informations détaillées.",
+ "date": "2026-12-18T22:45:13Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Portsmouth, ville de plus de 200 000 habitants, concentre dans un espace réduit des musées maritimes, des navires historiques, des églises et un aquarium. Elle se prête aussi bien à une journée d'escale qu'à un séjour de trois jours.",
+ "pourquoi": [
+  "Le patrimoine naval y est dense : le Royal Navy Submarine Museum, le Mary Rose Museum, HMS Victory, HMS Warrior et le Portsmouth Historic Dockyard figurent parmi les lieux à voir.",
+  "Les mémoriaux de navires, comme HMS Victoria, HMS Centurion ou le H.M.S Aboukir Memorial, rappellent une mémoire maritime encore présente dans la ville.",
+  "Le WW1 Remembrance Centre et le D-Day Museum offrent deux approches historiques complémentaires du XXe siècle.",
+  "La Spinnaker Tower, le Blue Reef Aquarium et le Southsea Model Village permettent d'alterner les visites sérieuses avec des pauses plus légères.",
+  "Les églises sont nombreuses, de la Cathedral Church of St Thomas of Canterbury à la Royal Garrison Church, et s'intègrent facilement à un parcours entre les musées."
+ ],
+ "conseils": [
+  "Réservez une demi-journée au moins pour le Portsmouth Historic Dockyard, car HMS Victory et HMS Warrior méritent chacun du temps.",
+  "La Spinnaker Tower est un bon point de repère pour se situer dans la ville, et une pause adaptée en milieu de visite.",
+  "Pour une pause au pub, The John Jacques, The Isambard Kingdom Brunel, The Sir Alec Rose et Still and West sont cités dans les adresses retenues.",
+  "Pour le café du matin, Mumms Cafe propose petit-déjeuner et sandwichs, tandis que Broadway Coffee Roasters, Hunter Gatherer et T & Thistle servent du café.",
+  "Pour changer de la cuisine britannique, Steki propose de la cuisine grecque et Banana Tree des plats indonésiens, vietnamiens, malaisiens et thaïs.",
+  "Si vous visitez Gosport, le Gosport Museum et le Gosport Ferry Pier forment une excursion à part entière, à prévoir dans votre emploi du temps.",
+  "Les châteaux de Southsea et de Portchester complètent bien les visites maritimes et militaires.",
+  "Les horaires et tarifs ne figurent pas dans les informations disponibles : vérifiez-les auprès de chaque lieu avant de partir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste compte plus de quarante lieux, dont plusieurs demandent du temps.",
+  "Partir sans vérifier les horaires d'ouverture et les tarifs, que ces informations ne permettent pas de connaître.",
+  "Se contenter des chaînes de restauration rapide comme Subway, McDonald's ou Wimpy alors que pubs, cafés et restaurants variés sont également cités.",
+  "Aborder les mémoriaux de navires comme de simples curiosités : ce sont des lieux de recueillement.",
+  "Oublier Gosport en pensant que tous les sites se trouvent au même endroit."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Portsmouth, et il n'est donc pas possible de recommander une saison à partir de ces données. Les sites en plein air, comme la Spinnaker Tower ou les navires historiques, gagnent à être vérifiés pour leurs conditions de visite avant le départ.",
+ "un_jour": [
+  "Matin : visite du Portsmouth Historic Dockyard, avec HMS Victory et HMS Warrior.",
+  "Midi : déjeuner au pub The John Jacques ou à la Farm Kitchen.",
+  "Début d'après-midi : Mary Rose Museum, puis le WW1 Remembrance Centre.",
+  "Fin d'après-midi : Spinnaker Tower pour un point de vue sur la ville.",
+  "Soirée : passage par la Royal Garrison Church ou la Cathedral Church of St Thomas of Canterbury avant le dîner chez Steki ou Banana Tree."
+ ],
+ "trois_jours": [
+  "jour 1 : Portsmouth Historic Dockyard (HMS Victory, HMS Warrior), puis Mary Rose Museum et déjeuner au pub The Isambard Kingdom Brunel.",
+  "jour 2 : Southsea avec le Château de Southsea, le D-Day Museum, le Southsea Model Village et l'Eastney Beam Engine House, puis un café à T & Thistle.",
+  "jour 3 : Spinnaker Tower et Blue Reef Aquarium le matin, Charles Dickens Birthplace Museum et Aspex l'après-midi, avant de finir par Gosport Museum et le Gosport Ferry Pier si le temps le permet."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire navale et militaire, qui aime alterner musées, églises et pauses dans les pubs et les cafés.",
+ "date": "2026-12-18T20:22:31Z",
+ "modele": "claude-haiku-5-5"
+}

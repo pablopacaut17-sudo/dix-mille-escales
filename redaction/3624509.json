@@ -1,0 +1,43 @@
+{
+ "accroche": "Calle Blancos, ville de 20 710 habitants fondée le 6 août 1891, rassemble une belle série de musées et plusieurs parcs à visiter à un rythme tranquille. Entre collections d'or et de jade précolombiens, musée d'histoire nationale et places ombragées, de quoi remplir plusieurs journées.",
+ "pourquoi": [
+  "Une concentration de musées aux thèmes variés, de l'histoire nationale à l'archéologie précolombienne, en passant par les insectes et la philatélie.",
+  "Une cuisine diversifiée, régionale, japonaise, italienne ou asiatique, avec des cafés et des glaces pour les pauses.",
+  "Plusieurs parcs et places, comme le Parque Nacional ou le Parque La Democracia, pour souffler entre deux visites.",
+  "Des températures maximales moyennes stables, entre 22 et 25 °C toute l'année.",
+  "Un niveau de prix d'environ 77 % de celui de la France, selon l'indicateur disponible."
+ ],
+ "conseils": [
+  "Vérifiez l'emplacement exact de chaque lieu avant de partir : plusieurs fiches citent San José, et les adresses ne figurent pas dans les données, donc contrôlez-les sur une carte.",
+  "Les horaires et tarifs des musées ne sont pas précisés ici : confirmez-les directement auprès de chaque établissement avant de planifier.",
+  "Regroupez les deux musées consacrés aux cultures précolombiennes, le Museo del Oro Precolombino et le Museo del Jade y la Cultura Precolombina, pour en tirer une lecture cohérente.",
+  "Visitez les musées le matin : de mai à novembre, les cumuls de pluie dépassent 200 mm par mois, et la fin de journée est plus exposée aux averses.",
+  "Gardez un imperméable léger dans votre sac pendant la saison humide, qui s'étend de mai à novembre.",
+  "Pour un déjeuner régional, La Casona de Laly et Manda La Parada proposent une cuisine locale ; Restaurante Orien-Te y Soda Esquinita combine plats typiques et cuisine asiatique.",
+  "Les glaces de Pops et les yaourts glacés de Moyo Yogurt conviennent bien aux pauses dans les parcs.",
+  "Répartissez les quatorze lieux répertoriés sur au moins deux jours pour éviter la fatigue et garder du temps pour les parcs.",
+  "Les parcs servent de respiration naturelle entre deux musées : prévoyez-y une pause plutôt que de tout enchaîner."
+ ],
+ "a_eviter": [
+  "Supposer que tous les lieux se trouvent dans le même secteur : les données mentionnent San José pour certains, il faut donc vérifier les trajets.",
+  "Planifier toutes les visites extérieures en pleine saison des pluies, de mai à novembre.",
+  "Enchaîner l'ensemble des musées en une seule journée, ce qui rend la visite fatigante.",
+  "Compter sur des horaires ou des tarifs précis sans les avoir confirmés, car ils ne figurent pas dans les informations vérifiées.",
+  "Ne chercher que les enseignes de restauration rapide : la ville offre aussi une cuisine régionale et des restaurants de fruits de mer."
+ ],
+ "quand_partir": "Les mois les plus secs vont de janvier à avril, février (70 mm) et mars (76 mm) étant les plus faibles en pluie. De mai à novembre, les précipitations dépassent 200 mm par mois, octobre étant le mois le plus arrosé avec 285 mm. Les températures maximales restent proches tout au long de l'année, entre 22 et 25 °C.",
+ "un_jour": [
+  "Matin : Museo Nacional de Costa Rica, puis Museo del Oro Precolombino.",
+  "Midi : déjeuner régional à La Casona de Laly.",
+  "Après-midi : Parque Central de San José, puis Museo del Jade y la Cultura Precolombina.",
+  "Fin de journée : pause au Parque John F. Kennedy ou au Parque España, avec une glace chez Pops."
+ ],
+ "trois_jours": [
+  "Jour 1 : Museo Histórico Dr. Rafael Ángel Calderón Guardia le matin, Museo Postal, Telegráfico y Filatélico l'après-midi, dîner à Manda La Parada.",
+  "Jour 2 : Museo del Oro Precolombino et Museo del Jade y la Cultura Precolombina, puis détente au Parque Nacional, dîner chez Matsuri pour la cuisine japonaise.",
+  "Jour 3 : Museo Integral de Cultura e Identidad Nacional y Centroamericana, Museo de Insectos, puis Parque Solón Núñez Frutos, Parque La Democracia et Plaza Cleto González Víquez, déjeuner à Restaurante Limoncello."
+ ],
+ "pour_qui": "Ce voyageur curieux d'histoire et d'archéologie, qui aime alterner visites de musées, pauses dans les parcs et repas variés, avec un budget mesuré.",
+ "date": "2026-12-09T23:38:54Z",
+ "modele": "claude-haiku-5-5"
+}

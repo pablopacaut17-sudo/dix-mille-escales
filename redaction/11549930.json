@@ -1,0 +1,45 @@
+{
+ "accroche": "Vicálvaro se découvre à pied, entre parcs, collines et mémorials dédiés à des explorateurs et à des poètes. C'est une étape plus discrète que la capitale, située dans la communauté de Madrid.",
+ "pourquoi": [
+  "Une concentration inattendue de mémorials : les navigateurs Juan Sebastián Elcano, Fernando de Magallanes, James Cook et Cristóbal Colón y côtoient des poètes comme Federico García Lorca, Miguel Hernández, Rafael Alberti ou Fernando Pessoa.",
+  "Des espaces verts nombreux, du Parque del Humedal au Parque Forestal Cerro Almodóvar, en passant par La Dehesa et le Parque lineal de la Luna.",
+  "Deux sommets accessibles, le Cerro Almodóvar et le Cerro del Olivar, qui offrent une belle balade en hauteur.",
+  "Un musée consacré au milieu naturel, le Naturalario del Humedal, qui prolonge la visite des parcs par une approche plus pédagogique.",
+  "Une restauration variée, de la cuisine vénézuélienne de Con Sazón à la cuisine chinoise d'O&OY, en passant par les ramens de Sapporo Ramen."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées, restaurants et bars ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer, surtout pour le Naturalario del Humedal.",
+  "Les mémorials et les parcs se relient à pied : prévoyez des chaussures confortables, car la ville se parcourt davantage en marchant qu'en transport.",
+  "En été, les températures maximales dépassent 34 °C en juillet et août : planifiez les sommets et les longues promenades tôt le matin ou en fin de journée.",
+  "Juillet et août sont presque secs (2 mm et 6 mm de pluie), donc inutile de prévoir un parapluie à ces dates, mais la protection solaire est indispensable.",
+  "Au printemps et à l'automne, emportez un imperméable : mars est le mois le plus arrosé, avec 103 mm de pluie réparties sur 12 jours.",
+  "Pour un repas rapide, Burger King, Domino's et Telepizza figurent dans la liste, mais Caserío Pipatune et La Taberna de Lezo offrent une option plus posée.",
+  "Les végétariens et végétaliens trouveront une adresse dédiée avec La Huella Vegana.",
+  "Pour un verre en soirée, Philo Birrobar, Cervecería Capricho et Maclaren's sont cités parmi les bars et pubs.",
+  "Les prix sont, en moyenne, environ 16 % inférieurs à ceux de la France (niveau d'environ 84 % du niveau français), ce qui rend les repas et les consommations assez abordables.",
+  "Les noms de lieux figurent en espagnol dans les données : notez-les tels quels pour les retrouver sur une carte ou les demander sur place."
+ ],
+ "a_eviter": [
+  "Visiter les sommets en plein été, à midi, quand les maximales avoisinent 35 °C.",
+  "Partir au printemps sans imperméable, en oubliant que mars et octobre sont parmi les mois les plus pluvieux.",
+  "Prévoir un musée ou un restaurant sans avoir vérifié ses horaires, les informations disponibles ne les précisant pas.",
+  "Tout vouloir voir en une journée : la liste compte une quinzaine de mémorials, en plus des parcs et des deux sommets.",
+  "Réduire la visite aux enseignes de restauration rapide, alors que la liste comprend aussi des restaurants, des bars et des pubs."
+ ],
+ "quand_partir": "Mai et juin offrent des températures maximales de 24,6 °C et 30,2 °C, avec des pluies modérées (43 mm et 30 mm). Juillet et août sont les mois les plus chauds (34,7 °C et 34,6 °C) mais presque secs, tandis que mars et octobre sont les plus arrosés. Janvier et décembre restent frais, avec des maximales autour de 10 à 11 °C.",
+ "un_jour": [
+  "Matin : visite du Naturalario del Humedal, puis promenade au Parque del Humedal.",
+  "Midi : déjeuner à La Taberna de Lezo ou au Caserío Pipatune.",
+  "Après-midi : montée au Cerro Almodóvar, puis détente au Parque Forestal Cerro Almodóvar.",
+  "Fin d'après-midi : marche le long du Paseo del Océano Atlántico, avec le mémorial à Juan Sebastián Elcano.",
+  "Soir : verre au Philo Birrobar ou au Maclaren's."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Naturalario del Humedal et au Parque del Humedal, puis parcours des mémorials de Juan Sebastián Elcano, Fernando de Magallanes, James Cook, David Livingstone, Cristóbal Colón et Marco Polo, en prenant le temps de flâner sur les paseos du Pacífico, de l'Atlantique et Mar del Norte.",
+  "jour 2 : découverte des mémorials littéraires de Charles Baudelaire, Kaviafis, Miguel Hernández, Rafael Alberti, García Lorca, Jose Hierro et Fernando Pessoa, complétée par le Monumento a Extremadura, le Monumento a Blas Infante et la plaque commémorative de la plantation d'arbres ; dîner à Con Sazón ou à O&OY.",
+  "jour 3 : journée nature avec l'ascension du Cerro del Olivar et du Cerro Almodóvar, puis les parcs Parque Savia Joven, Parque Forestal Cerro Almodóvar et La Dehesa, avant une dernière halte au Parque lineal de la Luna."
+ ],
+ "pour_qui": "Un voyageur curieux de nature urbaine et de mémoire maritime ou littéraire, qui aime marcher entre parcs, collines et mémorials à son propre rythme.",
+ "date": "2026-12-09T16:06:34Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Šeškinė, en Lituanie, compte environ 36 000 habitants et offre une belle densité de musées, des plus classiques aux plus inattendus. Entre collections d'art, mémoire de l'occupation et pauses café, la ville se prête aux journées tranquilles.",
+ "pourquoi": [
+  "La ville réunit des musées très variés : art, énergie et technique, histoire de la médecine, géologie et souvenirs historiques.",
+  "Les expositions consacrées à l'Holocauste et au Musée des occupations et des combats pour la liberté permettent d'approfondir l'histoire récente du pays.",
+  "Le Musée de l'énergie et de la technique et le Musée géologique de l'université conviendront à ceux qui aiment les sciences et les objets anciens.",
+  "La présence de nombreux cafés, notamment la chaîne Caffeine, rend les pauses entre deux visites faciles.",
+  "Selon l'indice fourni, les prix sont environ un quart plus bas qu'en France (0,757), ce qui allège le budget."
+ ],
+ "conseils": [
+  "Caffeine est présent à plusieurs reprises dans les adresses recensées : c'est un repère pratique pour une pause café dans la journée.",
+  "Pour la restauration, les adresses recensées sont surtout des pizzerias et des enseignes de restauration rapide ; Bonocosì, Family Pizza et Sushi Express offrent un peu de variété.",
+  "Les horaires des musées ne figurent pas dans les données : vérifiez-les avant de vous déplacer, surtout pour les petits musées universitaires.",
+  "Groupez les musées par thème pour économiser du temps : mémoire d'un côté, sciences et médecine de l'autre.",
+  "En hiver, les températures maximales restent négatives de décembre à février : prévoyez un manteau chaud, des gants et des chaussures imperméables.",
+  "Les précipitations sont présentes toute l'année, avec des totaux mensuels compris entre 43 et 100 mm : un parapluie ou un imperméable léger est utile en toutes saisons.",
+  "Les musées de la mémoire demandent du temps et de la concentration : espacez-les d'une pause pour ne pas saturer la journée.",
+  "Le Musée Pamėnkalnio vila et l'appartement-musée Beatričės namai sont des visites plus intimistes, à intégrer dans un itinéraire qui laisse de la place à la flânerie."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté, alors que les maximales restent sous zéro en janvier et février.",
+  "Entasser plusieurs musées dans la même demi-journée, en particulier les expositions historiques lourdes en contenu.",
+  "Se contenter de la restauration rapide pour tous les repas, faute de variété dans les adresses recensées.",
+  "Se présenter aux musées sans avoir vérifié leurs horaires, qui ne figurent pas dans les données disponibles.",
+  "Partir sans parapluie : la pluie tombe chaque mois, y compris en juillet, le mois le plus arrosé."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus doux, avec des maximales entre 21 et 23 °C environ, mais juillet est aussi le mois le plus pluvieux avec 100 mm. Mai et septembre offrent des températures agréables, autour de 17 à 18 °C, avec des précipitations modérées. Décembre à février sont très froids, avec des maximales négatives.",
+ "un_jour": [
+  "Commencez par la Nacionalinė dailės galerija pour une première immersion dans l'art lituanien.",
+  "Passez à la Prospekto Galerija, plus intimiste, pour une respiration entre deux visites plus denses.",
+  "Consacrez l'après-midi au Musée des occupations et des combats pour la liberté, puis à l'exposition sur l'Holocauste.",
+  "Terminez par une pause au Caffeine ou au Huracán Coffee pour digérer ces visites chargées."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la Nacionalinė dailės galerija, du Vytauto Kasiulio dailės muziejus et de la Prospekto Galerija, avec une pause dans l'un des cafés Caffeine.",
+  "jour 2 : consacrez la journée à la mémoire avec le Musée des occupations et des combats pour la liberté et l'exposition sur l'Holocauste, en les espaçant d'une pause déjeuner.",
+  "jour 3 : sciences et curiosités avec le Musée de l'énergie et de la technique, le Musée géologique de l'université, le Musée d'histoire de la médecine, puis le Pamėnkalnio vila et l'appartement-musée Beatričės namai si le temps le permet."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et d'histoire, qui apprécie les visites variées, les cafés et un budget modéré, et qui accepte un programme plutôt contemplatif.",
+ "date": "2026-12-09T16:01:15Z",
+ "modele": "claude-haiku-5-5"
+}

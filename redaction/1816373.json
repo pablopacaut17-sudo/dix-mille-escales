@@ -1,0 +1,41 @@
+{
+ "accroche": "Bijie est une ville chinoise d'environ 1,14 million d'habitants, où un sommet, des parcs, des musées et plusieurs lieux de mémoire se visitent facilement. Elle convient à un voyage lent, centré sur l'histoire locale et la vie urbaine.",
+ "pourquoi": [
+  "Le sommet 阳山 offre une destination de promenade en hauteur, à rythme libre.",
+  "Les lieux de mémoire 周素园故居 et 林青纪念馆 permettent d'approcher l'histoire locale à travers les personnes dont ils portent le nom.",
+  "L'ancien siège du 中华苏维埃人民共和国川滇黔省革命委员会 témoigne d'une période révolutionnaire, sur un site identifié comme musée.",
+  "Les parcs 人民公园 et 南山公园 se prêtent à une pause entre deux visites.",
+  "Les musées 毕节市博物馆 et 毕节市科学技术馆 permettent de compléter la découverte de la ville par une approche plus thématique."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent ici en caractères chinois : notez-les ou montrez-les écrits pour demander votre chemin ou prendre un taxi.",
+  "Une application de traduction avec reconnaissance de l'écriture aide beaucoup si les panneaux ne sont pas traduits.",
+  "Vérifiez les horaires d'ouverture et les conditions de visite de chaque site avant de partir, car ce guide ne les mentionne pas.",
+  "Renseignez-vous sur les moyens de paiement acceptés avant le départ, sans supposer qu'une carte étrangère sera acceptée partout.",
+  "Pour le sommet, prévoyez des chaussures adaptées à la montée et une réserve d'eau.",
+  "Les parcs urbains se fréquentent souvent en fin de journée : c'est un bon moment pour observer les habitants.",
+  "Accordez du temps aux musées et aux lieux de mémoire, surtout si vous souhaitez lire les textes d'explication.",
+  "Groupez les visites par secteur pour éviter les allers-retours inutiles dans la journée."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires ou à des tarifs non vérifiés et supposer qu'ils sont identiques partout.",
+  "Arriver sans avoir noté en chinois le nom des lieux à visiter.",
+  "Enchaîner tous les sites dans une seule journée, au risque de visiter chacun à la hâte.",
+  "Compter sur des panneaux en français ou en anglais sans les avoir vérifiés à l'avance."
+ ],
+ "quand_partir": "Les normales climatiques de Bijie ne figurent pas dans les faits vérifiés disponibles, ce guide ne propose donc pas de saison précise. Consultez un service météorologique avant le départ et adaptez le programme : sommet et parcs se visitent selon la météo, tandis que les musées offrent une alternative à l'intérieur.",
+ "un_jour": [
+  "Matin : montée au sommet 阳山 (Sommet).",
+  "Midi : pause au parc 人民公园 (Parc).",
+  "Après-midi : visite du 毕节市博物馆 (Musée).",
+  "Fin de journée : promenade au 南山公园 (Parc)."
+ ],
+ "trois_jours": [
+  "jour 1 : sommet 阳山 (Sommet) puis parc 南山公园 (Parc).",
+  "jour 2 : parc 人民公园 (Parc), 毕节市博物馆 (Musée) puis 毕节市科学技术馆 (Musée).",
+  "jour 3 : ancien siège du 中华苏维埃人民共和国川滇黔省革命委员会 (Musée), 周素园故居 (Mémorial) puis 林青纪念馆 (Musée)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de lieux de mémoire, qui apprécie musées et parcs, et qui accepte de se débrouiller sans guide ni traduction.",
+ "date": "2026-12-18T20:07:09Z",
+ "modele": "claude-haiku-5-5"
+}

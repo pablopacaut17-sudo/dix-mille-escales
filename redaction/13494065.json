@@ -1,0 +1,43 @@
+{
+ "accroche": "Khetsamsenok, ville de 38 204 habitants, se découvre à pied, entre parcs ombragés, petits restaurants et cafés de quartier. On y passe volontiers plus de temps à flâner qu'à se déplacer.",
+ "pourquoi": [
+  "Les parcs et jardins sont nombreux, du สวนวิภาภิรมณ์ au สวนญี่ปุ่N en passant par le Plaza Lagoon et le Saule pleureur, ce qui permet de varier les promenades.",
+  "La cuisine est variée : thaïlandaise, chinoise, japonaise, avec des izakayas, des restaurants de fruits de mer et de nombreux cafés.",
+  "Les lieux culturels ne manquent pas, avec le พิพิธภัณฑ์จันทรเกษม, le หอศิลป์แห่งชาติ et le หอนาฬิกา.",
+  "Les prix sont nettement plus bas qu'en France : selon l'indicateur fourni, le niveau des prix atteint environ 40 % de celui de la France.",
+  "Le climat est chaud toute l'année, avec une saison sèche bien marquée, ce qui rend les sorties en plein air agréables une grande partie de l'année."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en thaï, parfois accompagnés d'une transcription en anglais ou en français : notez-les avant de partir et montrez-les à un chauffeur ou à un serveur.",
+  "Les températures maximales dépassent 31 °C toute l'année : prévoyez une gourde, un chapeau et une protection solaire, et sortez tôt le matin ou en fin de journée.",
+  "Les parcs sont un bon refuge aux heures les plus chaudes, notamment le สวนสมเด็จย่า 90 et le สวนอินทมระ.",
+  "Pour un repas thaïlandais simple, le ข้าวขาหมู ต.รวมโชค, le ขาหมูรัชดา et le ก๋วยเตี๋ยวไก่ตุ๋น offrent une cuisine de quartier à petit prix.",
+  "Pour les fruits de mer, le Kuang Seafood est une adresse de la liste ; pour un dîner japonais, le Hinata et le Kyuka Izakaya sont cités.",
+  "Les cafés sont très nombreux : le Café Milieu, le do drip coffee, The Trade Cafe et le คาเฟ่ อเมซอน permettent de faire une pause entre deux visites.",
+  "Emportez un imperméable pliable ou un petit parapluie si vous voyagez entre mai et octobre, période où les pluies sont fréquentes.",
+  "Les horaires des restaurants et des lieux ne figurent pas dans les données disponibles : vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Voyager en pleine saison des pluies si vous comptez passer de longues heures en extérieur, surtout en septembre, mois le plus arrosé (338 mm).",
+  "Sortir en plein après-midi sans eau ni protection solaire, alors que les températures tournent autour de 31 à 34 °C.",
+  "Vous limiter aux enseignes internationales comme McDonald's, KFC ou The Pizza Company, alors que la cuisine locale est bien représentée.",
+  "Partir sans noter les noms des lieux en thaï : les panneaux et les adresses peuvent être difficiles à lire pour un visiteur non lecteur du thaï.",
+  "Prévoir un budget trop serré en vous fondant sur des prix français : le niveau général des prix est plus bas, mais variable selon les lieux."
+ ],
+ "quand_partir": "Les mois de décembre à février sont les plus secs, avec 12 à 54 mm de pluie et 2 à 8 jours de pluie par mois, pour des températures maximales d'environ 32 °C. Le pic de pluie se situe en septembre, avec 338 mm sur 28 jours. Mars et avril restent peu arrosés mais plus chauds, jusqu'à 34,3 °C en avril.",
+ "un_jour": [
+  "Matin : promenade au สวนวิภาภิรมณ์ puis au สวนสมเด็จย่า 90, avant que la chaleur ne monte.",
+  "Midi : déjeuner au ข้าวขาหมู ต.รวมโชค ou au ขาหมูรัชดา.",
+  "Après-midi : visite du พิพิธภัณฑ์จันทรเกษม, puis du หอศิลป์แห่งชาติ.",
+  "Fin d'après-midi : découverte du ประตูจันทร์ et du หอนาฬิกา, en profitant de la lumière douce.",
+  "Soir : dîner au Kuang Seafood ou au Hinata, suivi d'un dernier verre au Café Milieu."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et verdure. Matinée au สวนญี่ปุ่น, déjeuner au Plaza Lagoon, puis après-midi au Saule pleureur et au สวนอินทมระ. Dîner au Kyuka Izakaya.",
+  "Jour 2 : culture et monuments. Visite du พิพิธภัณฑ์จันทรเกษม, de la อาคารนิทรรศการและการศึกษา et du หอศิลป์แห่งชาติ. Fin de journée au ประตูจันทร์ et au หอนาฬิกา, puis dîner au Kuang Seafood.",
+  "Jour 3 : cuisine et cafés. Déjeuner au ก๋วยเตี๋ยวลาบเมือง กรุงเทพมหานคร, pause au do drip coffee ou au The Trade Cafe, soirée au Sky, avant de terminer par une visite du สนามมวยเวทีสถานีโทรทัศน์สีกองทัพบกช่อง 7."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans les parcs, manger à petit prix et prendre son temps dans les cafés entre deux visites.",
+ "date": "2026-12-09T15:37:59Z",
+ "modele": "claude-haiku-5-5"
+}

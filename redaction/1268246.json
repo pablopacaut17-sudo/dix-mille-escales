@@ -1,0 +1,40 @@
+{
+ "accroche": "Cumbum est une ville indienne d'environ 68 000 habitants, dont les faits disponibles décrivent peu la vie quotidienne et les lieux à découvrir. Ce guide se limite donc aux informations vérifiées : le climat, les prix et les rares adresses connues.",
+ "pourquoi": [
+  "Avec environ 68 000 habitants, Cumbum est une ville de taille modeste, loin des circuits touristiques les plus fréquentés, ce qui peut appeler un voyageur qui recherche la découverte.",
+  "Selon l'indice de prix fourni, les dépenses sur place seraient d'environ 30 % du niveau français, un budget sensiblement plus léger que chez nous.",
+  "Les mois de janvier et février sont les plus secs de l'année, avec environ 11 à 17 mm de pluie, ce qui permet de mieux organiser ses journées en extérieur.",
+  "Les températures maximales moyennes restent comprises entre 26 et 35 °C tout au long de l'année, sans véritable saison froide."
+ ],
+ "conseils": [
+  "Les faits disponibles ne citent qu'un seul établissement où se restaurer, « Hotel (Restaurant) », sans adresse ni horaires : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Prévoyez de l'eau et de quoi vous protéger du soleil, car les maximales moyennes dépassent 28 °C toute l'année et atteignent environ 34 °C en mars et avril.",
+  "Préférez les sorties matinales ou en fin de journée lorsque la chaleur est la plus forte, en particulier entre mars et avril.",
+  "Emportez un vêtement de pluie et un parapluie pour la période de mousson de fin d'année : octobre est le mois le plus arrosé, avec environ 252 mm.",
+  "Vérifiez à l'avance les moyens de transport et les conditions de réservation de votre hébergement, les faits ne décrivant pas l'offre locale.",
+  "Gardez de la monnaie locale en petites coupures, les prix étant nettement inférieurs à ceux de France.",
+  "Confirmez les informations pratiques (horaires, accès, disponibilité des services) auprès de sources récentes, car ce guide repose sur un nombre limité de données."
+ ],
+ "a_eviter": [
+  "Venir en octobre ou novembre sans prévoir la pluie, ces mois étant les plus arrosés de l'année avec plus de 180 mm.",
+  "Planifier vos déplacements en plein après-midi de mars ou avril, lorsque les températures moyennes atteignent 34 °C.",
+  "Compter sur une liste de sites touristiques : aucun lieu à visiter n'est mentionné dans les faits dont nous disposons.",
+  "Supposer que l'offre de restauration se limite aux grandes enseignes : la seule adresse connue est un hôtel-restaurant, et il faut vérifier ses horaires avant de vous y rendre."
+ ],
+ "quand_partir": "Les mois de janvier et février offrent le meilleur compromis, avec les précipitations les plus faibles (11 à 17 mm) et des maximales autour de 29 à 32 °C. Les mois de mars et avril sont les plus chauds, avec des maximales proches de 34 °C, tandis qu'octobre concentre les pluies les plus abondantes.",
+ "un_jour": [
+  "Matin : rejoindre l'Hotel (Restaurant) pour un petit-déjeuner, en vérifiant ses horaires d'ouverture à l'avance.",
+  "Fin de matinée : flâner dans la ville à pied pendant la relative fraîcheur, en restant attentif à la chaleur.",
+  "Déjeuner : reprendre des forces à l'Hotel (Restaurant), seul établissement de restauration cité dans les faits.",
+  "Après-midi : faire une pause à l'ombre, la chaleur étant à son maximum entre mars et avril.",
+  "Fin de journée : revenir vers l'hébergement avant la nuit, en vérifiant au préalable les conditions de transport."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et repérage du centre à pied, avec un repas à l'Hotel (Restaurant) si ses horaires le permettent.",
+  "Jour 2 : journée d'exploration libre de la ville, en privilégiant les heures matinales pour éviter la chaleur de l'après-midi.",
+  "Jour 3 : temps libre pour des rencontres locales ou des démarches pratiques, puis départ en fin de journée. Les faits ne citant pas d'autres lieux, ce programme reste volontairement souple."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur autonome, à l'aise pour improviser et se renseigner sur place, qui recherche une ville indienne peu touristique et un budget modéré.",
+ "date": "2026-12-09T11:01:28Z",
+ "modele": "claude-haiku-5-5"
+}

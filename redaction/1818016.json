@@ -1,0 +1,43 @@
+{
+ "accroche": "Anlu est une ville-district de la province du Hubei, en Chine, qui compte environ 71 000 habitants et dépend de la préfecture de Xiaogan. Entre son musée, ses parcs au bord de l'eau et ses mémoriaux, elle se découvre à pied, au rythme d'une ville à taille humaine.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 71 000 habitants, où l'on peut passer d'un lieu à l'autre sans se presser.",
+  "Une variété de parcs : un parc riverain (河滨公园), un jardin botanique (安陆德安植物公园) et une zone de zones humides classée parc national (湖北安陆府河国家湿地公园).",
+  "Des lieux de mémoire, comme les mémoriaux 古埠码头 et 樱桃古渡, à découvrir en fin de journée.",
+  "Une cuisine locale à petits prix : selon l'indice disponible, le niveau des prix est d'environ 0,6 fois celui de la France.",
+  "Des repères faciles pour les voyageurs, avec les enseignes KFC (肯德基) et McDonald's (麦当劳) présentes dans la ville."
+ ],
+ "conseils": [
+  "Notez les noms chinois des lieux et des restaurants (安陆市博物馆, 河滨公园, 九香轩…) et montrez-les à un chauffeur ou à un passant : c'est le moyen le plus sûr de vous faire comprendre.",
+  "Vérifiez sur place les horaires et les tarifs du musée et des parcs : ces informations ne sont pas disponibles dans nos données et peuvent changer.",
+  "Prévoyez un imperméable ou un parapluie en été : juin, juillet et août cumulent environ 510 mm de pluie.",
+  "Pour les journées les plus chaudes, faites les parcs tôt le matin ou en fin d'après-midi, quand les températures de juillet (environ 32 °C de maximale) sont plus supportables.",
+  "Pour un déjeuner rapide, les enseignes KFC et McDonald's sont des solutions simples, alors que les restaurants locaux comme 河西鳝鱼粉 ou 老乡村 permettent de goûter à la cuisine de la région.",
+  "Emportez de l'eau et un chapeau pour les longues marches entre les lieux, surtout les jours d'été.",
+  "Si vous voyagez en hiver, prévoyez des vêtements chauds : en janvier, la maximale moyenne est d'environ 7,7 °C.",
+  "Gardez quelques billets ou une petite réserve de monnaie pour les petits achats et les repas de quartier, plutôt que de compter sur un paiement sans contact."
+ ],
+ "a_eviter": [
+  "Visiter en juillet ou en août sans prévoir chaleur et pluie : les maximales dépassent 32 °C et les précipitations sont parmi les plus fortes de l'année.",
+  "Compter sur le français ou l'anglais : les panneaux et les menus sont en chinois, d'où l'intérêt de noter les noms en caractères.",
+  "Se fier uniquement aux noms français : les lieux sont repérés par leur nom chinois, plus fiable que les traductions.",
+  "Arriver en hiver sans vêtements chauds, car les températures de janvier et février restent fraîches.",
+  "Organiser la journée sans vérifier les horaires des musées et des parcs, dont nous ne disposons pas."
+ ],
+ "quand_partir": "Octobre est le mois le plus agréable, avec une maximale moyenne d'environ 23 °C et environ 67 mm de pluie. Avril, mai et septembre sont aussi envisageables, mais plus arrosés (122 mm en mai, 78 mm en septembre). Juin à août sont très chauds et pluvieux, tandis que décembre à février sont frais, avec des maximales entre environ 7 et 11 °C.",
+ "un_jour": [
+  "Matin : visite du musée 安陆市博物馆, pour une première approche de la ville.",
+  "Fin de matinée : promenade au parc riverain 河滨公园.",
+  "Déjeuner : 河西鳝鱼粉 ou 老乡村, deux restaurants locaux pour goûter la cuisine régionale.",
+  "Après-midi : découverte des mémoriaux 古埠码头 puis 樱桃古渡, au fil du fleuve.",
+  "Fin d'après-midi : balade dans le parc national de la zone humide 湖北安陆府河国家湿地公园, à l'heure où la chaleur baisse."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du musée 安陆市博物馆, promenade au parc riverain 河滨公园, puis découverte du mémorial 大转盘 en fin de journée. Dîner au restaurant 九香轩.",
+  "Jour 2 : matinée consacrée aux mémoriaux 古埠码头 et 樱桃古渡. Déjeuner au restaurant 老屋柴房, puis après-midi libre pour flâner et se reposer à l'ombre.",
+  "Jour 3 : visite du jardin botanique 安陆德安植物公园 le matin, puis la zone humide 湖北安陆府河国家湿地公园 l'après-midi. Déjeuner au restaurant 大食堂 avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime flâner dans une ville chinoise hors des grands circuits, goûter la cuisine locale à petit budget et prendre le temps dans les parcs et les lieux de mémoire.",
+ "date": "2026-12-09T10:51:26Z",
+ "modele": "claude-haiku-5-5"
+}

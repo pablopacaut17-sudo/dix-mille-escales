@@ -1,0 +1,41 @@
+{
+ "accroche": "Zarqān est une petite ville iranienne d'environ 32 000 habitants, qui se parcourt à pied au rythme d'une cité de taille modeste. On y trouve des parcs, un caravansérail et plusieurs adresses où s'arrêter pour boire un café ou manger.",
+ "pourquoi": [
+  "La ville est à taille humaine, avec environ 32 000 habitants, ce qui permet de circuler à pied entre les lieux à voir.",
+  "Plusieurs espaces verts, dont le parc Azadegan (پارک آزادگان), le parc Mehr (بوستان ترافیکی مهر) et le parc Ghadir (بوستان غدیر), offrent des pauses loin de la rue.",
+  "Le caravansérail Zakï Khani (کاروانسرای زکی خانی) est un site à voir au cœur de votre parcours.",
+  "Le Mémorial des martyrs inconnus (مقبره شهدای گمنام) est un lieu de recueillement qui mérite une visite attentive.",
+  "L'offre de cafés et de restaurants est variée, des enseignes de restauration rapide aux restaurants où l'on mange sur place."
+ ],
+ "conseils": [
+  "Les informations disponibles ne donnent pas les horaires d'ouverture : renseignez-vous sur place ou auprès de votre hébergement avant chaque visite, en particulier pour le caravansérail et le mémorial.",
+  "De juin à août, les températures maximales moyennes dépassent 35 °C : planifiez les promenades dans les parcs en fin de journée.",
+  "Regroupez la visite du caravansérail et la promenade dans les parcs pour limiter les trajets dans une ville où tout est assez proche.",
+  "Pour un café ou un thé entre deux visites, les cafés de la liste sont le choix le plus simple : Café Mohammadi (کافه محمدی), Café Shop Delan (کافی شاپ‌دلان) ou Café Restaurant Seif (کافه رستوران سیف).",
+  "Pour un repas traditionnel, Restaurant Bouryo (رستوران بوریو) et Kababi Mojtaba (کبابی مجتبی) figurent parmi les restaurants proposés.",
+  "Pour un repas rapide, la liste mentionne notamment Cafetime, Cactus (کاکتوس) et Fast Food Mohammadi (فست فود محمدی), qui servent pizzas, burgers et sandwichs.",
+  "L'indice de prix fourni est de 4,6 par rapport à la France : il donne un ordre de grandeur, mais demandez le prix avant de commander pour éviter les surprises.",
+  "Au mémorial, adoptez une tenue et une attitude sobres, comme dans tout lieu de recueillement."
+ ],
+ "a_eviter": [
+  "Sortir en plein midi entre juin et août, quand les températures maximales moyennes atteignent 35 à 37 °C.",
+  "Construire un programme serré sans marge : les horaires ne figurent pas dans les informations disponibles, et une fermeture peut bousculer votre journée.",
+  "Ne repérer qu'une seule adresse pour manger : mieux vaut connaître plusieurs options, cafés comme restaurants, selon l'heure et l'envie.",
+  "Venir en hiver sans prévoir la pluie et le froid : de novembre à mars, les pluies mensuelles vont de 44 à 57 mm et les maxima restent entre 9 et 16 °C."
+ ],
+ "quand_partir": "Les normales indiquent des maxima de 35 °C ou plus de juin à août, avec très peu de pluie, ce qui rend les journées chaudes. Le printemps (avril et mai, maxima de 21,5 à 28,5 °C) et l'automne (octobre, 25,1 °C pour 6 mm de pluie) offrent des températures plus douces pour marcher et visiter. De novembre à mars, les mois sont plus pluvieux (44 à 57 mm) et plus frais (maxima de 9 à 16 °C).",
+ "un_jour": [
+  "Matin : visite du Mémorial des martyrs inconnus (مقبره شهدای گمنام), lieu de recueillement.",
+  "Mi-journée : déjeuner au Restaurant Bouryo (رستوران بوریو) ou au Kababi Mojtaba (کبابی مجتبی).",
+  "Après-midi : visite du caravansérail Zakï Khani (کاروانسرای زکی خانی).",
+  "Fin de journée : promenade dans le parc Azadegan (پارک آزادگان) ou le parc Ghadir (بوستان غدیر), puis café au Café Mohammadi (کافه محمدی)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Mémorial des martyrs inconnus (مقبره شهدای گمنام), déjeuner au Restaurant Bouryo (رستوران بوریو), visite du caravansérail Zakï Khani (کاروانسرای زکی خانی) et café au Café Shop Delan (کافی شاپ‌دلان).",
+  "Jour 2 : promenade dans le parc Azadegan (پارک آزادگان), puis le parc Mehr (بوستان ترافیکی مهر) en fin de journée, avec un repas au Restaurant Café Seif (کافه رستوران سیف).",
+  "Jour 3 : découverte du parc Ghadir (بوستان غدیر) et des espaces verts de la ville (فضای سبز), déjeuner rapide chez Cactus (کاکتوس), puis retour au calme au Café Mohammadi (کافه محمدی)."
+ ],
+ "pour_qui": "Ce voyageur curieux, qui aime les villes à taille humaine, la marche sans programme serré et les découvertes simples, appréciera le plus Zarqān.",
+ "date": "2026-12-09T16:48:58Z",
+ "modele": "claude-haiku-5-5"
+}

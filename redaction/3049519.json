@@ -1,0 +1,45 @@
+{
+ "accroche": "Komárom, ville hongroise d'environ 19 000 habitants au bord du Danube, se découvre à pied entre forteresses, églises et mémoriaux. Ses lieux portent des noms en slovaque comme en hongrois, un détail qui dit déjà beaucoup de son histoire.",
+ "pourquoi": [
+  "Plusieurs ouvrages fortifiés se visitent, dont la Protiturecká pevnosť, la Nová pevnosť, la Monostori Erőd et le Régi sánc, dont il reste des ruines.",
+  "Le Duna, Hajók, mesterségek kiállítás et le Podunajské múzeum v Komárne permettent de relier la ville à son fleuve, à ses bateaux et à ses métiers.",
+  "De très nombreux mémoriaux jalonnent la ville, consacrés notamment à 1848, à la marine, à la Seconde Guerre mondiale et à des figures comme Béla Bartók, Mór Jókai ou Hans Selye.",
+  "Les édifices religieux sont variés, entre basilique Saint-André, églises évangélique et réformée, chapelles et Chrám Obetovania Panny Márie.",
+  "La restauration reste simple et accessible, entre pizzerias, cafés, pubs, cuisine régionale et lángos au Langoš korzo."
+ ],
+ "conseils": [
+  "Les lieux sont souvent indiqués en slovaque, en hongrois ou dans les deux langues : repérez à l'avance le nom que vous lirez sur votre plan pour ne pas vous perdre.",
+  "Les horaires et les tarifs des musées et sites ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès des établissements avant de vous déplacer.",
+  "Certains lieux sont classés à la fois comme musée et comme château, comme la Csillagerőd : confirmez sur place ce qui est réellement ouvert au public.",
+  "Les mémoriaux sont nombreux et souvent dispersés : regroupez-les par secteur plutôt que de les enchaîner au hasard.",
+  "Pour une pause rapide, le Langoš korzo sert du lángos et le Fresh Corner propose sandwichs, hot-dogs et pâtisseries.",
+  "Pour un repas plus posé, Hubert Varga et Csárda Szekeres proposent une cuisine régionale, et Klapka mêle cuisine slovaque et hongroise.",
+  "Zmrzlina Jadran est une bonne étape pour une glace entre deux visites.",
+  "Pour le café, Kávy sveta et Fajn shop café sont deux adresses répertoriées.",
+  "Pour la soirée, Harry's et Kamarum sont deux pubs répertoriés.",
+  "Les lieux de culte sont aussi des lieux de recueillement : évitez de les photographier ou de les visiter pendant un office, et adaptez votre tenue."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les mémoriaux et les forteresses demandent du temps, surtout si vous vous arrêtez pour lire les inscriptions.",
+  "Supposer que tous les sites sont accessibles : Kazamaták et Halfüstölő sont présentés comme des sites à voir, mais leurs conditions de visite ne sont pas précisées.",
+  "Ignorer la double présence de la Csillagerőd dans la liste et ne pas vérifier ce que vous visitez réellement.",
+  "Planifier sans vérifier les horaires, qui ne sont pas indiqués dans ces informations.",
+  "Négliger la langue : sans repère bilingue, il est facile de confondre les noms slovaques et hongrois des mêmes lieux."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent aucune normale climatique pour Komárom, je ne peux donc pas recommander une saison en m'appuyant sur des données. Avant de fixer vos dates, consultez des relevés météo récents pour la région et prévoyez des alternatives couvertes, comme les musées, les cafés et les restaurants, en cas de mauvais temps.",
+ "un_jour": [
+  "Matin : visitez la Protiturecká pevnosť, puis la Nová pevnosť, deux ouvrages fortifiés qui se prêtent à une découverte à pied.",
+  "Midi : déjeunez à Hubert Varga pour la cuisine régionale, ou à Klapka pour une cuisine slovaque et hongroise.",
+  "Après-midi : consacrez du temps au Podunajské múzeum v Komárne, puis au Duna, Hajók, mesterségek kiállítás.",
+  "Fin d'après-midi : parcourez le Régi sánc, les ruines de l'ancien rempart, et le site du Halfüstölő.",
+  "Soir : terminez la journée au Harry's ou au Kamarum."
+ ],
+ "trois_jours": [
+  "Jour 1 : les fortifications. Protiturecká pevnosť, Nová pevnosť, Monostori Erőd, Csillagerőd, puis Régi sánc. Dînez à Napoletana ou Grosso pizzeria.",
+  "Jour 2 : musées et édifices religieux. Podunajské múzeum v Komárne, Duna, Hajók, mesterségek kiállítás, Galéria Limes, Bazilika svätého Ondreja, Chrám Obetovania Panny Márie, puis les églises évangélique et réformée. Déjeuner à Csárda Szekeres, glace chez Zmrzlina Jadran.",
+  "Jour 3 : mémoire de la ville. Mémoriaux Béla Bartók, Mór Jókai, gen. György Klapka, Gen. Dr. Milan Rastislav Štefánik, Pamätník holokaustu, Tengerészeti emlékmű et Osloboditeľom, avec la visite des Kazamaták si l'accès est possible. Terminez au Kamarum ou au Harry's."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire militaire et de mémoire, qui aime marcher d'un site à l'autre et découvrir une ville à son rythme.",
+ "date": "2026-12-18T23:09:32Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Ann est une ville birmane d'environ 120 000 habitants, où le niveau des prix se situe autour de la moitié de celui de la France. Les données dont nous disposons sur elle sont limitées, et ce guide s'en tient à ce qui est vérifié.",
+ "pourquoi": [
+  "Le niveau des prix est nettement plus bas qu'en France (indicateur à 0,509 par rapport à la France), ce qui permet un budget modéré.",
+  "La ville compte environ 120 000 habitants, une taille qui laisse supposer une vie locale plus calme que dans les grandes métropoles du pays.",
+  "De novembre à avril, les pluies sont faibles, ce qui rend la période sèche favorable à la découverte à pied.",
+  "Un restaurant est signalé comme bonne adresse pour manger, point de départ utile pour découvrir la cuisine sur place."
+ ],
+ "conseils": [
+  "Prévoyez un budget raisonné : selon l'indicateur fourni, les prix sont environ deux fois moins élevés qu'en France.",
+  "Privilégiez la saison sèche, de novembre à avril, quand les précipitations mensuelles restent sous les 40 mm.",
+  "Emportez des vêtements légers et respirants : les températures maximales moyennes tournent autour de 28 à 34 °C toute l'année.",
+  "En avril, la chaleur est à son maximum (33,5 °C en moyenne) ; organisez vos sorties tôt le matin ou en fin de journée.",
+  "Évitez de planifier vos déplacements entre juin et octobre, période où les pluies deviennent abondantes, avec un pic à 492 mm en juillet.",
+  "Gardez toujours un imperméable ou un parapluie pendant la saison des pluies, même si les précipitations sont variables d'un jour à l'autre.",
+  "Notez à l'avance l'adresse du restaurant recommandé, car nous ne disposons pas d'autres adresses vérifiées pour vous orienter.",
+  "Vérifiez sur place les horaires d'ouverture et les conditions d'accès, qui ne figurent pas dans les informations disponibles."
+ ],
+ "a_eviter": [
+  "Voyager pendant la mousson de juin à octobre, lorsque les précipitations mensuelles dépassent 130 mm et atteignent 492 mm en juillet.",
+  "Sortir en milieu de journée en avril, mois le plus chaud avec une moyenne de 33,5 °C.",
+  "Compter sur une offre de restauration variée : une seule adresse est référencée dans nos faits.",
+  "Partir sans une tenue légère et un moyen de protection contre la pluie, quelle que soit la saison."
+ ],
+ "quand_partir": "La période la plus agréable s'étend de novembre à avril, avec des précipitations faibles (de 2 à 36 mm par mois) et des températures maximales moyennes entre 27 et 33 °C. Avril est le mois le plus chaud, tandis que février et décembre offrent les conditions les plus stables. De juin à octobre, les pluies s'intensifient nettement.",
+ "un_jour": [
+  "Matin : commencez tôt, avant la chaleur, par une promenade à pied dans la ville, si possible en saison sèche.",
+  "Midi : déjeunez au restaurant signalé comme « good restaurant » dans nos faits, en vérifiant ses horaires sur place.",
+  "Après-midi : gardez le temps libre pour une pause à l'ombre, la chaleur étant forte en journée.",
+  "Fin de journée : reprenez vos déplacements ou vos visites vers la fin de l'après-midi, lorsque la température baisse.",
+  "Remarque : les faits disponibles ne citent pas d'autres lieux précis, ce programme reste donc volontairement général."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et repérage à pied du centre, en profitant de la saison sèche.",
+  "Jour 2 : matinée de visite à pied en évitant la chaleur de midi, déjeuner au restaurant signalé, après-midi libre.",
+  "Jour 3 : journée de détente et de flânerie, avec retour au restaurant si vous souhaitez y goûter une seconde fois, avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux, au budget modéré, prêt à explorer une ville peu documentée et à s'orienter sur place.",
+ "date": "2026-12-19T03:45:34Z",
+ "modele": "claude-haiku-5-5"
+}

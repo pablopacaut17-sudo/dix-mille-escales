@@ -1,0 +1,41 @@
+{
+ "accroche": "Katālem va Sādāt Shahr, ville iranienne d'environ 20 700 habitants, se découvre d'abord à table, entre cafés, restaurants persans, pizzerias et glaciers. C'est une porte d'entrée idéale pour qui veut goûter le quotidien d'une ville de taille moyenne.",
+ "pourquoi": [
+  "Une offre de restauration variée pour une ville de cette taille : les données recensent une quinzaine d'adresses, des cafés-restaurants italiens aux restaurants persans, en passant par la restauration rapide.",
+  "Des cafés pour bien commencer la journée, comme le café de petit-déjeuner Mahina (کافه صبحانه ماهینا), ou le café Sofreh Khaneh Honarmandan (سفره خانه هنرمندان).",
+  "Des glaciers en nombre, bienvenus en été : de juin à septembre, la température maximale moyenne dépasse 24 °C.",
+  "Un contraste saisonnier net, entre des hivers frais et des étés chauds, qui rend chaque saison distincte."
+ ],
+ "conseils": [
+  "Les adresses sont classées par type (restaurant persan, pizzeria, glacier, restauration rapide, café) : choisissez selon l'envie du moment.",
+  "Les noms ne figurent qu'en écriture persane dans nos données : notez-les en persan ou montrez l'écriture à votre interlocuteur pour éviter les confusions.",
+  "Gardez les glaciers pour les après-midi chauds de juillet et août, où la température maximale moyenne atteint 26 à 27 °C.",
+  "Prévoyez un imperméable en automne : octobre est le mois le plus arrosé, avec 177 mm de pluie en moyenne.",
+  "Combinez les formules : un café pour le petit-déjeuner, un restaurant persan pour le déjeuner, une pizzeria ou un café-restaurant italien pour le dîner.",
+  "En hiver, de janvier à mars, les pluies sont fréquentes et les températures fraîches : emportez des vêtements chauds et imperméables.",
+  "Le restaurant de l'hôtel Kowsar (رستوران هتل کوثر) est une option pratique si vous cherchez un repas simple sans quitter votre lieu de séjour.",
+  "Vérifiez les horaires d'ouverture sur place : ils ne figurent pas dans nos données et peuvent varier."
+ ],
+ "a_eviter": [
+  "Ne pas arriver en automne sans équipement : de septembre à novembre, les précipitations atteignent au moins 118 mm par mois.",
+  "Ne pas compter sur des noms en français : les adresses ne sont données qu'en persan, il faut donc les repérer avec soin.",
+  "Ne pas programmer une sortie glacée en pleine chaleur sans prévoir d'ombre ou de pause, en août surtout.",
+  "Ne pas supposer que toutes les adresses se ressemblent : une pizzeria, un restaurant persan et un glacier n'offrent pas la même expérience.",
+  "Ne pas se fier à des horaires supposés : confirmez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Mai et juin sont les mois les plus doux, avec des maxima d'environ 21 à 24 °C et des pluies modérées (22 à 26 mm). Juillet et août sont chauds, avec des maxima de 26 à 27 °C, tandis que septembre à novembre est la période la plus pluvieuse. De décembre à mars, les températures maximales restent autour de 9 à 13 °C, avec des précipitations fréquentes.",
+ "un_jour": [
+  "Petit-déjeuner au café Mahina (کافه صبحانه ماهینا), pour commencer la journée sur place.",
+  "Déjeuner au restaurant persan Kalepazi Khomari (کله پزی خرمی).",
+  "Pause glacée à l'après-midi chez Vitamina (ویتامینه) ou chez Bastani Taha (بستنی طاها).",
+  "Dîner à la pizzeria Pazl (پیتزا پازل), ou au restaurant Ararat (رستوران آرارات) si vous préférez un repas plus long."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner au café Mahina (کافه صبحانه ماهینا), déjeuner au restaurant persan Kalepazi Khomari (کله پزی خرمی), dîner au café-restaurant italien Gosto (کافه رستوران ایتالیایی گستو).",
+  "Jour 2 : déjeuner au restaurant Ararat (رستوران آرارات), pause glacée chez Vitamina (ویتامینه), dîner au restaurant Akbar Jujeh (اکبر جوجه).",
+  "Jour 3 : déjeuner au restaurant Sheikh Zahed (شیخ زاهد), pause glacée chez Bastani Taha (بستنی طاها), dîner au restaurant Sarika (سریکا) avant de conclure au café Sofreh Khaneh Honarmandan (سفره خانه هنرمندان)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur gourmand et curieux, qui aime découvrir la vie locale à travers ses cafés, ses restaurants et ses glaciers.",
+ "date": "2026-12-09T23:38:49Z",
+ "modele": "claude-haiku-5-5"
+}

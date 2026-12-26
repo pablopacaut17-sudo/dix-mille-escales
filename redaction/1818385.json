@@ -1,0 +1,43 @@
+{
+ "accroche": "Wah Fu, c'est un quartier où les immeubles s'arrêtent au pied de collines boisées et où les sentiers mènent en quelques pas à des sommets, des baies et des belvédères. On y vient autant pour marcher que pour visiter des musées et s'arrêter dans des cafés calmes.",
+ "pourquoi": [
+  "Les sommets sont accessibles à pied : Lung Fu Shan, Mount Davis, Mount Kellett ou High West offrent chacun un point de vue différent.",
+  "Les baies se succèdent, de Sandy Bay à Telegraph Bay en passant par Waterfall Bay et Kellett Bay, pour une pause au bord de l'eau.",
+  "L'offre muséale est variée, du musée géologique Stephen Hui au Trick Eye Museum, en passant par la ferme de Pokfulam.",
+  "Les prix sont légèrement inférieurs à ceux de la France, selon l'indice fourni (0,925).",
+  "La cuisine locale est accessible, des wontons de Harbour Wonton aux nouilles de Chiu Fat Kee."
+ ],
+ "conseils": [
+  "Pour les sommets, prévoyez des chaussures fermées et de l'eau, car plusieurs itinéraires comportent de vrais sentiers.",
+  "Le belvédère The Peak Lions Viewpoint se combine facilement avec une visite de The Peak, les deux sites étant listés ensemble.",
+  "Les ruines du Pinewood Battery et de l'Artillery Observation Post se découvrent au fil des sentiers : gardez un itinéraire imprimé ou téléchargé, le réseau n'est pas toujours évident.",
+  "Le Victoria Road Sitting-out Area et le Choi Yuen Tei Community Place sont de bonnes pauses pour souffler entre deux randonnées.",
+  "Réservez les musées pour les journées humides : le Madame Tussauds, le Trick Eye Museum et le Monopoly Dreams Hong Kong sont des options à l'abri.",
+  "Le campus patrimonial de l'Academy for Performing Arts se visite comme un site à part, à intégrer à une promenade dans le quartier.",
+  "Pour un café entre deux balades, % Arabica et Africa Coffee & Tea sont les adresses citées.",
+  "La plupart des adresses de restauration citées sont des restaurations rapides : idéal pour manger vite après une randonnée."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans plan B : entre juin et septembre, les pluies cumulées dépassent 1 300 mm.",
+  "Sous-estimer la chaleur et l'humidité lors des montées, alors que les températures maximales dépassent 29 °C de juin à septembre.",
+  "Compter sur un repas élaboré sur place : l'offre citée est surtout rapide ou simple.",
+  "Oublier que plusieurs sites sont des ruines ou des sentiers peu aménagés, et vérifier son itinéraire avant de partir.",
+  "Se lancer vers une baie sans prévoir le chemin du retour."
+ ],
+ "quand_partir": "De décembre à février, les maximales tournent autour de 19 à 21 °C et les pluies restent faibles, décembre et janvier étant les mois les plus secs avec respectivement 22 mm et 15 mm. Octobre et novembre restent doux, avec des maximales de 27,9 °C puis 24,9 °C. De juin à septembre, les maximales dépassent 29 °C et les pluies sont abondantes, avec 22 à 28 jours de pluie par mois.",
+ "un_jour": [
+  "Matin : montée vers The Peak puis The Peak Lions Viewpoint, si le temps est dégagé.",
+  "Midi : déjeuner à Harbour Wonton ou chez Chiu Fat Kee.",
+  "Après-midi : randonnée vers Mount Davis ou Mount Kellett, avec un détour par Bennet's Hill ou Tin Wan Shan selon l'envie.",
+  "Fin d'après-midi : descente vers Sandy Bay ou Telegraph Bay pour voir la baie.",
+  "Soir : dîner aux sushis d'Uo-Show, ou pause dessert chez Yee Kee."
+ ],
+ "trois_jours": [
+  "jour 1 : sommets et belvédères, avec The Peak, The Peak Lions Viewpoint, Mount Davis et Mount Kellett, puis un café chez % Arabica.",
+  "jour 2 : journée musées, avec Madame Tussauds Hong Kong, le Trick Eye Museum, le musée géologique Stephen Hui, la ferme de Pokfulam et le Monopoly Dreams Hong Kong, idéale si la pluie s'invite.",
+  "jour 3 : baies et ruines, avec Sandy Bay, Telegraph Bay, Waterfall Bay, le Pinewood Battery, le Lugard Road Lookout et le Mt. High West Viewing Point, en finissant par un dîner chez Harbour Wonton."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner sentiers, baies et musées, et qui accepte de composer avec la chaleur et les pluies de l'été.",
+ "date": "2026-12-09T18:26:24Z",
+ "modele": "claude-haiku-5-5"
+}

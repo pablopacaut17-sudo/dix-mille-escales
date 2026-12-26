@@ -1,0 +1,43 @@
+{
+ "accroche": "Kirguli est une ville ouzbèke d'environ 20 000 habitants, fondée en 1961, où l'on se déplace facilement et où le budget reste modéré. Son mémorial et une scène de cafés et restaurants variée en font une étape simple et agréable.",
+ "pourquoi": [
+  "Kirguli est une ville à taille humaine, d'environ 20 459 habitants, fondée en 1961.",
+  "Le Памятник ФНПЗ (Mémorial) est le lieu de visite répertorié, et il mérite une visite pour lui-même.",
+  "Les adresses couvrent des registres très différents, de la restauration rapide (EVOS) à la Чайхана (Restaurant) en passant par les cafés.",
+  "Les prix y sont nettement plus bas qu'en France : le niveau mesuré est d'environ 38 % du niveau français, ce qui permet de manger souvent sans compter.",
+  "La ville se découvre à pied et au rythme des cafés, sans programme chargé."
+ ],
+ "conseils": [
+  "Le niveau de prix mesuré étant d'environ 38 % de celui de la France, prévoyez un budget repas confortable même en sortant souvent.",
+  "Les données disponibles sur la ville sont limitées : renseignez-vous sur place pour les horaires et l'accès au Mémorial avant de vous déplacer.",
+  "Pour une pause rapide, EVOS (Restauration rapide) est la option la plus simple ; pour un repas plus traditionnel, tournez-vous vers la Чайхана (Restaurant).",
+  "Le Plov center (Café) porte un nom qui renvoie directement au plov, plat emblématique de la cuisine ouzbèke : c'est un bon point de départ pour découvrir ce plat.",
+  "Ташкент (Café), Сокин (Café) et Мальвина (Café) se prêtent bien à une pause dans la journée entre deux visites.",
+  "Iltifot (Restaurant) et Mумтоз (Restaurant) sont adaptés à un dîner assis, plus posé que les cafés.",
+  "Титов (Pub) est le seul pub répertorié : il convient à une fin de journée plus animée.",
+  "Notez les noms en cyrillique avant de partir, car c'est sous cette forme que les lieux sont donnés ; la recherche sur une carte en sera plus facile.",
+  "Consultez la météo juste avant le départ : les chiffres ci-dessous sont des normales, pas des prévisions."
+ ],
+ "a_eviter": [
+  "Visiter en plein été sans prévoir la chaleur : en juillet, la température maximale moyenne atteint 38,1 °C.",
+  "Compter sur une offre culturelle très fournie : seul un lieu de visite est répertorié, il faut donc prévoir des temps libres.",
+  "Partir sans noter à l'avance les adresses de restaurants, car elles ne sont pas toutes proches les unes des autres dans les informations disponibles.",
+  "Négliger les pluies de mars et de novembre (environ 27 mm et 24 mm en moyenne) lors de l'organisation des sorties à pied.",
+  "Vous fier aux horaires sans les vérifier sur place, faute de données précises dans les faits connus."
+ ],
+ "quand_partir": "Septembre est le mois le plus favorable selon les normales : environ 30,8 °C en moyenne maximale pour seulement 4 mm de pluie, et octobre reste doux avec 22,3 °C. Juin à août dépassent 35 °C en moyenne maximale, ce qui rend les journées de marche difficiles, tandis que décembre à février sont frais, avec des maximales autour de 8 à 10 °C.",
+ "un_jour": [
+  "Matin : visite du Памятник ФНПЗ (Mémorial), le seul lieu de visite répertorié.",
+  "Déjeuner : repas traditionnel à la Чайхана (Restaurant), ou pause rapide chez EVOS (Restauration rapide) si le temps manque.",
+  "Après-midi : pause café chez Ташкент (Café) ou Сокин (Café), puis flânerie à pied dans la ville.",
+  "Soir : dîner à Iltifot (Restaurant) ou Mумтоз (Restaurant)."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Памятник ФНПЗ (Mémorial), puis déjeuner à la Чайхана (Restaurant) et fin d'après-midi au Plov center (Café) pour goûter un plat ouzbek.",
+  "jour 2 : parcours des cafés de la ville, avec Ташкент (Café), Сокин (Café) et Мальвина (Café) ; EVOS (Restauration rapide) convient pour un repas rapide entre deux arrêts.",
+  "jour 3 : dîner à Iltifot (Restaurant) ou Mумтоз (Restaurant), puis soirée à Титов (Pub) ; si le Mémorial vous a particulièrement marqué, c'est aussi le moment d'y revenir."
+ ],
+ "pour_qui": "Le voyageur curieux de villes ouzbèkes peu touristiques, à l'aise avec un programme simple, qui aime s'attabler dans des cafés et des restaurants locaux et qui recherche un budget modéré.",
+ "date": "2026-12-09T23:45:42Z",
+ "modele": "claude-haiku-5-5"
+}

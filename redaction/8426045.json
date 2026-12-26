@@ -1,0 +1,44 @@
+{
+ "accroche": "Le Śródmieście, « centre-ville » en polonais, correspond à l'ancienne ville de Gdańsk et concentre musées, églises et tables variées. On y passe d'un monument à l'autre en prenant le temps de regarder les façades et les ruelles.",
+ "pourquoi": [
+  "Le quartier correspond à l'ancienne ville, ce qui permet de tout parcourir à pied d'un édifice à l'autre.",
+  "Les musées y sont nombreux, du Musée Solidarnosc (Centre Européen de la Solidarité) au Narodowe Muzeum Morskie, en passant par le Muzeum II Wojny Światowej.",
+  "Les églises, comme la Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny ou la Bazylika Świętej Brygidy, jalonnent utilement la visite.",
+  "La cuisine polonaise se goûte dans des bars populaires comme le Bar Mleczny ou le Bar familijny, comme dans des restaurants régionaux.",
+  "Le Śródmieście offre aussi une approche de la mémoire maritime, avec le SS Sołdek et le Maszt z ORP « Bolko »."
+ ],
+ "conseils": [
+  "Selon l'indice fourni, les prix sont d'environ deux tiers du niveau français : le budget restauration et visites reste donc relativement modéré.",
+  "Les musées sont nombreux : répartissez-les sur plusieurs demi-journées plutôt que d'en enchaîner une dizaine dans la même journée.",
+  "Pour goûter les pierogi, Pierogarnia Mandu et Pierogania Stary Młyn sont cités parmi les adresses régionales et locales de la liste.",
+  "Pour une pause sucrée ou un café, Babette et Mąka i kawa sont des options décontractées.",
+  "Si l'ambre vous intéresse, le Muzeum Bursztynu et la galerie de la Międzynarodowe Stowarzyszenie Bursztynników sont deux arrêts logiques.",
+  "Les horaires d'ouverture des musées et églises ne figurent pas dans ces informations : vérifiez-les sur place ou auprès de chaque établissement avant de partir.",
+  "Pour une vue d'ensemble, l'AmberSky Gdańsk - Koło Widokowe permet de prendre de la hauteur sur la ville.",
+  "Prévoyez des couches légères et un imperméable, les précipitations sont présentes toute l'année.",
+  "Les familles peuvent ajouter la Galeria Starych Zabawek, consacrée aux vieux jouets, à leur programme."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les musées et églises méritent du temps, surtout les lieux liés à l'histoire du XXe siècle.",
+  "Passer sous silence la mémoire de la guerre : le Muzeum II Wojny Światowej et le monument « Tym, którzy nie wrócili z morza » en sont des témoignages directs.",
+  "Partir en juillet sans parapluie : c'est le mois le plus pluvieux de l'année d'après les normales fournies, avec environ 86 mm de pluie.",
+  "Vous fier à des horaires anciens : ceux-ci ne sont pas donnés ici et peuvent changer, vérifiez-les avant chaque visite.",
+  "Négliger les déjeuners simples : les bars de type milk-bar font partie de l'expérience locale et ne demandent pas de réservation."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes vont d'environ 14,6 à 21,3 °C, ce qui rend la marche dans les rues anciennes agréable. Juillet est le mois le plus arrosé (86 mm), tandis qu'avril est le plus sec (36 mm) mais encore frais (9,5 °C). En hiver, de décembre à février, les maximales restent autour de 1 à 3 °C.",
+ "un_jour": [
+  "Matin : Musée Solidarnosc (Centre Européen de la Solidarité), puis Muzeum II Wojny Światowej.",
+  "Midi : déjeuner au Bar Mleczny ou au Bar familijny pour une cuisine polonaise simple.",
+  "Après-midi : Ratusz Głównego Miasta, puis Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny.",
+  "Fin d'après-midi : Pomnik « Tym, którzy nie wrócili z morza ».",
+  "Soir : dîner à Pierogarnia Mandu ou à Motlava."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et mémoire. Musée Solidarnosc (Centre Européen de la Solidarité), Muzeum II Wojny Światowej, puis le monument « Tym, którzy nie wrócili z morza ». Dîner au Bar familijny.",
+  "Jour 2 : ville ancienne et églises. Ratusz Głównego Miasta, Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny, Bazylika Świętej Brygidy, Kościół pw. Świętej Barbary, Dom Uphagena, puis le Muzeum Bursztynu. Dîner à Piwnica Rajców.",
+  "Jour 3 : marine et art contemporain. Narodowe Muzeum Morskie, SS Sołdek, Maszt z ORP « Bolko », AmberSky Gdańsk - Koło Widokowe au crépuscule, puis Gdańska Galeria Guntera Grassa et Galeria Blik."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire du XXe siècle, qui aime alterner musées, églises et tables simples en marchant dans une vieille ville.",
+ "date": "2026-12-09T22:31:13Z",
+ "modele": "claude-haiku-5-5"
+}

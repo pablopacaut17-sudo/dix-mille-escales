@@ -1,0 +1,40 @@
+{
+ "accroche": "Ouro Preto a gardé l'allure d'une cité coloniale pavée, bâtie sur plusieurs collines aux pentes raides, dont les églises baroques témoignent de la richesse de l'or du XVIIIe siècle. Il suffit de flâner d'un point de vue à l'autre pour comprendre pourquoi l'UNESCO l'a inscrite au patrimoine mondial.",
+ "pourquoi": [
+  "Le centre historique, resté presque figé depuis l'abandon de l'exploitation de l'or, offre un ensemble urbain cohérent et rarement modifié.",
+  "Les églises baroques, dont plusieurs sont décorées par Aleijadinho, comme l'Igreja de São Francisco de Assis ou l'Igreja de Nossa Senhora do Carmo, se visitent à pied en quelques minutes d'écart.",
+  "Les nombreux belvédères répartis sur les collines, comme le Mirante das Lajes ou le Mirante do Morro São Sebastião, offrent des vues qui rythment la découverte de la ville.",
+  "Le niveau de prix y est, selon l'indicateur fourni, d'environ 0,6 fois celui de la France, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Prévoyez de bonnes chaussures : les rues sont pavées et les pentes sont relativement raides, la marche se fait à un rythme lent.",
+  "Commencez les visites par les églises du centre, puis descendez vers les musées pour répartir l'effort sur la journée.",
+  "Le Museu da Inconfidência et la Casa de Gonzaga figurent parmi les musées les plus complets de la liste, à intégrer tôt dans la journée.",
+  "Ne ratez pas les fontaines historiques, comme le Chafariz da Glória ou le Chafariz do Largo de Marília, qui jalonnent les rues et permettent de se repérer.",
+  "Pour la pause déjeuner, le Restaurante do Nazareno propose une cuisine brésilienne, et la Casa do Ouvidor une cuisine régionale.",
+  "Pour un café en fin de journée, le Café da Escadinha et le Cafe Cultural Ouro Preto sont des adresses simples et bien placées dans la ville.",
+  "Le Parque Municipal do Morro da Queimada, site archéologique, est une bonne option pour une matinée plus calme loin des rues du centre.",
+  "Pour les grandes marches vers les belvédères ou la cascade, prenez un peu d'eau et prévoyez de vous arrêter souvent aux points de vue."
+ ],
+ "a_eviter": [
+  "Sous-estimer les pentes : les collines rendent les trajets plus longs qu'ils n'en ont l'air sur un plan.",
+  "Venir en plein cœur de la saison des pluies sans plan B : décembre, janvier et novembre sont les mois les plus arrosés, avec plus de 190 mm de pluie chacun.",
+  "Vouloir tout voir en une seule journée : entre églises, musées, mines et belvédères, la ville mérite au moins deux à trois jours.",
+  "Compter uniquement sur les églises : plusieurs musées et sites de plein air, comme la Praça da Reitoria ou le Parabolóide Hiperbólico, complètent utilement la visite."
+ ],
+ "quand_partir": "Les mois de mai à août sont les plus secs, avec moins de 30 mm de pluie par mois et des températures maximales autour de 23 à 24 °C, ce qui rend la marche plus agréable. Septembre et octobre sont les plus chauds, avec des maximales proches de 28 à 28,5 °C, tandis que décembre est le mois le plus pluvieux, avec 264 mm en moyenne.",
+ "un_jour": [
+  "Matin : visite de l'Igreja de São Francisco de Assis puis de l'Igreja de Nossa Senhora do Carmo, en suivant le centre historique à pied.",
+  "Midi : déjeuner au Restaurante do Nazareno ou à la Casa do Ouvidor, deux adresses de cuisine brésilienne et régionale.",
+  "Après-midi : visite du Museu da Inconfidência, puis découverte des fontaines comme le Chafariz da Glória.",
+  "Fin de journée : montée jusqu'au Mirante das Lajes pour profiter de la vue sur les toits et les collines, suivie d'un café au Café da Escadinha."
+ ],
+ "trois_jours": [
+  "jour 1 : Centre historique. Visite des églises de São Francisco de Assis et de Nossa Senhora do Carmo, puis du Museu da Inconfidência. Déjeuner au Restaurante do Nazareno, fin de journée au Mirante das Lajes.",
+  "jour 2 : Mines et sciences. Visite de la Mina do Chico Rei et de la Mina do Palacio Velho, puis du Museu de Ciência e Técnica da Escola de Minas et du Parabolóide Hiperbólico. Dîner à la Casa do Ouvidor ou au Braúnas Restaurante & Pub.",
+  "jour 3 : Nature et belvédères. Matinée au Parque Municipal do Morro da Queimada, puis excursion vers la Cachoeira da Mentirosa. Retour par le Mirante do Morro São Sebastião et dernier café au Cafe Cultural Ouro Preto."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, d'architecture baroque et de patrimoine, qui aime marcher dans des rues anciennes et ne craint pas les pentes.",
+ "date": "2026-12-09T10:31:09Z",
+ "modele": "claude-haiku-5-5"
+}

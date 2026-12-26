@@ -1,0 +1,42 @@
+{
+ "accroche": "Hasaki se visite au fil des parcs de quartier, des promontoires sur le Pacifique et d'un grand nombre de stèles et monuments commémoratifs. C'est une ville qui se découvre à pied ou à vélo, à son propre rythme, avec de bonnes adresses à table.",
+ "pourquoi": [
+  "Le patrimoine commémoratif y est dense : la stèle consacrée à Ino Tadataka (伊能忠敬銚子測量記念碑), le lieu de naissance de Kunikida Doppo (国木田独歩生誕の地) ou encore le monument à Takehisa Yumeji (竹久夢二歌碑) permettent de suivre une histoire locale très riche.",
+  "Les musées tournés vers la production alimentaire, comme le musée de la sauce soja (しょうゆ味わい体験館) et les archives Higeta (ヒゲタ史料館), offrent une approche concrète du patrimoine de la ville.",
+  "Le littoral se prête aux balades, avec la promenade des falaises de Byobugaura (屏風ケ浦 遊歩道), le belvédère (展望塔) et le parc de Meotoga-hana (夫婦ヶ鼻公園).",
+  "L'aquarium 世界一ちっちゃな水族館, dont le nom revendique le titre de plus petit aquarium du monde, est une visite courte et originale.",
+  "Selon l'indice fourni, les prix sont d'environ 15 % inférieurs à ceux de la France, ce qui rend le séjour confortable sans effort de budget."
+ ],
+ "conseils": [
+  "Les lieux se concentrent surtout le long du littoral et dans les quartiers de parcs : prévoyez de vous déplacer à pied ou à vélo plutôt que de multiplier les trajets.",
+  "Le nombre de parcs de quartier (清川町第一公園, 本通公園, 末広町公園, etc.) en fait de bons points de pause entre deux visites.",
+  "Les noms des lieux sont en japonais : notez-les ou gardez-les en capture d'écran pour les montrer à un chauffeur de taxi ou à un passant.",
+  "Pour un repas simple et rapide, les enseignes comme McDonald's, Mos Burger ou Gusto sont présentes dans la ville, mais la cuisine locale mérite d'être essayée.",
+  "Pour les nouilles et le soba, comparez quelques adresses : 銚子麺屋 潮, そば富, 桔梗屋 et 清泉庵 figurent parmi les restaurants signalés.",
+  "Le pub 大衆酒場ドリーム propose poisson, fruits de mer et grillades, une bonne option pour un dîner plus animé.",
+  "Pour les musées, les horaires et tarifs ne figurent pas dans nos données : vérifiez-les sur place ou auprès de l'office de tourisme avant de programmer votre journée.",
+  "Le monument du point de départ de la piste cyclable du littoral Pacifique (太平洋岸自転車道起点モニュメント) est un bon prétexte pour louer un vélo et longer la côte."
+ ],
+ "a_eviter": [
+  "Ne pas oublier que de nombreux sites sont des mémoriaux : les stèles et monuments se visitent avec le calme et le respect qu'ils demandent.",
+  "Ne pas bâtir un programme serré autour des musées sans avoir confirmé leurs horaires, qui ne figurent pas dans nos données.",
+  "Éviter de venir en septembre ou octobre sans prévoir la pluie, ces mois affichant les cumuls les plus élevés (206 mm et 241 mm).",
+  "Ne pas réduire son séjour à une visite rapide : les parcs et le littoral se savourent mieux en prenant le temps.",
+  "Ne pas se contenter des enseignes de restauration rapide : plusieurs adresses de restaurants de nouilles et de cuisine locale sont signalées."
+ ],
+ "quand_partir": "Le printemps (avril et mai, avec des maximales de 16,8 °C à 20 °C et environ 132 à 145 mm de pluie) et la fin de l'automne (novembre, 17,8 °C et 118 mm) offrent des conditions agréables pour marcher le long du littoral. L'été est le plus chaud (27,4 °C en août) et juin reste très arrosé (182 mm), tandis que septembre et octobre sont les mois les plus pluvieux.",
+ "un_jour": [
+  "Matin : balade sur la promenade des falaises de Byobugaura (屏風ケ浦 遊歩道), puis arrêt au belvédère (展望塔).",
+  "Midi : déjeuner de soba au 桔梗屋 ou à そば富.",
+  "Après-midi : visite du musée de la sauce soja (しょうゆ味わい体験館) puis passage par l'aquarium 世界一ちっちゃな水族館.",
+  "Fin de journée : pause au parc 母子河童公園, avant un dîner au pub 大衆酒場ドリーム."
+ ],
+ "trois_jours": [
+  "Jour 1 : le littoral. Promenade sur les falaises de Byobugaura (屏風ケ浦 遊歩道), belvédère (展望塔), navire de belvédère はさき丸, puis parc 夫婦ヶ鼻公園 au coucher du soleil.",
+  "Jour 2 : mémoire et patrimoine. Monument à Ino Tadataka (伊能忠敬銚子測量記念碑), lieu de naissance de Kunikida Doppo (国木田独歩生誕の地), monument à Takehisa Yumeji (竹久夢二歌碑), ancien site du 旧陣屋跡, puis monument aux morts 忠霊塔.",
+  "Jour 3 : quartiers et gastronomie. Archives Higeta (ヒゲタ史料館), musée de la sauce soja (しょうゆ味わい体験館), parc 銚子マリーナ公園 et cour de Wosse 21 (ウォッセ21中庭), dîner au pub 大衆酒場ドリーム."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de patrimoine, qui aime les promenades tranquilles à pied ou à vélo et les découvertes gastronomiques sans chercher l'animation des grandes villes.",
+ "date": "2026-12-09T15:29:23Z",
+ "modele": "claude-haiku-5-5"
+}

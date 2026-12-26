@@ -1,0 +1,42 @@
+{
+ "accroche": "Sint-Andries, commune belge d'environ 19 300 habitants, rassemble dans un espace restreint églises, parcs, châteaux et lieux de mémoire. C'est une ville à parcourir sans hâte, en alternant visites de patrimoine et pauses dans la verdure.",
+ "pourquoi": [
+  "Les églises sont nombreuses et variées, de la Sint-Baafskerk à la Sint-Mauritiuskerk en passant par la Sint-Andreaskerk et la chapelle Vredeskapel.",
+  "Les parcs offrent des espaces de promenade, du Boeverbospark au Provinciedomein Tillegembos, en passant par le Graaf Visartpark.",
+  "La liste de lieux comprend une quantité notable de châteaux, dont le Kasteel Norenburg, le Kasteel van Tillegem et le Kasteel Bloemendale, ce qui permet de varier les centres d'intérêt au fil des journées.",
+  "Les lieux de mémoire, comme le Canadaplein ou le mémorial Paul Brulez, invitent à une lecture plus attentive de l'histoire locale.",
+  "La restauration est variée, avec des adresses régionales comme 't Friethuis Andries ou Réliva, mais aussi italiennes avec Bocca ou internationales avec Nomad."
+ ],
+ "conseils": [
+  "Les faits disponibles ne précisent ni les horaires ni les tarifs des lieux cités : vérifiez-les sur place ou auprès des gestionnaires avant de vous déplacer, notamment pour les châteaux et l'abbaye.",
+  "Prévoyez de regrouper vos visites par secteur, car les églises, les parcs et les châteaux sont dispersés sur le territoire communal.",
+  "Le Boeverbospark et le Provinciedomein Tillegembos se prêtent à une demi-journée de promenade, en complément des visites de patrimoine.",
+  "Pour un repas régional, 't Friethuis Andries propose aussi des petits-déjeuners, ce qui peut convenir à un départ matinal.",
+  "Si vous cherchez une pause plus calme, le Passeviet sert thé, petit-déjeuner et déjeuner, une option pratique entre deux visites.",
+  "Pour les amateurs de fruits de mer, Réliva est mentionné dans les faits comme restaurant régional spécialisé.",
+  "Les faits signalent deux lieux de restauration distincts sous le nom De Stoepa, l'un classé restaurant local, l'autre pub local : choisissez selon l'ambiance recherchée.",
+  "Le Waggelwaterpark constitue une option pour une visite en famille, à intégrer dans un programme de fin de journée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue et mérite une répartition sur plusieurs jours.",
+  "Se présenter aux châteaux ou à l'abbaye sans avoir vérifié les heures d'ouverture, les faits ne les mentionnant pas.",
+  "Négliger les parcs en pensant que la ville se résume à son patrimoine bâti.",
+  "Sous-estimer la diversité des adresses de restauration : mieux vaut réserver pour les repas du soir si vous voyagez en groupe."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Sint-Andries, il n'est donc pas possible de dégager une saison plus favorable à partir de ces seules données. Consultez les moyennes mensuelles d'une source météorologique avant de fixer vos dates, surtout si votre programme repose largement sur les parcs et les visites en extérieur.",
+ "un_jour": [
+  "Commencer par la Sint-Andreaskerk, puis la Sint-Baafskerk, pour une première lecture du patrimoine religieux de la commune.",
+  "Poursuivre vers la Smedenpoort, la porte de ville, avant de rejoindre les Godshuizen Van Der Meulen, ensembles d'habitations anciennes.",
+  "Déjeuner à 't Friethuis Andries, restaurant régional qui propose aussi burgers et friture.",
+  "Passer l'après-midi au Boeverbospark, puis, si le temps le permet, au Provinciedomein Tillegembos.",
+  "Terminer la journée à Bocca pour un dîner italien, ou à Nomad pour une cuisine internationale."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée consacrée aux églises Sint-Andreaskerk, Sint-Baafskerk et Sint-Mauritiuskerk, puis visite de la Smedenpoort et déjeuner au Passeviet ; après-midi au Canadaplein et au mémorial Paul Brulez, dîner à Réliva.",
+  "jour 2 : visite de la Sint-Godelieveabdij, puis promenade au Boeverbospark et au Provinciedomein Tillegembos ; déjeuner à 't Friethuis Andries, après-midi consacrée aux châteaux Kasteel Norenburg et Kasteel van Tillegem, dîner à De Stoepa.",
+  "jour 3 : découverte du Natuurcentrum et du Cozmix, puis détente au Graaf Visartpark ; déjeuner à Panos ou Lunch Time, après-midi au Waggelwaterpark, dîner à Bocca ou Nomad."
+ ],
+ "pour_qui": "Ce programme convient surtout aux voyageurs curieux de patrimoine religieux et de châteaux, qui apprécient aussi les promenades dans les parcs et les découvertes à leur rythme.",
+ "date": "2026-12-18T23:05:29Z",
+ "modele": "claude-haiku-5-5"
+}

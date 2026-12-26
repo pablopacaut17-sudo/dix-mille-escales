@@ -1,0 +1,41 @@
+{
+ "accroche": "San Pedro, ville de 27 477 habitants au Costa Rica, rassemble neuf musées, plusieurs parcs et une cuisine variée, des tables régionales aux restaurants asiatiques et italiens. On la découvre à pied, au rythme des visites et des pauses dans les cafés.",
+ "pourquoi": [
+  "Les musées couvrent des sujets très différents, de l'orfèvrerie précolombienne (Museo del Oro Precolombino) à l'art et au design contemporains (Museo de Arte y Diseño Contemporáneo), en passant par les insectes (Museo de Insectos).",
+  "Les parcs et places offrent des pauses agréables entre deux visites, comme le Parque España, le Parque de La Paz ou la Plaza Cleto González Víquez.",
+  "La scène culinaire est diversifiée : cuisine régionale, pizzas, dumplings, grillades et cafés de quartier se côtoient dans la liste de restaurants.",
+  "Les prix sont plus bas qu'en France : l'indice fourni place le niveau général à 0,771 fois celui de la France, soit environ 23 % de moins.",
+  "Le climat reste doux toute l'année, avec des températures maximales mensuelles moyennes entre 22 et 25 °C."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées et restaurants ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, en particulier pour les établissements les plus éloignés du centre.",
+  "Regroupez vos visites par secteur plutôt que de traverser la ville plusieurs fois dans la journée.",
+  "Certaines adresses de la liste sont marquées « San José » (par exemple Comida Callejera XL), et non San Pedro : vérifiez la localisation avant de prévoir votre trajet.",
+  "Pour une pause café, La Mancha, Incluyeme et L'incontro Caffe proposent aussi des sandwichs, pratiques pour un déjeuner léger entre deux musées.",
+  "Pour goûter la cuisine régionale, La Casona de Laly, Manda La Parada et Restaurante Orien-Te y Soda Esquinita (comida típica) figurent parmi les adresses citées.",
+  "Pour les amateurs d'Asie, House of Dumplings, Restaurante Bai Ji et Enping sont des adresses chinoises ou asiatiques de la liste.",
+  "Pour une pizza ou des fruits de mer, Restaurante Limoncello et IL Pomodoro sont tous deux italiens, Limoncello proposant aussi des fruits de mer.",
+  "Emportez un imperméable ou un parapluie de mai à novembre, période où les précipitations dépassent 200 mm par mois, et gardez un plan intérieur pour les jours de forte averse."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans plan de repli : en octobre, la moyenne atteint 285 mm, ce qui rend les visites de parcs moins confortables.",
+  "Enchaîner plusieurs musées dans la même journée : la liste en compte neuf, il vaut mieux en choisir deux ou trois par jour.",
+  "Supposer que toutes les adresses se trouvent à San Pedro, car certaines sont signalées à San José dans nos données.",
+  "Organiser une journée sans vérifier les horaires : aucune information d'ouverture n'est disponible ici."
+ ],
+ "quand_partir": "La saison sèche, de décembre à avril, présente les précipitations les plus faibles, avec 70 mm en février et 76 mm en mars. De mai à novembre, la pluie dépasse 200 mm chaque mois, avec un pic de 285 mm en octobre. Les températures maximales moyennes restent entre 22 et 25 °C toute l'année, si bien que le choix de la période dépend surtout de la pluie.",
+ "un_jour": [
+  "Matin : visite du Museo Nacional de Costa Rica, puis du Museo del Oro Precolombino pour approfondir l'histoire et l'archéologie du pays.",
+  "Midi : déjeuner à La Casona de Laly ou au Manda La Parada, deux adresses de cuisine régionale.",
+  "Après-midi : promenade au Parque España, puis pause sur la Plaza Cleto González Víquez.",
+  "Fin de journée : verre au pub La Línea, ou dîner au Restaurante Limoncello."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées d'histoire et d'archéologie, avec le Museo Nacional de Costa Rica, le Museo del Oro Precolombino et le Museo del Jade y la Cultura Precolombina, puis dîner à Restaurante Bai Ji.",
+  "Jour 2 : parcs et cuisine régionale, avec le Parque Nacional, le Parque de La Paz, le Parque John F. Kennedy et le Parque Francisco Otoya Seminario, déjeuner au Restaurante Orien-Te y Soda Esquinita et dîner à Enping.",
+  "Jour 3 : musées plus contemporains et culturels, avec l'Antigua Aduana, l'Instituto Cultural de México en Costa Rica, le Museo de Arte y Diseño Contemporáneo et le Museo de Insectos, pause au L'incontro Caffe et dîner au Cabo & El Fuego."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de cuisine simple, qui aime alterner visites de musées, pauses dans les parcs et tables de quartier, avec un budget mesuré.",
+ "date": "2026-12-09T18:04:28Z",
+ "modele": "claude-haiku-5-5"
+}

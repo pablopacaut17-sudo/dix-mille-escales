@@ -1,0 +1,41 @@
+{
+ "accroche": "Zhaodun est une ville chinoise de taille modeste, comptant environ 76 700 habitants. Son climat très contrasté et des prix nettement inférieurs à ceux de la France en font une étape pour qui préfère les villes à échelle humaine.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 76 700 habitants, elle se parcourt plus facilement qu'une grande métropole.",
+  "Un coût de la vie plus bas qu'en France : le niveau de prix atteint environ 62 % de celui de la France.",
+  "Des saisons très marquées, qui changent beaucoup l'expérience du lieu selon le moment de votre arrivée.",
+  "Une occasion d'observer le quotidien local plutôt que de suivre une liste de monuments."
+ ],
+ "conseils": [
+  "Les données dont je dispose ne citent ni monuments, ni quartiers, ni adresses. À votre arrivée, demandez à votre hébergement ou à l'office de tourisme les lieux à voir, plutôt que de vous fier à une liste préétablie.",
+  "Avec un niveau de prix à environ 62 % de celui de la France, vos dépenses courantes resteront modérées. Prévoyez tout de même une marge pour les imprévus.",
+  "Dans une ville de cette taille, les distances restent en général courtes : la marche est un bon moyen de prendre la mesure des lieux.",
+  "Habillez-vous par couches, car l'écart entre les mois les plus froids et les plus chauds est très large.",
+  "Pour l'hiver, prévoyez un manteau chaud : en janvier, la température maximale moyenne est d'environ 4,6 °C.",
+  "Pour l'été, gardez un imperméable ou un parapluie : juillet et août concentrent les pluies les plus abondantes de l'année.",
+  "Notez sur un papier l'adresse de votre hébergement en caractères chinois, utile pour un taxi ou pour se faire comprendre.",
+  "Choisissez de préférence la fin du printemps ou l'automne pour des températures plus douces et des pluies moins fortes qu'en été."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la pluie : juillet cumule environ 234 mm de précipitations, le total le plus élevé de l'année.",
+  "Sous-estimer le froid d'hiver : de décembre à février, les maximales moyennes restent entre 4 et 8 °C.",
+  "Partir sans une liste de lieux à vérifier sur place : les données disponibles n'en décrivent aucun.",
+  "Arriver sans budget de réserve : même avec des prix plus bas qu'en France, les imprévus restent possibles."
+ ],
+ "quand_partir": "Avril-mai et septembre-octobre offrent les températures les plus douces, avec des maximales entre 21 et 28 °C et des pluies modérées, sauf en septembre plus arrosé. Juin à août sont les mois les plus chauds et les plus pluvieux, avec un pic en juillet. De décembre à février, les maximales moyennes restent entre 4 et 8 °C.",
+ "un_jour": [
+  "Matin : commencer par une marche dans le centre pour prendre la mesure de la ville, dont la taille reste abordable.",
+  "Fin de matinée : s'arrêter dans un café ou un marché local pour observer la vie quotidienne.",
+  "Midi : déjeuner dans un restaurant de quartier, où les prix sont plus bas qu'en France.",
+  "Après-midi : demander à votre hébergement un itinéraire vers les lieux qu'il recommande, les données disponibles n'en citant aucun.",
+  "Fin de journée : rentrer tôt si la météo l'impose, en particulier en été, saison la plus arrosée."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et première découverte du centre à pied, repérage des rues autour de l'hébergement, dîner dans un restaurant local.",
+  "jour 2 : journée consacrée aux lieux conseillés par votre hébergement ou l'office de tourisme, avec une marge pour la pluie ou le froid selon la saison.",
+  "jour 3 : flânerie dans les quartiers non encore visités, quelques achats, et notes sur les adresses utiles avant de repartir."
+ ],
+ "pour_qui": "Le voyageur qui apprécie les villes de taille modeste, un budget maîtrisé et la découverte du quotidien plutôt que des listes de monuments.",
+ "date": "2026-12-09T10:34:55Z",
+ "modele": "claude-haiku-5-5"
+}

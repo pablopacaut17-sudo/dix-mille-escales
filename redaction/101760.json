@@ -1,0 +1,42 @@
+{
+ "accroche": "Sulţānah rassemble des musées, des portes monumentales et des collines qui se lisent comme autant de chapitres d'une même histoire. Entre la Mosquée du Prophète, le mont Uhud et les quartiers de restauration, la ville se parcourt à pied comme en voiture.",
+ "pourquoi": [
+  "La Mosquée du Prophète est le lieu de culte autour duquel se organise une grande partie de la visite.",
+  "Les collines d'Uhud, Sal', Jamma ou Habachi offrent des points de vue et des lieux de mémoire, comme la grotte de Banu Haram.",
+  "Le Musée de la Paix, l'exposition du Saint Coran et l'exposition de l'architecture de la Mosquée du Prophète permettent d'approfondir l'histoire et l'art religieux avant ou après une visite.",
+  "La diversité de la restauration, de la cuisine turque aux sushis en passant par les grillades arabes, rend les repas faciles à varier.",
+  "Les nombreuses portes de la ville, numérotées et réparties sur tout le périmètre, rythment les déplacements et facilitent les repères."
+ ],
+ "conseils": [
+  "Repérez les portes réservées aux femmes, signalées par la mention « مدخل النساء » (entrée des femmes), comme les portes Omar Ibn Al-Khattab, Othman Ibn Affan ou Ali Ibn Abi Talib : elles évitent de faire le tour inutilement.",
+  "Les numéros portés par les portes (par exemple la porte Al-Salam n° 1 ou la porte Makkah n° 37) servent de repères simples pour se retrouver d'un point à l'autre de la ville.",
+  "Pour le mont Uhud, prévoyez de visiter aussi la colline des Archers (جبل الرماة) : les deux sites sont cités ensemble dans les faits et se combinent bien.",
+  "Le parc Al-Qiblatayn et le parc Al-Nasim offrent des espaces de pause au calme entre deux visites.",
+  "Si le train vous intéresse, le Musée du chemin de fer du Hedjaz (Al Hijaz Railway Museum) complète utilement un parcours d'histoire.",
+  "Pour la restauration rapide, Karak Express, Kodo ou le Burger King sont parmi les adresses les plus simples pour un repas rapide entre deux visites.",
+  "Pour un dîner plus posé, les restaurants turcs (Fairuz, Al-Hoda, Bayt Al-Mashwiyat) proposent des grillades et des pâtisseries, et Davanti Lounge propose une cuisine italienne avec café et desserts.",
+  "Le café Half Million (هاف مليون) convient à une pause entre deux lieux, après la visite des musées ou des collines."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre la mosquée, les collines et les musées, la distance rend un programme trop chargé peu agréable.",
+  "Oublier que les entrées pour les femmes sont signalées séparément : suivre le mauvais accès fait perdre du temps.",
+  "Monter sur les collines sans prévoir l'accès, la fatigue et le moment de la journée : les sommets sont distants et sans commodités mises en avant dans les faits.",
+  "Négliger les repas : certains établissements sont davantage des cafés ou des restaurations rapides, et il est préférable de repérer à l'avance ceux qui correspondent à votre besoin."
+ ],
+ "quand_partir": "Les normales climatiques de Sulţānah ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison à partir de ces données. Avant de fixer vos dates, consultez des sources météorologiques à jour pour organiser les visites en plein air, notamment la montée sur les collines.",
+ "un_jour": [
+  "Commencer par la Mosquée du Prophète, puis visiter l'exposition de l'architecture de la Mosquée du Prophète.",
+  "Déjeuner dans un restaurant arabe, comme le Romansiah ou les restaurants Al-Saddah, ou au Musée de la paix après la visite.",
+  "Visiter le Musée de la Paix (متحف السلام) et l'exposition du Saint Coran (معرض القرآن الكريم).",
+  "Monter vers le mont Uhud et la colline des Archers (جبل الرماة) pour le point de vue et le lieu de mémoire.",
+  "Terminer par une pause au parc Al-Qiblatayn ou au parc Al-Nasim, puis dîner dans un restaurant turc."
+ ],
+ "trois_jours": [
+  "Jour 1 : Mosquée du Prophète, exposition de l'architecture de la Mosquée du Prophète, puis dîner dans un restaurant turc comme Fairuz ou Al-Hoda.",
+  "Jour 2 : Musée de la Paix, exposition du Saint Coran, puis Musée du chemin de fer du Hedjaz (Al Hijaz Railway Museum) et pause au café Half Million.",
+  "Jour 3 : Mont Uhud et colline des Archers, colline de Sal' (جبل سلع), grotte de Banu Haram, puis fin de journée dans les parcs Al-Qiblatayn ou Al-Nasim."
+ ],
+ "pour_qui": "Ce sera surtout le voyageur qui s'intéresse à l'histoire religieuse, aux musées et aux sites de mémoire, et qui aime alterner visites culturelles, promenades et pauses dans des cafés.",
+ "date": "2026-12-18T20:08:02Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,39 @@
+{
+ "accroche": "Phola est une ville sud-africaine de 38 202 habitants, et les faits vérifiés disponibles portent surtout sur son climat et son niveau de prix. Ce guide s'en tient donc à ces éléments, sans nommer de lieux, d'adresses ou d'horaires qui n'ont pas été confirmés.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 38 202 habitants, qui se découvre à pied et au rythme de chacun plutôt qu'à travers de grands circuits.",
+  "Un coût de la vie nettement inférieur à celui de la France : l'indice fourni est de 0,542, soit environ la moitié du niveau français.",
+  "Des saisons très contrastées : une période chaude et pluvieuse de octobre à mars, puis un hiver sec et plus frais de mai à août.",
+  "Un séjour qui convient à qui aime préparer ses journées sur place, en demandant des repères aux habitants et à l'hébergement."
+ ],
+ "conseils": [
+  "Privilégiez la saison sèche, de mai à août, où la pluie mensuelle reste sous les 12 mm.",
+  "Emportez des couches chaudes pour juin et juillet : les températures maximales tournent autour de 18 °C, et les soirées risquent d'être fraîches.",
+  "Prévoyez un vêtement imperméable pour la saison des pluies, de décembre à février, où les relevés dépassent 74 mm par mois.",
+  "Pour la saison chaude, où les maximales atteignent 28 °C, prévoyez protection solaire et eau, et sortez plutôt tôt ou en fin de journée.",
+  "Le niveau des prix étant d'environ la moitié de celui de la France, un budget modeste suffit en général, mais l'indice ne donne qu'une moyenne : comparez sur place.",
+  "Demandez à votre hébergement les adresses, horaires et moyens de transport utiles, car ces informations ne figurent pas dans les faits vérifiés.",
+  "Gardez de la monnaie et des moyens de paiement variés pour vos premiers jours, en vérifiant ce qui est accepté sur place."
+ ],
+ "a_eviter": [
+  "Arriver en pleine saison des pluies, en décembre et janvier, sans prévoir de programme de repli à l'abri.",
+  "Se fier à des horaires, adresses ou tarifs non vérifiés : les faits disponibles ne les donnent pas.",
+  "Sous-estimer la fraîcheur des après-midi de juin et juillet, en partant avec une garde-robe uniquement estivale.",
+  "Sortir en plein midi durant les mois les plus chauds, où les températures maximales atteignent 28 °C."
+ ],
+ "quand_partir": "Les mois les plus secs sont de mai à août, avec des précipitations qui restent sous les 12 mm par mois, mais les températures maximales descendent jusqu'à 18 °C en juin et juillet. Décembre et janvier, avec plus de 120 mm de pluie, sont les mois les plus arrosés, avec des maximales autour de 28 °C. Avril et septembre offrent un entre-deux plus tempéré.",
+ "un_jour": [
+  "Matin : se repérer à pied dans la ville et noter auprès de l'hébergement les adresses utiles avant de sortir.",
+  "Midi : déjeuner sur place, un poste de dépense relativement économique au regard du niveau de prix français.",
+  "Après-midi : promenade libre dans les rues, en évitant les heures les plus chaudes si vous êtes en saison humide ou estivale.",
+  "Fin de journée : retour à l'hébergement en fin de journée, avant la nuit, en vérifiant au préalable le moyen de transport."
+ ],
+ "trois_jours": [
+  "jour 1 : installation, repérage à pied du quartier de l'hébergement et collecte des informations pratiques auprès de l'hôte.",
+  "jour 2 : journée de découverte libre à pied, avec pause déjeuner sur place et retour avant la nuit.",
+  "jour 3 : journée plus souple, consacrée à ce qui a retenu votre attention la veille, avec prise en compte de la météo locale."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et à l'aise sans itinéraire balisé, qui souhaite découvrir une ville de taille modeste à petit budget.",
+ "date": "2026-12-09T15:37:56Z",
+ "modele": "claude-haiku-5-5"
+}

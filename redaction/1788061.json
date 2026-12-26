@@ -1,0 +1,40 @@
+{
+ "accroche": "Xuantan est une ville chinoise d'environ 69 000 habitants, à l'écart des circuits touristiques habituels. Les informations disponibles sur elle sont peu détaillées, ce qui invite à partir en éclaireur plutôt qu'avec une liste de sites à cocher.",
+ "pourquoi": [
+  "Une ville de taille modeste, où la vie quotidienne se découvre à pied et sans la pression des grands sites.",
+  "Un coût de la vie nettement inférieur à celui de la France : le niveau des prix y atteint environ 62 % du niveau français.",
+  "Un climat marqué par des saisons contrastées, avec des étés chauds et humides et des hivers doux mais frais, qui change l'expérience selon le mois choisi.",
+  "Une destination pour voyageurs curieux qui acceptent de construire leur propre itinéraire sur place."
+ ],
+ "conseils": [
+  "Les éléments vérifiés ne précisent pas les lieux à visiter : renseignez-vous sur place auprès de l'office de tourisme ou de votre hébergement pour établir une liste à jour.",
+  "Prévoyez des vêtements légers pour l'été, où les moyennes de températures maximales dépassent 30 °C de juin à août.",
+  "Emportez un vêtement de pluie ou un parapluie si vous voyagez en été : juin, juillet et août sont les mois les plus arrosés, avec plus de 150 mm de pluie chacun.",
+  "Pour l'hiver, prévoyez des couches chaudes : en janvier et décembre, les maximales moyennes restent autour de 11 à 12 °C.",
+  "Le budget se gère facilement : les prix sont sensiblement plus bas qu'en France, ce qui permet de consacrer davantage à l'expérience qu'au logement.",
+  "Pensez à noter en chinois le nom de votre hébergement et votre adresse pour pouvoir les montrer aux chauffeurs de taxi ou aux passants.",
+  "Gardez de la marge dans votre emploi du temps : sans liste de sites confirmée, la découverte se fait mieux en laissant de la place à l'imprévu.",
+  "Ayez toujours du liquide ou une solution de paiement adaptée sur place, et vérifiez avant votre départ les moyens de paiement acceptés."
+ ],
+ "a_eviter": [
+  "Venir sans préparer ses déplacements : les informations disponibles ne détaillent ni les transports ni les lieux, il faut donc les vérifier avant le départ.",
+  "Planifier des sorties en plein air en plein été sans tenir compte de la chaleur et des fortes pluies de juin à août.",
+  "Sous-estimer le froid relatif de janvier et décembre en ne prenant que des vêtements légers.",
+  "Compter uniquement sur une application de traduction sans avoir d'adresse écrite en chinois."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être avril et surtout octobre-novembre, où les températures maximales moyennes vont d'environ 18 à 25 °C pour des précipitations modérées (de 40 à 90 mm par mois). Juin à août sont les plus chauds et les plus pluvieux, avec des maximales supérieures à 30 °C ; janvier, février et décembre sont les mois les plus secs mais aussi les plus frais.",
+ "un_jour": [
+  "Matin : commencez par une marche dans le centre-ville pour repérer les rues principales et les quartiers animés.",
+  "Milieu de journée : arrêtez-vous dans un lieu de restauration local, les prix y étant nettement inférieurs à ceux pratiqués en France.",
+  "Après-midi : consacrez-vous à une visite choisie sur place, en la faisant confirmer par l'office de tourisme ou votre hébergement.",
+  "Fin de journée : terminez par une promenade calme, de préférence à un moment où la température baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement et première promenade dans le centre pour vous orienter.",
+  "jour 2 : journée consacrée à la découverte de la vie locale, marchés et restaurants, en prenant le temps de flâner.",
+  "jour 3 : visite des lieux que vous aurez identifiés sur place, puis départ en prévoyant une marge pour les transports."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux, autonomes et à l'aise avec une destination peu documentée, qui préfèrent découvrir une ville sans itinéraire tout tracé.",
+ "date": "2026-12-09T10:58:00Z",
+ "modele": "claude-haiku-5-5"
+}

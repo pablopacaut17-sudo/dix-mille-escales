@@ -1,0 +1,42 @@
+{
+ "accroche": "Semiluki est une petite ville de l'oblast de Voronej, centre administratif du raïon éponyme, dont le paysage de mémoire et de vestiges s'offre à qui prend le temps de la parcourir. Entre mémoriaux de la Seconde Guerre mondiale, sites archéologiques et parcs au bord de l'eau, elle se découvre sans hâte.",
+ "pourquoi": [
+  "Une ville marquée par la guerre : occupée par l'Allemagne nazie de juillet 1942 au 25 janvier 1943, elle a été détruite à 90 pour cent, et ses nombreux mémoriaux en gardent la trace.",
+  "Des sites archéologiques à découvrir, dont le Semilouki gorodichtche (городище) et le Semilouki poselenie 1, qui témoignent d'une présence humaine bien plus ancienne que la ville elle-même.",
+  "Des espaces verts variés, du Центральный парк au parc « У Трёх Самолётов », en passant par la dacha Bashkirtseva, espace naturel protégé.",
+  "Un coût de vie modéré : le niveau des prix y est d'environ 46 pour cent de celui de la France, d'après les données disponibles.",
+  "Un musée d'histoire du raïon, utile pour replacer dans leur contexte les lieux visités ensuite."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées, mémoriaux et sites archéologiques ne figurent pas dans nos sources : vérifiez-les sur place avant de vous déplacer.",
+  "Les noms des lieux sont en russe : notez-les en cyrillique pour les montrer aux habitants ou aux chauffeurs.",
+  "Le pont suspendu (Подвесной мост) est un bon point de repère pour organiser une promenade à travers la ville.",
+  "Pour une pause simple, les restaurations rapides Робин Сдобин et Русский аппетит sont citées ; pour un repas plus posé, essayez Калита, Сова ou Зеленый шум.",
+  "Le Шашлычный дворик et la Столовая sont deux adresses qui conviennent à un repas plus typique, sans cérémonie.",
+  "Les écarts de température sont importants selon les saisons : prévoyez des couches chaudes en hiver et des vêtements légers en été.",
+  "Les mémoriaux de guerre sont des lieux de recueillement : adoptez une tenue et une attitude respectueuses.",
+  "La dacha Bashkirtseva est classée espace naturel protégé : respectez les consignes sur place et ne laissez aucun déchet."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : les températures maximales moyennes sont négatives de novembre à mars, et descendent à -5,9 °C en janvier.",
+  "Chercher un centre ancien intact : la ville a été détruite à 90 pour cent pendant la guerre, et son développement réel commence en 1894 près de la gare.",
+  "Planifier sans vérifier les horaires : les données disponibles ne les précisent pas.",
+  "Se fier aveuglément à la liste des lieux : certains apparaissent en double dans les sources, comme les « Кресты растрельным бронепоезда ».",
+  "Traiter les mémoriaux comme de simples curiosités : ils rappellent une période très douloureuse de l'histoire locale."
+ ],
+ "quand_partir": "La période la plus agréable se situe de mai à septembre, avec des maximales moyennes allant de 20,3 à 27,7 °C ; juin, juillet et août sont les mois les plus chauds. Les pluies restent assez régulières toute l'année, entre 42 et 61 mm par mois, sans saison nettement plus sèche. De décembre à février, les maximales moyennes sont négatives, ce qui rend les visites de plein air moins agréables.",
+ "un_jour": [
+  "Matin : promenade au Центральный парк, puis au parc « У Трёх Самолётов ».",
+  "Mi-journée : visite du Музей истории района pour replacer la ville dans l'histoire de la région.",
+  "Après-midi : découverte du Семилукское городище, puis du Семилукское поселение 1.",
+  "Fin de journée : passage par le Подвесной мост, puis dîner au Калита ou à Сова."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours des mémoriaux, avec le Памятный камень поэту Сидорову, la Девушка, la Мемориальная доска Я. Г. Крейзеру, le monument aux Лётчикам 2-й Воздушной Армии et l'Орден Великой Отечественной войны.",
+  "jour 2 : journée consacrée à l'archéologie et à l'histoire, avec le Семилукское городище, le Семилукское поселение 1 et le Музей истории района.",
+  "jour 3 : temps de nature et de détente, entre la дача Башкирцева, le Центральный парк, le Подвесной мост et une pause à Русский аппетит ou Зеленый шум."
+ ],
+ "pour_qui": "Ce voyage s'adresse surtout à celui qui s'intéresse à l'histoire de la Seconde Guerre mondiale et à l'archéologie, et qui aime les petites villes peu touristiques.",
+ "date": "2026-12-09T18:26:51Z",
+ "modele": "claude-haiku-5-5"
+}

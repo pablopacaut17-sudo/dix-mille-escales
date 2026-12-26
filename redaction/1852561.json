@@ -1,0 +1,40 @@
+{
+ "accroche": "Shido est une localité japonaise d'environ 47 000 habitants, où les saisons se lisent nettement dans les températures et la pluie. Les informations vérifiées sur la ville sont limitées : ces conseils s'appuient donc surtout sur le climat et le niveau des prix.",
+ "pourquoi": [
+  "Une ville d'environ 47 000 habitants, à taille humaine, pour observer de près le quotidien d'une localité japonaise.",
+  "Des saisons bien marquées, avec des moyennes mensuelles des maximales allant de 8,6 °C en janvier à 29,9 °C en août.",
+  "Des prix inférieurs à ceux de la France : l'indice fourni est de 0,847 par rapport à la France, soit environ 15 % de moins en moyenne.",
+  "Un climat qui permet de prévoir ses sorties selon les mois, à condition d'anticiper la forte pluviosité de l'été."
+ ],
+ "conseils": [
+  "Les normales climatiques montrent une pluviosité élevée de juin à septembre, avec des pics de 213 mm en juillet et 193 mm en septembre : emportez un vêtement imperméable et un parapluie.",
+  "En janvier, les maximales moyennes ne dépassent guère 8,6 °C : prévoyez des couches chaudes et un manteau pour les journées d'hiver.",
+  "En août, les maximales moyennes atteignent 29,9 °C ; réservez les activités en extérieur aux heures les plus fraîches de la journée.",
+  "Les jours de pluie ne sont pas renseignés dans les données disponibles ; fiez-vous donc aux cumuls mensuels en millimètres pour organiser vos journées.",
+  "Avec un niveau de prix inférieur d'environ 15 % à celui de la France, votre budget quotidien pourra être plus confortable, sans que cela vous dispense de comparer les tarifs sur place.",
+  "Les horaires, adresses et tarifs de commerces ou de services n'étant pas vérifiés ici, contrôlez-les directement auprès des établissements avant de vous déplacer.",
+  "Les données disponibles ne précisent pas les moyens de transport ; renseignez-vous sur les liaisons avant votre arrivée afin de prévoir vos trajets.",
+  "Dans une ville de cette taille, la marche et les déplacements à pied permettent souvent de découvrir les quartiers au rythme de la vie locale."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, de juin à septembre, sans plan de repli en intérieur, alors que les cumuls mensuels dépassent 140 mm.",
+  "Sous-estimer le froid de janvier et février, où les maximales moyennes restent autour de 9 °C.",
+  "Planifier un programme de plein air en été sans tenir compte de la chaleur de fin de journée et de l'humidité des pluies.",
+  "Compter sur des horaires ou des adresses non vérifiés : confirmez-les avant chaque sortie."
+ ],
+ "quand_partir": "Selon les normales climatiques, avril et mai offrent des températures douces, de 17,6 à 21,7 °C en moyenne, avec des cumuls de pluie modérés. Novembre est également envisageable, avec une pluviosité plus faible (74 mm) et des maximales moyennes de 16,4 °C.",
+ "un_jour": [
+  "Matinée : marcher dans le centre et les quartiers voisins pour observer la vie locale, en prenant de préférence les heures fraîches.",
+  "Midi : faire une pause dans un lieu de restauration choisi sur place, en profitant de prix environ 15 % inférieurs à ceux de la France.",
+  "Après-midi : poursuivre la promenade à pied ou prévoir un temps d'arrêt à l'intérieur si le ciel se couvre, surtout en été.",
+  "Fin de journée : revenir vers le logement avant la nuit, en vérifiant au préalable les horaires des transports ou des commerces."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première promenade à pied pour repérer les quartiers et prendre le rythme de la ville.",
+  "Jour 2 : journée consacrée à l'exploration à pied, en privilégiant le matin et la fin d'après-midi si la chaleur est forte, avec une option intérieure en cas de pluie.",
+  "Jour 3 : temps libre pour revisiter un quartier apprécié, faire quelques achats et prendre le temps de la découverte avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec un séjour peu balisé, qui aime observer le quotidien d'une localité japonaise et qui apprécie un budget modéré.",
+ "date": "2026-12-09T14:25:41Z",
+ "modele": "claude-haiku-5-5"
+}

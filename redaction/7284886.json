@@ -1,0 +1,42 @@
+{
+ "accroche": "Le 5e arrondissement de Marseille s'étend du centre-ville jusqu'à l'est, depuis la Plaine jusqu'au Cimetière Saint-Pierre. Entre musées, galeries d'art et restaurants variés, c'est un quartier où l'on peut passer plusieurs jours sans se répéter.",
+ "pourquoi": [
+  "La concentration de musées, du Musée d'histoire de Marseille au Musée des Civilisations de l'Europe et de la Méditerranée, permet de comprendre la ville à travers son histoire et ses échanges méditerranéens.",
+  "Les galeries d'art contemporain, comme Oh ! Mirettes, la Galerie Territoires Partagés, la Straat Galerie ou Art-cade*, donnent un aperçu vivant de la création locale.",
+  "La Cathédrale de la Major et le Jardin des Vestiges offrent une lecture plus ancienne du paysage marseillais.",
+  "Les prix y sont dans la moyenne française, ce qui rend les repas et les sorties accessibles.",
+  "Le réseau de tramway et de métro permet de rejoindre facilement les différents secteurs sans voiture."
+ ],
+ "conseils": [
+  "Prenez le tramway de la ligne Noailles - les Caillols, qui dessert la partie nord de l'arrondissement, ou la ligne 1 du métro, qui longe le boulevard Baille : ce sont les moyens les plus simples pour circuler d'un quartier à l'autre.",
+  "Pour un tour rapide de la ville, le Petit Train de Marseille figure parmi les sites à voir de l'arrondissement.",
+  "Réservez votre journée musées en pensant aux horaires : les hôtels de l'arrondissement ne sont pas listés, mais les institutions culturelles se visitent facilement en semaine, selon les informations à vérifier sur place.",
+  "Pour déjeuner, Massena ou La Ferme proposent une cuisine française et régionale, avec du poisson à La Ferme et à La Caravelle.",
+  "Si vous aimez les tables méditerranéennes, Une table au sud associe cuisine française et méditerranéenne.",
+  "Les amateurs d'art contemporain gagneront à combiner le Frac Sud - Cité de l'art contemporain avec les galeries du quartier, dans la même demi-journée.",
+  "Pour une pause légère, Spok propose des sandwichs et Dubble une cuisine orientée santé.",
+  "Si vous voyagez en voiture, la rocade du Jarret traverse l'arrondissement du nord au sud avec un trafic très important ; son allègement depuis l'ouverture de l'A507 en 2018 reste à anticiper aux heures de pointe."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir de déplacements en voiture par la rocade du Jarret aux heures de pointe, malgré l'allègement lié à l'A507.",
+  "Ne pas enchaîner tous les musées dans la même journée : la liste en compte une quinzaine, il vaut mieux en choisir quelques-uns par demi-journée.",
+  "Éviter de se limiter aux enseignes de restauration rapide, très présentes dans la liste des adresses, alors que l'arrondissement offre aussi des tables régionales et méditerranéennes.",
+  "Ne pas partir sans parapluie entre octobre et décembre, périodes où les pluies sont les plus fréquentes."
+ ],
+ "quand_partir": "De juin à septembre, les températures maximales moyennes oscillent entre 26 et 29 °C, avec très peu de pluie, surtout en juillet (11 mm sur un seul jour de pluie). Le printemps, avec des maximales entre 17 et 21 °C en avril et mai, est aussi agréable pour visiter à pied. L'automne et l'hiver sont plus doux qu'humides : novembre est le mois le plus arrosé avec 74 mm sur 10 jours de pluie.",
+ "un_jour": [
+  "Matin : visite du Musée d'histoire de Marseille, puis du Musée des Beaux-Arts.",
+  "Midi : déjeuner à Massena ou La Ferme.",
+  "Début d'après-midi : Cathédrale de la Major, puis Jardin des Vestiges.",
+  "Fin d'après-midi : tour en Petit Train de Marseille ou passage par les galeries Oh ! Mirettes et Straat Galerie.",
+  "Soir : dîner à L'Argentin Grill ou à Une table au sud."
+ ],
+ "trois_jours": [
+  "Jour 1 : le patrimoine historique et religieux, avec le Musée d'histoire de Marseille, le Musée Grobet-Labadié, la Cathédrale de la Major et le Jardin des Vestiges, complétés d'un déjeuner à Massena.",
+  "Jour 2 : les musées de civilisations et d'art, avec le Musée des Civilisations de l'Europe et de la Méditerranée, le Musée des Arts Africains, Océaniens, Amérindiens, le Musée Cantini et le Frac Sud, suivis d'un dîner à Ristorante Del Arte ou à Une table au sud.",
+  "Jour 3 : l'art contemporain et la nature, avec les galeries Oh ! Mirettes, Galerie Territoires Partagés, Straat Galerie et Art-cade*, le Muséum d'Histoire Naturelle et le Petit Train de Marseille, avant un dernier repas à La Caravelle."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux amateurs de musées et d'art contemporain qui aiment alterner visites culturelles, bonnes tables et déplacements en transports en commun.",
+ "date": "2026-12-09T14:41:47Z",
+ "modele": "claude-haiku-5-5"
+}

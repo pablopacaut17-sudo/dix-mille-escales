@@ -1,0 +1,42 @@
+{
+ "accroche": "Lat Yao réunit une quarantaine de parcs, jardins et musées, plus de quoi occuper plusieurs journées sans jamais sortir de la ville. Entre pauses à l'ombre des jardins botaniques et cafés bien installés, on y trouve un rythme de vie très accessible.",
+ "pourquoi": [
+  "Le nombre de parcs et de jardins est remarquable pour une ville de 41 238 habitants : on peut passer d'un espace vert à l'autre à pied, de l'aménagement contemporain comme le Water Bank Rachwipha aux jardins plus paysagers comme le Petcherat Garden.",
+  "Les amateurs de musées trouveront des thèmes variés, du Musée de la Banque de Thaïlande au Musée d'art thaïlandais contemporain, en passant par le Musée de la Pêche de Bang Khen et le Musée d'agriculture et de culture agricole.",
+  "Les jardins botaniques et thématiques, comme le jardin de plantes inspirées de la littérature thaïlandaise ou le parc dédié aux palmiers de l'université Kasetsart, offrent une découverte de la flore locale plus riche qu'on ne l'imagine.",
+  "Les vues depuis les rooftops, notamment le Moon Bar, permettent de terminer une journée de visite en hauteur, dans une ambiance plus calme qu'en centre-ville.",
+  "Le coût de la vie est bas : selon l'indicateur disponible, les prix sont d'environ 40 % du niveau français, ce qui rend les repas et les cafés très abordables."
+ ],
+ "conseils": [
+  "Organisez vos visites par zone : plusieurs parcs du réseau SCB (east, west, main) et les parcs de l'université DPU sont proches les uns des autres, ce qui permet de tout enchaîner dans la même demi-journée.",
+  "Prévoyez de la protection contre le soleil : les températures maximales dépassent presque toute l'année 31 °C, et les espaces verts sont souvent les plus agréables tôt le matin ou en fin d'après-midi.",
+  "Emportez un parapluie ou une veste imperméable si vous voyagez entre mai et octobre, période où les jours de pluie sont nombreux et les mois de septembre et octobre les plus arrosés.",
+  "Pour un café posé, les adresses sont nombreuses : La Pluie Cafe, Chu's Pastry, Anna's Coffee ou Punthai Coffee offrent une bonne base pour reprendre des forces entre deux visites.",
+  "Pour manger sur le pouce à petit prix, les stands et restaurants thaïlandais sont le meilleur choix : le Seed Cafe, Ruen Ar... (le restaurant « ร้านข้าวใหม่ ») et le food court de l'université de Kasetsart, appelé ici « food conner », font partie des options à essayer.",
+  "Pour une cuisine différente du thaï, le Ekku propose de la cuisine japonaise et du yakitori, tandis que le Tabor Steak Hut et le Gorilla Grill sont orientés grillades et steaks.",
+  "Vérifiez les horaires de chaque musée et jardin avant de partir : les informations fournies ne les précisent pas, et ils peuvent varier selon les jours.",
+  "Gardez de l'argent liquide pour les petits achats et les repas de rue, même si de nombreux cafés et restaurants acceptent d'autres moyens de paiement."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi de la saison chaude : la chaleur y est vite écrasante, et il vaut mieux garder ces heures pour les musées ou un café.",
+  "Partir en pleine saison des pluies sans plan B : en septembre, la ville reçoit en moyenne plus de 330 mm d'eau sur près de 30 jours, ce qui peut bouleverser un programme de promenades en plein air.",
+  "Compter uniquement sur les chaînes internationales : Starbucks et McDonald's sont présents, mais les cafés locaux et les restaurants thaïs donnent une meilleure idée de la vie du quartier.",
+  "Négliger les rooftops en fin de journée sans vérifier leurs horaires : les bars sur les toits sont plus agréables au coucher du soleil, mais leurs horaires ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "De décembre à février, la pluie est au plus bas (entre 12 et 54 mm par mois) et les températures maximales restent autour de 31 à 33 °C, ce qui en fait la fenêtre la plus confortable pour les promenades. Mars et avril sont plus chauds, avec des maximales pouvant atteindre 34 °C, mais restent très secs. La saison des pluies s'étend de mai à octobre, avec un pic en septembre.",
+ "un_jour": [
+  "Commencez tôt au Water Bank Rachwipha, un parc agréable avant que la chaleur ne monte.",
+  "Poursuivez vers le Parc SCB main, puis le Parc SCB east, pour une promenade à pied entre les espaces verts du réseau SCB.",
+  "Déjeunez au Seed Cafe ou au Ekku, selon que vous préférez la cuisine thaïe ou japonaise.",
+  "Visitez le Musée de la Banque de Thaïlande ou le Musée d'art thaïlandais contemporain en début d'après-midi, à l'abri de la chaleur.",
+  "Terminez la journée au Moon Bar - Rooftop pour un verre en hauteur au coucher du soleil."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Petcherat Garden et au Parc Petcherat, déjeuner au Chu's Pastry, puis après-midi au Musée de la Banque de Thaïlande ; soirée au Gorilla Grill pour un repas de steak.",
+  "Jour 2 : visite des jardins botaniques, notamment le Jardin botanique et le Parc des palmiers de l'université Kasetsart, puis le Jardin Mitra Samphan ; déjeuner au food conner ; après-midi au Musée d'art thaïlandais contemporain et au Musée de la Pêche de Bang Khen.",
+  "Jour 3 : parcs de l'université DPU (DPU Building 9 Park et DPU CADT Park), puis le Three Birds Park ; déjeuner au Tabor Steak Hut ou au Ekku ; fin d'après-midi au Punthai Coffee avant de terminer au Moon Bar - Rooftop."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de nature urbaine et de jardins, qui aiment alterner promenades tranquilles, petits musées et cafés, à un coût de vie modéré.",
+ "date": "2026-12-09T15:09:11Z",
+ "modele": "claude-haiku-5-5"
+}

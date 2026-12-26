@@ -1,0 +1,35 @@
+{
+ "accroche": "Dwarsloop est une petite ville sud-africaine d'environ 35 000 habitants, à l'échelle humaine. Son climat, marqué par une saison sèche nette, et son niveau de prix nettement inférieur à celui de la France en font une étape au rythme détendu.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 35 400 habitants, elle se découvre sans la densité d'une grande métropole.",
+  "Un budget contenu : le niveau des prix atteint environ 54 % de celui de la France, selon l'indice fourni.",
+  "Une saison sèche bien marquée : de juin à août, les pluies mensuelles ne dépassent pas 10 mm.",
+  "Des températures douces hors été austral : les maximales moyennes tournent autour de 24 °C en juin et juillet."
+ ],
+ "conseils": [
+  "Visez la saison sèche, de mai à septembre : les pluies restent faibles et les maximales moyennes vont de 24 à 29 °C.",
+  "Prévoyez des vêtements légers pour l'été austral, car les maximales moyennes dépassent 30 °C de novembre à mars.",
+  "Emportez une veste pour juin et juillet, mois les plus doux de l'année en termes de maximales, mais pas les plus chauds.",
+  "Entre novembre et mars, chaque mois dépasse 98 mm de pluie : concentrez les activités extérieures sur les créneaux sans averse et gardez une tenue imperméable.",
+  "Calculez votre budget quotidien à partir d'une base environ moitié moindre qu'en France, puis vérifiez les tarifs réels sur place.",
+  "Les faits disponibles ne décrivent ni sites, ni adresses, ni horaires : renseignez-vous auprès de votre hébergement ou de l'office de tourisme avant de fixer votre itinéraire.",
+  "Prévoyez une marge dans vos déplacements, sans supposer une offre de transport précise, car les informations fiables manquent pour cette ville."
+ ],
+ "a_eviter": [
+  "Arriver en plein été austral sans protection contre la chaleur, alors que les maximales moyennes dépassent 30 °C de novembre à mars.",
+  "Partir en pleine saison des pluies, de novembre à mars, avec un programme uniquement en extérieur.",
+  "Supposer une offre touristique comparable à celle d'une grande ville, compte tenu de la taille de la commune."
+ ],
+ "quand_partir": "De mai à septembre, les pluies mensuelles restent comprises entre 8 et 23 mm, et les maximales moyennes vont de 23,7 à 29,3 °C. Mai et septembre offrent un compromis entre douceur et faible pluviosité, tandis que juin à août sont les mois les plus secs et les plus doux.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu précis : impossible de proposer un programme sans inventer des étapes. Demandez à votre hébergement ou à l'office de tourisme local les sites à découvrir, puis organisez la journée autour de ces choix."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repérage à pied, à compléter avec les renseignements de votre hébergement.",
+  "jour 2 : consacré aux visites retenues sur place, en tenant compte de la météo et des pluies fréquentes entre novembre et mars.",
+  "jour 3 : journée souple, réservée aux imprévus, aux déplacements éventuels et au départ."
+ ],
+ "pour_qui": "Ce voyageur autonome, curieux de la vie locale et attentif à son budget, qui accepte de construire lui-même son itinéraire faute de sites documentés dans les faits disponibles.",
+ "date": "2026-12-09T16:07:55Z",
+ "modele": "claude-haiku-5-5"
+}

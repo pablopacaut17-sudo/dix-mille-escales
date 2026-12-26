@@ -1,0 +1,43 @@
+{
+ "accroche": "Villaverde est l'un des vingt-et-un districts de Madrid, et il se découvre au fil des berges du Manzanares, des jardins et des belvédères. Sa cuisine, qui va de la pizza aux grillades en passant par les restaurants asiatiques, reflète la diversité du quartier.",
+ "pourquoi": [
+  "Le Parque Lineal del Manzanares et la Cuarta Esclusa del Real Canal de Manzanares offrent une promenade le long de la rivière et du canal.",
+  "Les belvédères La Atalaya et le Mirador del Cerro Coyote permettent de prendre la mesure du district depuis les hauteurs.",
+  "Le Cerro de La Gavia, site archéologique, et les Cuevas de la Magdalena, grotte, ajoutent une dimension historique et souterraine à la visite.",
+  "Le Jardín Botánico de Pradolongo, le Parque de Gadea et le Parque Estafeta sont autant d'espaces verts où s'arrêter.",
+  "L'offre culinaire est variée, avec des pizzerias, des restaurants asiatiques, turcs, latino-américains et une adresse espagnole."
+ ],
+ "conseils": [
+  "Pour relier parcs, belvédères et sites, prévoyez de la marche et renseignez-vous sur les transports en commun avant de partir, car les informations dont je dispose ne les détaillent pas.",
+  "Les prix sont en moyenne environ 16 % inférieurs à ceux de la France (indice 0,843), ce qui allège le budget restauration.",
+  "Pour une pause rapide, Telepizza, KFC ou Malvón (empanadas) répondent au besoin ; pour un repas plus posé, Asador 64 et Navarro proposent des grillades.",
+  "Pour la cuisine asiatique, le choix est large : Zheng Sushi et Ramen Kagura pour le japonais, Dragon Kitchen Villaverde ou Restaurante Oriental Victoria pour le chinois et l'asiatique.",
+  "Pour la cuisine latino-américaine, El Rincón Guanako est une option, et Majar propose une cuisine méditerranéenne.",
+  "Les Parroquia de San Mateo Apóstol et Parroquia de San Andrés Apóstol se prêtent à une halte entre deux autres étapes.",
+  "Le Mémorial Te recordamos mérite un temps de recueillement, sans hâte.",
+  "Vérifiez les horaires des sites, parcs et églises avant de partir : ces informations ne figurent pas dans les données dont je dispose.",
+  "En été, emportez de l'eau et un chapeau, car juillet et août dépassent 34 °C de moyenne maximale."
+ ],
+ "a_eviter": [
+  "Ne pas planifier de longues visites en plein après-midi d'été, lorsque les maximales moyennes atteignent près de 35 °C.",
+  "Ne pas traiter Villaverde comme une ville séparée : c'est un district de Madrid, et ses services doivent être vérifiés en amont.",
+  "Ne pas partir sans consulter les horaires des sites, parcs ou églises, qui ne sont pas fournis ici.",
+  "Ne pas sous-estimer les pluies de mars (103 mm en moyenne, sur 12 jours) : prévoyez un plan B pour les sorties en plein air."
+ ],
+ "quand_partir": "Les normales favorisent le printemps et le début de l'été : mai (24,6 °C, 43 mm de pluie) et juin (30,2 °C, 30 mm) offrent des journées chaudes et peu arrosées. Septembre (26,5 °C) reste agréable, avec davantage d'averses, tandis que juillet et août, avec plus de 34 °C en moyenne maximale et presque pas de pluie, sont les mois les plus chauds.",
+ "un_jour": [
+  "Matin : promenade au Parque Lineal del Manzanares, jusqu'à la Cuarta Esclusa del Real Canal de Manzanares.",
+  "Midi : déjeuner à Majar (cuisine méditerranéenne) ou à Navarro (grillades).",
+  "Après-midi : montée à La Atalaya ou au Mirador del Cerro Coyote pour voir le district d'en haut.",
+  "Fin d'après-midi : visite du Jardín Botánico de Pradolongo ou du Parque de Gadea.",
+  "Soir : dîner à Ramen Kagura ou à Zheng Sushi."
+ ],
+ "trois_jours": [
+  "Jour 1 : berges et écluse, avec le Parque Lineal del Manzanares, la Cuarta Esclusa del Real Canal de Manzanares puis le Parque Estafeta ; déjeuner à Asador 64.",
+  "Jour 2 : hauteurs et histoire, avec le Cerro de La Gavia, La Atalaya, le Mirador del Cerro Coyote et les Cuevas de la Magdalena ; dîner à Mama Pizza ou à Pizzería Carlos.",
+  "Jour 3 : jardins et mémoire, avec le Jardín Botánico de Pradolongo, le Parque de Gadea, la Plazuela del Cura Tomás Rubio, les églises San Mateo et San Andrés Apóstol et le Mémorial Te recordamos ; repas au Restaurante Oriental Victoria ou au Restaurante Xidada."
+ ],
+ "pour_qui": "Ce district conviendra surtout aux voyageurs curieux de découvrir un quartier de Madrid autrement, qui aiment marcher, flâner dans les jardins et goûter à des cuisines venues d'ailleurs.",
+ "date": "2026-12-19T03:40:13Z",
+ "modele": "claude-haiku-5-5"
+}

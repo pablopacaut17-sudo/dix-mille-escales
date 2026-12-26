@@ -1,0 +1,41 @@
+{
+ "accroche": "Niort, ville de 54 660 habitants, réunit un donjon, des musées, des églises et une série de jardins et de places qui se parcourent aisément à pied. C'est une étape agréable pour qui aime alterner découvertes patrimoniales et pauses dans les espaces verts.",
+ "pourquoi": [
+  "Le Donjon de Niort et le Musée du Donjon offrent un premier contact concentré avec le patrimoine local.",
+  "Le Musée Bernard d'Agesci, l'Atelier Clélia Alric et le Palais mondial des clowns donnent à la visite une variété de thèmes et de formats.",
+  "Les jardins, comme l'École botanique et le jardin du Marais mouillé, permettent de ralentir le rythme entre deux visites.",
+  "Le Miroir d'eau et le Port Boinot forment des points de repère agréables pour une promenade sans programme trop chargé.",
+  "L'offre de restauration est variée, avec des cuisines française, italienne, asiatique, américaine ou régionale."
+ ],
+ "conseils": [
+  "Concentrez les visites patrimoniales (Donjon, Musée du Donjon, Église Saint-Hilaire, Chapelle Saint-Martin) dans le même secteur, car ces lieux se rejoignent à pied.",
+  "Vérifiez les horaires d'ouverture et les conditions de visite de chaque musée et du Donjon avant de partir, les faits disponibles ne les précisant pas.",
+  "Gardez une demi-journée libre pour les jardins et les parcs, qui se prêtent bien à une pause entre deux visites.",
+  "Pour une visite plus calme, préférez les parcs et squares en semaine, lorsque la fréquentation est généralement plus faible.",
+  "Pour déjeuner sur le pouce, les enseignes de restauration rapide sont nombreuses, de la pizza au poke en passant par les tacos.",
+  "Si vous cherchez une table plus traditionnelle, Restaurant le Donjon et Le Gou Péi proposent une cuisine régionale.",
+  "Le Futur réservoir de biodiversité de la Vallée Guyot est en projet : prévoyez-le comme une ballade nature plutôt que comme un site aménagé.",
+  "Prenez le temps de lire les panneaux et de repérer les lieux de mémoire, comme le Monument aux Morts et le lieu consacré à Ernest Pérochon."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des lieux est riche et mérite de la répartition.",
+  "Négliger les jardins et les parcs en ne consacrant qu'au centre-ville, alors que plusieurs espaces verts sont dispersés dans la ville.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, les informations disponibles ne les mentionnant pas.",
+  "Confondre les lieux existants avec les projets à venir, comme le Futur jardin partagé ou le Futur réservoir de biodiversité de la Vallée Guyot."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Niort, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez les relevés météorologiques officiels avant de fixer vos dates, surtout si vous prévoyez une part importante de visites en extérieur.",
+ "un_jour": [
+  "Matin : visite du Donjon de Niort, puis du Musée du Donjon, qui sont à proximité l'un de l'autre.",
+  "Mi-journée : déjeuner au Restaurant le Donjon ou au Gou Péi, selon l'envie de cuisine régionale.",
+  "Début d'après-midi : flânerie vers l'Hôtel Hercule ou Maison de la Peste, puis l'Église Saint-Hilaire et le Miroir d'eau.",
+  "Fin d'après-midi : promenade au Port Boinot, en prenant le temps de s'y arrêter."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Donjon de Niort, Musée du Donjon, Musée Bernard d'Agesci, Hôtel Hercule ou Maison de la Peste, Église Saint-Hilaire et Chapelle Saint-Martin, avec un déjeuner au Restaurant le Donjon.",
+  "Jour 2 : musées et jardins. Atelier Clélia Alric, Palais mondial des clowns, École botanique et jardin du Marais mouillé, avec un passage par la Place Raoul Auzanneau et le Miroir d'eau.",
+  "Jour 3 : parcs et nature. Fort Foucault, Parc Camille RICHARD, Parc de la résidence Saint-André, Place de la Brèche et Port Boinot, avant de terminer par une promenade vers le Futur réservoir de biodiversité de la Vallée Guyot."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de patrimoine et de musées, qui aiment aussi se promener dans les jardins et les parcs entre deux visites.",
+ "date": "2026-12-18T21:15:09Z",
+ "modele": "claude-haiku-5-5"
+}

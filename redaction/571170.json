@@ -1,0 +1,42 @@
+{
+ "accroche": "Fondée en 1736 au Tatarstan, Bugulma a grandi autour de l'extraction du pétrole et de la fabrication de machines-outils. Hors des circuits habituels, la ville offre une immersion discrète dans le quotidien d'une cité industrielle russe.",
+ "pourquoi": [
+  "Une histoire industrielle lisible dans la ville, née de l'extraction pétrolière et de la fabrication de machines-outils.",
+  "Une escale singulière pour qui s'intéresse à l'histoire administrative soviétique : Bougoulma fut, du 21 février 1952 au 30 avril 1953, la capitale de l'éphémère oblast de Bougoulma.",
+  "Une concentration de mémoriaux et de monuments en plein air, dont le Героям ВОВ, la Вечный огонь et la stèle au Héros de l'Union soviétique А. П. Рудаков.",
+  "Une cuisine variée pour une ville de cette taille, de la cuisine russe à la cuisine orientale et régionale, avec un niveau de prix qui représente environ 0,46 fois celui de la France."
+ ],
+ "conseils": [
+  "Les menus et panneaux sont souvent en cyrillique : une application de traduction hors ligne ou quelques repères de l'alphabet vous aideront à lire les noms des lieux.",
+  "Beaucoup de sites recensés sont des mémoriaux et des monuments en plein air ; prenez le temps devant chaque stèle plutôt que d'enchaîner les visites.",
+  "Commencez par le Краеведческий музей (musée de l'histoire locale) pour situer la ville avant de partir à la découverte des sites extérieurs.",
+  "Vérifiez les horaires d'ouverture des musées, de la Пугачёвская пещера et des autres sites avant de vous déplacer : ils ne figurent pas dans les informations disponibles.",
+  "Pour un repas soigné et varié, le restaurant Ромено propose une carte large, avec pizzas, kebabs, grillades et plats russes.",
+  "Pour goûter à la cuisine régionale, Sufra Kebab mentionne cette spécialité, et Лепим и варим propose une cuisine russe en café.",
+  "Pour un repas rapide entre deux visites, les enseignes Додо Пицца, Вкусно — и точка et Шаурмалай offrent des options simples.",
+  "Les parks Парк культуры и отдыха et Детский парк, ainsi que le jardin СО Заря, sont de bonnes haltes pour une pause en plein air.",
+  "Les informations disponibles ne détaillent pas les transports : renseignez-vous sur place avant votre arrivée pour organiser vos déplacements entre les sites."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste mêle musées, parcs et mémoriaux, et demande du temps.",
+  "Arriver sans aucun repère en cyrillique : menus et panneaux ne sont pas toujours traduits.",
+  "Compter sur des horaires sans les vérifier : ceux des musées et des sites ne sont pas connus d'avance.",
+  "Chercher une offre touristique très structurée : Bugulma est avant tout une cité industrielle, et les services dédiés aux visiteurs ne sont pas décrits dans les faits disponibles."
+ ],
+ "quand_partir": "Les hivers sont froids, avec des maximales de -11,2 °C en janvier et de -9,6 °C en décembre. De mai à septembre, les températures sont les plus douces, juillet affichant la moyenne maximale la plus élevée avec 24,7 °C. Juin est le mois le plus arrosé (73 mm), tandis que février est le plus sec (30 mm).",
+ "un_jour": [
+  "Matin : visite du Краеведческий музей pour situer la ville, fondée en 1736, et son développement industriel.",
+  "Midi : déjeuner au restaurant Ромено ou au café Аиша.",
+  "Après-midi : parcours des mémoriaux, du Героям ВОВ au Вечный огонь, puis le Бугульминский колхозник et la stèle à А. П. Рудаков.",
+  "Fin d'après-midi : pause au Парк культуры и отдыха ou au jardin СО Заря.",
+  "Soirée : un verre au Пивной бар, pour finir la journée dans une ambiance locale."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et histoire. Musée Краеведческий, Дом-музей Я. Гашека, puis déjeuner à Ромено et soirée au café Луна.",
+  "Jour 2 : mémoriaux et monuments. Мемориальный комплекс 352-й Оршанской дивизии, stèle Н. П. Сентюков, monument В. И. Ленину, et la Пугачёвская пещера selon les horaires disponibles.",
+  "Jour 3 : parcs et site ferroviaire. Паровоз Л-9669 (Л-1765), Детский парк, парк дома техники et le jardin СО Заря, avec une pause au café Надежда."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire industrielle et soviétique, qui aime les lieux hors des circuits et accepte de se repérer en cyrillique.",
+ "date": "2026-12-09T09:57:35Z",
+ "modele": "claude-haiku-5-5"
+}

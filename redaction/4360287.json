@@ -1,0 +1,40 @@
+{
+ "accroche": "Landover est une ville américaine d'environ 23 000 habitants, à taille humaine, où l'on peut saisir rapidement l'organisation et le rythme du quotidien. Les informations vérifiées sur cette ville étant peu nombreuses, ces conseils se limitent volontairement à des repères généraux.",
+ "pourquoi": [
+  "Sa taille modeste, d'environ 23 000 habitants, permet d'en comprendre les grands axes en peu de temps.",
+  "Une ville de cette dimension se découvre surtout à travers sa vie ordinaire, pour qui préfère l'observation à la visite de monuments.",
+  "Elle convient à une escale ou à un court séjour pour découvrir un territoire américain de taille intermédiaire.",
+  "Sa population relativement réduite favorise des échanges simples avec les habitants, dans les commerces et les lieux de passage."
+ ],
+ "conseils": [
+  "Les lieux précis, horaires et adresses n'étant pas vérifiés ici, consultez le site officiel de la municipalité ou l'office de tourisme avant de partir.",
+  "Renseignez-vous à l'avance sur les transports disponibles : dans une ville de cette taille, la voiture ou un service de transport peut être plus pratique que la marche.",
+  "Téléchargez une carte hors ligne de la zone avant votre arrivée, afin de vous repérer sans connexion.",
+  "Prévoyez une marge de temps pour vos déplacements, les distances entre quartiers pouvant être plus longues qu'elles n'y paraissent sur une carte.",
+  "Vérifiez les conditions d'entrée et les moyens de paiement acceptés auprès de sources officielles avant votre voyage.",
+  "Pour les questions pratiques, les habitants et le personnel des établissements d'accueil restent la meilleure source d'information sur place.",
+  "Gardez une copie numérique de vos documents de voyage et de vos réservations, en cas de besoin."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des services et commerces que vous souhaitez visiter.",
+  "Supposer que tout est accessible à pied depuis un point central.",
+  "Vous fier à des données anciennes sur la ville, son organisation ou ses services.",
+  "Arriver sans plan de transport ni carte, en comptant uniquement sur le réseau mobile."
+ ],
+ "quand_partir": "Les normales climatiques de Landover n'ont pas été fournies, je ne peux donc pas recommander une saison en particulier. Consultez les données météorologiques officielles pour les mois envisagés avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : repérez sur une carte officielle le centre et les principaux axes de circulation de la ville.",
+  "Milieu de matinée : rendez-vous dans un commerce ou un lieu public fréquenté pour observer le quotidien des habitants.",
+  "Midi : déjeunez dans un établissement local, en demandant conseil au personnel sur les spécialités.",
+  "Après-midi : déplacez-vous vers un autre quartier pour comparer l'ambiance et l'organisation de l'espace urbain.",
+  "Fin de journée : faites le bilan de votre parcours et préparez l'itinéraire du lendemain à partir des horaires vérifiés."
+ ],
+ "trois_jours": [
+  "jour 1 : prise de repères, avec une carte officielle, les principaux axes et les transports disponibles, puis une première découverte du centre.",
+  "jour 2 : exploration des quartiers à l'écart du centre, en prenant le temps d'observer la vie locale et de discuter avec les habitants.",
+  "jour 3 : visite des lieux que vous aurez identifiés comme prioritaires, en tenant compte des horaires vérifiés, puis préparation du départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de la vie ordinaire américaine, à l'aise avec une visite sans grands monuments et prêt à préparer son itinéraire lui-même.",
+ "date": "2026-12-18T22:39:56Z",
+ "modele": "claude-haiku-5-5"
+}

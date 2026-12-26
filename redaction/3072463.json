@@ -1,0 +1,41 @@
+{
+ "accroche": "Kutná Hora, ville d'environ 21 800 habitants en Tchéquie, rassemble un grand nombre de lieux à découvrir, des musées aux églises en passant par les ruines et les belvédères. On y trouve aussi bien la cathédrale Nanebevzetí Panny Marie a sv. Jana Křtitele que l'ossuaire de Sedlec, deux sites qui méritent de prendre le temps.",
+ "pourquoi": [
+  "La ville compte une grande diversité de musées, du Musée de l'argent (České muzeum stříbra) au Musée du chocolat de Kutná Hora, ce qui permet de varier les centres d'intérêt en une seule visite.",
+  "L'ossuaire de Sedlec (Kostnice v Sedlci) est l'un des lieux les plus singuliers de la liste, et il se prête bien à une visite dans la matinée.",
+  "Les belvédères et les ruines, comme le Kaňk ou la hradiště Cimburk, offrent des points de vue et des promenades qui complètent les visites en intérieur.",
+  "Le site du důl Osel et la Géologie expositions de Čížkova skála ajoutent une dimension géologique et minière à un séjour centré sur le patrimoine.",
+  "Le réseau d'églises, chapelles et monuments, de la Chrám svaté Barbory à la Kaple Božího těla, rend la découverte du centre à pied très agréable."
+ ],
+ "conseils": [
+  "Commencez par le centre historique, où se concentrent la plupart des musées et des églises, afin de limiter les déplacements.",
+  "Réservez la matinée pour l'ossuaire de Sedlec, qui se trouve à l'écart du centre, et gardez l'après-midi pour les musées de la ville.",
+  "Vérifiez les horaires d'ouverture de chaque musée et de chaque site avant de partir, car ces informations ne figurent pas dans notre dossier et peuvent varier.",
+  "Prévoyez des chaussures confortables : la ville est vallonnée et plusieurs sites, comme les ruines de Cimburk ou les sommets de Velký et Malý Kuklík, demandent de la marche.",
+  "Pour une pause café ou thé, la Kavárna na Kozím Plácku est un bon point de départ entre deux visites.",
+  "Pour un repas typique, la Restaurace V Ruthardce et la Restaurand & Café Harmonia proposent une cuisine tchèque ou régionale.",
+  "Si vous cherchez une cuisine différente, les restaurants indien (Hindická restaurace), libanais (MUJ FALAFEL bistro) ou asiatique (Dobrá čajovna) offrent un contraste bienvenu après une journée de visites.",
+  "Le Hotel U Zvonu propose un petit-déjeuner, ce qui peut être pratique pour commencer tôt la visite de l'ossuaire."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires avant de partir : plusieurs lieux, dont les musées et l'ossuaire, peuvent fermer à des heures variables.",
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue, et les sites éloignés du centre demandent du temps de déplacement.",
+  "Négliger les sommets et les ruines par manque de préparation physique : certains se trouvent en dehors du centre et demandent une marche soutenue.",
+  "Compter sur un repas tardif dans les petits cafés et restaurants sans avoir consulté leurs horaires au préalable."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Kutná Hora, il est donc impossible de fonder une recommandation saisonnière précise à partir de ces seules données. Consultez des sources météorologiques officielles avant de fixer vos dates, surtout si vous prévoyez de nombreuses visites en extérieur comme les ruines, les belvédères ou les sommets.",
+ "un_jour": [
+  "Matin : visite de la cathédrale Nanebevzetí Panny Marie a sv. Jana Křtitele, puis du Musée de l'argent (České muzeum stříbra) dans le centre.",
+  "Midi : déjeuner à la Restaurace V Ruthardce, pour une cuisine tchèque.",
+  "Après-midi : découverte du Kaňk, belvédère offrant une vue sur la ville.",
+  "Fin de journée : pause au Kavárna na Kozím Plácku avant de flâner entre les églises du centre, comme la Chrám svaté Barbory."
+ ],
+ "trois_jours": [
+  "jour 1 : centre historique avec la cathédrale Nanebevzetí Panny Marie a sv. Jana Křtitele, le Musée de l'argent (České muzeum stříbra), le Musée du chocolat de Kutná Hora (Muzeum kutnohorské čokolády a čokoládovna) et le Dačického dům, puis dîner à la Kozlovna Barborský dvůr.",
+  "jour 2 : matinée à l'ossuaire de Sedlec (Kostnice v Sedlci), après-midi au důl Osel et à la géologie de Čížkova skála, puis les menhirs de Kutná Hora (Menhiry v Kutné Hoře).",
+  "jour 3 : ruines de la hradiště Cimburk, hradiště Denemark, belvédère du Kaňk, puis promenade vers les sommets de Velký et Malý Kuklík avant le dîner à la Restaurand & Café Harmonia."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire, de patrimoine religieux et de musées, qui apprécient aussi les promenades et les points de vue.",
+ "date": "2026-12-18T22:48:16Z",
+ "modele": "claude-haiku-5-5"
+}

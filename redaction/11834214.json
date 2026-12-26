@@ -1,0 +1,41 @@
+{
+ "accroche": "Maai Mahiu est une petite localité kényane d'environ 20 800 habitants, construite autour de sa gare ferroviaire. C'est une étape plutôt qu'une destination, mais elle se prête bien à une pause de quelques heures ou d'une nuit entre deux trajets.",
+ "pourquoi": [
+  "La gare ferroviaire est le repère central de la ville et le point de départ naturel pour découvrir le lieu à pied.",
+  "La ville compte plusieurs restaurants aux noms variés, dont une cuisine africaine à Ndonga Village, ce qui permet de bien manger sans chercher longtemps.",
+  "Les prix y sont nettement plus bas qu'en France, la consommation sur place coûtant en moyenne environ 44 % du niveau français.",
+  "Le climat reste doux toute l'année, avec des maximales généralement comprises entre 23 et 28 °C, ce qui rend les déplacements agréables hors saison des pluies.",
+  "Ville de taille modeste, elle est facile à appréhender et convient à qui apprécie les étapes calmes et sans affluence."
+ ],
+ "conseils": [
+  "Les informations disponibles sur Maai Mahiu sont peu détaillées : renseignez-vous sur place ou auprès de votre hébergement avant de prévoir un programme précis.",
+  "Le Cafe Ubuntu apparaît deux fois dans la liste des restaurants recensés : vérifiez l'adresse exacte avant de vous y rendre, car il peut s'agir d'une seule adresse référencée deux fois.",
+  "Pour un repas traditionnel, Ndonga Village propose une cuisine africaine, à privilégier si vous voulez goûter quelque chose de local.",
+  "Si vous voyagez en train, la gare est le point de repère évident : demandez-y les horaires des liaisons avant de planifier votre arrivée ou votre départ.",
+  "Le niveau de prix étant bas par rapport à la France, prévoyez un budget modeste pour les repas et les déplacements courts, tout en gardant une marge pour les imprévus.",
+  "Hors saison des pluies, les jours secs permettent de se déplacer à pied plus facilement ; en avril et en novembre, prévoyez des chaussures fermées et un imperméable.",
+  "Plusieurs établissements portent des noms de lodges ou de resorts (Georges Resort, Windy Ridge, Riba Springs, Greysands) : ils peuvent être une option pour dormir sur place, à confirmer directement auprès d'eux.",
+  "Gardez de la monnaie et des moyens de paiement adaptés à une petite localité, sans supposer que tous les établissements acceptent les cartes."
+ ],
+ "a_eviter": [
+  "Venir en avril, le mois le plus arrosé avec environ 154 mm de pluie réparties sur 26 jours, sans prévoir d'équipement adapté.",
+  "Planifier une journée entière sans avoir vérifié les horaires des trains et des restaurants, faute d'informations détaillées sur la ville.",
+  "Compter sur une offre d'activités ou de visites organisées : les faits disponibles n'en recensent pas, et il vaut mieux l'anticiper.",
+  "Se fier uniquement à la liste des restaurants sans appeler ou vérifier, certaines adresses apparaissant en double ou sans précision."
+ ],
+ "quand_partir": "Les mois les plus secs sont juillet, août, février et mars, avec entre 4 et 10 jours de pluie seulement. Juillet est le plus frais (environ 23 °C de maximale) et le plus sec, tandis qu'avril, avec 154 mm de pluie, et novembre, avec 112 mm, sont les mois les plus humides à éviter.",
+ "un_jour": [
+  "Arrivée à la gare ferroviaire, point de repère central de la ville, pour vous orienter.",
+  "Déjeuner à Ndonga Village, qui propose une cuisine africaine.",
+  "Pause à Cafe Ubuntu, en vérifiant l'adresse au préalable.",
+  "Dîner au Riba Springs ou au Greysands, selon ce qui est ouvert et disponible le jour de votre visite."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée par le train à la gare, installation dans un établissement de la ville, puis déjeuner à Ndonga Village pour goûter la cuisine africaine locale.",
+  "Jour 2 : matinée libre pour flâner autour de la gare et découvrir la vie de la petite ville, pause au Cafe Ubuntu, puis dîner au Windy Ridge.",
+  "Jour 3 : repas au Mount Longonot Transit Restaurant ou au VIP NEST LOUNGE avant de reprendre la route ou le train, en ayant vérifié les horaires de départ à la veille."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs itinérants qui apprécient les étapes discrètes, les petites localités sans affluence et les repas à petits prix entre deux grands trajets.",
+ "date": "2026-12-09T23:35:47Z",
+ "modele": "claude-haiku-5-5"
+}

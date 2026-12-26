@@ -1,0 +1,42 @@
+{
+ "accroche": "Sabzevar est une ville de la province du Khorasan-e-razavi, centre commercial d'une région agricole où l'on cultive raisins et raisins secs. Entre bazar couvert, mosquée, musées et nombreux parcs, elle se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Le vieux bazar, dont le marché couvert (بازار سرپوش) figure parmi les sites à voir, permet de saisir la vie commerciale de la ville, où fruits et légumes frais, séchés et en conserve sont exportés.",
+  "La mosquée Pamenar (مسجد پامنار) et plusieurs mémoriaux, dont le mémorial de Vaez Kashefi (مقبره واعظ کاشفی), offrent un aperçu du patrimoine religieux et historique local.",
+  "Le musée du pétrole (موزه نفت) et le musée d'ethnologie (موزه مردم شناسی سبزوار) complètent la visite par des thèmes industriels et populaires.",
+  "La colline archéologique de Damghani (تپه باستانی دامغانی) et le vieux Musalla historique (مصلی تاریخی سبزوار) rappellent que la ville portait déjà un nom au Moyen Âge, Beyhaq.",
+  "Les nombreux parcs, dont le parc Nour, la Shahr-bazi (شهربازی نور), et la ferme à dindons du Khorasan (مزرعه بوقلمون خراسان), permettent de passer du temps en plein air."
+ ],
+ "conseils": [
+  "Sabzevar se rejoint surtout par la route depuis Téhéran et Mashhad ; l'aéroport n'assure que des vols intérieurs, il faut donc prévoir un trajet terrestre pour arriver ou repartir.",
+  "Les sources donnent des distances différentes : environ 220 km ou 250 km à l'ouest de Mashhad. Vérifiez l'itinéraire avant de partir, surtout si vous voyagez en transport terrestre.",
+  "Le bazar est le lieu où observer la ville au quotidien : c'est un centre commercial actif, plus qu'un décor pour visiteurs.",
+  "Pour manger, les cafés sont nombreux : le Café Gusheh (کافه گوشه), le Café Aknun (کافه اکنون) ou le café Virgul (کافی شاپ ویرگول) sont cités dans les faits.",
+  "Pour un repas plus complet, le restaurant Mostoran (مستوران), la maison de kebab Ghodrati (خانه کباب قدرتی) ou le restaurant Hamayuni (رستوران همایونی) figurent parmi les adresses signalées.",
+  "Les parcs sont nombreux et répartis dans toute la ville ; en fin de journée, ils offrent une alternative agréable aux sites intérieurs.",
+  "Les fiches disponibles ne donnent ni horaires ni tarifs : renseignez-vous sur place avant de vous déplacer, notamment pour les musées et les monuments.",
+  "Pour une pause sucrée, la glacerie Shad (بستنی شاد) est mentionnée parmi les adresses à retenir."
+ ],
+ "a_eviter": [
+  "Visiter le centre-ville aux heures les plus chaudes de l'été : en juillet, la température maximale moyenne atteint 37,5 °C.",
+  "Compter sur l'avion pour rejoindre la ville depuis l'étranger : l'aéroport ne propose que des vols intérieurs.",
+  "Se fier à une seule distance pour planifier le trajet depuis Mashhad, les sources en donnent deux (220 et 250 km).",
+  "Arriver sans repère précis pour les lieux : plusieurs noms de parcs se répètent dans la liste (par exemple le parc Milad, présent deux fois), mieux vaut vérifier leur emplacement."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être avril-mai et octobre, avec des maximales moyennes entre 23 °C et 30 °C et des pluies modérées au printemps. Les étés sont très chauds, avec des maximales dépassant 35 °C de juin à août et presque aucune pluie. L'hiver est frais, avec des maximales autour de 8 à 11 °C de décembre à février.",
+ "un_jour": [
+  "Commencer par le vieux bazar couvert (بازار سرپوش), pour observer le commerce des fruits et légumes frais, séchés et en conserve.",
+  "Visiter la mosquée Pamenar (مسجد پامنار), puis le mémorial de Vaez Kashefi (مقبره واعظ کاشفی).",
+  "Faire une pause au Café Gusheh (کافه گوشه) ou au Café Aknun (کافه اکنون).",
+  "Déjeuner au restaurant Mostoran (مستوران) ou à la maison de kebab Ghodrati (خانه کباب قدرتی).",
+  "Terminer l'après-midi dans un parc, par exemple le parc Nour (شهربازی نور) ou le parc Dāneshju (پارک دانشجو)."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au vieux bazar couvert (بازار سرپوش) et visite de la mosquée Pamenar (مسجد پامنار) ; déjeuner au restaurant Mostoran (مستوران) ; fin de journée au parc Dāneshju (پارک دانشجو).",
+  "jour 2 : visite du musée du pétrole (موزه نفت) et du musée d'ethnologie (موزه مردم شناسی سبزوار) ; après-midi à la colline archéologique de Damghani (تپه باستانی دامغانی) et au vieux Musalla historique (مصلی تاریخی سبزوار) ; dîner à la maison de kebab Ghodrati (خانه کباب قدرتی).",
+  "jour 3 : matinée aux mémoriaux, dont celui de Vaez Kashefi (مقبره واعظ کاشفی) et le tombeau de Bograt (آرامگاه بقراط) ; après-midi à la ferme à dindons du Khorasan (مزرعه بوقلمون خراسان) ou au parc Nour (شهربازی نور) ; pause glacée à la glacerie Shad (بستنی شاد)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de la vie locale et du commerce régional, qui aime flâner dans un bazar, visiter des musées modestes et prendre son temps loin des grands circuits.",
+ "date": "2026-12-19T02:50:24Z",
+ "modele": "claude-haiku-5-5"
+}

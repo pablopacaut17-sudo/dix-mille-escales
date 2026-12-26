@@ -1,0 +1,41 @@
+{
+ "accroche": "Buaran est une petite ville indonésienne d'environ 38 800 habitants, où la chaleur reste élevée toute l'année. Les données disponibles décrivent surtout un climat régulier, des saisons de pluie bien marquées et un coût de la vie nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 38 800 habitants, pour qui préfère une petite agglomération à une grande métropole.",
+  "Un budget contenu : selon l'indice fourni, le niveau des prix atteint environ 0,37 fois celui de la France.",
+  "Des températures stables, avec des maximales mensuelles comprises entre 27,7 et 31 °C, pour qui aime la chaleur sans grand écart saisonnier.",
+  "Une saison sèche nette, de juin à septembre, plus favorable aux sorties à pied et aux activités en extérieur."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements légers et respirants, car les maximales mensuelles ne descendent pas sous 27 °C au cours de l'année.",
+  "Emportez un parapluie ou un imperméable de novembre à mars, période où les cumuls mensuels dépassent 200 mm de pluie.",
+  "Réservez vos sorties en extérieur de juin à septembre, quand les précipitations mensuelles sont les plus faibles.",
+  "Programmez vos activités physiques tôt le matin ou en fin de journée, surtout en septembre et octobre, les mois les plus chauds avec des maximales de 30,7 et 31 °C.",
+  "Prévoyez une pause à l'ombre en milieu de journée, quand la chaleur est la plus forte.",
+  "Le niveau des prix est une moyenne : vérifiez les tarifs réels sur place avant de fixer votre budget quotidien.",
+  "Gardez de l'argent liquide pour les petites dépenses, en vérifiant au préalable si les paiements par carte sont acceptés.",
+  "Les données dont nous disposons ne détaillent ni les lieux à visiter ni les transports ou horaires : consultez des sources récentes avant le départ."
+ ],
+ "a_eviter": [
+  "Organiser des visites en plein après-midi d'octobre, lorsque les températures atteignent leur niveau le plus élevé.",
+  "Partir en décembre ou janvier sans vêtements imperméables ni plan de secours pour vos déplacements, les pluies étant alors les plus abondantes.",
+  "Supposer que tous les prix seront bas : l'indice est une moyenne qui peut masquer de fortes variations.",
+  "Partir sans avoir vérifié les informations pratiques, faute de données détaillées dans les sources disponibles."
+ ],
+ "quand_partir": "Les mois les plus secs sont août (29 mm), juillet (66 mm) et septembre (65 mm), avec des maximales comprises entre 28,6 et 30,7 °C. De novembre à mars, les pluies dépassent 200 mm par mois, avec un pic en février (337 mm). Juillet à septembre offre donc le meilleur équilibre entre peu de pluie et températures stables.",
+ "un_jour": [
+  "Matin : partez tôt, avant que la chaleur ne monte, pour une promenade à pied dans le centre-ville.",
+  "Fin de matinée : demandez sur place les lieux d'intérêt à découvrir, les données disponibles n'en citant aucun.",
+  "Midi : pause à l'ombre, puis repas dans un établissement local.",
+  "Après-midi : activité en intérieur ou temps de repos, en évitant les heures les plus chaudes.",
+  "Fin de journée : reprenez les sorties en extérieur lorsque la chaleur baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, puis premier repérage à pied du centre-ville et des moyens de déplacement disponibles.",
+  "jour 2 : journée d'observation de la vie quotidienne, en sortant tôt le matin et en privilégiant les heures fraîches pour les déplacements à pied.",
+  "jour 3 : journée plus souple, avec une marge pour les imprévus et la préparation du retour."
+ ],
+ "pour_qui": "Le voyageur autonome, au budget modéré, qui apprécie une ville à taille humaine et la chaleur, et qui accepte de préparer lui-même ses recherches faute d'informations détaillées.",
+ "date": "2026-12-09T15:33:02Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Al Bahah, ville saoudienne d'environ 88 400 habitants, se découvre à travers ses parcs, ses forêts et ses sommets aux noms évocateurs. C'est une destination pour qui aime marcher en plein air, prendre de la hauteur et alterner les visites avec des pauses dans des cafés.",
+ "pourquoi": [
+  "La ville réunit des espaces très variés : forêts, parcs urbains, fermes de roses et sommets.",
+  "Le Jabal Ghayb et le Jabal Abu Zayd offrent deux ascensions à inscrire dans votre programme.",
+  "Plusieurs parcs portent le nom de princes, ce qui en fait des lieux faciles à repérer dans la ville.",
+  "La forêt de Raghdan se prête à une promenade plus calme que les sites de montagne.",
+  "Une petite sélection de cafés, du café-donut au Jazz Cafe, permet de faire des pauses variées entre deux visites."
+ ],
+ "conseils": [
+  "Les lieux sont recensés en arabe : notez leur nom original sur votre téléphone ou demandez-le sur place, car les translittérations varient beaucoup d'une source à l'autre.",
+  "Le parc Al-Habashi apparaît deux fois dans la liste : il s'agit d'un seul lieu, à ne compter qu'une fois dans votre itinéraire.",
+  "Vérifiez les horaires d'ouverture des parcs et des cafés avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Pour les sommets, partez tôt le matin, avant la chaleur, et prévoyez de l'eau et une protection solaire.",
+  "Le site classé « Ruines » (مطل للنوم والمبيت) a un usage indiqué comme lieu de repos et de nuitée ; renseignez-vous sur son accès avant de vous y rendre.",
+  "Regroupez vos visites par secteur afin de limiter les allers-retours dans la ville.",
+  "Pour une pause entre deux visites, Barnes, Shahi al-Ghaba, US. CAFE et Jazz Cafe sont les adresses retenues.",
+  "Respectez les usages locaux dans l'espace public et dans les lieux de nature."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : parcs, sommets et cafés demandent plusieurs demi-journées.",
+  "Partir sans vérifier les horaires et les conditions d'accès, faute d'information fiable dans nos données.",
+  "Compter deux fois le parc Al-Habashi, qui figure deux fois dans la liste.",
+  "S'engager sur les sommets en pleine chaleur de la journée, sans eau suffisante.",
+  "Chercher les lieux uniquement en français : utilisez les noms arabes pour les retrouver sur une carte."
+ ],
+ "quand_partir": "Nos faits ne contiennent pas de normales climatiques pour Al Bahah, il n'est donc pas possible d'indiquer la meilleure saison à partir de données vérifiées. Avant de réserver, consultez les relevés météo mensuels de la ville, surtout si vous prévoyez de marcher sur les sommets ou de passer du temps dans les parcs en plein air.",
+ "un_jour": [
+  "Matin : parc du prince Mohammed ben Saoud (حديقة الأمير محمد بن سعود) pour une première promenade.",
+  "Midi : pause au café Shahi al-Ghaba (شاهي الغابة).",
+  "Après-midi : forêt de Raghdan (غابة رغدان).",
+  "Fin de journée : montée au Jabal Abu Zayd (جبل ابو زيد) pour prendre de la hauteur, ou au Jabal Ghayb (جبل غيب) si vous préférez.",
+  "Soirée : halte au Jazz Cafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : matin à la ferme de roses (اكواخ ومزرعة الورد), après-midi dans la forêt de Raghdan, soirée au café Barnes.",
+  "Jour 2 : ascension du Jabal Ghayb le matin, puis du Jabal Abu Zayd, en partant tôt pour éviter la chaleur.",
+  "Jour 3 : visite des parcs Al-Hussam (حديقة الحسام), du prince Hussam (منتزه الأمير حسام), du prince Sultan (منتزه الأمير سلطان) et Al-Habashi (حديقة الحبشي), avec une pause finale à US. CAFE."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher en plein air, explorer les parcs et les sommets, et alterner les découvertes avec des pauses dans des cafés.",
+ "date": "2026-12-18T20:47:20Z",
+ "modele": "claude-haiku-5-5"
+}

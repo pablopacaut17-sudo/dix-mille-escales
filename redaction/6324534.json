@@ -1,0 +1,42 @@
+{
+ "accroche": "Vrilissia est une petite ville de l'Attique, à l'extrémité nord-est de la métropole d'Athènes, près de la montagne du Pentélique. Ses parcs, son petit bois et ses cafés offrent une pause plus calme que le centre de la capitale.",
+ "pourquoi": [
+  "La ville compte plusieurs parcs et un petit bois, et la montagne du Pentélique n'est pas loin.",
+  "Vrilissia est accessible par l'autoroute Attikí Odós et par le train de banlieue, ce qui facilite les liens avec Athènes.",
+  "Les lieux culturels sont peu nombreux mais variés : un musée consacré au théâtre d'ombres, des mémoriaux et des galeries.",
+  "On y trouve une large gamme d'adresses, des cafés aux restaurants grecs de souvlaki et de grill.",
+  "Le niveau des prix est d'environ 0,78 fois celui de la France, ce qui rend le séjour moins coûteux qu'en France."
+ ],
+ "conseils": [
+  "Le train de banlieue est une option pour rejoindre Athènes, la ville étant desservie par cette ligne.",
+  "Beaucoup de noms de lieux et d'établissements sont écrits en grec ; les repérer en alphabet grec sur une carte facilite les déplacements.",
+  "Les horaires et tarifs des musées, mémoriaux et galeries ne figurent pas dans nos données : vérifiez-les avant votre venue.",
+  "Pour un souvlaki rapide, Hoffy's et Το Ελληνικό Σουβλάκι sont deux adresses citées dans nos données.",
+  "Pour une pause sucrée ou un petit-déjeuner, Etsi & Allios propose glaces, crêpes et breakfast.",
+  "Pour un déjeuner plus posé, Κρήσσα Γη propose une cuisine grecque et méditerranéenne, et Grill Square une cuisine grecque au grill.",
+  "Si vous comptez marcher vers le petit bois ou vers le Pentélique, prévoyez des chaussures adaptées.",
+  "Évitez les marches longues en milieu de journée en été, car les températures maximales moyennes dépassent 33 °C en juillet et août.",
+  "Prévoyez un vêtement de pluie en novembre et décembre, les mois les plus arrosés."
+ ],
+ "a_eviter": [
+  "Venir en plein été pour de longues balades en journée, juillet et août étant très chauds.",
+  "Partir sans vérifier les horaires des lieux de visite, qui ne figurent pas dans nos données.",
+  "Chercher une offre touristique très dense : Vrilissia est avant tout une petite commune de banlieue, avec quelques lieux à voir.",
+  "Négliger novembre à janvier, mois où les précipitations sont les plus importantes de l'année."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 13 °C en janvier à près de 35 °C en juillet. Avril, mai, septembre et octobre offrent des températures plus douces, avec des pluies modérées. Juillet est le mois le plus sec, mais aussi le plus chaud.",
+ "un_jour": [
+  "Matin : promenade dans les parcs de la ville, puis café chez Mikel ou Coffee Island.",
+  "Midi : déjeuner au Κρήσσα Γη, ou souvlaki chez Hoffy's.",
+  "Après-midi : visite du Σπαθάρειο Μουσείο Θεάτρου Σκιών, puis des mémoriaux Νίκος Γούναρης et Σπύρος Λούης.",
+  "Fin de journée : galerie Ζυγός, puis dîner au Grill Square ou au The Local Pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville, entre parcs et petit bois, cafés Mikel, Starbucks ou HOLE, puis dîner chez Hoffy's.",
+  "Jour 2 : culture et mémoire, avec le musée du théâtre d'ombres, les mémoriaux Αμαρυσία Άρτεμις, Νίκος Γούναρης et Σπύρος Λούης, et les galeries Σπύρος Λούης et Ζυγός.",
+  "Jour 3 : vers le Pentélique et le petit bois, déjeuner au Μπριζολάδικο του Γέρακα, puis retour à Athènes par le train de banlieue."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs qui souhaitent découvrir le quotidien d'une banlieue athénienne, avec ses parcs, ses cafés et ses lieux de mémoire, dans un cadre plus calme que le centre d'Athènes.",
+ "date": "2026-12-09T17:10:28Z",
+ "modele": "claude-haiku-5-5"
+}

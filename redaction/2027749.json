@@ -1,0 +1,42 @@
+{
+ "accroche": "Amursk, ville du kraï de Khabarovsk fondée en 1958, se découvre au fil de ses belvédères sur l'Amour et de ses monuments commémoratifs. C'est une escale sobre, loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Les belvédères offrent plusieurs points de vue sur le fleuve, dont la Vue depuis le Rocher (Вид с Утеса), le quai de l'Amour (Набережная Амура) et la Vue sur le Vieux Amour (Вид на Старый Амур).",
+  "Le Musée local d'histoire régionale (Амурский городской краеведческий музей) aide à comprendre l'histoire d'une ville relativement jeune.",
+  "Plusieurs mémoriaux jalonnent la ville, dont le monument aux bâtisseurs (Памятник Первостроителям города) et le monument aux défenseurs de la Patrie (Памятник защитникам Отечества).",
+  "Le mont Aldaikhonko (гора Альдайхонко) offre une option de randonnée ou de belvédère pour qui aime sortir de la ville.",
+  "Le niveau des prix est nettement inférieur à celui de la France, avec un indice d'environ 0,46 par rapport à la France."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en cyrillique : notez-les dans l'alphabet russe pour les montrer aux chauffeurs de taxi ou aux passants.",
+  "La carte locale propose des profils variés : cafés, restaurants de sushis, shashlyk (brochettes) et bars, ce qui permet de composer facilement ses repas.",
+  "La Shashlychnaya et les autres adresses de restauration rapide conviennent bien pour une pause rapide entre deux visites.",
+  "Le parc de la ville est un bon endroit pour une pause à l'ombre entre deux étapes.",
+  "Les données disponibles ne donnent pas les horaires ni les jours de fermeture des musées, belvédères et restaurants : vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer.",
+  "Prévoyez des vêtements chauds si vous venez hors été, les températures pouvant descendre à environ -19 °C en janvier.",
+  "Pour les belvédères et le mont Aldaikhonko, prévoyez de bonnes chaussures et un vêtement de pluie, surtout en été où les précipitations sont fréquentes.",
+  "Les anciens éléments de la ville, comme la tour de télévision démolie (снесенная телевышка), se visitent facilement à pied entre deux autres lieux."
+ ],
+ "a_eviter": [
+  "Venir en août sans équipement pluie : c'est le mois le plus arrosé, avec environ 113 mm de précipitations.",
+  "Arriver en plein hiver sans vêtements adaptés : la température maximale moyenne de janvier est d'environ -19 °C.",
+  "Compter sur des horaires d'ouverture non vérifiés, surtout pour les musées et les lieux culturels.",
+  "Confondre les belvédères et les lieux de mémoire : plusieurs sites portent des noms proches, il vaut mieux repérer leur nom exact en cyrillique avant de partir.",
+  "Partir sans prévoir un temps de marche : les points de vue et le mont Aldaikhonko demandent davantage de temps que les visites en ville."
+ ],
+ "quand_partir": "Juin à septembre sont les mois les plus doux, avec des températures maximales moyennes de 22,8 °C en juin, 26,1 °C en juillet et 24,6 °C en août. Août est toutefois le mois le plus pluvieux (113 mm), et juillet le suivant (108 mm). Mai et octobre sont plus frais, avec des maximales autour de 17 °C et 8 °C.",
+ "un_jour": [
+  "Matin : commencez par la Vue depuis le Rocher (Вид с Утеса), puis descendez vers le quai de l'Amour (Набережная Амура).",
+  "Midi : visitez le Musée local d'histoire régionale (Амурский городской краеведческий музей), puis déjeunez au restaurant Релакс (cuisine régionale).",
+  "Après-midi : promenez-vous dans le parc de la ville (городской парк) et rejoignez le belvédère Rodnik (Обзорная площадка СП Родник).",
+  "Fin de journée : allez voir la Vue sur le Vieux Amour (Вид на Старый Амур) et dînez au café Пятница."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville, avec le Dom Kultury (Дом Культуры), le centre de loisirs pour la jeunesse du district, le monument aux bâtisseurs, le char (Танк) et le monument aux défenseurs de la Patrie. Dîner au restaurant Суши мастер.",
+  "Jour 2 : musée local, puis temps libre au parc de la ville et pauses dans les cafés et bars de votre choix, comme Бархат, Империя ou Шкипер.",
+  "Jour 3 : randonnée vers le mont Aldaikhonko si le temps le permet, puis belvédères de la Vue depuis le Rocher et de la Vue sur le Vieux Amour. Terminez par la tour de télévision démolie et un dîner au restaurant Тянь-лун."
+ ],
+ "pour_qui": "Le voyageur curieux de l'Extrême-Orient russe, qui aime marcher, découvrir l'histoire locale et les points de vue sur le fleuve, et qui accepte une ville peu touristique aux horaires à vérifier.",
+ "date": "2026-12-09T14:26:01Z",
+ "modele": "claude-haiku-5-5"
+}

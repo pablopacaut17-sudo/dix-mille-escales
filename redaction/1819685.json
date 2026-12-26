@@ -1,0 +1,42 @@
+{
+ "accroche": "Kam Tin, localité de la R.A.S. de Hong Kong, réunit un musée de lettrés, une vingtaine de sommets accessibles et de nombreux petits jardins et aires de jeux. C'est une destination pour qui préfère marcher, observer le quartier et manger local plutôt que suivre les circuits habituels.",
+ "pourquoi": [
+  "Une vingtaine de sommets figurent parmi les lieux à voir, de Kai Kung Shan (雞公山) à Hung Fa Leng (紅花嶺), ce qui permet de composer des balades adaptées à votre temps et à votre souffle.",
+  "La Yi Tai Study Hall (錦田二帝書院), qui abrite un musée, offre un point d'ancrage culturel au cœur de la localité.",
+  "La Kam Tin Tree House (錦田樹屋) et le paifang 八鄉牌樓 comptent parmi les sites à voir hors des sommets.",
+  "La cuisine est variée : rice rolls, cuisine chinoise, thaïlandaise, coréenne, japonaise, hot dogs et bubble tea sont tous représentés dans la sélection d'adresses.",
+  "Les prix sont légèrement inférieurs à ceux de la France, d'environ 7,5 % selon l'indice fourni, ce qui rend les repas et les cafés plus abordables."
+ ],
+ "conseils": [
+  "Notez à la fois le nom en caractères chinois et la transcription anglaise de chaque lieu : c'est le moyen le plus sûr de vous repérer sur une carte ou auprès des habitants.",
+  "Pour les sommets, partez tôt dans la journée, emportez de l'eau et des chaussures de marche, et gardez une marge de temps pour redescendre avant la nuit.",
+  "Choisissez un ou deux sommets par jour plutôt que de les enchaîner : la variété des noms, des parcours et des vues justifie de prendre son temps.",
+  "Vérifiez les horaires de la Yi Tai Study Hall et des autres sites avant de vous déplacer, car ces informations ne figurent pas dans les données disponibles.",
+  "Commencez la journée par un rice roll au 發記腸粉粥品, une adresse simple qui donne le ton local.",
+  "Entre deux étapes, arrêtez-vous dans les petits jardins comme le Shui Mun Tau Rest Garden (水門頭花園) ou le Kat Hing Wai Garden (吉慶圍花園), souvent plus calmes que les sommets.",
+  "Pour une pause fraîche ou gourmande, le E.Tea (茶星人) propose du bubble tea et le Sora Cafe offre un espace pour se poser.",
+  "Les prix étant un peu plus bas qu'en France, n'hésitez pas à essayer plusieurs restaurants différents dans la même journée."
+ ],
+ "a_eviter": [
+  "Enchaîner plusieurs sommets dans la même journée sans marge de temps, ce qui fatigue vite et réduit le plaisir de la marche.",
+  "Confondre des noms proches comme Fat Au Shan (佛凹山) et Fat Au Pui (佛凹背) : vérifiez le nom exact sur votre carte avant de partir.",
+  "Venir en plein été pour les sommets : juin à septembre sont les mois les plus chauds et les plus pluvieux.",
+  "Se limiter aux enseignes connues : plusieurs adresses locales, comme le 過橋麵檔 ou le 華樂茶餐廳, méritent le détour.",
+  "Partir sans eau ni chaussures adaptées, en pensant que les parcours courts ne demandent pas de préparation."
+ ],
+ "quand_partir": "Décembre et janvier sont les mois les plus secs (20 mm de pluie en décembre, 22 mm en janvier) et les plus frais, avec des températures maximales autour de 20 à 21 °C. Novembre et février restent agréables, avec moins de 90 mm de pluie chacun. De juin à septembre, les températures maximales dépassent 30 °C et les pluies sont abondantes, août étant le mois le plus arrosé avec 318 mm sur 26 jours.",
+ "un_jour": [
+  "Matin : visite de la Yi Tai Study Hall (錦田二帝書院), le musée du quartier.",
+  "Midi : déjeuner au 敬輝農場, pour une cuisine chinoise, ou au 發記腸粉粥品 pour des rice rolls.",
+  "Après-midi : montée vers Kai Kung Shan (雞公山) ou Ho Hok Shan (蠔殼山), puis retour par la Kam Tin Tree House (錦田樹屋).",
+  "Fin de journée : dîner chez KOK KOK (thaïe) ou au 泰皇悅 (thaïe), selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la Yi Tai Study Hall (錦田二帝書院), découverte de la Kam Tin Tree House (錦田樹屋) et du 八鄉牌樓, dîner chez KOK KOK (thaïe).",
+  "Jour 2 : randonnée vers Kai Kung Shan (雞公山), Ho Hok Shan (蠔殼山) et Sze Pai Shek Shan (四排石山), déjeuner au 敬輝農場, dîner au Oi-Shi-Sushi (千之味刺身壽司專門店).",
+  "Jour 3 : tour des jardins et aires de jeux comme le Wah Shing Tsuen Children's Playground (華盛村兒童遊樂場), le Kat Hing Wai Garden (吉慶圍花園) et le Yuen Long Jockey Club Town Square (元朗賽馬會廣場), petit déjeuner au 發記腸粉粥品, déjeuner au The Queen of Siu Mai (燒賣皇后), pause au E.Tea (茶星人)."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime marcher, grimper vers les sommets et goûter une cuisine de quartier, sans chercher les grandes attractions touristiques.",
+ "date": "2026-12-09T23:09:25Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Jablonec nad Nisou, ville tchèque d'un peu plus de 46 000 habitants, se découvre entre musées du verre et du jouet, parcs et collines boisées. Une escale qui mêle patrimoine, mémoire et nature à portée de pas.",
+ "pourquoi": [
+  "Le Muzeum skla a bižuterie et le Muzeum Hraček offrent deux visites thématiques, l'une consacrée au verre et à la bijouterie, l'autre aux jouets.",
+  "Les sommets de la ville, comme le Novoveský vrch, le Bartlův vrch ou le Prosečský hřeben, offrent des balades accessibles et des points de vue sur les environs.",
+  "Le réseau de parcs est varié : le Pod přehradou, les Vrchlického sady, les Tyršovy sady ou le Máchův park permettent de marcher à différents rythmes.",
+  "La réserve naturelle du Jindřichovský mokřad et la baie Zátoka Cikánka sont des espaces naturels plus discrets, à découvrir hors des circuits habituels.",
+  "Les lieux de mémoire, comme le Rohanův kámen ou le Památník hrdinům 1. světové války, complètent la visite par une dimension historique."
+ ],
+ "conseils": [
+  "Réservez une demi-journée pour les musées et une autre pour les sommets, car la liste des belvédères et des collines est longue.",
+  "Pour un café entre deux visites, la Kavárna DaFi, le naKafi et le Story Cafe sont des adresses listées en centre-ville.",
+  "Pour un déjeuner régional, la Restaurace Radnice propose une cuisine locale.",
+  "Si vous aimez la cuisine asiatique, le Liên Quān et le Mộc- Pravá Vietnamská kuchyně proposent de la cuisine vietnamienne, et le Hungu de la cuisine asiatique.",
+  "Pour un repas rapide, le CITY KEBAB, le Miro Kebab ou le Burger Grill Pub sont des options simples.",
+  "Le Pivovar Volt, restaurant lié à une brasserie, est une étape agréable en soirée.",
+  "Prévoyez des chaussures adaptées pour les sommets et les sentiers des réserves naturelles.",
+  "Vérifiez les horaires des musées et des lieux de culte avant de partir, car ces informations ne figurent pas dans nos relevés."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des parcs et des sommets demande du temps.",
+  "Chercher deux sites distincts : la réserve Jindřichovský mokřad figure deux fois dans nos relevés, il s'agit sans doute d'un seul et même lieu.",
+  "Négliger la météo pour les visites en plein air, puisque une grande partie des curiosités sont des parcs, des sommets et des zones humides.",
+  "Partir sans vérifier les horaires des musées, des belvédères et des lieux de culte."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques, nous ne pouvons donc pas recommander de mois précis. Comme une grande partie des curiosités sont des parcs, des sommets et des zones humides, la météo influencera fortement votre expérience, et il est prudent de consulter les prévisions avant le départ.",
+ "un_jour": [
+  "Matin : visite du Muzeum skla a bižuterie, puis du Muzeum Hraček.",
+  "Midi : déjeuner à la Restaurace Radnice.",
+  "Début d'après-midi : promenade au Pod přehradou, puis dans les Vrchlického sady.",
+  "Fin d'après-midi : montée au Novoveský vrch ou au Bartlův vrch.",
+  "Soirée : dîner au Pivovar Volt."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Muzeum skla a bižuterie et du Muzeum Hraček, pause au Story Cafe, puis dîner au Liên Quān.",
+  "Jour 2 : promenade dans les Vrchlického sady, les Tyršovy sady, le Máchův park et le park v Aleji, déjeuner à la Restaurace Radnice, puis visite de l'église du Kostel Nejsvětějšího Srdce Ježíšova.",
+  "Jour 3 : randonnée vers le Maršovický vrch et le Prosečský hřeben, découverte de la réserve du Jindřichovský mokřad, montée à la Rozhledna Nisanka, puis dîner au CITY KEBAB ou au Miro Kebab."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine industriel et de musées thématiques, qui aime les balades en plein air et les cafés de quartier.",
+ "date": "2026-12-18T21:27:29Z",
+ "modele": "claude-haiku-5-5"
+}

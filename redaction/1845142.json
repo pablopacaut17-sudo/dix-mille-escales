@@ -1,0 +1,41 @@
+{
+ "accroche": "Jumunjin est une ville portuaire d'environ 20 600 habitants, en Corée du Sud. Son port et ses nombreux restaurants de poisson donnent au lieu un rythme simple et authentique, loin des grandes métropoles.",
+ "pourquoi": [
+  "La taille de la ville, environ 20 600 habitants, permet de tout découvrir à pied sans se sentir pressé.",
+  "Le port est au cœur de la vie locale et donne à la ville son caractère.",
+  "La ville compte une vingtaine de restaurants de poissons crus (횟집), idéaux pour découvrir la cuisine de la mer.",
+  "Le site 주문진 방사제, lié au tournage de la série Dokkaebi (도깨비), attire les amateurs de dramas coréens.",
+  "Les prix sont environ 25 % inférieurs à ceux de la France, ce qui rend les repas et les séjours plus abordables."
+ ],
+ "conseils": [
+  "Dans les restaurants de 횟집, comparez les menus affichés à l'entrée avant de vous installer, car les formules varient d'une enseigne à l'autre.",
+  "Les noms des enseignes sont en coréen : notez-les en hangul pour les montrer au chauffeur de taxi ou au personnel, ou utilisez une application de traduction pour lire les menus.",
+  "Si vous ne mangez pas de poisson cru, les enseignes 맘스터치, 롯데리아 et le restaurant 구이본부 25시, spécialisé dans les fruits de mer, offrent des alternatives.",
+  "Le niveau des prix étant environ 25 % inférieur à celui de la France, un repas au restaurant peut se prévoir sans trop de calculs.",
+  "Le parc 중앙공원 est une bonne halte pour souffler entre deux visites du port.",
+  "Le site 주문진 방사제 se découvre à pied, en longeant la digue, idéalement en fin de journée pour la lumière sur l'eau.",
+  "Pendant les mois de juillet et d'août, prévoyez un parapluie et des vêtements qui sèchent vite, car ce sont les mois les plus pluvieux.",
+  "Renseignez-vous sur les horaires des commerces avant de partir, les informations sur ce point n'étant pas détaillées ici."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans parapluie : juillet (345 mm) et août (284 mm) sont les mois les plus arrosés de l'année.",
+  "Arriver en hiver mal couvert : en janvier, la température maximale moyenne n'atteint que 1,9 °C.",
+  "Choisir un restaurant au hasard sans regarder le menu, car les offres et les produits varient beaucoup d'une enseigne de 횟집 à l'autre.",
+  "Passer à côté des restaurants de fast-food si l'on a besoin d'un repas rapide et peu coûteux pendant la journée."
+ ],
+ "quand_partir": "Les mois de mai (19,1 °C de maximale moyenne, 80 mm de pluie) et d'octobre (17,2 °C, 91 mm) offrent des températures douces et des pluies plus modérées. L'hiver est nettement plus froid, avec des maximales moyennes proches de 2 à 4 °C de décembre à février. L'été, juillet et août, est chaud (25 à 26 °C) mais très arrosé.",
+ "un_jour": [
+  "Matin : longer la digue 주문진 방사제, site lié au tournage de la série Dokkaebi (도깨비).",
+  "Midi : déjeuner dans l'un des restaurants de poisson cru du port, comme 주문진횟집 ou 처녀횟집.",
+  "Après-midi : pause et promenade au 중앙공원.",
+  "Soir : dîner de fruits de mer au restaurant 구이본부 25시."
+ ],
+ "trois_jours": [
+  "Jour 1 : installation, promenade au 중앙공원 pour prendre vos repères, puis premier repas dans un restaurant de 횟집 du port.",
+  "Jour 2 : matinée sur la digue 주문진 방사제, après-midi à comparer les menus de plusieurs 횟집 pour choisir celui qui vous convient, dîner au 구이본부 25시.",
+  "Jour 3 : flânerie le long du port et déjeuner rapide à 롯데리아 ou 맘스터치 avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie portuaire et de la cuisine de la mer, qui apprécie les petites villes calmes, les repas simples et les budgets modérés.",
+ "date": "2026-12-09T23:41:49Z",
+ "modele": "claude-haiku-5-5"
+}

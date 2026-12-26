@@ -1,0 +1,40 @@
+{
+ "accroche": "Qorasuv est une petite ville ouzbèke d'environ 33 000 habitants, où le temps se mesure à la vie de quartier plutôt qu'aux étapes touristiques. Les informations disponibles sont modestes, mais elles dessinent un séjour simple, peu coûteux et marqué par les saisons.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 33 000 habitants, où l'on prend le temps de découvrir le rythme local.",
+  "Un coût de la vie très modéré : le niveau des prix y est d'environ 38 % de celui observé en France.",
+  "Des saisons nettement contrastées, avec des étés chauds (une moyenne maximale proche de 30 °C en juillet) et des hivers froids (environ 2 °C en janvier).",
+  "Deux adresses pour faire une pause et manger : les cafés Anhor et Ал - Барака, qui constituent un point de départ simple pour découvrir la ville."
+ ],
+ "conseils": [
+  "Les informations dont nous disposons ne recensent ni monuments ni musées : renseignez-vous sur place, auprès de votre hébergement, pour trouver les lieux à visiter.",
+  "Les noms des établissements sont donnés en alphabet latin pour l'un et en cyrillique pour l'autre ; notez les deux graphies avant de partir pour pouvoir les montrer à un passant.",
+  "Le budget se prévoit facilement : avec un niveau de prix d'environ 38 % de celui de la France, les dépenses courantes restent modestes.",
+  "Commencez vos repas par les deux cafés recensés, qui permettent une première approche de la cuisine et des habitudes locales.",
+  "Habillez-vous en couches : l'écart entre l'hiver et l'été est grand, et les moyennes maximales de janvier restent autour de 2 °C.",
+  "En été, les moyennes maximales dépassent 26 °C de juin à août : mieux vaut sortir tôt le matin et en fin de journée.",
+  "Prévoyez un vêtement imperméable au printemps : mars et avril sont les mois les plus arrosés, avec environ 31 et 32 mm de pluie en moyenne.",
+  "Vérifiez les horaires des cafés avant de vous y rendre, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud, les moyennes maximales restant proches de 2 à 4 °C de décembre à février.",
+  "Partir en juillet sans protection contre la chaleur, la moyenne maximale atteignant près de 30 °C.",
+  "Planifier un séjour au printemps sans parapluie, avril étant le mois le plus pluvieux de l'année.",
+  "Compter uniquement sur les deux adresses recensées pour organiser tous vos repas, faute de données sur d'autres établissements."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures douces à chaudes, avec une moyenne maximale d'environ 21,5 °C en mai et de 23,5 °C en septembre. Septembre est le mois le plus sec, avec 4 mm de pluie en moyenne, tandis que les mois de juin à août sont chauds. Décembre à février restent froids et sont les moins adaptés à la découverte de la ville.",
+ "un_jour": [
+  "Matin : prendre un café à Anhor pour commencer la journée sur place.",
+  "Milieu de matinée : marcher dans la ville à votre rythme, en privilégiant les heures fraîches selon la saison.",
+  "Déjeuner : faire une pause au café Ал - Барака.",
+  "Fin d'après-midi : rentrer à votre hébergement au moment où la chaleur baisse, notamment en été."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis un premier café à Anhor pour prendre vos repères.",
+  "jour 2 : journée de marche dans la ville, déjeuner au café Ал - Барака, et temps libre selon la météo du moment.",
+  "jour 3 : matinée tranquille, puis dernier passage dans l'un des deux cafés avant de quitter la ville."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie quotidienne, qui accepte une ville sans grandes attractions recensées et qui souhaite un budget réduit.",
+ "date": "2026-12-09T16:38:39Z",
+ "modele": "claude-haiku-5-5"
+}

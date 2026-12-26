@@ -1,0 +1,42 @@
+{
+ "accroche": "Thānesar, ville d'un peu plus de 155 000 habitants, réunit une série de parcs, de musées et de sites à voir dans un espace où l'on peut tout parcourir sans se presser. Entre deux visites, les cafés et les restaurants offrent de quoi faire des pauses agréables.",
+ "pourquoi": [
+  "Une ville de taille modérée, avec 155 152 habitants, où les visites restent à portée de main.",
+  "Une belle variété de parcs, du Rose Garden à l'O.P. Jindal Park en passant par le Harshverdhan Park, pour ralentir le rythme.",
+  "Plusieurs musées aux thèmes différents, dont le Science Museum, le Shri Krishna Museum et le Kurukshetra Panorama and Science Centre.",
+  "Des sites à voir en plein air, comme le Brahma sarovar, le Ban Ganga ou le Harsh Ka Tila, qui se prêtent bien à la promenade.",
+  "Une offre de restauration assez variée, des dosas du Sud indien aux cholle bhature, en passant par les pizzas et les cafés."
+ ],
+ "conseils": [
+  "Les noms de Kurukshetra apparaissent dans plusieurs lieux de la liste : prévoyez de regrouper vos visites par secteur une fois sur place, faute de données de distance dans nos informations.",
+  "Les horaires et tarifs des musées, parcs et sites ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Les parcs et les sites en plein air se combinent facilement avec une pause café : Black Beans Cafe, Barista ou Eve's Cafe sont des adresses pratiques pour cela.",
+  "Pour un petit déjeuner ou un déjeuner plus léger, Dosa Plaza et Madrasi Dosa proposent une cuisine du Sud de l'Inde.",
+  "Pour un repas copieux, les cholle bhature sont servis chez Gulshan Bhai Ke Cholle Bhature et chez Dilli Walon Ke Cholle Bhature.",
+  "Pour un repas plus familier et rapide, Domino's, Pizza Hut ou Cafe Feca sont proposés dans la liste.",
+  "Le NIT Kurukshetra abrite plusieurs espaces verts, dont le NIT Kurukshetra Park et l'AE Lawns : une bonne option pour une pause calme.",
+  "Notez les adresses avant de partir, car les noms de certains établissements se répètent dans nos données et il vaut mieux repérer le bon."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires ou à des tarifs non vérifiés, alors que nos données ne les mentionnent pas.",
+  "Enchaîner plusieurs musées et sites dans la même journée sans prévoir de pause dans les parcs.",
+  "Prendre tous ses repas dans le même établissement : la liste propose une gamme de cuisines qui mérite d'être explorée.",
+  "Partir sans avoir repéré l'emplacement exact des lieux, puisque nos données ne contiennent pas d'adresses précises."
+ ],
+ "quand_partir": "Nos données ne contiennent aucune normale climatique pour Thānesar, nous ne pouvons donc pas recommander une saison précise. Consultez un service météorologique avant votre départ pour choisir vos dates en fonction des températures et des précipitations attendues, notamment pour les visites en plein air.",
+ "un_jour": [
+  "Matin : visite du Brahma sarovar, site à voir en plein air.",
+  "Fin de matinée : découverte du Shri Krishna Arjun Rath et du Harsh Ka Tila.",
+  "Midi : déjeuner à Dosa Plaza ou chez Gulshan Bhai Ke Cholle Bhature.",
+  "Après-midi : visite du Kurukshetra Panorama and Science Centre, puis du Science Museum.",
+  "Fin de journée : promenade au Rose Garden."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des sites en plein air, avec le Brahma sarovar, le Ban Ganga et le Harsh Ka Tila, puis un café à Black Beans Cafe.",
+  "Jour 2 : journée consacrée aux musées, avec le Shri Krishna Museum, le Dharohar et le Science Museum, et un déjeuner aux cholle bhature chez Dilli Walon Ke Cholle Bhature.",
+  "Jour 3 : temps dans les parcs, avec le Rose Garden, l'O.P. Jindal Park et le Harshverdhan Park, avant un dîner à Pizza Hut ou chez Cafe Feca et une visite du Sheikh Chilli Tomb."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner visites de sites, pauses dans les parcs et découvertes culinaires, et qui accepte de préparer son itinéraire lui-même.",
+ "date": "2026-12-18T20:28:30Z",
+ "modele": "claude-haiku-5-5"
+}

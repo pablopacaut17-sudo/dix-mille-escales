@@ -1,0 +1,42 @@
+{
+ "accroche": "Le 12e arrondissement de Paris rassemble musées, aquarium et cinémathèque, avec une carte de restaurants qui va de la cuisine régionale aux ramens et aux pizzas. Il se prête à des journées variées, entre visites culturelles et tables de quartier pour déjeuner ou dîner.",
+ "pourquoi": [
+  "Le quartier offre une belle variété de musées, du Musée de l'histoire de l'immigration aux Pavillons de Bercy, en passant par le Musée Horticole des Murs à Pêches.",
+  "La Cinémathèque Française et l'Aquarium tropical sont des options bienvenues les jours de pluie ou pour un après-midi plus calme.",
+  "Les prix y sont proches de la moyenne française, avec un indice de 1,0 par rapport à la France.",
+  "La restauration est très diversifiée : cuisine régionale, française, italienne, japonaise, méditerranéenne ou mexicaine, avec aussi de nombreuses adresses de burgers et de pizzas.",
+  "Le centre d'art contemporain Tignous et l'église du Saint-Esprit complètent la visite pour qui aime flâner entre culture et patrimoine."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et jours d'ouverture des musées et de la Cinémathèque Française avant de vous déplacer, car ces informations ne figurent pas dans les données disponibles.",
+  "Pour un déjeuner rapide, les enseignes de restauration rapide sont nombreuses, comme Five Guys, Big Fernand, Burger King ou Ocho pour la cuisine mexicaine.",
+  "Pour un repas plus posé, Le Cerf, Nido, La Fille à Papa et L'Aubergeade proposent une cuisine française.",
+  "Les amateurs de cuisine régionale trouveront Ty Louis, et Les Mondes Bohèmes propose une cuisine française de restaurant.",
+  "Pour la cuisine japonaise, SushiFun se concentre sur les sushis et Sugoï Ramen sur les ramen.",
+  "Les amateurs de pizza ont le choix entre Venezia, Del Arte, Les Officiers et l'Irish Pub.",
+  "Pour un café, Starbucks figure dans la sélection, et Les Officiers combine café et cuisine régionale.",
+  "Les musées et la Cinémathèque sont de bonnes alternatives lorsque la pluie s'invite, car les jours de pluie sont fréquents toute l'année."
+ ],
+ "a_eviter": [
+  "Ne supposez pas que tous les lieux de la liste sont dans le 12e : le Musée de Nogent-sur-Marne et la Mairie de Charenton-le-Pont se trouvent dans des communes distinctes.",
+  "Ne vous fiez pas uniquement au nom d'un restaurant : les adresses et les prix précis ne sont pas renseignés, il est donc prudent de les vérifier avant de vous y rendre.",
+  "Ne partez pas en hiver sans prévoir de la pluie : janvier compte 82 mm de précipitations sur 13 jours.",
+  "Ne planifiez pas une visite de musée sans avoir confirmé l'ouverture ce jour-là."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maxima de 19,3 °C en mai, 24 à 25 °C de juin à août et jusqu'à 25,1 °C en août. Février est le mois le plus sec, avec 46 mm sur 9 jours de pluie, tandis que juillet est le plus arrosé avec 89 mm. Les mois d'hiver restent frais, avec des maxima de 7,1 °C en janvier et de 8,6 °C en décembre.",
+ "un_jour": [
+  "Matinée au Musée de l'histoire de l'immigration.",
+  "Déjeuner au Ty Louis pour la cuisine régionale, ou à Ocho pour une option plus rapide.",
+  "Après-midi aux Pavillons de Bercy (Musée).",
+  "Fin de journée à la Cinémathèque Française.",
+  "Dîner aux Mondes Bohèmes ou au Cerf."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Musée de l'histoire de l'immigration et des Pavillons de Bercy, puis dîner à La Fille à Papa pour une cuisine française régionale.",
+  "Jour 2 : Aquarium tropical, Centre Tignous d'Art Contemporain et Musée Horticole des Murs à Pêches, avec une pause déjeuner chez Sugoï Ramen ou SushiFun, et un dîner italien chez Venezia ou Del Arte.",
+  "Jour 3 : visite de l'Église du Saint-Esprit et de la Cinémathèque Française, puis une excursion vers les communes voisines du Musée de Nogent-sur-Marne et de la Mairie de Charenton-le-Pont, avant un dernier repas à Nido ou L'Aubergeade."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées, de cinéma et de patrimoine, qui aiment alterner visites culturelles et tables variées sans chercher un budget supérieur à la moyenne française.",
+ "date": "2026-12-19T03:29:33Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "José Cardel est une ville mexicaine d'environ 19 000 habitants, où la vie se concentre autour de ses parcs et de ses petites cuisines de rue. Une étape simple, à parcourir à pied, au fil des stands de jus, de tacos et de fruits de mer.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se parcourt sans effort et permet de sortir des itinéraires les plus fréquentés.",
+  "Une offre de restauration variée, des fruits de mer aux tacos, en passant par les jus de fruits, les antojitos et les glaces.",
+  "Deux espaces verts centraux, le Parque Vicente Lopez et le Parque Central Revolución, pour une pause à l'ombre.",
+  "Un site à part, El Castillito, présenté dans les données comme un château et inscrit parmi les lieux à voir.",
+  "Des prix inférieurs à ceux de la France : le niveau relevé est d'environ 70 % du niveau français."
+ ],
+ "conseils": [
+  "Commencez par les deux parcs, Parque Central Revolución et Parque Vicente Lopez, qui sont de bons points de repère pour vous orienter à pied.",
+  "Pour les fruits de mer, les adresses à retenir sont Mariscos Los Cuates, Mariscos La Bamba et Coctelería Medrano MG.",
+  "Pour un repas rapide, les antojitos sont nombreux : Antojitos Maxi, Antojitos Vicky, Carnitas Mayra ou encore Cocina económica mi casita.",
+  "Pour une pause fraîche, Jugos El Manantial et La Michoacana figurent parmi les adresses de jus et de glaces.",
+  "Les noms d'établissements sont donnés tels qu'ils figurent dans les données ; vérifiez l'adresse et les horaires sur place, car ces informations ne sont pas disponibles ici.",
+  "Si vous voulez tester les tacos, Taquería Nora et Taqueria sont deux choix simples pour un déjeuner.",
+  "Pour la chaleur, programmez les visites en matinée ou en fin de journée : de avril à septembre, les maximales dépassent 28 °C.",
+  "Si vous venez en été, prévoyez un imperméable ou un parapluie : les pluies se concentrent de juin à octobre."
+ ],
+ "a_eviter": [
+  "Visiter en pleine saison des pluies sans plan de repli : septembre enregistre en moyenne 323 mm de pluie.",
+  "Partir sans vérifier les horaires des établissements, qui ne figurent pas dans les informations disponibles.",
+  "Programmer les visites en plein après-midi d'été, quand les températures maximales avoisinent 29 °C.",
+  "Se limiter à un seul type de cuisine alors que la ville propose fruits de mer, tacos, antojitos et glaces."
+ ],
+ "quand_partir": "De décembre à avril, les pluies restent modérées, entre 29 et 45 mm par mois, avec des températures maximales comprises entre 23,5 et 29,1 °C. Les mois de juin à octobre concentrent l'essentiel des précipitations, avec un pic de 323 mm en septembre, et sont donc moins favorables aux balades prolongées.",
+ "un_jour": [
+  "Matin : promenade à pied au Parque Central Revolución, puis au Parque Vicente Lopez.",
+  "Midi : déjeuner de fruits de mer chez Mariscos La Bamba ou Mariscos Los Cuates.",
+  "Après-midi : visite d'El Castillito, puis pause glacée à La Michoacana.",
+  "Soir : dîner de tacos à Taquería Nora ou d'antojitos chez Antojitos Vicky."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre autour des deux parcs, Parque Central Revolución et Parque Vicente Lopez, avec un déjeuner à Coctelería Medrano MG.",
+  "jour 2 : visite d'El Castillito le matin, déjeuner aux Jugos El Manantial ou chez Carnitas Mayra, et dîner à Dely & Any's.",
+  "jour 3 : journée libre pour tester les petites adresses de quartier, comme Empanadotas de la Vicente López, Antojitos Maxi ou La patrona."
+ ],
+ "pour_qui": "Le voyageur curieux de cuisine populaire mexicaine, qui apprécie les petites villes à rythme simple et les repas improvisés au gré des adresses.",
+ "date": "2026-12-10T00:28:36Z",
+ "modele": "claude-haiku-5-5"
+}

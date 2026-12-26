@@ -1,0 +1,43 @@
+{
+ "accroche": "Teïkovo est une ville de taille modeste de l'oblast d'Ivanovo, fondée au 17ᵉ siècle, et centre administratif du raïon qui porte son nom sans en faire partie. Ses mémoriaux, son musée d'histoire locale et ses cafés aux cuisines variées en font une étape simple pour qui veut découvrir la vie de province russe.",
+ "pourquoi": [
+  "Les nombreux mémoriaux de la ville, dédiés aux héros tombés, aux travailleurs de l'arrière et aux soldats internationalistes, permettent de mesurer la place de la mémoire collective dans le quotidien local.",
+  "Le Musée de l'histoire de la ville retrace un passé qui remonte à la fondation au 17ᵉ siècle.",
+  "Le Летний сад (jardin d'été) offre un espace de promenade au cœur de la ville.",
+  "Les prix pratiqués sont nettement inférieurs à ceux de la France : l'indice fourni est de 0,46 par rapport à la France.",
+  "La carte de restauration est variée, entre cuisine régionale à la Столовая « Пирожок », shashlik, sushi et hot-dogs."
+ ],
+ "conseils": [
+  "Les horaires des musées, mémoriaux et cafés ne figurent pas dans les informations dont nous disposons : vérifiez-les sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Notez les noms des lieux en cyrillique (Музей истории города Тейково, Летний сад, Памятник Ленину) afin de pouvoir les montrer aux passants ou aux chauffeurs.",
+  "Apprendre quelques formules de base en russe facilitera les échanges dans les cafés, où l'anglais n'est pas à attendre.",
+  "Pour une cuisine régionale, commencez par la Столовая « Пирожок », classée parmi les cafés de cuisine régionale.",
+  "Si vous cherchez une option rapide, le Stardogs propose hot-dogs et restauration rapide.",
+  "Le Wasabi суши-бар et la Летучая Мышь offrent une alternative à la cuisine russe traditionnelle pour le dîner.",
+  "Renseignez-vous sur les moyens de paiement acceptés avant de commander, surtout dans les petits établissements.",
+  "Le raïon de Teïkovo ne fait pas partie de la ville : si votre itinéraire vous mène dans la région, vérifiez bien le périmètre que vous visez."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté : de novembre à mars, les températures maximales moyennes restent négatives.",
+  "Confondre la ville et le raïon : Teïkovo en est le centre administratif mais n'en fait pas partie.",
+  "Attendre une offre touristique de grande ville : Teïkovo est une ville de taille modeste, et ses atouts sont avant tout historiques et culturels.",
+  "Négliger le cyrillique : la plupart des enseignes et des noms de lieux n'existent qu'en russe dans les informations disponibles.",
+  "Partir sans horaires vérifiés : les lieux de mémoire et les établissements peuvent avoir des horaires différents de ceux que vous attendez."
+ ],
+ "quand_partir": "Les normales de température montrent un écart important entre l'hiver et l'été : les maximales moyennes passent de -8,8 °C en janvier à 23,4 °C en juillet. Les mois les plus doux vont de mai à septembre, avec des maximales comprises entre 15,3 °C et 23,4 °C. Juin et juillet sont aussi les mois les plus arrosés (82 et 84 mm), février étant le plus sec (41 mm).",
+ "un_jour": [
+  "Commencez au Музей истории города Тейково pour replacer la ville dans son histoire, depuis sa fondation au 17ᵉ siècle.",
+  "Poursuivez par une promenade le long des mémoriaux Павшим героям, Труженикам тыла et Пограничникам.",
+  "Déjeunez à la Столовая « Пирожок » pour goûter à la cuisine régionale.",
+  "Passez l'après-midi au Летний сад, dans la partie la plus paisible de la ville.",
+  "Terminez la journée au Летучая Мышь pour un dîner au restaurant."
+ ],
+ "trois_jours": [
+  "jour 1 : Visite du Музей истории города Тейково et des premiers mémoriaux (Павшим героям, Труженикам тыла), puis déjeuner à la Столовая « Пирожок ». Après-midi libre au Летний сад et dîner au Wasabi суши-бар.",
+  "jour 2 : Parcours des mémoriaux Красные Сосенки, И.А.Крылов, Пограничникам et Воинам-интернационалистам, участникам локальных конфликтов и ликвидаторам ЧАЭС, puis visite du Памятник Ленину. Déjeuner au Ресторация ou au Армения et dîner à la Летучая Мышь.",
+  "jour 3 : Journée consacrée aux cafés de la ville, au choix entre Медведица, офицерское собрание, теремок, Аладдин, Кафе-шашлычная ou К столу. Terminez au Stardogs pour un repas plus rapide, avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de vie provinciale russe, qui accepte une ville de taille modeste, peu de confort touristique affiché et une communication qui passe par le russe.",
+ "date": "2026-12-09T16:01:08Z",
+ "modele": "claude-haiku-5-5"
+}

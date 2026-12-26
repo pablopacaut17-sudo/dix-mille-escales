@@ -1,0 +1,41 @@
+{
+ "accroche": "Lommel, ville belge d'environ 32 000 habitants, réunit parcs, lieux de culte, monuments commémoratifs et un espace naturel protégé. C'est une étape simple pour qui aime alterner promenades vertes et découvertes locales.",
+ "pourquoi": [
+  "Les parcs de la ville, dont le Burgemeesterspark, le Prinses Astridpark et le Kievietpark, se prêtent à des promenades faciles à intégrer dans une journée.",
+  "Le Natuurreservaat Heuvelse Heide offre la possibilité de sortir de la ville vers un espace naturel protégé.",
+  "Les monuments commémoratifs, dont l'oorlogsmonument 1914-1918 et la Gedenksteen Carolus Gaethofs, invitent à une visite plus recueillie.",
+  "La Sahara de Lommel et la Reus in het groen figurent parmi les sites à voir et peuvent composer une visite originale.",
+  "L'offre de restauration est variée, avec des cuisines thaïe, belge, italienne, espagnole, chinoise et japonaise, ainsi que des friteries et des pizzerias."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en néerlandais : les garder sous les yeux facilite le repérage sur une carte ou sur les panneaux.",
+  "Les horaires d'ouverture des églises, de la galerie et du zoo ne figurent pas dans les données disponibles : vérifiez-les avant de vous déplacer.",
+  "Pour une pause rapide entre deux visites, les friteries De Smulhoek et Njam Njam ou la sandwicherie 't Bagetje sont cités parmi la restauration rapide.",
+  "Pour un repas plus posé, Op 't Hoekske (cuisine belge) et De Elze (cuisine bourgondisch) figurent parmi les restaurants à considérer.",
+  "Le Cremelien est indiqué comme glacier, une halte possible après une promenade dans les parcs.",
+  "Le GlazenHuis apparaît à la fois comme belvédère et comme galerie : les données ne précisent pas s'il s'agit du même lieu, mieux vaut le vérifier avant de planifier.",
+  "Les tarifs des sites ne sont pas renseignés : consultez les informations officielles de chaque lieu avant de partir.",
+  "Le Kids Farm, classé comme zoo, sera à considérer pour une sortie en famille."
+ ],
+ "a_eviter": [
+  "Planifier sans vérifier les horaires : les données disponibles n'en donnent aucun, qu'il s'agisse des lieux de culte ou des sites payants.",
+  "Confondre les lieux de culte : plusieurs entrées évoquent Lourdes, Saint-Pierre ou Saint-Paul, il est utile de repérer chacun sur une carte avant la visite.",
+  "Supposer que les deux mentions de Njam Njam désignent deux établissements distincts : la liste en cite deux fois le même nom, à vérifier sur place.",
+  "Attendre une offre de haute gastronomie : la liste comprend surtout des restaurants de cuisines variées et des établissements de restauration rapide."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent aucune normale climatique, cette rubrique ne peut donc pas s'appuyer sur des données de températures ou de précipitations. Avant de fixer une date, consultez une source météorologique fiable pour la période visée, et prévoyez des alternatives couvertes si vous comptez surtout sur les espaces verts.",
+ "un_jour": [
+  "Matin : promenade au Burgemeesterspark, puis au Prinses Astridpark.",
+  "Midi : déjeuner à Op 't Hoekske ou à De Elze.",
+  "Après-midi : visite de la Sahara de Lommel, puis de la Reus in het groen.",
+  "Fin de journée : passage au GlazenHuis, puis halte au Cremelien pour une glace."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et centre, avec le Burgemeesterspark, le Prinses Astridpark, le Kievietpark et la Groene Doorsteek ; dîner à Time for Thai ou Prikthai.",
+  "Jour 2 : nature et patrimoine, avec le Natuurreservaat Heuvelse Heide, De Reus van Bosland, la Sint-Pietersbandenkerk et la Sint-Pauluskerk ; déjeuner à Wan Fung ou à La Pergola.",
+  "Jour 3 : mémoire et sorties en famille, avec les monuments 1914-1918 et la Gedenksteen Carolus Gaethofs, le Kids Farm et le Cremelien ; dîner à Hamachi ou à Cuchara."
+ ],
+ "pour_qui": "Ce voyageur qui aime alterner promenades dans les parcs, visites de monuments et pauses gourmandes, sans programme trop chargé, notamment en famille ou en couple.",
+ "date": "2026-12-18T22:00:59Z",
+ "modele": "claude-haiku-5-5"
+}

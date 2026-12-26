@@ -1,0 +1,42 @@
+{
+ "accroche": "Herning, ville danoise d'environ 50 000 habitants, réunit musées textiles et d'art, un grand nombre de parcs et de jardins, et de nombreuses adresses où manger. C'est une étape tranquille, à savourer au rythme de ses promenades.",
+ "pourquoi": [
+  "Le Tekstilmuseet et le musée Carl-Henning Pedersen og Else Alfelts Museum permettent de découvrir la ville par ses collections textiles et artistiques.",
+  "Les parcs sont nombreux, de Søndre Anlæg et Vestre Anlæg à Egeparken - Skulpturparken i Birk, en passant par Herningsholm Park.",
+  "Les amateurs de jardins trouveront De Geometriske Haver, Vandpumpepark et le 6-kantet have.",
+  "Le Knudmosebjerget offre un belvédère pour prendre un peu de hauteur sur la ville.",
+  "Les lieux de culte sont nombreux et variés, de Sankt Johannes Kirke à Herning Kirke, ce qui permet de les comparer au fil d'une promenade."
+ ],
+ "conseils": [
+  "Les parcs se prêtent bien aux pauses entre deux visites : Søndre Anlæg et Vestre Anlæg sont deux options proches l'une de l'autre dans le centre.",
+  "Bredgade et Østergade figurent parmi les lieux à voir : ce sont de bons axes pour flâner à pied et repérer les adresses qui vous intéressent.",
+  "Le Frilandsmuseet Herning mérite une demi-journée à part, en l'intégrant à votre programme plutôt qu'en le rajoutant à une visite déjà chargée.",
+  "Pour un repas régional, Bryggeriet Herning ou Dyrby's Kaffebar sont cités dans les adresses de la ville.",
+  "Pour une pause café, Café Cosy propose une cuisine internationale, et Fry est présent à la fois comme café régional et pour ses sandwichs.",
+  "Pour les amateurs de pizzas ou de steaks, la ville compte plusieurs adresses, dont Papa's, Herning Stenovnpizza, Bone's Herning et Charolais Kroen.",
+  "Tap Del Bar propose des tapas, une bonne option pour un apéritif ou un dîner léger.",
+  "Vérifiez les horaires d'ouverture des musées, églises et restaurants avant de vous déplacer, car ces informations ne figurent pas dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue, et plusieurs parcs méritent du temps.",
+  "Compter les six entrées « 6-kantet have » comme des lieux différents : il s'agit d'un seul jardin, répété plusieurs fois dans la liste.",
+  "Se fier uniquement aux catégories « restauration rapide » : elles recouvrent des adresses très différentes, du burger au kebab en passant par la cuisine chinoise ou le steak.",
+  "Partir sans vérifier les horaires des musées et des lieux de culte, qui peuvent limiter les visites selon le jour."
+ ],
+ "quand_partir": "Les données fournies ne comprennent pas de normales climatiques pour Herning, je ne peux donc pas recommander une saison à partir de sources fiables. Comme plusieurs lieux sont des parcs et des jardins en plein air, il est sage de consulter les prévisions avant le départ et de garder en tête les musées et églises comme options en cas de mauvais temps.",
+ "un_jour": [
+  "Matin : visite du Tekstilmuseet, consacré au textile.",
+  "Fin de matinée : découverte du musée Carl-Henning Pedersen og Else Alfelts Museum.",
+  "Midi : déjeuner à Bryggeriet Herning ou à Dyrby's Kaffebar.",
+  "Après-midi : promenade dans Søndre Anlæg puis Vestre Anlæg, avec une montée au Knudmosebjerget si le temps le permet.",
+  "Soir : apéritif ou dîner léger de tapas au Tap Del Bar."
+ ],
+ "trois_jours": [
+  "jour 1 : Tekstilmuseet, musée Carl-Henning Pedersen og Else Alfelts Museum, puis Herningsholm et Herningsholm Park.",
+  "jour 2 : Frilandsmuseet Herning, Herning Museum, HEART, et montée au Knudmosebjerget.",
+  "jour 3 : promenade dans les parcs, notamment Egeparken - Skulpturparken i Birk, Mindeparken, Dalgassparken et Gisselfeldparken, avec De Geometriske Haver et le 6-kantet have, puis visite de Herning Kirke et Sankt Johannes Kirke, et pause à Café Cosy."
+ ],
+ "pour_qui": "Le voyageur curieux d'art et de textile, qui aime alterner musées, jardins et promenades tranquilles, et apprécie des tables variées dans une ville de taille moyenne.",
+ "date": "2026-12-18T21:20:33Z",
+ "modele": "claude-haiku-5-5"
+}

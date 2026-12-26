@@ -1,0 +1,41 @@
+{
+ "accroche": "‘Ālī Shahr est un village iranien d’environ 23 000 habitants, où la vie tourne autour de ses nombreux parcs et de ses petites adresses de restauration. Le voyageur qui s’y arrête y trouvera une halte calme, loin des grands circuits touristiques.",
+ "pourquoi": [
+  "Le village compte une douzaine d’espaces verts répertoriés, du parc forestier Omid aux parcs Ghadir, Vahdat (Unité) et Mellat (Nation), ce qui en fait un endroit agréable pour marcher et se poser.",
+  "Le mémorial des martyrs inconnus (آرامگاه شهدا گمنام) et le parc des martyrs inconnus (پارک شهدا گمنام) offrent un lieu de recueillement qui témoigne de la mémoire locale.",
+  "Le jardin Setia Selin (ستیا سلین) permet de découvrir un coin de verdure plus intime que les grands parcs.",
+  "Les adresses de restauration sont variées, de la shawarma et la pizza à la cafétéria, ce qui permet de manger sans se presser.",
+  "Le rythme de vie y est celui d’une petite localité iranienne, ce qui laisse de la place à l’observation et aux échanges simples."
+ ],
+ "conseils": [
+  "Les noms des lieux sont indiqués en persan ; montrez-les écrits en persan à vos interlocuteurs ou à un chauffeur, plutôt que leur seule transcription.",
+  "Pour les parcs, privilégiez les heures fraîches du matin ou la fin de journée, car les températures estivales dépassent largement 37 °C de mai à septembre.",
+  "Le parc Ibrishim phase 4 (پارک ابریشم فاز ۴) et le parc Ghadir sont des bons choix pour une promenade sans programme strict.",
+  "Pour un déjeuner rapide et peu coûteux, le self-service de l’université (سلف سرویس دانشگاه) est une option à considérer, sous réserve de vérifier son accès.",
+  "Le café Time (کافه تایم) convient à une pause entre deux visites, en particulier à l’ombre des heures les plus chaudes.",
+  "Le restaurant Soroush (رستوران بیرون بر سروش) figure parmi les adresses à repérer pour un repas sur le pouce.",
+  "Les données disponibles indiquent un niveau de prix de 4,6 par rapport à la France, sans précision de l’unité de mesure : prévoyez donc de vérifier les tarifs sur place.",
+  "Les horaires d’ouverture des parcs, des mémoriaux et des restaurants ne sont pas renseignés ici : renseignez-vous avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi entre juin et août, lorsque les températures moyennes maximales avoisinent 41 à 42 °C.",
+  "Compter sur une offre hôtelière ou de transports détaillée : ces informations ne figurent pas dans les données disponibles et doivent être vérifiées avant le départ.",
+  "Partir sans horaires vérifiés pour le mémorial et les jardins, en particulier pour les lieux de recueillement.",
+  "Attendre de trouver un grand choix de restaurants : l’offre listée est restreinte, il est donc prudent de repérer les adresses à l’avance."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des pluies concentrées de novembre à janvier (57 à 60 mm par mois), tandis que mai à septembre sont très secs mais très chauds, avec des maximales de 37,5 à 42,5 °C. Mars et avril offrent le meilleur compromis, avec des maximales de 25,5 à 30,8 °C et des pluies modérées.",
+ "un_jour": [
+  "Matin : promenade au parc Ghadir (پارک غدیر), avant que la chaleur ne s’installe.",
+  "Fin de matinée : visite du mémorial des martyrs inconnus (آرامگاه شهدا گمنام), puis du parc des martyrs inconnus (پارک شهدا گمنام).",
+  "Déjeuner au self-service de l’université (سلف سرویس دانشگاه) ou au restaurant Soroush (رستوران بیرون بر سروش).",
+  "Après-midi : pause au café Time (کافه تایم) puis retour au jardin Setia Selin (ستیا سلین) lorsque la température baisse."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des grands parcs, Vahdat (وحدت), Mellat (ملت) et Esteghlal (استقلال), en privilégiant les matinées et les fins de journée.",
+  "Jour 2 : journée dédiée à la mémoire locale, avec le mémorial des martyrs inconnus (آرامگاه شهدا گمنام) et le parc des martyrs inconnus (پارک شهدا گمنام), suivie d’une pause au jardin Setia Selin (ستیا سلین).",
+  "Jour 3 : promenade au parc forestier Omid (پارک جنگلی امید) et au parc Ibrishim phase 4 (پارک ابریشم فاز ۴), puis déjeuner à la shawarma avec le restaurant Shahr Shawarma (شهر شاورما) avant le départ."
+ ],
+ "pour_qui": "Ce village conviendra surtout au voyageur curieux de la vie quotidienne iranienne, qui aime flâner dans les parcs et découvrir une localité loin des circuits touristiques classiques.",
+ "date": "2026-12-09T22:35:50Z",
+ "modele": "claude-haiku-5-5"
+}

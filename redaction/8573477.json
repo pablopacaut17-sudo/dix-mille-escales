@@ -1,0 +1,43 @@
+{
+ "accroche": "Yotsuya est un quartier de l'arrondissement de Shinjuku, à Tōkyō, divisé en quatre chōme. On y trouve une belle concentration de musées et de cafés, à quelques pas de l'agitation de Shinjuku.",
+ "pourquoi": [
+  "Le quartier réunit plusieurs musées, dont le Musée de l'imprimerie, le Musée d'art Suntory et un musée consacré à Yayoi Kusama, ce qui permet de varier les visites sans trop se déplacer.",
+  "La présence de nombreux cafés, du Starbucks au Blue Bottle Coffee en passant par The Roastery by Nozy Coffee, en fait un endroit agréable pour faire une pause entre deux visites.",
+  "La cuisine de quartier y est variée, avec du ramen (Ramen Jiro, AFURI), de la cuisine chinoise, des restaurants italiens et français, ainsi que des burgers.",
+  "Le niveau des prix est légèrement inférieur à celui de la France (indice de 0,847), ce qui rend les repas et les cafés plutôt accessibles.",
+  "Le quartier se visite sans effort, en alternant petites rues et adresses plus animées, dans un cadre résidentiel et calme."
+ ],
+ "conseils": [
+  "Le quartier étant divisé en quatre chōme, repérez le numéro de l'adresse de chaque lieu avant de partir : c'est ce qui permet de s'orienter dans le dédale des rues.",
+  "Pour les cafés, la chaîne Starbucks est très présente, mais les adresses indépendantes comme The local coffee stand ou The Roastery by Nozy Coffee offrent une autre ambiance.",
+  "Pour un repas rapide et typique, Ramen Jiro est listé comme restauration rapide, tandis qu'AFURI propose des nouilles et du ramen plus posés.",
+  "Si vous aimez les nouilles épicées, Marathan HOMURA (mala-tang) figure parmi les adresses de cuisine chinoise du quartier.",
+  "Pour un déjeuner ou un dîner plus soigné, les restaurants français Ôbacanal Kioicho et Aroma Plus Kagurazaka sont des options à considérer.",
+  "Pour une pause sucrée ou un café au comptoir, Doutor et Tully's Coffee (Yoyogi, sortie nord, et Nishi-Shinjuku) sont des points de repère pratiques.",
+  "Vérifiez les horaires d'ouverture des musées avant de partir, ces informations ne figurant pas dans les données disponibles pour ce guide.",
+  "Pensez à prévoir de l'eau et un vêtement léger en été, car les températures moyennes maximales dépassent 30 °C de juillet à août."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre les musées et les cafés, mieux vaut répartir les visites.",
+  "Se fier uniquement à une carte sans vérifier les numéros de chōme, le quartier étant organisé autrement qu'une grille de rues régulière.",
+  "Partir en pleine saison des pluies sans parapluie : septembre est le mois le plus arrosé (202 mm), et mai et juin sont également très pluvieux.",
+  "Supposer que tous les restaurants acceptent les paiements par carte ou sont ouverts aux mêmes heures : les horaires n'étant pas renseignés, il faut les confirmer sur place.",
+  "Négliger la chaleur estivale : en août, la température moyenne maximale atteint 32,6 °C."
+ ],
+ "quand_partir": "Les mois les plus secs sont janvier et février, avec environ 35 et 54 mm de pluie et 5 à 6 jours de pluie par mois, mais les températures restent fraîches (9,4 °C et 10,9 °C en maximale moyenne). Le printemps (mars à mai) et l'automne (octobre-novembre) offrent des températures plus douces, avec 15,4 °C à 22,9 °C en moyenne maximale au printemps et 17,4 °C à 22,1 °C en automne. L'été est chaud (jusqu'à 32,6 °C en août) et humide.",
+ "un_jour": [
+  "Matinée au Musée de l'imprimerie, pour commencer la journée par une visite calme.",
+  "Pause café à The Roastery by Nozy Coffee ou au Blue Bottle Coffee.",
+  "Après-midi au Musée d'art Suntory, puis visite du musée consacré à Yayoi Kusama.",
+  "Déjeuner à AFURI ou au Ramen Jiro selon votre envie de nouilles.",
+  "Fin de journée tranquille dans les rues du quartier, en profitant des cafés de la chaîne Starbucks ou de Doutor pour une dernière pause."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du quartier. Musée de l'imprimerie le matin, déjeuner à AFURI, puis balade dans les rues et pause à The local coffee stand.",
+  "jour 2 : Journée musées. Musée d'art Suntory et musée consacré à Yayoi Kusama, avec un déjeuner à Marathan HOMURA et un dîner français à Ôbacanal Kioicho.",
+  "jour 3 : Cuisine et cafés. Matinée au musée commémoratif 学會津八一記念博物館 si vous vous y intéressez, puis dégustation de café à The Roastery by Nozy Coffee et dîner italien à Il Cardinale Akasaka."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et de cafés, qui aiment flâner dans un quartier résidentiel tout en restant proches de Shinjuku.",
+ "date": "2026-12-09T10:40:26Z",
+ "modele": "claude-haiku-5-5"
+}

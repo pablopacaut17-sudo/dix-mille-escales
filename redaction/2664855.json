@@ -1,0 +1,42 @@
+{
+ "accroche": "Värnamo est une ville de Suède, chef-lieu de la commune de Värnamo, dans le comté de Jönköping, située sur le fleuve Lagan. Entre parcs, musées, galerie et cafés, elle se découvre à pied, sans hâte.",
+ "pourquoi": [
+  "Le fleuve Lagan traverse le paysage urbain, et la ville se parcourt facilement d'un parc à l'autre.",
+  "Les amateurs de verdure ont le choix entre de nombreux parcs, dont Egnahemsparken, Åbroparken, Lasarettsparken et Apladalen.",
+  "La galerie Vandalorum et les musées Bruno Mathsson Center et Prästgården offrent des étapes culturelles à intercaler entre deux balades.",
+  "Le site archéologique de Mosslelunds gravfält rappelle une présence humaine bien plus ancienne que la ville elle-même.",
+  "L'offre de restauration est variée, des cafés aux restaurants asiatiques, en passant par les tapas et les pizzerias."
+ ],
+ "conseils": [
+  "Installez-vous près du centre, où se concentrent la plupart des cafés et restaurants cités dans les adresses fournies.",
+  "En hiver, prévoyez des vêtements chauds : en janvier, la température maximale moyenne est de -0,3 °C.",
+  "Gardez un vêtement imperméable en toute saison : juillet est le mois le plus arrosé, avec 113 mm de pluie en moyenne.",
+  "Glissez une pause dans un parc entre deux visites, c'est une manière agréable de recharger ses batteries.",
+  "Si vous cherchez une cuisine précise, Söderport propose notamment de la cuisine asiatique, des sushis, de la cuisine vietnamienne et régionale.",
+  "Le niveau de prix est d'environ 14 % supérieur à celui de la France selon l'indice disponible : prévoyez un budget un peu plus large.",
+  "Vérifiez les horaires des musées, de la galerie et des cafés avant de partir, car ces informations ne sont pas connues ici.",
+  "Si l'histoire vous intéresse, retenez qu'en 1859 Värnamo a obtenu le statut de Friköping, avec des droits de libre-échange, avant de devenir ville en 1920."
+ ],
+ "a_eviter": [
+  "Partir sans équipement contre la pluie, en été comme en automne, car octobre affiche 96 mm et juillet 113 mm de précipitations moyennes.",
+  "Venir en hiver sans prévoir le froid, les températures moyennes restant proches de zéro de décembre à février.",
+  "Construire un programme serré sans vérifier les horaires d'ouverture, qui ne figurent pas dans les informations disponibles.",
+  "Se limiter aux pizzerias : la sélection comprend aussi des cafés, des tapas, des restaurants asiatiques et des sushis.",
+  "Négliger le budget : les prix sont plus élevés qu'en France selon l'indice fourni."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes comprises entre 15,6 °C en mai et 20,9 °C en juillet. Juillet est aussi le mois le plus pluvieux (113 mm), tandis qu'avril est le moins arrosé (49 mm). Pour une visite à pied dans les parcs, la fin du printemps et l'été restent les périodes les plus agréables.",
+ "un_jour": [
+  "Matin : visite de la galerie Vandalorum.",
+  "Midi : déjeuner à Söderport ou chez Pinchos, pour des tapas.",
+  "Après-midi : visite du Bruno Mathsson Center, puis du musée Prästgården.",
+  "Fin de journée : promenade dans Egnahemsparken ou Åbroparken, puis café à Stigs Café."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la galerie Vandalorum, du Bruno Mathsson Center et du musée Prästgården, puis dîner aux Tapasmarket ou chez Pinchos.",
+  "Jour 2 : balade dans les parcs Egnahemsparken, Åbroparken, Lasarettsparken et Vråenparken, déjeuner chez Rosegarden, pause au Kafferepet.",
+  "Jour 3 : découverte de la baie de Hundvik et du site archéologique de Mosslelunds gravfält, promenade dans Luddöparken ou Bolaparken, dîner à Söderport."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime flâner à pied entre parcs, musées et cafés, dans une ville de taille modeste.",
+ "date": "2026-12-10T00:29:31Z",
+ "modele": "claude-haiku-5-5"
+}

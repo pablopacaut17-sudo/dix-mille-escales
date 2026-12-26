@@ -1,0 +1,42 @@
+{
+ "accroche": "Hamura est une ville de la métropole de Tokyo, dont l'histoire administrative a changé plusieurs fois : village du district de Nishitama, puis bourg, puis ville en 1991. Avec ses 54 622 habitants, elle offre un rythme plus calme que la capitale, entre musée local, zoo et nombreux parcs.",
+ "pourquoi": [
+  "Une ville de la métropole de Tokyo à taille humaine, qui compte 54 622 habitants.",
+  "Une histoire administrative singulière : le village de Nishitama est créé en 1889 dans la préfecture de Kanagawa, puis rattaché à Tokyo en 1893.",
+  "Un réseau de parcs et d'aires de jeux répartis dans la ville, du parc Hiramatsu Ryokuchi au parc Mizuho Eco Park.",
+  "Le zoo municipal (羽村市動物公園) et le musée consacré à l'histoire locale (羽村市郷土博物館) se combinent facilement dans une même journée.",
+  "Selon l'indicateur disponible, le niveau des prix y est environ 15 % inférieur à celui de la France."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en japonais : notez-les en caractères ou faites-les écrire avant de partir, pour les montrer ou les rechercher sur place.",
+  "Le musée d'histoire locale permet de comprendre le passage de village à ville avant de visiter le reste de la commune.",
+  "Plusieurs lieux de restauration rapide et de cafés sont signalés, dont des chaînes japonaises comme Matsuya, Coco Ichibanya ou Kura Sushi, ce qui facilite les repas simples.",
+  "Les cafés de la ville (Doutor, Komeda, Starbucks) sont pratiques pour une pause entre deux visites de parcs.",
+  "Pour les repas plus posés, les restaurants japonais Aiya (藍屋) et Uoyaro (魚屋路) figurent parmi les adresses signalées.",
+  "Les données disponibles ne précisent pas les liaisons de transport : vérifiez l'itinéraire depuis Tokyo avant de partir.",
+  "Certaines fiches de parcs apparaissent en double dans les données ; confirmez sur place l'existence et les horaires de chaque espace avant de vous y rendre.",
+  "Les parcs et aires de jeux se prêtent aux pauses entre deux visites, surtout en mi-saison."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : en juillet et août, la température maximale moyenne dépasse 29 °C.",
+  "Partir en septembre ou en octobre sans parapluie, ces deux mois étant les plus pluvieux (201 mm et 195 mm en moyenne).",
+  "Limiter tous ses repas à la restauration rapide alors que la ville propose aussi des restaurants japonais et italiens signalés.",
+  "Se fier aux noms de lieux sans les vérifier en japonais, les appellations pouvant prêter à confusion.",
+  "Organiser une visite trop chargée : les lieux sont dispersés et les faits ne précisent ni distances ni durées."
+ ],
+ "quand_partir": "Les normales climatiques conseillent le printemps, en avril et mai, avec des maximales de 17,7 à 22,8 °C et des pluies modérées (107 à 126 mm). La fin de l'automne, en novembre (14,7 °C, 76 mm), reste aussi raisonnable. L'hiver est frais, avec des maximales autour de 5 à 9 °C en janvier et février.",
+ "un_jour": [
+  "Commencer par le musée d'histoire locale, 羽村市郷土博物館, pour situer la ville dans son histoire.",
+  "Déjeuner au restaurant japonais 藍屋 ou chez le sushi-bar 魚屋路.",
+  "Passer l'après-midi au zoo municipal, 羽村市動物公園.",
+  "Finir la journée au parc Hiramatsu Ryokuchi (平松緑地), dont plusieurs fiches sont signalées dans les données."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du musée 羽村市郷土博物館, déjeuner chez 魚べい ou Kura Sushi, puis promenade au parc 平松緑地.",
+  "jour 2 : journée au zoo 羽村市動物公園, pause au parc さやま花多来里の郷, dîner au restaurant japonais とんでん ou à la pizzeria Saizeriya.",
+  "jour 3 : découverte des parcs et aires de jeux 武蔵野台第一, 武蔵野台第二 et 武蔵野台第五児童遊園, puis le parc みずほエコパーク, avec une pause au café Komeda Coffee."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire locale et de vie de quartier, en famille ou amateur d'animaux, qui préfère une ville calme et verte à l'agitation de la capitale.",
+ "date": "2026-12-09T12:02:52Z",
+ "modele": "claude-haiku-5-5"
+}

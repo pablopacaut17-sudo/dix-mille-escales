@@ -1,0 +1,43 @@
+{
+ "accroche": "Patuvilāyi compte environ 20 600 habitants et offre une découverte à taille humaine, à petit budget. Les données disponibles sont encore modestes, mais elles suffisent à bien préparer votre séjour.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 20 600 habitants, où l'on peut circuler sans se sentir submergé.",
+  "Des prix nettement plus bas qu'en France : l'indice disponible place le niveau des prix à environ 30 % de celui de la France.",
+  "Une restauration variée pour une ville de cette taille, avec des plats de cuisine régionale, indienne et chinoise au MPK Restaurant.",
+  "Des températures maximales qui restent autour de 27 à 33 °C toute l'année, avec deux saisons bien distinctes.",
+  "Une saison sèche marquée, de décembre à mars, qui permet de planifier des journées dehors sans grande contrainte."
+ ],
+ "conseils": [
+  "Les informations sur la ville sont peu détaillées : vérifiez à l'avance les lieux, horaires et moyens de transport auprès de sources récentes.",
+  "Notez les adresses exactes des restaurants avant de partir, car nos données ne donnent que leurs noms.",
+  "Le MPK Restaurant est l'adresse la plus polyvalente : burgers, cuisine régionale, indienne et chinoise, café et sandwichs. C'est un bon choix si votre groupe a des envies différentes.",
+  "Le Grill point est une option simple pour un repas rapide, spécialisé dans le poulet.",
+  "Avec des prix à environ 30 % de ceux de la France, les repas et les dépenses courantes pèsent peu sur votre budget.",
+  "Prévoyez de la monnaie locale pour les petites dépenses dès votre arrivée.",
+  "Entre juin et octobre, emportez de quoi vous protéger de la pluie, car les cumuls mensuels dépassent 250 mm.",
+  "Pour la chaleur, sortez tôt le matin et en fin de journée, et hydratez-vous régulièrement."
+ ],
+ "a_eviter": [
+  "Planifier des sorties en pleine saison des pluies de juin et juillet, qui cumulent plus de 575 mm chacun.",
+  "Sortir en milieu de journée, en plein soleil, alors que les maximales dépassent 30 °C d'avril à mai et de janvier à mars.",
+  "Arriver sans itinéraire vérifié, car les données disponibles ne détaillent ni les sites ni les transports.",
+  "Sous-estimer les pluies de mai à octobre et oublier un équipement adapté.",
+  "Limiter tout votre séjour à une seule adresse de restauration, alors que la ville en propose plusieurs."
+ ],
+ "quand_partir": "Les mois les plus secs vont de décembre à mars, avec moins de 30 mm de pluie par mois et des maximales entre 29 et 33 °C. Juin et juillet sont les mois les plus arrosés, avec plus de 575 mm chacun, à éviter si vous voulez circuler sans contrainte. Octobre et novembre restent pluvieux, avec 256 mm puis 121 mm.",
+ "un_jour": [
+  "Matin : flânerie dans la ville, de préférence tôt, pour profiter de la fraîcheur relative.",
+  "Déjeuner au MPK Restaurant, où sont proposées les cuisines régionale, indienne et chinoise.",
+  "Après-midi : marche tranquille, à l'ombre si possible, pour observer la vie locale.",
+  "Pause rapide au Grill point pour un poulet grillé.",
+  "Fin de journée : retour au calme avant la tombée de la nuit."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier tour de la ville à pied en fin d'après-midi, en évitant la chaleur de midi. Déjeuner au MPK Restaurant.",
+  "Jour 2 : départ tôt pour une marche matinale, puis pause au Grill point. L'après-midi reste libre, à l'ombre ou selon la météo.",
+  "Jour 3 : sortie matinale, dernier repas au MPK Restaurant, puis départ en vérifiant à l'avance les horaires de transport."
+ ],
+ "pour_qui": "Ce voyageur curieux, autonome et à petit budget, qui aime découvrir une ville indienne hors des circuits touristiques et accepte de préparer lui-même son itinéraire.",
+ "date": "2026-12-09T23:42:00Z",
+ "modele": "claude-haiku-5-5"
+}

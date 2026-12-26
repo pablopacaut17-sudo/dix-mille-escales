@@ -1,0 +1,36 @@
+{
+ "accroche": "Keynsham est une ville du Royaume-Uni d'environ 19 600 habitants. Les faits vérifiés dont nous disposons sont trop limités pour décrire ses lieux, ses quartiers ou ses activités avec précision.",
+ "pourquoi": [
+  "Keynsham compte environ 19 600 habitants, ce qui en fait une localité de taille modeste, où l'on peut se déplacer à pied ou en peu de temps.",
+  "Une ville de cette taille permet souvent de découvrir la vie locale au rythme des habitants plutôt qu'au rythme des grands circuits touristiques.",
+  "Les faits fournis ne détaillent ni monuments, ni musées, ni sites naturels : ces raisons devront être complétées par une vérification sur place ou auprès d'une source locale."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les informations pratiques (transports, horaires d'ouverture, hébergements) auprès de sources actuelles, car nos faits ne les couvrent pas.",
+  "Une ville de moins de 20 000 habitants peut avoir des services réduits le dimanche et les jours fériés : renseignez-vous avant de programmer une visite.",
+  "Pour vous orienter une fois arrivé, l'office de tourisme ou les commerces de proximité sont en général les meilleures sources d'information pratique.",
+  "Si vous voyagez en voiture ou en transport en commun, anticipez vos trajets et leurs horaires, qui peuvent être moins fréquents dans une localité de cette taille.",
+  "Gardez de la monnaie et vérifiez les moyens de paiement acceptés, les petits commerces n'acceptant pas toujours les cartes.",
+  "Prévoyez une journée plutôt qu'une simple halte pour profiter de la ville sans vous presser."
+ ],
+ "a_eviter": [
+  "Planifier une visite sans avoir vérifié les horaires d'ouverture et les jours de fermeture.",
+  "Compter sur des services de transport à haute fréquence comme dans une grande métropole.",
+  "Venir sans préparer son itinéraire, faute d'informations précises dans les sources dont nous disposons."
+ ],
+ "quand_partir": "Nous ne disposons pas de normales climatiques pour Keynsham, et nous ne pouvons donc pas recommander une saison en nous appuyant sur des données vérifiées. Consultez les relevés météorologiques britanniques les plus récents avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : arrivée et repérage à pied du centre pour découvrir la configuration de la ville.",
+  "Midi : pause dans un établissement local, en vérifiant au préalable qu'il est ouvert.",
+  "Après-midi : promenade libre dans les rues et rencontre avec les habitants ou les commerçants pour obtenir des conseils locaux.",
+  "Fin de journée : retour vers votre hébergement ou votre moyen de transport, en tenant compte des horaires."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et découverte à pied du centre-ville, en prenant des renseignements auprès de l'office de tourisme ou des commerçants.",
+  "jour 2 : journée consacrée aux activités que vous aurez identifiées sur place ou dans des sources locales, en gardant une marge pour les imprévus.",
+  "jour 3 : temps libre pour revisiter un lieu apprécié, puis départ en vérifiant à l'avance les horaires de transport."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux, prêts à préparer leur séjour eux-mêmes et à apprécier une petite ville calme au rythme local.",
+ "date": "2026-12-18T23:03:21Z",
+ "modele": "claude-haiku-5-5"
+}

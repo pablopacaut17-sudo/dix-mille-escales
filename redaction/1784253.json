@@ -1,0 +1,42 @@
+{
+ "accroche": "Zhongxing est une ville chinoise de taille modeste, d'environ 57 000 habitants, qui se découvre au rythme de ses musées, de ses parcs et de la ceinture paysagère du Grand Canal. C'est une étape pour qui veut voir la Chine loin des grandes métropoles.",
+ "pourquoi": [
+  "Deux musées consacrés au coton et au peuplier, avec le musée du comté de Siyang, donnent à la visite un angle thématique peu courant.",
+  "Les parcs sont nombreux et variés, des jardins urbains aux zones humides, ce qui permet de flâner sans programme serré.",
+  "La promenade le long du Grand Canal (京杭运河风光带) offre un cadre paysager agréable pour terminer une journée.",
+  "Les prix y sont en moyenne d'environ 62 % de ceux pratiqués en France, ce qui rend le séjour accessible.",
+  "Sa taille modeste permet une découverte à pied de la plupart des lieux recensés."
+ ],
+ "conseils": [
+  "Les lieux sont référencés par leurs noms chinois : notez ou montrez les caractères (泗阳, 五里湖湿地公园, 中国棉花博物馆) pour vous orienter sur place.",
+  "Certaines entrées apparaissent en double dans nos sources (la forêt urbaine de Siyang, le Grand Canal, le parc Sishui) : vérifiez sur place qu'il s'agit bien de lieux distincts avant de planifier.",
+  "Pour manger, le seul restaurant recensé est le 瑞庭喜宴酒店, de cuisine asiatique ; prévoyez une alternative en vous renseignant sur place.",
+  "Les panneaux et les menus sont très probablement en chinois : une application de traduction utilisable hors ligne sera précieuse.",
+  "En été, les températures dépassent 30 °C : réservez les parcs pour le début de matinée ou la fin de journée et gardez les musées pour les heures les plus chaudes.",
+  "La pluie se concentre de juin à septembre, avec un pic en juillet : emportez un vrai parapluie ou un imperméable.",
+  "En hiver, les maxima tournent autour de 5 à 8 °C : prévoyez des couches chaudes pour les promenades en extérieur.",
+  "Le budget reste mesuré par rapport à la France, mais gardez du liquide ou un moyen de paiement adapté, car rien dans nos données ne confirme les modes de paiement acceptés."
+ ],
+ "a_eviter": [
+  "Partir en juillet sans prévoir d'abri : c'est le mois le plus arrosé de l'année, avec environ 232 mm de pluie.",
+  "Compter sur des panneaux en français ou en anglais : presque tous les repères sont en chinois.",
+  "Planifier les parcs en plein après-midi d'été, quand la chaleur est la plus forte.",
+  "Venir en hiver en tenue légère : les températures moyennes maximales descendent à environ 5 °C en janvier.",
+  "Se fier à une seule liste de lieux sans vérification, des entrées étant dupliquées dans nos sources."
+ ],
+ "quand_partir": "Les mois les plus doux semblent être avril-mai et septembre-octobre, avec des maxima entre 21 et 27 °C et des pluies plus modérées (47 à 72 mm selon le mois, sauf septembre à 90 mm). Juin à août sont chauds (30 à 31,5 °C) et très humides, juillet culminant à 232 mm. De décembre à février, les températures restent fraîches, autour de 5 à 8 °C.",
+ "un_jour": [
+  "Matinée : visite du 中国棉花博物馆 (Musée chinois du coton), puis du 中国杨树博物馆 (Musée chinois du peuplier), deux musées thématiques à enchaîner.",
+  "Midi : déjeuner au 瑞庭喜宴酒店, seul restaurant recensé dans nos données.",
+  "Après-midi : promenade à l'ombre du 泗阳城市森林公园 (parc forestier urbain de Siyang).",
+  "Fin de journée : balade le long de la 京杭运河风光带 (ceinture paysagère du Grand Canal)."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Commencez par le 泗阳县博物馆 (Musée du comté de Siyang), puis le 中国棉花博物馆 et le 中国杨树博物馆 pour compléter la visite thématique.",
+  "Jour 2 : parcs urbains. Explorez le 泗阳城市森林公园, le 清怡园, le 天水园, le 小西湖公园 et le 桃源路公园, en profitant des heures fraîches.",
+  "Jour 3 : nature et culture. Terminez au 五里湖湿地公园 et à la 泗阳县黄河故道湿地风景区, puis la 京杭运河风光带, le 泗阳妈祖文化园 et le 众缘广场."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie chinoise hors des grandes villes, qui aime les musées thématiques et les promenades tranquilles, avec un budget modéré.",
+ "date": "2026-12-09T11:49:00Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Capitale de la province de l'Anhui, Hefei mêle une histoire ancienne, celle de la bataille de 215 qui opposa les Wu aux Wei, à une ville moderne qui accueille des réacteurs de fusion expérimentaux. Elle se découvre à pied, entre vestiges de portes, musées, jardins et cafés.",
+ "pourquoi": [
+  "La bataille de Hefei en 215, où le général Zhang Liao repoussa une armée de Wu bien plus nombreuse, est racontée en détail et s'appuie sur un musée consacré à la période des Trois Royaumes.",
+  "La ville compte une série de sites archéologiques liés à ses anciennes portes et à ses remparts, qui permettent de lire le plan de la cité d'autrefois.",
+  "Hefei a accueilli les réacteurs tokamak HT-7 puis EAST, construits par l'Académie chinoise des sciences, ce qui en fait un lieu original pour les curieux de sciences.",
+  "Les parcs, le jardin Fuzhuang et les zones humides offrent des pauses vertes au cœur d'une grande ville.",
+  "Le niveau des prix y est inférieur à celui de la France (indice 0,617 par rapport à la France), ce qui rend les repas et les cafés accessibles."
+ ],
+ "conseils": [
+  "Les noms des lieux ne sont fournis ici qu'en caractères chinois : recopiez-les ou montrez-les à votre interlocuteur, car le mandarin est la langue parlée.",
+  "Commencez par le musée d'histoire des Trois Royaumes pour comprendre la bataille de 215 avant de voir les vestiges de portes, dont le sens prend tout son relief après la visite.",
+  "Le musée de l'Anhui (安徽博物院) complète utilement la visite historique en élargissant le regard à la province.",
+  "Les sites archéologiques des anciennes portes sont nombreux et dispersés : regroupez-les par secteur pour limiter les trajets.",
+  "Le parc Lugang (骆岗公园) et le parc de Yaohai Bay (瑶海湾湿地公园) sont de bonnes options pour une pause en plein air entre deux visites.",
+  "Le parc Hefei Garden Expo (合肥园博园) rassemble des jardins nommés d'après d'autres villes chinoises, comme Anqing, Bozhou, Huangshan ou Wuhan : une façon économique de découvrir plusieurs régions en une matinée.",
+  "Pour manger, la chaîne de hotpot Haidilao (海底捞) et les restaurants chinois comme Laoxiangji (老乡鸡) ou Dede (德园) offrent une cuisine locale accessible.",
+  "Pour les pauses, les cafés sont nombreux, dont plusieurs adresses du campus de l'USTC (USTC1958, en trois espaces : centre, ouest et est), à découvrir entre deux visites."
+ ],
+ "a_eviter": [
+  "Ne pas confondre la population de la préfecture (plus de 5,7 millions d'habitants au recensement de 2010) avec celle de la ville elle-même (environ 3,35 millions).",
+  "Éviter de venir en juillet sans prévoir la pluie : c'est le mois le plus arrosé (217 mm en moyenne, 16 jours de pluie), et les après-midi sont très chauds.",
+  "Ne pas compter sur des explications en français sur place : les lieux sont signalés en chinois, il vaut mieux préparer ses recherches à l'avance.",
+  "Ne pas réduire la visite aux cafés et aux restaurants : les sites historiques et les parcs sont ce qui donne son caractère à la ville.",
+  "Ne pas oublier la fraîcheur de l'hiver : janvier affiche une température maximale moyenne de 9,8 °C, avec des jours de pluie fréquents."
+ ],
+ "quand_partir": "Les meilleures périodes sont le printemps, surtout avril et mai (maximales moyennes de 23,1 °C et 27,0 °C), et l'automne, en octobre et novembre (22,7 °C puis 17,8 °C, avec moins de pluie qu'en été). L'été est chaud, avec des maximales dépassant 30 °C de juin à août et des pluies plus abondantes. L'hiver est frais, avec des maximales proches de 10 °C de décembre à février.",
+ "un_jour": [
+  "Matin : visite du musée d'histoire des Trois Royaumes (Hefei Historical and Cultural Museum of the Three Kingdoms) pour replacer la bataille de 215 dans son contexte.",
+  "Midi : pause au café ou déjeuner au restaurant Laoxiangji (老乡鸡).",
+  "Début d'après-midi : parcours parmi les vestiges d'anciennes portes, comme Nanxun (南薰门), Weiwu (威武门) et Gongchen (拱辰门).",
+  "Fin d'après-midi : visite du temple dédié à Bao Gong (包公祠) puis du jardin Fuzhuang (浮庄).",
+  "Soir : dîner de hotpot au restaurant Haidilao (海底捞)."
+ ],
+ "trois_jours": [
+  "Jour 1 : le musée d'histoire des Trois Royaumes et le musée de l'Anhui (安徽博物院) pour l'histoire de la bataille de 215 et de la province ; le soir, repas au restaurant Dede (德园) et pause au café Post Coffee.",
+  "Jour 2 : parcours des sites archéologiques de la vieille ville, notamment les portes Shixiyong (时雍门), Gongchen (拱辰门), Xiping (西平门) et Desheng (德胜门), le pont Zhenhuai (镇淮桥), le pavillon Zhenhuai (镇淮楼) et l'académie Luyang (庐阳书院), puis le temple Bao Gong (包公祠) et le jardin Fuzhuang (浮庄).",
+  "Jour 3 : journée de parcs, avec le parc de Yaohai Bay (瑶海湾湿地公园), le parc Lugang (骆岗公园), le parc Xinghua (杏花公园) et le parc Hefei Garden Expo (合肥园博园), en terminant au parc du quai de Nanfei (南淝河码头公园) ; repas au restaurant Laoxiangji (老乡鸡)."
+ ],
+ "pour_qui": "Hefei plaira surtout aux voyageurs curieux d'histoire et de sciences, qui aiment flâner entre sites archéologiques, musées et parcs, et découvrir une grande ville chinoise moins fréquentée par les touristes.",
+ "date": "2026-12-19T02:01:20Z",
+ "modele": "claude-haiku-5-5"
+}

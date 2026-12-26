@@ -1,0 +1,43 @@
+{
+ "accroche": "Soignies, ville belge de près de 25 000 habitants, réunit parcs, châteaux et lieux de mémoire. Entre le Vieux Cimetière, la Motte aux Mégalithes et les tables régionales, elle se découvre sans hâte.",
+ "pourquoi": [
+  "Le patrimoine y est varié : châteaux, mémoriaux, musée et lieux de culte se succèdent sur une liste de sites à voir assez fournie.",
+  "La Motte aux Mégalithes, citée deux fois dans nos données comme parc, est un site à part dans une visite de la ville.",
+  "Le Vieux Cimetière, avec sa chapelle, offre un parcours qui mêle histoire et promenade.",
+  "Les parcs Pater et Spinette permettent de faire une pause entre deux visites.",
+  "L'offre culinaire est étonnamment large : cuisine régionale, française, chinoise, japonaise, pizzerias et friteries."
+ ],
+ "conseils": [
+  "Regroupez vos visites autour du Vieux Cimetière : la chapelle, le parc et le Columbarium se trouvent dans le même secteur de la ville.",
+  "Pour les mégalithes, prévoyez de la marche en extérieur et une tenue adaptée au temps.",
+  "Les châteaux de Savoye, Saint-Vincent et de Salmonsart sont à inscrire dans un même itinéraire, en vérifiant au préalable leurs horaires d'ouverture.",
+  "Pour déjeuner en terroir, La halle aux draps et Lunch Garden proposent une cuisine régionale.",
+  "Si vous cherchez une table française, La Fontaine Saint-Vincent figure parmi nos adresses.",
+  "Pour une envie de dépaysement culinaire, Shanghai Express, La Fontaine de Jade et Wok Soignies proposent cuisine chinoise ou japonaise.",
+  "Le Cercle Saint-Vincent est une option pour un verre en fin de journée.",
+  "Le Débarcadère, classé café dans nos données, convient à une pause plus calme.",
+  "Pensez à vérifier les horaires des lieux avant de partir, les données dont nous disposons ne les indiquant pas."
+ ],
+ "a_eviter": [
+  "Ne prévoyez pas une seule visite pour tout voir : le nombre de lieux demande de répartir l'effort sur deux ou trois temps.",
+  "Ne vous limitez pas aux enseignes de restauration rapide : les tables régionales et françaises valent le détour.",
+  "Ne vous fiez pas à des horaires supposés : vérifiez-les sur place ou auprès des lieux.",
+  "Ne confondez pas les deux entrées « La Motte aux Mégalithes » de notre liste : il s'agit du même site, à aborder comme un seul arrêt."
+ ],
+ "quand_partir": "Les normales climatiques n'étant pas fournies dans les faits vérifiés, aucune saison ne peut être recommandée avec certitude. Consultez des données météo actualisées avant de fixer vos dates, surtout si vous prévoyez de visiter les parcs et la Motte aux Mégalithes en plein air.",
+ "un_jour": [
+  "Matin : visite du Vieux Cimetière, de sa chapelle (musée) et du Columbarium.",
+  "Midi : déjeuner à La halle aux draps ou chez Lunch Garden, pour la cuisine régionale.",
+  "Après-midi : découverte de la Motte aux Mégalithes et du monument Bordet.",
+  "Fin d'après-midi : promenade au Parc Spinette ou au Parc Pater.",
+  "Soirée : verre au Cercle Saint-Vincent ou dîner à La Fontaine Saint-Vincent."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Vieux Cimetière (chapelle, parc, Columbarium), déjeuner à La halle aux draps, après-midi à la Maison de la Laïcité et au Marais Tilleriau, dîner à La Fontaine Saint-Vincent.",
+  "jour 2 : journée consacrée à la Motte aux Mégalithes, à la Motte du Manant et au monument Bordet, déjeuner chez Lunch Garden, fin d'après-midi au Parc Pater.",
+  "jour 3 : visite des châteaux (Savoye, Saint-Vincent, Salmonsart), découverte de la Maison espagnole, puis détente au Parc Spinette et dîner chez Shanghai Express ou La Fontaine de Jade."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de patrimoine local, de sites mémoriels et de promenades en plein air, qui apprécie aussi bien une table régionale qu'une cuisine d'Asie.",
+ "date": "2026-12-18T22:30:24Z",
+ "modele": "claude-haiku-5-5"
+}

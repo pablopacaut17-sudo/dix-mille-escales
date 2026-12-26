@@ -1,0 +1,40 @@
+{
+ "accroche": "Ikwiriri est une ville tanzanienne d'environ 45 000 habitants, qui se découvre à son rythme plutôt qu'à travers une liste de sites à cocher. Les prix y restent nettement plus doux qu'en France, ce qui permet de voyager sans compter à chaque repas.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 45 000 habitants, qui se prête à une découverte lente et à la rencontre du quotidien local.",
+  "Un niveau de prix d'environ 38 % de celui de la France, selon l'indice disponible, qui allège nettement le budget.",
+  "Une cuisine régionale que l'on peut goûter au Unity Pub & Lodge, seule adresse de restauration dont nous disposons.",
+  "Une saison sèche bien marquée de juin à août, avec très peu de pluie, plus favorable pour marcher et se déplacer."
+ ],
+ "conseils": [
+  "Prévoyez un repas au Unity Pub & Lodge pour goûter la cuisine régionale : c'est la seule adresse de restauration que nous pouvons recommander ici.",
+  "Visez de préférence la période de juin à août, la plus sèche, avec 9 à 12 mm de pluie par mois.",
+  "Si vous voyagez en mars ou en avril, emportez de quoi vous protéger de la pluie, ces deux mois étant les plus arrosés.",
+  "En octobre et novembre, habillez-vous léger et protégez-vous du soleil, les maximales moyennes dépassant 33 °C.",
+  "Sortez tôt le matin pour marcher, avant que la chaleur ne s'installe dans la journée.",
+  "Renseignez-vous sur place avant de partir pour les horaires et les transports, que nos informations ne détaillent pas.",
+  "Prenez le temps de discuter avec les habitants : dans une ville de cette taille, la conversation est souvent la meilleure source d'informations.",
+  "Gardez une marge dans votre budget, et vérifiez les prix sur place plutôt que de vous fier à une estimation générale."
+ ],
+ "a_eviter": [
+  "Venir en avril sans prévoir d'imprévus : c'est le mois le plus pluvieux, avec environ 248 mm de pluie.",
+  "Sous-estimer la chaleur d'octobre et de novembre, lorsque les températures maximales moyennes atteignent environ 33 °C.",
+  "Espérer une offre touristique structurée : nos informations ne citent aucun site, et mieux vaut préparer ses journées sur place.",
+  "Partir sans vérifier à l'avance les horaires et les moyens de déplacement, qui manquent dans notre fiche."
+ ],
+ "quand_partir": "Les mois les plus secs vont de juin à août, avec 9 à 12 mm de pluie par mois et des maximales moyennes autour de 29 à 30 °C, ce qui en fait la période la plus confortable. Mai est le mois le plus frais, avec une maximale moyenne de 28,9 °C, tandis qu'octobre et novembre sont les plus chauds, au-delà de 33 °C. Les pluies sont les plus fortes en mars et en avril.",
+ "un_jour": [
+  "Matin : une marche dans la ville, de préférence tôt, pour observer son rythme quotidien avant la chaleur.",
+  "Midi : déjeuner au Unity Pub & Lodge pour goûter la cuisine régionale.",
+  "Après-midi : échanger avec les habitants rencontrés au fil de la promenade, première source d'information sur la ville.",
+  "Soir : retour au Unity Pub & Lodge pour une fin de journée tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, premier tour de la ville à pied en fin de journée, puis dîner au Unity Pub & Lodge pour goûter la cuisine régionale.",
+  "Jour 2 : marche matinale avant la chaleur, pause déjeuner et après-midi consacrée aux rencontres avec les habitants, sans programme trop serré.",
+  "Jour 3 : temps libre pour revenir sur les endroits qui vous ont plu, puis départ en ayant vérifié à l'avance les horaires et les transports."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et patient, qui aime découvrir une ville sans programme figé et sait se renseigner sur place.",
+ "date": "2026-12-09T14:38:43Z",
+ "modele": "claude-haiku-5-5"
+}

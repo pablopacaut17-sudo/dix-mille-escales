@@ -1,0 +1,36 @@
+{
+ "accroche": "Foumbot est une ville camerounaise d'environ 74 300 habitants. Les faits vérifiés disponibles sur elle sont peu nombreux, et ce guide se limite donc à ce qui est établi.",
+ "pourquoi": [
+  "Découvrir une ville camerounaise de 74 319 habitants, à votre rythme.",
+  "Y faire une halte gourmande au Dynamique Bar, seule adresse de restauration recensée dans les faits.",
+  "Prendre le temps d'observer la vie locale dans une ville de taille moyenne, au Cameroun."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez directement auprès du Dynamique Bar ses horaires et ses disponibilités, car ces informations ne figurent pas dans les faits.",
+  "Renseignez-vous auprès de votre ambassade ou des autorités compétentes sur les formalités d'entrée au Cameroun et sur la situation sécuritaire actuelle.",
+  "Complétez ce guide par des sources récentes et par des voyageurs ayant séjourné à Foumbot, car les informations disponibles sont limitées.",
+  "Téléchargez une carte hors ligne avant le départ, la couverture réseau pouvant être irrégulière dans ce type de ville.",
+  "Demandez votre chemin aux habitants : c'est souvent le moyen le plus direct de se repérer.",
+  "Considérez le Dynamique Bar comme un point de départ pour vos repas, et non comme une liste exhaustive des options disponibles."
+ ],
+ "a_eviter": [
+  "Vous fier à ce guide pour des horaires, des prix ou des adresses, qui ne figurent pas dans les faits.",
+  "Croire que le Dynamique Bar est la seule option de restauration de la ville : c'est simplement la seule recensée ici.",
+  "Partir sans avoir vérifié les formalités d'entrée et la situation locale au moment de votre départ.",
+  "Vous engager dans un itinéraire sans préparer une solution de repli, faute d'informations sur les lieux à visiter."
+ ],
+ "quand_partir": "Les normales climatiques de Foumbot ne figurent pas dans les faits fournis, ce guide ne peut donc pas indiquer de saison recommandée. Consultez des données météorologiques récentes pour la région avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : préparez votre journée et vérifiez auprès du Dynamique Bar ses horaires d'ouverture, les faits ne les précisant pas.",
+  "Midi : déjeunez au Dynamique Bar, seule adresse de restauration citée dans les faits.",
+  "Après-midi : parcourez la ville à pied à votre rythme, en demandant votre chemin aux habitants, les faits ne citant pas d'autres lieux à visiter."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repérage à pied, en demandant votre chemin aux habitants.",
+  "jour 2 : déjeuner au Dynamique Bar, puis journée libre pour observer la vie locale au fil de vos déplacements.",
+  "jour 3 : temps libre et marge pour les imprévus, avant le départ ; les faits ne recensant pas d'autres lieux, prévoyez une flexibilité dans votre emploi du temps."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec des informations incomplètes, qui aime découvrir par lui-même une petite ville peu documentée.",
+ "date": "2026-12-18T20:55:48Z",
+ "modele": "claude-haiku-5-5"
+}

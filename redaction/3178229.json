@@ -1,0 +1,43 @@
+{
+ "accroche": "Como, ville italienne d'environ 85 000 habitants, réunit musées, églises et belvédères dans un centre à taille humaine. Ses adresses vont de la pizzeria familiale au fine dining, en passant par la cuisine japonaise et les fruits de mer.",
+ "pourquoi": [
+  "Le Duomo, cathédrale de Côme, et les églises de San Donnino, Sant'Andrea Apostolo et San Maurizio permettent de découvrir le patrimoine religieux de la ville à pied.",
+  "Les musées sont nombreux et variés : le Temple de Volta, la Pinacoteca Civica, le Museo della Seta, le Museo archeologico Paolo Giovio, le Museo storico Giuseppe Garibaldi et le Museo di Villa Bernasconi.",
+  "Le Faro Voltiano et le Pin Umbrela, belvédère, offrent des points de vue sur la ville et ses environs.",
+  "La carte des restaurants est riche, entre cuisine régionale (Osteria del Gallo, Ristorante da Rino), pizzerias (Don Lisander, Numeronove) et adresses plus raffinées comme La Colombetta.",
+  "Les Giardini Stazione San Giovanni et le Monumento ai Caduti offrent des pauses calmes entre deux visites."
+ ],
+ "conseils": [
+  "Concentrez la visite des églises sur une même matinée : le Duomo, San Donnino, Sant'Andrea Apostolo et San Maurizio sont des lieux de culte, à aborder avec la tenue et la discrétion qui s'imposent.",
+  "Prévoyez plusieurs musées dans un même séjour plutôt qu'un seul : la Pinacoteca Civica, le Museo della Seta et le Museo archeologico Paolo Giovio se complètent bien par leurs thèmes.",
+  "Pour le Temple de Volta, pensez au lien avec le Faro Voltiano, qui rend hommage au même savant ; visiter les deux dans la même demi-journée a du sens.",
+  "Réservez une table dans les adresses les plus demandées, notamment La Colombetta, en fine dining, et les pizzerias fréquentées.",
+  "Pour un déjeuner rapide, Spazio Anagramma (bar, sandwichs, café) ou Peach Pit (pizza) répondent bien à un emploi du temps chargé.",
+  "Si vous cherchez une cuisine différente, Tokyo (japonais) et Da Rosa (fruits de mer) figurent parmi les restaurants spécialisés de la liste.",
+  "Les Giardini Stazione San Giovanni sont un bon endroit pour souffler entre deux visites, en particulier si vous arrivez par la gare.",
+  "Vérifiez les horaires d'ouverture de chaque musée et église avant de partir, ces informations ne figurant pas dans les données à notre disposition."
+ ],
+ "a_eviter": [
+  "Enchaîner les musées sans pause : la liste est longue, et un rythme trop serré ferait perdre le plaisir de la visite.",
+  "Ne pas réserver dans les restaurants les plus demandés, comme La Colombetta, et attendre une table le soir sans l'avoir prévu.",
+  "Aborder les églises comme de simples monuments touristiques : ce sont des lieux de culte.",
+  "Limiter son séjour au centre sans aller voir les belvédères, comme le Pin Umbrela, qui offrent un autre regard sur la ville.",
+  "Se fier aux horaires de mémoire : les données dont nous disposons ne les précisent pas, il faut les vérifier sur place."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits fournis : nous ne pouvons donc pas recommander de saison précise. Vérifiez les normales mensuelles avant de fixer vos dates, en particulier si vous souhaitez passer une partie de la journée en extérieur, au belvédère ou dans les jardins.",
+ "un_jour": [
+  "Matin : visite du Duomo, cathédrale de Côme, puis de l'église San Donnino.",
+  "Midi : déjeuner à l'Osteria del Gallo (cuisine régionale) ou au Ristorante da Rino.",
+  "Début d'après-midi : Temple de Volta, puis Faro Voltiano.",
+  "Fin d'après-midi : pause aux Giardini Stazione San Giovanni, avant de rejoindre le Pin Umbrela pour le belvédère.",
+  "Soir : dîner à La Colombetta (fine dining) ou à Don Lisander (pizza et cuisine italienne)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Duomo, cathédrale de Côme, puis églises Sant'Andrea Apostolo et San Maurizio ; déjeuner à Ristorante da Rino ; après-midi au Museo della Seta ; dîner à Osteria del Gallo.",
+  "Jour 2 : Pinacoteca Civica le matin, puis Museo archeologico Paolo Giovio ; déjeuner à Spazio Anagramma pour une pause rapide ; après-midi au Museo storico Giuseppe Garibaldi et au Monumento ai Caduti delle Guerre ; dîner à Tokyo ou Da Rosa selon l'envie.",
+  "Jour 3 : Temple de Volta et Faro Voltiano ; Museo di Villa Bernasconi ; Aero Club Como et Pin Umbrela pour les points de vue ; Giardini Stazione San Giovanni pour finir la journée ; dîner à La Colombetta, si la réservation le permet."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire, de musées et de patrimoine religieux, qui aiment alterner visites culturelles, belvédères et bonnes tables variées.",
+ "date": "2026-12-18T20:49:26Z",
+ "modele": "claude-haiku-5-5"
+}

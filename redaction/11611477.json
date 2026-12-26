@@ -1,0 +1,41 @@
+{
+ "accroche": "Yamatokōriyama, ville japonaise d'environ 83 000 habitants, offre un mélange discret de temples, de tumulus et de petits parcs de quartier. On y passe d'un sanctuaire à un site archéologique, puis à un café ou à une pause dans un parc.",
+ "pourquoi": [
+  "Les amateurs d'histoire trouveront plusieurs lieux de culte, dont le temple Hōryū (法隆寺) et le temple Chūgū (中宮寺), ainsi que les temples 法起寺, 金輪院, 廣瀬大社 et 法輪寺.",
+  "Les sites archéologiques comme 大塚山古墳, 島の山古墳 et 長田塚 permettent de comprendre l'ancienneté du territoire.",
+  "Les musées 安堵町歴史民俗資料館, 富本憲吉記念館 et 法隆寺大宝蔵殿 complètent les visites des sites en plein air.",
+  "Les nombreux petits parcs de quartier, comme 梅ケ丘緑地 ou 松風台児童公園, offrent des pauses calmes entre deux visites.",
+  "La carte des restaurants est variée : ramen, gyoza, takoyaki, curry, cuisine italienne et japonaise du quotidien."
+ ],
+ "conseils": [
+  "Les lieux sont répartis sur toute la ville : regroupez les visites par thème, les temples d'un côté, les tumulus et les musées de l'autre, pour limiter les allers-retours.",
+  "Le musée 法隆寺大宝蔵殿 porte le nom du temple Hōryū : il se prévoit naturellement dans la même journée que la visite de ce temple.",
+  "Les parcs sont nombreux et petits ; ils servent plutôt de pauses qu'à une visite en soi. Profitez-en pour souffler entre deux sites.",
+  "Pour un déjeuner rapide et facile à repérer, les enseignes comme CoCo壱番屋, すき家 ou マクドナルド sont reconnaissables, même sans savoir lire le japonais.",
+  "Pour une cuisine plus locale, 斑鳩食堂 et あづま寿司 figurent parmi les adresses japonaises de la liste ; pour des ramen, 王道家直系 我道家.",
+  "Les horaires d'ouverture et les jours de fermeture ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de chaque site avant de vous déplacer.",
+  "Les panneaux et les enseignes sont majoritairement en japonais : une application de traduction avec reconnaissance d'image vous facilitera la lecture des noms de lieux.",
+  "Les mémoriaux comme 殉国碑, 下馬 ou la stèle portant le vers 柿くへば 鐘がなるなり 法隆寺 se visitent en quelques minutes : intégrez-les à un parcours plutôt que de les faire en trajet séparé."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la dispersion des sites demande plus de temps que leur nombre ne le laisse penser.",
+  "Se limiter aux chaînes de restauration rapide faute d'avoir repéré les adresses locales de la liste.",
+  "Vous rendre sur un site sans avoir vérifié qu'il est ouvert, les horaires n'étant pas indiqués dans les informations disponibles.",
+  "Négliger les petits parcs et les mémoriaux, qui apportent un contexte utile à la visite des temples et des tumulus."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Yamatokōriyama : je ne peux donc pas recommander une saison en m'appuyant sur des données fiables. Avant de réserver, consultez les normales mensuelles d'une source météorologique officielle et adaptez votre programme, en privilégiant les visites en extérieur lorsque le temps s'y prête.",
+ "un_jour": [
+  "Matin : visite du temple Hōryū (法隆寺), puis du musée 法隆寺大宝蔵殿.",
+  "Midi : déjeuner à 斑鳩食堂 ou à 和食さと.",
+  "Après-midi : temple Chūgū (中宮寺), puis temple 法起寺 et temple 法輪寺.",
+  "Fin de journée : tumulus 大塚山古墳, puis pause au parc 梅ケ丘緑地."
+ ],
+ "trois_jours": [
+  "Jour 1 : temple Hōryū (法隆寺), musée 法隆寺大宝蔵殿, temple Chūgū (中宮寺), temple 金輪院, déjeuner à 斑鳩食堂, dîner à あづま寿司.",
+  "Jour 2 : sites archéologiques 長田塚, 大塚山古墳 et 島の山古墳, musées 安堵町歴史民俗資料館 et 富本憲吉記念館, pause au café カフェねぶっか, dîner à 和食さと.",
+  "Jour 3 : temple 廣瀬大社, temple 法輪寺, temple 法起寺, lieux de mémoire 観世能楽発祥の地 et 殉国碑, pause dans un parc de quartier, dîner de ramen à 王道家直系 我道家."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de vie de quartier, qui aime marcher de temple en tumulus, s'arrêter dans les petits parcs et découvrir la cuisine japonaise du quotidien.",
+ "date": "2026-12-18T20:50:22Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Umluj est une ville saoudienne d'environ 46 000 habitants, qui se découvre à un rythme tranquille, entre son parc principal et ses tables locales. Peu de lieux y sont recensés, ce qui laisse le temps de flâner sans programme serré.",
+ "pourquoi": [
+  "Le Parc du Prince (حديقة الامير) est le principal lieu de promenade recensé à Umluj.",
+  "Avec environ 46 000 habitants, la ville se parcourt à une échelle humaine, loin de l'agitation des grandes métropoles.",
+  "Les restaurants proposent une cuisine de poulet en broast, décliné en plusieurs adresses, ainsi que des tables plus générales.",
+  "Un café porte le nom de « Coucher de soleil » (مقهى غروب الشمس), une invitation à prendre une pause en fin de journée."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en arabe : notez-les dans cette langue pour les montrer à un chauffeur ou demander votre chemin.",
+  "Les horaires d'ouverture des restaurants et du parc ne sont pas renseignés ici : vérifiez-les sur place avant de vous déplacer.",
+  "Deux établissements portent le nom de broast, à savoir Broast au poulet (بروست الديك) et Restaurant Broast (مطعم بروست) : comparez-les sur place avant de choisir.",
+  "Le café Coucher de soleil (مقهى غروب الشمس) est un bon point de repli pour une boisson chaude ou fraîche entre deux visites.",
+  "Pour les déplacements, gardez les adresses en arabe sur votre téléphone, car les repères en français ou en anglais sont rares.",
+  "Avant le départ, consultez les formalités d'entrée et les conseils officiels en vigueur pour l'Arabie saoudite.",
+  "Prévoyez un moyen de paiement de secours, en plus de votre carte principale, pour les petites adresses.",
+  "Relisez votre itinéraire la veille, car les adresses détaillées ne sont pas disponibles et il vaut mieux anticiper."
+ ],
+ "a_eviter": [
+  "Espérer une vie nocturne animée : aucun lieu de sortie n'est recensé à Umluj.",
+  "Lire les noms de restaurants en translittération sans vérifier : écrivez-les en arabe pour ne pas vous tromper d'établissement.",
+  "Programmer la ville minute par minute : l'offre de lieux étant limitée, laissez de la marge dans votre journée.",
+  "Partir sans avoir vérifié les horaires et les conditions d'accès au parc."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les données disponibles, je ne peux donc pas indiquer une saison plus favorable. Consultez un service météorologique fiable avant de fixer vos dates, surtout si vous comptez passer beaucoup de temps dans le parc.",
+ "un_jour": [
+  "Matin : promenade au Parc du Prince (حديقة الامير), le principal lieu recensé à Umluj.",
+  "Midi : déjeuner au restaurant Bukhari (مطعم البخاري), une table locale recensée.",
+  "Après-midi : pause au café Coucher de soleil (مقهى غروب الشمس).",
+  "Soir : dîner au Broast au poulet (بروست الديك) ou au Restaurant Broast (مطعم بروست)."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Parc du Prince (حديقة الامير), déjeuner au restaurant Bukhari (مطعم البخاري) et fin de journée au café Coucher de soleil (مقهى غروب الشمس).",
+  "jour 2 : dîner au Broast au poulet (بروست الديك), puis une promenade libre dans la ville, en prenant le temps de repérer les adresses.",
+  "jour 3 : retour au parc pour une dernière promenade, suivie d'un repas au Restaurant Broast (مطعم بروست) avant le départ."
+ ],
+ "pour_qui": "Ce voyageur patient et curieux, qui préfère la vie de quartier et les tables locales aux grands sites touristiques.",
+ "date": "2026-12-18T21:27:30Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Portazgo est une station de la ligne 1 du métro de Madrid, sous l'intersection de l'avenue de la Albufera et des rues du Cadí et Payaso Fofó, dans le quartier de Nueva Numancia. Elle sert de point de départ à une découverte de l'arrondissement de Puente de Vallecas, à l'écart du centre que l'on fréquente d'ordinaire.",
+ "pourquoi": [
+  "Une station au passé ferroviaire lisible : mise en service le 2 juillet 1962 avec le prolongement depuis Puente de Vallecas, elle a été le terminus sud-est de la ligne jusqu'au 7 avril 1994.",
+  "Une belle concentration de musées aux thèmes très variés, du Museo de Bomberos de Madrid au Museo de Telecomunicaciones, en passant par le Museo Policía Municipal de Madrid.",
+  "Des sorties possibles en famille avec le Planetario de Madrid et le zoo Faunia.",
+  "Une cuisine de quartier diversifiée, avec des churros, des pâtisseries argentines, une cuisine péruvienne et des restaurants madrilènes.",
+  "Des prix contenus : le niveau général est d'environ 0,843 fois celui de la France, ce qui laisse de la marge pour manger et sortir."
+ ],
+ "conseils": [
+  "Pour un petit-déjeuner typique, la Churrería La Mejor propose des churros, et la Pastelería América - dos un café de style argentin.",
+  "Le Subrosa Cafe et le Café P.A.T. proposent des petits-déjeuners, le premier avec pancakes et sandwichs, idéal pour démarrer une journée de visites.",
+  "Pour goûter à la cuisine régionale madrilène, le restaurant Puerta bisagra est l'adresse à retenir.",
+  "Si vous voulez des produits de la mer, El Refugio, qui sert du poisson et de la cuisine espagnole et méditerranéenne, est une bonne option.",
+  "La Cafetería de Topografía a une carte très large (burgers, pizzas, grillades, soupes, salades), pratique lorsque chacun du groupe a une envie différente.",
+  "Pour les musées et Faunia, vérifiez les horaires et tarifs avant de partir, car ces informations ne figurent pas dans les données dont nous disposons.",
+  "Le Planetario et les musées se complètent bien sur une même demi-journée, en privilégiant le matin pour éviter la chaleur de l'été.",
+  "Gardez un parapluie en mars, le mois le plus arrosé avec 103 mm de pluie répartis sur 12 jours."
+ ],
+ "a_eviter": [
+  "Planifier vos visites en plein après-midi de juillet ou d'août, où les températures maximales moyennes dépassent 34 °C.",
+  "Imaginer Portazgo comme une station du centre-ville : elle se trouve dans l'arrondissement de Puente de Vallecas, à Nueva Numancia.",
+  "Oublier de prévoir le retour en métro : la station est sur la ligne 1, à utiliser comme point d'appui pour vos trajets.",
+  "Compter sur des horaires d'ouverture supposés sans les vérifier sur place, les informations pratiques n'étant pas disponibles ici.",
+  "Partir en mars sans prévoir de pluie, mois où les précipitations sont les plus importantes de l'année."
+ ],
+ "quand_partir": "Avril et mai sont les mois les plus doux, avec des maximales moyennes de 19,8 °C et 24,6 °C et des pluies modérées (60 mm et 43 mm). Octobre reste agréable, avec 22,4 °C de maximale moyenne, mais il pleut davantage (73 mm sur 9 jours). Juillet et août sont très chauds, avec des maximales moyennes autour de 34 à 35 °C, mais presque sans pluie.",
+ "un_jour": [
+  "Matin : petit-déjeuner au Subrosa Cafe, puis visite du Museo de Bomberos de Madrid.",
+  "Milieu de matinée : découverte du Planetario de Madrid, puis du Museo de Telecomunicaciones.",
+  "Midi : déjeuner à Puerta bisagra ou à El Refugio.",
+  "Après-midi : pause à la Plaza Hans Kelsen, puis passage par Bite the fly.",
+  "Fin de journée : retour par la Churrería La Mejor pour des churros, avant de reprendre la ligne 1."
+ ],
+ "trois_jours": [
+  "Jour 1 : Petit-déjeuner à la Pastelería América - dos, puis Plaza Hans Kelsen et Bite the fly. Churros à la Churrería La Mejor et dîner à La Chela Criolla.",
+  "Jour 2 : Museo de Bomberos de Madrid, Museo Policía Municipal de Madrid et Andén 0 - Nave de Motores de Pacífico. Déjeuner à la Cafetería de Topografía, puis retour vers le Museo de Telecomunicaciones.",
+  "Jour 3 : Matinée au Planetario de Madrid, puis journée à Faunia. Dîner à Totò e Peppino ou à Puerta bisagra pour finir sur la cuisine locale."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de musées scientifiques et techniques, aux familles avec enfants, et à ceux qui aiment découvrir des quartiers éloignés des circuits touristiques habituels.",
+ "date": "2026-12-09T17:41:33Z",
+ "modele": "claude-haiku-5-5"
+}

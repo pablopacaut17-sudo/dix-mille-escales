@@ -1,0 +1,42 @@
+{
+ "accroche": "Fraser Heights, ville d'environ 25 000 habitants au Canada, se découvre au fil de ses nombreux parcs, de ses réserves naturelles et de son belvédère. Sa cuisine, très variée, va des chaînes de restauration rapide aux tables malaisiennes, thaïes, vietnamiennes et indiennes.",
+ "pourquoi": [
+  "Plus de trente parcs et espaces verts, dont les réserves naturelles Surrey Bend Regional Park et Hemlock Park, offrent de quoi marcher sans se lasser.",
+  "Green Timbers Urban Forest et Tynehead Regional Park permettent de sortir de la ville pour une promenade plus longue.",
+  "Le belvédère Fraser view offre une pause tranquille pour regarder le paysage.",
+  "La carte des restaurants est variée : cuisine malaisienne chez Malaysian Hut et Mek's Delight, thaïe chez Sabai Thai, vietnamienne chez Phở Hòa, japonaise et coréenne chez Sushi Zion.",
+  "Les pâtisseries indiennes de Sarpanch Sweets & Restaurant et les cafés comme Mindful Juice Bar permettent des haltes agréables entre deux sorties."
+ ],
+ "conseils": [
+  "Plusieurs noms se répètent dans nos données (Abbey Glen Park, North Point Park, 34K - Greenbelt) : vérifiez l'emplacement exact d'un parc avant de vous y rendre.",
+  "Les faits ne précisent ni horaires ni conditions d'accès aux réserves naturelles : renseignez-vous avant de partir, en particulier pour Hemlock Park.",
+  "Le belvédère Fraser view est une étape simple à intégrer à une promenade, en fin de journée si vous aimez les vues dégagées.",
+  "Pour un café ou un petit-déjeuner léger, Tim Hortons et Mindful Juice Bar sont les adresses que nous recensons.",
+  "Si vous voulez manger rapidement, A&W, Wendy's, Subway et Freshslice Pizza sont proches de l'offre standard du quartier.",
+  "Pour un repas plus soigné, comparez Malaysian Hut et Mek's Delight, deux restaurants malaisiens, ou Moxie's, bar and grill.",
+  "Pour une soirée tranquille, Jolly Mac's et The Barn Country Bar sont des pubs de notre sélection.",
+  "Les prix, horaires et modalités de réservation ne figurent pas dans nos informations : vérifiez-les directement auprès des établissements."
+ ],
+ "a_eviter": [
+  "Ne partez pas du principe que les noms de parcs sont uniques : plusieurs apparaissent deux fois dans nos données, avec un risque de confusion sur place.",
+  "Ne vous fiez pas uniquement aux chaînes de restauration rapide, qui forment une part importante de l'offre, et ne passez pas à côté des restaurants asiatiques.",
+  "Ne vous rendez pas dans les réserves naturelles sans avoir vérifié l'accès et les horaires, faute d'information dans nos données.",
+  "Ne comptez pas sur des informations de transport : nos faits ne les décrivent pas, préparez donc vos déplacements à l'avance.",
+  "N'organisez pas votre séjour en plein air sans avoir consulté la météo récente."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne contiennent aucune normale climatique pour Fraser Heights, et nous ne pouvons donc pas recommander une saison précise. Avant de partir, consultez des données météorologiques officielles pour le mois visé. Cette vérification est particulièrement utile si vous prévoyez de longues promenades dans les parcs et les réserves.",
+ "un_jour": [
+  "Matin : commencez par Hjorth Road Park, puis rejoignez Bel-Air Park.",
+  "Midi : déjeunez chez Phở Hòa, restaurant vietnamien proposant des plats de nouilles.",
+  "Après-midi : marchez jusqu'à Green Timbers Urban Forest, puis rejoignez Whalley Reservoir Park.",
+  "Fin de journée : montez au belvédère Fraser view, puis dînez chez Sabai Thai Restaurant ou Malaysian Hut."
+ ],
+ "trois_jours": [
+  "jour 1 : explorez les grands espaces avec Surrey Bend Regional Park puis Tynehead Regional Park, et terminez la soirée au Jolly Mac's.",
+  "jour 2 : parcourez les Greenbelt 34K, 14G et 15-H, puis rejoignez Hemlock Park, avant un déjeuner chez Mek's Delight et une soirée à The Barn Country Bar.",
+  "jour 3 : flânez dans les parcs de quartier, Riverside Park, Hummingbird Park, Fraser Heights Park et Abbey Glen Park, puis rejoignez le belvédère Fraser view ; terminez par un dessert chez Sarpanch Sweets & Restaurant et un dîner à Moxie's."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment marcher dans la nature, qui recherchent une ambiance calme et qui apprécient de varier les repas entre chaînes et restaurants asiatiques.",
+ "date": "2026-12-18T22:29:30Z",
+ "modele": "claude-haiku-5-5"
+}

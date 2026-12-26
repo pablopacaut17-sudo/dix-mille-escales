@@ -1,0 +1,42 @@
+{
+ "accroche": "Hannō est une ville de la préfecture de Saitama, à l'écart des grands circuits, où les collines boisées commencent presque au bord des quartiers. Elle se découvre au rythme des sommets, des parcs et des petites tables de quartier.",
+ "pourquoi": [
+  "La densité de sommets et de belvédères, de la Tenranyama à la Tarōbō, en fait un bon terrain pour marcher sans quitter la ville.",
+  "Le Musée municipal de Hannō permet de mieux comprendre la ville, fondée le 1er janvier 1954, et son territoire élargi en 2005 avec l'intégration du village de Naguri.",
+  "Le monument à Astro Boy (Tetsuwan Atom) ajoute une touche de culture populaire au parcours.",
+  "Les parcs (Kinchakuda Manjushage Kōen, Akanedai Shizen Hiroba, Mizuoshi Kōen, Hashiba Kōen, Gyokuhō Kōen, Seki Moto Kōen) offrent des pauses calmes entre deux visites.",
+  "Les prix sont, selon l'indice fourni, environ 15 % inférieurs à ceux de la France (indice 0,847), ce qui rend les repas et les cafés accessibles."
+ ],
+ "conseils": [
+  "Organisez vos sorties autour des sommets : la liste compte une vingtaine de points de vue et de sommets, du Tenranyama au Kumoyama, en passant par le Hitsujiyama et le Ryūgaisan.",
+  "Pour une vue dégagée sur la ville, privilégiez les belvédères comme le Akanedai Tenbōdai, le Komaigaira ou le Donremifa-bashi.",
+  "Le Kinchakuda Manjushage Kōen et le Musée municipal peuvent se combiner dans la même demi-journée.",
+  "Le Surugadai Sign, identifié comme site à voir, mérite un passage si vous marchez dans les hauteurs.",
+  "Les lieux de restauration sont variés : ramen à Hannō (Ichie Tsukemen, Chūka Soba Taisaki, Junkgarage), udon à Furukuya, cuisine japonaise chez Tokiju-an ou Ōtoya, et même de la cuisine italienne à Felice Galleria.",
+  "Pour une pause entre deux balades, le Cafe Crock (café, curry) ou le Tea Break .m (café) sont des options simples.",
+  "Le soir, le Cross Side et le Mutchan proposent des pubs et des izakayas, tandis que le Lagom propose une cuisine scandinave.",
+  "Vérifiez les horaires d'ouverture du musée et des restaurants avant de partir, car ces informations ne figurent pas dans les faits disponibles."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans prévoir de pause : les températures moyennes maximales atteignent 32,6 °C en août et 31,9 °C en juillet.",
+  "Sous-estimer la pluie de mai à septembre, mois où l'on compte entre 14 et 15 jours de pluie et où les cumuls dépassent souvent 140 mm.",
+  "Enchaîner plusieurs sommets dans une même journée sans regarder la météo du jour, surtout après une pluie.",
+  "Chercher la ville comme une destination de grande affluence : les faits disponibles la présentent comme une ville de taille moyenne d'environ 80 000 habitants."
+ ],
+ "quand_partir": "Les mois de novembre, décembre, janvier et février sont les plus secs en nombre de jours de pluie (entre 5 et 7 jours), avec des maximales autour de 9 à 17 °C. Avril et novembre offrent des températures plus douces que l'hiver, avec des maximales entre 17 et 20 °C, et des pluies modérées.",
+ "un_jour": [
+  "Matin : marche jusqu'au Tenranyama, puis aux sommets voisins comme le Tarōbō ou le Ryūgaisan.",
+  "Midi : déjeuner à Furukuya (udon) ou chez Ichie Tsukemen (ramen).",
+  "Début d'après-midi : visite du Musée municipal de Hannō.",
+  "Fin d'après-midi : pause au Kinchakuda Manjushage Kōen ou au Akanedai Shizen Hiroba.",
+  "Soirée : dîner à Cross Side ou au Mutchan."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre avec le Musée municipal de Hannō, le monument à Astro Boy et le Kinchakuda Manjushage Kōen, puis dîner au Lagom.",
+  "jour 2 : randonnée sur les sommets, en commençant par le Tenranyama et le Dai-ni Tenranyama, avec pause au belvédère du Akanedai Tenbōdai.",
+  "jour 3 : balade sur les hauteurs vers le Komaigaira et le Surugadai Sign, avant un dernier repas au Cafe Crock ou chez Tokiju-an."
+ ],
+ "pour_qui": "Ce voyage convient surtout aux randonneurs et aux amateurs de nature et de points de vue qui aiment découvrir une ville moyenne à leur rythme, avec des repas simples et un budget modéré.",
+ "date": "2026-12-09T10:25:00Z",
+ "modele": "claude-haiku-5-5"
+}

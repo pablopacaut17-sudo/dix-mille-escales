@@ -1,0 +1,43 @@
+{
+ "accroche": "Kranj, une ville d'environ 38 000 habitants, se découvre à pied entre sa place principale, ses églises et les musées consacrés au poète France Prešeren. Ses parcs et ses sommets proches offrent des pauses et des balades agréables entre deux visites.",
+ "pourquoi": [
+  "La ville compte environ 38 000 habitants et se parcourt facilement à pied, ce qui permet de voir l'essentiel sans longs déplacements.",
+  "Le patrimoine religieux y est dense, avec plusieurs églises et une chapelle à découvrir, dont la Župnijska cerkev svetega Martina et la Cerkev sv. Mihaela.",
+  "La mémoire littéraire de France Prešeren est bien présente, avec la Prešernova hiša, le Prešernov muzej et plusieurs monuments à son nom.",
+  "Trois sommets, Šmarjetna gora, Gradišče et Kucelj, sont inscrits parmi les lieux à voir et offrent une alternative à la visite urbaine.",
+  "L'offre de restauration est variée, des pizzerias aux restaurants mexicain, chinois et serbe, en passant par les cafés et les salons de thé."
+ ],
+ "conseils": [
+  "La place Slovenski trg est un point de départ naturel pour organiser votre visite à pied.",
+  "Certains noms de lieux apparaissent avec des graphies différentes selon les sources : vérifiez l'intitulé exact sur place avant de vous déplacer.",
+  "Si la littérature vous intéresse, réservez du temps pour les deux musées consacrés à Prešeren, la Prešernova hiša et le Prešernov muzej.",
+  "Pour un café ou un dessert, la Kavarna CUKR et l'Evropa - Kavarna Slaščičarna sont deux adresses de la liste, cette dernière proposant aussi le petit-déjeuner.",
+  "Pour un repas simple et rapide, les pizzerias Picerija Romano, Picerija Gorenc et Gostilna Matjaž figurent parmi les options citées.",
+  "Pour goûter une cuisine régionale, la Kranjska gostilnica in picerija combine plats locaux et pizzas.",
+  "Les parcs Prešernov gaj et Bleiweisov park sont de bonnes pauses entre deux visites.",
+  "Le Wartenberg castle ruins est un site de ruines archéologiques : abordez-le comme tel plutôt que comme un château restauré.",
+  "Les horaires des églises, des musées et des galeries ne figurent pas dans les données disponibles : vérifiez-les avant de partir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée, alors que la liste compte plus de vingt-cinq lieux à visiter.",
+  "Se fier à un nom de lieu sans en vérifier l'orthographe, certaines graphies variant d'une source à l'autre.",
+  "Supposer que tous les lieux sont ouverts ou accessibles sans vérification préalable.",
+  "Partir gravir un sommet sans vérifier la météo et sans équipement adapté.",
+  "Attendre une offre très variée en restauration gastronomique : la liste est surtout composée de pizzerias, de burgers et de restauration rapide."
+ ],
+ "quand_partir": "Les données fournies ne comprennent pas de normales climatiques, je ne peux donc pas recommander de mois précis. Les sommets proches se parcourent plus confortablement hors des périodes les plus froides ou les plus pluvieuses, à vérifier avec des données climatiques récentes avant votre départ.",
+ "un_jour": [
+  "Commencez par la place Slovenski trg, puis flânez jusqu'à la Prešernova hiša pour découvrir la maison et le musée consacrés à France Prešeren.",
+  "Poursuivez avec le Prešernov muzej, puis rejoignez la Galerija Prešernovih nagrajencev.",
+  "Visitez la Župnijska cerkev svetega Martina et la Cerkev sv. Mihaela, puis le monument Dr. France Preseren.",
+  "Faites une pause au Bleiweisov park, avant de finir la journée à la Kavarna CUKR ou à la Picerija Romano pour le dîner."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre-ville. Slovenski trg, Prešernova hiša, Prešernov muzej, Galerija Prešernovih nagrajencev, puis les monuments Dr. France Preseren et Janez Bleiweis pl. Trsteniški. Dîner à la Picerija Romano.",
+  "Jour 2 : le patrimoine religieux et les châteaux. Župnijska cerkev svetega Kancijana, Cerkev Rožnovenske Matere Božje, Kapela sv. Petra, Grad Khislstein et la maquette de Kranj, puis le Vaga. Pause à l'Evropa - Kavarna Slaščičarna.",
+  "Jour 3 : la nature. Montée vers Šmarjetna gora, Gradišče ou Kucelj selon votre forme, puis retour par le Prešernov gaj. Fin de journée au Cafe Galerija Pungert ou à la Kavarna CUKR."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de patrimoine religieux, qui aime flâner, prendre son temps autour d'un café et marcher quelques heures en collines.",
+ "date": "2026-12-18T21:43:27Z",
+ "modele": "claude-haiku-5-5"
+}

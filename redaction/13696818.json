@@ -1,0 +1,42 @@
+{
+ "accroche": "Amsterdam-West, quartier de plus de 140 000 habitants aux Pays-Bas, réunit des musées très variés, des maisons-musées et une belle offre de cafés et de restaurants. Il se prête bien à des journées construites entre visites et pauses gourmandes.",
+ "pourquoi": [
+  "La variété des musées, du centre de sciences NEMO au Verzetsmuseum en passant par le Torture Museum, permet de composer des journées très différentes les unes des autres.",
+  "Les maisons-musées Willet-Holthuysen, Museum Van Loon et Rembrandthuis offrent une autre façon de découvrir la ville, à travers des lieux intérieurs.",
+  "La sélection de restaurants couvre des cuisines variées, de la néerlandaise (Hap Hmm, Moeders) à la péruvienne (Casa Peru) en passant par l'espagnole (La Paella).",
+  "Les cafés et les adresses pour le petit-déjeuner, comme The Breakfast Club ou Bagels & Beans, rendent facile de commencer la journée sur place."
+ ],
+ "conseils": [
+  "Regroupez vos visites par type : d'un côté les musées scientifiques comme NEMO, de l'autre les maisons-musées (Willet-Holthuysen, Museum Van Loon, Rembrandthuis), et les musées plus graves comme le Verzetsmuseum ou l'Hollandsche Schouwburg.",
+  "Vérifiez les horaires et les tarifs avant de vous déplacer : ces informations ne figurent pas dans nos relevés et peuvent changer.",
+  "Pour un petit-déjeuner, The Breakfast Club figure dans notre sélection ; Bagels & Beans, lui, apparaît plusieurs fois, ce qui en fait une option facile à trouver.",
+  "Café Gilde propose à la fois sandwichs, soupe, pancakes et thé, ce qui en fait une pause pratique au milieu de la journée.",
+  "Pour un plat typiquement néerlandais ou régional, privilégiez Hap Hmm ou Moeders plutôt qu'une chaîne de restauration rapide.",
+  "Si vous voulez une bière dans un cadre irlandais, le pub St. James's Gate est dans notre sélection.",
+  "Pour un dîner plus animé, Ron Gastrobar propose une cuisine internationale, tandis que Casa Peru et La Paella offrent des cuisines plus spécifiques.",
+  "Les adresses précises ne figurent pas dans nos relevés : repérez-les à l'avance, surtout pour les enseignes présentes à plusieurs endroits."
+ ],
+ "a_eviter": [
+  "Se contenter de la restauration rapide : McDonald's apparaît trois fois dans notre sélection, alors que la scène de cafés et de restaurants offre davantage de choix.",
+  "Partir sans vérifier les horaires d'ouverture des musées, au risque de trouver porte close.",
+  "Enchaîner plusieurs musées sans pause, surtout entre sciences et musées plus éprouvants, ce qui fatigue vite.",
+  "Supposer qu'une enseigne n'existe qu'à une seule adresse : Bagels & Beans et Coffee Company apparaissent plusieurs fois dans nos relevés.",
+  "Organiser vos dates sans données météo : nos faits ne contiennent pas de normales climatiques, il faut donc consulter une source fiable."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne comportent pas de normales climatiques pour Amsterdam-West, et nous ne pouvons donc pas recommander une saison en nous appuyant sur des données chiffrées. Avant de fixer vos dates, consultez les températures et précipitations mensuelles, car elles conditionnent le temps passé à l'extérieur entre deux visites.",
+ "un_jour": [
+  "Petit-déjeuner à The Breakfast Club pour bien commencer la journée.",
+  "Matinée au NEMO Science Museum, consacré aux sciences.",
+  "Déjeuner léger à Café Gilde, avec sandwichs ou soupe.",
+  "Après-midi entre Museum Van Loon et Rembrandthuis, deux maisons-musées.",
+  "Dîner à Casa Peru ou La Paella, selon l'envie du moment."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à The Breakfast Club, puis le NEMO Science Museum, et un dîner à Hap Hmm pour goûter à la cuisine néerlandaise.",
+  "Jour 2 : visite de Willet-Holthuysen et de Museum Van Loon, puis le Verzetsmuseum et l'Hollandsche Schouwburg, pour une journée plus sobre, avec une pause à Café Gilde.",
+  "Jour 3 : foam, Museum Het Schip et le Torture Museum, suivis d'une pause à Java-Blend Amsterdam, avant un dîner international à Ron Gastrobar."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout à un voyageur curieux qui aime alterner musées variés, maisons-musées et pauses dans des cafés et restaurants, sans chercher un programme trop chargé.",
+ "date": "2026-12-18T20:30:25Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Shtip, ville d'environ 48 300 habitants en Macédoine du Nord, se découvre à travers ses parcs, ses monuments et ses ruines d'Isar. Le niveau de prix y est environ la moitié de celui de la France, ce qui rend chaque journée plus légère.",
+ "pourquoi": [
+  "Une ville de taille humaine, avec près de 48 300 habitants, où l'on passe d'un parc à l'autre sans effort.",
+  "Une succession de parcs urbains, comme le Parc Пролече, le Sutlak ou le Parc Стар Пазар, idéaux pour une pause entre deux visites.",
+  "Un passé lisible à travers les ruines d'Isar, le Безистен Штип et le Musée de Shtip.",
+  "Des monuments qui jalonnent la ville, de Гоце Делчев à Александар Македонски, en passant par Св Кирил и Методи.",
+  "Des prix nettement inférieurs à ceux de France, avec un niveau d'environ 0,49 par rapport à la France."
+ ],
+ "conseils": [
+  "Prévoyez une journée à pied pour alterner parcs et monuments, en gardant de la marge pour les pauses.",
+  "Pour un repas varié, le Classic Restaurant propose sandwichs, plats balkaniques, pizzas, kebabs, cuisine locale, pâtes, cafés et glaces.",
+  "Pour goûter une cuisine régionale faite maison, tournez-vous vers Домашна Кујна Прециз.",
+  "Pour une pause café, Angel's Caffe, Vami Cafe 1 et Нова Кафе figurent parmi les adresses citées.",
+  "Pour une soirée plus animée, le Даблин (pub), le Local Kitchen & Bar ou le Кафе бар Карма sont des options à considérer.",
+  "Pour les familles, le ЗОО Парк „Бриони“ offre une sortie différente des visites culturelles.",
+  "Pour une vision plus complète de l'histoire locale, associez le Меморијален комплекс на паднатите борци на Револуцијата au Споменик на загинатите евреи.",
+  "Pour un déjeuner rapide, Зимбако, Чизби ou Ванила proposent restauration rapide, burgers et kebabs."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : juillet et août affichent des maximales moyennes d'environ 30,4 °C.",
+  "Sous-estimer l'hiver : en janvier et décembre, les maximales moyennes restent autour de 4 °C.",
+  "Partir sans vérifier les horaires des musées et des sites, qui ne figurent pas dans les informations disponibles.",
+  "Oublier un parapluie au printemps : mai et juin sont les mois les plus arrosés, avec 67 mm de pluie en moyenne.",
+  "Se contenter d'une seule adresse pour manger : la liste est variée, et mieux vaut en tester plusieurs."
+ ],
+ "quand_partir": "Les intersaisons offrent les températures les plus douces : avril-mai, avec des maximales moyennes de 15,6 à 20,9 °C, et septembre-octobre, de 17,9 à 24,5 °C. Mai et juin sont toutefois les mois les plus pluvieux, tandis que juillet et août dépassent 30 °C en moyenne. De décembre à février, les maximales restent comprises entre 3,5 et 6,2 °C.",
+ "un_jour": [
+  "Matin : visite du Музеј Штип, puis du Безистен Штип.",
+  "Milieu de journée : pause au Парк Пролече ou au Сутлак.",
+  "Début d'après-midi : recueillement au Споменик на загинатите евреи, puis visite du Меморијален комплекс на паднатите борци на Революцијата.",
+  "Déjeuner : cuisine régionale chez Домашна Кујна Прециз.",
+  "Fin d'après-midi : promenade jusqu'aux ruines d'Исар, puis découverte des Орловите Карпи si le temps le permet."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique et mémoire, avec le Музеј Штип, le Безистен Штип, le Споменик на загинатите евреи et le Меморијален комплекс на паднатите борци на Революцијата, puis une pause au Angel's Caffe.",
+  "Jour 2 : parcs et monuments, avec le Парк Пролече, le Сутлак, le Парк Болница, les monuments Гоце Делчев, Александар Македонски et Св Кирил и Методи, et une sortie au ЗОО Парк „Бриони“ en fin de journée.",
+  "Jour 3 : nature et soirée, avec la visite de Бања Ќежовица, les ruines d'Исар et la falaise des Орловите Карпи, avant de finir la soirée au Даблин ou au Local Kitchen & Bar."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans les parcs, découvrir l'histoire locale et manger simplement avec un budget modéré.",
+ "date": "2026-12-09T12:41:06Z",
+ "modele": "claude-haiku-5-5"
+}

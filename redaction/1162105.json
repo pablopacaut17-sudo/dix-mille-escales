@@ -1,0 +1,40 @@
+{
+ "accroche": "Zhob est une ville pakistanaise d'environ 50 000 habitants, où les prix sont, selon l'indice fourni, un peu inférieurs à un tiers de ceux de la France. Les données disponibles sont cependant très limitées : elles décrivent le climat et le coût de la vie, mais ne citent ni sites ni adresses.",
+ "pourquoi": [
+  "Avec environ 50 000 habitants, c'est une ville à taille humaine, où l'on peut s'imprégner du quotidien sans se perdre dans une métropole.",
+  "Le niveau des prix est d'environ 31,5 % de celui de la France, ce qui rend le séjour économique selon l'indice disponible.",
+  "Les hivers sont doux, avec des maximales d'environ 12 à 15 °C de décembre à février, ce qui permet de marcher confortablement dans la journée.",
+  "Les intersaisons offrent des températures plus clémentes : environ 21 °C en mars, 27 °C en avril, 27 °C en octobre et 20 °C en novembre."
+ ],
+ "conseils": [
+  "Les données disponibles ne décrivent ni lieux touristiques ni adresses : prévoyez de vous renseigner sur place, auprès de l'hébergement ou des habitants, pour construire votre programme.",
+  "Les températures maximales dépassent 33 °C de mai à septembre : sortez tôt le matin et en fin d'après-midi, et prévoyez de quoi vous protéger du soleil.",
+  "Juillet est le mois le plus arrosé, avec environ 46 mm de pluie ; prévoyez un vêtement imperméable si vous voyagez à cette période.",
+  "L'indice de prix étant bas, un budget modéré suffit probablement pour l'hébergement et les repas, mais vérifiez les tarifs réels avant le départ.",
+  "Les données ne précisent pas le nombre de jours de pluie : n'attendez pas de précision à ce sujet et adaptez votre itinéraire à la météo du jour.",
+  "Votre arrivée et vos déplacements ne sont pas documentés dans les faits : vérifiez les liaisons de transport à l'avance auprès de sources récentes.",
+  "Emportez de l'argent liquide en quantité raisonnable et renseignez-vous sur les moyens de paiement acceptés localement, les faits ne le précisant pas.",
+  "Au moment de réserver, demandez à votre hébergement les informations pratiques (horaires, accès, transports) qui manquent dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Visiter la ville en plein été, de juin à août, quand les maximales moyennes atteignent 34 à 36 °C.",
+  "Partir sans informations récentes sur les horaires, les transports et les démarches administratives, qui ne figurent pas dans les faits disponibles.",
+  "Se fier au seul indice de prix sans vérifier les tarifs réels, qui peuvent varier selon la saison et les services choisis.",
+  "Compter sur des sites précis à visiter sans les avoir confirmés, car aucun lieu n'est documenté dans les données fournies."
+ ],
+ "quand_partir": "Les mois les plus agréables sont vraisemblablement mars-avril et octobre-novembre, où les maximales moyennes restent entre 20 et 27 °C. L'hiver, de décembre à février, est doux, avec des maximales autour de 12 à 15 °C. Juin à août sont les mois les plus chauds, avec des maximales dépassant 34 °C.",
+ "un_jour": [
+  "Matin : profitez de la fraîcheur relative pour marcher dans la ville, à une heure où les températures restent modérées (environ 27 °C en avril ou en octobre).",
+  "Midi : faites une pause à l'ombre et déjeunez dans un lieu choisi sur place, les faits ne citant aucune adresse précise.",
+  "Après-midi : explorez un quartier ou un marché que vous aurez repéré avec l'aide des habitants ou de votre hébergement.",
+  "Fin de journée : revenez au centre avant la tombée de la nuit, en vérifiant au préalable les moyens de transport disponibles."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivez, installez-vous et promenez-vous dans la ville en début de journée pour prendre vos repères, en vous renseignant sur place car les faits ne décrivent aucun lieu.",
+  "jour 2 : consacrez la matinée à la découverte des rues et des marchés locaux, puis réservez l'après-midi pour vous reposer à l'ombre si les températures sont élevées.",
+  "jour 3 : utilisez la dernière journée pour revenir sur les endroits qui vous ont plu et prévoir votre départ, en confirmant les horaires de transport à l'avance."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur autonome et curieux, qui aime découvrir une ville moyenne peu documentée, prépare son itinéraire sur place et apprécie un budget modéré.",
+ "date": "2026-12-09T12:26:22Z",
+ "modele": "claude-haiku-5-5"
+}

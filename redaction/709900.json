@@ -1,0 +1,43 @@
+{
+ "accroche": "Dobropillia est une ville minière de l'est de l'Ukraine, née d'une ferme fondée dans les années 1840 et façonnée par l'extraction du charbon. Ses nombreux mémoriaux et ses parcs racontent un XXe siècle marqué par l'industrie, la guerre et les catastrophes.",
+ "pourquoi": [
+  "Comprendre une cité minière du Donbass, passée d'une ferme de quelques dizaines d'habitants à une ville de plus de 40 000 habitants au milieu des années 1990.",
+  "Découvrir la grande mine « Gigant », mise en exploitation en 1931, autour de laquelle se sont construites les premières localités de mineurs.",
+  "Parcourir une concentration de mémoriaux, du monument aux victimes du Holodomor à celui consacré aux victimes de Tchernobyl, qui offrent des repères historiques rares.",
+  "Observer une ville soviétique aux traits encore visibles, comme son trolleybus installé en 1968.",
+  "Profiter de prix nettement inférieurs à ceux de la France : l'indice fourni est d'environ 0,4 par rapport à la France."
+ ],
+ "conseils": [
+  "Les noms des lieux et des établissements sont en ukrainien : notez-les en cyrillique pour pouvoir les montrer aux habitants et aux chauffeurs.",
+  "Avant tout projet, consultez les recommandations officielles de votre pays sur l'Ukraine et la région de Donetsk : les faits dont on dispose ne disent rien de la situation actuelle.",
+  "Les mémoriaux se visitent à pied, en une seule matinée, car ils sont répartis dans la ville.",
+  "Le Parc de la Victoire et le Parc de la culture et des loisirs offrent des pauses agréables entre deux visites.",
+  "Pour déjeuner, la liste comprend des cafés à cuisine régionale, des pizzerias, des sushis et des bars : Pelican, Stefania ou Petushok sont parmi les adresses citées.",
+  "Les cafés et bars de la liste sont nombreux, mais leurs horaires ne figurent pas dans les faits : vérifiez-les sur place avant de vous déplacer.",
+  "Si vous aimez les transports urbains anciens, le trolleybus, installé en 1968, mérite d'être observé.",
+  "Pour comprendre l'histoire locale, lisez avant le départ l'évolution de la ville, des premières mines à la période d'occupation pendant la Seconde Guerre mondiale.",
+  "La population est majoritairement orthodoxe, avec une forte communauté baptiste depuis la chute de l'URSS : respectez les lieux de culte et les usages."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié la situation sécuritaire actuelle et les consignes officielles de votre pays.",
+  "Aborder la ville comme une destination touristique classique : le guide ne dispose d'aucune information sur les hébergements ou les transports.",
+  "Traiter les mémoriaux comme un simple décor, alors qu'ils évoquent la famine de 1932-1933, la guerre d'Afghanistan et Tchernobyl.",
+  "Arriver sans les noms en cyrillique, la majorité des panneaux et des enseignes étant en ukrainien.",
+  "Négliger l'hiver : en janvier, le maximum moyen descend à -2,3 °C."
+ ],
+ "quand_partir": "Les normales donnent des étés chauds, avec des maximums moyens de 30,1 °C en juillet et en août, et des hivers froids, avec -2,3 °C en janvier. Les intersaisons sont les plus agréables : mai affiche 22 °C de maximum moyen et septembre 23,1 °C. Juin est le mois le plus pluvieux (60 mm), et août le plus sec (36 mm).",
+ "un_jour": [
+  "Matin : visite du mémorial aux victimes du Holodomor 1932-1933, puis du mémorial à Taras Chevtchenko.",
+  "Midi : déjeuner au café « Цезар », dont la cuisine est décrite comme régionale et qui sert aussi des burgers.",
+  "Début d'après-midi : découverte du mémorial au Su-15 et du monument aux victimes de Tchernobyl.",
+  "Fin d'après-midi : promenade dans le Parc de la Victoire, puis dans le Parc de la culture et des loisirs."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcours mémoriel avec le mémorial aux victimes du Holodomor, le mémorial à Taras Chevtchenko, le monument aux Afghans, le monument aux victimes de Tchernobyl et le mémorial de la Mère affligée (« Скорбна Мати »).",
+  "Jour 2 : histoire industrielle et militaire, avec le mémorial du Su-15, la tombe commune (« Братська могила ») et le monument au héros de l'ATO, puis les parcs de la ville pour finir la journée.",
+  "Jour 3 : temps de table, avec la pizzeria « Браво », le café « Пеликан », l'établissement « Стефанія » et le café « Вибійна кава », avant une soirée dans l'un des bars de la liste, comme « Frigate » ou « Лагуна »."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire du XXe siècle, à l'aise dans une ville peu touristique, qui prendra le temps de se renseigner sur la situation locale avant de partir.",
+ "date": "2026-12-09T17:52:27Z",
+ "modele": "claude-haiku-5-5"
+}

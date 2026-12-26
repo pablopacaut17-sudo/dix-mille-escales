@@ -1,0 +1,44 @@
+{
+ "avertissement": "Incohérence dans les faits fournis : la ville est indiquée comme Chełm (population 30 743), mais la plupart des lieux et restaurants cités (par exemple Narodowe Muzeum Morskie, Ratusz Głównego Miasta, Gdańska Galeria Guntera Grassa) ne peuvent pas être rattachés à Chełm. Vérifiez la ville avant publication. Ce texte ne nomme aucune ville et se limite aux lieux listés.",
+ "accroche": "Musées d'histoire, galeries, églises anciennes et cuisine polonaise de tradition composent ici un séjour dense et varié. Les adresses ci-dessous couvrent aussi bien la mémoire du XXe siècle que l'ambre, l'archéologie ou le patrimoine maritime.",
+ "pourquoi": [
+  "Le Musée Solidarnosc (Centre Européen de la Solidarité) et le Muzeum II Wojny Światowej proposent deux approches approfondies du XXe siècle.",
+  "L'offre muséale est large, de l'horlogerie (Pracownia Zegarów Wieżowych) à l'archéologie (Muzeum Archeologiczne) en passant par les jouets anciens (Galeria Starych Zabawek).",
+  "Les amateurs d'ambre trouveront le Muzeum Bursztynu et la Międzynarodowe Stowarzyszenie Bursztynników.",
+  "La cuisine polonaise se goûte à la fois dans des adresses régionales comme la Pierogarnia Mandu et dans des bars de quartier simples.",
+  "Le niveau de prix est d'environ 68 % de celui de la France, ce qui rend les repas et les visites plus abordables."
+ ],
+ "conseils": [
+  "Les bars mleczny (Bar Mleczny, Bar mleczny Stągiewna) et le Bar familijny sont des adresses simples pour un repas rapide et économique.",
+  "Pour une soupe rapide entre deux visites, Chochla est une option pratique.",
+  "Pour un café avec une pâtisserie, Babette et Bambam Bawialnia sont bien placés pour une pause en journée.",
+  "Pour une vue d'ensemble de la ville, le site AmberSky Gdańsk - Koło Widokowe permet de prendre de la hauteur.",
+  "Le Narodowe Muzeum Morskie et le SS Sołdek se complètent bien si le volet maritime vous intéresse.",
+  "Les églises (Bazylika Świętej Brygidy, Kościół pw. Świętej Barbary) se visitent facilement en complément de la Strefa historyczna.",
+  "Pour les pizzas, Panie Janie Pizza et Szamot Pizza sont deux options sûres.",
+  "Les horaires d'ouverture et les tarifs ne figurent pas dans nos données : vérifiez-les avant de partir, surtout pour les musées.",
+  "Prévoyez des vêtements imperméables, la pluie est présente toute l'année."
+ ],
+ "a_eviter": [
+  "Ne pas tenter de visiter tous les musées en une seule journée : la liste est longue et chaque visite demande du temps.",
+  "Ne pas partir sans vérifier les horaires d'ouverture, car ils ne figurent pas dans les données disponibles.",
+  "Ne pas sous-estimer la pluie : les cumuls mensuels vont de 36 mm en avril à 86 mm en juillet.",
+  "Ne pas oublier qu'en hiver les températures restent basses, avec des maxima autour de 1 °C en janvier et février.",
+  "Ne pas acheter d'ambre au premier stand venu : comparez avant de décider."
+ ],
+ "quand_partir": "De mai à septembre, les maxima vont de 14,6 °C à 21,3 °C, ce qui rend les visites à pied plus agréables. Juillet est le mois le plus pluvieux (86 mm), mais la pluie reste présente tout au long de l'année. En janvier et février, avec des maxima autour de 1 °C, les musées sont une bonne option pour se mettre au chaud.",
+ "un_jour": [
+  "Matin : visite du Musée Solidarnosc (Centre Européen de la Solidarité).",
+  "Midi : déjeuner à la Pierogarnia Mandu.",
+  "Après-midi : Strefa historyczna Wolne Miasto Gdańsk, puis Ratusz Głównego Miasta.",
+  "Fin de journée : vue depuis AmberSky Gdańsk - Koło Widokowe, puis dîner à Miasto Aniołów."
+ ],
+ "trois_jours": [
+  "jour 1 : Muzeum II Wojny Światowej, Musée Solidarnosc (Centre Européen de la Solidarité) et Dom Uphagena, avec un dîner au Bar Mleczny.",
+  "jour 2 : Muzeum Bursztynu, Międzynarodowe Stowarzyszenie Bursztynników, Galeria Blik et Galeria Starych Zabawek, avec une pause à Babette.",
+  "jour 3 : Narodowe Muzeum Morskie, SS Sołdek et Ośrodek Kultury Morskiej, puis les églises Bazylika Świętej Brygidy et Kościół pw. Świętej Barbary, avec un dîner à Gambas Seafood&Meat."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire du XXe siècle et de musées, qui aime alterner visites culturelles et tables simples.",
+ "date": "2026-12-09T17:10:29Z",
+ "modele": "claude-haiku-5-5"
+}

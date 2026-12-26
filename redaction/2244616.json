@@ -1,0 +1,39 @@
+{
+ "accroche": "Tiébo est une ville sénégalaise d'environ 100 000 habitants, plus étendue qu'un simple bourg. Les informations vérifiées sur elle sont peu nombreuses, et ce guide ne retient que ce qui est établi.",
+ "pourquoi": [
+  "Tiébo compte environ 100 000 habitants, ce qui en fait une ville où l'on peut observer une vie locale animée.",
+  "La ville offre des adresses pour dîner, dont une pizzeria, Pizza Gora.",
+  "Les bars Bar Kouniame et Bar Aguene et Diambone permettent de prolonger la soirée.",
+  "Le restaurant Matt Gui complète l'offre de tables recensée sur place."
+ ],
+ "conseils": [
+  "Pour un repas simple, Pizza Gora figure parmi les adresses relevées pour la pizza.",
+  "Pour une sortie le soir, les bars Bar Kouniame et Bar Aguene et Diambone sont les deux adresses recensées.",
+  "Les horaires, les tarifs et les adresses précises ne figurent pas dans nos données : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Les établissements cités n'ont pas de localisation précise dans nos données ; demandez votre itinéraire aux habitants ou à un taxi.",
+  "Avant de partir, vérifiez que les adresses citées sont toujours ouvertes, car ces informations peuvent évoluer.",
+  "Pour le paiement, renseignez-vous sur place, car aucune information sur les moyens de paiement acceptés n'est disponible.",
+  "Prévoyez de compléter ce guide par des sources locales récentes avant votre voyage."
+ ],
+ "a_eviter": [
+  "Considérer les quatre adresses recensées comme l'ensemble de l'offre de la ville : la liste est limitée.",
+  "Supposer des horaires d'ouverture ou des prix pour ces établissements : aucune donnée fiable n'est disponible.",
+  "Chercher des monuments ou des musées à visiter dans ce guide : aucun site touristique n'est recensé dans nos faits.",
+  "Planifier une soirée sans vérifier à l'avance si les bars sont ouverts ce jour-là."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, nous ne pouvons donc recommander aucune période précise. Avant de réserver, consultez une source météorologique fiable pour la saison envisagée.",
+ "un_jour": [
+  "Déjeuner au restaurant Matt Gui.",
+  "Passer l'après-midi à vous renseigner sur place sur les activités de la ville, faute de données dans nos faits.",
+  "Dîner à Pizza Gora, qui sert des pizzas.",
+  "Prendre un verre au Bar Kouniame ou au Bar Aguene et Diambone en fin de soirée."
+ ],
+ "trois_jours": [
+  "jour 1 : déjeuner au restaurant Matt Gui, dîner à Pizza Gora, puis verre au Bar Kouniame ou au Bar Aguene et Diambone.",
+  "jour 2 : nos faits ne recensent pas d'autres lieux ; prévoyez de vous renseigner sur place pour organiser cette journée.",
+  "jour 3 : même remarque que pour le jour 2 ; reprenez éventuellement les adresses citées ci-dessus selon vos envies."
+ ],
+ "pour_qui": "Le voyageur qui aime découvrir des adresses simples de restauration et de sorties, et qui accepte de compléter son séjour par des renseignements pris sur place.",
+ "date": "2026-12-18T20:41:31Z",
+ "modele": "claude-haiku-5-5"
+}

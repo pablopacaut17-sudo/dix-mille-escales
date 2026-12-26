@@ -1,0 +1,42 @@
+{
+ "accroche": "Colmar, préfecture du Haut-Rhin, se découvre à pied entre maisons à colombages aux couleurs variées et canaux de la Petite Venise. Au centre du vignoble alsacien, la ville mérite son surnom de « capitale des vins d'Alsace ».",
+ "pourquoi": [
+  "Le patrimoine à pans de bois est dense, et les couleurs des façades tiennent à l'interdiction d'utiliser le blanc, jugé trop dominant.",
+  "La Petite Venise, avec ses canaux et ses belvédères, justifie le surnom de « Venise alsacienne » donné à la ville.",
+  "Les musées sont variés, du musée Unterlinden et son retable d'Issenheim au musée Bartholdi, en passant par le musée Hansi et le musée du Jouet.",
+  "Le centre historique garde des bâtiments anciens comme le Koïfhus, ancienne douane daté de 1480, ou la maison Pfister, avec ses colombages, son oriel et ses peintures murales.",
+  "La cuisine régionale est bien représentée, avec des adresses comme L'Amandine, Le Fer Rouge ou Au Chasseur."
+ ],
+ "conseils": [
+  "Levez les yeux en marchant : sur de nombreuses façades, linteaux et enseignes renseignent sur le propriétaire du bâtiment.",
+  "La maison Pfister se regarde de près pour ses colombages, son oriel et ses peintures murales ; prenez le temps de vous arrêter devant.",
+  "Le musée Unterlinden est installé dans l'ancien couvent des Unterlinden ; il abrite le retable d'Issenheim, qui mérite une visite à part entière.",
+  "La collégiale Saint-Martin, de style gothique, se rejoint facilement à pied depuis le centre.",
+  "Le niveau des prix est comparable à celui de la France, selon les données disponibles : pas de surcoût particulier à anticiper.",
+  "Pour une pause plus calme, le Parc du Natala et le Jardin du Cloitre offrent des espaces verts au cœur de la ville.",
+  "Les galeries comme Carré d'artistes ou Encadrement Drey complètent bien une promenade dans les rues commerçantes.",
+  "Vérifiez les horaires et jours d'ouverture des musées avant de partir, ces informations n'étant pas comprises dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Vous limiter à une seule rue : les maisons à colombages et la Petite Venise se trouvent dans plusieurs quartiers, il faut marcher pour les voir.",
+  "Chercher du blanc sur les façades : la règle imposée aux bâtiments du patrimoine fait de Colmar une ville aux couleurs variées.",
+  "Vouloir tout voir en une journée : la liste des lieux est longue, mieux vaut choisir deux ou trois musées par jour.",
+  "Partir sans avoir vérifié les horaires des musées et des sites visités.",
+  "Négliger la pluie au printemps : mai est le mois le plus arrosé de l'année dans les normales fournies."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des températures maximales moyennes de 3,7 °C en janvier et de 25,5 °C en juillet, avec des pluies présentes toute l'année. Mai est le mois le plus arrosé (96 mm), tandis que février est le plus sec (48 mm). De juin à août, les maximales dépassent 23 °C, ce qui rend les pauses en extérieur plus agréables.",
+ "un_jour": [
+  "Matin : la maison Pfister, puis la collégiale Saint-Martin, de style gothique.",
+  "Midi : déjeuner au Bistrot des Lavandières ou au Petit Schlossberg, deux adresses de cuisine régionale.",
+  "Après-midi : le musée Unterlinden et son retable d'Issenheim.",
+  "Fin de journée : promenade le long des canaux de la Petite Venise, en profitant des belvédères."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre historique, avec le Koïfhus, la maison Pfister, la maison Zum Kragen, la collégiale Saint-Martin, puis la Petite Venise au coucher du soleil.",
+  "Jour 2 : les musées, avec le musée Unterlinden le matin, puis le musée Bartholdi, le musée Hansi ou le musée du Jouet selon vos envies, et le dîner au Comptoir de Georges ou au Restaurant le Zinc.",
+  "Jour 3 : les espaces verts et l'art contemporain, avec le Parc du Natala, le Jardin du Cloitre et l'Espace d'Art Contemporain André Malraux, avant un dernier repas à L'Amandine."
+ ],
+ "pour_qui": "Le voyageur curieux d'architecture et de musées, qui aime flâner à pied et découvrir une cuisine régionale.",
+ "date": "2026-12-09T11:12:53Z",
+ "modele": "claude-haiku-5-5"
+}

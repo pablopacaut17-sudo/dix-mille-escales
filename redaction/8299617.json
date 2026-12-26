@@ -1,0 +1,41 @@
+{
+ "accroche": "High Peak, district de 92 666 habitants au Royaume-Uni, réunit sur un même territoire grottes, sommets et falaises. Entre Mam Tor, Kinder Scout et les chemins d'Edale, c'est une destination pour marcher, explorer et lire le paysage.",
+ "pourquoi": [
+  "Les sommets se multiplient, de Kinder Scout à Mam Tor, en passant par Lord's Seat, Crowden Head ou Brown Knoll, ce qui permet de varier les parcours à pied.",
+  "Le sous-sol offre des grottes à découvrir, comme Kinderlow Cavern, Giants Hole ou Snelslow Swallet.",
+  "Le patrimoine est riche, avec des sites archéologiques comme Mam Tor Hillfort, Odin Mine ou Green Low Ringcairn, et plusieurs mémoriaux.",
+  "La réserve naturelle Kinder Scout National Nature Reserve protège un espace que l'on parcourt en pleine nature.",
+  "Edale réunit la Edale Methodist Chapel et l'église Holy Trinity, pour une halte plus calme entre deux marches."
+ ],
+ "conseils": [
+  "Mam Tor combine sommet et site archéologique : prévoyez de les découvrir lors d'une même sortie.",
+  "Les grottes (Kinderlow Cavern, Giants Hole, Snelslow Swallet, P9) demandent une préparation : renseignez-vous sur les conditions d'accès, car horaires et tarifs ne figurent pas dans nos sources.",
+  "Pour les pauses, The Rambler Inn et The Old Nags Head sont des pubs, tandis que Newfold Cafe, The Penny Pot, Blue John Cafe et No Car Cafe sont des cafés : alternez selon l'heure de votre marche.",
+  "Les deux lieux de culte d'Edale se prêtent à une visite brève entre deux randonnées.",
+  "Plusieurs noms se ressemblent : Kinder Scout et Kinder Low, Lord's Seat et Lord's Seat bowl barrow, Upper Tor, Nether Tor et Crowden Tower. Repérez-les sur une carte avant de partir.",
+  "Rescue Post, Tom Hyett et Jacobs Ladder sont des mémoriaux : ils se prêtent à un arrêt bref et recueilli.",
+  "Emportez une carte et des vêtements adaptés, car la plupart des lieux cités sont des sommets, des falaises ou des espaces en plein air."
+ ],
+ "a_eviter": [
+  "Considérer Windy Knoll comme un seul lieu : il figure dans la liste comme grotte et comme falaise.",
+  "Vouloir tout voir en une journée, alors que la liste compte plus de trente lieux distincts.",
+  "Compter sur les restaurants pour un repas à heure fixe : leurs horaires ne figurent pas dans nos sources.",
+  "Se fier uniquement à la liste sans vérifier l'emplacement exact des sommets et des grottes sur une carte."
+ ],
+ "quand_partir": "Nos sources ne fournissent pas de normales climatiques pour High Peak, il n'est donc pas possible d'indiquer ici la meilleure saison à partir de données chiffrées. Avant de partir, consultez les prévisions locales, car la plupart des sites cités sont des sommets, des falaises ou des lieux en plein air où la météo modifie les conditions de marche.",
+ "un_jour": [
+  "Commencez à Edale par la visite de la Edale Methodist Chapel, puis de l'église Holy Trinity, Edale.",
+  "Montez vers Mam Tor et son site archéologique, Mam Tor Hillfort.",
+  "Poursuivez vers Lord's Seat et le Lord's Seat bowl barrow, puis Brown Knoll.",
+  "Faites une pause dans un pub, au Rambler Inn ou au Old Nags Head.",
+  "Terminez par Kinder Scout, dans la réserve Kinder Scout National Nature Reserve."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte d'Edale avec la Edale Methodist Chapel et Holy Trinity, Edale, puis la montée vers Mam Tor et son site Mam Tor Hillfort. Pause au Penny Pot.",
+  "Jour 2 : randonnée sur les sommets Kinder Scout, Kinder Low, Crowden Head, Edale Moor et Grindslow Knoll, au sein de la réserve Kinder Scout National Nature Reserve. Pause au Blue John Cafe.",
+  "Jour 3 : visite des grottes Kinderlow Cavern, Giants Hole, Snelslow Swallet et P9, puis du site d'Odin Mine. Repas au No Car Cafe ou au Newfold Cafe, en fonction de l'horaire de vos visites."
+ ],
+ "pour_qui": "Ce voyage convient surtout aux randonneurs et aux amateurs de patrimoine naturel et archéologique, qui aiment alterner marche, visites de grottes et pauses dans des pubs ou cafés.",
+ "date": "2026-12-18T20:45:20Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Bruxelles, capitale d'une ville d'environ un million d'habitants, se découvre au fil de musées très variés, de l'art de Magritte à la bande dessinée, en passant par les égouts et les instruments de musique. La ville se goûte aussi à table, entre cuisine régionale, brasseries et restaurants italiens, japonais ou français.",
+ "pourquoi": [
+  "Une offre muséale rare par sa diversité, avec une quarantaine de lieux recensés, des beaux-arts aux illusions d'optique.",
+  "Un attachement fort à la bande dessinée, avec le Centre Belge de la Bande Dessinée et le Brussels Comics Figurines Museum.",
+  "Une histoire lisible sur place grâce au Coudenberg, à Bruxella 1238 et au Musée de la ville de Bruxelles.",
+  "Une scène d'art contemporain à explorer en galeries, comme Alice Gallery, Anna 4 Art Gallery ou Contretype.",
+  "Une cuisine pour tous les budgets et tous les goûts, du sandwich vite pris à la table belge ou japonaise."
+ ],
+ "conseils": [
+  "Avec une quarantaine de lieux, mieux vaut choisir deux ou trois visites par demi-journée que de vouloir tout voir.",
+  "Les horaires et jours de fermeture ne figurent pas dans ces notes : vérifiez-les auprès de chaque lieu avant de vous déplacer.",
+  "Les amateurs de Magritte ont deux adresses sur la liste, le Musée Magritte Museum et le Museum René Magritte Musée : repérez laquelle correspond à votre visite.",
+  "Le Coudenberg et Bruxella 1238 se complètent bien si vous voulez comprendre le passé de la ville.",
+  "Pour une famille, le Musée des Enfants et le Musée des illusions sont des choix directs ; les amateurs de rail peuvent ajouter Train World.",
+  "Pour manger vite entre deux visites, Point chaud, ASAP et Exki proposent sandwichs et salades ; Lloyd Coffee Eatery convient pour une pause café.",
+  "Pour une cuisine régionale, Krok & Ko, Drug Opera et Volle Gas sont des tables à privilégier.",
+  "Pour les tables les plus demandées, réservez à l'avance plutôt que de compter sur une place au dernier moment."
+ ],
+ "a_eviter": [
+  "Vouloir tout visiter en un seul jour, au risque de ne rien apprécier vraiment.",
+  "Vous fier à des horaires anciens ou non vérifiés avant de vous rendre sur place.",
+  "Confondre les deux musées consacrés à Magritte listés pour la ville.",
+  "Ne manger que dans des enseignes de restauration rapide alors que la liste offre aussi des tables belges, italiennes, japonaises ou françaises."
+ ],
+ "quand_partir": "Les faits vérifiés ne comportent pas de normales climatiques pour Bruxelles, je ne peux donc pas fonder un conseil de saison sur elles. Consultez les moyennes mensuelles avant de fixer vos dates, surtout si vous prévoyez de longues déambulations en extérieur.",
+ "un_jour": [
+  "Matin : visite du Musée Magritte Museum, puis du Musée de la ville de Bruxelles.",
+  "Midi : déjeuner à Krok & Ko ou à Drug Opera pour une cuisine régionale.",
+  "Après-midi : découverte du Coudenberg, puis de Bruxella 1238 pour replacer le site dans l'histoire de la ville.",
+  "Fin de journée : Musée des Égouts ou Belgian Beer World, avant un dîner chez Volle Gas, brasserie belge."
+ ],
+ "trois_jours": [
+  "jour 1 : art et peinture avec le Musée Fin de siècle, l'Oldmasters, le Musée d'Art Abstrait et l'un des musées Magritte, puis dîner au Mess, cuisine française.",
+  "jour 2 : bande dessinée et sciences avec le Centre Belge de la Bande Dessinée, le Brussels Comics Figurines Museum, le Muséum des sciences naturelles de Belgique et Autoworld.",
+  "jour 3 : histoire et Europe avec le Parlamentarium, la Maison de l'Histoire européenne, le Musée royal de l'Armée et d'Histoire militaire, puis Train World ou le FrietMuseum selon vos envies."
+ ],
+ "pour_qui": "Voyageur curieux qui aime alterner visites thématiques variées et tables simples ou régionales, sans programme trop serré.",
+ "date": "2026-12-18T20:04:01Z",
+ "modele": "claude-haiku-5-5"
+}

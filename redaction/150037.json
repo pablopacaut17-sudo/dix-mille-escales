@@ -1,0 +1,41 @@
+{
+ "accroche": "Shelui est une petite ville tanzanienne d'environ 25 000 habitants, où le coût de la vie reste très inférieur à celui de la France. Elle convient à qui veut découvrir l'intérieur de la Tanzanie loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on peut circuler à pied et prendre le temps d'observer la vie quotidienne.",
+  "Un budget nettement plus bas qu'en France : le niveau des prix y est d'environ 38 % de celui de la France, ce qui laisse de la marge pour l'hébergement, les repas et les déplacements.",
+  "Une fenêtre climatique identifiable : la saison sèche, de juin à août, est nettement moins pluvieuse que le reste de l'année.",
+  "Un point de départ pour explorer les environs à votre rythme, en prenant le temps de préparer chaque étape."
+ ],
+ "conseils": [
+  "Renseignez-vous avant le départ auprès de votre hébergement ou de contacts sur place : les informations touristiques détaillées sur la ville ne sont pas disponibles dans nos sources, et les réalités locales changent vite.",
+  "Prévoyez un budget en shillings tanzaniens et du liquide pour les petites dépenses, sans supposer que les paiements par carte seront acceptés partout.",
+  "Partez tôt le matin pour marcher ou faire vos courses : les températures maximales dépassent souvent 27 °C, et la chaleur s'accentue en octobre, où la moyenne atteint 32,5 °C.",
+  "Emportez un équipement de pluie solide si vous voyagez entre novembre et avril, périodes où les cumuls mensuels dépassent fréquemment 100 mm.",
+  "Protégez-vous du soleil avec chapeau, crème solaire et vêtements légers et couvrants, adaptés à une ville chaude toute l'année.",
+  "Limitez les sorties nocturnes à pied sans repère précis et privilégiez les trajets de jour, comme dans toute petite ville que l'on découvre.",
+  "Prenez le temps de saluer et de vous présenter en swahili lorsque c'est possible : cette courtoisie ouvre bien des conversations.",
+  "Gardez une copie numérique de vos documents et une réserve d'eau potable pour vos déplacements dans la journée."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans prévoir de flexibilité : les mois de décembre, janvier et mars concentrent des précipitations importantes.",
+  "Planifier la journée en pleine chaleur de l'après-midi, surtout en octobre, mois le plus chaud de l'année d'après les normales.",
+  "Compter sur la carte bancaire pour toutes les dépenses, faute de données fiables sur les terminaux disponibles.",
+  "Sous-estimer le temps de déplacement : une ville éloignée des grands axes implique souvent des trajets plus longs qu'il n'y paraît sur une carte."
+ ],
+ "quand_partir": "La saison sèche, de juin à août, est la période la plus favorable, avec des cumuls de pluie qui ne dépassent pas 2 mm par mois. Les mois de novembre à avril concentrent l'essentiel des précipitations, avec un pic en décembre à 195 mm. Les températures maximales restent élevées toute l'année, entre 27 et 32,5 °C.",
+ "un_jour": [
+  "Matin, tôt : marche dans le centre-ville pour observer le réveil des marchés et des commerces, avant la chaleur.",
+  "Fin de matinée : pause dans un lieu d'ombre, puis découverte des rues résidentielles à votre rythme.",
+  "Midi : déjeuner simple, en privilégiant les établissements fréquentés par les habitants.",
+  "Après-midi : repos à l'ombre pendant les heures les plus chaudes, puis sortie en fin de journée pour profiter de la lumière douce.",
+  "Soir : dîner tranquille et retour à l'hébergement avant la nuit."
+ ],
+ "trois_jours": [
+  "jour 1 : Installation, marche d'orientation dans le centre et premiers échanges avec les habitants pour mieux comprendre le fonctionnement de la ville.",
+  "jour 2 : Journée consacrée à la vie quotidienne locale, avec un passage matinal dans les commerces et un temps de repos en milieu de journée à cause de la chaleur.",
+  "jour 3 : Matinée libre pour revisiter un quartier qui vous a plu, puis préparation du départ en vérifiant les transports et les horaires directement sur place."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux de la vie ordinaire d'une petite ville tanzanienne, qui voyage avec un budget modéré et accepte de se renseigner sur place.",
+ "date": "2026-12-09T21:57:06Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Eschborn, commune de Hesse de plus de 22 000 habitants, a une mémoire ancienne : son nom apparaît dans un acte de donation de 770, rédigé à l'abbaye de Lorsch. La ville se découvre à pied, entre parcs, belvédères et mémoriaux.",
+ "pourquoi": [
+  "Une histoire qui remonte à 770 : la première mention écrite du lieu, sous le nom d'Aschenbrunne, figure dans un acte de donation à l'abbaye bénédictine de Lorsch.",
+  "Un réseau de parcs dense, du Cäcilia-Lauth-Spielpark au Mühlenpark en passant par le Grünzug am Sulzbach, qui se prête aux promenades sans programme serré.",
+  "Des points de vue accessibles, comme l'Aussichtsturm Taunusblick, dont le nom annonce une vue sur le Taunus, et le Galgenberg, qui se présente comme un sommet.",
+  "Une offre de restauration variée, allant de la cuisine allemande et italienne à la cuisine thaïlandaise, chinoise ou mexicaine, avec une bonne présence de kebabs et de restauration rapide.",
+  "Une ville aux prix légèrement supérieurs à ceux de la France, selon l'indicateur disponible, ce qui reste raisonnable pour un séjour court."
+ ],
+ "conseils": [
+  "Commencez par le Heimatmuseum Eschborn : il permet de replacer la donation de 770 et l'histoire locale avant de partir à pied dans la ville.",
+  "Le nom Aschenbrunne signifie à peu près « fontaine des frênes » : gardez cette clé en tête en flânant dans les parcs, cela donne du sens aux lieux.",
+  "Plusieurs sites sont des mémoriaux (monuments aux morts, stèle de travailleurs forcés, croix de chemin) : prévoyez un moment de recueillement plutôt qu'une visite rapide.",
+  "Pour les vues, privilégiez l'Aussichtsturm Taunusblick et le Galgenberg, deux points d'élévation, en fin de journée lorsque la lumière est plus douce.",
+  "Les noms des lieux sont en allemand : un petit lexique ou une application de traduction vous aidera à lire les panneaux des mémoriaux et des parcs.",
+  "Pour un déjeuner simple, les enseignes de restauration rapide et les kebabs sont nombreuses ; pour un dîner plus posé, tournez-vous vers les restaurants allemands ou italiens de la liste.",
+  "Le Jardin pédagogique du LFVH et l'Arboretum Main-Taunus conviennent bien à une promenade tranquille avec des enfants ou en famille.",
+  "Vérifiez les horaires d'ouverture des musées et des belvédères sur place : ces informations ne figurent pas dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Ne venez pas chercher un centre historique médiéval : la trace la plus ancienne connue est un acte écrit, et la ville se découvre surtout par ses parcs et ses monuments.",
+  "Ne partez pas en ne réservant que les lieux de mémoire : alternez avec les parcs et les points de vue pour garder un rythme agréable.",
+  "N'attendez pas une ville touristique au sens strict : les lieux à voir sont nombreux mais modestes, pensez à consulter les horaires avant de vous déplacer.",
+  "Ne sous-estimez pas le budget : les prix sont environ 5 % plus élevés qu'en France, un écart à anticiper pour les repas."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maximales moyennes proches de 26 à 27 °C, idéals pour les parcs et les belvédères. Les mois de mai à août sont aussi ceux où les pluies mensuelles sont les plus marquées, avec un pic à 71 mm en mai. En avril et en septembre, les températures restent douces et les pluies modérées, ce qui convient bien aux promenades.",
+ "un_jour": [
+  "Matin : visite du Heimatmuseum Eschborn pour découvrir l'histoire locale et l'acte de donation de 770.",
+  "Milieu de matinée : promenade au Cäcilia-Lauth-Spielpark, puis au Mühlenpark, deux parcs faciles à relier à pied.",
+  "Midi : déjeuner simple dans l'un des établissements de restauration rapide ou kebab de la liste.",
+  "Après-midi : montée vers l'Aussichtsturm Taunusblick, puis détour par le Galgenberg pour la vue.",
+  "Soirée : dîner à l'Apfelwein-Müller, restaurant allemand de la liste, pour goûter à la cuisine locale."
+ ],
+ "trois_jours": [
+  "Jour 1 : Heimatmuseum Eschborn le matin, puis le Jardin pédagogique du LFVH et l'Arboretum Main-Taunus l'après-midi, avec un dîner au Ristorante Gavi.",
+  "Jour 2 : parcours des parcs, du Grünzug am Sulzbach au Süd-West-Park en passant par le Thüringer Park et l'Am Alten See, avec un déjeuner au Dalmatia et un dîner à la Gasthaus Zum Löwen.",
+  "Jour 3 : circuit des mémoriaux, dont le Zwangsarbeitergedenkstätte et les monuments aux morts, complété par l'Aussichtsturm Taunusblick et le Altes Rathaus Sossenheim, avec un dernier repas au Mamma Rosa."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire locale et de promenades calmes, qui apprécient les parcs, les points de vue et les lieux de mémoire.",
+ "date": "2026-12-09T22:55:14Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Geiro est une ville tanzanienne d'environ 40 000 habitants, où le coût de la vie est nettement plus bas qu'en France. Les données disponibles sont peu nombreuses, mais elles suffisent à dessiner une escale simple, à pied, entre marche et bonnes adresses pour manger et boire un verre.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 40 000 habitants, où l'on peut circuler à pied et prendre le rythme local sans effort.",
+  "Un budget modeste : le niveau de prix indiqué représente environ 38 % du niveau français.",
+  "Une saison sèche marquée de juin à septembre, avec très peu de pluie, qui rend les journées plus faciles à organiser.",
+  "Des adresses recensées pour manger et boire sur place : un restaurant et deux bars, de quoi composer une soirée simple."
+ ],
+ "conseils": [
+  "Les informations disponibles sur Geiro ne décrivent aucun site touristique précis : prévoyez de vous renseigner sur place sur les lieux à visiter.",
+  "Les horaires d'ouverture et les tarifs ne figurent pas dans les données : demandez-les directement dans chaque établissement.",
+  "Les adresses recensées sont le restaurant Gairo ABC Catering Ngallo et les bars New Rombo Bar et Villa Park ; notez leurs noms exacts et demandez l'adresse précise sur place.",
+  "Avec des prix bas, gardez tout de même un peu de liquide pour les petites dépenses, car les données ne précisent pas les moyens de paiement acceptés.",
+  "De décembre à mars, les pluies sont les plus abondantes : un imperméable ou un parapluie sera utile si vous venez à ce moment.",
+  "En octobre et novembre, les maximales dépassent 27 °C : privilégiez les vêtements légers et les sorties tôt le matin.",
+  "De juin à août, les journées restent plus douces, avec des maximales autour de 22 °C : une veste légère peut servir.",
+  "Dans une ville de cette taille, n'hésitez pas à demander votre chemin aux habitants, qui sont la meilleure source d'information locale."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir confirmé les horaires des restaurants et bars, qui ne figurent pas dans les données disponibles.",
+  "Ne pas venir en décembre, janvier, mars ou avril sans équipement adapté : ces mois cumulent plus de 160 mm de pluie chacun.",
+  "Ne pas compter sur une offre touristique étoffée : les faits disponibles ne mentionnent aucun site de visite.",
+  "Ne pas supposer que les paiements par carte sont acceptés partout, sans l'avoir vérifié sur place."
+ ],
+ "quand_partir": "De juin à septembre, les mois les plus secs (12 à 16 mm de pluie) offrent des maximales comprises entre 22 et 26 °C, les plus fraîches en juin et juillet (22,2 °C). Octobre et novembre sont les mois les plus chauds, avec des maximales de 27,3 et 27,5 °C, mais aussi davantage de pluie en novembre (98 mm). Les précipitations les plus fortes se concentrent de décembre à avril.",
+ "un_jour": [
+  "Matin : une marche à travers la ville pour en prendre le rythme, de préférence avant que la chaleur ne monte.",
+  "Midi : déjeuner au Gairo ABC Catering Ngallo, restaurant recensé dans les données.",
+  "Après-midi : poursuivre la découverte à pied, en demandant votre chemin aux habitants, ou se reposer à l'ombre.",
+  "Fin de journée : un verre au New Rombo Bar ou au Villa Park."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, première marche dans la ville, puis dîner au Gairo ABC Catering Ngallo.",
+  "jour 2 : journée libre pour explorer à pied, en demandant sur place les lieux à voir, puis verre au New Rombo Bar.",
+  "jour 3 : dernière promenade le matin, puis un verre au Villa Park avant le départ."
+ ],
+ "pour_qui": "Ce voyageur à l'aise avec les informations à vérifier sur place, qui apprécie les escales simples, peu coûteuses, et la découverte spontanée plutôt qu'un programme chargé.",
+ "date": "2026-12-09T15:21:40Z",
+ "modele": "claude-haiku-5-5"
+}

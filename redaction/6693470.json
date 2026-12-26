@@ -1,0 +1,28 @@
+{
+ "accroche": "Lytham St Annes est une ville du Royaume-Uni d'environ 42 700 habitants. Les faits fournis sont trop peu nombreux pour en dresser un portrait fiable, et ce guide doit être complété avant publication.",
+ "pourquoi": [
+  "Les faits fournis ne décrivent ni lieux, ni activités, ni atmosphère de la ville : aucune raison de s'y rendre ne peut être formulée sans les inventer."
+ ],
+ "conseils": [
+  "Vérifiez sur place ou auprès d'une source locale à jour les horaires et les tarifs des établissements, qui ne figurent pas dans les faits fournis.",
+  "Consultez l'office de tourisme local avant votre arrivée pour obtenir des informations actualisées sur la ville.",
+  "Renseignez-vous sur les moyens de transport disponibles depuis votre point d'arrivée, car aucune donnée de ce type n'a été fournie."
+ ],
+ "a_eviter": [
+  "Vous fier à ce guide pour des adresses, des horaires ou des prix, qui n'ont pas été vérifiés.",
+  "Planifier votre séjour sans consulter une source locale récente.",
+  "Supposer que la taille de la ville, environ 42 700 habitants, suffit à prévoir vos déplacements sans vérification."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies, aucune recommandation saisonnière fondée ne peut donc être formulée. Consultez des données météorologiques récentes pour choisir vos dates.",
+ "un_jour": [
+  "Aucun lieu n'est cité dans les faits fournis : un programme d'une journée ne peut être proposé sans inventer de données. À compléter avec des informations vérifiées."
+ ],
+ "trois_jours": [
+  "jour 1 : informations insuffisantes dans les faits fournis pour proposer un programme.",
+  "jour 2 : informations insuffisantes dans les faits fournis pour proposer un programme.",
+  "jour 3 : informations insuffisantes dans les faits fournis pour proposer un programme."
+ ],
+ "pour_qui": "Faute de faits suffisants sur la ville, aucun profil de voyageur ne peut être recommandé avec fiabilité.",
+ "date": "2026-12-18T21:33:38Z",
+ "modele": "claude-haiku-5-5"
+}

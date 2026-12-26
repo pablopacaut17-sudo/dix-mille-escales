@@ -1,0 +1,41 @@
+{
+ "accroche": "Itako, ville de 27 604 habitants dans la préfecture d'Ibaraki, se parcourt sans hâte entre parcs, jardins d'iris et belvédère. Ses restaurants, où les prix sont sensiblement inférieurs à ceux de la France, offrent une cuisine japonaise, thaïe, chinoise et italienne.",
+ "pourquoi": [
+  "Une ville à taille humaine, de 27 604 habitants, que l'on découvre à pied et à son rythme.",
+  "Un réseau de parcs varié, du Parc Suigo Sawara Ayame au belvédère Ayame, en passant par de nombreux parcs de quartier.",
+  "Une offre culinaire étonnamment diversifiée pour une ville de cette taille : ramen, tonkatsu, anguille, cuisine thaïe, chinoise et italienne.",
+  "Des prix inférieurs à ceux de la France, avec un indice d'environ 0,85 par rapport à la France.",
+  "Un musée, le 千葉県立中央博物館大利根分館, qui ajoute une étape culturelle à la découverte de la ville."
+ ],
+ "conseils": [
+  "Les horaires, jours de fermeture et tarifs ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, notamment pour le musée et les restaurants.",
+  "Prévoyez plutôt une marche tranquille qu'un programme chargé : les lieux de la ville sont concentrés en parcs et en petits équipements.",
+  "Les amateurs de ramen ont le choix entre くるまやラーメン, らーめん純輝 et 幸ちゃんラーメン : goûtez-les tour à tour au cours de votre séjour.",
+  "Pour un déjeuner plus posé dans la cuisine japonaise classique, 鰻 はせ川 et とんかつ とん平 figurent parmi les adresses à considérer.",
+  "Les pubs comme エルドラド, バッカス, 居酒屋 京ちゃン et 居酒屋 来 offrent des options pour la soirée.",
+  "Pour une pause café ou sucrée, madeleihe est répertoriée comme café.",
+  "Les parcs de quartier, comme 稲荷山公園 ou 日の出第一近隣公園, se prêtent à une pause loin des lieux les plus fréquentés.",
+  "Emportez un parapluie quelle que soit la saison : les données de pluie sont élevées presque toute l'année."
+ ],
+ "a_eviter": [
+  "Partir en octobre sans protection contre la pluie : c'est le mois le plus arrosé des normales fournies, avec 225 mm.",
+  "Négliger la chaleur d'août, où la température maximale moyenne atteint 28,6 °C, pour de longues promenades en plein soleil.",
+  "Planifier un dîner sans vérifier les horaires des restaurants, qui ne figurent pas dans nos données.",
+  "Attendre une offre de grands sites monumentaux : la liste des lieux est surtout composée de parcs et de petits équipements."
+ ],
+ "quand_partir": "Les normales indiquent des températures maximales moyennes de 8,5 °C en janvier et de 28,6 °C en août, avec des pluies abondantes de juin à octobre. Avril (16,9 °C, 122 mm) et novembre (16,4 °C, 101 mm) offrent des températures plus douces et des pluies plus modérées que l'été.",
+ "un_jour": [
+  "Matin : promenade au Parc Suigo Sawara Ayame, puis au Jardin d'iris de Suigō Itako.",
+  "Midi : déjeuner à 鰻 はせ川 ou à とんかつ とん平.",
+  "Après-midi : visite du 千葉県立中央博物館大利根分館, puis halte au belvédère 水郷潮来あやめ園.",
+  "Fin de journée : promenade au 大門河岸公園, puis dîner chez ITALIAN GARAGE ou soirée à la 居酒屋 京ちゃん."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et jardins, avec le Parc Suigo Sawara Ayame, le Jardin d'iris de Suigō Itako, le belvédère 水郷潮来あやめ園 et le 大門河岸公園, puis le musée 千葉県立中央博物館大利根分館.",
+  "jour 2 : parcs de quartier et découverte locale, avec le 稲荷山公園, les 日の出第一近隣公園 et 日の出第2近隣公園, le 行幸啓記念碑 et le 水郷筑波国定公園, avec une halte ramen à くるまやラーメン ou らーめん純輝.",
+  "jour 3 : tour des restaurants, avec la cuisine thaïe chez タイレストラン ゆり ou タイレストラン シータイ, la cuisine chinoise chez 中華 麗華 ou 王味, un café à madeleihe, et une soirée à バッカス ou エルドラド."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes japonaises, qui apprécie la promenade tranquille dans les parcs, une cuisine variée et des prix modérés.",
+ "date": "2026-12-09T18:02:15Z",
+ "modele": "claude-haiku-5-5"
+}

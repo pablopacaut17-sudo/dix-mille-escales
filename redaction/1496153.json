@@ -1,0 +1,41 @@
+{
+ "accroche": "Omsk, ville russe de plus d'un million d'habitants, réunit musées, parcs et bâtiments militaires ou abandonnés qui racontent son passé. C'est une destination pour qui préfère les lieux peu touristiques aux parcours balisés.",
+ "pourquoi": [
+  "Les musées couvrent des sujets variés, de la littérature avec le Musée Dostoïevski (Музей Достоевского) à l'histoire de la guerre civile avec le Centre d'étude de l'histoire de la guerre civile (Центр изучения истории гражданской войны).",
+  "Le patrimoine militaire est nombreux et inhabituel, avec l'Arsenal pour l'armement de réserve (Арсенал для запасного оружия), l'Artillerie Tsekhgauz (Артиллерийский цейхгауз) et la Caserne des compagnies disciplinaires (Казарма дисциплинарных рот).",
+  "Plusieurs parcs offrent des pauses agréables, comme le Jardin S. M. Kirov (Сад им. С.М. Кирова), le Jardin Sibir (Сад Сибирь) et le Parc de la rue Korolev (Парк на Королёва).",
+  "Les amateurs d'animaux trouveront deux lieux, le zoo Pacha Mama (Пача Мама) et l'Alpaca Park.",
+  "Les cafés, notamment Skuratov Coffee et Coffee Anytime, sont bien représentés dans les relevés."
+ ],
+ "conseils": [
+  "Beaucoup de fiches concernent des bâtiments en ruines : admirez-les de l'extérieur et n'entrez jamais dans un bâtiment fermé ou délabré.",
+  "Les noms des lieux sont en cyrillique. Notez-les ou photographiez-les pour pouvoir les montrer à un chauffeur ou à un passant.",
+  "Skuratov Coffee revient à de nombreuses reprises dans nos relevés, ce qui en fait un repère facile pour une pause café.",
+  "Deux fiches portent le nom de Vroubel (Музей им. Врубеля et Музей изобразительных искусств имени Врубеля) : vérifiez sur place s'il s'agit du même établissement avant de vous déplacer deux fois.",
+  "Aucun horaire n'étant indiqué dans nos données, confirmez les jours et heures d'ouverture des musées, parcs et zoos avant de partir.",
+  "Le Monument au Soldat inconnu n'est pas listé ; en revanche, la Flamme éternelle (Вечный огонь) et le Monument à Lénine (Памятник В.И. Ленину) sont cités parmi les lieux à voir.",
+  "Le Mémorial Lénine et le monument à Viktor Blinov (Памятник Виктору Блинову) sont proches de l'histoire soviétique de la ville : si ce sujet vous intéresse, prévoyez-les dans le même parcours que les musées.",
+  "Les musées se consacrent à des thèmes précis, comme les héros de l'Union soviétique (Музей героев Советского Союза) : choisissez-les selon vos centres d'intérêt plutôt que de tous les enchaîner."
+ ],
+ "a_eviter": [
+  "Explorer un bâtiment abandonné à l'intérieur : plusieurs sites de la liste sont classés en ruines et peuvent être dangereux.",
+  "Prendre les doublons pour des lieux différents : les fiches répétées, comme celles de Skuratov Coffee, ne doivent pas être comptées deux fois dans votre parcours.",
+  "Partir sans vérifier les horaires, les jours de fermeture ou les tarifs, qui ne figurent pas dans nos données.",
+  "Attendre de trouver des panneaux en alphabet latin : les indications sont souvent en cyrillique, préparez donc les noms en version russe."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques, je ne peux donc pas indiquer de mois précis. Consultez des relevés météo récents avant de fixer vos dates, surtout si vous prévoyez de longues visites des parcs, du zoo ou des sites extérieurs.",
+ "un_jour": [
+  "Matin : visite du Musée Vroubel (Музей им. Врубеля) pour commencer la journée au calme.",
+  "Midi : pause café à Skuratov Coffee, avant de reprendre la route.",
+  "Après-midi : promenade au Jardin S. M. Kirov (Сад им. С.М. Кирова) ou au Jardin Sibir (Сад Сибирь).",
+  "Fin de journée : passage par la Flamme éternelle (Вечный огонь) et la cathédrale de la Dormition (Успенский собор)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée Dostoïevski (Музей Достоевского), Musée des héros de l'Union soviétique (Музей героев Советского Союза) et Centre d'étude de l'histoire de la guerre civile (Центр изучения истории гражданской войны).",
+  "Jour 2 : parcours du patrimoine militaire, en admirant de l'extérieur l'Artillerie Tsekhgauz (Артиллерийский цейхгауз), l'Arsenal pour l'armement de réserve (Арсенал для запасного оружия) et la Caserne des compagnies disciplinaires (Казарма дисциплинарных рот), puis le Monnaie-dépôt (Денежная кладовая).",
+  "Jour 3 : journée verte et animalière avec le zoo Pacha Mama (Пача Мама), l'Alpaca Park, le Jardin Sibir (Сад Сибирь) et le Parc de la rue Korolev (Парк на Королёва)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire militaire et soviétique et d'architecture insolite, qui aime alterner visites de musées, flâneries dans les parcs et pauses dans les cafés.",
+ "date": "2026-12-18T20:07:02Z",
+ "modele": "claude-haiku-5-5"
+}

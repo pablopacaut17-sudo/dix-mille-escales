@@ -1,0 +1,42 @@
+{
+ "accroche": "Cidade Universitária est une station de la ligne jaune du métro de Lisbonne, un point d'accès pratique à plusieurs musées et au zoo de la capitale portugaise. Elle se prête à une halte d'une journée ou à un départ rapide pour explorer la ville sans voiture.",
+ "pourquoi": [
+  "Le métro de la ligne jaune permet de rejoindre facilement la station depuis d'autres quartiers de Lisbonne.",
+  "Plusieurs musées sont cités à proximité, dont le Museu Nacional do Traje e da Moda et le Museu Bordalo Pinheiro, ce qui laisse de quoi remplir une journée culturelle.",
+  "L'Aqueduto das Águas Livres et le Jardin Zoológico de Lisboa offrent une sortie plus libre, loin des circuits les plus fréquentés.",
+  "La carte des restaurations est variée, entre cuisine portugaise, indienne, italienne et népalaise, ainsi que des cafés et pâtisseries.",
+  "Selon l'indice fourni, les prix sont environ 21 % inférieurs à ceux de la France, ce qui rend la journée agréable à petit budget."
+ ],
+ "conseils": [
+  "Prenez la ligne jaune pour arriver directement à la station, ce qui évite de longs trajets en surface.",
+  "Repérez le Museu Nacional do Traje e da Moda et le Museu Bordalo Pinheiro avant de partir, puis choisissez l'ordre de visite selon vos centres d'intérêt.",
+  "Réservez votre visite du zoo en tenant compte de la chaleur estivale : juillet et août dépassent régulièrement 29 °C en moyenne.",
+  "Pour un déjeuner rapide, les cafés comme la Padaria Portuguesa ou le Pastelinho de Benfica sont des options simples, sans attente particulière à prévoir selon nos données.",
+  "Si vous cherchez une cuisine portugaise plus soignée, la Taberna Londrina et la Cervejaria Vá-Vá sont cités dans notre sélection.",
+  "Pour varier les saveurs, la Ola Nepal House et le Zaafran proposent une cuisine indienne, la Tutti a Tavola une cuisine italienne.",
+  "Prévoyez un vêtement de pluie entre novembre et mars, périodes où les précipitations sont les plus fréquentes.",
+  "Vérifiez sur place les horaires d'ouverture et les tarifs des musées et du zoo, ces informations n'étant pas détaillées dans nos données."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans protection solaire ni eau : les températures moyennes maximales dépassent 29 °C en juillet et août.",
+  "Planifier une visite extérieure par temps de pluie en décembre, mois le plus arrosé avec 110 mm en moyenne.",
+  "Se limiter aux enseignes de restauration rapide : la zone propose aussi des cafés et restaurants portugais et internationaux.",
+  "Partir sans vérifier les horaires des musées et du zoo, qui peuvent varier selon les jours."
+ ],
+ "quand_partir": "Les mois de mai à septembre offrent des maximales comprises entre 23 et 29 °C avec peu de pluie, ce qui convient bien aux visites extérieures comme celle de l'aqueduc ou du zoo. En été, juillet et août sont les plus chauds et très secs, avec peu ou pas de pluie, il faut donc prévoir de l'eau et des pauses à l'ombre. Hors saison, de novembre à mars, les températures tournent autour de 15 à 18 °C et les pluies sont plus fréquentes, ce qui favorise les visites de musées.",
+ "un_jour": [
+  "Matin : prendre la ligne jaune jusqu'à Cidade Universitária et visiter le Museu Nacional do Traje e da Moda.",
+  "Midi : déjeuner à la Taberna Londrina ou à la Cervejaria Vá-Vá pour goûter la cuisine portugaise.",
+  "Début d'après-midi : visiter le Museu Bordalo Pinheiro, consacré à l'œuvre de céramiste et caricaturiste portugais.",
+  "Fin d'après-midi : rejoindre l'Aqueduto das Águas Livres pour une promenade le long de l'ouvrage.",
+  "Soirée : terminer par une glace ou un dessert à A Sesimbrense ou au Pastelinho de Benfica."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la station et du musée du costume, Museu Nacional do Traje e da Moda, puis dîner à la Taberna Londrina.",
+  "Jour 2 : visite du Museu Bordalo Pinheiro le matin, de l'Aqueduto das Águas Livres l'après-midi, et déjeuner dans une cuisine indienne au Zaafran ou à la Ola Nepal House.",
+  "Jour 3 : journée au Jardin Zoológico de Lisboa, avec une pause au Starbucks ou à la Padaria Portuguesa avant de rentrer."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de musées et de cuisine variée, qui souhaitent une base pratique et abordable sur la ligne jaune du métro de Lisbonne.",
+ "date": "2026-12-09T15:50:48Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Husum, petite ville de la côte ouest du Schleswig-Holstein, compte un peu plus de 20 000 habitants et doit son essor à une inondation médiévale qui a fait d'elle un port. Ses musées, ses monuments du centre et sa cuisine de poisson en font une escale agréable à parcourir à pied.",
+ "pourquoi": [
+  "Une ville née d'une catastrophe : après le raz-de-marée de la Saint-Marcel en 1362, Husum est devenue une ville portuaire, et son marché s'est développé grâce à l'accès direct à la mer.",
+  "Une ville de musées variée, du Schifffahrtsmuseum Nordfriesland au NordseeMuseum installé dans le Nissenhaus, en passant par la Theodor-Storm-Haus.",
+  "Un patrimoine concentré, qui se visite à pied : la Marienkirche, l'Altes Rathaus, le Schlosspark et le Wasserturm, qui sert de belvédère.",
+  "Un lien avec l'écrivain Theodor Storm, présent dans la maison de Storm, dans son lieu de naissance et sur le parcours Kulturpfad.",
+  "Une cuisine tournée vers la mer et la région, avec des restaurants de poisson, une table de spécialités régionales et des cafés sur le port."
+ ],
+ "conseils": [
+  "Les numéros du parcours Kulturpfad jalonnent la ville : suivez-les pour relier entre elles des stations très diverses, du cimetière Saint-Jürgen à la slipanlage de l'ancien chantier naval.",
+  "Les musées se regroupent facilement : le Schifffahrtsmuseum Nordfriesland, le NordseeMuseum et le Haus der Fotografie peuvent se succéder dans une même demi-journée.",
+  "Le niveau des prix est d'environ 5 % supérieur à celui de la France selon l'indice fourni, ce qui justifie de prévoir un budget légèrement plus élevé qu'à domicile.",
+  "Pour un repas de spécialités régionales, le Nordfriesisches Lammkontor et l'Husums Brauhaus sont les deux adresses les plus typiques de la liste.",
+  "Pour le poisson, le Fischhaus Loof et le Blinkfuer sont proches de l'univers portuaire, à privilégier si vous tenez à manger face à la mer du Nord.",
+  "Le Husumer Schlosscafé est adapté à une pause gourmande avec gâteau, café ou thé, et le Hafenkaffee se trouve dans l'ambiance du port.",
+  "Le Schloss vor Husum et le Schlosspark se visitent bien ensemble, en complément du Nationalpark-Haus pour la découverte du littoral.",
+  "Prévoyez un vêtement coupe-vent et imperméable : la ville est exposée à la côte, et les mois d'août, d'octobre et de décembre sont parmi les plus pluvieux."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : la liste compte une cinquantaine de lieux, entre musées, monuments, galeries et stations du Kulturpfad.",
+  "Venir en automne ou en hiver sans protection contre la pluie : les précipitations mensuelles dépassent 85 mm d'août à décembre, avec des températures maximales qui tombent à environ 5 °C en décembre.",
+  "Ignorer le port : c'est là que la ville a pris forme après 1362, et de nombreux cafés, restaurants et monuments s'y rattachent.",
+  "Supposer que les prix sont les mêmes qu'en France : l'indice fourni les place environ 5 % au-dessus.",
+  "Réduire la visite à un seul thème : Husum associe histoire maritime, littérature, art et nature, et chaque aspect mérite du temps."
+ ],
+ "quand_partir": "Les normales climatiques placent les températures maximales entre 3,6 °C en février et 20,1 °C en août, avec des mois de juillet et d'août les plus doux. Le printemps, en avril et mai, est la période la plus sèche avec environ 44 à 59 mm de pluie par mois, ce qui convient bien à la marche le long des stations du Kulturpfad. Pour l'été, prévoyez tout de même des vêtements de pluie, car août reste le mois le plus arrosé avec près de 99 mm.",
+ "un_jour": [
+  "Matin : visitez la Marienkirche puis l'Altes Rathaus, deux repères du centre-ville.",
+  "Midi : déjeunez au Fischhaus Loof ou au Blinkfuer, ou prenez un café au Hafenkaffee sur le port.",
+  "Après-midi : consacrez-vous à Theodor Storm, avec la Theodor-Storm-Haus puis le Theodor-Storm-Geburtshaus.",
+  "Fin d'après-midi : promenez-vous dans le Schlosspark et montez au Wasserturm pour le point de vue.",
+  "Soirée : terminez par une glace à l'Eiscafé Cortina ou au Das Eiswerk Michaelangelo."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et port. Marienkirche, Altes Rathaus, puis NordseeMuseum Husum (Nissenhaus) et Schifffahrtsmuseum Nordfriesland. Déjeuner au Hafenkaffee, dîner à l'Husums Brauhaus.",
+  "Jour 2 : littérature et art. Theodor-Storm-Haus, Theodor-Storm-Geburtshaus, Kulturpfad 11 (cimetière Saint-Jürgen) et Kulturpfad 26 (Theodor Storm). L'après-midi, visitez le Poppenspäler Museum et la Galerie Peters, puis dînez au Nordfriesisches Lammkontor.",
+  "Jour 3 : château et nature. Schloss vor Husum et Schlosspark, Nationalpark-Haus pour le littoral, Ostenfelder Bauernhaus pour la vie rurale. Terminez par les Wattwürmer et une pause au Husumer Schlosscafé."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire maritime, de musées et de balades urbaines tranquilles, qui apprécie la côte de la mer du Nord et la cuisine de poisson.",
+ "date": "2026-12-09T23:35:25Z",
+ "modele": "claude-haiku-5-5"
+}

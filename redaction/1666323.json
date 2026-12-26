@@ -1,0 +1,40 @@
+{
+ "accroche": "Citong, petite ville taïwanaise d'environ 25 000 habitants, se découvre à pas lents, entre quatre parcs et des tables de quartier. C'est une halte simple, loin des grandes artères, pour qui aime observer le quotidien.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 25 000 habitants, qui change du rythme des grandes métropoles taïwanaises.",
+  "Quatre parcs à découvrir, dont le 埤頭繪本公園, qui se prête à une pause au fil de la journée.",
+  "Une cuisine variée sur place : des dumplings chez 八方雲集, des plats régionaux chez 生活廚房 et une pause café chez 85度C.",
+  "Une occasion de voir une ville taïwanaise sans les codes du tourisme de masse."
+ ],
+ "conseils": [
+  "Les parcs et les enseignes sont indiqués en chinois : notez leurs noms en caractères pour les montrer à un chauffeur ou à un passant.",
+  "Pour une première approche, commencez par le 莿桐公園, qui porte le nom de la ville.",
+  "Réservez une promenade plus calme pour le 何厝庄公园 et le 莿桐鄉樂活公園, qui se prêtent bien à la fin de journée.",
+  "Pour goûter la cuisine régionale, déjeunez chez 生活廚房 plutôt que de vous contenter de snacks.",
+  "Chez 八方雲集, commandez plusieurs dumplings à partager pour goûter à différentes saveurs.",
+  "Gardez une pause café chez 85度C entre deux visites, comme on le fait sur place.",
+  "Nous ne disposons pas des horaires : vérifiez-les sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Prévoyez de la monnaie locale pour les petites adresses, et une application de traduction hors ligne pour les menus."
+ ],
+ "a_eviter": [
+  "Venir en attendant les attractions d'une grande ville : Citong est une petite localité, et ses atouts sont modestes.",
+  "Partir sans avoir noté les noms des lieux en chinois, ce qui complique les échanges.",
+  "Vous fier à des horaires supposés : les faits ne les précisent pas, vérifiez-les avant de partir.",
+  "Limiter votre journée à une pause café, en passant à côté de la cuisine régionale."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Citong : je ne peux donc pas indiquer de saison idéale. Consultez des données météo récentes pour la région avant de fixer vos dates, et prévoyez un plan B pour les parcs si le temps se dégrade.",
+ "un_jour": [
+  "Matin : premier tour de ville au 莿桐公園.",
+  "Midi : déjeuner à 生活廚房 pour la cuisine régionale.",
+  "Après-midi : promenade au 埤頭繪本公園, puis au 何厝庄公園.",
+  "Fin de journée : pause à 85度C, ou dîner chez 御香鮮."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le 莿桐公園, puis déjeuner chez 生活廚房 et après-midi au 埤頭繪本公園.",
+  "Jour 2 : promenade au 何厝庄公園, pause café chez 85度C, puis dîner chez 御香鮮.",
+  "Jour 3 : dernière balade au 莿桐鄉樂活公園, avant un dernier repas de dumplings chez 八方雲集."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien taïwanais, qui apprécie les petites villes calmes et la cuisine locale plus que les grandes attractions.",
+ "date": "2026-12-18T22:29:41Z",
+ "modele": "claude-haiku-5-5"
+}

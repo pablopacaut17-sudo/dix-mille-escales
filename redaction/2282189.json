@@ -1,0 +1,41 @@
+{
+ "accroche": "Sahoua est une ville ivoirienne d'environ 20 800 habitants, à taille humaine. Les données disponibles dessinent surtout un climat chaud toute l'année et des prix nettement plus bas qu'en France.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 20 800 habitants, qui se prête à une découverte sans programme serré.",
+  "Un coût de la vie nettement inférieur à celui de la France, le niveau des prix étant d'environ 0,485 fois celui de l'Hexagone.",
+  "Des températures maximales stables toute l'année, comprises entre 26 et 29 °C environ.",
+  "Une saison sèche bien marquée de décembre à février, favorable aux sorties prolongées."
+ ],
+ "conseils": [
+  "Le niveau des prix est d'environ la moitié de celui de la France, ce qui allège le budget sur place. Il s'agit toutefois d'une moyenne : vérifiez les tarifs au moment de payer.",
+  "Privilégiez des vêtements légers et respirants, les maximales dépassant 26 °C tout au long de l'année.",
+  "Organisez vos sorties les plus actives tôt le matin ou en fin de journée, et gardez les heures chaudes du milieu de journée pour une pause à l'ombre.",
+  "Emportez de l'eau en quantité suffisante et protégez-vous du soleil, même par temps nuageux.",
+  "Consultez les prévisions avant de partir et au moment de vos déplacements, car les pluies sont abondantes d'avril à juillet puis en octobre.",
+  "Lors de la saison des pluies, prévoyez une marge de temps pour vos trajets à pied et un plan de repli pour les journées où il pleut fort.",
+  "Les faits disponibles ne recensent ni sites précis ni adresses : renseignez-vous sur place auprès des habitants ou de votre hébergement pour repérer les lieux qui vous intéressent.",
+  "Pour les longues balades à pied, préférez décembre, janvier ou février, les mois les moins arrosés."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies, notamment en juin, sans plan B pour vos déplacements.",
+  "Calculer votre budget à partir des prix français : l'écart de 0,485 est une moyenne qui ne garantit aucun tarif précis.",
+  "Sous-estimer la chaleur en milieu de journée et sortir sans protection ni eau.",
+  "Partir sans informations pratiques à jour sur les transports et les services, que les données disponibles ne couvrent pas."
+ ],
+ "quand_partir": "Les mois les plus secs sont janvier (environ 34 mm de pluie), décembre (58 mm) et février (75 mm), qui offrent les meilleures conditions pour sortir. Juin est le mois le plus arrosé, avec environ 356 mm, et la saison des pluies s'étend de mai à juillet. Les températures maximales restent entre 26 et 29 °C toute l'année, avec un léger rafraîchissement en août (26,2 °C).",
+ "un_jour": [
+  "Matin, tôt et avant la chaleur : marcher à travers la ville pour observer la vie quotidienne et repérer les lieux qui vous intéressent.",
+  "Fin de matinée : faire une pause dans un endroit ombragé pour boire et vous reposer.",
+  "Début d'après-midi : vous rendre dans un lieu repéré la veille, en privilégiant les trajets courts.",
+  "Fin d'après-midi : profiter de la fraîcheur relative pour une dernière balade et échanger avec les habitants.",
+  "Soirée : rentrer tôt pour bien récupérer, la journée ayant été chaude."
+ ],
+ "trois_jours": [
+  "jour 1 : Prendre la mesure de la ville à pied le matin, en vous limitant aux trajets courts, puis vous reposer aux heures les plus chaudes.",
+  "jour 2 : Consacrer la journée à un lieu que vous aurez repéré avec l'aide de votre hébergement ou d'habitants, en prévoyant de l'eau et une protection solaire.",
+  "jour 3 : Revenir sur ce qui vous a le plus plu, à votre rythme, en gardant une marge de temps en cas de pluie."
+ ],
+ "pour_qui": "Un voyageur curieux, qui aime découvrir une ville à son rythme sans programme touristique organisé, et qui supporte bien la chaleur.",
+ "date": "2026-12-09T23:35:22Z",
+ "modele": "claude-haiku-5-5"
+}

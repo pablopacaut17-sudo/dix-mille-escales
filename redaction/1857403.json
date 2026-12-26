@@ -1,0 +1,43 @@
+{
+ "accroche": "Menuma est une ville d'environ 27 700 habitants, fondée en 1889, où l'on prend le temps de découvrir le quotidien japonais sans agenda serré. Entre musées, parcs et une cuisine variée, elle se prête bien à une escale attentive.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se parcourt à pied sans précipitation.",
+  "Neuf parcs sont cités dans nos relevés, dont いずみ総合公園 et 妻沼運動公園, pour des pauses tranquilles entre deux visites.",
+  "Trois musées, dont le 坂田医院旧診療所 et le 井田記念館, offrent un aperçu de la vie locale.",
+  "La cuisine est variée : soba chez あか石, cuisine taïwanaise au 台味館, sushis chez 森川寿司 et ramen faits main chez よか楼.",
+  "Le niveau des prix est environ 15 % inférieur à celui de la France (indice 0,847), ce qui rend les repas et les sorties plus abordables."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux ne figurent qu'en japonais : notez-les en caractères (par exemple 妻沼展示館) pour les montrer à un commerçant ou à un chauffeur.",
+  "Regroupez les trois musées le même jour plutôt que de les disperser sur votre séjour.",
+  "Les parcs sont les meilleures haltes entre deux visites : prévoyez-en une ou deux dans chaque journée.",
+  "Pour un repas rapide, les enseignes de restauration rapide comme ほっともっと, 小僧寿し ou マクドナルド constituent un repli simple.",
+  "Les cafés 騎崎屋 et 大福茶屋　さわた conviennent bien à une pause l'après-midi, tandis que B-tonic et buddies sont les bars recensés pour la soirée.",
+  "Les horaires d'ouverture ne figurent pas dans nos relevés : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Les ruines du 東武熊谷線の橋脚 peuvent s'intégrer à une promenade à pied entre deux quartiers.",
+  "Avec des prix inférieurs à ceux de la France, vous pouvez manger plusieurs fois dans des établissements différents sans trop compter."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : en août, la température maximale moyenne atteint 32,6 °C.",
+  "Partir sans parapluie en septembre, le mois le plus arrosé (202 mm, 14 jours de pluie).",
+  "Organiser toutes les visites dans une seule journée, au risque de se presser devant chaque musée et parc.",
+  "Compter sur des horaires sans les avoir vérifiés, car ils ne sont pas connus à partir de nos relevés.",
+  "Oublier de noter les noms en japonais, qui facilitent les échanges sur place."
+ ],
+ "quand_partir": "Novembre est le mois le plus agréable selon les normales : 17,4 °C de maximale moyenne, 79 mm de pluie et 7 jours de pluie seulement. Avril, avec 19,6 °C et 152 mm, reste une option correcte, alors que juillet et août, qui dépassent 31 °C, demandent de la préparation.",
+ "un_jour": [
+  "Commencer par le 坂田医院旧診療所, musée à découvrir sur place.",
+  "Déjeuner à あか石, restaurant japonais où l'on sert des soba, ou au 弘休そば.",
+  "Visiter l'après-midi le 妻沼展示館 ou le 井田記念館.",
+  "Faire une pause au 芦際公園 ou au いずみ総合公園.",
+  "Dîner au 台味館 pour la cuisine taïwanaise ou à 手打ちらあめん　よか楼 pour les ramen, puis prendre un verre au bar B-tonic."
+ ],
+ "trois_jours": [
+  "jour 1 : visite des trois musées, le 坂田医院旧診療所, le 妻沼展示館 et le 井田記念館, avec un déjeuner à あか石.",
+  "jour 2 : parcours des parcs, ふれあい公園, 芦際公園, いずみ総合公園, 児玉公園, 妻沼中央公園 et 妻沼運動公園, en terminant par une marche vers les 東武熊谷線の橋脚.",
+  "jour 3 : journée culinaire, avec des sushis chez 森川寿司, des takoyaki chez 河内たこ焼き妻沼, une pause au 大福茶屋　さわた et un dernier verre au bar buddies."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui apprécie la cuisine simple, les promenades sans programme chargé et qui accepte de se débrouiller un peu en japonais.",
+ "date": "2026-12-09T18:00:54Z",
+ "modele": "claude-haiku-5-5"
+}

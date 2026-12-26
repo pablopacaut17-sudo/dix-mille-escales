@@ -1,0 +1,41 @@
+{
+ "accroche": "Mandoli, ville indienne d'environ 120 000 habitants, se découvre surtout à travers ses parcs, dont beaucoup portent le nom de blocs du quartier ou de figures historiques. C'est une étape pour qui veut voir la vie ordinaire d'une ville indienne, entre pauses vertes et tables variées.",
+ "pourquoi": [
+  "Les espaces verts sont au cœur de la ville : plus de trente parcs différents sont recensés, du grand parc de bloc aux petits espaces de quartier.",
+  "La cuisine nord-indienne est bien représentée, avec Guru Nanak Rasoi, Mathur's Kitchen et Aggarwal Bikaneri Sweets.",
+  "Les amateurs de street food trouveront des adresses de chaat comme Vishal Chat Bhandar ou RamSingh chaat.",
+  "La ville offre aussi une cuisine du sud, avec Neelagiri Malayali Restaurant et madras cafe, qui contraste avec les plats du nord.",
+  "Les pizzerias et cafés, comme Pizza Workshop ou Crazy Bout Pizza, offrent une pause plus familière après plusieurs jours de cuisine indienne."
+ ],
+ "conseils": [
+  "Commencez votre visite par le B-block central park, puis rejoignez le C-Block Main Park : les noms des blocs vous aideront à vous repérer dans la ville.",
+  "Le lieu intitulé « My home » est signalé comme château dans les données : vérifiez sur place ce qu'il désigne avant de vous y rendre.",
+  "Apprenez les graphies en hindi des noms (गुलमोहर, रोज़, दयानंद) : elles figurent sur les plans et les panneaux locaux et facilitent les questions à la population.",
+  "Pour un déjeuner rapide, optez pour un chaat chez Vishal Chat Bhandar ou RamSingh chaat, qui sont classés en restauration rapide ou restaurant de quartier.",
+  "Réservez un dîner plus copieux chez Mathur's Kitchen, dont la carte est orientée tandoor et mughalai.",
+  "Les adresses de sucreries comme prakash sweets ou Aggarwal Bikaneri Sweets se prêtent bien à une halte gourmande entre deux visites de parcs.",
+  "Les horaires d'ouverture ne figurant pas dans les données, vérifiez-les avant de vous déplacer, surtout pour les restaurants et les lieux ponctuels.",
+  "Pour varier les repas, alternez les adresses du nord et du sud de l'Inde, plutôt que de rester dans un seul style de cuisine."
+ ],
+ "a_eviter": [
+  "Ne comptez pas le même lieu deux fois : plusieurs entrées reviennent en double dans les données (DDA park, Tikona Park, Children's Park), ce qui ne signifie pas autant de sites distincts.",
+  "Ne considérez pas les sweets shops comme des repas complets : ce sont plutôt des adresses de dégustation.",
+  "Ne partez pas sans coordonnées précises : les données ne fournissent ni adresses détaillées ni plans, et les noms de parcs peuvent se retrouver dans plusieurs quartiers.",
+  "N'improvisez pas les horaires de restaurants et de parcs sans les vérifier sur place."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Mandoli, je ne peux donc pas indiquer de saison idéale. Consultez des données météo récentes avant de réserver, et prévoyez des solutions de repli si vous comptez passer beaucoup de temps dans les parcs en extérieur.",
+ "un_jour": [
+  "Matin : promenade au B-block central park, puis visite du Chitragupt Park pour découvrir un autre visage du quartier.",
+  "Midi : déjeuner chez Guru Nanak Rasoi ou Mathur's Kitchen.",
+  "Après-midi : détour par le Gulmohar Park (गुलमोहर पार्क) et le Shivaji Park, avec une pause dans l'un ou l'autre.",
+  "Fin de journée : dîner chez Vishal Chat Bhandar ou Lavanya Chinese Food, puis dessert chez prakash sweets."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs du centre. Matin au B-block central park, puis C-Block Main Park et d-shape park. Déjeuner à Janta Eating House et dîner chez Aggarwal Bikaneri Sweets.",
+  "Jour 2 : parcs de quartier. Visite du Children's Park, de l'Ekta Park et du Pocket A park. Déjeuner à madras cafe et dîner au Neelagiri Malayali Restaurant.",
+  "Jour 3 : parcs nommés d'après des personnalités. Shivaji Park, Maharana Pratap park, Prem Chopra Park et Mahaveer Park. Pause chez prakash sweets, dîner chez Crazy Bout Pizza, et visite du lieu « My home » si vous souhaitez vérifier sa nature sur place."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de vie de quartier, qui aime flâner dans les parcs et tester une cuisine variée sans chercher de monuments.",
+ "date": "2026-12-18T20:35:32Z",
+ "modele": "claude-haiku-5-5"
+}

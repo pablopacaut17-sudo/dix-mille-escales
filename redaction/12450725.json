@@ -1,0 +1,43 @@
+{
+ "accroche": "Jiahanbage est une ville chinoise de taille modeste, d'environ 24 500 habitants, où les hivers sont froids et les étés chauds. Elle convient à ceux qui préfèrent flâner et observer le quotidien plutôt que suivre un programme serré.",
+ "pourquoi": [
+  "Une ville de taille modeste (environ 24 500 habitants), plus facile à parcourir à pied qu'une grande métropole.",
+  "Un coût de la vie nettement inférieur à celui de la France : le niveau de prix est d'environ 62 % de celui de la France, soit près de 40 % de moins.",
+  "Des saisons intermédiaires agréables : avril-mai et septembre-octobre offrent des températures douces et peu de pluie.",
+  "Des précipitations faibles tout au long de l'année, avec un maximum de 13 mm en juin.",
+  "Une destination idéale pour un voyage sans programme figé, en se laissant guider par le quotidien local."
+ ],
+ "conseils": [
+  "Les informations disponibles ne recensent ni sites, ni adresses, ni horaires : renseignez-vous avant le départ auprès d'un office de tourisme ou de votre hébergement.",
+  "Dans une petite ville, l'anglais est souvent peu parlé : notez en chinois le nom de la ville, celui de votre hôtel et vos adresses utiles, pour les montrer aux chauffeurs et aux passants.",
+  "Prévoyez des vêtements chauds pour l'hiver, car la température maximale moyenne de janvier n'atteint que 0,5 °C.",
+  "En été, les températures maximales moyennes dépassent 30 °C de juin à août : sortez tôt le matin et en fin de journée.",
+  "Le coût de la vie étant inférieur à celui de la France, un budget modeste suffit pour se loger et se nourrir, mais comparez toujours les prix avant de payer.",
+  "Vérifiez à l'avance les transports vers la ville et en repartir, car les informations disponibles ne les détaillent pas.",
+  "Emportez un parapluie léger en juin, le mois le plus pluvieux, même si les précipitations restent modérées.",
+  "Renseignez-vous sur les modes de paiement acceptés sur place avant d'arriver, et gardez de la petite monnaie pour vos achats quotidiens."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud, alors que les températures moyennes descendent sous les 6 °C de décembre à février.",
+  "Sortir en pleine journée en plein été, quand les maximales moyennes oscillent entre 31 et 33 °C.",
+  "Arriver sans adresse écrite en chinois ni contact sur place.",
+  "Construire un itinéraire autour de sites précis sans les avoir vérifiés, les informations disponibles n'en recensant aucun.",
+  "Partir sans avoir vérifié les correspondances du retour."
+ ],
+ "quand_partir": "Les meilleures périodes sont avril-mai, avec des maximales moyennes de 22 °C puis 26,5 °C et 5 à 10 mm de pluie, et septembre-octobre, avec 26,1 °C puis 18,9 °C et peu de précipitations. Juillet et août sont les mois les plus chauds, autour de 31 à 33 °C. De décembre à février, les températures moyennes restent très basses, avec des maximales de 0,5 °C à 5,3 °C.",
+ "un_jour": [
+  "Matin : arrivée et installation, puis premier repérage du centre à pied.",
+  "Milieu de matinée : flânerie dans les rues du centre et observation de la vie quotidienne.",
+  "Midi : pause déjeuner, à un coût nettement inférieur à celui de la France.",
+  "Après-midi : visite des lieux repérés avec l'office de tourisme ou votre hébergement, en privilégiant les heures les moins chaudes si l'on est en été.",
+  "Fin de journée : retour à l'hébergement avant la nuit, après avoir vérifié le trajet."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier tour à pied du centre-ville pour se repérer.",
+  "Jour 2 : journée consacrée aux lieux choisis avec les conseils locaux, en évitant les heures les plus chaudes en été.",
+  "Jour 3 : journée libre pour prolonger une découverte à son rythme, puis préparation du départ en vérifiant les transports et les horaires."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec la barrière de la langue, qui apprécie les villes modestes, les budgets maîtrisés et le voyage sans programme figé.",
+ "date": "2026-12-09T22:03:38Z",
+ "modele": "claude-haiku-5-5"
+}

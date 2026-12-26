@@ -1,0 +1,43 @@
+{
+ "accroche": "Nové Mesto nad Váhom est une petite ville slovaque d'environ 19 000 habitants, posée au bord de la Váh. Elle se découvre à pied, entre monuments commémoratifs, parcs et lieux de culte, avec des sommets et une réserve naturelle à portée de main.",
+ "pourquoi": [
+  "Le nombre de mémoriaux, statues et stèles, parmi lesquels le Pamätník SNP sur le coin sous la Javorina, donne à la visite un fil historique qu'on suit au fil des rues.",
+  "Les parcs Jozefa Miloslava Hurbana, Dominika Štubňu-Zámostského et Petra Matejku offrent des pauses simples au cœur de la ville.",
+  "Les sommets de Plešivec et de Prepadliská, ainsi que la réserve naturelle de Kobela, permettent de sortir rapidement de l'agglomération.",
+  "La Galéria kresleného humoru est une étape plus inattendue, dans une ville qu'on n'associe pas spontanément au dessin de presse.",
+  "Les nombreux cafés, bars et restaurants du centre rendent les soirées faciles, du bistrot au pub."
+ ],
+ "conseils": [
+  "Commencez par le Podjavorinské múzeum, qui sert de point de départ naturel pour comprendre la région avant de partir à pied.",
+  "Regroupez les mémoriaux par quartier plutôt que de les suivre dans le désordre : ils sont nombreux et se succèdent dans le centre comme autour des églises.",
+  "Les églises Kostol Narodenia Panny Márie et la petite chapelle Kaplnka sv. Ondreja se visitent facilement entre deux arrêts, en gardant une part de la journée pour les parcs.",
+  "Pour la Baza čierna, prévoyez de monter jusqu'au belvédère : c'est un bon moyen de voir la ville depuis le haut.",
+  "Si vous randonnez vers Plešivec ou Prepadliská, partez avec de l'eau et des chaussures adaptées, et renseignez-vous sur le balisage sur place, les faits ne le détaillant pas.",
+  "Les horaires et jours d'ouverture du musée, de la galerie et des cafés ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer.",
+  "Pour un déjeuner simple, la Kúria propose burgers, grillades et pâtes, tandis que Zmrzlina Ritmo convient pour une pause sandwich ou glace.",
+  "Pour une soirée, comparez le Blue note et le Ambrózia pour un restaurant, ou le Aria bar et le Magic Club pour un verre plus animé."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une demi-journée : entre mémoriaux, églises et parcs, il faut au moins une journée complète pour prendre le temps.",
+  "Partir en randonnée vers les sommets sans préparation ni eau suffisante, en vous fiant seulement à une carte rapide.",
+  "Compter sur des horaires d'ouverture sans les vérifier pour le musée, la galerie ou la Kaplnka sv. Ondreja.",
+  "Ne réserver aucune table le soir dans les établissements les plus fréquentés, sans savoir à l'avance s'ils acceptent les réservations.",
+  "Traverser les mémoriaux en simple passage sans lire les inscriptions, qui sont souvent le cœur de leur intérêt."
+ ],
+ "quand_partir": "Les normales climatiques n'étant pas fournies pour Nové Mesto nad Váhom, je ne peux pas recommander une saison précise sans inventer. Les randonnées vers Plešivec, Prepadliská et la réserve de Kobela dépendront naturellement des conditions du moment, à vérifier avant le départ.",
+ "un_jour": [
+  "Matin : visite du Podjavorinské múzeum, puis découverte des églises Kostol Narodenia Panny Márie et Kaplnka sv. Ondreja.",
+  "Fin de matinée : promenade dans le Park Jozefa Miloslava Hurbana, en passant par les mémoriaux voisins comme celui de Jozef Miloslav Hurban.",
+  "Midi : déjeuner à la Kúria, ou une pause glacée chez Zmrzlina Ritmo.",
+  "Après-midi : montée vers la Baza čierna pour le belvédère, puis passage à la Galéria kresleného humoru.",
+  "Soir : verre ou dîner au Blue note, au Aria bar ou au Magic Club, selon l'envie."
+ ],
+ "trois_jours": [
+  "jour 1 : Centre historique et mémoriaux. Matinée au Podjavorinské múzeum, puis tour des mémoriaux du centre (Padlým v 1. svetovej vojne, Mariánsky stĺp s Madonou, Trojičný stĺp, Kalvária). Déjeuner à la Kúria, après-midi dans le Park Petra Matejku et le Park Dominika Štubňu-Zámostského, dîner au Ambrózia.",
+  "jour 2 : Églises, parcs et belvédère. Visite de la Kaplnka sv. Ondreja et du Kostol Narodenia Panny Márie, puis du Park Jozefa Miloslava Hurbana. Pause au Caffe & Solárium Weiss ou au Cafe Mr. Leo, montée vers la Baza čierna, soirée au Dream bistro ou au Volley bar.",
+  "jour 3 : Nature et art. Journée de randonnée vers Plešivec ou Prepadliská, avec retour par la réserve de Kobela si les conditions le permettent. Après-midi à la Galéria kresleného humoru, dîner au Family ou au Kruhovka, selon l'envie."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout au voyageur curieux d'histoire et de mémoire locale, qui aime marcher, alterner visites de monuments, pauses dans les parcs et petites randonnées autour de la ville.",
+ "date": "2026-12-18T23:05:31Z",
+ "modele": "claude-haiku-5-5"
+}

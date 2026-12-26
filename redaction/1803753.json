@@ -1,0 +1,40 @@
+{
+ "accroche": "Lidu est une ville chinoise d'environ 88 000 habitants, où l'on peut flâner entre un château, des parcs et une zone humide. Son niveau de prix, proche de 60 % de celui de la France, en fait une halte accessible pour qui aime les villes à taille humaine.",
+ "pourquoi": [
+  "Le château 捉王寨 offre une visite simple et ancrée dans la ville.",
+  "Les parcs se succèdent, de 火炬广场 au 李渡森林公园, pour des promenades variées.",
+  "Le 铜鼓湖湿地公园 propose un cadre différent, plus calme, avec sa dimension humide.",
+  "Le coût de la vie est nettement inférieur à celui de la France, avec un niveau de prix d'environ 60 % du niveau français.",
+  "Avec environ 88 000 habitants, Lidu reste une ville à taille humaine, facile à parcourir à votre rythme."
+ ],
+ "conseils": [
+  "Les informations disponibles sur Lidu sont limitées : vérifiez sur place les horaires et les conditions d'accès de chaque lieu avant de vous déplacer.",
+  "Pour manger, le seul établissement répertorié est un McDonald's (restauration rapide, burgers) ; il peut dépanner, mais demandez sur place des adresses de restaurants locaux.",
+  "Votre budget sera plus léger qu'en France, les prix étant d'environ 60 % du niveau français.",
+  "Emportez un parapluie entre mai et octobre, période la plus arrosée, avec un pic en juin (213 mm de pluie).",
+  "En juillet et août, les après-midi sont chauds, avec des maximales autour de 29 °C : privilégiez les sorties en matinée dans les parcs.",
+  "En hiver, habillez-vous en couches, les maximales descendant autour de 8 °C en janvier.",
+  "Gardez une journée souple pour visiter les cinq lieux cités, sans vous presser d'un site à l'autre.",
+  "Notez les noms en caractères chinois (捉王寨, 火炬广场, 铜鼓湖湿地公园, 太乙门社区公园, 李渡森林公园) pour vous orienter et demander votre chemin."
+ ],
+ "a_eviter": [
+  "Compter sur une offre de restauration variée : le seul établissement répertorié ici est une enseigne de fast-food.",
+  "Venir en plein été sans prévoir la chaleur et les averses, juin étant le mois le plus pluvieux.",
+  "Improviser sans vérifier les horaires des sites, faute de données fiables dans ce guide.",
+  "Partir sans avoir repéré l'ordre de vos visites, les lieux étant dispersés dans la ville."
+ ],
+ "quand_partir": "Janvier, février et décembre sont les mois les plus secs, avec 23 à 26 mm de pluie, mais les températures restent fraîches, autour de 8 à 11 °C de maximales. Novembre offre un bon compromis, avec 14,7 °C de maximale et 55 mm de pluie. Juin, le mois le plus arrosé (213 mm), et juillet, le plus chaud (29,2 °C), sont les moins confortables pour la marche.",
+ "un_jour": [
+  "Matin : visite du château 捉王寨, première étape de la journée.",
+  "Midi : déjeuner au McDonald's si vous manquez d'options, ou demandez sur place une adresse locale.",
+  "Après-midi : promenade au parc 火炬广场, puis au 铜鼓湖湿地公园 en fin de journée pour sa marche plus calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : le château 捉王寨 le matin, puis le parc 火炬广场 l'après-midi.",
+  "Jour 2 : le 铜鼓湖湿地公园 le matin, puis le 太乙门社区公园 l'après-midi, en gardant du temps pour les pauses.",
+  "Jour 3 : le 李渡森林公园 le matin pour une dernière marche en forêt, puis du temps libre pour revenir sur le lieu qui vous a le plus plu."
+ ],
+ "pour_qui": "Ce voyageur qui aime les promenades tranquilles, les parcs et les petites villes, et qui accepte de préparer lui-même ses repas et ses visites faute de détails documentés.",
+ "date": "2026-12-09T10:05:29Z",
+ "modele": "claude-haiku-5-5"
+}

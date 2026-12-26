@@ -1,0 +1,43 @@
+{
+ "accroche": "Entre palais royal, musées d'art et maisons d'écrivains, San Isidro offre une ville de collections à parcourir sans hâte. Les tables y vont des tapas espagnoles aux cuisines cubaine, indienne ou japonaise.",
+ "pourquoi": [
+  "La concentration de musées est remarquable, du Centre d'art Reina Sofía au Museo Cerralbo, en passant par le Palais royal et la Galería de las Colecciones Reales.",
+  "Les maisons-musées, comme la Casa Museo Lope de Vega ou la Casa Museo del Ratón Pérez, permettent de découvrir des univers plus intimes que les grands musées.",
+  "Le Museo del Ferrocarril de Madrid plaira aux amateurs d'histoire des transports, et le Yacimiento Paleontológico de la Carpetana, accessible par la station de métro Carpetana, ajoute une visite plus inattendue.",
+  "La diversité de la restauration, des bocadillos du El Brillante aux burritos de Tierra Burrito Bar, rend les repas aussi variés que les visites.",
+  "Les prix sont environ 16 % inférieurs au niveau français, ce qui laisse de la marge pour multiplier les repas et les visites."
+ ],
+ "conseils": [
+  "Regroupez vos visites par quartier et par station de métro : le Museo de la Catedral de la Almudena et le Museo Los Caños del Peral sont tous deux liés à des stations de la ligne Ópera, où le métro permet de rejoindre facilement les sites.",
+  "Gardez le Palais royal et la Galería de las Colecciones Reales pour une même matinée, puisqu'ils sont proches dans les faits disponibles.",
+  "Vérifiez les horaires de chaque musée avant de partir, car ils n'ont pas été fournis ici et peuvent varier selon les jours.",
+  "Pour une pause déjeuner sur le pouce, le Museo del Jamón et le El Brillante proposent des formules simples, adaptées à une journée de visites.",
+  "Réservez une soirée pour le LobByto Cocktail Bar ou la Heladería Moustache si vous voulez prolonger la journée autrement.",
+  "Le printemps et l'automne sont les périodes les plus confortables pour marcher d'un musée à l'autre, avec des températures modérées.",
+  "Prévoyez un parapluie au printemps, la pluie étant la plus abondante en mars.",
+  "Le Centro Cultural La Corrala et La Casa Encendida accueillent des événements culturels : consultez leur programme sur place pour profiter de ce qui est en cours."
+ ],
+ "a_eviter": [
+  "Visiter en plein été entre midi et seize heures : les maximales dépassent 34 °C en juillet et août, et la marche entre les musées devient épuisante.",
+  "Sous-estimer la pluie au printemps : mars cumule 103 mm sur 12 jours de pluie, ce qui peut bouleverser un programme extérieur.",
+  "Enchaîner trop de musées dans une seule journée, alors que la ville en compte une quinzaine dans les faits disponibles.",
+  "Oublier de vérifier les horaires et les jours de fermeture avant de vous déplacer.",
+  "Partir sans prévoir de vêtements chauds en janvier et décembre, lorsque les maximales tournent autour de 10 à 11 °C."
+ ],
+ "quand_partir": "Les mois les plus agréables sont mai, juin et septembre-octobre, avec des maximales entre 22 et 30 °C environ, selon les normales fournies. Juillet et août sont les plus chauds, avec des maximales proches de 35 °C, mais presque sans pluie. En hiver, de novembre à février, les températures restent douces, autour de 10 à 15 °C, avec de la pluie régulière.",
+ "un_jour": [
+  "Matin : visite du Palais royal (Château), puis de la Galería de las Colecciones Reales.",
+  "Midi : déjeuner au Museo del Jamón ou au El Brillante.",
+  "Début d'après-midi : Museo de la Catedral de la Almudena, située dans le même secteur que les étapes précédentes selon les faits.",
+  "Fin d'après-midi : Museo Nacional Centro de Arte Reina Sofía.",
+  "Soirée : verre au LobByto Cocktail Bar."
+ ],
+ "trois_jours": [
+  "Jour 1 : Palais royal (Château), Galería de las Colecciones Reales et Museo de la Catedral de la Almudena le matin, déjeuner au El Brillante, puis Museo Los Caños del Peral à la station Ópera en fin d'après-midi.",
+  "Jour 2 : Museo Nacional Centro de Arte Reina Sofía, La Casa Encendida et Centro Cultural La Corrala, avec une pause au Starbucks ou au Bite Me Café, et un dîner à Tierra Burrito Bar ou Yothai.",
+  "Jour 3 : Casa Museo Lope de Vega, Casa Museo del Ratón Pérez, Museo de San Isidro et Museo Cerralbo, avant de finir par Museo del Ferrocarril de Madrid et un dîner à Al Son de Cuba."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs de musées, d'histoire et de maisons d'écrivains, qui apprécieront aussi de bien manger et de flâner entre deux visites.",
+ "date": "2026-12-09T15:17:15Z",
+ "modele": "claude-haiku-5-5"
+}

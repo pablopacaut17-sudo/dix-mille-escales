@@ -1,0 +1,42 @@
+{
+ "accroche": "Kangkar, à Singapour, se découvre d'abord par sa gare ferroviaire, point d'entrée naturel pour qui voyage en train. Ville de taille modeste, elle se parcourt à pied sous une chaleur stable, autour de 30 °C toute l'année.",
+ "pourquoi": [
+  "La gare ferroviaire est le principal repère mentionné dans les faits, ce qui en fait un bon point de départ pour s'orienter.",
+  "Avec environ 32 000 habitants, la ville reste à une échelle humaine, facile à parcourir sans longs déplacements.",
+  "Les prix y sont en moyenne plus bas qu'en France : le niveau relevé représente 0,79 fois le niveau français.",
+  "Le climat est chaud toute l'année, avec des températures maximales comprises entre 28,7 et 30,4 °C selon les mois.",
+  "Fondée en 2003, la ville est récente, ce qui permet d'observer un tissu urbain relativement jeune."
+ ],
+ "conseils": [
+  "Arrivez de préférence par le train : la gare ferroviaire est le repère le plus solide dont disposent les données, et elle sert de base pour vos premiers déplacements.",
+  "Prévoyez des vêtements légers et respirants : les maximales restent entre 28,7 et 30,4 °C toute l'année, sans véritable période fraîche.",
+  "Emportez un parapluie ou un imperméable léger : janvier est le mois le plus arrosé (304 mm), et avril comme décembre comptent 27 jours de pluie.",
+  "Gardez de l'eau à portée de main lors des balades, la chaleur étant constante du matin au soir.",
+  "Les horaires des trains ne figurent pas dans les données disponibles : vérifiez-les avant chaque trajet.",
+  "Dans votre budget, comptez environ un cinquième de moins qu'en France, selon l'indice de prix relevé, sans considérer cet écart comme une garantie pour chaque dépense.",
+  "Les faits disponibles ne décrivent pas de sites précis : renseignez-vous sur place ou auprès de l'office de tourisme pour choisir vos visites.",
+  "Pour votre séjour, février est le mois le plus sec (96 mm en 18 jours de pluie), ce qui en fait une période plus confortable pour marcher."
+ ],
+ "a_eviter": [
+  "Venir en janvier sans prévoir de pluie : c'est le mois le plus arrosé, avec 304 mm de précipitations.",
+  "Imaginer une ville très fraîche ou une saison plus douce : les températures maximales restent élevées tout au long de l'année.",
+  "Improviser ses trajets ferroviaires sans avoir vérifié les horaires à l'avance.",
+  "S'attendre à une grande métropole : avec environ 32 000 habitants, la ville est de taille modeste.",
+  "Partir sans eau ni protection contre le soleil lors des longues marches en journée."
+ ],
+ "quand_partir": "Février est le mois le plus sec, avec 96 mm de pluie répartis sur 18 jours, et juillet est également plutôt sec (152 mm, 21 jours). Les températures maximales varient peu d'un mois à l'autre, entre 28,7 et 30,4 °C, donc le choix de la période dépend surtout des pluies. Avril et décembre sont les mois qui comptent le plus de jours de pluie, avec 27 chacun.",
+ "un_jour": [
+  "Matin : arrivée à la gare ferroviaire de Kangkar, premier repère pour vous orienter dans la ville.",
+  "Mi-journée : balade à pied dans la ville, en emportant de l'eau compte tenu de la chaleur constante.",
+  "Après-midi : pause pour comparer les prix avec ceux que vous connaissez en France, l'écart étant d'environ un cinquième selon l'indice relevé.",
+  "Fin de journée : retour vers la gare, après avoir vérifié les horaires de votre prochain trajet."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée par le train, installation et repérage des abords de la gare ferroviaire, en s'orientant à pied.",
+  "jour 2 : exploration à pied de la ville, à l'échelle d'une commune d'environ 32 000 habitants, avec de l'eau et une protection contre le soleil.",
+  "jour 3 : temps libre pour revisiter les lieux qui vous ont plu, puis départ par le train après vérification des horaires."
+ ],
+ "pour_qui": "Le voyageur calme et curieux, à l'aise dans une ville de taille modeste, qui se déplace volontiers en train et apprécie un budget modéré sous un climat chaud.",
+ "date": "2026-12-09T16:48:27Z",
+ "modele": "claude-haiku-5-5"
+}

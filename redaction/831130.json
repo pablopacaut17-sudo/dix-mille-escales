@@ -1,0 +1,43 @@
+{
+ "accroche": "Znamensk est une ville fermée de l'oblast d'Astrakhan, fondée en 1948 sous le nom de Kapoustine Iar-1, qui reste le centre du site d'essai de missiles de Kapoustine Iar. Ses nombreux mémoriaux, dédiés pour beaucoup à des ingénieurs et concepteurs de l'industrie des fusées, en font une destination d'histoire technique et militaire peu fréquentée.",
+ "pourquoi": [
+  "Une ville née avec un site d'essai : fondée en 1948, la localité a grandi autour du site d'essai de missiles de Kapoustine Iar, dont elle reste le centre.",
+  "Une collection de mémoriaux : la liste compte plus de quarante entrées, dont une grande partie honore des ingénieurs et concepteurs, ce qui donne au parcours un fil conducteur clair.",
+  "Une ville fermée, rarement visitée : son statut la tient à l'écart des itinéraires habituels, pour qui accepte d'en préparer l'accès.",
+  "Des prix contenus : selon l'indice fourni, le niveau des prix atteint environ 46 % du niveau français.",
+  "Une offre de restauration variée dans sa forme : restauration rapide, cafés et restaurant figurent parmi les adresses citées."
+ ],
+ "conseils": [
+  "Renseignez-vous sur les conditions d'accès avant de partir : le statut de ville fermée impose des formalités, et il faut les vérifier auprès des autorités compétentes avant tout déplacement.",
+  "Organisez le transport de bout en bout : la gare la plus proche se trouve à 85 km, sur la ligne Volgograd-Astrakhan, et il faut prévoir la liaison jusqu'à la ville.",
+  "Les inscriptions des monuments sont en russe, en cyrillique : notez les noms tels qu'ils apparaissent pour les retrouver facilement sur place.",
+  "Les mémoriaux de la liste portent souvent le nom d'une seule personne : lire ces noms avant la visite permet de comprendre à qui chaque monument rend hommage.",
+  "Pour une pause rapide, Aik Бистро est classé en restauration rapide ; pour s'asseoir plus longtemps, Берёзка, Меркурий, Айнур, Империя et Дон-Ролл sont listés comme cafés.",
+  "Le budget se calcule facilement : les prix sont, selon l'indice, nettement inférieurs au niveau français, ce qui laisse de la marge pour les repas et les déplacements.",
+  "Pour la chaleur de l'été, sortez tôt le matin ou en fin de journée : de juin à août, la température maximale moyenne dépasse 30 °C.",
+  "En hiver, prévoyez des vêtements bien chauds : de décembre à février, la température maximale moyenne reste négative ou proche de zéro."
+ ],
+ "a_eviter": [
+  "Arriver sans avoir vérifié les conditions d'accès à une ville fermée.",
+  "Compter sur le train pour arriver directement en ville : la gare la plus proche est à 85 km.",
+  "Visiter en plein été à midi, alors que les températures maximales moyennes de juin à août dépassent 30 °C.",
+  "Venir en hiver avec une garde-robe légère, les maximales moyennes de janvier et février sont de -4,4 °C et -2,6 °C.",
+  "Traiter les mémoriaux comme de simples monuments de décor : chacun honore une personne ou un événement précis, et leur sens se perd sans un minimum de lecture."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et le début de l'automne : en mai, la température maximale moyenne est de 24,6 °C, et en septembre de 24,0 °C. Juin à août sont chauds, avec des maximales moyennes entre 30 et 33 °C, tandis que décembre à février restent autour ou sous zéro. Les précipitations restent modestes toute l'année, entre 15 et 39 mm par mois.",
+ "un_jour": [
+  "Matin : commencer par le mémorial Ракета (Mémorial), puis le mémorial Знаменск (Mémorial), qui donne le ton de la visite.",
+  "Fin de matinée : le monument ВОВ (Памятник ВОВ, Mémorial), consacré à la Grande Guerre patriotique, puis le mémorial В. И. Ленину.",
+  "Midi : déjeuner à la Столовая (Restaurant), ou à Aik Бистро (Restauration rapide) si l'on préfère une pause courte.",
+  "Après-midi : parcourir les mémoriaux dédiés aux concepteurs, notamment Королёву, Глушко et Челомею.",
+  "Fin de journée : une pause au café Берёзка ou au café Меркурий avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à travers les mémoriaux Ракета, Знаменск, Памятник ВОВ et В. И. Ленину, avec un déjeuner à la Столовая.",
+  "jour 2 : parcours consacré aux ingénieurs et concepteurs, avec les mémoriaux Королёву, Глушко, Бармину, Лозино-Лозинскому, Челомею et Янгелю, puis une pause au café Империя.",
+  "jour 3 : visite des mémoriaux rendant hommage aux ingénieurs d'essai et aux militaires, notamment Ракетчикам-испытателям, Воинам-ракетчикам et Героям страны — героям полигона, avec des cafés Айнур et Дон-Ролл, puis organisation du départ, la gare la plus proche se trouvant à 85 km."
+ ],
+ "pour_qui": "Un voyageur curieux d'histoire technique et militaire, qui accepte de préparer les formalités d'une ville fermée et apprécie les destinations peu fréquentées.",
+ "date": "2026-12-09T16:54:15Z",
+ "modele": "claude-haiku-5-5"
+}

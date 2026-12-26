@@ -1,0 +1,43 @@
+{
+ "accroche": "Kaohsiung, grande ville portuaire de Taïwan qui compte 2 737 660 habitants, se découvre à travers ses musées, ses parcs et ses berges de la rivière Love. Ici, la vie urbaine se goûte autant dans les cafés et les marchés de nourriture que dans les lieux de culte et les sites d'histoire.",
+ "pourquoi": [
+  "La ville réunit une grande variété de musées, du Musée national des sciences et technologies au Musée d'histoire de Kaohsiung, en passant par le Musée des chemins de fer et le Musée des coquillages de Qijin.",
+  "Les parcs y sont nombreux, du Parc Yangming au Parc Weiwuying, en passant par le Parc Gaoxiong et le Parc Xingguang des rives de l'eau.",
+  "La rivière Love, avec son Cœur de la rivière Love et ses cafés en bord d'eau, offre une promenade agréable au fil de la journée.",
+  "La cuisine locale est bien représentée, avec des restaurants de soupes de dumplings, de hotpot et de nouilles de riz au poisson lait, la fameuse soupe de nouilles au poisson sarde (虱目魚米粉湯).",
+  "Les lieux de culte, comme le Temple Longshan de Fengshan ou le Temple Huguang de Zuoying, permettent de voir la vie religieuse de la ville de plus près."
+ ],
+ "conseils": [
+  "Les noms de lieux figurent en caractères chinois dans la liste de référence : il est utile de les copier dans leur écriture d'origine pour les montrer à un taxi ou à un passant.",
+  "Le Cœur de la rivière Love et le Belvédère Shoushan LOVE se trouvent dans des quartiers différents ; prévoyez de les visiter séparément plutôt que dans la même courte promenade.",
+  "Les cafés en bord de rivière, comme le Café de la rivière Love, sont de bons endroits pour une pause entre deux visites.",
+  "Le Parc Xingguang des rives de l'eau est un espace où l'on peut s'arrêter sans programme précis, à intercaler entre deux étapes plus denses.",
+  "Pour les amateurs de musées, le Musée national des sciences et technologies possède un bâtiment Sud (南館), à ne pas confondre avec le bâtiment principal.",
+  "Le Zoo de Shoushan est à associer à une visite des parcs voisins si vous souhaitez une journée plus détendue.",
+  "Les restaurants de la liste offrent des cuisines variées, de la friture de poulet américaine au barbecue coréen : cela permet de composer des repas très différents d'un jour à l'autre.",
+  "Les soupes de nouilles au poisson sarde et les dumplings sont des spécialités simples, adaptées à un déjeuner rapide entre deux visites."
+ ],
+ "a_eviter": [
+  "Ne pas vous limiter aux parcs et aux visites en plein air : plusieurs musées de la liste, comme le Musée des coquillages de Qijin ou le Musée de la culture des villages militaires, méritent une demi-journée à part entière.",
+  "Ne pas confondre les deux musées du Musée national des sciences et technologies : le bâtiment Sud (南館) est un site distinct.",
+  "Ne pas partir sans vérifier les horaires et jours d'ouverture sur place, car ces informations ne figurent pas dans les données de ce guide.",
+  "Ne pas considérer les catégories indiquées (café, restaurant, parc) comme des garanties de service : vérifiez l'offre sur place avant de vous déplacer.",
+  "Ne pas planifier vos déplacements sans tenir compte de la distance entre les quartiers, en particulier entre les rives de la rivière Love et les lieux de la côte de Qijin."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour Kaohsiung, ce guide ne peut donc pas recommander une saison à partir de chiffres précis. Consultez une source météo fiable avant le départ, et adaptez votre programme entre musées, parcs et promenades en bord de rivière selon le temps annoncé.",
+ "un_jour": [
+  "Commencez par le Cœur de la rivière Love (愛河之心), puis longez la rivière jusqu'au Parc Xingguang des rives de l'eau (星光水岸公園).",
+  "Faites une pause au Café de la rivière Love (愛河戀手調咖啡河堤館), installé sur les berges.",
+  "Visitez le Musée national des sciences et technologies (國立科學工藝博物館) ou le Musée d'histoire de Kaohsiung (高雄歷史博物館), selon vos centres d'intérêt.",
+  "Terminez la journée au Belvédère Shoushan LOVE (壽山LOVE情人觀景台) pour une vue sur la ville, puis dînez au restaurant de hotpot Lao Sichuan Málà (老四川麻辣火鍋).",
+  "Si le temps le permet, ajoutez une halte au Parc Yangming (陽明公園) pour une promenade plus calme."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte de la rivière Love, avec le Cœur de la rivière Love (愛河之心), le Parc Xingguang des rives de l'eau (星光水岸公園) et le Café de la rivière Love (愛河戀手調咖啡河堤館) ; dîner au restaurant de soupes de dumplings Bafang Yunji (八方雲集) ou au restaurant de hotpot Shi Er Guo (石二鍋), puis Belvédère Shoushan LOVE (壽山LOVE情人觀景台) en fin de journée.",
+  "Jour 2 : Journée consacrée aux musées, avec le Musée national des sciences et technologies (國立科學工藝博物館) et son bâtiment Sud (南館), le Musée des beaux-arts de Kaohsiung (高雄市立美術館), le Musée de la gare de Dagang (舊打狗驛故事館) et le Musée de l'ingénierie ferroviaire (鐵道工程館) ; déjeuner à la soupe de nouilles au poisson sarde (虱目魚米粉湯) et dîner au restaurant Lao Sichuan Málà (老四川麻辣火鍋).",
+  "Jour 3 : Matinée au Parc Weiwuying (衛武營都會公園) puis visite du Musée des coquillages de Qijin (旗津貝殼博物館) et de la zone du Village rouge de Hongmaogang (紅毛港文化園區) ; terminez la journée au Parc Yangming (陽明公園) ou au Zoo de Shoushan (高雄市壽山動物園) selon le temps disponible."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de musées et d'histoire urbaine, qui aiment alterner visites culturelles, cafés en bord d'eau et bonne cuisine de rue.",
+ "date": "2026-12-18T20:05:08Z",
+ "modele": "claude-haiku-5-5"
+}

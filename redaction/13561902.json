@@ -1,0 +1,42 @@
+{
+ "accroche": "Halifax West End compte un peu plus de 22 000 habitants, et ses musées, jardins et nombreux parcs se répartissent sur un territoire facile à parcourir à pied. C'est une ville qui se découvre à son rythme, entre visites culturelles et pauses en plein air.",
+ "pourquoi": [
+  "Une offre muséale variée, du musée d'histoire naturelle aux archives provinciales en passant par le musée de l'armée et le musée naval.",
+  "Des lieux historiques et paysagers qui se complètent, avec la Citadelle d'Halifax, les Halifax Public Gardens et le jardin Seymour Green.",
+  "Un réseau dense de parcs de quartier, comme Stanley Park, Chocolate Lake Park ou Regatta Point Park, pour des pauses calmes loin du centre.",
+  "Deux galeries d'art, la Second Gallery et la Hermes Gallery, pour un après-midi plus intime.",
+  "Une cuisine sans prétention, entre cafés, pizzerias, sandwicherie-brunch et restaurants chinois ou japonais."
+ ],
+ "conseils": [
+  "Les cafés sont très présents dans la ville : Glitter Bean Cafe, Dilly Dally Coffee Cafe, Java Blend ou Starbucks font un bon point de départ pour la matinée.",
+  "Pour un déjeuner rapide et soigné, le Springhouse Market propose sandwichs, salades et brunch.",
+  "Prévoyez un budget légèrement supérieur à celui de la France : l'indice fourni place les prix environ 9 % au-dessus.",
+  "Regroupez les musées par thème : d'un côté les musées militaires (Army Museum, Naval Museum), de l'autre les musées de mémoire et de sciences (Public Archives of Nova Scotia, Africville Museum, Nova Scotia Museum of Natural History).",
+  "Les parcs sont nombreux et dispersés : mieux vaut en choisir deux ou trois par demi-journée que de tous les enchaîner.",
+  "Le belvédère St.Mary's Boat Club Upper Deck est une halte simple et agréable entre deux visites.",
+  "Vérifiez les horaires d'ouverture des musées, galeries et jardins avant de partir, car ces informations ne figurent pas dans les données disponibles.",
+  "Prévoyez des couches de vêtements pour les mois d'hiver, les températures moyennes maximales descendant jusqu'à 0 °C."
+ ],
+ "a_eviter": [
+  "Ne limitez pas vos repas aux enseignes de restauration rapide comme Wendy's ou McDonald's, la sélection comprend aussi des tables comme Look Ho Ho ou Wasabi House.",
+  "Ne tentez pas de visiter tous les parcs dans la même journée : leur nombre rend l'exercice fatigant et peu utile.",
+  "Évitez de venir en plein hiver sans équipement adapté, les maximales moyennes restant proches de 0 °C de décembre à mars.",
+  "Ne sous-estimez pas le coût de la vie, les prix étant en moyenne plus élevés qu'en France.",
+  "Ne comptez pas sur une seule visite des galeries : elles se prêtent mieux à un passage dédié, en dehors de la visite des grands sites."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont de 0 °C en février à 21,2 °C en août, la période de juillet à septembre étant la plus douce, avec des maximales entre 18,8 et 21,2 °C. Les précipitations restent réparties sur toute l'année, entre 85 et 141 mm par mois, avec un pic en décembre et en octobre. Le fin de printemps et l'été offrent donc les conditions les plus agréables pour flâner dans les parcs.",
+ "un_jour": [
+  "Matin : un café au Glitter Bean Cafe ou au Dilly Dally Coffee Cafe, puis visite de la Citadelle d'Halifax.",
+  "Midi : déjeuner au Springhouse Market, pour des sandwichs, des salades ou un brunch.",
+  "Après-midi : promenade aux Halifax Public Gardens, puis pause au jardin Seymour Green.",
+  "Fin de journée : détente au Stanley Park, puis dîner chez Look Ho Ho ou Wasabi House."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Public Archives of Nova Scotia, puis Nova Scotia Museum of Natural History et Africville Museum dans l'après-midi.",
+  "jour 2 : Citadelle d'Halifax, Army Museum et Naval Museum, avant de finir l'après-midi à la Second Gallery et à la Hermes Gallery.",
+  "jour 3 : Halifax Public Gardens et Seymour Green le matin, parcs Chocolate Lake Park et Regatta Point Park dans l'après-midi, dîner à Salvatore's Pizzaiolo Trattoria et halte au belvédère St.Mary's Boat Club Upper Deck."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de musées, qui aime alterner visites culturelles et longues balades dans les parcs.",
+ "date": "2026-12-09T22:48:59Z",
+ "modele": "claude-haiku-5-5"
+}

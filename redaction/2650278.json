@@ -1,0 +1,39 @@
+{
+ "accroche": "Eccles est une ville du Royaume-Uni d'environ 37 000 habitants. Les informations vérifiées sur elle sont peu nombreuses : ce guide se limite donc à des conseils généraux et ne cite aucun lieu, horaire ou tarif non confirmé.",
+ "pourquoi": [
+  "Sa population d'environ 37 000 habitants en fait une ville à taille humaine, où l'on peut observer la vie locale sans longue préparation.",
+  "Une visite hors des grands circuits permet de découvrir un quotidien britannique moins formaté pour les voyageurs.",
+  "Elle convient à ceux qui préfèrent explorer à leur rythme et se renseigner sur place plutôt que suivre un parcours balisé."
+ ],
+ "conseils": [
+  "Avant de partir, consultez les sites officiels de la ville ou de son office de tourisme pour connaître les lieux ouverts et leurs horaires actuels.",
+  "Vérifiez les liaisons de transport local directement auprès des opérateurs, car les horaires changent régulièrement.",
+  "Renseignez-vous sur les moyens de paiement acceptés avant de partir, notamment pour les petits commerces.",
+  "Réservez votre hébergement à l'avance si votre séjour coïncide avec un événement local ou une période de forte affluence.",
+  "À votre arrivée, passez par le point d'information touristique le plus proche pour obtenir une carte et des recommandations à jour.",
+  "Prévoyez une pièce d'identité valide et les documents nécessaires à votre voyage, en vérifiant les exigences en vigueur pour votre nationalité.",
+  "Demandez conseil aux habitants : dans une ville de cette taille, ils connaissent souvent mieux que les guides les adresses utiles au quotidien."
+ ],
+ "a_eviter": [
+  "Se fier à des informations non vérifiées trouvées en ligne sans les recouper avec une source officielle.",
+  "Partir sans avoir confirmé les horaires d'ouverture des lieux que l'on souhaite visiter.",
+  "Construire un programme trop chargé dans une ville dont les attractions ne sont pas documentées ici, au risque de rester sans rien à faire.",
+  "Négliger la préparation des déplacements locaux et supposer que les transports fonctionnent comme dans une grande métropole."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les données disponibles pour cette ville, il n'est donc pas possible de recommander une saison précise. Consultez un service météorologique officiel avant de fixer vos dates.",
+ "un_jour": [
+  "Étape 1 : à votre arrivée, rendez-vous au point d'information touristique pour obtenir une carte et les lieux ouverts ce jour-là.",
+  "Étape 2 : consacrez la matinée à une promenade à pied dans le centre pour observer l'urbanisme et la vie quotidienne.",
+  "Étape 3 : déjeunez dans un établissement recommandé par un habitant ou par l'office de tourisme.",
+  "Étape 4 : l'après-midi, visitez les lieux culturels ou patrimoniaux confirmés par les sources officielles, en vérifiant leurs horaires.",
+  "Étape 5 : terminez la journée par un temps libre pour vous imprégner de l'ambiance locale."
+ ],
+ "trois_jours": [
+  "jour 1 : installez-vous, repérez le centre et les transports grâce à l'office de tourisme, puis faites une première promenade dans la ville.",
+  "jour 2 : consacrez la journée aux lieux à visiter confirmés par les sources officielles, en respectant leurs horaires d'ouverture.",
+  "jour 3 : réservez une matinée libre pour découvrir des lieux suggérés par les habitants, puis préparez votre départ en vérifiant vos correspondances."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux et prêt à se renseigner sur place, qui apprécie les villes de taille moyenne loin des circuits touristiques habituels.",
+ "date": "2026-12-18T21:45:13Z",
+ "modele": "claude-haiku-5-5"
+}

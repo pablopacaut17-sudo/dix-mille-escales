@@ -1,0 +1,43 @@
+{
+ "accroche": "Yoshioka est une petite ville japonaise d'environ 28 800 habitants, où les parcs, les vestiges de châteaux et les tables locales offrent un rythme calme. On y vient pour flâner entre espaces verts et ruines, et pour goûter une cuisine japonaise variée à des prix inférieurs à ceux de la France.",
+ "pourquoi": [
+  "La ville compte un grand nombre de parcs, du Parc Kumanodō au Parc Mai-no Furusato, ce qui permet de marcher longuement en dehors de toute foule.",
+  "Les vestiges des châteaux de Hasetori-jō et de Ōgo-jō rappellent le passé féodal de la région.",
+  "Le sommet de Matsukurayama offre une courte promenade vers un point de vue sur les environs.",
+  "La vie de restaurants est riche : sushis, soba, ramen, cuisine chinoise et fruits de mer sont représentés dans les adresses citées.",
+  "Le niveau des prix est d'environ 15 % inférieur à celui de la France, ce qui rend les repas et les cafés plus abordables."
+ ],
+ "conseils": [
+  "Pour les repas, privilégiez les soba de Gonkentaya ou de Kiyono Soba-ya, et les ramen de Onoya ou d'Ichiaji, qui font partie des adresses les plus simples à associer à un déjeuner rapide.",
+  "Les sushis se trouvent chez Shinbashi et Hiraroku Sushi ; réservez votre passage à l'heure du déjeuner ou du dîner, les horaires n'étant pas précisés ici.",
+  "Pour une pause sucrée ou un café, essayez nanairo cafe ou Mansō Chaya, deux adresses situées dans le centre de la ville.",
+  "Les parcs sont nombreux et petits : composez un itinéraire à pied en enchaînant quelques-uns d'entre eux, par exemple Shimogura Park et Nishi-Shimogura Park, plutôt que de tous les visiter.",
+  "Le musée Ōgo Furusato Art Museum est un bon lieu pour une halte à l'intérieur si la météo se dégrade.",
+  "Les plaques d'égout ポケふた, ornées de Lapras, Tamagetake et Dodaitose, sont un détail amusant à chercher au fil de la promenade.",
+  "Le Musée et les parcs gagnent à être visités hors des mois les plus pluvieux, car les précipitations y sont abondantes en été.",
+  "Vérifiez les horaires d'ouverture sur place ou auprès des établissements avant de vous déplacer, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de protection contre la pluie : juillet et août sont les mois les plus arrosés de l'année.",
+  "Chercher une offre urbaine dense : Yoshioka est une petite ville, et l'essentiel de la visite se fait à pied entre parcs et sites historiques.",
+  "Compter sur les horaires habituels des restaurants sans les vérifier, car ils ne sont pas précisés dans les faits à disposition.",
+  "Vouloir tout voir en une seule journée : la liste des parcs est longue, et une sélection sera plus agréable.",
+  "Partir en hiver sans vêtements chauds : en janvier, la température maximale moyenne est d'environ -0,5 °C."
+ ],
+ "quand_partir": "Le printemps (avril-mai) et l'automne (octobre-novembre) offrent des températures maximales moyennes douces, entre 12 et 18 °C au printemps et entre 9 et 16 °C en automne. L'été est chaud, avec un maximum moyen de 27 °C en août, mais c'est la saison la plus pluvieuse, juillet atteignant 204 mm de pluie en moyenne. En hiver, les maximales restent proches de zéro en janvier et février, avec environ 81 à 126 mm de pluie par mois.",
+ "un_jour": [
+  "Commencez par le Parc Kumanodō, puis le Parc Mai-no Furusato pour une marche tranquille entre espaces verts.",
+  "Rejoignez le château en ruines de Hasetori-jō, puis celui de Ōgo-jō, pour découvrir les vestiges de la période féodale.",
+  "Faites une pause au musée Ōgo Furusato Art Museum ou à la Taiikukan de Taiwa-chō pour l'architecture et les expositions.",
+  "Déjeunez dans un restaurant de soba comme Gonkentaya ou de sushis comme Shinbashi, puis prenez un café à nanairo cafe.",
+  "Terminez la journée par une promenade vers le sommet de Matsukurayama, si le temps le permet."
+ ],
+ "trois_jours": [
+  "jour 1 : Parcourez les parcs du centre-ville, dont Kumanodō Park, Shimogura Park et Nishi-Shimogura Park, puis dînez chez Onoya pour des ramen.",
+  "jour 2 : Visitez les châteaux en ruines de Hasetori-jō et de Ōgo-jō, puis le musée Ōgo Furusato Art Museum, et déjeunez chez Gonkentaya ou Kiyono Soba-ya.",
+  "jour 3 : Montez au sommet de Matsukurayama, découvrez le Mémorial Okudōchū-uta et les plaques ポケふた, puis terminez par un repas chez Shinbashi ou Hiraroku Sushi."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de la vie japonaise hors des grandes villes, qui aiment marcher dans les parcs, découvrir des vestiges historiques et goûter une cuisine locale sans chercher l'animation urbaine.",
+ "date": "2026-12-09T17:42:23Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Villamaría, ville colombienne de 35 302 habitants, se découvre à pied entre musées, parcs et jardins fleuris. Ses mémoriaux, ses belvédères et ses cafés permettent de composer des journées variées sans grands déplacements.",
+ "pourquoi": [
+  "Une offre muséale variée, du Museo del Oro au Museo de Arte de Caldas, en passant par le Museo Interactivo de la Ciencia y el Juego.",
+  "Un grand nombre de parcs et de jardins, dont plusieurs consacrés aux iris, aux hortensias ou aux marguerites.",
+  "Des points de vue, comme le Corredor Polaco, présenté comme belvédère, et le Cerro Sancancio, répertorié comme sommet.",
+  "Des mémoriaux et monuments, comme le Monumento a los Fundadores ou le Bolívar Cóndor, qui permettent de découvrir l'histoire locale.",
+  "Une scène culinaire simple, entre cafés, pizzeria, sushi et cuisine régionale."
+ ],
+ "conseils": [
+  "Certains noms reviennent plusieurs fois dans la liste, comme « San Joaquín » ou « Lirios », et plusieurs entrées désignent une plante plutôt qu'un lieu : vérifiez sur place le nom exact du parc ou du jardin avant de vous y rendre.",
+  "Les faits ne donnent ni horaires ni tarifs : renseignez-vous directement auprès de chaque musée ou site avant de partir, car les ouvertures peuvent varier.",
+  "Deux musées de Caldas figurent dans la liste, le Museo de Arte de Caldas et le Museo Universidad de Caldas ; les regrouper dans une même demi-journée simplifie l'organisation.",
+  "Pour une pause sucrée ou un café, La Suiza propose pâtisseries, glaces, pâtes et sandwichs, ce qui en fait une étape pratique entre deux visites.",
+  "Si vous aimez les plantes, prenez le temps de flâner dans les jardins : les floraisons citées concernent plusieurs espaces différents.",
+  "Pour un repas plus local, Kuky est répertorié comme cuisine régionale et Asadero Súper Pollo Al Carbón comme poulet grillé.",
+  "Pour les sites en hauteur, comme le Cerro Sancancio ou la Torre de Herveo, renseignez-vous sur l'accès avant de partir, les faits n'en précisant pas les modalités.",
+  "Le nom du Museo Interactivo de la Ciencia y el Juego évoque le jeu : c'est une option à considérer si vous voyagez avec des enfants.",
+  "Si le temps presse, les enseignes de restauration rapide comme Frisby, McDonald's ou Dunkin' figurent aussi dans la liste."
+ ],
+ "a_eviter": [
+  "Compter sur les faits pour connaître horaires et tarifs : ces informations ne sont pas fournies et doivent être vérifiées sur place.",
+  "Confondre une entrée de plante et un lieu : une ligne « Hortensias » ou « Lirios » ne désigne pas forcément un site distinct.",
+  "Planifier sans tenir compte des doublons : certaines entrées apparaissent plusieurs fois, ce qui gonfle artificiellement la liste.",
+  "Limiter ses repas aux cafés : la liste offre aussi pizza, sushi et cuisine régionale, ce qui permet de varier les plaisirs."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Villamaría, je ne peux donc pas indiquer de saison plus favorable. Avant de partir, consultez des données météo récentes pour la période visée, surtout si vous prévoyez de rejoindre les belvédères ou les sommets en extérieur.",
+ "un_jour": [
+  "Matin : visite du Museo de Arte de Caldas, puis du Museo Universidad de Caldas.",
+  "Midi : déjeuner à La Suiza, qui propose pasta et sandwichs, ou chez Prana Orgánico y Natural.",
+  "Après-midi : balade entre le Parque del banano et le parque La Estrella.",
+  "Fin de journée : arrêt au Corredor Polaco, présenté comme belvédère, pour profiter de la vue."
+ ],
+ "trois_jours": [
+  "jour 1 : musées. Museo del Oro, Museo de Arte de Caldas, Museo Universidad de Caldas, puis Museo Interactivo de la Ciencia y el Juego.",
+  "jour 2 : parcs et jardins. Estructra Tipo L, parque barrio malhabar, parque de la ruta 30, parque La Estrella et Parque del banano, complétés par les jardins à iris et hortensias.",
+  "jour 3 : mémoire et panorama. Monumento a los Fundadores, Bolívar Cóndor, Al Sabio Caldas, La Pichinga, Torre de Herveo, Cerro Sancancio et Corredor Polaco."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de musées et de jardins, qui aime flâner à pied et multiplier les pauses dans des cafés.",
+ "date": "2026-12-18T21:50:35Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Yotsutsuji, ville japonaise d'environ 20 000 habitants, se découvre à pied entre lieux de mémoire, parcs et petites adresses de cafés et de bars. Son charme tient à la variété de ses sites, des bornes routières anciennes aux tumulus, plus qu'à un monument unique.",
+ "pourquoi": [
+  "Une grande variété de mémoriaux pour une ville de cette taille : bornes routières anciennes, statues de Jizō, sanctuaires, temples et l'ancienne école de Tsunekichi.",
+  "Plusieurs parcs aux usages différents, du parc forestier de Nodagawa au parc des tumulus de Yosano, en passant par les terrains de sport.",
+  "Des vestiges de l'époque des tumulus : le tumulus Sakuyama n°1 et le musée des haniwa (古墳公園はにわ資料館) pour comprendre ces figurines funéraires.",
+  "Un musée consacré au chirimen de Tango (丹後ちりめん歴史観), pour découvrir l'histoire de cette soierie locale.",
+  "Une vie de quartier détendue, avec des restaurants allant de la cuisine chinoise aux nouilles japonaises, et des cafés et bars pour finir la journée."
+ ],
+ "conseils": [
+  "Organisez vos visites par secteur plutôt que d'un bout à l'autre de la ville, en gardant en tête que les lieux de mémoire sont souvent isolés.",
+  "Les noms des lieux sont en japonais : enregistrez-les en caractères ou notez-les avec une traduction avant de partir, pour pouvoir les montrer à un passant ou à un chauffeur.",
+  "Sur les lieux de culte (経典寺, 冨持神社) et devant les statues de Jizō, adoptez une attitude discrète et respectueuse.",
+  "Pour un repas rapide, 餃子の王将 (gyoza et cuisine chinoise) ou そば楽 (nouilles) sont des options simples à intégrer à une journée de marche.",
+  "Pour une soirée plus calme, le Dandelion Cafe ou le café メルヘン permettent de prolonger la pause entre deux visites.",
+  "Vérifiez les horaires et les jours de fermeture des musées et des sites avant de vous déplacer, car ces informations ne figurent pas dans les données dont je dispose.",
+  "Prenez des photos des panneaux et des plans d'accès sur place : elles vous serviront à retrouver les lieux sans connexion.",
+  "Renseignez-vous sur les modes de paiement avant d'entrer dans les petits établissements, notamment les cafés et les bars."
+ ],
+ "a_eviter": [
+  "Compter sur l'anglais pour les lieux de mémoire, les musées et les petits commerces de quartier.",
+  "Improviser sans itinéraire écrit : les sites sont dispersés et les noms ne sont pas toujours faciles à repérer.",
+  "Partir sans avoir vérifié les horaires de visite, notamment pour les musées et les sites payants ou saisonniers.",
+  "Visiter les lieux de culte en tenue trop légère ou en faisant du bruit, ce qui serait mal perçu.",
+  "Ne réserver aucune soirée pour les bars et les pubs : ces adresses sont souvent l'occasion de rencontres et de conversations plus détendues."
+ ],
+ "quand_partir": "Les données fournies ne comprennent aucune normale climatique, je ne peux donc pas recommander une saison en m'appuyant sur des chiffres. Comme une grande partie de la visite se fait en extérieur, dans les parcs et sur les sites de plein air, il est prudent de consulter les prévisions quelques jours avant le départ.",
+ "un_jour": [
+  "Matin : montée jusqu'au sommet Yasuyama (安良山), puis visite du site du château de Yasuyama (安良山城跡).",
+  "Midi : déjeuner à そば楽 (nouilles) ou au restaurant 餃子の王将 (gyoza).",
+  "Après-midi : parc des tumulus de Yosano (与謝野町古墳公園), musée des haniwa (古墳公園はにわ資料館) et tumulus Sakuyama n°1 (作山1号墳).",
+  "Fin de journée : verre au bar 紫陽花 ou au Dandelion Cafe, pour une pause tranquille."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours des mémoriaux, avec la 百年塔, l'ancienne école de Tsunekichi (常吉小学校跡), les statues de Jizō, le Kōshin-dō (庚申堂) et les bornes routières de Kaya, Ishikawa, Yamada et Mikawauchi.",
+  "jour 2 : journée dans les parcs, avec le parc Unsan (雲岩公園), le parc Hiraji (平地公園), le parc de loisirs Sanjo (算所遊園地), le parc forestier de Nodagawa, le parc Ikuchi Sansan (幾地さんさんパーク), le terrain de sport de Nodagawa et le terrain Mitsuba.",
+  "jour 3 : musée du chirimen de Tango (丹後ちりめん歴史観), visites du Kyōten-ji (経典寺) et du Tomochi-jinja (冨持神社), puis dîner au restaurant 金麒麟 (cuisine taïwanaise) ou お肉の食卓やじきた, et soirée au pub ことぶき ou au bar くるみ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, qui aime marcher, visiter des lieux de mémoire hors des circuits habituels et prendre le temps dans les cafés et les bars de quartier.",
+ "date": "2026-12-18T22:59:18Z",
+ "modele": "claude-haiku-5-5"
+}

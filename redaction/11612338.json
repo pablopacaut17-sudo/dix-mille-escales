@@ -1,0 +1,40 @@
+{
+ "accroche": "Awaji, ville japonaise d'environ 42 600 habitants, offre une succession de sommets, de parcs et de lieux de mémoire à parcourir à pied ou en voiture. C'est une destination pour qui préfère les itinéraires calmes aux circuits très fréquentés.",
+ "pourquoi": [
+  "Les sommets répertoriés, comme le Myōken-san, le Maya-san, le Shiro-yama ou l'Amagoi-yama, offrent des points de vue et des sorties de randonnée variées.",
+  "Le nombre de mémoriaux (母念, 瑜祇七福寶塔, 晴海先生之碑, 蓮臺山 八浄寺) permet de compléter une journée de marche par des haltes plus contemplatives.",
+  "Les parcs (淡路佐野運動公園, 佐野よい公園, 雨乞山公園) constituent des espaces de repos simples, adaptés aux familles et aux pauses entre deux visites.",
+  "Le Hachijō-ji et le sanctuaire 開運大黒天祈願寺 témoignent de la dimension religieuse et dévotionnelle du lieu, sur une population de taille modeste."
+ ],
+ "conseils": [
+  "Les faits disponibles ne précisent ni horaires ni tarifs : vérifiez-les sur place ou auprès des offices de tourisme avant de organiser votre journée.",
+  "Les noms de lieux figurent en japonais : notez-les en caractères pour pouvoir les montrer aux habitants ou aux chauffeurs de taxi.",
+  "Plusieurs lieux sont des sommets : prévoyez des chaussures adaptées et de l'eau, et ne partez pas trop tard dans la journée.",
+  "Les mémoriaux et les lieux de culte demandent de la discrétion : respectez les consignes affichées et restez silencieux dans l'enceinte.",
+  "Combinez un sommet et un parc dans la même demi-journée pour limiter les déplacements.",
+  "Le Hachijō-ji est à associer au site 蓮臺山 八浄寺 déjà cité : les deux noms renvoient au même ensemble religieux, à visiter dans l'ordre que vous préférez.",
+  "Les parcs sont de bons points de départ pour une pause déjeuner, mais les faits ne mentionnent pas de restauration : emportez de quoi manger si nécessaire."
+ ],
+ "a_eviter": [
+  "Organiser toutes les visites de sommets en une seule journée sans tenir compte du temps de marche.",
+  "Arriver dans les lieux de culte ou les mémoriaux en tenue ou avec un comportement bruyant.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, les faits ne les renseignant pas.",
+  "Se fier uniquement à la liste des lieux sans vérifier leur accessibilité actuelle."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies, je ne peux donc pas recommander une saison à partir de données chiffrées. Pour les sorties en altitude, consultez les prévisions locales juste avant le départ.",
+ "un_jour": [
+  "Matin : monter au 妙見山 (Sommet) pour profiter de la vue depuis le point culminant.",
+  "Milieu de matinée : descendre vers le 淡路佐野運動公園 (Parc) pour une pause.",
+  "Midi : passer au 佐野よい公園 (Parc), à proximité, pour un moment de repos.",
+  "Après-midi : visiter le 瑜祇七福寶塔 (Mémorial) et le 晴海先生之碑 (Mémorial).",
+  "Fin de journée : terminer au 八浄寺 (Lieu de culte), lieu de recueillement."
+ ],
+ "trois_jours": [
+  "Jour 1 : monter au 妙見山 (Sommet), puis visiter le 淡路島七福神総本山 開運大黒天祈願寺 (Mémorial).",
+  "Jour 2 : randonnée vers le 摩耶山 (Sommet) et le 城山 (Sommet), avec pique-nique au 雨乞山公園 (Parc).",
+  "Jour 3 : découverte des lieux de mémoire, dont le 母念 (Mémorial) et le 蓮臺山 八浄寺 (Mémorial), puis le 八浄寺 (Lieu de culte) et les parcs 淡路佐野運動公園 et 佐野よい公園."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux randonneurs modérés et aux voyageurs curieux de patrimoine religieux et commémoratif, qui apprécient les parcours calmes et peu touristiques.",
+ "date": "2026-12-18T21:33:53Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Fort Hamilton, ville d'un peu moins de 29 000 habitants, réunit une belle variété de tables, du café de quartier au restaurant asiatique en passant par la cuisine polonaise. Un musée et une galerie complètent une escale qui se prête aussi bien à la flânerie qu'à la découverte gourmande.",
+ "pourquoi": [
+  "La diversité culinaire est le principal atout de la ville, avec des sushis chez Daizen, de la cuisine vietnamienne chez Em Vietnamese Kitchen et de la cuisine polonaise chez Chris's Restaurant.",
+  "L'Alice Austen House, un musée, permet de consacrer une matinée à une visite à votre rythme.",
+  "La Stand4 Gallery and Community Center offre une approche plus locale et culturelle de la ville.",
+  "Les cafés et salons de thé, comme Prince Tea House ou Gotcha Cafe, invitent à des pauses longues entre deux visites.",
+  "Avec une population d'environ 29 000 habitants, la ville se parcourt facilement et sans précipitation."
+ ],
+ "conseils": [
+  "Vérifiez les horaires de chaque établissement avant de vous déplacer, car les faits disponibles ne les indiquent pas.",
+  "Pour un déjeuner rapide, Subway, Burger King, BurgerFi ou Popeyes couvrent les envies classiques.",
+  "Pour une table plus posée, Em Vietnamese Kitchen, Wu La Bu Huan ou Halal Xpress Asian Fusion offrent une cuisine asiatique variée.",
+  "Prince Tea House et Gotcha Cafe conviennent parfaitement à une pause thé ou bubble tea l'après-midi.",
+  "Chris's Restaurant est une bonne option si vous souhaitez goûter à la cuisine polonaise, rare dans une liste de ce type.",
+  "Pour un dîner de viande, Outback Steakhouse propose des steaks dans un registre américain.",
+  "Coffee Rx et Dunkin' conviennent aux arrêts café plus rapides entre deux visites.",
+  "Gardez les lieux culturels en matinée et réservez le reste de la journée aux repas et aux pauses."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires d'ouverture avant de vous rendre au musée ou à la galerie.",
+  "Enchaîner uniquement les fast-foods alors que la ville offre des tables plus intéressantes.",
+  "Prévoir une journée entière de visites culturelles : l'offre de musées et de galeries reste limitée.",
+  "Confondre les établissements de même nom : Popeyes et Dunkin' apparaissent chacun à plusieurs reprises, il faut donc bien identifier l'adresse voulue.",
+  "Partir sans avoir cherché les adresses exactes, les faits disponibles n'en fournissent aucune."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique, donc aucune recommandation saisonnière ne peut être fondée ici. Consultez des données météorologiques officielles avant de choisir vos dates. Un programme qui mêle visites intérieures et pauses dans les cafés s'adaptera facilement à la météo.",
+ "un_jour": [
+  "Matin : visite de l'Alice Austen House, musée de la ville.",
+  "Midi : déjeuner à Em Vietnamese Kitchen ou chez Daizen pour des sushis.",
+  "Après-midi : découverte de la Stand4 Gallery and Community Center.",
+  "Fin d'après-midi : pause thé ou bubble tea au Prince Tea House ou chez Gotcha Cafe.",
+  "Soir : dîner chez Chris's Restaurant pour la cuisine polonaise, ou chez Outback Steakhouse pour un steak."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de l'Alice Austen House le matin, déjeuner chez Daizen, puis pause au Prince Tea House en fin d'après-midi.",
+  "Jour 2 : découverte de la Stand4 Gallery and Community Center, déjeuner chez Em Vietnamese Kitchen, dîner chez Chris's Restaurant.",
+  "Jour 3 : petit-déjeuner chez Coffee Rx ou Dunkin', déjeuner chez Wu La Bu Huan ou Halal Xpress Asian Fusion, dîner chez La Villa pour la pizza italienne ou chez Outback Steakhouse."
+ ],
+ "pour_qui": "Le voyageur curieux de cuisine variée, qui aime alterner pauses café, tables de différentes origines et visites culturelles de taille modeste.",
+ "date": "2026-12-18T22:12:05Z",
+ "modele": "claude-haiku-5-5"
+}

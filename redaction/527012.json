@@ -1,0 +1,42 @@
+{
+ "accroche": "Mikhaïlovka est une ville de l'oblast de Volgograd, née en 1762 d'un simple village qui porte le nom de son premier propriétaire, Mikhaïl Sebriakov. Ses mémoriaux, ses musées, ses parcs et ses cafés en font une étape sobre et authentique dans le sud de la Russie.",
+ "pourquoi": [
+  "L'histoire de la ville se lit facilement : établie en 1762, elle devient commune urbaine en 1936, puis ville en 1948.",
+  "Les mémoriaux sont nombreux, avec un monument à Lénine, un mémorial consacré à la Seconde Guerre mondiale (« ВОВ ») et une flamme éternelle.",
+  "Deux musées, l'un d'exposition et l'autre d'histoire locale (« Краеведческий музей »), permettent de découvrir la région.",
+  "Les deux parcs, le parc de culture et de repos Marc Smekhov et le parc de la Victoire, offrent des espaces de promenade.",
+  "Les prix sont modérés : selon l'indice fourni, le niveau des prix représente environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Regroupez les mémoriaux et les parcs en un seul parcours plutôt que de les visiter au hasard, pour ne pas perdre de temps dans les déplacements.",
+  "Les horaires des musées, des parcs et des cafés ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Les enseignes et les menus sont en cyrillique ; apprendre à lire l'alphabet russe avant le départ facilite beaucoup les repérages.",
+  "L'offre de restauration est variée, des cafés aux pizzerias, en passant par les sushi-bars et les établissements de kebab et de shawarma.",
+  "Coffee Like apparaît dans deux catégories distinctes, café et restauration rapide : c'est une bonne adresse pour un café comme pour un repas rapide.",
+  "Avec des prix environ deux fois inférieurs à ceux de la France, vous pouvez manger souvent au restaurant sans compter.",
+  "Les monuments sont des lieux de mémoire : adoptez une tenue et un comportement respectueux, en particulier près de la flamme éternelle.",
+  "Prévoyez des vêtements chauds si vous venez en hiver, car les températures maximales de janvier descendent en moyenne à -5,8 °C."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté, les maximales de décembre à février restant négatives.",
+  "Vous fier à des horaires supposés : les données disponibles n'en contiennent aucun.",
+  "Oublier le parapluie en mai et en juillet, les mois les plus arrosés avec respectivement 50 mm et 47 mm de pluie.",
+  "Attendre une offre touristique très structurée : la liste des lieux est courte, et les rencontres ainsi que les cafés occupent une place importante.",
+  "Confondre les deux monuments à Lénine recensés ; mieux vaut vérifier leur emplacement exact avant de partir."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juillet (25,7 °C ? non : 29,7 °C de maximale moyenne) et août (29,3 °C), août étant aussi le mois le moins arrosé avec 23 mm. Mai et juillet sont les plus pluvieux, tandis que juin (26,7 °C, 39 mm) et septembre (21,6 °C, 40 mm) offrent un bon compromis pour marcher et visiter en extérieur.",
+ "un_jour": [
+  "Commencez par le musée d'histoire locale (« Краеведческий музей ») puis le musée d'exposition (« Выставочный зал »).",
+  "Poursuivez par le monument à V.I. Lénine et le mémorial « ВОВ », avant de vous recueillir près de la flamme éternelle.",
+  "Rejoignez le parc de culture et de repos Marc Smekhov pour une promenade tranquille.",
+  "Terminez par le parc de la Victoire (« парк Победы »), puis déjeunez ou dînez au café Ника ou chez Coffee Like."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et centre-ville, avec le musée d'exposition, le musée d'histoire locale et le monument à V.I. Lénine.",
+  "jour 2 : mémoire et monuments, avec le mémorial « ВОВ », la flamme éternelle, le monument « Машинистам », le mémorial « Крокодил » et le mémorial « Р. Ибаррури ».",
+  "jour 3 : détente et table, avec le parc de culture et de repos Marc Smekhov, le parc de la Victoire, puis un dîner dans l'un des cafés recensés, comme Додо Пицца, Смак ou Дон Феликс."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire soviétique et de la vie de province russe, qui aime flâner, découvrir des lieux de mémoire et manger simplement à petit budget.",
+ "date": "2026-12-09T11:42:14Z",
+ "modele": "claude-haiku-5-5"
+}

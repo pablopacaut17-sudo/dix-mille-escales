@@ -1,0 +1,42 @@
+{
+ "accroche": "Haitang est une petite ville chinoise d'environ 24 000 habitants, dont le niveau de prix se situe à environ 62 % de celui de la France. Ses étés chauds et pluvieux et ses hivers doux et secs dessinent deux saisons très contrastées.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui permet de la découvrir à pied sans longs trajets.",
+  "Des prix nettement inférieurs à ceux de la France : le niveau général est d'environ 62 % du niveau français.",
+  "Des hivers secs et relativement doux, avec des maxima d'environ 10 à 13 °C de décembre à février et seulement 20 à 22 mm de pluie par mois.",
+  "Des mi-saisons modérées, en novembre (environ 17 °C de maximale, 50 mm de pluie) et en mars (environ 18 °C, 58 mm).",
+  "Un climat très marqué, à découvrir pour qui apprécie les contrastes saisonniers entre chaleur humide de l'été et fraîcheur sèche de l'hiver."
+ ],
+ "conseils": [
+  "Les faits disponibles ne citent aucun lieu, aucune adresse ni aucun horaire : avant de partir, consultez une source locale récente pour établir votre itinéraire.",
+  "Entre mai et septembre, les précipitations dépassent 100 mm par mois, avec un pic en juin (205 mm) : prévoyez un imperméable et des chaussures qui sèchent vite.",
+  "En juillet et août, les maxima atteignent environ 32 °C : planifiez les visites extérieures tôt le matin ou en fin de journée.",
+  "En hiver, les températures restent autour de 10 à 13 °C le jour : superposez les couches plutôt que d'emporter un manteau très épais.",
+  "Avec un niveau de prix d'environ 62 % de celui de la France, votre budget quotidien sera généralement plus léger, mais vérifiez les tarifs sur place plutôt que de vous fier à une moyenne.",
+  "Une ville d'environ 24 000 habitants offre sans doute moins de choix qu'une grande métropole : anticipez vos besoins essentiels (change, médicaments, transport) avant d'arriver.",
+  "Si vous voyagez hors saison des pluies, novembre à mars offre le plus de jours secs, avec des pluies inférieures à 60 mm par mois.",
+  "Gardez une copie de vos réservations et de votre itinéraire hors ligne, car les informations disponibles sur la ville sont limitées."
+ ],
+ "a_eviter": [
+  "Venir en juin sans prévoir de protection contre la pluie, le mois le plus arrosé de l'année avec environ 205 mm.",
+  "Programmer de longues visites extérieures en plein après-midi de juillet ou d'août, lorsque les maxima avoisinent 32 °C.",
+  "Partir en hiver avec une garde-robe d'été : les températures de décembre à février tournent autour de 10 à 13 °C le jour.",
+  "Se fier uniquement à ce guide pour choisir des sites à visiter : aucun lieu précis n'est documenté dans les faits disponibles.",
+  "Supposer que les services d'une ville de cette taille seront aussi nombreux que dans une grande ville : vérifiez à l'avance."
+ ],
+ "quand_partir": "Les mois les plus secs sont décembre, janvier et février, avec environ 20 mm de pluie et des maxima de 10 à 13 °C, ce qui convient aux visites à pied en tenue chaude. Novembre et mars offrent un compromis, avec des températures plus douces et des pluies modérées. Juin à août concentrent la chaleur et les plus fortes pluies, à réserver à ceux qui acceptent ces conditions.",
+ "un_jour": [
+  "Matin : consultez une source locale à jour pour choisir deux ou trois lieux à visiter, les faits fournis n'en citant aucun.",
+  "Midi : déjeunez à un prix attendu d'environ 62 % du niveau français, en privilégiant les établissements fréquentés par les habitants.",
+  "Après-midi : réservez les visites extérieures à la fin de journée si vous êtes en été, lorsque les maxima dépassent 30 °C.",
+  "Soir : prévoyez un imperméable si vous êtes entre mai et octobre, période où les précipitations sont les plus fortes."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, avec repérage à pied du centre à partir d'un plan local à jour, les faits ne documentant aucun lieu précis.",
+  "Jour 2 : journée consacrée à deux ou trois visites choisies dans une source locale, en privilégiant le matin et la fin de journée si la saison est chaude.",
+  "Jour 3 : temps libre pour flâner et repartir, en tenant compte des précipitations du mois choisi, avec un imperméable en saison humide."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux et autonome, à l'aise avec une petite ville peu documentée, qui souhaite découvrir un quotidien local à petit budget.",
+ "date": "2026-12-09T22:09:28Z",
+ "modele": "claude-haiku-5-5"
+}

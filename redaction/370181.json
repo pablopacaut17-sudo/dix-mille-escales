@@ -1,0 +1,39 @@
+{
+ "accroche": "Mellit est une ville soudanaise d'environ 50 165 habitants, où la chaleur domine presque toute l'année et où la saison sèche offre des conditions plus stables. Les faits disponibles ne décrivent ni sites ni adresses, ce guide se limite donc à ce qui est vérifiable.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 50 165 habitants, où l'on peut se repérer plus facilement que dans une grande métropole.",
+  "Une saison sèche marquée de novembre à avril, avec des précipitations nulles ou presque, qui rend les déplacements plus prévisibles.",
+  "Des températures maximales moyennes d'environ 27 à 31 °C de novembre à février, nettement plus supportables que le reste de l'année."
+ ],
+ "conseils": [
+  "Consultez les recommandations officielles de votre gouvernement sur le Soudan avant tout projet : les faits dont nous disposons ne documentent pas la situation de sécurité, qui peut évoluer rapidement.",
+  "Privilégiez la période de novembre à février, où les maximales restent entre 27 et 31 °C et où il ne pleut pratiquement pas.",
+  "Évitez de mars à juin si vous supportez mal la chaleur : les maximales dépassent 34 °C et atteignent 37,8 °C en mai.",
+  "Prévoyez une protection solaire et une réserve d'eau importante, même en hiver, car les maximales restent élevées.",
+  "Les pluies se concentrent de juillet à septembre, avec 92 mm en août : prévoyez alors des itinéraires souples.",
+  "Selon l'indice fourni, le niveau des prix serait d'environ 2,8 fois celui de la France : budgétez en conséquence et vérifiez sur place les moyens de paiement acceptés.",
+  "Aucun lieu ni adresse n'étant recensé dans les faits, préparez vos repères avec votre hébergement ou un interlocuteur local avant l'arrivée.",
+  "Souscrivez une assurance voyage couvrant les frais médicaux et l'évacuation, et gardez des copies numériques de vos documents."
+ ],
+ "a_eviter": [
+  "Voyager en pleine chaleur, de mars à juin, quand les maximales montent jusqu'à 37,8 °C.",
+  "Partir sans vérifier la situation sécuritaire actuelle et les conseils officiels de votre pays.",
+  "Sous-estimer le budget, car l'indice de prix fourni est nettement supérieur à celui de la France.",
+  "Organiser le séjour sans hébergement ni transport confirmé à l'avance, faute d'informations locales dans nos faits."
+ ],
+ "quand_partir": "Les normales placent la meilleure fenêtre de novembre à février, avec des maximales d'environ 27,6 à 31,1 °C et des pluies nulles. De mars à juin, la chaleur s'intensifie jusqu'à 37,8 °C en mai, puis de juillet à septembre les pluies sont les plus fortes, avec un pic de 92 mm en août.",
+ "un_jour": [
+  "Aucun lieu précis n'étant documenté dans les faits, la journée se construit avec votre hébergement ou un interlocuteur local.",
+  "Matin : sortir tôt, avant la forte chaleur de la mi-journée, pour marcher ou effectuer vos démarches.",
+  "Milieu de journée : faire une pause à l'ombre ou à l'intérieur, les températures maximales étant élevées.",
+  "Fin d'après-midi : reprendre vos découvertes et vos courses lorsque la chaleur diminue."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation à l'hébergement et prise de contact avec un interlocuteur local pour définir les repères et les déplacements.",
+  "Jour 2 : sorties matinales à pied ou en transport confirmé, pause à l'ombre à midi, retour avant la chaleur de l'après-midi.",
+  "Jour 3 : bilan avec votre interlocuteur, vérification des conditions de sortie de la ville et préparation du départ."
+ ],
+ "pour_qui": "Voyageur autonome et expérimenté, bien préparé et à l'aise avec les destinations peu documentées, qui accepte de s'informer sur place et de vérifier la sécurité avant de partir.",
+ "date": "2026-12-09T12:28:30Z",
+ "modele": "claude-haiku-5-5"
+}

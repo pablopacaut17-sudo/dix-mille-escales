@@ -1,0 +1,41 @@
+{
+ "accroche": "Martin est une ville slovaque de plus de 50 000 habitants où les musées, les lieux de mémoire et les parcs se côtoient à quelques pas les uns des autres. Entre la Slovaquie d'hier et celle d'aujourd'hui, elle offre un voyage tranquille, sans grande affluence, pour qui aime comprendre un pays en prenant son temps.",
+ "pourquoi": [
+  "La ville compte de nombreux musées aux thèmes variés, du Musée Andreja Kmeťa à l'Aeromúzeum Martin en passant par le Musée de la culture des Roms et le Musée du village slovaque.",
+  "Les lieux de mémoire liés au Soulèvement national slovaque (SNP) sont nombreux, dont le Pamatnik SNP, le Pamätný objekt SNP et un char T-34 exposé comme site à voir.",
+  "Les parcs, comme le Park na Severe, le Nábrežie Turca ou la Malá Hora, offrent des pauses agréables entre deux visites.",
+  "Plusieurs sommets, dont Bôry, Kopanica et Bôriček, permettent de sortir de la ville pour une balade en hauteur.",
+  "Les églises, dont Kostol svätého Martina et l'Église évangélique, illustrent la diversité religieuse et architecturale du lieu."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires et les jours d'ouverture des musées et des sites : les informations disponibles ici ne les mentionnent pas.",
+  "Plusieurs entrées portent le nom d'Andrej Kmeť (un musée et un mémorial distincts, ainsi qu'une seconde entrée au mémorial). Vérifiez bien le lieu visé avant de vous déplacer.",
+  "Le même nom peut désigner plusieurs sites : saint Martin, par exemple, apparaît à la fois comme église et comme mémorial. Demandez confirmation de l'adresse exacte.",
+  "Pour les sommets et les parcs, prévoyez des chaussures adaptées et consultez la météo le jour même, car ces sorties se font en extérieur.",
+  "Pour un déjeuner de cuisine locale, le restaurant martINN et U Jakuba proposent une cuisine régionale ; U Jakuba propose aussi des pizzas.",
+  "Si vous cherchez une ambiance de pub, le Pivovar Martins et l'ARC PUB sont cités parmi les adresses à découvrir.",
+  "Pour une pause café, les adresses sont nombreuses : claud cafe & bar, Basta Fidli, Pražiareň kávy ou Kocúr káva & bistro, qui propose aussi des sandwichs.",
+  "Pour une pause plus légère, le NhaBe propose une cuisine vietnamienne et Frito des burgers."
+ ],
+ "a_eviter": [
+  "Ne pas planifier une journée entière de musées sans avoir vérifié leurs horaires, qui ne figurent pas dans les informations disponibles.",
+  "Ne pas confondre les sites portant des noms proches, comme les deux entrées consacrées à Andrej Kmeť ou les deux entrées consacrées à saint Martin.",
+  "Ne pas prévoir les sommets sans vérifier la météo, puisque ces sorties se font en extérieur.",
+  "Ne pas limiter votre visite au centre : plusieurs lieux de mémoire, parcs et sommets sont à découvrir au-delà des musées."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Martin, donc aucune période ne peut être recommandée avec certitude d'après ces seules informations. Les sites de plein air (parcs, sommets, Arborétum, Tank T-34) dépendent fortement de la météo, et les musées peuvent aussi avoir des horaires saisonniers : vérifiez les deux avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : visite du Musée Andreja Kmeťa, puis du Musée Martina Benku.",
+  "Midi : déjeuner à martINN ou U Jakuba, pour goûter à la cuisine régionale.",
+  "Après-midi : découverte du Pamatnik SNP et du Tank T-34, lieux de mémoire liés au Soulèvement national slovaque.",
+  "Fin de journée : promenade au Park na Severe ou le long du Nábrežie Turca, puis verre au Pivovar Martins."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et culture. Matin au Musée Andreja Kmeťa, puis SNK - Literárne múzeum et Múzeum Martina Benku. Déjeuner à martINN. Après-midi à l'Aeromúzeum Martin ou au Etnografické múzeum, selon les horaires. Soirée à l'ARC PUB.",
+  "Jour 2 : mémoire et églises. Matin consacré au Pamatnik SNP, au Pamätný objekt SNP, au Tank T-34 et au Pamätník obetiam totalitného režimu. Déjeuner à U Jakuba. Après-midi dans les églises, dont le Kostol svätého Martina et le Kostol Povýšenia Svätého kríža. Soirée à Vinotéka VIDO plus.",
+  "Jour 3 : nature et détente. Matinée de balade vers les sommets Bôry, Kopanica ou Bôriček, si la météo le permet. Déjeuner léger au Frito ou au NhaBe. Après-midi au Arborétum ou à la Malá Hora, puis pause café à Pražiareň kávy."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire, de musées et de lieux de mémoire, qui aime aussi les promenades tranquilles dans les parcs.",
+ "date": "2026-12-18T21:19:44Z",
+ "modele": "claude-haiku-5-5"
+}

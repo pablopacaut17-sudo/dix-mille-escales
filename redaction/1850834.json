@@ -1,0 +1,42 @@
+{
+ "accroche": "Takeo, ville d'environ 48 000 habitants dans la préfecture de Saga, sur l'île de Kyūshū, se découvre à un rythme tranquille, entre jardins anciens, parcs, temples et sommets boisés. C'est une escale calme, loin des grands circuits.",
+ "pourquoi": [
+  "La ville est de taille modeste, ce qui laisse le temps de flâner d'un lieu à l'autre.",
+  "Le contraste entre les jardins historiques, comme le 旧武雄鍋島家庭園, et les sommets de la 御船山 offre une belle variété de paysages.",
+  "Les deux musées, la 佐賀県立宇宙科学館 et le 陽光美術館, offrent une alternative agréable les jours de pluie.",
+  "Au printemps, le 円応寺 avec son allée de cerisiers et le 桜山公園 justifient à eux seuls une promenade.",
+  "Le niveau des prix y est d'environ 85 % de celui de la France, ce qui rend le séjour un peu plus économique."
+ ],
+ "conseils": [
+  "Les noms de lieux sont en japonais : notez les caractères (武雄温泉楼門, 御船山楽園, 旧武雄鍋島家庭園) sur votre téléphone pour les montrer ou les chercher.",
+  "Pour la 御船山, prévoyez de la marche : le site compte un sommet et une promenade en montagne jusqu'au belvédère 保養村山岳遊歩道展望台.",
+  "Les sites portant le nom 武雄温泉, le 武雄温泉楼門 et le 武雄温泉新館, se visitent facilement dans la même demi-journée.",
+  "Les trois lieux liés au 円応寺 (arche de pierre, torii de pierre, allée de cerisiers) forment un ensemble à découvrir d'un seul tenant.",
+  "Pour des nouilles, optez pour 讃岐うどん どん太鼓 ou 元祖後楽園 ; pour des sushis, 末貞 est indiqué.",
+  "Pour un repas de viande, 'ぶらんこ' est référencé ; pour un café, 喜蔵.",
+  "Les chaînes comme マクドナルド, モスバーガー, ロッテリア et ミスタードーナツ sont présentes si vous cherchez une option rapide.",
+  "Le 御船が丘梅林 est un lieu de pruniers : c'est une visite à prévoir au moment de la floraison."
+ ],
+ "a_eviter": [
+  "Visiter en juin ou en juillet sans parapluie : ce sont les mois les plus arrosés, avec 333 mm en juin et 352 mm en juillet.",
+  "Sortir en plein mois d'août sans pause à l'ombre : c'est le mois le plus chaud, avec une moyenne de 30,4 °C en températures maximales.",
+  "Chercher les lieux uniquement avec des noms français : utilisez les caractères japonais, c'est plus fiable.",
+  "Se limiter aux chaînes de restauration rapide : la liste locale propose des restaurants japonais, chinois et même colombien."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril et mai (18,5 °C puis 23 °C en moyenne maximale) et octobre (22 °C), ce dernier mois étant moins pluvieux que l'été avec 117 mm. Janvier est le mois le plus frais, avec 9,1 °C en moyenne maximale. Juin, juillet et août cumulent chaleur et pluie.",
+ "un_jour": [
+  "Matin : 御船山楽園, puis montée vers le sommet de la 御船山.",
+  "Midi : déjeuner à 末貞 pour les sushis, ou à 讃岐うどん どん太鼓.",
+  "Après-midi : jardins du 旧武雄鍋島家庭園, puis du 慧洲園.",
+  "Fin d'après-midi : 武雄温泉楼門, dont le nom est associé à 武雄温泉.",
+  "Dîner : 大阪王将 ou 餃子会館（もしもしラーメン）."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des 武雄温泉楼門 et 武雄温泉新館 (musée), balade au 中央公園, dîner à 餃子会館（もしもしラーメン）.",
+  "Jour 2 : journée à la 御船山楽園 et au sommet de la 御船山, avec arrêt au belvédère 保養村山岳遊歩道展望台, déjeuner à 那かむら.",
+  "Jour 3 : musées 佐賀県立宇宙科学館 et 陽光美術館, jardins 旧武雄鍋島家庭園 et 慧洲園, dîner de nouilles au 元祖後楽園."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime les jardins, les marches douces dans la nature et les escales hors des sentiers battus, avec un goût pour la cuisine simple.",
+ "date": "2026-12-09T14:19:24Z",
+ "modele": "claude-haiku-5-5"
+}

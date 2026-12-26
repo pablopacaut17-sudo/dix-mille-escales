@@ -1,0 +1,42 @@
+{
+ "accroche": "Jingui est une ville chinoise d'environ 30 000 habitants, aux saisons bien tranchées : des hivers froids et secs, des étés chauds et nettement plus arrosés. Les faits disponibles décrivent surtout son climat et son coût de la vie, et invitent à préparer le voyage avec soin.",
+ "pourquoi": [
+  "Une ville de taille modeste, dont le rythme quotidien est plus facile à observer qu'au sein d'une grande métropole.",
+  "Un budget contenu : selon l'indice fourni, le niveau des prix y est d'environ 62 % de celui de la France.",
+  "Des saisons contrastées, qui donnent à la ville un visage différent selon le moment de l'année.",
+  "Un printemps et un automne doux, avec des maximales moyennes de 18 à 27 °C de avril à octobre, hors juillet et août.",
+  "Un séjour sans programme imposé, adapté à qui aime marcher et observer simplement."
+ ],
+ "conseils": [
+  "De décembre à février, prévoyez des vêtements chauds : les maximales moyennes restent autour de 2 à 3 °C.",
+  "De juillet à septembre, emportez un imperméable et un parapluie, car août affiche en moyenne 69 mm de pluie sur 7 jours.",
+  "Avec un niveau de prix d'environ 62 % de celui de la France, votre budget quotidien peut rester nettement inférieur à ce que vous dépenseriez chez vous.",
+  "Vérifiez avant le départ les horaires, les transports et les hébergements : ces informations ne figurent pas dans les faits disponibles.",
+  "En juin, juillet et août, les maximales moyennes dépassent 30 °C : prévoyez crème solaire, chapeau et eau en quantité suffisante.",
+  "Au printemps, les jours de pluie restent peu nombreux en mai et juin (4 jours en moyenne), ce qui favorise les déplacements à pied.",
+  "Faites écrire en caractères chinois l'adresse de votre hébergement et vos destinations principales, pour pouvoir la montrer à un taxi ou à un passant.",
+  "Téléchargez vos cartes hors ligne avant le départ, afin de vous repérer même sans connexion."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir à la fois la chaleur de juillet et les pluies plus fréquentes de août et septembre.",
+  "Partir en hiver avec une garde-robe légère, alors que les températures moyennes restent proches de zéro en janvier et en décembre.",
+  "Construire un itinéraire serré sans avoir vérifié à l'avance les horaires d'ouverture et les moyens de déplacement.",
+  "Se fier uniquement à des moyennes climatiques : la pluie et les températures peuvent varier fortement d'une année à l'autre.",
+  "Négliger la préparation administrative et pratique avant le départ, faute d'informations sur place dans les faits fournis."
+ ],
+ "quand_partir": "Mai et octobre semblent les mois les plus équilibrés : mai combine une maximale moyenne d'environ 27 °C, 17 mm de pluie et 4 jours pluvieux, tandis qu'octobre affiche 18 °C, 23 mm et 5 jours. Avril est plus humide (23 mm, 6 jours) mais reste doux, alors que juillet et août, les plus chauds, sont aussi les plus arrosés. Janvier et février sont les mois les plus froids, mais les plus secs.",
+ "un_jour": [
+  "Matin : marcher dans le centre de la ville, qui se parcourt aisément à pied compte tenu de sa taille.",
+  "Midi : déjeuner dans un établissement local, le coût de la restauration étant nettement inférieur au niveau français selon l'indice fourni.",
+  "Après-midi : prendre le temps d'observer la vie quotidienne et de flâner selon vos envies, en gardant un œil sur la météo si vous êtes en période pluvieuse.",
+  "Fin de journée : rentrer avant la nuit en vérifiant à l'avance le trajet, les faits fournis ne citant aucun lieu précis à visiter."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre-ville, avec un repérage des itinéraires et des points de repère.",
+  "Jour 2 : journée consacrée à l'observation du quotidien local, en alternant marche, pauses et repas dans des établissements de la ville.",
+  "Jour 3 : matinée de flânerie et de derniers achats, puis départ en ayant vérifié à l'avance les horaires de transport."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise dans une ville de taille modeste, qui apprécie la marche, les saisons contrastées et un budget modéré.",
+ "date": "2026-12-09T17:25:26Z",
+ "modele": "claude-haiku-5-5"
+}

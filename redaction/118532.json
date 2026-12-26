@@ -1,0 +1,41 @@
+{
+ "accroche": "Reẕvānshahr est une petite ville iranienne d'environ 19 500 habitants, où l'on se déplace à pied et où l'on prend le temps de flâner. Une galerie d'art et d'écriture, deux parcs et quelques restaurants suffisent à remplir une belle journée.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 19 500 habitants, qui se découvre sans pression ni longs trajets.",
+  "La galerie d'art et d'écriture Alef (گالری هنری تحریری الف) offre une entrée intime dans la création locale.",
+  "Les parcs Faz 2 (پارک فاز ۲) et Kowsar (پارک کوثر) permettent de faire une pause au calme au fil de la journée.",
+  "Les tables de la ville vont de la pizzeria Pizza Pelak Shahr au restaurant Taranj (ترنج), en passant par le Talar Malek Saba (تالار ملک سبا)."
+ ],
+ "conseils": [
+  "Les noms des lieux sont écrits en persan : notez-les dans cette langue (گالری هنری تحریری الف, پارک کوثر) pour les montrer à un chauffeur ou à un passant.",
+  "Apprenez à repérer les mots پارک (parc) et رستوران (restaurant) sur les panneaux, ce qui vous aide à trouver rapidement les adresses utiles.",
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de vous déplacer.",
+  "Une demi-journée suffit pour la galerie et les deux parcs, ce qui laisse le temps de déjeuner tranquillement.",
+  "Pour un restaurant, appelez à l'avance si vous voulez être certain d'avoir une table, surtout en fin de semaine.",
+  "En été, sortez tôt le matin ou en fin de journée : les maxima moyens dépassent 28 °C en juillet et août.",
+  "Prévoyez un parapluie à l'automne, saison où les pluies sont les plus abondantes.",
+  "Demandez de l'aide à vos hôtes ou aux habitants : dans une ville de cette taille, les conseils locaux sont souvent les plus précis."
+ ],
+ "a_eviter": [
+  "Visiter en plein midi en juillet ou en août, quand les températures moyennes maximales atteignent 28,5 °C et 29 °C.",
+  "Venir en octobre ou novembre sans équipement pour la pluie, avec respectivement 162 mm et 167 mm de précipitations moyennes.",
+  "Partir sans noter les noms en persan des lieux, qui sont souvent les seules indications disponibles.",
+  "Vouloir tout voir en une seule journée au détriment de la découverte, en se pressant d'un lieu à l'autre.",
+  "Compter sur une offre très riche : la ville ne compte que trois lieux à visiter et trois restaurants cités dans les informations disponibles."
+ ],
+ "quand_partir": "La fin du printemps est la période la plus confortable : en mai et juin, les maxima moyens sont de 22,9 °C et 26,8 °C, avec seulement 25 et 26 mm de pluie. Juillet et août sont les mois les plus chauds, avec des maxima moyens de 28,5 °C et 29 °C, tandis que novembre (167 mm) et octobre (162 mm) sont les plus arrosés. En hiver, de décembre à février, les maxima tournent autour de 10 à 12 °C, avec des pluies fréquentes.",
+ "un_jour": [
+  "Matin : visite de la galerie d'art et d'écriture Alef (گالری هنری تحریری الف) pour découvrir la création locale.",
+  "Midi : déjeuner au restaurant Taranj (ترنج).",
+  "Après-midi : promenade au parc Faz 2 (پارک فاز ۲).",
+  "Fin de journée : dîner au Talar Malek Saba (تالار ملک سبا) ou à la pizzeria Pizza Pelak Shahr, puis détente au parc Kowsar (پارک کوثر)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite de la galerie d'art et d'écriture Alef (گالری هنری تحریری الف), puis déjeuner au restaurant Taranj (ترنج) pour terminer la journée sur une pause tranquille.",
+  "Jour 2 : promenade au parc Faz 2 (پارک فاز ۲) en matinée, puis dîner à la pizzeria Pizza Pelak Shahr en fin de journée.",
+  "Jour 3 : flânerie au parc Kowsar (پارک کوثر), puis dernier repas au Talar Malek Saba (تالار ملک سبا) avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne iranienne, qui aime flâner, prendre son temps et échanger avec les habitants dans une ville de taille modeste.",
+ "date": "2026-12-10T00:15:18Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Halle (Saale), ville allemande d'environ 238 000 habitants, se découvre à pied, entre musées consacrés à la préhistoire, au sel et à la musique, églises et jardins. Prenez le temps d'y flâner d'un lieu à l'autre et de vous arrêter pour manger.",
+ "pourquoi": [
+  "La préhistoire, le patrimoine du sel, le chocolat, la musique de Händel ou encore l'univers des Beatles : l'offre muséale couvre des domaines très variés.",
+  "Plusieurs lieux de culte, dont le Hallescher Dom et l'Église du Marché de Notre-Dame, rythment les promenades dans la ville.",
+  "Le Botanischer Garten et le Bergzoo offrent une pause verte au fil de la journée.",
+  "La carte des restaurants est éclectique : cuisine allemande, indienne, japonaise, italienne, française, orientale et bien d'autres.",
+  "Les mémoriaux consacrés à des personnes individuelles invitent à un moment de recueillement qui donne une autre profondeur à la visite."
+ ],
+ "conseils": [
+  "Regroupez vos visites par thème : le Musée régional de la Préhistoire et le Halloren- und Salinemuseum se complètent, tout comme le Händel-Haus et le Robertinum.",
+  "Vérifiez les horaires de chaque musée avant de partir, car ils peuvent varier d'un établissement à l'autre.",
+  "Pour un café accompagné de gâteaux, de glaces ou d'un petit-déjeuner, le Kaffeehaus Wittekind est une adresse pratique.",
+  "Pour une pause sucrée, la Bewaffel Dich propose des gaufres, et le 7 Gramm offre un café simple.",
+  "Pour goûter la cuisine allemande, Saalekahn, Zum Schad, Spätschicht et Haus und Hof sont à considérer.",
+  "Pour un repas rapide entre deux visites, Tomate Döner et Brot & Rind sont des options simples.",
+  "Si vous recherchez la cuisine française, Le Feu figure parmi les restaurants de la ville.",
+  "Les collections d'art sont réparties entre le Kunstmuseum Moritzburg, le Robertinum et la Kunst- und Naturalienkammer : prévoyez de quoi vous organiser si vous souhaitez les voir toutes.",
+  "Le Planetarium Halle figure parmi les sites à voir pour une visite un peu différente des musées."
+ ],
+ "a_eviter": [
+  "Tenter de tout voir en une seule journée : la liste des lieux est longue et mérite plusieurs jours.",
+  "Partir sans vérifier les horaires des musées, des lieux de culte et des mémoriaux.",
+  "Ne goûter qu'aux chaînes de restauration rapide alors que la ville compte de nombreux restaurants aux cuisines variées.",
+  "Traiter les mémoriaux comme de simples curiosités : ils rappellent des destins personnels et demandent du respect.",
+  "Négliger les déplacements entre les sites du centre et ceux, plus éloignés, comme le jardin botanique ou le zoo."
+ ],
+ "quand_partir": "Les informations dont nous disposons ne comprennent pas de normales climatiques pour Halle, nous ne pouvons donc pas recommander de saison précise. Avant votre départ, consultez les données d'un service météorologique allemand afin de choisir entre une période favorable aux promenades dans le jardin botanique et une période plus adaptée aux visites de musées.",
+ "un_jour": [
+  "Matin : visite du Musée régional de la Préhistoire, puis du Halloren- und Salinemuseum.",
+  "Midi : déjeuner à Saalekahn ou Zum Schad, pour goûter la cuisine allemande.",
+  "Après-midi : Kunstmuseum Moritzburg, puis Händel-Haus.",
+  "Fin de journée : Hallescher Dom et Église du Marché de Notre-Dame, avant un café au Kaffeehaus Wittekind."
+ ],
+ "trois_jours": [
+  "Jour 1 : le centre historique, avec le Hallescher Dom, l'Église du Marché de Notre-Dame, St. Bartholomäus, la Pauluskirche et la Maria-Magdalena-Kapelle, complétés par le Stadtmuseum Halle.",
+  "Jour 2 : les musées thématiques, avec le Musée régional de la Préhistoire, le Halloren- und Salinemuseum, le Halloren Schokoladenmuseum, le Beatles Museum et le DB Museum Halle (Saale).",
+  "Jour 3 : nature, art et mémoire, avec le Botanischer Garten, le Bergzoo, le Planetarium Halle, la Kunst- und Naturalienkammer, le Robertinum, la Gedenkstätte « Roter Ochse » et les mémoriaux de la ville."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire, de musées et de cultures culinaires variées, qui aime alterner découvertes culturelles et moments de flânerie.",
+ "date": "2026-12-18T20:20:07Z",
+ "modele": "claude-haiku-5-5"
+}
