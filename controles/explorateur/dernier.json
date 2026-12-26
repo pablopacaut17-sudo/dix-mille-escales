@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-26T17:50:22Z",
+ "date": "2026-12-26T22:21:20Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 254,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,14 +15,14 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "cancun-mx",
-  "koln-de",
-  "toronto-ca",
-  "rabat-ma",
-  "reigate-gb",
-  "blackfoot-us",
-  "darwin-au",
-  "strathfieldsaye-au"
+  "santiago-de-tolu-co",
+  "auckland-nz",
+  "san-felipe-ve",
+  "edmonton-ca",
+  "pearland-us",
+  "cartagena-es",
+  "el-hed-dz",
+  "la-paz-bo"
  ],
  "problemes": [
   {
@@ -34,50 +34,62 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Köln (Allemagne, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 195 px : a (484 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Santiago de Tolú (Colombie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Rabat (Maroc, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 164 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "San Felipe (Venezuela, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 194 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Reigate (Royaume-Uni, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 188 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Edmonton (Canada, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 174 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Blackfoot (États-Unis, petite) [téléphone]",
+   "ou": "Pearland (États-Unis, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Darwin (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Cartagena (Espagne, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 183 px : a (493 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Strathfieldsaye (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "el hed (Algérie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 60 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "La Paz (Bolivie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 164 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Bouton qui ne fait rien",
+   "ou": "Mon carnet [ordinateur]",
+   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 6,
-  "a_surveiller": 2
+  "a_corriger": 7,
+  "a_surveiller": 3
  }
 }
