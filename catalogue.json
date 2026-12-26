@@ -38,10 +38,10 @@
    "titre": "Prévisions météo à 7 jours des villes",
    "source": "Open-Meteo, CC BY 4.0",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-25",
-   "jours": 10,
+   "dernier": "2026-12-26",
+   "jours": 11,
    "cles": 3109,
-   "octets": 1634398,
+   "octets": 1798933,
    "rythme": "jour",
    "par_pays": false
   },
@@ -203,10 +203,10 @@
    "titre": "Lieux et événements DATAtourisme (France)",
    "source": "DATAtourisme, Licence Ouverte 2.0",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-25",
-   "jours": 10,
+   "dernier": "2026-12-26",
+   "jours": 11,
    "cles": 2108,
-   "octets": 24667984,
+   "octets": 27225928,
    "rythme": "jour",
    "par_pays": false
   },
@@ -291,10 +291,10 @@
    "titre": "Textes rédigés du guide",
    "source": "Dix Mille Escales",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-25",
-   "jours": 8,
+   "dernier": "2026-12-26",
+   "jours": 9,
    "cles": 28879,
-   "octets": 49610463,
+   "octets": 49661860,
    "rythme": "jour",
    "par_pays": false
   },
@@ -313,10 +313,10 @@
    "titre": "Journaux des robots (ce que chaque robot a fait)",
    "source": "Dix Mille Escales",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-25",
-   "jours": 10,
+   "dernier": "2026-12-26",
+   "jours": 11,
    "cles": 55,
-   "octets": 178712,
+   "octets": 196728,
    "rythme": "jour",
    "par_pays": false
   },
@@ -354,5 +354,5 @@
    "par_pays": true
   }
  },
- "maj": "2026-12-25"
+ "maj": "2026-12-26"
 }
