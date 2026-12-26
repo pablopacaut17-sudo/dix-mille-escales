@@ -1,29 +1,66 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-26T10:57:16Z",
+ "date": "2026-12-26T16:08:37Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "sydney-au",
-  "madrid-co",
-  "martins-ferry-us",
-  "elbasan-al",
-  "north-shore-nz",
-  "toliara-mg",
-  "jacksonville-us",
-  "kosamba-in",
-  "odia-ci",
-  "bogota-co"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "port-moresby-pg",
+  "mount-vernon-triangle-us",
+  "tweed-heads-west-au",
+  "araripe-br",
+  "talca-cl",
+  "brisbane-au",
+  "suez-eg",
+  "koln-de",
+  "caracas-ve",
+  "jinshan-cn"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "« Que faire en 2 jours à Mount Vernon Triangle ? » → « Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32,37 km² · construction : 1756 · ouverture : 1757 · architecte : George Wa »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "« Que visiter en 3 jours à Mount Vernon Triangle ? » → « Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32,37 km² · construction : 1756 · ouverture : 1757 · architecte : George Wa »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Météo sans température",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "« Quel temps fait-il à Mount Vernon Triangle en juin ? » → « Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32,37 km² · construction : 1756 · ouverture : 1757 · architecte : George Wa »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : langue",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "« Quelle langue parle-t-on à Mount Vernon Triangle ? » devrait citer anglais → « Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32,37 km² · construction : 1756 · ouverture : 1757 · architecte : George Wa »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "« Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32,37 km² · construction : 1756 · ouverture : 1757 · architecte : George Wa »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : distance depuis Paris",
+   "ou": "Mount Vernon Triangle (États-Unis, petite)",
+   "detail": "à vol d'oiseau ≈ 6 164 km  réponse [37.0] → « Mount Vernon Photo : Wikimedia Commons (auteur et licence) Mount Vernon : superficie 32 37 km² · construction : 1756 · ouverture : 1757 · ar »"
+  }
+ ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 0,
-  "a_surveiller": 0
+  "grave": 1,
+  "a_corriger": 2,
+  "a_surveiller": 3
  }
 }
