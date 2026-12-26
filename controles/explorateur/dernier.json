@@ -1,7 +1,7 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-26T01:39:53Z",
+ "date": "2026-12-26T09:37:50Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
@@ -11,67 +11,43 @@
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 110,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "dongcun-cn",
-  "aracatuba-br",
-  "abobo-ci",
-  "dabou-ci",
-  "barcelone-es",
-  "trignac-fr",
-  "coligny-za",
-  "leon-de-los-aldama-mx"
+  "cairns-au",
+  "melbourne-au",
+  "belley-fr",
+  "rome-it",
+  "clayton-south-au",
+  "ban-xeno-la",
+  "stockton-us",
+  "montevideo-uy"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "503 https://pablopacaut17-sudo.github.io/dme-donnees/villes/bangkok-th/donnees.json.gz"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Cairns (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Dongcun (Chine, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Belley (France, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 168 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Araçatuba (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (569 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Clayton South (Australie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Trignac (France, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 168 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Coligny (Afrique du Sud, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 244 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "León de los Aldama (Mexique, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Stockton (États-Unis, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -83,7 +59,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 6,
-  "a_surveiller": 3
+  "a_corriger": 4,
+  "a_surveiller": 1
  }
 }
