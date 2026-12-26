@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-26T02:19:07Z",
+ "date": "2026-12-26T09:37:28Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "kumasi-gh",
-  "zhu-cheng-city-cn",
-  "recani-ma",
-  "bilmak-ua",
-  "agartala-in",
-  "limerick-us",
-  "tekkalakote-in",
-  "wellington-nz",
-  "blenheim-nz",
-  "porto-alegre-br"
+  "prague-cz",
+  "rome-it",
+  "canberra-au",
+  "adelaide-au",
+  "belley-fr",
+  "budapest-hu",
+  "clayton-south-au",
+  "ban-xeno-la",
+  "stockton-us",
+  "montevideo-uy",
+  "penha-br",
+  "as-sawani-ly"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Montevideo (Uruguay, grande)",
+   "detail": "la fiche donne MVD Carrasco General Cesáreo L. Berisso International Airport → « Montevideo · Uruguay 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Aut »"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
