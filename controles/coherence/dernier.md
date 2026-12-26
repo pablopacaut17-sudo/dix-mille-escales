@@ -1,15 +1,10 @@
-# Cohérence des données — 25/12/2026 21:40 UTC
+# Cohérence des données — 26/12/2026 06:47 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8408 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7602 distances de lieux.
 
-Villes contrôlées : leninsk-kuznetsky-ru, changzhi-cn, cordoba-ar, fort-worth-us, darwin-au, agano-jp, haymarket-au, villa-hills-us, khenichet-sur-ouerrha-ma, sydney-au, guarenas-ve, las-vegas-ve, yelahanka-in, ibadan-ng, kiev-ua, villa-nueva-gt, kaya-bf, murten-morat-ch, kielce-pl, kaohsiung-tw, porto-alegre-br, montreal-ca, manukau-city-nz, visnagar-in, ascot-au, germantown-us-5254218, mayuge-ug, brisbane-au, manacapuru-br, sao-miguel-arcanjo-br, jerusalem-il, ilorin-ng, moscou-ru, rosemontla-petite-patrie-ca, gweru-zw, dankov-ru, kyivskyi-ua, baoshan-cn, sao-paulo-br, puebla-mx, bendigo-au, yanggu-kr, lae-pg, miramar-cr, pearston-za, melbourne-au, dosquebradas-co, quiruvilca-pe, salatiga-id, addis-abeba-et, londres-gb, yautepec-mx, caala-ao, davydiv-ua, kalisz-pl, sanaa-ye, caracas-ve, zapopan-mx, townsville-au, wangmo-cn, redwood-park-au, beach-park-us, dzodze-gh, auckland-nz, araraquara-br, gamarra-co, gujrat-pk, mombasa-ke, birmingham-gb, detroit-us, mohammedia-ma, bernareggio-it, tychy-pl, almaty-kz, asuncion-py, chicago-us, central-coast-au, andarak-kg, south-coogee-au, ahwatukee-foothills-us …
+Villes contrôlées : muar-my, maceio-br, melbourne-au, tarime-tz, nizhniy-novgorod-ru, port-au-prince-ht, senador-canedo-br, north-shore-nz, macclesfield-gb, metlili-chaamba-dz, glendale-heights-us, saginomiya-jp, pikine-sn, zhongwei-cn, kingsgrove-au, juan-diaz-pa, luhansk-ua, laje-do-muriae-br, catbalogan-ph, bogota-co, brisbane-au, ramiros-ao, samara-ru, ottawa-ca, vila-jacui-br, tauranga-nz, pithiviers-fr, oued-el-abtal-dz, colomba-gt, silat-al-harithiyah-ps, durban-za, guigang-cn, faaa-pf, fremont-us, prokopyevsk-ru, coroata-br, cavite-city-ph, rio-de-janeiro-br, auckland-nz, akhmim-eg, volgograd-ru, zapopan-mx, araras-br, canberra-au, verl-de, guemar-dz, klahanie-us, yoichi-jp, kinshasa-cd, tabriz-ir, poindimie-nc, tepic-mx, solikamsk-ru, caxambu-br, dhule-in, brasilia-br, sydney-au, man-ci, chelyabinsk-ru, mexicali-mx, jose-c-paz-ar, central-coast-au, scorze-it, maile-za, new-hamburg-ca, kampung-tanah-jambu-bn, khartoum-sd, kalyan-in, mount-maunganui-nz, leogane-ht, paris-12e-arrondissement-fr, sao-jose-do-rio-pardo-br, zhenzhou-cn, fortaleza-br, adelaide-au, ijebu-igbo-ng, rome-it, san-antonio-us, lander-ve, toowoomba-au …
 
-## 🟠 À corriger (1)
-
-### Texte suspect dans les données (1)
-- **Almaty (KZ, almaty-kz)** : complet.guide.aller : gabarit non rempli ({{ … }}) — « ormation sur les vols). (dernière mise à jour : août 2018) {{Tableau des destinations | Aeroflot. (dernière mise à jour : »
-
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,8 +15,15 @@ Villes contrôlées : leninsk-kuznetsky-ru, changzhi-cn, cordoba-ar, fort-worth-
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
+### Adresse d'une autre ville (code postal d'un autre département) (2)
+- **Paris 12e Arrondissement (FR, paris-12e-arrondissement-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris 12e Arrondissement (FR, paris-12e-arrondissement-fr)** : faire « (double) Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **Detroit (US, detroit-us)** : « Entre parcs, jardins et îles au fil de la rivière, la ville se découvre surtout à pied et à vélo, au rythme de ses quartiers. Ses musées, ses galeries et ses ég… »
+- **Heshan (CN, heshan-cn)** : « Les lieux réunis dans ces faits associent parcs urbains, monuments commémoratifs, musées et un site archéologique. Ce sont des étapes à enchaîner au fil des pla… »
+
+### Texte qui ne cite pas la ville (1)
+- **Abū Tīj (EG, abu-tij-eg)** : resume : « Aboutig (Pashenâ, Pȝšnˁ en ancien égyptien) est une ancienne cité du 10e nome de Haute-Égypte, le nome du Cobra. La ville est située à 350 k… »
 
 ## Notes
 
