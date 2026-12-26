@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 26/12/2026 09:37 UTC
+# Questions-réponses par ville — 26/12/2026 10:57 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : prague-cz, rome-it, canberra-au, adelaide-au, belley-fr, budapest-hu, clayton-south-au, ban-xeno-la, stockton-us, montevideo-uy, penha-br, as-sawani-ly
+Villes contrôlées : prague-cz, rome-it, sydney-au, madrid-co, martins-ferry-us, elbasan-al, north-shore-nz, toliara-mg, jacksonville-us, kosamba-in, odia-ci, bogota-co
 
-## 🟠 À corriger (1)
-
-### Réponse fausse : aéroport (1)
-- **Montevideo (Uruguay, grande)** : la fiche donne MVD Carrasco General Cesáreo L. Berisso International Airport → « Montevideo · Uruguay 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Aut »
+✅ Aucun problème trouvé.
 
 ## Notes
 
