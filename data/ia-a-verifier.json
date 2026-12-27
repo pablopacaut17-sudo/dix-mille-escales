@@ -573,10 +573,115 @@
    "q": "Faut-il laisser un pourboire à Odia ?",
    "slug": "odia-ci",
    "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Tweed Heads West ?",
+   "slug": "tweed-heads-west-au",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Brisbane ?",
+   "slug": "brisbane-au",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Nizhniy Novgorod ?",
+   "slug": "nizhniy-novgorod-ru",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Dili ?",
+   "slug": "dili-tl",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Gamboula ?",
+   "slug": "gamboula-cf",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Nagpur ?",
+   "slug": "nagpur-in",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Rasrā ?",
+   "slug": "rasra-in",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Perth ?",
+   "slug": "perth-au",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Est-ce que Edmonton est une ville sûre ?",
+   "slug": "edmonton-ca",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Edmonton ?",
+   "slug": "edmonton-ca",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à el hed ?",
+   "slug": "el-hed-dz",
+   "d": "2026-12-26"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Melbourne ?",
+   "slug": "melbourne-au",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Thaton ?",
+   "slug": "thaton-mm",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Alger ?",
+   "slug": "alger-dz",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Allāpalli ?",
+   "slug": "allapalli-in",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Hobart ?",
+   "slug": "hobart-au",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Toowoomba ?",
+   "slug": "toowoomba-au",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Freetown ?",
+   "slug": "freetown-sl",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Nieuw Nickerie ?",
+   "slug": "nieuw-nickerie-sr",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Chelyabinsk ?",
+   "slug": "chelyabinsk-ru",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "Faut-il laisser un pourboire à Bukavu ?",
+   "slug": "bukavu-cd",
+   "d": "2026-12-27"
   }
  ],
  "signalements": [],
- "maj": "2026-12-26T13:27:24Z",
+ "maj": "2026-12-27T13:38:38Z",
  "sans_reponse_traites": [
   [
    "",
