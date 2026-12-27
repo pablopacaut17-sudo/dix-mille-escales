@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-26T22:46:35Z",
+ "date": "2026-12-27T05:06:09Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "santiago-de-tolu-co",
-  "perth-au",
-  "san-felipe-ve",
-  "edmonton-ca",
-  "pearland-us",
-  "cartagena-es",
-  "el-hed-dz",
-  "manaus-br",
-  "qianjiang-cn-8408334",
-  "villa-juarez-mx"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "melbourne-au",
+  "cumana-ve",
+  "biaystok-pl",
+  "thaton-mm",
+  "alger-dz",
+  "tapachula-mx",
+  "allapalli-in",
+  "maracaibo-ve",
+  "hobart-au",
+  "mirassol-d-oeste-br"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Pas de réponse",
+   "ou": "Mirassol d'Oeste (Brésil, petite)",
+   "detail": "« Que faire en 1 jour à Mirassol d'Oeste ? » : rien"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
