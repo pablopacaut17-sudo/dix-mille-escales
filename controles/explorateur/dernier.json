@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-27T11:59:50Z",
+ "date": "2026-12-27T13:53:52Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 251,
+  "sections repliables ouvertes": 10,
+  "boutons touchés": 249,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "liuzhou-cn",
-  "ecatepec-de-morelos-mx",
-  "taihe-cn-8399047",
-  "nieuw-nickerie-sr",
-  "minsk-by",
-  "diadema-br",
-  "rugao-cn",
-  "townsville-au"
+  "north-bondi-au",
+  "brisbane-au",
+  "matuga-ke",
+  "mustafabad-pk",
+  "volgodonsk-ru",
+  "ksieze-pl",
+  "newcastle-au",
+  "asuncion-py"
  ],
  "problemes": [
   {
@@ -34,50 +34,26 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Liuzhou (Chine, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "North Bondi (Australie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Ecatepec de Morelos (Mexique, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Brisbane (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Taihe (Chine, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Mustafabad (Pakistan, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Nieuw Nickerie (Suriname, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 14 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Minsk (Biélorussie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 270 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Diadema (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (402 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Rugao (Chine, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Townsville (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (459 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Newcastle (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (545 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -89,7 +65,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 8,
+  "a_corriger": 4,
   "a_surveiller": 2
  }
 }
