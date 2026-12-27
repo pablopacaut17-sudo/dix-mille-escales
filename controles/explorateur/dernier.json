@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-27T13:53:52Z",
+ "date": "2026-12-27T19:58:45Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 249,
+  "sections repliables ouvertes": 8,
+  "boutons touchés": 250,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 110,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "north-bondi-au",
-  "brisbane-au",
-  "matuga-ke",
-  "mustafabad-pk",
-  "volgodonsk-ru",
-  "ksieze-pl",
-  "newcastle-au",
-  "asuncion-py"
+  "los-ranchos-de-albuquerque-us",
+  "shashamane-et",
+  "quito-ec",
+  "xuchang-cn",
+  "lexington-fayette-us",
+  "sydney-au",
+  "judian-cn",
+  "geelong-au"
  ],
  "problemes": [
   {
@@ -34,26 +34,44 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "North Bondi (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Los Ranchos de Albuquerque (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Brisbane (Australie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Shashamane (Éthiopie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 72 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Mustafabad (Pakistan, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Quito (Équateur, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 255 px : a (470 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Newcastle (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (545 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Xuchang (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Lexington-Fayette (États-Unis, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (492 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Judian (Chine, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Geelong (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (412 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -65,7 +83,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
+  "a_corriger": 7,
   "a_surveiller": 2
  }
 }
