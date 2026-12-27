@@ -1,13 +1,13 @@
-# Questions-réponses par ville — 27/12/2026 11:59 UTC
+# Questions-réponses par ville — 27/12/2026 14:30 UTC
 
-Durée : 11 min. Vérifié : 420 questions posées.
+Durée : 12 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : prague-cz, rome-it, liuzhou-cn, dallas-us, taihe-cn-8399047, nieuw-nickerie-sr, chelyabinsk-ru, guaianases-br, rugao-cn, tauranga-nz, hortaleza-es, bukavu-cd
+Villes contrôlées : barcelone-es, istanbul-tr, recife-br, kazan-ru, rabat-ma, sabara-br, brentwood-estates-us, prestonpans-gb, gejiu-cn, inglewood-us, hirnytskyi-ua, germiston-za
 
 ## 🟠 À corriger (1)
 
-### Météo sans température (1)
-- **Dallas (États-Unis, grande)** : « Quel temps fait-il à Dallas en juillet ? » → « Dallas · États-Unis Le Bon Temps · Pâtisserie Adresse : Main Street 2932, 75226 Horaires (OpenStreetMap, à vérifier) : lun.-mar. fermé ; mer.-jeu. 10 h-18 h ; v »
+### Pas de réponse (1)
+- **Germiston (Afrique du Sud, moyenne)** : « Que faire en 1 jour à Germiston ? » : rien
 
 ## Notes
 
