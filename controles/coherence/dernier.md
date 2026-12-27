@@ -1,8 +1,8 @@
-# Cohérence des données — 27/12/2026 00:10 UTC
+# Cohérence des données — 27/12/2026 06:40 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8357 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8220 distances de lieux.
 
-Villes contrôlées : dera-murad-jamali-pk, hockenheim-de, minsk-by, novyye-cheremushki-ru, mandurah-au, adelaide-au, sohag-eg, sapporo-jp, serrania-br, antananarivo-mg, dogubayazt-tr, south-berwick-us, brusque-br, busia-ug, bogota-co, bankstown-au, puebla-mx, chiquimula-gt, bukit-rahman-putra-my, aleksandrovskoye-ru-1511846, moscou-ru, cheboksary-ru, dili-tl, melbourne-au, damietta-eg, karachi-pk, rivera-co, omdurman-sd, mankera-pk, north-reading-us, sao-vicente-br, antsohimbondrona-mg, montevideo-uy, tilomar-tl, ecatepec-de-morelos-mx, centennial-us, putatan-ph, saint-antoine-fr, bucarest-ro, dos-hermanas-es, townsville-au, auckland-nz, nampula-mz, guilin-cn, morro-da-fumaca-br, casablanca-ma, kakosi-in, ives-estates-us, mossoro-br, buhesi-ug, medellin-co, delahey-au, tijuana-mx, newark-us, hindaun-in, gulkevichi-ru, berlin-de, dundee-gb, wellington-nz, perth-au, kikwit-cd, seoul-kr, bataypora-br, brazzaville-cg, tono-jp, montvale-us, sao-lucas-br, kaloleni-ke, rio-de-janeiro-br, newport-au, santiago-de-queretaro-mx, coatzacoalcos-mx, shahre-jadide-andisheh-ir, barrosas-pt, voronezh-ru, reggio-nell-emilia-it, ballarat-au, brisbane-au, mansa-zm, delhi-in …
+Villes contrôlées : magangue-co, hebron-ps, cromwell-nz, nizhniy-novgorod-ru, werneuchen-de, kingston-jm, isogo-jp, gold-coast-au, fort-pierce-us, quito-ec, saint-denis-re, maiyama-ng, sao-jose-de-mipibu-br, port-harcourt-ng, bien-hoa-vn, jacksonville-us, geneve-ch, perth-au, puerto-cabello-ve, guna-in, claremont-au-2171476, saint-petersbourg-ru, divnogorsk-ru, greensboro-us, khalis-iq, port-moresby-pg, the-trails-of-frisco-us, brasilia-br, malabo-gq, el-ksour-tn, capanema-br-3467400, ilorin-ng, rangpur-bd, chicago-us, norilsk-ru, adelaide-au, los-rastrojos-ve, suginami-jp, mount-gambier-au, bruxelles-be, colditz-de, new-haven-us, damonojodi-in, logan-city-au, myers-corner-us, cordoba-ar, hoima-ug, mirleft-ma, quibor-ve, sokoto-ng, can-tho-vn, manhattan-us, pitesti-ro, auckland-nz, sao-jose-do-rio-preto-br, nagercoil-in, gordon-au-8348660, londres-gb, la-trinitat-nova-es, san-bernardino-us, ipsala-tr, dunedin-nz, cedar-valley-ca, sao-paulo-br, al-ashir-min-ramadan-eg, manfla-ci, nhandeara-br, addis-abeba-et, kyoto-jp, philadelphie-us, legnica-pl, sydney-au, bairro-da-penha-br, tsuen-wan-hk, coorparoo-au, omsk-ru, kybalchych-ua, high-point-us, srirampuram-in, toowoomba-au …
 
 ## 🟡 À surveiller (11)
 
@@ -15,13 +15,13 @@ Villes contrôlées : dera-murad-jamali-pk, hockenheim-de, minsk-by, novyye-cher
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (3)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+### Texte qui ne cite pas la ville (3)
+- **Al ‘Āshir min Ramaḑān (EG, al-ashir-min-ramadan-eg)** : resume : « La Ville du 10 de Ramadan est une ville nouvelle du Grand Caire qui fait partie des banlieues est du Caire. Le nom de la ville fait référenc… »
+- **New Cairo (EG, new-cairo-eg)** : resume : « Le Nouveau Caire est une ville nouvelle située à proximité du Caire, capitale de l'Égypte, et à 15 kilomètres de Maadi. Elle est située prin… »
+- **Mengmao (CN, mengmao-cn)** : resume : « Ruili (瑞丽 ; pinyin : Ruìlì) est une ville de Chine située dans la province du Yunnan et frontalière de la Birmanie. C'est une ville-district… »
 
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **Novozavodskyi (UA, novozavodskyi-ua)** : « Fondée le 3 janvier 1974 et peuplée d'environ 179 600 habitants, cette ville réunit églises, musées et mémoriaux sur un parcours qu'on peut suivre à pied. Les p… »
+- **Suginami (JP, suginami-jp)** : « Les lieux recensés dans ces faits forment une ville de parcs, de belvédères et de mémoriaux, à parcourir à un rythme tranquille. Entre sites historiques, points… »
 
 ## Notes
 
