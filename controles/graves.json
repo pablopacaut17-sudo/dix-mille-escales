@@ -11,8 +11,15 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-27T05:06:09Z",
-   "graves": [],
+   "date": "2026-12-27T07:08:50Z",
+   "graves": [
+    {
+     "gravite": "grave",
+     "categorie": "Réponse fausse : monnaie",
+     "ou": "San José de Feliciano (Argentine, petite)",
+     "detail": "« Quelle monnaie utilise-t-on à San José de Feliciano ? » devrait citer ARS (peso argentin) → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+    }
+   ],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -21,6 +28,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/explorateur/dernier.md"
   }
  },
- "date": "2026-12-27T06:40:41Z",
- "nb_graves": 0
+ "date": "2026-12-27T07:08:50Z",
+ "nb_graves": 1
 }

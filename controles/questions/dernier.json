@@ -1,36 +1,72 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-27T05:06:09Z",
+ "date": "2026-12-27T07:08:50Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "melbourne-au",
-  "cumana-ve",
-  "biaystok-pl",
-  "thaton-mm",
-  "alger-dz",
-  "tapachula-mx",
-  "allapalli-in",
-  "maracaibo-ve",
-  "hobart-au",
-  "mirassol-d-oeste-br"
+  "londres-gb",
+  "paris-fr",
+  "villeurbanne-fr",
+  "iztapalapa-mx",
+  "toowoomba-au",
+  "beecher-us",
+  "baoshan-cn",
+  "bauru-br",
+  "auckland-nz",
+  "nadi-fj",
+  "freetown-sl",
+  "san-jose-de-feliciano-ar"
  ],
  "problemes": [
   {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Que faire en 2 jours à San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Que visiter en 3 jours à San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
    "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Mirassol d'Oeste (Brésil, petite)",
-   "detail": "« Que faire en 1 jour à Mirassol d'Oeste ? » : rien"
+   "categorie": "Météo sans température",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Quel temps fait-il à San José de Feliciano en juillet ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Quelle monnaie utilise-t-on à San José de Feliciano ? » devrait citer ARS (peso argentin) → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : langue",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Quelle langue parle-t-on à San José de Feliciano ? » devrait citer espagnol → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Distance sans kilomètres",
+   "ou": "San José de Feliciano (Argentine, petite)",
+   "detail": "« Quelle distance entre Paris et San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 1,
-  "a_surveiller": 0
+  "grave": 1,
+  "a_corriger": 3,
+  "a_surveiller": 3
  }
 }
