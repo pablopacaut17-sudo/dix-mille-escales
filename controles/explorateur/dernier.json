@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-26T22:21:20Z",
+ "date": "2026-12-27T05:06:21Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 253,
+  "sections repliables ouvertes": 10,
+  "boutons touchés": 249,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "santiago-de-tolu-co",
-  "auckland-nz",
-  "san-felipe-ve",
-  "edmonton-ca",
-  "pearland-us",
-  "cartagena-es",
-  "el-hed-dz",
-  "la-paz-bo"
+  "adelaide-au",
+  "cumana-ve",
+  "biaystok-pl",
+  "thaton-mm",
+  "alger-dz",
+  "tapachula-mx",
+  "allapalli-in",
+  "salvador-br"
  ],
  "problemes": [
   {
@@ -34,62 +34,44 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Santiago de Tolú (Colombie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Adelaide (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (449 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "San Felipe (Venezuela, moyenne) [téléphone]",
+   "ou": "Cumaná (Venezuela, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 194 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Edmonton (Canada, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 174 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Alger (Algérie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 235 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Pearland (États-Unis, moyenne) [téléphone]",
+   "ou": "Tapachula de Córdova y Ordóñez (Mexique, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : a (414 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Salvador (Brésil, grande) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Cartagena (Espagne, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 183 px : a (493 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "el hed (Algérie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 60 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "La Paz (Bolivie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 164 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 7,
-  "a_surveiller": 3
+  "a_corriger": 5,
+  "a_surveiller": 2
  }
 }
