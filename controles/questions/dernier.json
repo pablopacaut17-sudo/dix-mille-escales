@@ -1,72 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-27T07:08:50Z",
+ "date": "2026-12-27T11:59:53Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "villeurbanne-fr",
-  "iztapalapa-mx",
-  "toowoomba-au",
-  "beecher-us",
-  "baoshan-cn",
-  "bauru-br",
-  "auckland-nz",
-  "nadi-fj",
-  "freetown-sl",
-  "san-jose-de-feliciano-ar"
+  "prague-cz",
+  "rome-it",
+  "liuzhou-cn",
+  "dallas-us",
+  "taihe-cn-8399047",
+  "nieuw-nickerie-sr",
+  "chelyabinsk-ru",
+  "guaianases-br",
+  "rugao-cn",
+  "tauranga-nz",
+  "hortaleza-es",
+  "bukavu-cd"
  ],
  "problemes": [
   {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Que faire en 2 jours à San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Que visiter en 3 jours à San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
    "gravite": "a_corriger",
    "categorie": "Météo sans température",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Quel temps fait-il à San José de Feliciano en juillet ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Quelle monnaie utilise-t-on à San José de Feliciano ? » devrait citer ARS (peso argentin) → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Quelle langue parle-t-on à San José de Feliciano ? » devrait citer espagnol → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "« Quand partir » sans mois",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Distance sans kilomètres",
-   "ou": "San José de Feliciano (Argentine, petite)",
-   "detail": "« Quelle distance entre Paris et San José de Feliciano ? » → « Bagong Sikat San Jose : fréquentation : 37 712 voyageurs par an (2022). Ouvrir la fiche de Bagong Sikat · Article Wikipédia D’après Wikidata et Wikipédia. Pas l »"
+   "ou": "Dallas (États-Unis, grande)",
+   "detail": "« Quel temps fait-il à Dallas en juillet ? » → « Dallas · États-Unis Le Bon Temps · Pâtisserie Adresse : Main Street 2932, 75226 Horaires (OpenStreetMap, à vérifier) : lun.-mar. fermé ; mer.-jeu. 10 h-18 h ; v »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 1,
-  "a_corriger": 3,
-  "a_surveiller": 3
+  "grave": 0,
+  "a_corriger": 1,
+  "a_surveiller": 0
  }
 }
