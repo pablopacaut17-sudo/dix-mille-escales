@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-27T14:30:45Z",
+ "date": "2026-12-27T20:38:55Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "recife-br",
-  "kazan-ru",
-  "rabat-ma",
-  "sabara-br",
-  "brentwood-estates-us",
-  "prestonpans-gb",
-  "gejiu-cn",
-  "inglewood-us",
-  "hirnytskyi-ua",
-  "germiston-za"
+  "londres-gb",
+  "paris-fr",
+  "belem-br",
+  "acari-br-3408360",
+  "brisbane-au",
+  "tahmoor-au",
+  "college-place-us",
+  "virginia-beach-us",
+  "batu-id",
+  "tianshui-cn",
+  "dunedin-nz",
+  "bournemouth-gb"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Germiston (Afrique du Sud, moyenne)",
-   "detail": "« Que faire en 1 jour à Germiston ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }

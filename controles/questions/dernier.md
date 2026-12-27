@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 27/12/2026 14:30 UTC
+# Questions-réponses par ville — 27/12/2026 20:38 UTC
 
-Durée : 12 min. Vérifié : 420 questions posées.
+Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, recife-br, kazan-ru, rabat-ma, sabara-br, brentwood-estates-us, prestonpans-gb, gejiu-cn, inglewood-us, hirnytskyi-ua, germiston-za
+Villes contrôlées : londres-gb, paris-fr, belem-br, acari-br-3408360, brisbane-au, tahmoor-au, college-place-us, virginia-beach-us, batu-id, tianshui-cn, dunedin-nz, bournemouth-gb
 
-## 🟠 À corriger (1)
-
-### Pas de réponse (1)
-- **Germiston (Afrique du Sud, moyenne)** : « Que faire en 1 jour à Germiston ? » : rien
+✅ Aucun problème trouvé.
 
 ## Notes
 
