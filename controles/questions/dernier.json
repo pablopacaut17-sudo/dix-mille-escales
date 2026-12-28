@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-28T21:04:46Z",
+ "date": "2026-12-28T23:21:18Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "prague-cz",
   "rome-it",
-  "santa-barbara-d-oeste-br",
-  "bendigo-au",
-  "badessa-et",
-  "rensselaer-us-4925311",
-  "papatoetoe-nz",
-  "leon-de-los-aldama-mx",
-  "santa-catarina-mx",
-  "ghaziabad-in",
-  "asuncion-py",
-  "kharkiv-ua"
+  "mit-ghamr-eg",
+  "dordrecht-nl",
+  "pikine-sn",
+  "novosibirsk-ru",
+  "luancheng-cn",
+  "hayward-us",
+  "wenzhou-cn",
+  "korba-tn",
+  "berkeley-au",
+  "fort-worth-us"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Pas de réponse",
+   "ou": "Fort Worth (États-Unis, grande)",
+   "detail": "« Que faire en 1 jour à Fort Worth ? » : rien"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
