@@ -1,10 +1,10 @@
-# Cohérence des données — 27/12/2026 21:08 UTC
+# Cohérence des données — 28/12/2026 07:31 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7924 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8119 distances de lieux.
 
-Villes contrôlées : ciudad-nezahualcoyotl-mx, cubatao-br, melbourne-au, curillo-co, jakarta-id, kaliakair-bd, tazirbu-ly, sunshine-coast-au, antunez-morelos-mx, inda-silase-et, londres-gb, orel-ru, savannah-us, baljurashi-sa, montevideo-uy, santana-pt, vaitoare-pf, alger-dz, iztapalapa-mx, capao-redondo-br, perth-au, valdivia-co, xuchang-cn, malkajgiri-in, mahenge-tz, geelong-au, ferndale-us, mutare-zw, madrid-es, rotterdam-nl, santa-catarina-mx, keirao-bitra-in, campinas-br, procida-it, new-farm-au, onitsha-ng, manhattan-us, chapeco-br, sydney-au, bom-jardim-br, qingpu-cn, chiang-mai-th, livingstonia-mw, newcastle-au, laventille-tt, baidoa-so, novosibirsk-ru, oxford-gb, san-jose-us, edakkode-in, arequipa-pe, fiesso-it, greymouth-nz, nouakchott-mr, montreal-ca, santana-br-3391360, adelaide-au, nova-veneza-br, alep-sy, hondlon-cn, sebikhotane-sn, logan-city-au, mount-carmel-us-5202114, gombe-ng, volgograd-ru, espoo-fi, washington-heights-us, ponduru-in, recife-br, warlingham-gb, tamuning-tumon-harmon-village-gu, kisangani-cd, phoenix-us, ciudad-ojeda-ve, brisbane-au, itatiaiucu-br, fuzhou-cn, dinaig-ph, kindamba-cg, hobart-au …
+Villes contrôlées : guxian-cn, west-bloomfield-township-us, tacna-pe, hobart-au, luzhou-cn, birmingham-us, smolyanskyi-ua, luohu-district-cn, gustavo-adolfo-madero-mx, beira-mz, sydney-au, oslo-no, west-end-au, lima-pe, elele-ng, lusaka-zm, limache-cl, verano-brianza-it, kishanpur-in, san-lorenzo-pr, cabo-de-santo-agostinho-br, toowoomba-au, tirmiz-uz, stockton-us, wabrzych-pl, minhang-cn, houston-us, somaroboro-za, adelaide-au, yekaterinburg-ru, stawell-au, caracas-ve, oulad-teima-ma, alexandrie-eg, motupe-pe, massa-marittima-it, heqian-cn, chinatown-ca, castanhal-br, north-shore-nz, ahar-ir, toledo-us, yaroslavl-ru, jamshedpur-in, iztapalapa-mx, tajura-ly, auckland-nz, prague-cz, newtown-nz, guarulhos-br, phatsima-za, shubra-al-khaymah-eg, sao-miguel-de-taipu-br, weiskirchen-de, palompon-ph, shepherdsville-us, santo-antonio-de-jesus-br, port-moresby-pg, marawi-city-ph, olathe-us, sibiu-ro, xinyi-cn-1812057, the-bronx-us, bishoftu-et, perth-au, munich-de, hillcrest-au, porto-alegre-br, ankazondandy-mg, kakamega-ke, governador-jorge-teixeira-br, villeneuve-le-roi-fr, khaira-in, kincardine-ca, alto-barinas-ve, wollongong-au, narsingdi-bd, hillsboro-us, high-wycombe-gb, suwon-kr …
 
-## 🟡 À surveiller (12)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,16 +15,8 @@ Villes contrôlées : ciudad-nezahualcoyotl-mx, cubatao-br, melbourne-au, curill
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (3)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
-
 ### Texte qui ne cite pas la ville (1)
-- **Dinaig (PH, dinaig-ph)** : resume : « Datu Odin Sinsuat est une localité de la province de Maguindanao, aux Philippines. En 2015, elle compte 99 210 habitants.… »
-
-### Accroche rédigée qui ne nomme pas la ville (1)
-- **Dinaig (PH, dinaig-ph)** : « Dans la province de Maguindanao, aux Philippines, cette localité se découvre à son rythme, loin des circuits habituels. Ses lieux de culte, ses restaurants simp… »
+- **New Tafo (GH, new-tafo-gh)** : resume : « Tafo est une ville située dans la région Ashanti au Ghana, près de la capitale régionale Kumasi. En 2012, sa population était de 28 271 habi… »
 
 ## Notes
 
