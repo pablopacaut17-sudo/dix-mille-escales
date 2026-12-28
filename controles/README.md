@@ -6,5 +6,5 @@ Rapports des robots de contrôle (dernier passage de chacun). Historique : un fi
 |---|---|---|---|---|---|
 | Cohérence des données | 2026-12-27 21:08 | 0 | 0 | 12 | [dernier.md](coherence/dernier.md) |
 | Explorateur du site (téléphone et ordinateur) | 2026-12-28 01:37 | 0 | 4 | 2 | [dernier.md](explorateur/dernier.md) |
-| Questions-réponses par ville | 2026-12-27 20:38 | 0 | 0 | 0 | [dernier.md](questions/dernier.md) |
+| Questions-réponses par ville | 2026-12-28 02:07 | 0 | 0 | 0 | [dernier.md](questions/dernier.md) |
 | Vitesse et accessibilité (téléphone) | 2026-12-27 21:31 | 0 | 0 | 0 | [dernier.md](vitesse/dernier.md) |

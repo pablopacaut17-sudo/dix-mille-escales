@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-27T20:38:55Z",
+ "date": "2026-12-28T02:07:13Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "belem-br",
-  "acari-br-3408360",
-  "brisbane-au",
-  "tahmoor-au",
-  "college-place-us",
-  "virginia-beach-us",
-  "batu-id",
-  "tianshui-cn",
-  "dunedin-nz",
-  "bournemouth-gb"
+  "barcelone-es",
+  "istanbul-tr",
+  "adelaide-au",
+  "waterbury-us",
+  "brasilia-br",
+  "oakdale-us-4335796",
+  "lower-hutt-nz",
+  "ufa-ru",
+  "mianyang-cn",
+  "eneas-marques-br",
+  "sennett-estate-sg",
+  "ain-beida-dz"
  ],
  "problemes": [],
  "corrige": [],
