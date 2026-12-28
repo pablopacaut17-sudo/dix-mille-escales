@@ -1,221 +1,65 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-28T21:03:02Z",
+ "date": "2026-12-28T22:55:49Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
-  "boutons touchés": 247,
+  "sections repliables ouvertes": 10,
+  "boutons touchés": 258,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 112,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "santa-barbara-d-oeste-br",
-  "wollongong-au",
-  "badessa-et",
-  "rensselaer-us-4925311",
-  "papatoetoe-nz",
-  "santo-domingo-do",
-  "santa-catarina-mx",
-  "ghaziabad-in"
+  "gyor-hu",
+  "milan-it",
+  "perth-au",
+  "berkeley-us",
+  "hachinohe-jp",
+  "broseley-gb",
+  "porto-alegre-br",
+  "urumqi-cn"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/le-caire-eg/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/le-caire-eg/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/new-york-us/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/sydney-au/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/sydney-au/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/tokyo-jp/donnees.json.gz"
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Santa Bárbara d'Oeste (Brésil, moyenne) [téléphone]",
+   "ou": "Perth (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Berkeley (États-Unis, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Wollongong (Australie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 184 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Wollongong (Australie, moyenne) [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Wollongong (Australie, moyenne) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/wollongong-au/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Wollongong (Australie, moyenne) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/wollongong-au/lieux.json.gz"
+   "ou": "Broseley (Royaume-Uni, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 188 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Badessa (Éthiopie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 72 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Rensselaer (États-Unis, petite) [téléphone]",
+   "ou": "Porto Alegre (Brésil, grande) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Rensselaer (États-Unis, petite) [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Rensselaer (États-Unis, petite) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/rensselaer-us-4925311/donnees.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Papatoetoe (Nouvelle-Zélande, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 181 px : a (398 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Papatoetoe (Nouvelle-Zélande, petite) [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Papatoetoe (Nouvelle-Zélande, petite) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/papatoetoe-nz/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Santo Domingo (République dominicaine, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Santo Domingo (République dominicaine, grande) [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/santo-domingo-do/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Santo Domingo (République dominicaine, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/santo-domingo-do/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Santo Domingo (République dominicaine, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/santo-domingo-do/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Santo Domingo (République dominicaine, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/santo-domingo-do/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Santa Catarina (Mexique, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 180 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/ghaziabad-in/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/ghaziabad-in/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/ghaziabad-in/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/ghaziabad-in/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/ghaziabad-in/donnees.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Ghāziābād (Inde, grande) [téléphone]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/ghaziabad-in/lieux.json.gz"
+   "ou": "Ürümqi (Chine, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -224,40 +68,16 @@
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Badessa (Éthiopie, petite) [ordinateur]",
-   "detail": "Console : Failed to load resource: the server responded with a status of 503 ()"
-  },
-  {
    "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Badessa (Éthiopie, petite) [ordinateur]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/badessa-et/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Badessa (Éthiopie, petite) [ordinateur]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/badessa-et/donnees.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Badessa (Éthiopie, petite) [ordinateur]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/badessa-et/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Badessa (Éthiopie, petite) [ordinateur]",
-   "detail": "503 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace3/villes/badessa-et/donnees.json.gz"
+   "categorie": "Bouton qui ne fait rien",
+   "ou": "Mon carnet [ordinateur]",
+   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 17,
-  "a_surveiller": 21
+  "a_corriger": 5,
+  "a_surveiller": 3
  }
 }
