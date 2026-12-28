@@ -1,19 +1,16 @@
-# Explorateur du site (téléphone et ordinateur) — 27/12/2026 19:58 UTC
+# Explorateur du site (téléphone et ordinateur) — 28/12/2026 01:37 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 250 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 2 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : los-ranchos-de-albuquerque-us, shashamane-et, quito-ec, xuchang-cn, lexington-fayette-us, sydney-au, judian-cn, geelong-au
+Villes contrôlées : pirapozinho-br, kalmiuskyi-ua, kelowna-ca, murewa-zw, ocean-grove-au, kakamega-ke, melbourne-au, osasco-br
 
-## 🟠 À corriger (7)
+## 🟠 À corriger (4)
 
-### Débordement sur téléphone (390 px) (7)
-- **Los Ranchos de Albuquerque (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Shashamane (Éthiopie, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 72 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Quito (Équateur, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 255 px : a (470 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **Xuchang (Chine, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Lexington-Fayette (États-Unis, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (492 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **Judian (Chine, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
-- **Geelong (Australie, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 184 px : a (412 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+### Débordement sur téléphone (390 px) (4)
+- **Pirapozinho (Brésil, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Murewa (Zimbabwe, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 196 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+- **Ocean Grove (Australie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : a (754 px), button.carnet-itin (445 px), a (552 px), button (652 px)
+- **Osasco (Brésil, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
 
 ## 🟡 À surveiller (2)
 
