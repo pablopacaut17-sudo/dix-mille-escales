@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 28/12/2026 02:07 UTC
+# Questions-réponses par ville — 28/12/2026 10:13 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, adelaide-au, waterbury-us, brasilia-br, oakdale-us-4335796, lower-hutt-nz, ufa-ru, mianyang-cn, eneas-marques-br, sennett-estate-sg, ain-beida-dz
+Villes contrôlées : prague-cz, rome-it, mandimba-mz, downside-gb, catacocha-ec, pimpri-in, perth-au, pawtucket-us, bellevue-us, sangod-in, campinas-br, mbuji-mayi-cd
 
 ✅ Aucun problème trouvé.
 

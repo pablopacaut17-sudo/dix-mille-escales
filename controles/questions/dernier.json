@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-28T02:07:13Z",
+ "date": "2026-12-28T10:13:23Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "adelaide-au",
-  "waterbury-us",
-  "brasilia-br",
-  "oakdale-us-4335796",
-  "lower-hutt-nz",
-  "ufa-ru",
-  "mianyang-cn",
-  "eneas-marques-br",
-  "sennett-estate-sg",
-  "ain-beida-dz"
+  "prague-cz",
+  "rome-it",
+  "mandimba-mz",
+  "downside-gb",
+  "catacocha-ec",
+  "pimpri-in",
+  "perth-au",
+  "pawtucket-us",
+  "bellevue-us",
+  "sangod-in",
+  "campinas-br",
+  "mbuji-mayi-cd"
  ],
  "problemes": [],
  "corrige": [],
