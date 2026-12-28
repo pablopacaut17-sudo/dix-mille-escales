@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 28/12/2026 10:13 UTC
+# Questions-réponses par ville — 28/12/2026 13:00 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : prague-cz, rome-it, mandimba-mz, downside-gb, catacocha-ec, pimpri-in, perth-au, pawtucket-us, bellevue-us, sangod-in, campinas-br, mbuji-mayi-cd
+Villes contrôlées : barcelone-es, istanbul-tr, besuki-id, chinatown-us, clontarf-au, hopewell-za, yekaterinburg-ru, ipatinga-br, guayaquil-ec, voznesensk-ua, cairns-au, yamuna-nagar-in
 
 ✅ Aucun problème trouvé.
 
