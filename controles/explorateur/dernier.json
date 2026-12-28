@@ -1,83 +1,89 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-28T10:13:54Z",
+ "date": "2026-12-28T12:20:06Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 0,
-  "boutons touchés": 247,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 248,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 104,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "mandimba-mz",
-  "downside-gb",
-  "catacocha-ec",
-  "pimpri-in",
-  "auckland-nz",
-  "pawtucket-us",
-  "bellevue-us",
-  "sangod-in"
+  "hamilton-nz",
+  "hollywood-us-4158928",
+  "deba-ng",
+  "san-diego-us",
+  "casariche-es",
+  "ogbomoso-ng",
+  "penuelas-pr",
+  "bhilwara-in"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Mandimba (Mozambique, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 42 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Hamilton (Nouvelle-Zélande, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 181 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Downside (Royaume-Uni, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 188 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Catacocha (Équateur, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 255 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Catacocha (Équateur, petite) [téléphone]",
-   "detail": "onglet « Plus » : la page dépasse de 170 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (576 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Pawtucket (États-Unis, petite) [téléphone]",
+   "ou": "Hollywood (États-Unis, moyenne) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Bellevue (États-Unis, moyenne) [téléphone]",
+   "ou": "Deba (Nigeria, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 169 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "San Diego (États-Unis, grande) [téléphone]",
    "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Casariche (Espagne, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 183 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Ogbomoso (Nigeria, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 169 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Peñuelas (Porto Rico, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 31 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Bhilwara (Inde, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 146 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 6,
-  "a_surveiller": 2
+  "a_corriger": 8,
+  "a_surveiller": 1
  }
 }
