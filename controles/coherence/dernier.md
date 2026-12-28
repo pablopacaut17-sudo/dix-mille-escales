@@ -1,10 +1,10 @@
-# Cohérence des données — 28/12/2026 07:31 UTC
+# Cohérence des données — 28/12/2026 19:29 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8119 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7975 distances de lieux.
 
-Villes contrôlées : guxian-cn, west-bloomfield-township-us, tacna-pe, hobart-au, luzhou-cn, birmingham-us, smolyanskyi-ua, luohu-district-cn, gustavo-adolfo-madero-mx, beira-mz, sydney-au, oslo-no, west-end-au, lima-pe, elele-ng, lusaka-zm, limache-cl, verano-brianza-it, kishanpur-in, san-lorenzo-pr, cabo-de-santo-agostinho-br, toowoomba-au, tirmiz-uz, stockton-us, wabrzych-pl, minhang-cn, houston-us, somaroboro-za, adelaide-au, yekaterinburg-ru, stawell-au, caracas-ve, oulad-teima-ma, alexandrie-eg, motupe-pe, massa-marittima-it, heqian-cn, chinatown-ca, castanhal-br, north-shore-nz, ahar-ir, toledo-us, yaroslavl-ru, jamshedpur-in, iztapalapa-mx, tajura-ly, auckland-nz, prague-cz, newtown-nz, guarulhos-br, phatsima-za, shubra-al-khaymah-eg, sao-miguel-de-taipu-br, weiskirchen-de, palompon-ph, shepherdsville-us, santo-antonio-de-jesus-br, port-moresby-pg, marawi-city-ph, olathe-us, sibiu-ro, xinyi-cn-1812057, the-bronx-us, bishoftu-et, perth-au, munich-de, hillcrest-au, porto-alegre-br, ankazondandy-mg, kakamega-ke, governador-jorge-teixeira-br, villeneuve-le-roi-fr, khaira-in, kincardine-ca, alto-barinas-ve, wollongong-au, narsingdi-bd, hillsboro-us, high-wycombe-gb, suwon-kr …
+Villes contrôlées : kumaragiri-in, ibanda-ug, lethbridge-ca, copenhague-dk, surabaya-id, augusta-us-4797575, melbourne-au, ndiareme-limamoulaye-sn, rangiora-nz, songnim-ni-kp, itanhaem-br, kashary-ru, san-antonio-py, durban-za, telford-gb, dili-tl, barquisimeto-ve, port-au-prince-ht, tirumalarajanpatnam-in, chakwama-ng, norfolk-us, volgograd-ru, ras-bayrut-lb, atotonilco-el-grande-mx, adelaide-au, jawhar-so, alotau-pg, thanh-xuan-vn, uberaba-br, faget-ro, chupinguaia-br, tangier-ma, klaipeda-lt, dunedin-nz, montevideo-uy, ecatepec-de-morelos-mx, aibak-af, umuahia-ng, richardson-us, chelyabinsk-ru, quetta-pk, san-andres-ixtlan-mx, perth-au, djidoubaye-ci, eleebana-au, islamabad-pk, quilicura-cl, elassona-gr, nueve-de-julio-ar-3842882, le-caire-eg, parla-es, townsville-au, maracaibo-ve, dallas-us, houzhen-cn, benguela-ao, guadalupe-mx-4005509, pest-hu, osaka-jp, thompsonville-us, auckland-nz, attinguie-ci-2292562, port-pirie-au, tieling-cn, bucaramanga-co, nurmijarvi-fi, terra-preta-br, kigali-rw, bobruysk-by, canberra-au, callao-pe, jacksonville-us, sheyban-ir, zagazig-eg, el-monte-us, voronezh-ru, peshawar-pk, woodside-us, brisbane-au, ambatofinandrahana-mg …
 
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (9)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,8 +15,9 @@ Villes contrôlées : guxian-cn, west-bloomfield-township-us, tacna-pe, hobart-a
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Texte qui ne cite pas la ville (1)
-- **New Tafo (GH, new-tafo-gh)** : resume : « Tafo est une ville située dans la région Ashanti au Ghana, près de la capitale régionale Kumasi. En 2012, sa population était de 28 271 habi… »
+### Accroche rédigée qui ne nomme pas la ville (2)
+- **Ra’s Bayrūt (LB, ras-bayrut-lb)** : « Beyrouth, ville de plus de 1,2 million d'habitants, réunit en quelques quartiers des vestiges romains, des églises et mosquées, des musées et une scène de galer… »
+- **New Taipei City (TW, new-taipei-city-tw)** : « La liste de lieux compte une quarantaine d'adresses, pour l'essentiel des musées, des temples et des sites de mémoire. Elle se prête à des journées thématiques,… »
 
 ## Notes
 
