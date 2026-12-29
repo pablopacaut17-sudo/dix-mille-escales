@@ -1,59 +1,71 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-29T12:14:41Z",
+ "date": "2026-12-29T15:52:28Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 252,
+  "sections repliables ouvertes": 10,
+  "boutons touchés": 255,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "camas-es",
-  "blackburn-south-au",
-  "budapest-xiii-kerulet-hu",
-  "lower-hutt-nz",
-  "kigali-rw",
-  "itagui-co",
-  "sydney-au",
-  "kiev-ua"
+  "vienne-at",
+  "manaus-br",
+  "banksia-grove-au",
+  "vespasiano-br",
+  "springs-za",
+  "marina-us",
+  "luiziana-br",
+  "nancy-fr"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Camas (Espagne, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 183 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Manaus (Brésil, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (569 px), a (495 px), button (595 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Blackburn South (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+   "ou": "Banksia Grove (Australie, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (495 px), button (595 px), a (453 px), a (647 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Lower Hutt (Nouvelle-Zélande, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 181 px : a (529 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+   "ou": "Vespasiano (Brésil, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Kigali (Rwanda, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 177 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Springs (Afrique du Sud, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 244 px : a (424 px), a (495 px), button (595 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Itagüí (Colombie, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Marina (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Luiziana (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (478 px), button (577 px), a (453 px), a (706 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Nancy (France, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 168 px : a (495 px), button (595 px), a (453 px), a (568 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -65,7 +77,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 5,
+  "a_corriger": 7,
   "a_surveiller": 1
  }
 }

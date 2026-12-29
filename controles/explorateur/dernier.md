@@ -1,17 +1,19 @@
-# Explorateur du site (téléphone et ordinateur) — 29/12/2026 12:14 UTC
+# Explorateur du site (téléphone et ordinateur) — 29/12/2026 15:52 UTC
 
-Durée : 13 min. Vérifié : 24 pages visitées, 6 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 255 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 106 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : camas-es, blackburn-south-au, budapest-xiii-kerulet-hu, lower-hutt-nz, kigali-rw, itagui-co, sydney-au, kiev-ua
+Villes contrôlées : vienne-at, manaus-br, banksia-grove-au, vespasiano-br, springs-za, marina-us, luiziana-br, nancy-fr
 
-## 🟠 À corriger (5)
+## 🟠 À corriger (7)
 
-### Débordement sur téléphone (390 px) (5)
-- **Camas (Espagne, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 183 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Blackburn South (Australie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)
-- **Lower Hutt (Nouvelle-Zélande, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 181 px : a (529 px), button.carnet-itin (445 px), a (552 px), button (652 px)
-- **Kigali (Rwanda, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 177 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
-- **Itagüí (Colombie, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 189 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)
+### Débordement sur téléphone (390 px) (7)
+- **Manaus (Brésil, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (569 px), a (495 px), button (595 px), a (453 px)
+- **Banksia Grove (Australie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 184 px : a (495 px), button (595 px), a (453 px), a (647 px)
+- **Vespasiano (Brésil, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)
+- **Springs (Afrique du Sud, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 244 px : a (424 px), a (495 px), button (595 px), a (453 px)
+- **Marina (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)
+- **Luiziana (Brésil, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (478 px), button (577 px), a (453 px), a (706 px)
+- **Nancy (France, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 168 px : a (495 px), button (595 px), a (453 px), a (568 px)
 
 ## 🟡 À surveiller (1)
 
