@@ -837,5 +837,52 @@
   "interdit": [
    "undefined"
   ]
+ },
+ {
+  "q": "Faut-il laisser un pourboire à Sydney ?",
+  "contient": [
+   "Pourboire",
+   "10 %"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Faut-il laisser un pourboire à Moscou ?",
+  "contient": [
+   "Pourboire",
+   "%"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Est-ce que Edmonton est une ville sûre ?",
+  "contient": [
+   "sécurité"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Aéroports proches de Lyon il y a une semaine ?",
+  "contient": [
+   "Aéroports proches|rchiv"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Évolution des lignes de transport en commun à Lyon ?",
+  "contient": [
+   "transport|rchiv"
+  ],
+  "interdit": [
+   "undefined"
+  ]
  }
 ]
