@@ -1,20 +1,20 @@
-# Vitesse et accessibilité (téléphone) — 29/12/2026 19:28 UTC
+# Vitesse et accessibilité (téléphone) — 29/12/2026 21:28 UTC
 
 Durée : 0 min. Vérifié : 10 pages mesurées.
 
-Villes contrôlées : tauranga-nz, richmond-us-5387428, ramiros-ao, sheffield-gb, pamplemousses-mu, ota-jp
+Villes contrôlées : fresnillo-mx, edmonton-ca, nansana-ug, montevideo-uy, south-river-us, lianyungang-cn
 
 ✅ Aucun problème trouvé.
 
 ## Notes
 
-- Accueil : 1 165 Ko  16 requêtes  premier affichage 0.4 s  chargée en 2.3 s
-- Outils : 455 Ko  30 requêtes  premier affichage 0.2 s  chargée en 2.1 s
-- Planificateur d’itinéraire : 456 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Destinations : 447 Ko  24 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Tauranga (moyenne) : 730 Ko  32 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Richmond (moyenne) : 782 Ko  32 requêtes  premier affichage 0.1 s  chargée en 2.0 s
-- Ramiros (moyenne) : 871 Ko  35 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Sheffield (moyenne) : 1 138 Ko  35 requêtes  premier affichage 0.2 s  chargée en 2.0 s
-- Pamplemousses (petite) : 1 129 Ko  35 requêtes  premier affichage 0.1 s  chargée en 5.6 s
-- Ōta (moyenne) : 1 254 Ko  41 requêtes  premier affichage 0.1 s  chargée en 2.0 s
+- Accueil : 1 202 Ko  17 requêtes  premier affichage 0.3 s  chargée en 2.0 s
+- Outils : 393 Ko  29 requêtes  premier affichage 0.1 s  chargée en 1.9 s
+- Planificateur d’itinéraire : 395 Ko  27 requêtes  premier affichage 0.1 s  chargée en 1.9 s
+- Destinations : 386 Ko  23 requêtes  premier affichage 0.2 s  chargée en 1.9 s
+- Fresnillo (moyenne) : 661 Ko  35 requêtes  premier affichage 0.2 s  chargée en 1.8 s
+- Edmonton (grande) : 773 Ko  32 requêtes  premier affichage 0.2 s  chargée en 1.8 s
+- Nansana (moyenne) : 656 Ko  32 requêtes  premier affichage 0.1 s  chargée en 1.8 s
+- Montevideo (grande) : 894 Ko  35 requêtes  premier affichage 0.1 s  chargée en 1.8 s
+- South River (petite) : 817 Ko  33 requêtes  premier affichage 0.2 s  chargée en 1.8 s
+- Lianyungang (grande) : 677 Ko  32 requêtes  premier affichage 0.1 s  chargée en 4.7 s
