@@ -17,6 +17,10 @@ on:
         description: "vitesse, horsligne, verif, relecture, langues (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
+      villes:
+        description: "relecture : villes à relire (slugs séparés par des virgules, vide = les 10 villes)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -64,7 +68,7 @@ jobs:
         if: contains(inputs.quoi, 'relecture')
         run: |
           mkdir -p diag && cd diag
-          python3 ../robots/relecture_fiches.py --captures captures > relecture.log 2>&1 || true
+          python3 ../robots/relecture_fiches.py --captures captures ${{ inputs.villes }} > relecture.log 2>&1 || true
           tail -60 relecture.log
       - name: "29/12/2026 : langues proposées sur les rubriques récentes (Google Traduction)"
         if: contains(inputs.quoi, 'langues')

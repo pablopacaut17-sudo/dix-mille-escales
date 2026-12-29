@@ -35,6 +35,7 @@ JS_RELEVE = r"""() => {
     let t = (bloc ? (bloc.innerText.length > 20 ? bloc.innerText : bloc.textContent) : '').replace(h.textContent, '').replace(/\s+/g, ' ').trim();
     if (!h.textContent.trim()) continue;
     out.push({ titre: h.innerText.trim().slice(0, 90), niveau: h.tagName, texte: t.slice(0, 1500), longueur: t.length,
+               html: t.length < 12 && bloc ? bloc.outerHTML.slice(0, 400) : undefined,
                squelette: !!(bloc && bloc.querySelector('.sk, .squelette')) });
   }
   return out;
@@ -107,6 +108,8 @@ def relire(page, slug, mobile, captures):
                     s.click(timeout=2000)
             except Exception:
                 pass
+        # défiler jusqu'en bas comme un lecteur : les rubriques chargées à l'approche de l'écran se remplissent
+        page.evaluate("""async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 700) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } window.scrollTo(0, 0); }""")
         page.wait_for_timeout(1200)
         rub = page.evaluate(JS_RELEVE)
         large = page.evaluate("() => document.documentElement.scrollWidth")
