@@ -1,10 +1,10 @@
-# Cohérence des données — 28/12/2026 19:29 UTC
+# Cohérence des données — 29/12/2026 03:17 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7975 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8244 distances de lieux.
 
-Villes contrôlées : kumaragiri-in, ibanda-ug, lethbridge-ca, copenhague-dk, surabaya-id, augusta-us-4797575, melbourne-au, ndiareme-limamoulaye-sn, rangiora-nz, songnim-ni-kp, itanhaem-br, kashary-ru, san-antonio-py, durban-za, telford-gb, dili-tl, barquisimeto-ve, port-au-prince-ht, tirumalarajanpatnam-in, chakwama-ng, norfolk-us, volgograd-ru, ras-bayrut-lb, atotonilco-el-grande-mx, adelaide-au, jawhar-so, alotau-pg, thanh-xuan-vn, uberaba-br, faget-ro, chupinguaia-br, tangier-ma, klaipeda-lt, dunedin-nz, montevideo-uy, ecatepec-de-morelos-mx, aibak-af, umuahia-ng, richardson-us, chelyabinsk-ru, quetta-pk, san-andres-ixtlan-mx, perth-au, djidoubaye-ci, eleebana-au, islamabad-pk, quilicura-cl, elassona-gr, nueve-de-julio-ar-3842882, le-caire-eg, parla-es, townsville-au, maracaibo-ve, dallas-us, houzhen-cn, benguela-ao, guadalupe-mx-4005509, pest-hu, osaka-jp, thompsonville-us, auckland-nz, attinguie-ci-2292562, port-pirie-au, tieling-cn, bucaramanga-co, nurmijarvi-fi, terra-preta-br, kigali-rw, bobruysk-by, canberra-au, callao-pe, jacksonville-us, sheyban-ir, zagazig-eg, el-monte-us, voronezh-ru, peshawar-pk, woodside-us, brisbane-au, ambatofinandrahana-mg …
+Villes contrôlées : facatativa-co, julfa-ir, north-stamford-us, divinolandia-br, jena-de, san-bartolo-oxtotitlan-mx, dunedin-nz, gokwe-zw, sydney-au, lagos-ng, glenferrie-au, pathein-mm, fortaleza-br, manzini-sz, mexico-mx, nanhai-cn, belgrade-rs, paper-al, pinhais-br, grand-view-garden-hk, torrance-us, novo-mundo-br, oldham-gb, valley-falls-us, townsville-au, r-kiz-mr, adelaide-au, nairobi-ke, scarborough-au-2207330, budaun-in, curitiba-br, mossamedes-ao, new-york-us, hong-kong-hk, milan-it, piedade-pt, lambare-py, kampong-merbok-my, oxnard-us, novo-sao-joaquim-br, charlottenburg-de, lodi-us, hobart-au, abronambue-ci, perth-au, kano-ng, noble-park-au, parbhani-in, santa-cruz-de-la-sierra-bo, koumassi-ci, guadalajara-mx, pune-in, paris-fr, romodanovo-ru, campo-grande-br-11962397, jandli-in, san-cristobal-do, maiquinique-br, eindhoven-nl, waiau-pacific-palisades-us, christchurch-nz, chavakali-ke, melbourne-au, abuja-ng, riverwood-au, jampur-pk, cali-co, catchiungo-ao, brooklyn-us, lianjiang-cn, vienne-at, toton-gb, olinda-br, palani-in, westminster-us, clorinda-ar, grozny-ru, norcross-us, city-of-port-phillip-au, meharrize-eh …
 
-## 🟡 À surveiller (9)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,9 +15,11 @@ Villes contrôlées : kumaragiri-in, ibanda-ug, lethbridge-ca, copenhague-dk, su
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (2)
-- **Ra’s Bayrūt (LB, ras-bayrut-lb)** : « Beyrouth, ville de plus de 1,2 million d'habitants, réunit en quelques quartiers des vestiges romains, des églises et mosquées, des musées et une scène de galer… »
-- **New Taipei City (TW, new-taipei-city-tw)** : « La liste de lieux compte une quarantaine d'adresses, pour l'essentiel des musées, des temples et des sites de mémoire. Elle se prête à des journées thématiques,… »
+### Adresse d'une autre ville (code postal d'un autre département) (4)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+- **Paris 14 Observatoire (FR, paris-14-observatoire-fr)** : manger « Le Schmilblick » : code postal 92120 (la ville est dans le 75)
 
 ## Notes
 
