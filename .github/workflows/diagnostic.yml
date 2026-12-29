@@ -7,8 +7,16 @@ name: Diagnostic réseau
 # 29/12/2026 : 20 villes variées, nouvelles rubriques, essai du robot Incontournables, mesure des itinéraires complets.
 # Pas de « schedule » : outil manuel (Run workflow), il ne fait rien de lui-même.
 
+# 29/12/2026 soir (Finition et vitesse) : entrée « quoi » : vitesse (robots/mesure_vitesse.py, 4G simulée), horsligne
+# (robots/essai_hors_ligne.py, réseau coupé sur le site en ligne), verif (vérification en ligne des villes, comme avant).
+
 on:
   workflow_dispatch:
+    inputs:
+      quoi:
+        description: "vitesse, horsligne, verif (plusieurs séparés par des virgules)"
+        required: false
+        default: "vitesse,horsligne"
 
 permissions:
   contents: write
@@ -23,12 +31,26 @@ jobs:
         with: { python-version: "3.12" }
       - name: Navigateur
         run: pip install -q playwright && python3 -m playwright install --with-deps chromium
+      - name: Vitesse (4G simulée) et application hors ligne
+        run: |
+          mkdir -p diag
+          if [[ "${{ inputs.quoi }}" == *vitesse* ]]; then
+            ( echo "=== Vitesse, 4G simulée"; python3 robots/mesure_vitesse.py --json diag/vitesse.json
+              echo; echo "=== Vitesse, réseau rapide"; python3 robots/mesure_vitesse.py --rapide ) > diag/vitesse.md 2> diag/vitesse.log || true
+            cat diag/vitesse.md
+          fi
+          if [[ "${{ inputs.quoi }}" == *horsligne* ]]; then
+            python3 robots/essai_hors_ligne.py > diag/hors-ligne.txt 2>&1 || true
+            cat diag/hors-ligne.txt
+          fi
       - name: Vérification en ligne
+        if: contains(inputs.quoi, 'verif')
         run: |
           mkdir -p diag
           python3 robots/verif_en_ligne.py > diag/res.txt 2>&1 || true
           cat diag/res.txt
       - name: "29/12/2026 : robot Incontournables (nouveaux seuils) sur 10 villes, sans rien enregistrer ; mesure des itinéraires complets sur les fichiers publiés"
+        if: contains(inputs.quoi, 'verif')
         run: |
           ( echo; echo "=== Incontournables (essai, rien d'enregistré)"
             python3 robots/robot_incontournables.py --essai annecy-fr,sarlat-la-caneda-fr,paraty-br,byron-bay-au,hoi-an-vn,savannah-us,chefchaouen-ma,valparaiso-cl,bangkok-th,kyoto-jp
@@ -38,6 +60,8 @@ jobs:
             echo; echo "=== Compteur publié"; curl -s https://pablopacaut17-sudo.github.io/dix-mille-escales/static/compteur.json | head -c 1500
           ) >> diag/res.txt 2>&1 || true
           tail -80 diag/res.txt
+      - name: Dossier du résultat
+        run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)
         run: |
           cd diag
