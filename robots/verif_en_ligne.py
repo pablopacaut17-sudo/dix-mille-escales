@@ -67,6 +67,14 @@ for _s in ("rome-it", "new-york-us", "lisbonne-pt", "sydney-au", "annecy-fr"):
         (_s, "Manger pas cher ?", ["pas cher|restauration rapide|boulangerie|marché|Restauration rapide"], INTERDITS),
         (_s, "Parcs naturels près d'ici ?", ["parc|Parc|réserve|Réserve"], INTERDITS),
     ]
+# 29/12/2026 (séance 2) : pourboire partout, « ville sûre », archives lisibles par la boîte à questions
+QUESTIONS += [
+    ("sydney-au", "Faut-il laisser un pourboire ?", ["Pourboire"], INTERDITS),
+    ("moscou-ru", "Faut-il laisser un pourboire ?", ["Pourboire"], INTERDITS),
+    ("edmonton-ca", "Est-ce une ville sûre ?", ["sécurité"], INTERDITS),
+    ("lyon-fr", "Aéroports proches il y a une semaine ?", ["Aéroports proches|rchiv"], INTERDITS),
+    ("lyon-fr", "Évolution des lignes de transport en commun ?", ["rchiv|transport"], INTERDITS),
+]
 RECHERCHES = [
     ("tour Eiffel", ["Tour Eiffel|tour Eiffel"]),
     ("Colisée", ["Colisée|Rome"]),
@@ -171,7 +179,7 @@ def main():
                     bons, mauvais = (bons + 1, mauvais) if not m else (bons, mauvais + 1)
                     lignes.append(f"{'✅' if not m else '❌'} recherche « {q} »" + (f" manque {m}" if m else "") + " → " + " ".join(t.split())[:300])
             if mobile:  # 29/12/2026 : débordements de l'onglet « Pratique » signalés par l'Explorateur (fiches légères) : coupable exact
-                for slug in ("kigali-rw", "camas-es", "itagui-co", "lower-hutt-nz"):
+                for slug in ("kigali-rw", "camas-es", "itagui-co", "lower-hutt-nz", "manaus-br", "nancy-fr", "marina-us"):
                     try:
                         page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(4000)
                         tabs = page.locator(".og-tab")
