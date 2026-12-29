@@ -299,11 +299,15 @@ ESPACE2_JS = ("<script>(function(){var F=window.fetch;if(!F||window.__e2)return;
               "return essai(0);};})();</script>")
 
 
+# Application installée sur iPhone (écran d'accueil) : plein écran et nom court (29/12/2026)
+APPLE_META = ('<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Dix Mille Escales"><meta name="apple-mobile-web-app-status-bar-style" content="default">')
+
+
 def tetes(root, titre, description, image=None):
     """Icône, écran d'accueil du téléphone et aperçu quand on partage un lien (WhatsApp, Messenger, réseaux sociaux)."""
     img = image or SITE_URL + "static/icones/og.jpg"
     return (ESPACE2_JS + f'<link rel="icon" href="{root}static/icones/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{root}static/icones/apple-touch-icon.png">'
-            f'<link rel="manifest" href="{root}static/manifest.webmanifest"><meta name="theme-color" content="#12313B">'
+            f'<link rel="manifest" href="{root}static/manifest.webmanifest"><meta name="theme-color" content="#12313B">' + APPLE_META +
             f'<meta property="og:type" content="website"><meta property="og:site_name" content="Dix Mille Escales"><meta property="og:locale" content="fr_FR">'
             f'<meta property="og:title" content="{E(titre)}"><meta property="og:description" content="{E(description)}">'
             f'<meta property="og:image" content="{E(img)}"><meta name="twitter:card" content="summary_large_image">')
@@ -326,10 +330,10 @@ def page(root, titre, description, corps, recherche=True, image=None):
 <button type="button" class="theme-btn" id="theme-btn" aria-label="Changer le thème d’affichage">Thème : auto</button></div></header>
 <main class="wrap" id="contenu">{corps}</main>
 <footer class="foot" id="pied"><div class="in">{PROMO_VOISIN}<p class="foot-note"><span data-compteur>…</span> informations · mis à jour le <span data-maj>…</span> · <a href="{root}mentions-legales/">Mentions légales</a></p></div></footer>
-<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script><script src="{root}static/questions.js"></script><script src="{root}static/recherche.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script></body></html>"""
+<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script><script src="{root}static/questions.js"></script><script src="{root}static/recherche.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script><script src="{root}static/hors-ligne.js"></script></body></html>"""
 
 
-SCRIPTS = ("app.js", "fiche.js", "questions.js", "recherche.js", "lieux.js", "onglets.js", "carte.js", "carnet.js", "nav.js", "langue.js")
+SCRIPTS = ("app.js", "fiche.js", "questions.js", "recherche.js", "lieux.js", "onglets.js", "carte.js", "carnet.js", "nav.js", "langue.js", "hors-ligne.js")
 
 
 def page_legere(root, titre, description, corps, image=None):
@@ -415,7 +419,7 @@ def script_leger():
     relais = ESPACE2_JS[len("<script>"):-len("</script>")]
     return ("/* Dix Mille Escales : parties communes des fiches légères (généré par build.py). */\n" + relais + "\n(function () {\n"
             f"  var r = document.body.getAttribute('data-root') || '', E = {json.dumps(entete, ensure_ascii=False)}, P = {json.dumps(pied, ensure_ascii=False)}, B = {json.dumps(boite, ensure_ascii=False)};\n"
-            f"  document.head.insertAdjacentHTML('beforeend', {json.dumps(fontes, ensure_ascii=False)} + '<link rel=\"icon\" href=\"' + r + 'static/icones/favicon.svg\" type=\"image/svg+xml\"><link rel=\"apple-touch-icon\" href=\"' + r + 'static/icones/apple-touch-icon.png\"><link rel=\"manifest\" href=\"' + r + 'static/manifest.webmanifest\"><meta name=\"theme-color\" content=\"#12313B\">');\n"
+            f"  document.head.insertAdjacentHTML('beforeend', {json.dumps(fontes, ensure_ascii=False)} + '<link rel=\"icon\" href=\"' + r + 'static/icones/favicon.svg\" type=\"image/svg+xml\"><link rel=\"apple-touch-icon\" href=\"' + r + 'static/icones/apple-touch-icon.png\"><link rel=\"manifest\" href=\"' + r + 'static/manifest.webmanifest\"><meta name=\"theme-color\" content=\"#12313B\">' + {json.dumps(APPLE_META)});\n"
             "  function esc(t) { return String(t).replace(/[&<>\"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;' }[c]; }); }\n"
             "  document.body.insertAdjacentHTML('afterbegin', E.replace(/__R__/g, r));\n"
             "  var dyn = document.getElementById('fiche-dyn'), h1 = document.querySelector('h1.city');\n"
@@ -3056,7 +3060,8 @@ def duree(km):
 def avec_robots(txt):
     """Ajoute à une fiche rédigée à la main le bloc des données collectées par les robots (rendu dans le navigateur)."""
     bloc = ('<section id="donnees-robots" data-root="../../" aria-label="Données mises à jour chaque nuit"></section>'
-            '<script src="../../static/robots-fiche.js" defer></script><script src="../../static/onglets.js" defer></script>')
+            '<script src="../../static/robots-fiche.js" defer></script><script src="../../static/onglets.js" defer></script>'
+            '<script src="../../static/hors-ligne.js" defer></script>')  # application hors ligne (29/12/2026)
     return txt.replace("</main>", bloc + "</main>", 1) if "</main>" in txt else txt.replace("</body>", bloc + "</body>", 1)
 
 
@@ -3697,7 +3702,12 @@ def main():
     if os.path.isdir(SITE):
         shutil.rmtree(SITE)
     shutil.copytree(os.path.join(RACINE, "static"), os.path.join(SITE, "static"))
-    shutil.copy2(os.path.join(RACINE, "static", "sw.js"), os.path.join(SITE, "sw.js"))  # carnet hors connexion : à la racine (portée du site)
+    # Application hors ligne (29/12/2026) : sw.js à la racine (portée du site), avec la date de la publication comme numéro de
+    # version : chaque publication change le fichier, les téléphones installent la nouvelle version tout seuls.
+    with open(os.path.join(RACINE, "static", "sw.js"), encoding="utf-8") as f_sw:
+        sw_txt = f_sw.read().replace("__VERSION__", datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    with open(os.path.join(SITE, "sw.js"), "w", encoding="utf-8") as f_sw:
+        f_sw.write(sw_txt)
     ecrire("static/leger.js", script_leger())
 
     # Index de recherche
@@ -3803,6 +3813,8 @@ def main():
     # La page d'accueil a sa propre tête (pas tetes()) : sans ce relais, sa boîte à questions cherchait les données des
     # villes à l'ancienne adresse, vide depuis le déménagement vers le deuxième espace (chasseur d'erreurs, 28/11/2026).
     accueil = accueil.replace("<head>", "<head>" + ESPACE2_JS, 1)
+    accueil = accueil.replace('<meta name="theme-color" content="#12313B">', '<meta name="theme-color" content="#12313B">' + APPLE_META, 1)
+    accueil = accueil.replace("</body>", '<script src="static/hors-ligne.js"></script></body>', 1)  # application hors ligne (29/12/2026)
     # 09/12/2026 (confort de lecture) : la liste des villes de la carte et de la recherche part dans static/accueil.json au lieu
     # d'être écrite dans la page (1,5 Mo de moins à lire avant d'afficher l'accueil sur téléphone) ; aucune donnée en moins.
     import hashlib
