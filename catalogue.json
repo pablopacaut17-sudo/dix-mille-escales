@@ -352,6 +352,28 @@
    "octets": 20982,
    "rythme": "jour",
    "par_pays": true
+  },
+  "diplomatie": {
+   "titre": "Ambassades et consulats (OpenStreetMap)",
+   "source": "OpenStreetMap, ODbL",
+   "depuis": "2026-12-29",
+   "dernier": "2026-12-29",
+   "jours": 1,
+   "cles": 528,
+   "octets": 53927,
+   "rythme": "jour",
+   "par_pays": false
+  },
+  "transports_villes": {
+   "titre": "Lignes et réseaux de transport en commun des villes (OpenStreetMap)",
+   "source": "OpenStreetMap, ODbL",
+   "depuis": "2026-12-29",
+   "dernier": "2026-12-29",
+   "jours": 1,
+   "cles": 29473,
+   "octets": 397218,
+   "rythme": "jour",
+   "par_pays": false
   }
  },
  "maj": "2026-12-29"
