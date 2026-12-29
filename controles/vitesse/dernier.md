@@ -1,23 +1,20 @@
-# Vitesse et accessibilité (téléphone) — 29/12/2026 13:49 UTC
+# Vitesse et accessibilité (téléphone) — 29/12/2026 15:52 UTC
 
 Durée : 0 min. Vérifié : 10 pages mesurées.
 
-Villes contrôlées : leon-de-los-aldama-mx, varsovie-pl, disina-ng, hamilton-nz, drouin-au, sembawang-estate-sg
+Villes contrôlées : bruxelles-be, buenos-aires-ar, banksia-grove-au, vespasiano-br, springs-za, marina-us
 
-## 🟡 À surveiller (1)
-
-### Chargement complet lent (1)
-- **León de los Aldama (grande)** : 7.5 s
+✅ Aucun problème trouvé.
 
 ## Notes
 
-- Accueil : 1 158 Ko  15 requêtes  premier affichage 0.4 s  chargée en 2.2 s
-- Outils : 445 Ko  29 requêtes  premier affichage 0.1 s  chargée en 1.9 s
-- Planificateur d’itinéraire : 446 Ko  27 requêtes  premier affichage 0.1 s  chargée en 1.8 s
-- Destinations : 437 Ko  23 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- León de los Aldama (grande) : 1 963 Ko  35 requêtes  premier affichage 0.1 s  chargée en 7.5 s
-- Varsovie (grande) : 1 518 Ko  31 requêtes  premier affichage 0.2 s  chargée en 1.8 s
-- Disina (petite) : 524 Ko  28 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Hamilton (moyenne) : 1 288 Ko  33 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Drouin (petite) : 583 Ko  31 requêtes  premier affichage 0.1 s  chargée en 1.7 s
-- Sembawang Estate (moyenne) : 760 Ko  31 requêtes  premier affichage 0.1 s  chargée en 1.7 s
+- Accueil : 1 160 Ko  16 requêtes  premier affichage 0.4 s  chargée en 2.1 s
+- Outils : 448 Ko  30 requêtes  premier affichage 0.3 s  chargée en 2.1 s
+- Planificateur d’itinéraire : 449 Ko  28 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Destinations : 441 Ko  24 requêtes  premier affichage 0.1 s  chargée en 1.9 s
+- Bruxelles (grande) : 1 149 Ko  32 requêtes  premier affichage 0.3 s  chargée en 2.0 s
+- Buenos Aires (grande) : 1 801 Ko  32 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Banksia Grove (petite) : 1 108 Ko  32 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Vespasiano (moyenne) : 1 454 Ko  36 requêtes  premier affichage 0.2 s  chargée en 2.0 s
+- Springs (moyenne) : 744 Ko  32 requêtes  premier affichage 0.2 s  chargée en 1.9 s
+- Marina (petite) : 1 637 Ko  32 requêtes  premier affichage 0.2 s  chargée en 2.0 s

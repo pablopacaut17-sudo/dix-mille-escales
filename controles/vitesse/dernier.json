@@ -1,30 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-29T13:49:46Z",
+ "date": "2026-12-29T15:52:13Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "leon-de-los-aldama-mx",
-  "varsovie-pl",
-  "disina-ng",
-  "hamilton-nz",
-  "drouin-au",
-  "sembawang-estate-sg"
+  "bruxelles-be",
+  "buenos-aires-ar",
+  "banksia-grove-au",
+  "vespasiano-br",
+  "springs-za",
+  "marina-us"
  ],
- "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Chargement complet lent",
-   "ou": "León de los Aldama (grande)",
-   "detail": "7.5 s"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 1
+  "a_surveiller": 0
  }
 }
