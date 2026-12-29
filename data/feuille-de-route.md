@@ -18,7 +18,7 @@
 > - [x] Langues : toutes les pages ont le choix de langue ; itinéraire, nouvelles rubriques, archives et fiches légères vérifiés traduits en ligne (anglais, espagnol).
 > - [x] Relecture de 10 fiches (robots/relecture_fiches.py) : phrases où l'IA parle de ses sources retirées (15 164 villes), Paris « Quand partir », centre de rétention en « Château », fêtes ponctuelles, coût de la vie des années 1990 (franc / euro), budget des villes françaises, cuisines en anglais.
 
-> **Reste pour la journée « Dix Mille Escales » du 13/01** (du plus visible au moins visible ; la liste « Reste pour les Améliorations suivantes » ci-dessus en fait partie) :
+> **Reste pour les Améliorations suivantes, après la journée « Finition et vitesse »** (plus de séance le 13/01 : la journée Dix Mille Escales et l'application hors ligne ont été faites le 29/12 ; du plus visible au moins visible, à lire avec la liste « Reste pour les Améliorations suivantes » ci-dessus) :
 > 1. **Relire 10 autres fiches** avec robots/relecture_fiches.py (diagnostic.yml, quoi = relecture, villes = …) : ville d'Océanie, île, ville de montagne, ville du Moyen-Orient, d'Amérique du Sud, très petite ville (< 5 000 hab.), fiche légère hors d'Europe ; vérifier que les phrases « faits fournis… » ont bien disparu des fiches en ligne (Paris, Dakar, Cuzco : « Quand partir »).
 > 2. **Langue de la ville plutôt que du pays** : Montréal affiche « Anglais, français » (langues du Canada) ; idem Bruxelles, Genève, Barcelone (catalan) : donner d'abord la langue de la région quand Wikidata la connaît.
 > 3. Crédit photo affiché comme une adresse web (Montréal : « https://www.pxfuel.com/ ») : mettre « auteur inconnu, CC0 » ou le nom du site.
