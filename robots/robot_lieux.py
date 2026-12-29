@@ -102,7 +102,18 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
             "regional": "régionale", "mediterranean": "méditerranéenne", "steak_house": "grillades",
             "kebab": "kebab", "sandwich": "sandwichs", "ice_cream": "glaces", "korean": "coréenne",
             "vietnamese": "vietnamienne", "lebanese": "libanaise", "turkish": "turque", "greek": "grecque",
-            "american": "américaine", "brazilian": "brésilienne", "african": "africaine", "asian": "asiatique"}
+            "american": "américaine", "brazilian": "brésilienne", "african": "africaine", "asian": "asiatique",
+            # 29/12/2026 (relecture des fiches : « canteen », « fine dining », « crepe », « cuisine local » affichés en anglais)
+            "local": "locale", "canteen": "cantine", "fine_dining": "gastronomique", "crepe": "crêpes", "teahouse": "salon de thé",
+            "tea": "thé", "breakfast": "petit-déjeuner", "cake": "pâtisserie", "chicken": "poulet", "noodle": "nouilles",
+            "international": "internationale", "german": "allemande", "russian": "russe", "georgian": "géorgienne",
+            "ethiopian": "éthiopienne", "moroccan": "marocaine", "peruvian": "péruvienne", "argentinian": "argentine",
+            "polish": "polonaise", "czech": "tchèque", "hungarian": "hongroise", "austrian": "autrichienne", "british": "britannique",
+            "irish": "irlandaise", "belgian": "belge", "swiss": "suisse", "persian": "persane", "arab": "arabe", "syrian": "syrienne",
+            "middle_eastern": "orientale", "caribbean": "antillaise", "senegalese": "sénégalaise", "barbecue": "barbecue",
+            "donut": "beignets", "bubble_tea": "thé aux perles", "juice": "jus de fruits", "dessert": "desserts", "pasta": "pâtes",
+            "friture": "friterie", "savory_pancakes": "galettes", "japanese;sushi": "japonaise, sushis", "grill": "grillades",
+            "tapas": "tapas", "bagel": "bagels", "hot_dog": "hot-dogs", "fish_and_chips": "fish and chips", "dumpling": "raviolis"}
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",

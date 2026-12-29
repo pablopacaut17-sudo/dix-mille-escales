@@ -103,7 +103,10 @@ def main():
         for cc3, ans in series.items():
             cc = iso3.get(cc3)
             if cc:
-                e = {an: round(v / frs[an], 3) for an, v in sorted(ans.items()) if frs.get(an)}
+                # 29/12/2026 (relecture des fiches) : avant l'euro, la Banque mondiale donne la parité de pouvoir d'achat de la
+                # France en euros mais son taux de change en francs : le rapport était faux d'un facteur ≈ 6,56 (Canada 1990 :
+                # « 565 % » des prix français, Sénégal « 336 % ») ; séries gardées à partir de 1999 seulement.
+                e = {an: round(v / frs[an], 3) for an, v in sorted(ans.items()) if frs.get(an) and int(an) >= 1999}
                 if e:
                     hist[cc] = e
         c.ecrire("cout_series.json", {"date": c.horodatage(), "source": "Banque mondiale, PA.NUS.PPP / PA.NUS.FCRF, depuis 1990",

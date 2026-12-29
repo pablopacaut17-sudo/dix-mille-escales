@@ -1099,6 +1099,12 @@ def lieux_ville(chemins):
     return res
 
 
+try:  # mêmes traductions que le robot Lieux (robots/robot_lieux.py, CUISINES)
+    sys.path.insert(0, os.path.join(RACINE, "robots"))
+    from robot_lieux import CUISINES as _CUI_FR
+except Exception:
+    _CUI_FR = {}
+_CUI_RE = re.compile(r"\b(?:" + "|".join(re.escape(k.replace("_", " ")) for k in sorted(_CUI_FR, key=len, reverse=True) if k.isascii()) + r")\b") if _CUI_FR else re.compile(r"(?!)")
 LIEUX_PAS_A_VOIR = re.compile(r"\b(?:centre de rétention|centre pénitentiaire|maison d.arrêt|maison centrale|établissement pénitentiaire|"
                               r"prison (?:de|d.|du|centrale)|commissariat|gendarmerie|hôtel de police|centre de détention|"
                               r"detention center|correctional|penitentiary|police station)\b", re.I)
@@ -1125,6 +1131,8 @@ def _lieux_ville(chemins):
         # d'excursions de Paris (bâtiment dans un ancien fort) : lieux d'enfermement, de police ou militaires écartés des lieux à voir
         d["lieux"] = [x for x in d["lieux"] if not (x.get("rubrique") in ("voir", "alentours") and LIEUX_PAS_A_VOIR.search(x.get("nom") or ""))]
         for x in d.get("lieux", []):
+            if x.get("cuisine") and _CUI_RE.search(x["cuisine"]):  # cuisines relevées avant le 29/12/2026 restées en anglais
+                x["cuisine"] = ", ".join(_CUI_FR.get(c.strip().replace(" ", "_"), c.strip()) for c in x["cuisine"].split(","))
             s_ = reparer_site(x.get("site"))
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):
                 x["site"] = s_ = "https://" + s_  # « www.statemuseumpa.org » : 22 000 sites sans « https:// » qui n'étaient pas affichés
@@ -2157,7 +2165,10 @@ def form_hist_html(l):
 def cout_hist(cc, ctx):
     """Indice du coût de la vie par année (robot_archives_formalites.py, Banque mondiale) : [[année, indice], …] croissant."""
     e = (ctx.get("cout_hist") or {}).get(cc) or {}
-    l = sorted([[k, x] for k, x in e.items() if k.isdigit() and isinstance(x, (int, float))])
+    # 29/12/2026 (relecture) : les années 1990 donnaient « Canada 1990 : 565 % », « Sénégal 336 % », « Pérou 208 % » : avant l'euro,
+    # la Banque mondiale donne la parité de la France en euros mais son change en francs (facteur ≈ 6,56, voir robot_cout.py) ;
+    # la fiche part de 2000 (l'archive garde les valeurs déjà relevées)
+    l = sorted([[k, x] for k, x in e.items() if k.isdigit() and int(k) >= 2000 and isinstance(x, (int, float))])
     # séries depuis 1990 : une année sur cinq et la dernière, pour rester lisible
     choix = [x for x in l if int(x[0]) % 5 == 0 or x is l[-1]] if len(l) > 8 else l
     return choix[-9:]
@@ -2233,7 +2244,7 @@ META_REDACTION = re.compile(
     r"|\b(?:nos|mes) (?:faits|données|informations|sources|renseignements)\b|\bdont (?:je|nous) dispos\w*"
     r"|\bje ne (?:peux|dispose|suis|sais)\b|\bnous ne (?:pouvons|disposons|savons)\b|\bje n.ai pas\b"
     r"|\bil n.est donc pas possible\b|\bne (?:sont|est) pas précisé(?:e|s|es)? ici\b|\bce guide s.en tient\b"
-    r"|\ben tant qu.(?:IA|assistant)", re.I)
+    r"|\bfourni(?:e|s|es)? ici\b|\ben tant qu.(?:IA|assistant)", re.I)
 
 
 def sans_meta(t):

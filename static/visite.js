@@ -356,7 +356,7 @@
   }
   function resto(r, quand, d) {
     if (!r) return '';
-    return '<li class="dv-r">🍽 <b>' + quand + '</b> : ' + E(r.nom) + ' <span class="dv-t">' + E((r.type || '').toLowerCase()) + (r.cuisine ? ', cuisine ' + E(r.cuisine) : '') + (local(r, d) ? ' · cuisine locale' : '') + ' · ' + dist(r._dp || 0) + '</span></li>';
+    return '<li class="dv-r">🍽 <b>' + quand + '</b> : ' + E(r.nom) + ' <span class="dv-t">' + E((r.type || '').toLowerCase()) + (r.cuisine && !/^(local|locale)$/i.test(r.cuisine) ? ', cuisine ' + E(r.cuisine) : '') + (local(r, d) || /^(local|locale)$/i.test(r.cuisine || '') ? ' · cuisine locale' : '') + ' · ' + dist(r._dp || 0) + '</span></li>';
   }
   function lienCartes(pts) {
     if (!pts.length) return '#';
