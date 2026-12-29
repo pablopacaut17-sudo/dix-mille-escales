@@ -1,12 +1,13 @@
-# Explorateur du site (téléphone et ordinateur) — 29/12/2026 19:41 UTC
+# Explorateur du site (téléphone et ordinateur) — 29/12/2026 21:29 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 260 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 254 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : dunedin-nz, elgin-us, bobo-dioulasso-bf, francfort-de, yagoua-cm, dibrugarh-in, arequipa-pe, dosquebradas-co
+Villes contrôlées : honolulu-us, philadelphie-us, nansana-ug, barranquilla-co, south-river-us, lianyungang-cn, fujimino-jp, novo-oriente-br
 
-## 🟡 À surveiller (1)
+## 🟡 À surveiller (2)
 
-### Fichier introuvable (requête en échec) (1)
+### Fichier introuvable (requête en échec) (2)
+- **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 
 ## Notes
