@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 29/12/2026 19:27 UTC
+# Explorateur du site (téléphone et ordinateur) — 29/12/2026 19:41 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 8 sections repliables ouvertes, 252 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 260 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : tauranga-nz, richmond-us-5387428, ramiros-ao, sheffield-gb, pamplemousses-mu, ota-jp, brasilia-br, giron-co
+Villes contrôlées : dunedin-nz, elgin-us, bobo-dioulasso-bf, francfort-de, yagoua-cm, dibrugarh-in, arequipa-pe, dosquebradas-co
 
 ## 🟡 À surveiller (1)
 
