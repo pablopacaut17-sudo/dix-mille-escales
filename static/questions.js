@@ -1364,7 +1364,7 @@
     if (m > -1 || a(/(quand partir|quand aller|meilleure periode|meilleur moment|meilleure saison|saison|climat|quel mois)/)) {
       if (!d.climat) return manque(d, 'le climat');
       if (m > -1) return climatMois(d, m) + lien(d, 'quand-partir', 'Voir le climat mois par mois');
-      return (d.meilleurs_mois && d.meilleurs_mois.length ? 'Les mois les plus agréables pour visiter ' + E(d.nom) + ' : <b>' + d.meilleurs_mois.join(', ') + '</b>. ' : 'Aucun mois n’est à la fois tempéré et sec ' + aV(d.nom) + '. ' + moinsPluvieux(d))
+      return (d.meilleurs_mois && d.meilleurs_mois.length ? 'Les mois les plus agréables pour visiter ' + E(d.nom) + ' : <b>' + d.meilleurs_mois.join(', ') + '</b>. ' : (d.mois_possibles || []).length ? 'Pas de mois vraiment sec ' + aV(d.nom) + ' : les plus agréables, avec des averses possibles, sont <b>' + d.mois_possibles.join(', ') + '</b>. ' : 'Aucun mois n’est à la fois tempéré et sec ' + aV(d.nom) + '. ' + moinsPluvieux(d))
         + (d.avis && d.avis.quand_partir ? E(d.avis.quand_partir) : '') + lien(d, 'quand-partir', 'Voir le climat mois par mois');
     }
     if (a(/(meteo|quel temps|temps fait|il fait|pleu|pluie|temperature|chaud|froid|neige|demain|cette semaine)/)) {

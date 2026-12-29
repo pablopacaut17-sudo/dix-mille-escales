@@ -54,7 +54,7 @@ LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="
         'stroke="currentColor" stroke-width="1.4"/><circle cx="15.5" cy="8" r="2.6" fill="#F2B705"/></svg>')
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800'
-         '&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'">')
+         '&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'">')
 # 09/12/2026 : polices chargées sans bloquer l'affichage (le texte paraît aussitôt avec la police du téléphone, puis bascule)
 
 
@@ -330,7 +330,16 @@ def page(root, titre, description, corps, recherche=True, image=None):
 <button type="button" class="theme-btn" id="theme-btn" aria-label="Changer le thème d’affichage">Thème : auto</button></div></header>
 <main class="wrap" id="contenu">{corps}</main>
 <footer class="foot" id="pied"><div class="in">{PROMO_VOISIN}<p class="foot-note"><span data-compteur>…</span> informations · mis à jour le <span data-maj>…</span> · <a href="{root}mentions-legales/">Mentions légales</a></p></div></footer>
-<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script><script src="{root}static/questions.js"></script><script src="{root}static/recherche.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script><script src="{root}static/hors-ligne.js"></script></body></html>"""
+<script src="{root}static/app.js"></script><script src="{root}static/fiche.js"></script>{_script_questions(root, corps)}<script src="{root}static/recherche.js"></script><script src="{root}static/lieux.js"></script><script src="{root}static/onglets.js"></script><script src="{root}static/carte.js"></script><script src="{root}static/carnet.js"></script><script src="{root}static/nav.js"></script><script src="{root}static/langue.js"></script><script src="{root}static/hors-ligne.js"></script></body></html>"""
+
+
+def _script_questions(root, corps):
+    """29/12/2026 (vitesse) : static/questions.js (≈ 210 Ko) n'est écrit que dans les pages qui ont une boîte à questions
+    ou « Voir à une date passée » ; ailleurs (Outils, Carnet, Destinations, pays…) static/recherche.js le charge à la
+    première question posée ou au premier toucher du champ de recherche."""
+    if re.search(r'class="[^"]*\bquestions\b', corps) or "arch-passe" in corps or 'class="q-input' in corps:
+        return f'<script src="{root}static/questions.js"></script>'
+    return ""
 
 
 SCRIPTS = ("app.js", "fiche.js", "questions.js", "recherche.js", "lieux.js", "onglets.js", "carte.js", "carnet.js", "nav.js", "langue.js", "hors-ligne.js")
@@ -532,7 +541,9 @@ def hero_srcset(u):
     (29/12/2026, Finition et vitesse : jusqu'à 1,2 Mo pour la seule photo de Sarlat sur téléphone)."""
     if "Special:FilePath" in u and re.search(r"[?&]width=\d+", u):
         l = [re.sub(r"([?&]width=)\d+", lambda m: m.group(1) + str(w), u) + f" {w}w" for w in (960, 1280, 1600)]
-        return f' srcset="{E(", ".join(l))}" sizes="100vw"'
+        # séance 2 : les téléphones (2 ou 3 pixels par point) prenaient la 1 280 ou la 1 600 px ; « 320px » sur téléphone
+        # leur fait prendre la 960 px (≈ 40 % de moins, encore nette sur l'écran d'un téléphone).
+        return f' srcset="{E(", ".join(l))}" sizes="(max-width: 700px) 320px, 100vw"'
     return ""
 
 
@@ -715,8 +726,11 @@ def decouvertes(v, ctx):
         h.append(f'<section class="block" id="agenda"><h2>Agenda : les prochains événements à {nom}</h2><ul class="excursions">{lignes}</ul>'
                  '<p class="note">Source : DATAtourisme, données des offices de tourisme (Licence Ouverte). Dates à confirmer auprès des organisateurs.</p></section>')
     fetes = (lire(f"fetes/{v['id']}.json") or {}).get("fetes", [])
+    fetes = [x for x in fetes if not re.search(r"\b(?:1[5-9]|20)\d\d\b", x.get("nom") or "")]  # éditions uniques (voir plus bas)
     if fetes:
         infos += sum(2 + sum(1 for k in ("desc", "site", "depuis", "mois") if x.get(k)) for x in fetes)
+        # 29/12/2026 (relecture) : sous « Les rendez-vous qui reviennent chaque année », Biarritz listait « Championnat de France
+        # d'échecs 1926 » ou « Championnat européen de snooker EBSA 1997 » : une édition unique (année dans le nom) n'y a pas sa place
         fetes = sorted(fetes, key=lambda x: (MOIS_NUM.get(x.get("mois", ""), 12), x["nom"]))
         lignes = "".join(f'<li><b>{E(x["nom"])}</b><span class="d">'
                          + " · ".join(y for y in ((E(maj(x["mois"])) if x.get("mois") else ""), (E(x["desc"]) if x.get("desc") else ""),
@@ -1085,6 +1099,11 @@ def lieux_ville(chemins):
     return res
 
 
+LIEUX_PAS_A_VOIR = re.compile(r"\b(?:centre de rétention|centre pénitentiaire|maison d.arrêt|maison centrale|établissement pénitentiaire|"
+                              r"prison (?:de|d.|du|centrale)|commissariat|gendarmerie|hôtel de police|centre de détention|"
+                              r"detention center|correctional|penitentiary|police station)\b", re.I)
+
+
 def _lieux_ville(chemins):
     if not chemins:
         return None
@@ -1102,6 +1121,9 @@ def _lieux_ville(chemins):
                       or x["distance_km"] <= (ra_ * 3 if x.get("rubrique") == "alentours"
                                               else r_ + 5 if x.get("rubrique") in ("manger", "acheter", "dormir")  # 15/12/2026 : marché à 43 km de São Paulo (robot Cohérence)
                                               else r_ * 2 + 10)]
+        # 29/12/2026 (relecture) : « Centre de rétention administrative Paris 1 » proposé comme « Château » dans les idées
+        # d'excursions de Paris (bâtiment dans un ancien fort) : lieux d'enfermement, de police ou militaires écartés des lieux à voir
+        d["lieux"] = [x for x in d["lieux"] if not (x.get("rubrique") in ("voir", "alentours") and LIEUX_PAS_A_VOIR.search(x.get("nom") or ""))]
         for x in d.get("lieux", []):
             s_ = reparer_site(x.get("site"))
             if s_ and not s_.startswith("http") and DOMAINE.match(s_):
@@ -2201,6 +2223,27 @@ def visiteurs_html(x, v, nom_pays):
     return ('<section class="block" id="visiteurs"><h2>D’où viennent les visiteurs</h2>' + "".join(h) + visiteurs_note(x) + '</section>')
 
 
+# 29/12/2026 (relecture de 10 fiches, Finition et vitesse séance 2) : l'IA de rédaction parle parfois de ses propres sources au
+# lecteur (« Les faits fournis ne comportent aucune normale climatique, je ne peux donc pas… », « les horaires ne figurent pas dans
+# nos informations ») : 15 164 villes rédigées sur 28 879 avaient au moins une phrase de ce genre (Paris, Dakar, Cuzco…).
+# Ces phrases sont retirées à la publication (le texte rédigé lui-même n'est pas touché, la Rédaction n'est pas relancée).
+META_REDACTION = re.compile(
+    r"\b(?:faits|données|informations|éléments|sources|renseignements)\s+(?:fournis|fournies|disponibles|vérifié(?:e|s|es)?|transmis|transmises|"
+    r"recueilli(?:e|s|es)?|à (?:ma|notre) disposition|de ce guide|du guide|dont (?:je|nous) dispos\w*)"
+    r"|\b(?:nos|mes) (?:faits|données|informations|sources|renseignements)\b|\bdont (?:je|nous) dispos\w*"
+    r"|\bje ne (?:peux|dispose|suis|sais)\b|\bnous ne (?:pouvons|disposons|savons)\b|\bje n.ai pas\b"
+    r"|\bil n.est donc pas possible\b|\bne (?:sont|est) pas précisé(?:e|s|es)? ici\b|\bce guide s.en tient\b"
+    r"|\ben tant qu.(?:IA|assistant)", re.I)
+
+
+def sans_meta(t):
+    """Retire d'un texte rédigé les phrases où l'IA parle de ses sources (« les faits fournis… », « je ne peux pas… »)."""
+    if not t or not META_REDACTION.search(t):
+        return t
+    phrases = re.split(r"(?<=[.!?…])\s+(?=[A-ZÀ-ÖØ-Þ«])", t)
+    return " ".join(p for p in phrases if not META_REDACTION.search(p)).strip()
+
+
 def normaliser_redaction(red):
     """09/12/2026 : l'IA renvoie parfois une liste au lieu d'une phrase (ou l'inverse) ; la publication plantait.
     On remet chaque champ dans la forme attendue au lieu d'arrêter tout le site."""
@@ -2224,6 +2267,16 @@ def normaliser_redaction(red):
             if not isinstance(x, list):
                 x = [x] if x else []
             r[k] = [t for t in (texte(e).strip() for e in x) if t]
+    # phrases où l'IA parle de ses sources (voir META_REDACTION) ; « Quand partir » sans normales : tout le texte part
+    # (la phrase calculée sur les normales, « Les mois les plus agréables… », reste affichée par la fiche)
+    if r.get("quand_partir") and META_REDACTION.search(r["quand_partir"]):
+        r["quand_partir"] = ""
+    for k in ("accroche", "pour_qui"):
+        if r.get(k):
+            r[k] = sans_meta(r[k])
+    for k in ("pourquoi", "conseils", "a_eviter", "un_jour", "trois_jours"):
+        if r.get(k):
+            r[k] = [t for t in (sans_meta(e) for e in r[k]) if t and len(t) > 15]
     return r
 
 
@@ -2534,7 +2587,10 @@ def page_ville(v, ctx):
             f'<span class="p" style="height:{min(100, round(m["pluie_mm"] / 3))}%"></span><span class="l">{MOIS[i].rstrip(".")}</span></div>'
             for i, m in enumerate(mois))
         ideaux = [MOIS_LONG[i] for i, k in best.items() if k == "ideal"]
+        possibles = [MOIS_LONG[i] for i, k in best.items() if k == "possible"]
+        # 29/12/2026 (relecture) : Paris lisait « Aucun mois n’est vraiment tempéré et sec » sans aucun mois proposé
         phrase = (f"Les mois les plus agréables pour visiter {E(v['nom'])} : {', '.join(ideaux)}." if ideaux
+                  else f"Pas de mois vraiment sec à {E(v['nom'])} : les plus agréables, avec des averses possibles, sont {', '.join(possibles)}." if possibles
                   else "Aucun mois n’est vraiment tempéré et sec : choisissez selon la chaleur et la pluie que vous tolérez.")
         avec_soleil = any(m.get("soleil_h") is not None for m in mois)
         lignes = "".join(f'<tr><td>{MOIS_LONG[i].capitalize()}</td><td>{round(m["tmax"]) if m["tmax"] is not None else "–"}°</td>'
@@ -2581,9 +2637,11 @@ def page_ville(v, ctx):
                         for n, p in (("Petit budget", 70), ("Budget moyen", 150), ("Confort", 300)))
         chc_ = cout_hist(v["pays"], ctx)  # archives du coût de la vie (08/12/2026) : montrées dès qu'il y a deux années
         evol_ = ('<p>Au fil des années (niveau des prix du pays comparé à celui de la France la même année, Banque mondiale) : '
-                 + " ; ".join(f'{a} : {round(x * 100)} %' for a, x in chc_) + '.</p>') if len(chc_) >= 2 else ""
-        corps.append(f'<section class="block" id="budget"><h2>Budget</h2><p class="lead">Pays : {E(nom_pays)}. Les prix y sont en moyenne à <b>{round(k * 100)} %</b> '
-                     f'de ceux de la France. Estimations par personne :</p>'
+                 + " ; ".join(f'{a} : {round(x * 100)} %' for a, x in chc_) + '.</p>') if len(chc_) >= 2 and v["pays"] != "FR" else ""
+        # 29/12/2026 (relecture) : « Pays : France. Les prix y sont en moyenne à 100 % de ceux de la France » sur les villes françaises
+        intro_ = ("Prix moyens en France, estimations par personne :" if v["pays"] == "FR" else
+                  f"Pays : {E(nom_pays)}. Les prix y sont en moyenne à <b>{round(k * 100)} %</b> de ceux de la France. Estimations par personne :")
+        corps.append(f'<section class="block" id="budget"><h2>Budget</h2><p class="lead">{intro_}</p>'
                      f'<div class="cols"><div class="table-scroll"><table><tbody>{lignes}</tbody></table></div>'
                      f'<div class="table-scroll"><table><thead><tr><th>Par jour, hébergement compris</th><th></th></tr></thead><tbody>{jours}</tbody></table></div></div>'
                      f'{evol_}<p class="note">Estimation tirée du niveau général des prix du pays (Banque mondiale, {cout["annee"]}). Les grandes villes touristiques sont souvent plus chères que la moyenne nationale.</p></section>')
@@ -2879,6 +2937,7 @@ def page_ville(v, ctx):
     if clim.get("mois"):
         donnees["climat"] = clim["mois"]
         donnees["meilleurs_mois"] = [MOIS_LONG[i] for i, k in meilleurs_mois(clim["mois"]).items() if k == "ideal"]
+        donnees["mois_possibles"] = [MOIS_LONG[i] for i, k in meilleurs_mois(clim["mois"]).items() if k == "possible"]
     if cout:
         donnees["cout"] = {"indice": cout["indice"], "annee": cout["annee"],
                            "prix": {"café": round(2.5 * cout["indice"], 1), "repas simple": round(15 * cout["indice"]),
@@ -3114,7 +3173,8 @@ def avec_robots(txt, v=None):
         boite += ('<style>#questions .q-form{display:flex;gap:.5rem;flex-wrap:wrap}#questions .q-input{flex:1 1 12rem;min-width:0}'
                   '#questions .q-sugg{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 0}#questions .q-sugg button{max-width:100%;white-space:normal;'
                   'font-size:.86rem;padding:.3rem .75rem;border-radius:999px;border:1px solid #ccc;background:transparent;cursor:pointer}'
-                  '#questions .q-rep{overflow-wrap:anywhere}#questions .q-rep img,#questions .q-rep table{max-width:100%}</style>')
+                  '#questions .q-rep{overflow-wrap:anywhere}#questions .q-rep img,#questions .q-rep table{max-width:100%}'
+                  '@media (max-width:700px){#questions .q-sugg button,#questions .q-btn{font-size:1rem;min-height:44px}}</style>')  # 16 px / 44 px sur téléphone
         if "static/questions.js" not in txt:
             boite += '<script src="../../static/questions.js" defer></script>'
     bloc = (boite + '<section id="donnees-robots" data-root="../../" aria-label="Données mises à jour chaque nuit"></section>'
@@ -3882,6 +3942,19 @@ def main():
     # d'être écrite dans la page (1,5 Mo de moins à lire avant d'afficher l'accueil sur téléphone) ; aucune donnée en moins.
     import hashlib
     ecrire("static/accueil.json", donnees)
+    # 29/12/2026 (vitesse) : static/accueil-1.json, villes phares + 1 000 premières grandes villes, sans les autres noms,
+    # avec leur rang (10e colonne) : la carte et les listes de l'accueil s'affichent avant l'arrivée de accueil.json.
+    rows1, n_np = [], 0
+    for i_, r_ in enumerate(rows):
+        if r_[7] != 1:
+            n_np += 1
+            if n_np > 1000:
+                continue
+        rows1.append(r_[:6] + [""] + r_[7:9] + [i_])
+    donnees1 = json.dumps({"c": rows1, "tz": tzs, "cont": {cc: pz["continent"] for cc, pz in pays.items()}, "tot": tot},
+                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    ecrire("static/accueil-1.json", donnees1)
+    accueil = accueil.replace("__DATAV1__", hashlib.sha1(donnees1.encode("utf-8")).hexdigest()[:10])
     accueil = accueil.replace("__DATAV__", hashlib.sha1(donnees.encode("utf-8")).hexdigest()[:10])
     ecrire("index.html", accueil.replace("__DATE__", ctx["maj_txt"])
            .replace("__INFOS__", str(cpt["informations"])).replace("__LIEUX__", nombre(cpt["lieux"]))

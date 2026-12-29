@@ -95,7 +95,7 @@
     // Photo de tête : 960 px sur téléphone au lieu de 1 600 (29/12/2026, Finition et vitesse)
     function srcset(u) {
       if (!/Special:FilePath/.test(u) || !/[?&]width=\d+/.test(u)) return '';
-      return ' srcset="' + E([960, 1280, 1600].map(function (w) { return u.replace(/([?&]width=)\d+/, '$1' + w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="100vw" fetchpriority="high"';
+      return ' srcset="' + E([960, 1280, 1600].map(function (w) { return u.replace(/([?&]width=)\d+/, '$1' + w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="(max-width: 700px) 320px, 100vw" fetchpriority="high"';  // téléphone : la 960 px (29/12/2026)
     }
     if (c.photo) {
       var cr = [c.photo.auteur, c.photo.licence].filter(Boolean).join(' · ') || 'Wikimedia Commons';
@@ -230,7 +230,7 @@
     if (d.climat) {
       var tmax = Math.max.apply(null, d.climat.map(function (m) { return m.tmax || 0; })), bas = Math.min(0, Math.min.apply(null, d.climat.map(function (m) { return m.tmin || 0; })));
       var best = d.meilleurs_mois || [];
-      h += sec('quand-partir', 'Quand partir', '<p class="lead">' + (best.length ? 'Les mois les plus agréables : ' + best.join(', ') + '.' : 'Aucun mois n’est à la fois tempéré et sec : choisissez selon la chaleur et la pluie que vous tolérez.') + '</p>'
+      h += sec('quand-partir', 'Quand partir', '<p class="lead">' + (best.length ? 'Les mois les plus agréables : ' + best.join(', ') + '.' : (d.mois_possibles || []).length ? 'Pas de mois vraiment sec : les plus agréables, avec des averses possibles, sont ' + d.mois_possibles.join(', ') + '.' : 'Aucun mois n’est à la fois tempéré et sec : choisissez selon la chaleur et la pluie que vous tolérez.') + '</p>'
         + '<div class="climat" aria-hidden="true">' + d.climat.map(function (m, i) { return '<div class="m ' + (best.indexOf(MOIS[i]) > -1 ? 'ideal' : '') + '"><span class="v">' + Math.round(m.tmax) + '°</span><span class="b" style="height:' + Math.max(4, Math.round((m.tmax - bas) / ((tmax - bas) || 1) * 100)) + '%"></span><span class="p" style="height:' + Math.min(100, Math.round(m.pluie_mm / 3)) + '%"></span><span class="l">' + MC[i] + '</span></div>'; }).join('') + '</div>'
         + '<details class="more"><summary>Voir le tableau mois par mois</summary><div class="table-scroll"><table><thead><tr><th>Mois</th><th>Max.</th><th>Min.</th><th>Pluie</th><th>Jours de pluie</th></tr></thead><tbody>'
         + d.climat.map(function (m, i) { return '<tr><td>' + MOIS[i] + '</td><td>' + Math.round(m.tmax) + '°</td><td>' + Math.round(m.tmin) + '°</td><td>' + m.pluie_mm + ' mm</td><td>' + (m.jours_pluie != null ? m.jours_pluie : '–') + '</td></tr>'; }).join('') + '</tbody></table></div></details>');
@@ -334,8 +334,8 @@
       h += sec('alentours', 'Aux alentours', '<ul class="excursions">' + au.slice(0, 12).map(function (f) { return '<li><b>' + E(f.nom) + (f.patrimoine_mondial ? '<span class="unesco-tag">Patrimoine mondial</span>' : '') + '</b><span class="d">' + E(f.type) + ' · ' + v(f.km) + ' km ' + E(f.direction) + ' · ≈ ' + duree(f.km) + ' de route</span></li>'; }).join('')
         + pr.map(function (p) { return '<li><b><a href="' + root + 'villes/' + p.slug + '/">' + E(p.nom) + '</a></b><span class="d">Ville voisine · ' + nb(p.km) + ' km · ≈ ' + duree(p.km) + ' de route</span></li>'; }).join('') + '</ul>');
     }
-    if (d.cout) h += sec('budget', 'Budget', '<p class="lead">Pays : ' + E(d.pays) + '. Les prix y sont en moyenne à <b>' + Math.round(d.cout.indice * 100) + ' %</b> de ceux de la France.</p><div class="table-scroll"><table><tbody>'
-      + Object.keys(d.cout.prix).map(function (k) { return '<tr><td>' + E(k.charAt(0).toUpperCase() + k.slice(1)) + '</td><td class="num">≈ ' + v(d.cout.prix[k]) + ' €</td></tr>'; }).join('') + '</tbody></table></div>' + (d.cout.hist && d.cout.hist.length > 1 ? '<p>Au fil des années (niveau des prix du pays comparé à celui de la France la même année, Banque mondiale) : ' + d.cout.hist.map(function (x) { return E(x[0]) + ' : ' + Math.round(x[1] * 100) + ' %'; }).join(' ; ') + '.</p>' : '') + '<p class="note">Estimation à partir du niveau des prix national (Banque mondiale, ' + E(d.cout.annee) + ').</p>');
+    if (d.cout) h += sec('budget', 'Budget', '<p class="lead">' + (d.cout.indice === 1 && /^France$/.test(d.pays) ? 'Prix moyens en France.' : 'Pays : ' + E(d.pays) + '. Les prix y sont en moyenne à <b>' + Math.round(d.cout.indice * 100) + ' %</b> de ceux de la France.') + '</p><div class="table-scroll"><table><tbody>'
+      + Object.keys(d.cout.prix).map(function (k) { return '<tr><td>' + E(k.charAt(0).toUpperCase() + k.slice(1)) + '</td><td class="num">≈ ' + v(d.cout.prix[k]) + ' €</td></tr>'; }).join('') + '</tbody></table></div>' + (d.cout.hist && d.cout.hist.length > 1 && d.pays !== 'France' ? '<p>Au fil des années (niveau des prix du pays comparé à celui de la France la même année, Banque mondiale) : ' + d.cout.hist.map(function (x) { return E(x[0]) + ' : ' + Math.round(x[1] * 100) + ' %'; }).join(' ; ') + '.</p>' : '') + '<p class="note">Estimation à partir du niveau des prix national (Banque mondiale, ' + E(d.cout.annee) + ').</p>');
     // Le change dans le temps (archives BCE, 05/12/2026) : même rendu que change_html() de build.py
     if (d.change_hist && d.devise) {
       var CHL = [['dernier', 'Dernier taux connu'], ['mois_1', 'Il y a un mois'], ['an_1', 'Il y a un an'], ['ans_5', 'Il y a 5 ans'], ['ans_10', 'Il y a 10 ans'], ['haut_12m', 'Plus haut sur 12 mois'], ['bas_12m', 'Plus bas sur 12 mois'], ['premier', 'Premier taux archivé']];

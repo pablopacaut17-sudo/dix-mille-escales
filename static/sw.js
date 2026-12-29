@@ -12,7 +12,7 @@ var COQUILLE = 'dme-coquille', VUES = 'dme-vues', CARNET = 'dme-carnet-v1', MAX_
 var BASE = new URL('./', self.location).href;  // …/dix-mille-escales/
 var ESSENTIELS = ['', 'carnet/', 'static/style.css', 'static/app.js', 'static/fiche.js', 'static/questions.js', 'static/recherche.js', 'static/lieux.js',
   'static/onglets.js', 'static/carte.js', 'static/carnet.js', 'static/nav.js', 'static/langue.js', 'static/leger.js', 'static/hors-ligne.js',
-  'static/index.json', 'static/recherche.json', 'static/accueil.json', 'static/compteur.json', 'static/reponses.json', 'static/manifest.webmanifest',
+  'static/index.json', 'static/recherche.json', 'static/accueil.json', 'static/accueil-1.json', 'static/compteur.json', 'static/reponses.json', 'static/manifest.webmanifest',
   'static/icones/favicon.svg', 'static/icones/icon-192.png', 'static/icones/icon-512.png', 'static/icones/apple-touch-icon.png'];
 // Données des villes rangées hors du site principal (deuxième et troisième espaces, copies de secours)
 var DONNEES = /^https:\/\/(pablopacaut17-sudo\.github\.io\/dme-donnees\/|raw\.githubusercontent\.com\/pablopacaut17-sudo\/)/;

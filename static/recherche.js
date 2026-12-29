@@ -294,7 +294,21 @@
     p.classList.add('ouvert');
     return p.querySelector('.questions');
   }
+  /* 29/12/2026 (vitesse) : questions.js n'est plus écrit dans les pages sans boîte à questions ; chargé à la demande */
+  var attenteQ = null;
+  function chargerQuestions(cb) {
+    if (window.DME_initQuestions) return cb && cb();
+    if (!attenteQ) {
+      attenteQ = [];
+      var sc = document.createElement('script'); sc.src = root + 'static/questions.js';
+      sc.onload = sc.onerror = function () { var l = attenteQ; attenteQ = null; l.forEach(function (f) { f(); }); };
+      document.head.appendChild(sc);
+    }
+    if (cb) attenteQ.push(cb);
+  }
+  window.DME_chargerQuestions = chargerQuestions;
   function poser(texte) {
+    if (!window.DME_initQuestions && !poser.essaye) { poser.essaye = 1; chargerQuestions(function () { poser(texte); }); return; }
     memoriser(texte, '');
     var b = boiteQuestions(), i = b && b.querySelector('.q-input'); if (!i) return;
     i.value = texte.trim();
@@ -406,6 +420,8 @@
   document.querySelectorAll('.questions .q-input').forEach(brancherBoite);
   document.addEventListener('focusin', function (e) { if (e.target && e.target.classList && e.target.classList.contains('q-input')) brancherBoite(e.target); });
   window.DME_brancherRecherche = brancherBoite;
+  // Premier toucher d'un champ de recherche : la boîte à questions se charge pendant que le lecteur tape (29/12/2026)
+  document.addEventListener('focusin', function (e) { var t = e.target; if (t && t.tagName === 'INPUT' && !window.DME_initQuestions && (t.id === 'q' || t.type === 'search' || t.closest('.top, .rch, form[role=search]'))) chargerQuestions(); });
   // Champs de filtre (liste des villes d'un pays, conseils, adresses, destinations) : un lien « Chercher partout »
   // apparaît sous le champ, pour qu'aucune recherche ne reste sans réponse.
   document.addEventListener('input', function (e) {

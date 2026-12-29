@@ -6,7 +6,7 @@
 <title>Lisbonne – Dix Mille Escales</title><link rel="icon" href="../../static/icones/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../static/icones/apple-touch-icon.png"><link rel="manifest" href="../../static/manifest.webmanifest"><meta name="theme-color" content="#12313B"><meta property="og:type" content="website"><meta property="og:site_name" content="Dix Mille Escales"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Lisbonne – Dix Mille Escales"><meta property="og:description" content="Sept collines, des tramways jaunes, des façades d’azulejos et l’Atlantique au bout de chaque rue en pente."><meta property="og:image" content="https://pablopacaut17-sudo.github.io/dix-mille-escales/static/icones/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#EEF3F1; --surface:#FFFFFF; --ink:#12313B; --muted:#56707A;
@@ -384,6 +384,14 @@ h1.city .badge{display:block;width:max-content;margin-top:.7rem;line-height:1.4}
 </style>
 <style>/* 29/12/2026 (Finition et vitesse) : sur téléphone, textes à 16 px au moins et touches de 44 px au moins */
 @media (max-width:700px){html body .rc-titre,html body .rc-villes a,html body .rc-villes button,html body .hint,html body .cpt-d,html body .q-sugg button,html body .chip,html body .crumbs,html body dt,html body .tip,html body .meta,html body .free{font-size:1rem}
+/* 29/12/2026 (Finition et vitesse, séance 2) : les styles propres à cette page écrite à la main, sur téléphone : textes à 16 px,
+   touches de 44 px (mêmes exceptions que static/style.css : étiquettes des onglets et de la barre du bas, cartes « En un coup d’œil », légendes). */
+@media (max-width:700px){
+  html body :is(.btn,.og-tout,.og-racc,.q-btn,.q-plus,.q-sugg button,.og-titre,.og-signaler,.og-signaler small,.og-sous a,.count,.note,.totop,.foot-note,.map-caption,.sky-note,.live-note,.badge,.day dt,.facts dt,.practical dd,.small,.theme li,.events li,.result li,.spots li,.season p,.dishes p,.hoods p,.hoods .for,.trips p,.beach p,.media li,.carnet,.carnet .names button,.site-foot,.site-foot a,.foot-cols a,.toc,.legal){font-size:1rem}
+  html body :is(.btn,.carnet .names button,.og-suivant button,.og-sous a,.totop,.brand,.theme-btn){min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  html body :is(.site-foot a,.foot-cols a){display:inline-flex;align-items:center;min-height:44px}
+  html body :is(.s-tools input,.s-tools select,.search input){min-height:44px;font-size:1rem}
+}
 html body .q-sugg button,html body .chip,html body .btn,html body .q-btn,html body .q-input,html body .og-racc{min-height:44px}html body .crumbs a{display:inline-flex;align-items:center;min-height:44px}}</style>
 </head>
 <body data-root="../../">

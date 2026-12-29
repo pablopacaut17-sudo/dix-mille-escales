@@ -6,7 +6,7 @@
 <title>Dix Mille Escales – Le guide de toutes les villes du monde de plus de 5 000 habitants</title><link rel="icon" href="static/icones/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="static/icones/apple-touch-icon.png"><link rel="manifest" href="static/manifest.webmanifest"><meta name="theme-color" content="#12313B"><meta property="og:type" content="website"><meta property="og:site_name" content="Dix Mille Escales"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Dix Mille Escales – le guide de toutes les villes du monde"><meta property="og:description" content="Que voir, climat, formalités, budget, histoire : un guide pour chacune des villes du monde de plus de 5 000 habitants."><meta property="og:image" content="https://pablopacaut17-sudo.github.io/dix-mille-escales/static/icones/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"></noscript>
 <style>
 :root{--bg:#EEF3F1;--surface:#FFFFFF;--ink:#12313B;--muted:#4F6973;--line:#CBD8D5;--sea:#2A7064;--buoy:#F2B705;--dot:#8AA39E;--grid:#D7E2DF;--soft:#E2ECE9;--mapbg:#E4EDEA;
 --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--text:"Literata",Georgia,"Times New Roman",serif;
@@ -377,8 +377,14 @@ html body .q-sugg button,html body .chip,html body .btn,html body .q-btn,html bo
   var regionName; try{regionName=new Intl.DisplayNames(['fr'],{type:'region'});}catch(e){regionName=null;}
   function country(cc){try{return regionName?regionName.of(cc):cc;}catch(e){return cc;}}
   function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’'\-]/g,' ');}
-  var C=D.c.map(function(r,i){return {i:i,name:r[0],cc:r[1],lat:r[2],lon:r[3],pop:r[4],tz:TZ[r[5]],alts:r[6]?r[6].split('|'):[],ph:r[7]===1,slug:r[8],rank:i+1};});
+  /* 29/12/2026 (vitesse) : d'abord static/accueil-1.json (villes phares + 1 000 grandes villes, ≈ 40 Ko), la carte et les
+     listes s'affichent ; puis static/accueil.json (toutes les villes de la carte) complète la carte (remplir() relancé). */
+  var C=[];
+  function lignes(D){
+  C=D.c.map(function(r,i){return {i:i,name:r[0],cc:r[1],lat:r[2],lon:r[3],pop:r[4],tz:TZ[r[5]],alts:r[6]?r[6].split('|'):[],ph:r[7]===1,slug:r[8],rank:(r[9]!=null?r[9]:i)+1};});
   var nonPh=0; C.forEach(function(c){ if(!c.ph){nonPh++; c.tier=nonPh<=1000?2:3;} else c.tier=1; c.full=false; c.key=norm(c.name+' '+c.alts.join(' '));});
+  }
+  lignes(D);
   var fmtN=new Intl.NumberFormat('fr-FR');
 
   /* ---- thème ---- */
@@ -441,6 +447,7 @@ html body .q-sugg button,html body .chip,html body .btn,html body .q-btn,html bo
 
   /* ---- recherche : static/recherche.js (recherche universelle, 15/12/2026 : villes, pays, lieux, plats, aéroports, questions) ---- */
 
+  function remplir(D){
   /* ---- chiffres ---- */
   var nC={},nCont={};C.forEach(function(c){nC[c.cc]=1;nCont[CONT[c.cc]]=1;});
   var totPop=C.reduce(function(s,c){return s+c.pop;},0);
@@ -449,20 +456,28 @@ html body .q-sugg button,html body .chip,html body .btn,html body .q-btn,html bo
   /* ---- continents ---- */
   var CN={EU:'Europe',AF:'Afrique',AS:'Asie',NA:'Amérique du Nord et centrale',SA:'Amérique du Sud',OC:'Océanie'};
   document.getElementById('conts').innerHTML=Object.keys(CN).map(function(k){var l=C.filter(function(c){return CONT[c.cc]===k;});return '<div class="cont"><h3>'+CN[k]+'<span>'+fmtN.format((TOT.continents||{})[k]||l.length)+' villes</span></h3><ul>'+l.slice(0,7).map(function(c){return '<li><button type="button" data-i="'+c.i+'">'+c.name+'</button><span>'+country(c.cc)+'</span></li>';}).join('')+'</ul></div>';}).join('');
-  document.querySelectorAll('#conts button,#phlist button').forEach(function(){});
-  function bindGo(scope){document.querySelectorAll(scope+' button[data-i]').forEach(function(b){b.addEventListener('click',function(){var c=C[+b.getAttribute('data-i')];var v=VIEWS.filter(function(v){return v[0]===CONT[c.cc];})[0];if(v)setView(v);select(c,false);document.getElementById('carte').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});});}
   bindGo('#conts');
+  phares();
+  }
+  function bindGo(scope){document.querySelectorAll(scope+' button[data-i]').forEach(function(b){b.addEventListener('click',function(){var c=C[+b.getAttribute('data-i')];var v=VIEWS.filter(function(v){return v[0]===CONT[c.cc];})[0];if(v)setView(v);select(c,false);document.getElementById('carte').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});});});}
+  function phares(){
 
   /* ---- phares ---- */
   var ph=C.filter(function(c){return c.ph;}).sort(function(a,b){return (b.full-a.full)||a.name.localeCompare(b.name,'fr');});
   document.getElementById('phlist').innerHTML=ph.map(function(c){return '<button type="button" class="'+(c.full?'full':'')+'" data-i="'+c.i+'">'+c.name+'</button>';}).join('');
   bindGo('#phlist');
 
+  }
+  remplir(D);
   resize(); applyTheme();
   var dep=C.filter(function(c){return c.name==='Paris';})[0]; if(dep)select(dep,false);
+  window.DME_accueilComplet=function(D2){var sl=sel&&sel.slug;lignes(D2);remplir(D2);if(sl){var n=C.filter(function(c){return c.slug===sl;})[0];if(n)select(n,false);}draw();};
   }
   var essais=0;
-  function charger(){fetch('static/accueil.json?v=__DATAV__').then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(demarrer).catch(function(){
+  function json(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+  function complet(){json('static/accueil.json?v=__DATAV__').then(function(D){if(window.DME_accueilComplet)window.DME_accueilComplet(D);}).catch(function(){});}
+  var parti=false;
+  function charger(){(parti?json('static/accueil.json?v=__DATAV__'):json('static/accueil-1.json?v=__DATAV1__').then(function(D){parti=true;demarrer(D);setTimeout(complet,50);return null;},function(){parti=true;return json('static/accueil.json?v=__DATAV__');})).then(function(D){if(D)demarrer(D);}).catch(function(){
     if(++essais<3)return setTimeout(charger,1500*essais);
     var m=document.getElementById('stats');if(m)m.insertAdjacentHTML('beforebegin','<p class="note">La liste des villes n’a pas pu être chargée : rechargez la page pour la carte et la recherche.</p>');});}
   charger();
