@@ -2,6 +2,14 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 29 décembre 2026 (séance « Application hors ligne », demande de Pablo)
+- But : l'application installée sur le téléphone marche sans réseau et se met à jour toute seule, sans réinstaller.
+- static/sw.js réécrit : réseau d'abord (toujours la version la plus récente), copie gardée au passage dans trois réserves : « coquille » (accueil, Mon carnet, fichiers static/ dont l'index de recherche, gardés dès l'installation), « vues » (300 dernières pages consultées et leurs données, les plus anciennes effacées), « carnet » (villes et pays gardés exprès, sans limite). Sans réseau : la copie, avec le bandeau « Hors connexion · données du … » ; page jamais vue : message « Pas de connexion » avec liens vers l'accueil et le carnet. Réseau très lent (plus de 7 s) : la copie si elle existe. Météo du jour, IA et cartes restent en direct (jamais gardées).
+- static/hors-ligne.js (nouveau, chargé sur toutes les pages par build.py : page(), fiches légères via leger.js, accueil, fiches écrites à la main) : enregistre sw.js, vérifie les mises à jour à chaque retour sur l'application et toutes les 30 min, bandeau « Nouvelle version — Recharger », navigator.storage.persist(). build.py met la date de la publication dans sw.js : chaque publication = nouvelle version, installée toute seule.
+- Bouton « Garder hors ligne » (remplace « Garder dans mon carnet ») sur chaque ville (page, sous-pages, donnees et lieux à toutes les adresses des espaces) et chaque pays (page et conseils) ; Mon carnet : liste des pays, section « Hors ligne » avec la place utilisée et « Tout oublier » (les itinéraires restent). Retirer une ville du carnet efface aussi sa copie.
+- Manifest vérifié (start_url et scope « ../ », display standalone, icônes 192/512 et maskable) : ajout de l'id (identique à l'ancien, pas de réinstallation), d'une icône maskable 192 et d'un raccourci « Mon carnet » ; balises iPhone apple-mobile-web-app-* (apple-touch-icon déjà là).
+- Tests : build --limite 50 (démo), node --check, Playwright à 390 px et sur ordinateur avec réseau coupé (accueil, recherche, ville vue, ville non vue, ville gardée, pays gardé, carnet, limite des pages vues, Tout oublier, retour du réseau et nouvelle version) : tout bon, aucune erreur console.
+
 ## 23 décembre 2026 (19 h 45 UTC, veille des pannes graves)
 - Panne grave (contrôle questions-réponses de 14 h 07) : sur la fiche de Somerset (Pennsylvanie), « Combien d'habitants à Somerset ? » et « Quelle distance entre Paris et Somerset ? » répondaient pour Bellflower (Californie), dont un ancien nom GeoNames est « Somerset » et qui est plus peuplée. Correction (static/questions.js, preferePage) : dans la boîte d'une fiche, une ville trouvée seulement par un autre nom identique au nom de la ville de la page cède la place à la ville de la page (questions simples et questions à deux villes). Ailleurs, rien ne change.
 
