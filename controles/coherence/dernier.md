@@ -1,10 +1,10 @@
-# Cohérence des données — 29/12/2026 13:10 UTC
+# Cohérence des données — 29/12/2026 15:51 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8622 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8158 distances de lieux.
 
-Villes contrôlées : leon-de-los-aldama-mx, budapest-hu, disina-ng, hamilton-nz, attadale-au, sembawang-estate-sg, sousse-tn, changqing-cn, dombivali-in, norcasia-co, kampala-ug, san-mateo-mexicaltzingo-mx, quito-ec, oakland-us, maua-br, les-lilas-fr, walsall-gb, perth-au, zapopan-mx, bucarest-ro, iapala-mz, newcastle-au, windsor-gardens-au, siwan-in, sapele-ng, ambasamudram-in, zamboanga-ph, ampere-br, harare-zw, evergreen-us, campinas-br, palm-bay-us, dourados-br, oleiros-pt, mytishchi-ru, adelaide-au, manhattan-us, rome-it, patigi-ng, bendigo-au, caboolture-au, zhaotong-cn, francistown-bw, kuala-pahang-my, kawasaki-jp, eten-pe, ibadan-ng, santa-maria-zolotepec-mx, recife-br, soledad-de-graciano-sanchez-mx, moreno-ar, malinovka-ru, peristeri-gr, melbourne-au, ecatepec-de-morelos-mx, minsk-by, letlhakeng-bw, port-moresby-pg, berwick-au, yezhou-cn, ain-beida-dz, nogata-jp, huzhou-cn, colonia-wanda-ar, niamey-ne, inkster-us, barquisimeto-ve, st-petersburg-us, piedecuesta-co, oost-souburg-nl, paris-11-popincourt-fr, auckland-nz, dallas-us, samara-ru, gimja-bet-maryam-et, townsville-au, whitby-nz, xinghua-cn, vryheid-za, bokhtariyon-tj …
+Villes contrôlées : bruxelles-be, buenos-aires-ar, banksia-grove-au, novo-hamburgo-br, bocoio-ao, marina-us, luiziana-br, chemnitz-de, ordynskoye-ru, jinzhong-cn, wembesi-za, adelaide-au, bau-ph, wollongong-au, manhattan-us, percut-id, nashville-us, abobo-ci, nizhniy-novgorod-ru, porto-alegre-br, stanthorpe-au, gravatai-br, al-qahirah-al-jadidah-eg, ashland-us-4744905, paso-de-los-libres-ar, albacete-es, new-malden-gb, dacca-bd, koulikoro-ml, sydney-au, nong-prue-th, christchurch-nz, houston-us, shahr-e-kord-ir, modesto-us, lubumbashi-cd, milan-it, arequipa-pe, mindarie-au, mendoza-ar, jimma-et, kitimat-ca, jardim-de-piranhas-br, yoshkar-ola-ru, schuttorf-de, vijayawada-in, bodo-td, brisbane-au, yio-chu-kang-sg, townsville-au, dallas-us, yidu-cn, fairfield-us, shubra-al-khaymah-eg, saint-petersbourg-ru, sao-paulo-br, cranbourne-west-au, sete-lagoas-br, mubende-ug, elwood-us-4920041, guatapara-br, ostrava-cz, bolintin-vale-ro, zhu-cheng-city-cn, magomeni-tz-155322, auckland-nz, bashan-cn-1899373, hamilton-nz, new-york-us, shahrak-e-pardisan-ir, delegacion-cuajimalpa-de-morelos-mx, lusaka-zm, dublin-ie, manaus-br, kingsford-au, sao-jose-dos-campos-br, saida-dz, grafton-us-5254739, galileia-br, l-hospitalet-de-llobregat-es …
 
-## 🟡 À surveiller (7)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -14,6 +14,9 @@ Villes contrôlées : leon-de-los-aldama-mx, budapest-hu, disina-ng, hamilton-nz
 - **Cono Norte (PE, cono-norte-pe-12157098)** : même nom et à 4.5 km de cono-norte-pe (47347 hab.) : non traité par build.py (seuil 3 km)
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
+
+### Accroche rédigée qui ne nomme pas la ville (1)
+- **Minato (JP, minato-jp)** : « Wakayama se découvre à pied, entre le château, les jardins et les rues commerçantes du centre. Les lieux cités dans les faits forment un parcours compact, où l'… »
 
 ## Notes
 
