@@ -31,7 +31,9 @@ JS_RELEVE = r"""() => {
   for (const h of titres) {
     let bloc = h.tagName === 'SUMMARY' ? h.parentElement : (h.closest('section, details, article, .card, li') || h.parentElement);
     if (bloc && bloc.tagName === 'MAIN') bloc = h.parentElement;
-    let t = (bloc ? bloc.innerText : '').replace(h.innerText, '').trim();
+    // textContent : les rubriques hors de l'écran sont en content-visibility (innerText les voit vides)
+    let t = (bloc ? (bloc.innerText.length > 20 ? bloc.innerText : bloc.textContent) : '').replace(h.textContent, '').replace(/\s+/g, ' ').trim();
+    if (!h.textContent.trim()) continue;
     out.push({ titre: h.innerText.trim().slice(0, 90), niveau: h.tagName, texte: t.slice(0, 1500), longueur: t.length,
                squelette: !!(bloc && bloc.querySelector('.sk, .squelette')) });
   }
@@ -144,9 +146,47 @@ def relire(page, slug, mobile, captures):
     return R
 
 
+def langues(b):
+    """Les langues proposées par le site sont des traductions de Google Traduction (static/langue.js) : on vérifie que les
+    rubriques récentes (itinéraire d'une journée, végétarien / chiens / pas cher, archives) sont bien traduites."""
+    hote = "https://pablopacaut17--sudo-github-io.translate.goog/dix-mille-escales/"
+    cas = [("villes/prague-cz/", "Fiche de Prague (onglet À faire, incontournables, itinéraire)"), ("itineraire/", "Itinéraire"),
+           ("archives/", "Archives"), ("villes/kakamega-ke/", "Fiche légère (Kakamega)")]
+    L = []
+    mots_fr = re.compile(r"\b(le|la|les|des|et|du|une|pour|dans|avec|est|sur)\b", re.I)
+    for lg in ("en", "es"):
+        for chemin, nom in cas:
+            ctx = b.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
+            pg = ctx.new_page()
+            try:
+                pg.goto(f"{hote}{chemin}?_x_tr_sl=fr&_x_tr_tl={lg}&_x_tr_hl={lg}&_x_tr_pto=wapp", wait_until="domcontentloaded", timeout=45000)
+                pg.wait_for_timeout(6000)
+                if chemin.startswith("villes/"):
+                    try:
+                        pg.click("#tab-afaire, .og-tab >> nth=1", timeout=4000); pg.wait_for_timeout(4000)
+                    except Exception:
+                        pass
+                t = pg.evaluate("() => (document.querySelector('main') || document.body).innerText")
+                n = len(t.split()) or 1
+                fr = len(mots_fr.findall(t))
+                L.append(f"- {lg} · {nom} : {n} mots, {round(100 * fr / n, 1)} % de petits mots français"
+                         + (" ⚠️ PAS TRADUIT" if fr / n > 0.06 else " ✅"))
+            except Exception as x:
+                L.append(f"- {lg} · {nom} : échec {str(x)[:100]}")
+            ctx.close()
+    return L
+
+
 def main():
     from playwright.sync_api import sync_playwright
     a = sys.argv[1:]
+    if "--langues" in a:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            L = ["# Langues (Google Traduction) sur les rubriques récentes", ""] + langues(b)
+            b.close()
+        open("langues.md", "w").write("\n".join(L)); print("\n".join(L))
+        return
     captures = None
     if "--captures" in a:
         i = a.index("--captures"); captures = a[i + 1]; del a[i:i + 2]
