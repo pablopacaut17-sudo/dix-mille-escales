@@ -1,14 +1,12 @@
-# Questions-réponses par ville — 29/12/2026 14:42 UTC
+# Questions-réponses par ville — 29/12/2026 15:52 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, dakar-sn, montreuil-fr, west-bend-us, tulancingo-mx, birmingham-gb, adjarra-bj, kenema-sl, nagbukel-ph, martapura-id, upper-mount-gravatt-au
+Villes contrôlées : kyoto-jp, lisbonne-pt, milan-it, buenos-aires-ar, banksia-grove-au, vespasiano-br, springs-za, marina-us, luiziana-br, nancy-fr, imsida-mt, jamshedpur-in
 
-## 🟠 À corriger (1)
-
-### Réponse fausse : aéroport (1)
-- **Montreuil (France, moyenne)** : la fiche donne ORY Paris-Orly Airport → « Montreuil · France 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Autou »
+✅ Aucun problème trouvé.
 
 ## Notes
 
+- Lisbonne : pas de boîte à questions sur la fiche, questions posées sur l'accueil.
 - Mois des questions météo : septembre. Données de comparaison : fichiers donnees.json.gz des fiches.
