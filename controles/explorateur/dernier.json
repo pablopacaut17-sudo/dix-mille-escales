@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-28T22:55:49Z",
+ "date": "2026-12-29T03:56:43Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 258,
+  "sections repliables ouvertes": 2,
+  "boutons touchés": 249,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 104,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "gyor-hu",
-  "milan-it",
-  "perth-au",
-  "berkeley-us",
-  "hachinohe-jp",
-  "broseley-gb",
-  "porto-alegre-br",
-  "urumqi-cn"
+  "san-martin-pe",
+  "julfa-ir",
+  "columbia-us-4381982",
+  "divinolandia-br",
+  "zurich-ch",
+  "dickinson-us",
+  "canberra-au",
+  "oodi-bw"
  ],
  "problemes": [
   {
@@ -34,50 +34,62 @@
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Perth (Australie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "San Martin (Pérou, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 53 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Berkeley (États-Unis, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "San Martin (Pérou, moyenne) [téléphone]",
+   "detail": "onglet « Plus » : la page dépasse de 170 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (459 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Broseley (Royaume-Uni, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 188 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Julfa (Iran, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 142 px : a (457 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Porto Alegre (Brésil, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Columbia (États-Unis, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (457 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Ürümqi (Chine, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 157 px : button.carnet-itin (445 px), a (552 px), button (652 px), a (453 px)"
+   "ou": "Divinolândia (Brésil, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Dickinson (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (542 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Canberra (Australie, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 184 px : a (556 px), button.carnet-itin (445 px), a (552 px), button (652 px)"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Oodi (Botswana, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 20 px : button.carnet-itin (428 px), a (534 px), button (634 px), a (453 px)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 5,
-  "a_surveiller": 3
+  "a_corriger": 8,
+  "a_surveiller": 2
  }
 }
