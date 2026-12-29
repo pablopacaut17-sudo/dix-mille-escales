@@ -3096,11 +3096,20 @@ def avec_robots(txt, v=None):
     boite = ""
     if v and 'class="q-input"' not in txt and 'id="questions"' not in txt:  # (« q-input » figure déjà dans le CSS de la page)
         boite = BOITE_QUESTIONS.format(nom=E(v["nom"]), slug=v["slug"])
+        # 29/12/2026 (séance 2) : la page écrite à la main n'a pas les styles de la boîte : les exemples débordaient sur téléphone
+        boite += ('<style>#questions .q-form{display:flex;gap:.5rem;flex-wrap:wrap}#questions .q-input{flex:1 1 12rem;min-width:0}'
+                  '#questions .q-sugg{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 0}#questions .q-sugg button{max-width:100%;white-space:normal;'
+                  'font-size:.86rem;padding:.3rem .75rem;border-radius:999px;border:1px solid #ccc;background:transparent;cursor:pointer}'
+                  '#questions .q-rep{overflow-wrap:anywhere}#questions .q-rep img,#questions .q-rep table{max-width:100%}</style>')
         if "static/questions.js" not in txt:
             boite += '<script src="../../static/questions.js" defer></script>'
     bloc = (boite + '<section id="donnees-robots" data-root="../../" aria-label="Données mises à jour chaque nuit"></section>'
             '<script src="../../static/robots-fiche.js" defer></script><script src="../../static/onglets.js" defer></script>'
             '<script src="../../static/hors-ligne.js" defer></script>')  # application hors ligne (29/12/2026)
+    # 29/12/2026 (séance 2, vérification en ligne) : sur Lisbonne, la boîte répondait « Impossible de charger la fiche » :
+    # la page écrite à la main n'avait pas le relais vers les espaces de données (donnees.json.gz y est déplacé)
+    if "window.__e2" not in txt:
+        txt = re.sub(r"(<head[^>]*>)", lambda m_: m_.group(1) + ESPACE2_JS, txt, count=1) if re.search(r"<head[^>]*>", txt) else ESPACE2_JS + txt
     return txt.replace("</main>", bloc + "</main>", 1) if "</main>" in txt else txt.replace("</body>", bloc + "</body>", 1)
 
 

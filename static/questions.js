@@ -1692,6 +1692,7 @@
         // dont le nom n'est fait que de mots courants n'est pas la réponse
         var villeCible = vc ? vc[1] : villePage;
         if (cel && villeCible && cel[1] !== villeCible && !motsLieu(cel[0]).some(function (m) { return m.length > 2 && !GENERIQUES.test(m); })) cel = null;
+        if (cel && archivesQ(q)) cel = null;  // 29/12/2026 : « Aéroports proches il y a une semaine ? » n'est pas l'aéroport de Madala
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;
