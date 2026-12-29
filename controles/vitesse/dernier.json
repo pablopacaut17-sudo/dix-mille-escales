@@ -1,23 +1,30 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-29T21:28:51Z",
+ "date": "2026-12-29T22:47:17Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "fresnillo-mx",
-  "edmonton-ca",
-  "nansana-ug",
-  "montevideo-uy",
-  "south-river-us",
-  "lianyungang-cn"
+  "mbanza-ngungu-cd",
+  "ubiaja-ng",
+  "los-angeles-us",
+  "kamarhati-in",
+  "hasselt-nl",
+  "nova-iguacu-br"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Chargement complet lent",
+   "ou": "Kāmārhāti (moyenne)",
+   "detail": "10.9 s"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 0
+  "a_surveiller": 1
  }
 }
