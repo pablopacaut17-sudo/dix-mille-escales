@@ -41,6 +41,7 @@
   // un nom de mois seul n'est pris pour une ville qu'en dernier recours (après les autres villes et les pays), jamais devant
   // la ville de la page (trouverVille)
   var parMois = false;
+  var COURANTS = { change: 1, taux: 1, prix: 1, temps: 1, semaine: 1, hier: 1, demain: 1, avant: 1, apres: 1, centre: 1, plage: 1, ville: 1, gare: 1, port: 1, pont: 1, marche: 1, eglise: 1, musee: 1, parc: 1 };
   function trouverVilleIndex(q) {  // parMois = vrai si la ville trouvée n'est qu'un nom de mois
     parMois = false;
     return trouverVilleIndex1(q, false) || trouverVilleIndex1(q, true);
@@ -52,6 +53,8 @@
       for (var l = Math.min(5, mots.length - i); l >= 1; l--) {
         var g = mots.slice(i, i + l).join(' ');
         if (l === 1 && (vide[g] || g.length < 3 || MOIS.indexOf(g) > -1)) continue;
+        // 29/12/2026 : mot courant qui n'est une ville qu'une fois les accents ôtés (« taux de change du yen » → Changé) : ville retenue seulement si écrite telle quelle
+        if (l === 1 && COURANTS[g] && noms[g] && String(q).toLowerCase().indexOf(String(noms[g][0]).toLowerCase()) < 0) continue;
         if (noms[g] && (l > long || (l === long && poids(noms[g]) > poids(meilleur)))) { meilleur = noms[g]; long = l; break; }
       }
     }

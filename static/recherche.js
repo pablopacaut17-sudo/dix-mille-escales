@@ -150,12 +150,16 @@
     var n = norm(v), m = n.split(' ').filter(Boolean);
     return /\?\s*$/.test(v) || /^(quel|quelle|quels|quelles|comment|combien|pourquoi|ou |faut|est ce|y a t|peut on|puis je|que |qu est|qui |quand|dois je|a quelle|meilleur|meilleure)/.test(n) || m.length >= 4;
   }
-  function villeDans(n) {  // la ville la plus longue citée dans le texte (« où manger à Lyon » → Lyon)
-    var m = n.split(' '), best = null, lg = 0;
+  // 29/12/2026 : mots courants qui sont aussi des noms de villes une fois les accents ôtés (« taux de change du yen » → Changé,
+  // en France) : la ville n'est retenue que si elle est écrite telle quelle, accents compris
+  var COURANTS = { change: 1, taux: 1, mois: 1, jour: 1, jours: 1, prix: 1, temps: 1, semaine: 1, hier: 1, demain: 1, avant: 1, apres: 1, centre: 1, plage: 1, ville: 1, gare: 1, port: 1, pont: 1, marche: 1, eglise: 1, musee: 1, parc: 1 };
+  function villeDans(n, brut) {  // la ville la plus longue citée dans le texte (« où manger à Lyon » → Lyon)
+    var m = n.split(' '), best = null, lg = 0, b_ = (brut || '').toLowerCase();
     for (var i = 0; i < m.length; i++) for (var l = Math.min(5, m.length - i); l >= 1; l--) {
       var g = m.slice(i, i + l).join(' ');
       if (l === 1 && (VIDES[g] || g.length < 3)) continue;
-      var v = parNom[g]; if (v && (l > lg || (l === lg && v.pop > best.pop))) { best = v; lg = l; break; }
+      var v = parNom[g]; if (v && l === 1 && COURANTS[g] && b_.indexOf(v.n.toLowerCase()) < 0) v = null;
+      if (v && (l > lg || (l === lg && v.pop > best.pop))) { best = v; lg = l; break; }
     }
     return best;
   }
@@ -168,7 +172,7 @@
     var n = norm(texte), groupes = [], question = estQuestion(texte);
     var mots_ = n.split(' ').filter(function (m) { return m && !VIDES[m]; });
     var add = function (g, items) { if (items.length) groupes.push([g, items]); };
-    var vc = villeDans(n), pc = paysDans(n);
+    var vc = villeDans(n, texte), pc = paysDans(n);
     // 1. Question : la boîte à questions répond (et propose l'IA)
     var q = { t: 'question', label: '💬 ' + (question ? 'Réponse du guide' : 'Poser la question') + ' : « ' + texte.trim() + ' »', sub: vc ? vc.n + ' · ' + vc.p : 'données du guide, puis l’IA si besoin' };
     if (question) add('Votre question', [q]);
@@ -249,7 +253,7 @@
     if (mots_.length) {
       // textes : seulement les mots qui ne sont ni une ville, ni un pays, ni un mois, ni un mot de question
       var m0 = mots_[0].slice(0, 2), mm = mots_.filter(function (m) { return m.length >= 4 && !parNom[m] && MOIS.indexOf(m) < 0 && !pays.some(function (p) { return p.noms.indexOf(m) > -1; }) && !/^(temps|meteo|visa|monnaie|prix|jours?|plage|hotel|autour|quel|quoi)$/.test(m); });
-      if (estQuestion(texte) && villeDans(n)) mm = [];
+      if (estQuestion(texte) && villeDans(n, texte)) mm = [];
       p.push(fichier(celebres, 'celebres', m0).then(function (l) {
         var tq = mots_.join(' '), r = [];
         (l || []).forEach(function (x) { if (r.length < 4 && norm(x[0]).replace(/^(le|la|les|l) /, '').indexOf(tq) === 0) r.push(x); });
