@@ -115,6 +115,10 @@
     page.querySelector('#carnet-export').onclick = function () {
       var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(lire(), null, 1)], { type: 'application/json' }));
       a.download = 'mon-carnet-dix-mille-escales.json'; a.click();
+      // 29/12/2026 : le téléchargement ne se voit pas toujours sur téléphone : une phrase le confirme
+      var b = this, n = b.parentNode.querySelector('.carnet-export-ok');
+      if (!n) { n = document.createElement('p'); n.className = 'note carnet-export-ok'; n.setAttribute('role', 'status'); b.parentNode.appendChild(n); }
+      n.textContent = 'Fichier « mon-carnet-dix-mille-escales.json » enregistré dans vos téléchargements : gardez-le pour retrouver votre carnet sur un autre appareil (« Importer un carnet »).';
     };
     page.querySelector('#carnet-import').onchange = function (e) {
       var fi = e.target.files[0]; if (!fi) return;

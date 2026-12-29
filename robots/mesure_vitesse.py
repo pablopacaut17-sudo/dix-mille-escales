@@ -27,6 +27,8 @@ PAGES = [
     ("Fiche écrite à la main (Lisbonne)", "villes/lisbonne-pt/"),
     ("Fiche légère (Tāfuna, débordait)", "villes/tafuna-as/"),
     ("Fiche (Fresnillo, débordait)", "villes/fresnillo-mx/"),
+    ("Fiche (Campinas, la plus lourde du robot Vitesse)", "villes/campinas-br/"),
+    ("Fiche (Somerfield, la plus lente du robot Vitesse)", "villes/somerfield-nz/"),
     ("Page pays (France)", "pays/fr/"),
     ("Page pays (Japon)", "pays/jp/"),
     ("Destinations", "pays/"),
