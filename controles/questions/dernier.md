@@ -1,18 +1,17 @@
-# Questions-réponses par ville — 29/12/2026 17:08 UTC
+# Questions-réponses par ville — 29/12/2026 17:58 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : kyoto-jp, lisbonne-pt, rio-grande-br, wolverhampton-gb, geelong-city-centre-au, auckland-nz, indian-river-estates-us, kakamega-ke, barquisimeto-ve, hollywood-us-4158928, man-ci, minsk-by
+Villes contrôlées : kyoto-jp, lisbonne-pt, capiata-py, novocheboksarsk-ru, tafuna-as, brisbane-au, emporia-us, mogadishu-so, valencia-ve, davenport-us, kwadukuza-za, hambourg-de
 
-## 🔴 Graves (2)
+## 🔴 Graves (1)
 
-### Réponse fausse : monnaie (2)
+### Réponse fausse : monnaie (1)
 - **Lisbonne (Portugal, moyenne)** : « Quelle monnaie utilise-t-on à Lisbonne ? » devrait citer EUR (euro) → « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Quelle monnaie utilise-t-on à Rio Grande ? » devrait citer BRL (réal brésilien) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »
 
-## 🟠 À corriger (45)
+## 🟠 À corriger (42)
 
-### Réponse qui ne parle pas de la ville demandée (36)
+### Réponse qui ne parle pas de la ville demandée (35)
 - **Lisbonne (Portugal, moyenne)** : « Que faire en 1 jour à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
 - **Lisbonne (Portugal, moyenne)** : « Que faire en 2 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
 - **Lisbonne (Portugal, moyenne)** : « Que visiter en 3 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
@@ -48,40 +47,34 @@ Villes contrôlées : kyoto-jp, lisbonne-pt, rio-grande-br, wolverhampton-gb, ge
 - **Lisbonne (Portugal, moyenne)** : « Faut-il laisser un pourboire à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
 - **Lisbonne (Portugal, moyenne)** : « Peut-on boire l'eau du robinet à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
 - **Lisbonne (Portugal, moyenne)** : « Itinéraire d'une journée depuis mon hôtel à Lisbonne » → « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Quelle monnaie utilise-t-on à Rio Grande ? » → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Demander à l’IA Signaler »
 
-### Météo sans température (2)
-- **Lisbonne (Portugal, moyenne)** : « Quel temps fait-il à Lisbonne en septembre ? » → « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Quel temps fait-il à Rio Grande en septembre ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
-
-### Réponse fausse : langue (2)
-- **Lisbonne (Portugal, moyenne)** : « Quelle langue parle-t-on à Lisbonne ? » devrait citer portugais → « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Quelle langue parle-t-on à Rio Grande ? » devrait citer portugais → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
-
-### Distance sans kilomètres (2)
-- **Lisbonne (Portugal, moyenne)** : « Quelle distance entre Paris et Lisbonne ? » → « Je n’ai pas pu comparer ces deux villes pour le moment. ✨ Demander à l’IA »
-- **Rio Grande (Brésil, moyenne)** : « Quelle distance entre Paris et Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
+### Budget sans montant (2)
+- **Lisbonne (Portugal, moyenne)** : « Impossible de charger la fiche de cette ville pour le moment. »
+- **Tāfuna (Samoa américaines, petite)** : « Tafuna · Samoa américaines Les robots n’ont pas encore collecté les prix pour Tafuna. Ils passent régulièrement : revenez bientôt. Voir la fiche de Tafuna Pas l »
 
 ### Itinéraire qui oublie les incontournables (ville témoin) (1)
 - **Lisbonne (Portugal, moyenne)** : « Que faire en 2 jours à Lisbonne ? » ne cite que 0 des lieux attendus (belem, jeronimos, alfama, sao jorge, commerce) → « Impossible de charger la fiche de cette ville pour le moment. »
 
-### Budget sans montant (1)
-- **Lisbonne (Portugal, moyenne)** : « Impossible de charger la fiche de cette ville pour le moment. »
+### Météo sans température (1)
+- **Lisbonne (Portugal, moyenne)** : « Quel temps fait-il à Lisbonne en septembre ? » → « Impossible de charger la fiche de cette ville pour le moment. »
+
+### Réponse fausse : langue (1)
+- **Lisbonne (Portugal, moyenne)** : « Quelle langue parle-t-on à Lisbonne ? » devrait citer portugais → « Impossible de charger la fiche de cette ville pour le moment. »
 
 ### Réponse fausse : aéroport (1)
 - **Lisbonne (Portugal, moyenne)** : la fiche donne LIS Lisbon Humberto Delgado Airport → « Impossible de charger la fiche de cette ville pour le moment. »
 
-## 🟡 À surveiller (6)
+### Distance sans kilomètres (1)
+- **Lisbonne (Portugal, moyenne)** : « Quelle distance entre Paris et Lisbonne ? » → « Je n’ai pas pu comparer ces deux villes pour le moment. ✨ Demander à l’IA »
 
-### Itinéraire sans découpage par jour (4)
+## 🟡 À surveiller (3)
+
+### Itinéraire sans découpage par jour (2)
 - **Lisbonne (Portugal, moyenne)** : « Que faire en 2 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
 - **Lisbonne (Portugal, moyenne)** : « Que visiter en 3 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Que faire en 2 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
-- **Rio Grande (Brésil, moyenne)** : « Que visiter en 3 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
 
-### « Quand partir » sans mois (2)
+### « Quand partir » sans mois (1)
 - **Lisbonne (Portugal, moyenne)** : « Impossible de charger la fiche de cette ville pour le moment. »
-- **Rio Grande (Brésil, moyenne)** : « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »
 
 ## Notes
 

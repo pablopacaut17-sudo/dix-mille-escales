@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-29T17:08:48Z",
+ "date": "2026-12-29T17:58:04Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "kyoto-jp",
   "lisbonne-pt",
-  "rio-grande-br",
-  "wolverhampton-gb",
-  "geelong-city-centre-au",
-  "auckland-nz",
-  "indian-river-estates-us",
-  "kakamega-ke",
-  "barquisimeto-ve",
-  "hollywood-us-4158928",
-  "man-ci",
-  "minsk-by"
+  "capiata-py",
+  "novocheboksarsk-ru",
+  "tafuna-as",
+  "brisbane-au",
+  "emporia-us",
+  "mogadishu-so",
+  "valencia-ve",
+  "davenport-us",
+  "kwadukuza-za",
+  "hambourg-de"
  ],
  "problemes": [
   {
@@ -291,58 +291,16 @@
    "detail": "« Itinéraire d'une journée depuis mon hôtel à Lisbonne » → « Impossible de charger la fiche de cette ville pour le moment. »"
   },
   {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Que faire en 2 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Itinéraire sans découpage par jour",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Que visiter en 3 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
-  },
-  {
    "gravite": "a_corriger",
-   "categorie": "Météo sans température",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Quel temps fait-il à Rio Grande en septembre ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Quelle monnaie utilise-t-on à Rio Grande ? » → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Quelle monnaie utilise-t-on à Rio Grande ? » devrait citer BRL (réal brésilien) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Quelle langue parle-t-on à Rio Grande ? » devrait citer portugais → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "« Quand partir » sans mois",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Distance sans kilomètres",
-   "ou": "Rio Grande (Brésil, moyenne)",
-   "detail": "« Quelle distance entre Paris et Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+   "categorie": "Budget sans montant",
+   "ou": "Tāfuna (Samoa américaines, petite)",
+   "detail": "« Tafuna · Samoa américaines Les robots n’ont pas encore collecté les prix pour Tafuna. Ils passent régulièrement : revenez bientôt. Voir la fiche de Tafuna Pas l »"
   }
  ],
  "corrige": [],
  "totaux": {
-  "grave": 2,
-  "a_corriger": 45,
-  "a_surveiller": 6
+  "grave": 1,
+  "a_corriger": 42,
+  "a_surveiller": 3
  }
 }
