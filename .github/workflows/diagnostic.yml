@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: "vitesse, horsligne, verif (plusieurs séparés par des virgules)"
+        description: "vitesse, horsligne, verif, relecture (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
 
@@ -60,6 +60,12 @@ jobs:
             echo; echo "=== Compteur publié"; curl -s https://pablopacaut17-sudo.github.io/dix-mille-escales/static/compteur.json | head -c 1500
           ) >> diag/res.txt 2>&1 || true
           tail -80 diag/res.txt
+      - name: "29/12/2026 : relecture de 10 fiches sur téléphone (robots/relecture_fiches.py)"
+        if: contains(inputs.quoi, 'relecture')
+        run: |
+          mkdir -p diag && cd diag
+          python3 ../robots/relecture_fiches.py --captures captures > relecture.log 2>&1 || true
+          tail -60 relecture.log
       - name: Dossier du résultat
         run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)
