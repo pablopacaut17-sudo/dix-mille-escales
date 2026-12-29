@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-29T08:18:28Z",
+ "date": "2026-12-29T14:42:30Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "koubia-gn",
-  "terrassa-es",
-  "suzhou-cn-1793743",
-  "lilongwe-mw",
-  "ikare-ng",
-  "imbert-do",
-  "campo-limpo-br",
-  "goiania-br",
-  "deqing-cn",
-  "melbourne-au"
+  "barcelone-es",
+  "istanbul-tr",
+  "dakar-sn",
+  "montreuil-fr",
+  "west-bend-us",
+  "tulancingo-mx",
+  "birmingham-gb",
+  "adjarra-bj",
+  "kenema-sl",
+  "nagbukel-ph",
+  "martapura-id",
+  "upper-mount-gravatt-au"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Montreuil (France, moyenne)",
+   "detail": "la fiche donne ORY Paris-Orly Airport → « Montreuil · France 📍 Ma position 🗺 Choisir sur la carte Centre-ville Mon hébergement : Chercher Ouvert en ce moment seulement Rayon : 500 m 1 km 2 km 5 km Autou »"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
