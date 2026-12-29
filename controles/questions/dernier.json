@@ -1,29 +1,348 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-29T15:52:09Z",
+ "date": "2026-12-29T17:08:48Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "kyoto-jp",
   "lisbonne-pt",
-  "milan-it",
-  "buenos-aires-ar",
-  "banksia-grove-au",
-  "vespasiano-br",
-  "springs-za",
-  "marina-us",
-  "luiziana-br",
-  "nancy-fr",
-  "imsida-mt",
-  "jamshedpur-in"
+  "rio-grande-br",
+  "wolverhampton-gb",
+  "geelong-city-centre-au",
+  "auckland-nz",
+  "indian-river-estates-us",
+  "kakamega-ke",
+  "barquisimeto-ve",
+  "hollywood-us-4158928",
+  "man-ci",
+  "minsk-by"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire en 1 jour à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire en 2 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire en 2 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Itinéraire qui oublie les incontournables (ville témoin)",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire en 2 jours à Lisbonne ? » ne cite que 0 des lieux attendus (belem, jeronimos, alfama, sao jorge, commerce) → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que visiter en 3 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que visiter en 3 jours à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quels sont les incontournables de Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Où manger à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelles sont les spécialités culinaires à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel temps fait-il à Lisbonne en septembre ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Météo sans température",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel temps fait-il à Lisbonne en septembre ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel budget prévoir par jour à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Budget sans montant",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Comment se déplacer à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Dans quel quartier dormir à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Est-ce que Lisbonne est une ville sûre ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire, manger et commerces dans un rayon de 1 km autour du centre de Lisbonne » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Faut-il un visa pour aller à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle monnaie utilise-t-on à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle monnaie utilise-t-on à Lisbonne ? » devrait citer EUR (euro) → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle langue parle-t-on à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : langue",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle langue parle-t-on à Lisbonne ? » devrait citer portugais → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel est l'aéroport le plus proche de Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : aéroport",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "la fiche donne LIS Lisbon Humberto Delgado Airport → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle heure est-il à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Combien d'habitants à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quand partir à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quels sont les jours fériés à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelles prises électriques à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel numéro d'urgence à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire en une demi-journée à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que voir à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire à Lisbonne quand il pleut ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire avec des enfants à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que faire le soir à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Où se promener à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Que manger à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle distance entre Paris et Lisbonne ? » → « Je n’ai pas pu comparer ces deux villes pour le moment. ✨ Demander à l’IA »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Distance sans kilomètres",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelle distance entre Paris et Lisbonne ? » → « Je n’ai pas pu comparer ces deux villes pour le moment. ✨ Demander à l’IA »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quel décalage horaire avec Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Quelles villes visiter près de Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Faut-il laisser un pourboire à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Peut-on boire l'eau du robinet à Lisbonne ? » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Lisbonne (Portugal, moyenne)",
+   "detail": "« Itinéraire d'une journée depuis mon hôtel à Lisbonne » → « Impossible de charger la fiche de cette ville pour le moment. »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Que faire en 2 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Itinéraire sans découpage par jour",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Que visiter en 3 jours à Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Météo sans température",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Quel temps fait-il à Rio Grande en septembre ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse qui ne parle pas de la ville demandée",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Quelle monnaie utilise-t-on à Rio Grande ? » → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Demander à l’IA Signaler »"
+  },
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Quelle monnaie utilise-t-on à Rio Grande ? » devrait citer BRL (réal brésilien) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Réponse fausse : langue",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Quelle langue parle-t-on à Rio Grande ? » devrait citer portugais → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  },
+  {
+   "gravite": "a_surveiller",
+   "categorie": "« Quand partir » sans mois",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "Distance sans kilomètres",
+   "ou": "Rio Grande (Brésil, moyenne)",
+   "detail": "« Quelle distance entre Paris et Rio Grande ? » → « Río Grande Río Grande : fréquentation : 9 613 voyageurs par an (2022). Ouvrir la fiche de Río Grande · Article Wikipédia D’après Wikidata et Wikipédia. Pas la r »"
+  }
+ ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
-  "a_corriger": 0,
-  "a_surveiller": 0
+  "grave": 2,
+  "a_corriger": 45,
+  "a_surveiller": 6
  }
 }
