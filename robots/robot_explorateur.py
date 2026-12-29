@@ -52,7 +52,8 @@ JS_ETAT = """() => {
     if (/^(Chargement|Je cherche|Lecture )[^.]{0,60}…$/.test(t) || e.matches('.sk')) charge.push(t || e.className);
   });
   const W = document.documentElement.clientWidth, deb = [];
-  const dansBande = e => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const x = getComputedStyle(p).overflowX; if (x === 'auto' || x === 'scroll' || x === 'hidden' || x === 'clip') return true; } return false; };
+  // 29/12/2026 (séance 3) : les éléments fixés à l'écran (barre du bas, « haut de page ») suivent la largeur élargie : ils ne sont pas la cause
+  const dansBande = e => { if (/fixed|sticky/.test(getComputedStyle(e).position)) return true; for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const cs = getComputedStyle(p), x = cs.overflowX; if (x === 'auto' || x === 'scroll' || x === 'hidden' || x === 'clip' || /fixed|sticky/.test(cs.position)) return true; } return false; };
   if (document.documentElement.scrollWidth > W + 2) {
     document.querySelectorAll('body *').forEach(e => {
       const r = e.getBoundingClientRect();
