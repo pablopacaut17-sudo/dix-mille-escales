@@ -2080,7 +2080,7 @@ def change_html(r, devise, monnaie):
             '« combien valait l’euro le 15 août 2015 ? » dans la boîte à questions.</p></section>')
 
 
-ARCH_PASSE = ('<details class="more arch-passe"><summary>Voir à une date passée (sécurité, change, prévisions, textes du guide, incontournables…)</summary>'
+ARCH_PASSE = ('<details class="more arch-passe"><summary>Voir à une date passée (sécurité, change, prévisions, aéroports, transports, photos, textes du guide, incontournables…)</summary>'
               '<p class="note">Chargement des archives…</p></details>')
 
 

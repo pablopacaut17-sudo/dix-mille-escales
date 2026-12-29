@@ -50,6 +50,16 @@ jobs:
             for i in 1 2 3; do git clone --quiet --depth 1 --branch "$b" "$URL" "$b" && break; rm -rf "$b"; sleep 20; done
             rm -rf "$b/.git"
           done
+          # 29/12/2026 : ambassades et transports de robot_osm (branches lieux, très lourdes) : seulement ces deux dossiers
+          for n in 0 1 2 3; do
+            b="donnees-lieux-$n"
+            for i in 1 2 3; do
+              git clone --quiet --depth 1 --filter=blob:none --no-checkout --branch "$b" "$URL" "$b" \
+                && git -C "$b" sparse-checkout set --no-cone "/diplomatie/" "/transports/" && git -C "$b" checkout --quiet "$b" && break
+              rm -rf "$b"; sleep 20
+            done
+            rm -rf "$b/.git"
+          done
           du -sh . ; ls
       - name: Branche des archives (seulement les index, sans les fichiers des jours passés)
         run: |

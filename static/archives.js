@@ -69,9 +69,11 @@
   function evolution(theme, cle, max) {
     return index(theme).then(function (ix) {
       var jours = Object.keys(ix.cles_jour || {}).filter(function (j) { return ix.cles_jour[j].indexOf(cle) >= 0; }).sort().reverse().slice(0, max || 12);
+      // 29/12/2026 : thèmes par ville (sans liste des clés dans l'index) : les 10 derniers jours archivés sont relus
+      if (!ix.cles_jour) jours = Object.keys(ix.jours || {}).filter(function (j) { var x = ix.jours[j]; return x.mode !== 'resume' && (!x.parts || x.parts.indexOf(part(cle)) >= 0); }).sort().reverse().slice(0, 10);
       return Promise.all(jours.map(function (j) {
         return fichier(theme, j, ix.jours[j], cle).then(function (f) { return { jour: j, valeur: (f.modifies || {})[cle], retire: (f.retires || []).indexOf(cle) >= 0 }; }, function () { return null; });
-      })).then(function (l) { return { depuis: ix.depuis, titre: ix.titre, source: ix.source, liste: l.filter(Boolean) }; });
+      })).then(function (l) { return { depuis: ix.depuis, titre: ix.titre, source: ix.source, liste: l.filter(function (e) { return e && (e.valeur !== undefined || e.retire); }) }; });
     });
   }
   var NIV_US = { 1: 'faire preuve des précautions normales', 2: 'faire preuve d’une prudence accrue', 3: 'reconsidérer le voyage', 4: 'ne pas voyager' };
@@ -90,6 +92,24 @@
       ['guides', String(d.gid), 'Guide Wikivoyage', function (v) { return (v.titre ? '<p><b>' + E(v.titre) + '</b>' + (v.langue && v.langue !== 'fr' ? ' (Wikivoyage en ' + E(v.langue) + ')' : '') + '</p>' : '') + (v.intro ? '<p>' + E(String(v.intro).slice(0, 900)) + '</p>' : '') + (v.url ? '<p><a href="' + E(v.url) + '" rel="noopener" target="_blank">Article</a></p>' : ''); }],
       ['incontournables', 'villes/' + d.gid, 'Incontournables relevés (Wikidata)', function (v) { return '<ol>' + ((v && v.lieux) || []).slice(0, 15).map(function (x) { return '<li>' + E(x[1]) + ' · ' + E(x[5]) + ' (' + x[4] + ' Wikipédia)</li>'; }).join('') + '</ol>'; }]
     ];
+    // 29/12/2026 (journée « Dix Mille Escales », séance 2, règle « archives de tout ») : toutes les données archivées
+    // qui concernent une ville ou son pays sont lisibles à une date passée (clés vérifiées sur la branche archives).
+    var g = String(d.gid), cc = d.cc || '';
+    function liste(a, f, n) { return '<ul>' + (a || []).slice(0, n || 12).map(function (x) { return '<li>' + f(x) + '</li>'; }).join('') + '</ul>'; }
+    l.push(
+      ['aeroports', 'aeroports:' + g, 'Aéroports proches', function (v) { return liste(v, function (x) { return E(x[1]) + (x[0] ? ' (' + E(x[0]) + ')' : '') + ' · ' + E(x[2]) + ' km'; }); }],
+      ['transports_villes', g, 'Lignes de transport en commun (OpenStreetMap)', function (v) { var li = (v && v.lignes) || {}; return '<p>' + Object.keys(li).map(function (k) { return E(k) + ' : ' + li[k] + ' ligne(s)'; }).join(' · ') + '</p>' + (v && v.reseaux ? '<p>Réseaux : ' + v.reseaux.map(E).join(', ') + '</p>' : ''); }],
+      ['reseaux', 'villes/' + g, 'Réseaux de transport et vélos en libre-service', function (v) { return liste(v, function (x) { return E(x.e || x.n || '') + (x.t ? ' <small>(' + E(x.t) + ')</small>' : ''); }); }],
+      ['fetes_releves', g, 'Fêtes et festivals relevés', function (v) { return liste(v && v.fetes, function (x) { return E(x.nom || ''); }, 20); }],
+      ['photos', g, 'Photos de la ville (crédits et licences)', function (v) { return liste(v && v.photos, function (x) { var t = String(x.t || 'Photo').slice(0, 80); return (x.page || x.u ? '<a href="' + E(x.page || x.u) + '" rel="noopener" target="_blank">' + E(t) + '</a>' : E(t)) + (x.a ? ' · ' + E(x.a) : '') + (x.l ? ' · ' + E(x.l) : ''); }); }],
+      ['noms', 'villes/' + g, 'Nom de la ville en français', function (v) { return Array.isArray(v) ? '<p><b>' + E(v[1] || '') + '</b>' + (v[0] ? ' (Wikidata ' + E(v[0]) + ')' : '') + '</p>' : resume(v); }],
+      ['specialites', 'pays/' + cc, 'Plats et boissons du pays', function (v) { var p = (v && v.plats) || {}; return liste(Object.keys(p).map(function (k) { return p[k]; }).sort(function (a, b) { return (b.n || 0) - (a.n || 0); }), function (x) { return E(x.nom) + (x.desc ? ' <small>(' + E(x.desc) + ')</small>' : ''); }, 15); }],
+      ['pourboire_eau', 'pays/' + cc, 'Pourboire et eau du robinet', function (v) { v = v || {}; return (v.pourboire && v.pourboire.length ? '<p><b>Pourboire</b></p>' + liste(v.pourboire, function (x) { return '« ' + E(x) + ' »'; }) : '') + (v.eau && v.eau.length ? '<p><b>Eau du robinet</b></p>' + liste(v.eau, function (x) { return '« ' + E(x) + ' »'; }) : '') + (!(v.pourboire || []).length && !(v.eau || []).length ? '<p>Aucune phrase relevée ce jour-là.</p>' : '') + (v.url ? '<p><a href="' + E(v.url) + '" rel="noopener" target="_blank">Wikivoyage, ' + E(v.titre || '') + '</a></p>' : ''); }],
+      ['cout_jour', 'cout:pays/' + cc, 'Coût de la vie du pays', resume],
+      ['feries_releves', cc, 'Jours fériés relevés', resume],
+      ['formalites_jour', 'passeports', 'Entrée avec un passeport français', function (v) { var x = v && v.FR && v.FR[cc]; return '<p>' + (x ? '<b>' + E(/^\d+$/.test(x) ? 'sans visa, ' + x + ' jours' : x) + '</b>' : 'Pas de donnée pour ce pays.') + '</p>'; }],
+      ['diplomatie', cc + '/FR', 'Ambassade et consulats de France', function (v) { return liste(v, function (x) { return E(x.nom || '') + (x.adresse ? ' · ' + E(x.adresse) : '') + (x.telephone ? ' · ' + E(x.telephone) : ''); }); }]
+    );
     if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);
     return l;
   }
@@ -117,13 +137,13 @@
       valeur(x[0], x[1], j).then(function (res) {
         if (res.valeur === undefined) r.innerHTML = '<p>' + (res.retire ? 'Donnée retirée le ' + dateFr(res.retire) + '.' : 'Pas encore archivée à cette date' + (res.depuis ? ' : les archives de « ' + E(x[2]) + ' » commencent le ' + dateFr(res.depuis) + '.' : '.')) + '</p>';
         else r.innerHTML = '<p><b>' + E(x[2]) + '</b> au ' + dateFr(j) + ' (relevé du ' + dateFr(res.jour) + ') :</p>' + x[3](res.valeur) + '<p class="note">Source : ' + E(res.source || '') + '.</p>';
-      }).catch(function () { r.innerHTML = '<p>Archives indisponibles pour le moment (elles commencent le 16 décembre 2026 : réessayez plus tard).</p>'; });
+      }).catch(function () { r.innerHTML = '<p>Archives de « ' + E(x[2]) + ' » indisponibles pour le moment (donnée ajoutée récemment : première archive au prochain passage du robot Archiveur, réessayez plus tard).</p>'; });
     };
     cible.querySelector('.arch-e').onclick = function () {
       var x = c[+cible.querySelector('.arch-t').value];
       r.innerHTML = '<p>Lecture des archives…</p>';
       evolution(x[0], x[1], 12).then(function (ev) {
-        if (!ev.liste.length) { r.innerHTML = '<p>Aucun changement archivé pour « ' + E(x[2]) + ' » (ou évolution disponible seulement pour les données par pays). Utilisez « Voir » avec une date.</p>'; return; }
+        if (!ev.liste.length) { r.innerHTML = '<p>Aucun changement archivé pour « ' + E(x[2]) + ' » dans les derniers relevés. Utilisez « Voir » avec une date.</p>'; return; }
         r.innerHTML = '<p><b>' + E(x[2]) + '</b> : ' + ev.liste.length + ' relevé(s) différent(s) depuis le ' + dateFr(ev.depuis) + '.</p><ul>' + ev.liste.map(function (e) { return '<li>' + dateFr(e.jour) + ' : ' + (e.retire ? 'retiré' : x[3](e.valeur)) + '</li>'; }).join('') + '</ul>';
       }).catch(function () { r.innerHTML = '<p>Archives indisponibles pour le moment.</p>'; });
     };
@@ -139,7 +159,7 @@
         + '</tbody></table></div>';
     }).catch(function () { el.innerHTML = '<p>Le catalogue de l’archiveur sera lisible après son premier passage (16 décembre 2026).</p>'; });
   }
-  window.DME_archives = { valeur: valeur, evolution: evolution, index: index, fiche: fiche, page: page, dateFr: dateFr, part: part, RAW: RAW };
+  window.DME_archives = { choix: choix, valeur: valeur, evolution: evolution, index: index, fiche: fiche, page: page, dateFr: dateFr, part: part, RAW: RAW };
   var p = document.getElementById('archives-catalogue');
   if (p) page(p);
 })();

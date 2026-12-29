@@ -66,6 +66,9 @@ différences quotidiennes (à confirmer par le journal journal/archiveur.json, b
 | tous | Journaux des robots (journaux) | chaque passage | écrasé | journaux/ | 19 Ko | ≈ 20 Ko |
 | robot_incontournables (créé le 15/12) | Incontournables de chaque ville (incontournables) | 4/jour (1 500 villes) | écrasé jusqu'au 21/12 | incontournables/ (depuis le 21/12/2026) | ≈ 2,5 Mo | ≈ 0,3 Mo |
 
+| robot_osm (créé avant le 16/12, oublié de l'inventaire) | Ambassades et consulats (diplomatie/osm-N.json des branches donnees-lieux-0…3) (diplomatie) | 4/jour | écrasé jusqu'au 29/12 | diplomatie/ (depuis le 29/12/2026), une clé « pays d'accueil/pays représenté » | ≈ 55 Ko | < 1 Ko |
+| robot_osm | Lignes et réseaux de transport en commun par ville (transports/osm-N.json, donnees-lieux-0…3) (transports_villes) | 4/jour | écrasé jusqu'au 29/12 | transports_villes/ (depuis le 29/12/2026), une clé par ville | ≈ 0,4 Mo | ≈ 5 Ko |
+
 **Bilan** : 29 données étaient écrasées (dont 9 n'avaient qu'une partie archivée) ; toutes sont archivées depuis le
 16/12/2026. 21/12/2026 : le robot Incontournables (créé le 15/12) était encore écrasé → 30e thème. Total des données
 suivies : 30 thèmes de l'archiveur + 17 archives thématiques plus anciennes = 47.
@@ -87,8 +90,21 @@ Total réel ≈ 3,4 Mo par jour hors incident (≈ 1,2 Go par an, l'estimation h
 dix-mille-escales-donnees-3 à -6 (installation depuis la conversation avec Pablo)** : datatourisme (≈ 0,9 Go par an à lui
 seul), puis notoriete (≈ 0,16 Go par an) et les bases des textes (encyclopedie, histoires, redaction, guides, photos, liens ≈ 155 Mo).
 
+**29/12/2026 (journée « Dix Mille Escales », séance 2, inventaire repris branche par branche)** : toutes les branches
+donnees-* relues fichier par fichier : seules les ambassades et les lignes de transport de robot_osm (branches
+donnees-lieux-0…3) étaient encore écrasées → 31e et 32e thèmes de l'archiveur (34 thèmes au catalogue). Les rapports des
+robots de contrôle (branche « controles ») gardent leur historique git ; les journaux sont archivés (thème journaux).
+Lisibles à une date passée depuis le 29/12/2026 (fiche → « Voir à une date passée » et « Évolution », et boîte à questions
+« aéroports près de Lyon le 20 décembre », « évolution des lignes de bus à Lyon ») : aéroports, lignes de transport, réseaux
+et vélos, fêtes relevées, photos (crédits), nom français, plats du pays, pourboire et eau, coût de la vie, jours fériés,
+entrée avec un passeport français, ambassade et consulats de France, en plus des 11 données déjà lisibles. Restent
+lisibles seulement par la page Archives (clé par lieu ou par région, pas par ville) : notoriété, chiffres des lieux,
+histoires, DATAtourisme, baignade, liens, langues, visiteurs (régions NUTS), agglomérations, avis.
+
 ## Place
 
+- 29/12/2026 : dépôt 2,83 Go, branche archives 609 Mo (journal de l'archiveur) ; à ≈ 3,4 Mo par jour, le seuil de 3,3 Go
+  serait atteint vers **mi-mai 2027**.
 - Dépôt mesuré le 16/12/2026 : 2,51 Go (API GitHub), dont branche archives ≈ 343 Mo (météo 322 Mo).
 - Premier passage de l'archiveur (états complets) : ≈ 174 Mo → ≈ 2,7 Go.
 - Croissance estimée : archiveur ≈ 3 à 4 Mo par jour (≈ 1,2 Go par an au pire, ≈ 0,5 Go si les textes changent peu) ;

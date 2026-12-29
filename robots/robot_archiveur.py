@@ -74,6 +74,11 @@ THEMES = [
     ("redaction", "Textes rédigés du guide", "donnees-redaction", ["redaction/"], "Dix Mille Escales", "jour", None),
     ("climat", "Climat moyen des villes (normales)", "donnees-climat", ["climat/"], "Open-Meteo, CC BY 4.0", "jour", None),
     ("journaux", "Journaux des robots (ce que chaque robot a fait)", "*", ["journal/"], "Dix Mille Escales", "jour", None),
+    # 29/12/2026 (journée « Dix Mille Escales », séance 2, inventaire repris) : deux données de robot_osm encore écrasées
+    # sur les branches donnees-lieux-0…3 (diplomatie/osm-N.json, transports/osm-N.json) → archivées ; une clé par
+    # « pays d'accueil/pays représenté » (ambassades) et une par ville (lignes et réseaux de transport).
+    ("diplomatie", "Ambassades et consulats (OpenStreetMap)", "donnees-lieux-*", ["diplomatie/"], "OpenStreetMap, ODbL", "jour", "ambassades"),
+    ("transports_villes", "Lignes et réseaux de transport en commun des villes (OpenStreetMap)", "donnees-lieux-*", ["transports/"], "OpenStreetMap, ODbL", "jour", "par_ville"),
 ]
 
 PAR_CLE = {"securite": "pays", "urgences": "pays", "pratique": "pays", "visiteurs": "pays", "langues": "langues",
@@ -142,10 +147,32 @@ def decouper(nom, obj, prefixe=""):
     return res
 
 
+def regrouper(mode, obj):
+    """29/12/2026 : clés directement lisibles depuis une fiche (thèmes répartis sur les 4 branches donnees-lieux-N)."""
+    res = {}
+    if mode == "ambassades" and isinstance(obj, list):
+        for x in obj:
+            if not isinstance(x, dict):
+                continue
+            hote = (str(x.get("cible") or "").split(";")[0] or "XX").upper()
+            res.setdefault(f"{hote}/{x.get('pays') or 'XX'}", []).append(x)
+        for k in res:
+            res[k].sort(key=lambda x: str(x.get("id")))
+    elif mode == "par_ville" and isinstance(obj, dict):
+        res = {str(k): v for k, v in obj.items()}
+    return res
+
+
 def cles_du_theme(sources, theme):
     nom, titre, branche, chemins = theme[:4]
+    mode = theme[6] if len(theme) > 6 else None
     res = {}
-    branches = [branche] if branche != "*" else sorted(d for d in os.listdir(sources) if d.startswith("donnees-"))
+    if branche == "*":
+        branches = sorted(d for d in os.listdir(sources) if d.startswith("donnees-"))
+    elif branche.endswith("*"):  # 29/12/2026 : même donnée répartie sur plusieurs branches (donnees-lieux-0…3)
+        branches = sorted(d for d in os.listdir(sources) if d.startswith(branche[:-1]) and os.path.isdir(os.path.join(sources, d)))
+    else:
+        branches = [branche]
     for b in branches:
         base = os.path.join(sources, b)
         for ch in chemins:
@@ -159,6 +186,13 @@ def cles_du_theme(sources, theme):
                         souche = re.sub(r"\.json(\.gz)?$", "", rel)
                         obj = lire_fichier(complet)
                         if obj is None:
+                            continue
+                        if mode in ("ambassades", "par_ville"):
+                            for k, v in regrouper(mode, obj).items():
+                                if k in res and isinstance(res[k], list) and isinstance(v, list):
+                                    res[k] = res[k] + v
+                                else:
+                                    res[k] = v
                             continue
                         if isinstance(obj, dict) and len(obj) >= 50 and nom not in ("conseils_canada", "feries_releves", "previsions", "journaux"):
                             res.update(decouper(souche, obj, pre_b + souche + "/"))
@@ -268,7 +302,7 @@ def main():
         nom, titre, branche, chemins, licence, rythme, mode = th
         if choisis and nom not in choisis:
             continue
-        if branche != "*" and not os.path.isdir(os.path.join(a.sources, branche)):
+        if "*" not in branche and not os.path.isdir(os.path.join(a.sources, branche)):
             bilan[nom] = "branche absente"
             continue
         try:
