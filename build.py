@@ -564,6 +564,7 @@ def liste_lieux(rub, items, niveau="phare"):
                                       "terrasse" if f.get("terrasse") == "oui" else "",
                                       f.get("vege", ""),  # végétarien / végan (OSM diet:*), 15/12/2026
                                       "chiens acceptés" + (" en terrasse" if f.get("chiens") == "en terrasse" else "") if f.get("chiens") in ("oui", "en terrasse") else "",
+                                      f.get("enfants", ""),  # table à langer, chaises hautes, coin enfants (OSM), 29/12/2026
                                       "Wi-Fi payant" if f.get("wifi") == "payant" else "Wi-Fi" if f.get("wifi") == "oui" else "",
                                       "service d’urgences" if f.get("urgences") == "oui" else "") if x)
         reperes = []
@@ -1486,6 +1487,7 @@ def voyageurs_html(nom, tous):
     groupes = [
         ("Végétarien et végan", pres([f for f in tous if f.get("rubrique") == "manger" and f.get("vege")]), "restaurant végétarien à "),
         ("Avec son chien", pres([f for f in tous if f.get("chiens") in ("oui", "en terrasse") or f.get("type") == "Parc à chiens"]), "hôtel acceptant les chiens à "),
+        ("En famille", pres([f for f in tous if f.get("enfants") and f.get("rubrique") in ("manger", "dormir")]), "restaurant avec chaise haute à "),
         ("Dormir pas cher", pres([f for f in tous if f.get("rubrique") == "dormir" and f.get("type") in ("Auberge de jeunesse", "Camping", "Maison d’hôtes")]), "dormir pas cher à "),
         ("Manger pas cher", pres([f for f in tous if f.get("type") == "Restauration rapide" or (f.get("rubrique") == "acheter" and f.get("type") in ("Marché", "Boulangerie"))]), "manger pas cher à "),
     ]
@@ -1495,13 +1497,14 @@ def voyageurs_html(nom, tous):
             continue
         det = lambda f: " · ".join(x for x in (f.get("type"), f.get("vege") if titre.startswith("Vég") else "",
                                               ("chiens acceptés" + (" en terrasse" if f.get("chiens") == "en terrasse" else "")) if titre.startswith("Avec") and f.get("chiens") else "",
+                                              f.get("enfants") if titre.startswith("En famille") else "",
                                               (str(f["distance_km"]).replace(".", ",") + " km") if f.get("distance_km") is not None else "") if x)
         blocs.append(f'<p><b>{titre}</b> <span class="note">(« {E(q + nom)} » dans la boîte à questions)</span></p><ul>'
                      + "".join(f"<li>{E(f['nom'])} <span class=\"note\">{E(det(f))}</span></li>" for f in l) + "</ul>")
     if not blocs:
         return ""
     return ('<section class="block" id="voyageurs"><h2>Végétariens, chiens et petit budget</h2>' + "".join(blocs)
-            + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », types d’hébergement ; '
+            + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », familles « changing_table » / « highchair » / « kids_area », types d’hébergement ; '
               'OpenStreetMap ne donne pas les prix. Distance depuis le centre.</p></section>')
 
 
@@ -2946,7 +2949,7 @@ def page_ville(v, ctx):
     if tous:
         cles = ("nom", "type", "rubrique", "adresse", "horaires", "cuisine", "etoiles", "payant", "site", "telephone",
                 "fauteuil", "terrasse", "wifi", "distance_km", "direction", "patrimoine_mondial", "id", "lat", "lon", "wikidata", "n", "urgences",
-                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis", "vege", "chiens", "nom_local")  # vege, chiens : 15/12/2026 ; nom_local : 21/12/2026
+                "wikivoyage", "histoire", "avis_moy", "avis_n", "avis", "vege", "chiens", "nom_local", "enfants")  # enfants : 29/12/2026  # vege, chiens : 15/12/2026 ; nom_local : 21/12/2026
         export = [{k: f[k] for k in cles if f.get(k)} for f in sorted(tous, key=lambda f: (f["rubrique"], -(notoriete(f) if f["rubrique"] == "voir" else 0), -f["infos"], f["nom"]))]
         plafond = {"phare": 600, "intermediaire": 60, "autre": 15}[v["niveau"]]  # adresses par rubrique (poids du site)
         plafond_voir = {"phare": 600, "intermediaire": 80, "autre": 25}[v["niveau"]]  # lieux à voir : de quoi composer 2 à 3 jours d'itinéraires (14/12/2026)
@@ -2968,6 +2971,8 @@ def page_ville(v, ctx):
                 return ("vege", 80 if q_ else 15)
             if f.get("chiens") in ("oui", "en terrasse") and f["rubrique"] in ("manger", "dormir"):
                 return ("chiens", 40 if q_ else 10)
+            if f.get("enfants") and f["rubrique"] in ("manger", "dormir"):  # en famille, 29/12/2026
+                return ("enfants", 40 if q_ else 10)
             if f["rubrique"] == "dormir" and t_ in ("Auberge de jeunesse", "Camping", "Maison d’hôtes"):
                 return ("budget", 80 if q_ else 10)
             return (f["rubrique"], plafond_voir if f["rubrique"] == "voir" else plafond)

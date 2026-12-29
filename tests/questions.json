@@ -884,5 +884,25 @@
   "interdit": [
    "undefined"
   ]
+ },
+ {
+  "q": "Restaurant avec chaise haute à Lyon ?",
+  "contient": [
+   "enfants|chaises hautes|table à langer"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
+ },
+ {
+  "q": "Où manger avec un bébé à Paris ?",
+  "contient": [
+   "enfants|chaises hautes|table à langer"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
  }
 ]

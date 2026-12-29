@@ -52,14 +52,17 @@ JS_ETAT = """() => {
     if (/^(Chargement|Je cherche|Lecture )[^.]{0,60}…$/.test(t) || e.matches('.sk')) charge.push(t || e.className);
   });
   const W = document.documentElement.clientWidth, deb = [];
+  const dansBande = e => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const x = getComputedStyle(p).overflowX; if (x === 'auto' || x === 'scroll' || x === 'hidden' || x === 'clip') return true; } return false; };
   if (document.documentElement.scrollWidth > W + 2) {
     document.querySelectorAll('body *').forEach(e => {
       const r = e.getBoundingClientRect();
-      if (r.right > W + 2 && r.width > 0 && vis(e) && !e.closest('.og-tabs,.table-scroll,pre,.maplibregl-map,[style*="overflow"]'))
-        deb.push(e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '') + ' (' + Math.round(r.right) + ' px)');
+      // 29/12/2026 (séance 3) : un élément rangé dans une bande qui défile (overflow calculé, ex. .carnet-btns, .og-sous) ne
+      // fait pas déborder la page ; on l'écartait seulement par sa classe, et le vrai coupable n'apparaissait pas dans les 4 cités
+      if (r.right > W + 2 && r.width > 0 && vis(e) && !e.closest('.og-tabs,.table-scroll,pre,.maplibregl-map,[style*="overflow"]') && !dansBande(e))
+        deb.push(e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '') + ' (' + Math.round(r.right) + ' px' + (e.children.length ? '' : ' « ' + (e.textContent || '').trim().slice(0, 30) + ' »') + ')');
     });
   }
-  return {texte: document.body ? document.body.innerText : '', vides, charge: charge.slice(0, 5), deborde: document.documentElement.scrollWidth - W, deb: deb.slice(0, 4),
+  return {texte: document.body ? document.body.innerText : '', vides, charge: charge.slice(0, 5), deborde: document.documentElement.scrollWidth - W, deb: deb.slice(-4),
           titre: (document.querySelector('h1') || {innerText: ''}).innerText};
 }"""
 

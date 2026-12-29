@@ -25,7 +25,7 @@ import robot_lieux as L
 INDEX = "https://download.geofabrik.de/index-v1-nogeom.json"
 COMPOSITES = {"alps", "britain-and-ireland", "dach", "us-midwest", "us-northeast", "us-pacific", "us-south", "us-west"}
 FREQUENCE_JOURS = 7
-VERSION_FILTRES = 8  # 8 (15/12/2026 au soir) : rues et promenades piétonnes avec fiche Wikidata, parcs à chiens, végétarien / végan et chiens acceptés ; 7 (15/12/2026) : édifices religieux, ponts, places, tours, palais, remparts notables (itinéraires) ; 6 (01/12/2026) : bornes de recharge, coworking, Wi-Fi ; 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
+VERSION_FILTRES = 9  # 9 (29/12/2026) : en famille (table à langer, chaises hautes, coin enfants : champ « enfants ») ; 8 (15/12/2026 au soir) : rues et promenades piétonnes avec fiche Wikidata, parcs à chiens, végétarien / végan et chiens acceptés ; 7 (15/12/2026) : édifices religieux, ponts, places, tours, palais, remparts notables (itinéraires) ; 6 (01/12/2026) : bornes de recharge, coworking, Wi-Fi ; 5 (30/11/2026) : toilettes publiques et eau potable ; 4 (29/11/2026) : sport, quartiers, location de vélos, aires de jeux ; à augmenter quand on ajoute des catégories : toutes les régions sont alors retraitées
 TRAVAIL = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "osm")
 FILTRES = [
     "nwr/amenity=restaurant,cafe,bar,pub,fast_food,ice_cream,marketplace,bus_station,ferry_terminal,bicycle_rental",

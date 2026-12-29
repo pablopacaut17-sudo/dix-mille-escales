@@ -79,7 +79,7 @@
   }
   function lieu(f) {
     var x_ = extras(f, slug);
-    var meta = reperes(f).concat([f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '', f.vege || '', f.chiens === 'oui' ? 'chiens acceptés' : f.chiens === 'en terrasse' ? 'chiens acceptés en terrasse' : '', f.wifi === 'payant' ? 'Wi-Fi payant' : f.wifi === 'oui' ? 'Wi-Fi' : '']).filter(Boolean).join(' · ');
+    var meta = reperes(f).concat([f.type, f.cuisine, f.etoiles ? f.etoiles + ' étoiles' : '', f.fauteuil === 'oui' ? 'accessible en fauteuil' : '', f.terrasse === 'oui' ? 'terrasse' : '', f.vege || '', f.chiens === 'oui' ? 'chiens acceptés' : f.chiens === 'en terrasse' ? 'chiens acceptés en terrasse' : '', f.enfants || '', f.wifi === 'payant' ? 'Wi-Fi payant' : f.wifi === 'oui' ? 'Wi-Fi' : '']).filter(Boolean).join(' · ');
     var p = f.id ? f.id.slice(4).split('/') : null;
     return '<li style="--c:var(--' + f.rubrique + ')"><h3>' + E(f.nom) + '</h3><div class="m">' + meta.split(' · ').filter(Boolean).map(function (x) { return '<span' + (/incontournable|Wikivoyage|avis de lecteurs/.test(x) ? ' class="rep"' : '') + '>' + E(x) + '</span>'; }).join('') + '</div>'
       + (f.adresse ? '<div class="i">' + E(f.adresse) + '</div>' : '') + (f.horaires ? '<div class="i">Horaires : ' + E(hfr(f.horaires)) + '</div>' : '')
@@ -141,15 +141,16 @@
       var vyp = function (l) { return l.sort(function (a, b) { return (a.distance_km || 99) - (b.distance_km || 99); }).slice(0, 5); }, vyh = '';
       [['Végétarien et végan', vyp(LV.filter(function (f) { return f.rubrique === 'manger' && f.vege; })), 'restaurant végétarien à '],
        ['Avec son chien', vyp(LV.filter(function (f) { return f.chiens === 'oui' || f.chiens === 'en terrasse' || f.type === 'Parc à chiens'; })), 'hôtel acceptant les chiens à '],
+       ['En famille', vyp(LV.filter(function (f) { return f.enfants && (f.rubrique === 'manger' || f.rubrique === 'dormir'); })), 'restaurant avec chaise haute à '],
        ['Dormir pas cher', vyp(LV.filter(function (f) { return f.rubrique === 'dormir' && /^(Auberge de jeunesse|Camping|Maison d’hôtes)$/.test(f.type); })), 'dormir pas cher à '],
        ['Manger pas cher', vyp(LV.filter(function (f) { return f.type === 'Restauration rapide' || (f.rubrique === 'acheter' && /^(Marché|Boulangerie)$/.test(f.type)); })), 'manger pas cher à ']].forEach(function (g) {
         if (!g[1].length) return;
         vyh += '<p><b>' + g[0] + '</b> <span class="note">(« ' + E(g[2] + d.nom) + ' » dans la boîte à questions)</span></p><ul>' + g[1].map(function (f) {
-          var det = [f.type, g[0].charAt(0) === 'V' ? f.vege : '', g[0].charAt(0) === 'A' && f.chiens ? 'chiens acceptés' + (f.chiens === 'en terrasse' ? ' en terrasse' : '') : '', f.distance_km != null ? String(f.distance_km).replace('.', ',') + ' km' : ''].filter(Boolean).join(' · ');
+          var det = [f.type, g[0].charAt(0) === 'V' ? f.vege : '', g[0].charAt(0) === 'A' && f.chiens ? 'chiens acceptés' + (f.chiens === 'en terrasse' ? ' en terrasse' : '') : '', g[0].charAt(0) === 'E' ? f.enfants : '', f.distance_km != null ? String(f.distance_km).replace('.', ',') + ' km' : ''].filter(Boolean).join(' · ');
           return '<li>' + E(f.nom) + ' <span class="note">' + E(det) + '</span></li>';
         }).join('') + '</ul>';
       });
-      if (vyh) h += sec('voyageurs', 'Végétariens, chiens et petit budget', vyh + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », types d’hébergement ; OpenStreetMap ne donne pas les prix. Distance depuis le centre.</p>');
+      if (vyh) h += sec('voyageurs', 'Végétariens, chiens et petit budget', vyh + '<p class="note">Source : OpenStreetMap (ODbL), régimes « diet », animaux « dog » / « pets », familles « changing_table » / « highchair » / « kids_area », types d’hébergement ; OpenStreetMap ne donne pas les prix. Distance depuis le centre.</p>');
     }
     // Parcs naturels régionaux et réserves naturelles (Wikidata, CC0), 15/12/2026 : même rendu que parcs_autres_html() de build.py
     if (d.parcs_autres && d.parcs_autres.length) {

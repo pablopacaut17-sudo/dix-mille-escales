@@ -88,6 +88,12 @@ RECHERCHES = [
     ("parc national Sydney", ["Sydney"]),
     ("Fushimi", ["Fushimi"]),
     ("pont Charles", ["Prague"]),
+    # 29/12/2026 (séance 3, vérification finale demandée par Pablo)
+    ("que faire à Prague en 2 jours", ["Prague"]),
+    ("où manger à Lyon", ["Lyon"]),
+    ("Kyoto incontournables", ["Kyoto"]),
+    ("taux de change du yen il y a un mois", ["yen|Japon|change"]),
+    ("restaurant avec chaise haute Lyon", ["Lyon"]),
 ]
 PAGES = [("prague-cz", ["Itinéraires", "Autour de moi", "Végétariens, chiens et petit budget", "Parcs naturels régionaux|Parcs nationaux"]),
          ("lisbonne-pt", ["Itinéraires|incontournables"]), ("kyoto-jp", ["Itinéraires"]),
@@ -179,7 +185,7 @@ def main():
                     bons, mauvais = (bons + 1, mauvais) if not m else (bons, mauvais + 1)
                     lignes.append(f"{'✅' if not m else '❌'} recherche « {q} »" + (f" manque {m}" if m else "") + " → " + " ".join(t.split())[:300])
             if mobile:  # 29/12/2026 : débordements de l'onglet « Pratique » signalés par l'Explorateur (fiches légères) : coupable exact
-                for slug in ("kigali-rw", "camas-es", "itagui-co", "lower-hutt-nz", "manaus-br", "nancy-fr", "marina-us"):
+                for slug in ("kigali-rw", "manaus-br", "nancy-fr", "recife-br", "davenport-us", "lusaka-zm", "wolverhampton-gb", "adelaide-au"):  # + 4 villes de l'Explorateur du 29/12 à 17 h 09
                     try:
                         page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(4000)
                         tabs = page.locator(".og-tab")

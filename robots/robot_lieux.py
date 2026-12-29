@@ -106,7 +106,7 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
-          "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant", "vege", "chiens")
+          "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant", "vege", "chiens", "enfants")
 COMMODITES = {"toilets", "drinking_water", "charging_station"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
 # Prises des bornes de recharge (clés socket:* d'OpenStreetMap) → noms courants
 PRISES = {"type2_combo": "CCS", "type2": "Type 2", "chademo": "CHAdeMO", "tesla_supercharger": "Tesla", "type1_combo": "CCS1",
@@ -273,6 +273,13 @@ def normaliser(el, date, v=None, alentours=False):
             f["puissance_kw"] = round(pmax) if pmax >= 10 else round(pmax, 1)
         if t.get("operator") or t.get("network") or t.get("brand"):
             f["exploitant"] = t.get("operator") or t.get("network") or t.get("brand")
+    # En famille (29/12/2026) : table à langer, chaises hautes, coin enfants sur les restaurants, cafés, hôtels, magasins, musées…
+    # (les toilettes publiques gardent leur champ « table_a_langer »)
+    if cle != "toilets" and rubrique in ("manger", "dormir", "acheter", "faire", "voir"):
+        enf_ = [x for k_, x in (("changing_table", "table à langer"), ("highchair", "chaises hautes"), ("kids_area", "coin enfants"))
+                if t.get(k_) == "yes" or (k_ == "changing_table" and t.get("changing_table:location"))]
+        if enf_:
+            f["enfants"] = ", ".join(enf_)
     if cle == "toilets" and t.get("changing_table") in ("yes", "no"):
         f["table_a_langer"] = "oui" if t["changing_table"] == "yes" else "non"
     if rubrique == "sante" and t.get("emergency") in ("yes", "no"):

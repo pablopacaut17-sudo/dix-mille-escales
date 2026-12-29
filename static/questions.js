@@ -908,6 +908,16 @@
     function proches(l) { l.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); }); return l.sort(function (a, b) { return a._d - b._d; }); }
     function ligne(x, plus) { return '<b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + (plus ? ' (' + plus + ')' : '') + ', ' + m_(x._d) + (x.adresse ? ' · ' + E(x.adresse) : '') + (x.horaires ? ' · 🕒 ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires) : ''); }
     var src = '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). À confirmer sur place.</p>';
+    // En famille (29/12/2026, Regard du voyageur « enfants, suite ») : restaurants, cafés, hôtels et magasins signalés avec une
+    // table à langer, des chaises hautes ou un coin enfants (OpenStreetMap changing_table, highchair, kids_area : champ « enfants »)
+    if (!/ (toilettes?|wc|sanitaires?) /.test(n) && (/ (chaises? hautes?|chaises? bebe|rehausseurs?|coins? (enfants?|jeux)|espaces? (enfants?|jeux)|kids? (area|corner|friendly)|family friendly|tables? a langer|langer) /.test(n)
+        || (/ (restaurants?|restos?|cafes?|manger|dejeuner|diner|hotels?|dormir|hebergements?) /.test(n) && / (enfants?|bebes?|famille|familles|familial|familiaux|poussettes?|tout petits?) /.test(n)))) {
+      var rubE = / (hotels?|dormir|hebergements?) /.test(n) ? 'dormir' : / (restaurants?|restos?|cafes?|manger|dejeuner|diner) /.test(n) ? 'manger' : '';
+      var le = (L || []).filter(function (x) { return x.lat != null && x.enfants && (!rubE || x.rubrique === rubE); });
+      if (!le.length) return 'Aucun' + (rubE === 'dormir' ? ' hébergement' : rubE === 'manger' ? ' restaurant ni café' : 'e adresse') + ' ' + aV(d.nom) + ' n’est encore signalé' + (rubE ? '' : 'e') + ' avec une table à langer, des chaises hautes ou un coin enfants dans OpenStreetMap (champs « changing_table », « highchair » et « kids_area », collectés depuis le 29 décembre 2026 : la fiche se complète au fil des passages des robots). Beaucoup d’établissements en ont sans que ce soit renseigné : demandez en réservant. Pour les sorties, essayez « que faire avec des enfants ' + aV(d.nom) + ' ».' + lien(d);
+      return (rubE === 'dormir' ? 'Hébergements' : rubE === 'manger' ? 'Restaurants et cafés' : 'Adresses') + ' pratiques avec des enfants ' + aV(d.nom) + ' (' + cpt(le.length, 'adresse signalée', 'adresses signalées') + '), les plus proches ' + de + ' :'
+        + liste(proches(le).slice(0, 10), function (x) { return ligne(x, x.enfants); }) + src;
+    }
     // Végétariens et végans
     if (/ (vegan|vegans|vegane|veganes|vegetalien|vegetaliens|vegetarien|vegetarienne|vegetariens|vegetariennes|veggie|sans viande) /.test(n)) {
       var vg = / (vegan|vegans|vegane|veganes|vegetalien|vegetaliens) /.test(n);
@@ -1061,7 +1071,7 @@
     // 21/12/2026 : « Où se promener à X ? » (≈ 300 questions sans réponse) : une balade d'une demi-journée à pied
     if (/ (ou se promener|se promener|se balader|ou flaner|flaner|une promenade|faire une balade|balade a pied|promenade a pied) /.test(n) && !/ (chiens?|velo|voiture|randonnee|bateau) /.test(n)) return { m: 'itin', k: 0.5 };
     if (/ (itineraire|parcours|circuit|balade|programme|aujourd hui|ce week end) /.test(n) && verbe && !/ (velo|voiture|route|randonnee|train) /.test(n)) return { m: 'itin', k: / week end /.test(n) ? 2 : 1 };
-    if (/ (crepes?|pizzas?|sushis?|burgers?|kebabs?|tapas|ramen|vegan|vegetarien|halal|casher|kasher|sans gluten|ouverts?|wifi|wi fi|terrasse|fauteuil|enfants?|prix|coute|cher) /.test(n)) return null;
+    if (/ (crepes?|pizzas?|sushis?|burgers?|kebabs?|tapas|ramen|vegan|vegetarien|halal|casher|kasher|sans gluten|ouverts?|wifi|wi fi|terrasse|fauteuil|enfants?|bebes?|familles?|poussettes?|chaises? hautes?|langer|coins? enfants?|prix|coute|cher) /.test(n)) return null;
     if (/ (specialites?|plats? (typiques?|locaux|locales?|traditionnels?|du pays)|que manger|quoi manger|gouter|cuisine (locale|typique|traditionnelle)|gastronomie|manger local|manger typique) /.test(n)) return { m: 'manger', spec: 1 };
     if (/ (ou manger|manger|restaurants?|resto|ou dejeuner|ou diner|ou boire un verre|bons? restos?) /.test(n)) return { m: 'manger' };
     if (/ (autour|alentours?|environs|excursions?|enfants?|famille|gratuits?|pluie|soir|nuit|sport|plages?|ski|randonn|velo|shopping) /.test(n)) return null;
