@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 29/12/2026 18:27 UTC
+# Questions-réponses par ville — 29/12/2026 18:39 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, karmeta-in, somerfield-nz, sassenheim-nl, isfahan-ir, arequipa-pe, sparta-us-4659177, adelaide-au, manukau-city-nz, engels-ru, moscou-ru
+Villes contrôlées : londres-gb, paris-fr, ushtobe-kz, diamond-creek-au, gislaved-se, suwon-kr, belo-horizonte-br, huapinol-mx, perth-au, sunshine-coast-au, bergisch-gladbach-de, rostov-on-don-ru
 
 ✅ Aucun problème trouvé.
 
