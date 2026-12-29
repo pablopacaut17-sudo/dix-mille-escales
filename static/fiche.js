@@ -11,7 +11,7 @@
     ['dormir', 'Dormir', 'Hôtels, auberges et maisons d’hôtes.'], ['faire', 'Activités', 'Plages, sports, loisirs.'], ['acheter', 'Acheter', 'Marchés, boutiques et artisanat.'], ['bouger', 'Gares et stations', 'Gares, stations, gares routières et terminaux de ferry.']];
   var GUIDE = [['comprendre', 'Comprendre {v}'], ['circuler', 'Se déplacer'], ['voir', 'Le guide : que voir'], ['faire', 'Le guide : que faire'], ['manger', 'Le guide : où manger'], ['sortir', 'Sortir le soir'], ['loger', 'Le guide : où dormir'], ['acheter', 'Le guide : shopping'], ['securite', 'Sécurité sur place'], ['sante', 'Santé'], ['communiquer', 'Communiquer'], ['respecter', 'Coutumes et savoir-vivre'], ['environs', 'Le guide : aux environs']];
   var JOURS = { Mo: 'lun', Tu: 'mar', We: 'mer', Th: 'jeu', Fr: 'ven', Sa: 'sam', Su: 'dim', PH: 'jours fériés', off: 'fermé' };
-  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1 };
+  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
   function lireJson(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
       var o = new Uint8Array(b);

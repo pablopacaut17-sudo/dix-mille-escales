@@ -37,9 +37,9 @@ a{color:var(--sea)}
 .city .badge{font-size:clamp(.8rem,1.4vw,1rem);letter-spacing:0;font-weight:600;line-height:1.4;vertical-align:.9em}
 .badge.full{background:var(--buoy);border-color:var(--buoy);color:#12313B}
 .facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
-.facts div{padding:.85rem .8rem .85rem 0}
+.facts div{padding:.85rem .8rem .85rem 0;min-width:0}
 .facts dt{font-family:var(--display);font-size:.82rem;color:var(--muted)}
-.facts dd{margin:.1rem 0 0;font-family:var(--display);font-weight:600;font-size:1.05rem}
+.facts dd{margin:.1rem 0 0;font-family:var(--display);font-weight:600;font-size:1.05rem;overflow-wrap:anywhere}
 section.block{margin-top:3.4rem}
 h2{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,3.6vw,2.4rem);letter-spacing:-.025em;line-height:1.1;margin:0 0 .8rem}
 h3{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:0;line-height:1.3}
