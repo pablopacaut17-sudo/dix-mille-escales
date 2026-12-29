@@ -1,20 +1,17 @@
-# Explorateur du site (téléphone et ordinateur) — 29/12/2026 17:09 UTC
+# Explorateur du site (téléphone et ordinateur) — 29/12/2026 17:30 UTC
 
-Durée : 15 min. Vérifié : 24 pages visitées, 12 sections repliables ouvertes, 260 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 12 sections repliables ouvertes, 251 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 112 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : rio-grande-br, wolverhampton-gb, geelong-city-centre-au, adelaide-au, indian-river-estates-us, lusaka-zm, recife-br, davenport-us
+Villes contrôlées : capiata-py, novocheboksarsk-ru, tafuna-as, brisbane-au, emporia-us, mbuji-mayi-cd, santa-cruz-de-la-sierra-bo, fresnillo-mx
 
-## 🟠 À corriger (8)
+## 🟠 À corriger (5)
 
-### Débordement sur téléphone (390 px) (8)
-- **Rio Grande (Brésil, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (421 px), a (495 px), button (595 px), a (453 px)
-- **Wolverhampton (Royaume-Uni, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 188 px : a (495 px), button (595 px), a (453 px), a (609 px)
-- **Geelong city centre (Australie, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : a (412 px), a (495 px), button (595 px), a (453 px)
-- **Adelaide (Australie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : a (449 px), a (495 px), button (595 px), a (453 px)
-- **Indian River Estates (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (478 px), button (577 px), a (453 px), a (647 px)
-- **Lusaka (Zambie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 171 px : a (495 px), button (595 px), a (453 px), a (609 px)
-- **Recife (Brésil, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)
-- **Davenport (États-Unis, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)
+### Débordement sur téléphone (390 px) (5)
+- **Tāfuna (Samoa américaines, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 171 px : a (495 px), button (595 px), a (621 px), a (782 px)
+- **Brisbane (Australie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 9 px : a (495 px), button (595 px), a (453 px), a (568 px)
+- **Emporia (États-Unis, petite) [téléphone]** : onglet « Pratique » : la page dépasse de 225 px : a (408 px), a (495 px), button (595 px), a (453 px)
+- **Santa Cruz de la Sierra (Bolivie, grande) [téléphone]** : onglet « Pratique » : la page dépasse de 164 px : a (495 px), button (595 px), a (453 px), a (568 px)
+- **Fresnillo (Mexique, moyenne) [téléphone]** : onglet « Pratique » : la page dépasse de 180 px : a (495 px), button (595 px), a (453 px), a (609 px)
 
 ## 🟡 À surveiller (1)
 

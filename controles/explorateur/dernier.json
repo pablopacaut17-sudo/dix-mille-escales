@@ -1,77 +1,59 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-29T17:09:43Z",
+ "date": "2026-12-29T17:30:28Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 12,
-  "boutons touchés": 260,
+  "boutons touchés": 251,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 112,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "rio-grande-br",
-  "wolverhampton-gb",
-  "geelong-city-centre-au",
-  "adelaide-au",
-  "indian-river-estates-us",
-  "lusaka-zm",
-  "recife-br",
-  "davenport-us"
+  "capiata-py",
+  "novocheboksarsk-ru",
+  "tafuna-as",
+  "brisbane-au",
+  "emporia-us",
+  "mbuji-mayi-cd",
+  "santa-cruz-de-la-sierra-bo",
+  "fresnillo-mx"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Rio Grande (Brésil, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (421 px), a (495 px), button (595 px), a (453 px)"
+   "ou": "Tāfuna (Samoa américaines, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 171 px : a (495 px), button (595 px), a (621 px), a (782 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Wolverhampton (Royaume-Uni, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 188 px : a (495 px), button (595 px), a (453 px), a (609 px)"
+   "ou": "Brisbane (Australie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (495 px), button (595 px), a (453 px), a (568 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Geelong city centre (Australie, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (412 px), a (495 px), button (595 px), a (453 px)"
+   "ou": "Emporia (États-Unis, petite) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (408 px), a (495 px), button (595 px), a (453 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Adelaide (Australie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 9 px : a (449 px), a (495 px), button (595 px), a (453 px)"
+   "ou": "Santa Cruz de la Sierra (Bolivie, grande) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 164 px : a (495 px), button (595 px), a (453 px), a (568 px)"
   },
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Indian River Estates (États-Unis, petite) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (478 px), button (577 px), a (453 px), a (647 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Lusaka (Zambie, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 171 px : a (495 px), button (595 px), a (453 px), a (609 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Recife (Brésil, grande) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Davenport (États-Unis, moyenne) [téléphone]",
-   "detail": "onglet « Pratique » : la page dépasse de 225 px : a (495 px), button (595 px), a (453 px), a (609 px)"
+   "ou": "Fresnillo (Mexique, moyenne) [téléphone]",
+   "detail": "onglet « Pratique » : la page dépasse de 180 px : a (495 px), button (595 px), a (453 px), a (609 px)"
   },
   {
    "gravite": "a_surveiller",
@@ -83,7 +65,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 8,
+  "a_corriger": 5,
   "a_surveiller": 1
  }
 }
