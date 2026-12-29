@@ -24,7 +24,7 @@
 > 3. Crédit photo affiché comme une adresse web (Montréal : « https://www.pxfuel.com/ ») : mettre « auteur inconnu, CC0 » ou le nom du site.
 > 4. Vitesse : remesurer (diagnostic.yml « vitesse ») en début de journée et comparer au tableau du 29/12 ; ce qui pèse encore le plus vient de l'extérieur du site (polices Google, photos Commons, fichiers de données de Lyon et Lisbonne ≈ 260 Ko).
 > 5. Le robot Rédaction (arrêté, crédits épuisés) : à sa reprise, ajouter aux consignes « ne jamais parler des faits fournis ni de ses propres sources » (sans changer volume ni modèle) ; le filtre de build.py reste en place.
-> 6. Génération du site : 1 574 s le 29/12 à 21 h UTC contre 1 121 s à 19 h 35 (même nombre de villes) : vérifier au passage suivant si c'est la machine de GitHub ou les filtres ajoutés le 29/12 (textes rédigés, lieux, cuisines) ; l'Explorateur relancé à 21 h 28 UTC : relire son rapport (issue « Robot de contrôle »).
+> 6. Génération du site : 1 574 s le 29/12 à 21 h UTC contre 1 121 s à 19 h 35 (même nombre de villes) : vérifier au passage suivant si c'est la machine de GitHub ou les filtres ajoutés le 29/12 (textes rédigés, lieux, cuisines).
 > 7. Textes Wikivoyage anciens (« dernière mise à jour : fév. 2018 ») : signaler l'âge du texte en tête de rubrique plutôt qu'à chaque adresse.
 
 > **Journée « Dix Mille Escales » du 29/12/2026 (demande de Pablo du 28/12 : « finir ce qui reste sur le guide »), séance 1 faite (16 h-17 h 30, détails dans data/ameliorations.md)** :
