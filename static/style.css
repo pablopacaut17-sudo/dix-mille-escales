@@ -156,7 +156,7 @@ td.num{font-weight:600;white-space:nowrap}
 .o-choix{list-style:none;padding:0;margin:.4rem 0;display:flex;flex-wrap:wrap;gap:.4rem}
 .o-choix li{font-family:var(--display);font-size:.92rem;padding:.3rem .5rem .3rem .8rem;border-radius:999px;background:var(--soft);display:flex;align-items:center;gap:.3rem}
 .o-choix button{all:unset;cursor:pointer;padding:0 .35rem;color:var(--muted)}
-.o-coche{font-family:var(--display);font-size:.92rem;margin-right:1rem;display:inline-flex;gap:.35rem;align-items:center}
+.o-coche{font-family:var(--display);font-size:1rem;min-height:44px;margin-right:1rem;display:inline-flex;gap:.35rem;align-items:center}
 .o-coche input,.o-cases input,#itin-depart{width:24px;min-width:24px;height:24px;flex:none;margin:0;accent-color:var(--sea)}  /* cases du planificateur à 24 px au doigt (robot Vitesse, 15/12/2026) */
 .o-envies{border:1px solid var(--line);border-radius:12px;padding:.6rem .9rem;margin:.8rem 0}
 .o-envies legend{font-family:var(--display);font-size:.85rem;color:var(--muted)}
@@ -362,8 +362,12 @@ body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
    interlignage plus aéré. « html body » passe devant les styles ajoutés ensuite par les scripts (onglets.js). */
 @media (max-width:700px){
   html body{line-height:1.7}
-  html body :is(.facts dt,.places .m,.places a,.places .i a,.legend,.badge,.crumbs,.near span,.search li span,.weather .d,.weather .r,.weather .w,thead th,.og-tab .og-n,.foot-note,.q-infos,.carac,.histoire summary,.avis-l,.excursions .d,.persons span,.o-champ label,.unesco-tag,.vignette figcaption,.galerie figcaption,.galerie figcaption a,.hero-photo figcaption,.climat .m,.climat .v,.hint,.o-sugg span,.o-liste small,.o-liste a span){font-size:max(.875rem,14px)}
-  html body :is(.places .i,.histoire p,.q-sugg button,.chip,.sommaire a,.og-sous a,table,.tab-meteo,.note,.o-cases li,.o-prog > li,.persons b){font-size:max(.95rem,15px)}
+  /* 29/12/2026 (Finition et vitesse) : 16 px pour tout le texte lisible ; restent à 14 px les cases étroites (tableaux météo et climat,
+     compteurs des onglets, « hab. » des listes, légendes et crédits photo) qui débordaient sinon sur 390 px */
+  html body :is(.legend,.near span,.search li span,.weather .d,.weather .r,.weather .w,thead th,.og-tab .og-n,.climat .m,.climat .v,.o-sugg span,.o-liste small,.o-liste a span,.hero-photo figcaption,.galerie figcaption,.galerie figcaption a,.vignette figcaption){font-size:max(.875rem,14px)}
+  html body :is(.facts dt,.places .m,.places a,.places .i a,.badge,.crumbs,.foot-note,.q-infos,.carac,.histoire summary,.avis-l,.excursions .d,.persons span,.o-champ label,.unesco-tag,.hint){font-size:max(1rem,16px)}
+  html body :is(.places .i,.histoire p,.q-sugg button,.chip,.sommaire a,.og-sous a,.note,.o-cases li,.o-prog > li,.persons b){font-size:max(1rem,16px)}
+  html body :is(table,.tab-meteo){font-size:max(.95rem,15px)}
   html body :is(.chip,.sommaire a,.q-sugg button,.og-sous a,.carnet-btns button,.carnet-btns a,.tout-voir,.o-petit,.o-bouton,.o-ajout,.o-actions button,.q-btn,.me-liste button,#phlist button,#conts button,.views button){min-height:44px;display:inline-flex;align-items:center;justify-content:center}
   html body .theme-btn{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
   html body :is(.near a,.foot-cols a,.foot a,.o-liste a){min-height:44px;display:flex;align-items:center}
@@ -396,3 +400,18 @@ body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 .rch-ailleurs button{font-family:var(--display);font-size:.9rem;padding:.4rem .8rem;min-height:40px;border-radius:999px;border:1px dashed var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
 .og-partout{display:block;width:100%;margin-top:.4rem}
 @media (max-width:640px){.rch-panneau{padding:56px 8px 16px}.rch-liste{position:static;margin-top:.4rem;box-shadow:none}}
+/* 29/12/2026 (Finition et vitesse, demande de Pablo) : sur téléphone, textes à 16 px au moins et touches de 44 px au moins
+   (« html body » : passe devant les styles ajoutés par les scripts). Seules exceptions : les étiquettes sous les icônes des 7 onglets
+   et de la barre du bas (12 à 13 px, sinon elles ne tiennent pas sur 390 px), les intitulés des cartes « En un coup d’œil » (le chiffre doit rester plus gros) et les mentions « hab. » des listes de villes. */
+@media (max-width:700px){
+  html body .crumbs{font-size:1rem}
+  html body .crumbs a{display:inline-flex;align-items:center;min-height:44px}
+  html body .carnet-btns button,html body .carnet-btns a{font-size:1rem;min-height:44px}
+  html body .og-racc,html body .og-tout,html body .rch-ailleurs button,html body .q-sugg button,html body .chip{font-size:1rem;min-height:44px}
+  html body .og-signaler,html body .og-titre,html body .og-sous a,html body .note,html body .foot-note,
+  html body .foot-cols a,html body #soutien,html body #soutien span,html body .voisin span span,html body dt,html body label,
+  html body .rc-titre,html body .rc-villes a,html body .rc-villes button,html body .hint,html body .cpt-d,html body .coords,html body .badge{font-size:1rem}
+  html body .foot-cols a{display:inline-flex;align-items:center;min-height:44px}
+  html body select,html body input[type=search],html body input[type=text],html body input[type=date],html body input[type=number]{min-height:44px;font-size:1rem}
+  html body .barre-bas a,html body .barre-bas button{font-size:.8125rem}
+}

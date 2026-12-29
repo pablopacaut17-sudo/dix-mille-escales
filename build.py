@@ -527,6 +527,15 @@ def img_commons(u, alt):
     return f'<img src="{E(u)}" alt="{E(alt)}" loading="lazy" decoding="async">'
 
 
+def hero_srcset(u):
+    """Photo de tête (Special:FilePath …?width=1600) : 960 px sur téléphone, 1 280 ou 1 600 px sur grand écran
+    (29/12/2026, Finition et vitesse : jusqu'à 1,2 Mo pour la seule photo de Sarlat sur téléphone)."""
+    if "Special:FilePath" in u and re.search(r"[?&]width=\d+", u):
+        l = [re.sub(r"([?&]width=)\d+", lambda m: m.group(1) + str(w), u) + f" {w}w" for w in (960, 1280, 1600)]
+        return f' srcset="{E(", ".join(l))}" sizes="100vw"'
+    return ""
+
+
 def notoriete(f):
     s = 60 * bool(f.get("patrimoine_mondial")) + 25 * bool(f.get("wikidata")) + 25 * bool(f.get("wikivoyage"))
     s += min(45, (f.get("n") or 0) * 0.9) + 6 * bool((f.get("histoire") or {}).get("t"))
@@ -2419,7 +2428,7 @@ def page_ville(v, ctx):
     if enc.get("photo"):
         ph = enc["photo"]
         credit = " · ".join(x for x in (ph.get("auteur"), ph.get("licence")) if x)
-        photo = (f'<figure class="hero-photo"><img src="{E(ph["url"])}" alt="Vue de {E(v["nom"])}" loading="eager" decoding="async">'
+        photo = (f'<figure class="hero-photo"><img src="{E(ph["url"])}"{hero_srcset(ph["url"])} alt="Vue de {E(v["nom"])}" loading="eager" fetchpriority="high" decoding="async">'
                  f'<figcaption>Photo : <a href="{E(ph["page"])}" rel="noopener" target="_blank">{E(credit or "Wikimedia Commons")}</a></figcaption></figure>')
     blason = (f'<img class="blason" src="{E(enc["blason"]["url"])}" alt="Blason de {E(v["nom"])}" loading="lazy">' if enc.get("blason") else "")
     corps = [photo + f'''<section class="hero"><p class="crumbs"><a href="../../">Accueil</a> › <a href="../../pays/#{pays.get("continent", "")}">{E(cont)}</a> › <a href="../../pays/{v["pays"].lower()}/">{E(nom_pays)}</a></p>
@@ -3125,7 +3134,8 @@ function E(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;'
 function rendre(){var t=n(q.value.trim()),l=L.filter(function(r){return !t||n(r[0]+' '+r[4]).indexOf(t)>-1;});
 box.innerHTML=l.slice(0,300).map(function(r){return '<a href="../../villes/'+r[1]+'/">'+E(r[0])+'<span>'+new Intl.NumberFormat('fr-FR').format(r[3])+' hab.</span></a>';}).join('');
 note.textContent=l.length>300?'300 premières villes sur '+l.length+' : affinez la recherche.':(l.length?'':'Aucune ville ne correspond.');}
-fetch('../../static/index.json').then(function(r){return r.json();}).then(function(d){L=d.filter(function(r){return r[2]===nomp;});rendre();});
+fetch('villes.json').then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){L=d;rendre();}).catch(function(){
+fetch('../../static/index.json').then(function(r){return r.json();}).then(function(d){L=d.filter(function(r){return r[2]===nomp;});rendre();});});
 q.addEventListener('input',function(){if(L)rendre();});})();
 </script>"""
 
@@ -3882,6 +3892,11 @@ def main():
     for v in villes:
         par_pays.setdefault(v["pays"], []).append(v)
     blocs_cont = {}
+    # 29/12/2026 (Finition et vitesse) : la liste « Toutes les villes » d'une page pays lit son propre petit fichier
+    # (pays/xx/villes.json) au lieu des 69 000 villes de static/index.json (1,7 Mo transférés sur chaque page pays).
+    index_pays = {}
+    for r in index:
+        index_pays.setdefault(r[2], []).append(r[:5])
     for cc, lv in par_pays.items():
         pz = pays.get(cc, {})
         nomp = pz.get("nom", cc)
@@ -3911,6 +3926,8 @@ def main():
                  + (f'<section class="block"><h2>Toutes les villes ({nombre(len(lv))})</h2><div class="chips"><input type="search" class="recherche-lieux" id="pays-q" '
                     f'placeholder="Chercher parmi les {nombre(len(lv))} villes de ce pays…" aria-label="Chercher une ville du pays"></div>'
                     f'<div class="near" id="pays-liste" data-pays="{E(nomp)}"></div><p class="note" id="pays-note"></p></section>' if len(lv) > len(phares) + len(grandes) else ""))
+        if len(lv) > len(phares) + len(grandes):
+            ecrire(f"pays/{cc.lower()}/villes.json", json.dumps(index_pays.get(nomp, []), ensure_ascii=False, separators=(",", ":")))
         cv = ctx["conseils"].get(cc)
         if cv:
             ecrire(f"pays/{cc.lower()}/conseils/index.html", page_conseils(cc, nomp, cv))

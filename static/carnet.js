@@ -27,7 +27,7 @@
     return L.concat([abs(root), abs(root + 'carnet/')]);
   }
   function fichiersPays(cc) {
-    var b = abs(root + 'pays/' + cc + '/'), L = [b, b + 'conseils/'];
+    var b = abs(root + 'pays/' + cc + '/'), L = [b, b + 'conseils/', b + 'villes.json', b + 'conseils.json.gz'];
     document.querySelectorAll('a[href]').forEach(function (a) { var u = a.href.split('#')[0]; if (u.indexOf(b) === 0 && L.indexOf(u) < 0) L.push(u); });
     return L.concat([abs(root), abs(root + 'carnet/'), abs(root + 'pays/')]);
   }
@@ -83,7 +83,7 @@
     // Même logique que les fiches (15/12/2026, chantier « design et navigation ») : résumé en tête, sauvegarde repliée
     page.innerHTML = '<nav class="rp-som" aria-label="Sur cette page" style="display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 1rem">'
       + [['carnet-villes', '🏙️ ' + v.length + ' ville' + (v.length > 1 ? 's' : '')], ['carnet-hl', '📶 Hors ligne'], ['carnet-itin', '🗺️ ' + it.length + ' itinéraire' + (it.length > 1 ? 's' : '')], ['carnet-sauvegarde', '💾 Sauvegarde']].map(function (x) {
-        return '<a href="#' + x[0] + '" style="font-size:.9rem;min-height:40px;display:inline-flex;align-items:center;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none">' + x[1] + '</a>'; }).join('') + '</nav>'
+        return '<a href="#' + x[0] + '" style="font-size:1rem;min-height:44px;display:inline-flex;align-items:center;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none">' + x[1] + '</a>'; }).join('') + '</nav>'
       + '<h2 id="carnet-villes">Mes villes (' + v.length + ')</h2>' + (SW && v.length ? '<p class="note">Les fiches de vos villes restent lisibles sans réseau, sur cet appareil (elles se mettent à jour toutes seules quand vous les ouvrez avec du réseau).</p>' : '') + (v.length ? '<ul class="o-liste">' + v.map(function (x, i) {
       return '<li><a href="' + root + 'villes/' + x.slug + '/"><b>' + E(x.nom) + '</b></a><small>gardée le ' + E(x.date) + '</small><button type="button" data-v="' + i + '">Retirer</button></li>'; }).join('') + '</ul>'
       + '<p><a class="btn-lien" href="' + root + 'itineraire/" id="carnet-vers-itin">Faire un itinéraire avec ces villes</a> · <a class="btn-lien" href="' + root + 'comparer/#v=' + v.slice(0, 4).map(function (x) { return x.slug; }).join(',') + '">Les comparer</a></p>'

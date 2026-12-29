@@ -97,7 +97,7 @@
 .og-tab .og-n{display:none}\
 .og-resume{margin:1rem 0 0}\
 .og-raccourcis{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .8rem}\
-.og-racc{font:inherit;font-size:.9rem;min-height:40px;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}\
+.og-racc{font:inherit;font-size:.9rem;min-height:44px;padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}\
 .og-racc:hover,.og-racc:focus-visible{border-color:var(--sea)}\
 .og-intro{font-size:1.06rem;line-height:1.6;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}\
 .og-intro-plus{all:unset;cursor:pointer;font-family:var(--display,system-ui);font-weight:600;color:var(--sea);font-size:.95rem;display:inline-block;padding:.55rem 0;min-height:44px;box-sizing:border-box}\
@@ -143,7 +143,7 @@
 .hero h1.city{font-size:clamp(2.2rem,11vw,3rem)}\
 .carnet-btns{flex-wrap:nowrap !important;overflow-x:auto !important;scrollbar-width:none;margin-right:-1.1rem !important}\
 .carnet-btns::-webkit-scrollbar{display:none}\
-.carnet-btns button,.carnet-btns a{min-height:44px;font-size:.88rem !important;white-space:nowrap}\
+.carnet-btns button,.carnet-btns a{min-height:44px;font-size:1rem !important;white-space:nowrap}\
 .hero .tagline{font-size:1rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:.5rem}\
 .hero .coords{margin-top:.4rem}\
 .og-resume .og-apercu.tout .og-carte{display:block}\

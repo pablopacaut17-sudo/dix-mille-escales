@@ -92,9 +92,14 @@
                lireJson(root + 'villes/' + slug + '/lieux.json.gz').catch(function () { return null; })]).then(function (r) {
     var d = r[0], L = r[1], c = d.complet || {}, h = '';
     // Photo
+    // Photo de tête : 960 px sur téléphone au lieu de 1 600 (29/12/2026, Finition et vitesse)
+    function srcset(u) {
+      if (!/Special:FilePath/.test(u) || !/[?&]width=\d+/.test(u)) return '';
+      return ' srcset="' + E([960, 1280, 1600].map(function (w) { return u.replace(/([?&]width=)\d+/, '$1' + w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="100vw" fetchpriority="high"';
+    }
     if (c.photo) {
       var cr = [c.photo.auteur, c.photo.licence].filter(Boolean).join(' · ') || 'Wikimedia Commons';
-      document.querySelector('.hero').insertAdjacentHTML('beforebegin', '<figure class="hero-photo"><img src="' + E(c.photo.url) + '" alt="Vue de ' + E(d.nom) + '" decoding="async"><figcaption>Photo : <a href="' + E(c.photo.page) + '" rel="noopener" target="_blank">' + E(cr) + '</a></figcaption></figure>');
+      document.querySelector('.hero').insertAdjacentHTML('beforebegin', '<figure class="hero-photo"><img src="' + E(c.photo.url) + '"' + srcset(c.photo.url) + ' alt="Vue de ' + E(d.nom) + '" decoding="async"><figcaption>Photo : <a href="' + E(c.photo.page) + '" rel="noopener" target="_blank">' + E(cr) + '</a></figcaption></figure>');
     }
     if (c.blason) document.querySelector('.city').insertAdjacentHTML('afterbegin', '<img class="blason" src="' + E(c.blason.url) + '" alt="Blason de ' + E(d.nom) + '">');
     // Fiche d'identité

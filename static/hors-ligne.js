@@ -35,6 +35,17 @@
     bandeau('hl-hors', 'Hors connexion' + (dt ? ' · données du ' + dt : ' · copie gardée'), '', null, 'hl-hors');
     document.documentElement.setAttribute('data-hors-ligne', '1');
   }
+  // Sans réseau, la page peut aussi venir du cache du navigateur (sans le repère du service worker) : on demande alors la date de la copie
+  if (!m && navigator.onLine === false) {
+    if (SW && navigator.serviceWorker.controller) {
+      navigator.serviceWorker.addEventListener('message', function (e) {
+        if (!e.data || e.data.dateCopie === undefined) return; var dc = dateFr(e.data.dateCopie);
+        bandeau('hl-hors', 'Hors connexion' + (dc ? ' · données du ' + dc : ' · copie gardée'), '', null, 'hl-hors');
+      });
+      navigator.serviceWorker.controller.postMessage({ date: location.href });
+    } else bandeau('hl-hors', 'Hors connexion · copie gardée', '', null, 'hl-hors');
+    document.documentElement.setAttribute('data-hors-ligne', '1');
+  }
   window.addEventListener('offline', function () { bandeau('hl-hors', 'Hors connexion · les pages gardées restent lisibles', '', null, 'hl-hors'); });
   window.addEventListener('online', function () {
     var h = document.getElementById('hl-hors'); if (h) h.remove();

@@ -9,7 +9,7 @@ Chromium à 390 px, service worker autorisé, puis réseau coupé (context.set_o
 import os, sys
 
 SITE = os.environ.get("DME_SITE", "https://pablopacaut17-sudo.github.io/dix-mille-escales/")
-VUE, GARDEE, JAMAIS = "villes/lyon-fr/", "villes/annecy-fr/", "villes/nantes-fr/"
+VUE, GARDEE, JAMAIS = [f"villes/{x}/" for x in os.environ.get("DME_VILLES", "lyon-fr,annecy-fr,nantes-fr").split(",")]
 bons, mauvais = [], []
 
 
@@ -50,7 +50,7 @@ def main():
             b.click()
             page.wait_for_timeout(12000)
             ok("Gard" in (b.inner_text() or ""), "après le toucher : " + b.inner_text())
-        page.goto(SITE + "pays/fr/", wait_until="load", timeout=60000)
+        page.goto(SITE + os.environ.get("DME_PAYS", "pays/fr/"), wait_until="load", timeout=60000)
         page.wait_for_timeout(2500)
         ok(bool(page.query_selector(".carnet-garder")), "bouton « Garder hors ligne » sur la page pays")
         page.goto(SITE + "carnet/", wait_until="load", timeout=60000)

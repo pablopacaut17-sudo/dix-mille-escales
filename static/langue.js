@@ -75,7 +75,7 @@
     b.setAttribute('aria-label', 'Langue : ' + (actuelle === 'fr' ? 'français' : nom(actuelle)) + '. Choisir une autre langue');
     b.title = 'Langue (traduction automatique)';
     b.innerHTML = '🌐 <b>' + (actuelle === 'fr' ? 'FR' : actuelle.split('-')[0].toUpperCase()) + '</b>';
-    b.style.cssText = 'display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 10px;border-radius:999px;border:1px solid currentColor;background:none;cursor:pointer;'
+    b.style.cssText = 'display:inline-flex;align-items:center;gap:4px;min-height:44px;min-width:44px;padding:0 10px;border-radius:999px;border:1px solid currentColor;background:none;cursor:pointer;'
       + 'font:700 .8rem system-ui,sans-serif;color:inherit;opacity:.9;white-space:nowrap;margin-left:6px';
     b.addEventListener('click', function () { ouvrir(b); });
     var ancre = document.querySelector('#theme-btn, header #themeBtn, header .theme, #v26Burger');

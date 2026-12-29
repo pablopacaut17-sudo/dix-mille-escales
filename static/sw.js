@@ -56,6 +56,10 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('message', function (e) {
   var m = e.data || {};
   if (m.version && e.source) e.source.postMessage({ version: VERSION });
+  // Page servie par le cache du navigateur sans réseau (moins de 10 min) : la page demande la date de sa copie gardée
+  if (m.date && e.source) e.waitUntil(chercher(cleDe(m.date), null).then(function (x) {
+    e.source.postMessage({ dateCopie: (x && x.headers.get('X-DME-Garde')) || '' });
+  }).catch(function () {}));
   if (m.garder) e.waitUntil(caches.open(CARNET).then(function (c) {
     return Promise.all(m.garder.map(function (u) {
       return fetch(u, { cache: 'no-cache' }).then(function (r) { if (r.ok) return avecDate(r).then(function (x) { return c.put(cleDe(u), x); }); }).catch(function () {});

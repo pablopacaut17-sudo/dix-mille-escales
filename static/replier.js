@@ -8,8 +8,8 @@
   });
   if (secs.length < 3) return;  // pages Pays : faits clés + 3 rubriques (villes, carte, liste) ; Outils : les cartes servent déjà de sommaire
   var st = document.createElement('style');
-  st.textContent = '.rp-som{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 1rem}.rp-som a{font-size:.9rem;min-height:40px;display:inline-flex;align-items:center;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none}'
-    + '.rp-rep > h2{cursor:pointer;position:relative;padding-right:2rem}.rp-rep > h2::after{content:"−";position:absolute;right:.2rem;top:0;color:var(--muted);font-weight:400}'
+  st.textContent = '.rp-som{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 1rem}.rp-som a{font-size:1rem;min-height:44px;display:inline-flex;align-items:center;padding:.3rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);text-decoration:none}'
+    + '.rp-rep > h2{cursor:pointer;position:relative;padding-right:2rem;min-height:44px;display:flex;align-items:center}.rp-rep > h2::after{content:"−";position:absolute;right:.2rem;top:0;color:var(--muted);font-weight:400}'
     + '.rp-ferme > h2::after{content:"+"}.rp-ferme > :not(h2){display:none !important}';
   document.head.appendChild(st);
   var nav = document.createElement('nav'); nav.className = 'rp-som'; nav.setAttribute('aria-label', 'Sur cette page');

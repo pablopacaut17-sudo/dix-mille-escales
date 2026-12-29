@@ -6,7 +6,7 @@
 <title>Lisbonne – Dix Mille Escales</title><link rel="icon" href="../../static/icones/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../static/icones/apple-touch-icon.png"><link rel="manifest" href="../../static/manifest.webmanifest"><meta name="theme-color" content="#12313B"><meta property="og:type" content="website"><meta property="og:site_name" content="Dix Mille Escales"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Lisbonne – Dix Mille Escales"><meta property="og:description" content="Sept collines, des tramways jaunes, des façades d’azulejos et l’Atlantique au bout de chaque rue en pente."><meta property="og:image" content="https://pablopacaut17-sudo.github.io/dix-mille-escales/static/icones/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#EEF3F1; --surface:#FFFFFF; --ink:#12313B; --muted:#56707A;
@@ -382,6 +382,9 @@ h1.city .badge{display:block;width:max-content;margin-top:.7rem;line-height:1.4}
 .og-partout{display:block;width:100%;margin-top:.4rem}
 @media (max-width:640px){.rch-panneau{padding:56px 8px 16px}.rch-liste{position:static;margin-top:.4rem;box-shadow:none}}
 </style>
+<style>/* 29/12/2026 (Finition et vitesse) : sur téléphone, textes à 16 px au moins et touches de 44 px au moins */
+@media (max-width:700px){html body .rc-titre,html body .rc-villes a,html body .rc-villes button,html body .hint,html body .cpt-d,html body .q-sugg button,html body .chip,html body .crumbs,html body dt,html body .tip,html body .meta,html body .free{font-size:1rem}
+html body .q-sugg button,html body .chip,html body .btn,html body .q-btn,html body .q-input,html body .og-racc{min-height:44px}html body .crumbs a{display:inline-flex;align-items:center;min-height:44px}}</style>
 </head>
 <body data-root="../../">
 

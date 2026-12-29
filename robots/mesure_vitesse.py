@@ -25,6 +25,8 @@ PAGES = [
     ("Fiche petite ville (Paraty)", "villes/paraty-br/"),
     ("Fiche légère (Kakamega)", "villes/kakamega-ke/"),
     ("Fiche écrite à la main (Lisbonne)", "villes/lisbonne-pt/"),
+    ("Fiche légère (Tāfuna, débordait)", "villes/tafuna-as/"),
+    ("Fiche (Fresnillo, débordait)", "villes/fresnillo-mx/"),
     ("Page pays (France)", "pays/fr/"),
     ("Page pays (Japon)", "pays/jp/"),
     ("Destinations", "pays/"),
@@ -34,7 +36,7 @@ PAGES = [
     ("Premier voyage", "premier-voyage/"),
     ("Archives", "archives/"),
 ]
-ONGLETS = [("À faire", "faire"), ("Manger", "manger"), ("Autour", "autour"), ("Météo", "meteo")]
+ONGLETS = [("À faire", "faire"), ("Manger", "manger"), ("Autour", "autour"), ("Météo", "meteo"), ("Pratique", "pratique")]
 
 
 def main():
@@ -150,7 +152,8 @@ def onglet(page, id_o, fichiers, t0):
     except Exception:
         d = "> 15"
     page.wait_for_timeout(300)
-    return {"s": d, "ko": round(sum(f["ko"] for f in fichiers.values()) - avant)}
+    large = page.evaluate("() => document.documentElement.scrollWidth")
+    return {"s": d, "ko": round(sum(f["ko"] for f in fichiers.values()) - avant), "deborde": large if large > 392 else 0}
 
 
 def recherche(page):
@@ -176,7 +179,7 @@ def tableau(res, rapide):
         if "erreur" in r:
             print(f"| {r['nom']} | erreur : {r['erreur'][:80]} |||||||")
             continue
-        og = " ; ".join(f"{k} {v['s']}" for k, v in (r.get("onglets") or {}).items() if v)
+        og = " ; ".join(f"{k} {v['s']}" + (f" (DÉBORDE : {v['deborde']} px)" if v.get("deborde") else "") for k, v in (r.get("onglets") or {}).items() if v)
         if r.get("recherche") is not None:
             og = f"recherche « Lyon » {r['recherche']} s"
         fcp = f"{r['fcp']:.1f} s" if r["fcp"] else "?"
