@@ -170,6 +170,24 @@ def main():
                     m, _ = ok(t, att, [])
                     bons, mauvais = (bons + 1, mauvais) if not m else (bons, mauvais + 1)
                     lignes.append(f"{'✅' if not m else '❌'} recherche « {q} »" + (f" manque {m}" if m else "") + " → " + " ".join(t.split())[:300])
+            if mobile:  # 29/12/2026 : débordements de l'onglet « Pratique » signalés par l'Explorateur (fiches légères) : coupable exact
+                for slug in ("kigali-rw", "camas-es", "itagui-co", "lower-hutt-nz"):
+                    try:
+                        page.goto(SITE + f"villes/{slug}/", wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(4000)
+                        tabs = page.locator(".og-tab")
+                        for i in range(tabs.count()):
+                            tabs.nth(i).click(); page.wait_for_timeout(700)
+                            w = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
+                            if w > 2:
+                                cou = page.evaluate("""() => { const W = innerWidth, o = [];
+                                  const dansScroll = e => { for (let p = e.parentElement; p; p = p.parentElement) { const x = getComputedStyle(p).overflowX; if (x === 'auto' || x === 'scroll' || x === 'hidden') return true; } return false; };
+                                  document.querySelectorAll('body *').forEach(e => { const r = e.getBoundingClientRect();
+                                    if (r.right > W + 2 && r.width > 0 && e.offsetParent !== null && !dansScroll(e)) o.push(e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + '.' + (typeof e.className === 'string' ? e.className.split(' ').join('.') : '') + ' (' + Math.round(r.left) + '→' + Math.round(r.right) + ' px) « ' + (e.textContent || '').trim().slice(0, 40) + ' »'); });
+                                  return o.slice(-6); }""")
+                                lignes.append(f"❌ [téléphone] débordement {slug} onglet « {tabs.nth(i).inner_text().strip()} » +{w} px : {cou}")
+                                mauvais += 1
+                    except Exception as e:
+                        lignes.append(f"❌ débordement {slug} : {str(e)[:120]}")
             if mobile:  # « Londres › Où manger » doit ouvrir l'onglet Manger de la fiche
                 try:
                     page.goto(SITE, wait_until="domcontentloaded", timeout=60000); page.wait_for_timeout(2000)

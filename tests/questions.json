@@ -798,5 +798,44 @@
    "Le Mars",
    "États-Unis"
   ]
+ },
+ {
+  "q": "Quel est l'aéroport le plus proche de Montreuil ?",
+  "contient": [
+   "Aéroport|aéroport",
+   "ORY|CDG|Orly"
+  ],
+  "interdit": [
+   "Ma position",
+   "rayon de 1 km"
+  ]
+ },
+ {
+  "q": "Que faire en 2 jours à Bangkok ?",
+  "contient": [
+   "Palais royal|Grand Palais|Émeraude"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Les incontournables de Rome ?",
+  "contient": [
+   "Colisée",
+   "Trevi|Panthéon"
+  ],
+  "interdit": [
+   "undefined"
+  ]
+ },
+ {
+  "q": "Restaurant végétarien à Rome ?",
+  "contient": [
+   "végétarien|végan|Adresses"
+  ],
+  "interdit": [
+   "undefined"
+  ]
  }
 ]

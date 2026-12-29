@@ -1165,12 +1165,19 @@ def ajouter_incontournables(v, rubs):
     # 21/12/2026 : bâtiments détruits, entités disparues, marques et œuvres exposées dans un musée écartés (mêmes règles que
     # robot_incontournables.py, appliquées ici aux relevés faits avant la correction)
     releves = _oeuvres_au_musee([x for x in e["lieux"] if not _DISPARUS.search(x[6] or "")])
+    # 29/12/2026 : « Université pontificale catholique de Valparaíso » était gardée comme « Pont » (le mot « pont » dans
+    # « pontificale ») et passait en tête des incontournables : universités écartées, type « Pont » seulement pour un vrai pont
+    # (même correction dans robot_incontournables.py ; s'applique aux relevés faits avant)
+    releves = [x if x[5] != "Pont" or re.search(r"\bpont\b|\bponts\b|bridge", (x[6] or "") + " " + (x[1] or ""), re.I)
+               else x[:5] + ["Site à voir"] + x[6:] for x in releves if not re.search(r"universit|école|school|college", x[6] or "", re.I)]
     # 21/12/2026 : notoriété empruntée. Un lieu OSM dont l'étiquette wikidata vise une espèce, une organisation ou un concept
     # (enclos « pandy červené » du zoo de Prague → panda roux, n = 112 ; chapelle mormone → l'Église elle-même, n = 93) passait
     # devant le pont Charles. Le robot Incontournables a relevé TOUS les lieux géolocalisés de ce rayon au-dessus du seuil :
     # un identifiant plus connu que le seuil mais absent de son relevé n'est pas un lieu d'ici (ou pas une visite) → n plafonné.
     rayon_i = {"phare": 15, "intermediaire": 12}.get(v.get("niveau"), 8)
-    seuil_i = min(x[4] for x in e["lieux"]) if len(e["lieux"]) >= 120 else {"phare": 12, "intermediaire": 12}.get(v.get("niveau"), 10)
+    # seuils du robot : 12 / 12 / 10 Wikipédia jusqu'à la version 2, 12 / 8 / 5 depuis la version 3 (29/12/2026)
+    seuil_i = min(x[4] for x in e["lieux"]) if len(e["lieux"]) >= 120 else (
+        {"phare": 12, "intermediaire": 8}.get(v.get("niveau"), 5) if (e.get("v") or 1) >= 3 else {"phare": 12, "intermediaire": 12}.get(v.get("niveau"), 10))
     connus_q = {x[0] for x in e["lieux"]}
     for x in lieux:
         if x.get("wikidata") and x["wikidata"] not in connus_q and (x.get("n") or 0) > seuil_i \
@@ -2947,9 +2954,23 @@ def page_ville(v, ctx):
         # Les adresses de sport (magasins, salles, piscines, vélos) ont leur propre quota de 30 : elles ne chassent pas les autres
         # et les aires de jeux (pour les familles) un quota de 10 (29/11/2026)
         sport_ = set(essentiels.get("_types_sport", ()))
+        # 29/12/2026 : nouvelles rubriques (végétarien / végan, chiens acceptés, dormir pas cher) avec leur propre quota : dans les
+        # grandes villes, les 600 adresses « manger » triées par richesse d'informations ne laissaient AUCUN restaurant végétarien
+        # (Sydney, Kyoto) et la boîte répondait « aucun signalé »
+        q_ = {"phare": 1, "intermediaire": 0, "autre": 0}[v["niveau"]]
         def quota_(f):
             t_ = f.get("type")
-            return ("sport", max(plafond, 30)) if t_ in sport_ else ("jeux", 10) if t_ == "Aire de jeux" else (f["rubrique"], plafond_voir if f["rubrique"] == "voir" else plafond)
+            if t_ in sport_:
+                return ("sport", max(plafond, 30))
+            if t_ == "Aire de jeux":
+                return ("jeux", 10)
+            if f["rubrique"] == "manger" and f.get("vege"):
+                return ("vege", 80 if q_ else 15)
+            if f.get("chiens") in ("oui", "en terrasse") and f["rubrique"] in ("manger", "dormir"):
+                return ("chiens", 40 if q_ else 10)
+            if f["rubrique"] == "dormir" and t_ in ("Auberge de jeunesse", "Camping", "Maison d’hôtes"):
+                return ("budget", 80 if q_ else 10)
+            return (f["rubrique"], plafond_voir if f["rubrique"] == "voir" else plafond)
         export = [f for f in export if gardes.setdefault(quota_(f)[0], []).append(1) or len(gardes[quota_(f)[0]]) <= quota_(f)[1]]
         ecrire_gz(f"villes/{v['slug']}/lieux.json.gz", {"date": rubs["date"], "rayon_km": rubs.get("rayon_km"),
                                                          "rayon_alentours_km": rubs.get("rayon_alentours_km"), "lieux": export})
@@ -2977,6 +2998,17 @@ def page_ville(v, ctx):
     cpt["wikipedia_autre"] = cpt.get("wikipedia_autre", 0) + (1 if 'id="wikipedia-autre"' in dec_html else 0)
     cpt["wikivoyage_autre"] = cpt.get("wikivoyage_autre", 0) + (1 if 'id="wikivoyage-autre"' in dec_html else 0)
     cpt["photos_alentours"] = cpt.get("photos_alentours", 0) + (1 if ">Photos aux alentours de " in dec_html else 0)
+    # 29/12/2026 : villes dont l'itinéraire est complet (static/visite.js) : au moins 4 lieux « À voir » situés et une adresse
+    # pour déjeuner = une vraie journée ; 8 lieux = deux journées ; « avec incontournable » = au moins un lieu connu (≥ 5 Wikipédia
+    # ou patrimoine mondial). Mesure publiée dans static/compteur.json (« itineraires »).
+    nv_ = sum(1 for f in tous if f.get("rubrique") == "voir" and isinstance(f.get("lat"), (int, float)))
+    nm_ = any(f.get("rubrique") == "manger" and isinstance(f.get("lat"), (int, float)) for f in tous)
+    it_ = cpt.setdefault("itineraires", {"un_jour": 0, "deux_jours": 0, "avec_incontournable": 0, "villes": 0})
+    it_["villes"] += 1
+    it_["un_jour"] += 1 if nv_ >= 4 and nm_ else 0
+    it_["deux_jours"] += 1 if nv_ >= 8 and nm_ else 0
+    it_["avec_incontournable"] += 1 if any(f.get("rubrique") in ("voir", "alentours") and ((f.get("n") or 0) >= 5 or f.get("patrimoine_mondial"))
+                                           for f in tous) else 0
 
     desc = f"Guide de voyage de {v['nom']} ({nom_pays}) : lieux à voir, où manger, où dormir, météo, jours fériés et infos pratiques."
     if v["niveau"] == "phare" and (wps or gs or wp):
@@ -3057,9 +3089,16 @@ def duree(km):
     return f"{int(h)} h {round((h % 1) * 60 / 5) * 5:02d}".replace(" 00", "")
 
 
-def avec_robots(txt):
+def avec_robots(txt, v=None):
     """Ajoute à une fiche rédigée à la main le bloc des données collectées par les robots (rendu dans le navigateur)."""
-    bloc = ('<section id="donnees-robots" data-root="../../" aria-label="Données mises à jour chaque nuit"></section>'
+    # 29/12/2026 : Lisbonne (écrite à la main) n'avait pas de boîte à questions : ni « que faire en 1 jour ? », ni les
+    # incontournables, ni végétarien / chiens / pas cher dans la boîte. Même boîte que les fiches générées, avec ses scripts.
+    boite = ""
+    if v and 'class="q-input"' not in txt and 'id="questions"' not in txt:  # (« q-input » figure déjà dans le CSS de la page)
+        boite = BOITE_QUESTIONS.format(nom=E(v["nom"]), slug=v["slug"])
+        if "static/questions.js" not in txt:
+            boite += '<script src="../../static/questions.js" defer></script>'
+    bloc = (boite + '<section id="donnees-robots" data-root="../../" aria-label="Données mises à jour chaque nuit"></section>'
             '<script src="../../static/robots-fiche.js" defer></script><script src="../../static/onglets.js" defer></script>'
             '<script src="../../static/hors-ligne.js" defer></script>')  # application hors ligne (29/12/2026)
     return txt.replace("</main>", bloc + "</main>", 1) if "</main>" in txt else txt.replace("</body>", bloc + "</body>", 1)
@@ -3750,7 +3789,7 @@ def main():
         if os.path.exists(chemin_perso):
             txt = open(chemin_perso, encoding="utf-8").read().replace('class="brand" href="#"', 'class="brand" href="../../"')
             page_ville(v, ctx)  # pour exporter donnees.json et lieux.json (le HTML automatique est ignoré)
-            ecrire(f"villes/{v['slug']}/index.html", avec_robots(txt))
+            ecrire(f"villes/{v['slug']}/index.html", avec_robots(txt, v))
             perso += 1
         else:
             ecrire(f"villes/{v['slug']}/index.html", page_ville(v, ctx))
@@ -3762,7 +3801,7 @@ def main():
             v = next((w for w in villes if w["slug"] == slug), None)
             if v:
                 page_ville(v, ctx)
-            ecrire(f"villes/{slug}/index.html", avec_robots(txt))
+            ecrire(f"villes/{slug}/index.html", avec_robots(txt, v))
             perso += 1
 
     # Fichier mondial pour les outils, et pages des outils

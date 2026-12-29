@@ -135,12 +135,14 @@
       h += sec('seismes-volcans', 'Séismes et volcans', hq + '<p class="note">Séismes : catalogue de l’USGS (Institut d’études géologiques des États-Unis), domaine public. Volcans : Wikidata (CC0), volcans recensés par le Global Volcanism Program du Smithsonian (lien vers sa fiche). ' + (RQ.meurtriers ? 'Séismes meurtriers : base des séismes significatifs de la NOAA NCEI (domaine public). ' : '') + (RQ.eruptions ? 'Éruptions : base des éruptions volcaniques significatives de la NOAA NCEI (domaine public). ' : '') + 'Demandez par exemple « séismes à ' + E(d.nom) + ' » dans la boîte à questions.</p>');
     }
     // Végétariens, chiens, petit budget (OpenStreetMap), 15/12/2026 : même rendu que voyageurs_html() de build.py
-    if (L && L.length) {
+    // 29/12/2026 : lieux.json.gz est un objet { lieux: [...] } : la section n'apparaissait sur AUCUNE fiche légère (≈ 64 000 villes)
+    var LV = L && L.lieux ? L.lieux : (Array.isArray(L) ? L : []);
+    if (LV.length) {
       var vyp = function (l) { return l.sort(function (a, b) { return (a.distance_km || 99) - (b.distance_km || 99); }).slice(0, 5); }, vyh = '';
-      [['Végétarien et végan', vyp(L.filter(function (f) { return f.rubrique === 'manger' && f.vege; })), 'restaurant végétarien à '],
-       ['Avec son chien', vyp(L.filter(function (f) { return f.chiens === 'oui' || f.chiens === 'en terrasse' || f.type === 'Parc à chiens'; })), 'hôtel acceptant les chiens à '],
-       ['Dormir pas cher', vyp(L.filter(function (f) { return f.rubrique === 'dormir' && /^(Auberge de jeunesse|Camping|Maison d’hôtes)$/.test(f.type); })), 'dormir pas cher à '],
-       ['Manger pas cher', vyp(L.filter(function (f) { return f.type === 'Restauration rapide' || (f.rubrique === 'acheter' && /^(Marché|Boulangerie)$/.test(f.type)); })), 'manger pas cher à ']].forEach(function (g) {
+      [['Végétarien et végan', vyp(LV.filter(function (f) { return f.rubrique === 'manger' && f.vege; })), 'restaurant végétarien à '],
+       ['Avec son chien', vyp(LV.filter(function (f) { return f.chiens === 'oui' || f.chiens === 'en terrasse' || f.type === 'Parc à chiens'; })), 'hôtel acceptant les chiens à '],
+       ['Dormir pas cher', vyp(LV.filter(function (f) { return f.rubrique === 'dormir' && /^(Auberge de jeunesse|Camping|Maison d’hôtes)$/.test(f.type); })), 'dormir pas cher à '],
+       ['Manger pas cher', vyp(LV.filter(function (f) { return f.type === 'Restauration rapide' || (f.rubrique === 'acheter' && /^(Marché|Boulangerie)$/.test(f.type)); })), 'manger pas cher à ']].forEach(function (g) {
         if (!g[1].length) return;
         vyh += '<p><b>' + g[0] + '</b> <span class="note">(« ' + E(g[2] + d.nom) + ' » dans la boîte à questions)</span></p><ul>' + g[1].map(function (f) {
           var det = [f.type, g[0].charAt(0) === 'V' ? f.vege : '', g[0].charAt(0) === 'A' && f.chiens ? 'chiens acceptés' + (f.chiens === 'en terrasse' ? ' en terrasse' : '') : '', f.distance_km != null ? String(f.distance_km).replace('.', ',') + ' km' : ''].filter(Boolean).join(' · ');

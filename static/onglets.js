@@ -129,7 +129,8 @@
 .og-tabs{display:grid;grid-template-columns:repeat(var(--og-nb,7),1fr);gap:0;overflow:visible}\
 .og-tab{padding:.45rem .1rem .4rem;font-size:.74rem;border-radius:0;border-bottom-width:3px;white-space:nowrap;letter-spacing:-.01em}\
 .og-barre .og-cherche{display:none}\
-.og-apercu{grid-template-columns:1fr 1fr;gap:.5rem}\
+.og-apercu{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}\
+.og-carte{min-width:0;overflow-wrap:anywhere}\
 .og-apercu .og-carte{padding:.6rem .75rem}\
 .og-apercu .og-carte b{font-size:1rem}\
 .og-resume .og-apercu .og-carte:nth-child(n+7){display:none}\

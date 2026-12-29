@@ -467,7 +467,8 @@
     // « Que faire autour de Barcelone ? » demande les excursions (rubrique alentours), pas un rayon de 1 km autour du
     // centre : « autour de » ne vaut rayon que suivi d'un point précis ou d'une distance (chasseur d'erreurs, 30/11/2026)
     var autour = / autour (de |d |du )?(mon|ma|mes|notre|nos|moi|nous|l hotel|hotel|la gare|l appartement|l airbnb|chez|du centre|centre|ici)\b/.test(qn);
-    if (!/(rayon|a moins de|a proximite|pres de (mon|l hotel|notre|chez)|proche de (mon|l hotel|notre)|a cote de (mon|l hotel|notre)|a pied de)/.test(qn)
+    // 29/12/2026 (contrôle questions-réponses, Montreuil) : « l'aéroport le plus proche de Montreuil » était lu « proche de mon… » : mots entiers
+    if (!/(rayon|a moins de|a proximite|pres de (mon|l hotel|notre|chez)\b|proche de (mon|l hotel|notre)\b|a cote de (mon|l hotel|notre)\b|a pied de)/.test(qn)
         && !(/autour d/.test(qn) && (autour || m))) return null;
     if (m) { km = parseFloat(m[1].replace(',', '.')); if (/^m/.test(m[2])) km = km / 1000; }
     return Math.max(0.1, Math.min(km, 10));
@@ -762,7 +763,7 @@
       if (a.wind_gusts_10m >= 50) alerte.push('vent fort : risque d’être emporté au large avec un matelas ou un paddle');
       if (m.sea_surface_temperature != null && m.sea_surface_temperature < 16) alerte.push('eau froide : risque de choc thermique, entrez progressivement');
       if (uv >= 8) alerte.push('UV très élevés : protection solaire indispensable');
-      if (!l.length) return '<p>Conditions du moment indisponibles pour cette plage.</p>';
+      if (!l.length) return navigator.onLine === false ? '<p>Hors connexion : les conditions du moment (eau, vagues, vent) ont besoin du réseau. Le reste de la fiche reste lisible.</p>' : '<p>Conditions du moment indisponibles pour cette plage.</p>';  // 29/12/2026 : message hors ligne
       var off = d.cc === 'FR' ? 'la <a href="https://vigilance.meteofrance.fr/" target="_blank" rel="noopener">vigilance Météo-France</a>' : 'les <a href="https://meteoalarm.org/" target="_blank" rel="noopener">alertes officielles (MeteoAlarm)</a>';
       return '<p><b>En ce moment</b> : ' + l.join(' · ') + '.</p>' + (alerte.length ? '<p class="alerte">Attention : ' + alerte.join(' ; ') + '.</p>' : '')
         + '<p class="note">Prévisions Open-Meteo (CC BY 4.0), pas une autorisation de baignade : le drapeau (vert, orange, rouge) et les consignes du poste de secours font foi ; voir aussi ' + off + '.</p>';
@@ -913,13 +914,17 @@
       }
     }
     // Parcs naturels régionaux et réserves naturelles (Wikidata, CC0)
-    if (/ (parcs? naturels? regionaux|parc naturel regional|parcs? regionaux|reserves? naturelles?|reserve naturelle|aires? protegees?|espaces? naturels?) /.test(n)) {
-      if (!d.parcs_autres) return manque(d, 'les parcs naturels régionaux et réserves naturelles proches');
+    // 29/12/2026 : « parcs naturels près d'ici ? » (sans « régionaux ») partait vers les textes du guide : parcs nationaux ET réserves
+    var natG = / (parcs? naturels?|parcs? nature|coins? de nature|nature sauvage) /.test(n) && !/ (regionaux|regional|nationa) /.test(n);
+    if (natG || / (parcs? naturels? regionaux|parc naturel regional|parcs? regionaux|reserves? naturelles?|reserve naturelle|aires? protegees?|espaces? naturels?) /.test(n)) {
+      var natP = natG && (d.parcs || []).length ? '<p>Parcs nationaux dont le centre est à moins de 100 km : ' + d.parcs.slice(0, 6).map(function (x) { return '<b>' + E(x[0]) + '</b>' + (x[1] != null ? ' (' + x[1] + ' km)' : ''); }).join(', ') + '.' + lien(d, 'parcs', 'Voir') + '</p>' : '';
+      if (!d.parcs_autres) return natP || manque(d, 'les parcs naturels régionaux et réserves naturelles proches');
+      if (natP && !d.parcs_autres.length) return natP;
       var PA = d.parcs_autres;
       if (/ reserves? /.test(n)) { var r2 = PA.filter(function (x) { return x[2] === 'reserve'; }); if (r2.length) PA = r2; }
       else if (/ regionaux| regional /.test(n)) { var r3 = PA.filter(function (x) { return x[2] === 'regional'; }); if (r3.length) PA = r3; }
       if (!PA.length) return 'Aucun parc naturel régional ni réserve naturelle (avec un article Wikipédia) dont le centre est à moins de 50 km ' + deV(d.nom) + ' (Wikidata, CC0).' + ((d.parcs || []).length ? ' Parcs nationaux proches : ' + d.parcs.map(function (x) { return E(x[0]); }).join(', ') + '.' : '');
-      return 'Parcs naturels régionaux et réserves naturelles dont le centre est à moins de 50 km ' + deV(d.nom) + ' :' + liste(PA, function (x) {
+      return natP + 'Parcs naturels régionaux et réserves naturelles dont le centre est à moins de 50 km ' + deV(d.nom) + ' :' + liste(PA, function (x) {
         return '<b>' + E(x[0]) + '</b> : ' + (x[2] === 'regional' ? 'parc naturel régional' : 'réserve naturelle') + ', centre à ' + x[1] + ' km' + (x[3] ? ', ' + (x[3] >= 100 ? nb(x[3]) : String(x[3]).replace('.', ',')) + ' km²' : '');
       }) + 'Source : Wikidata (CC0) ; distance à vol d’oiseau jusqu’au point central.' + lien(d, 'parcs-regionaux', 'Voir la fiche');
     }
@@ -1562,7 +1567,7 @@
       .then(function (r) {
         zone.innerHTML = r.reponse ? miseIA(r.reponse) + '<p class="note">Réponse rédigée par une intelligence artificielle (Claude) : elle peut contenir des erreurs. Vérifiez les points importants (visas, santé, sécurité) auprès de sources officielles.</p>'
           : '<p class="q-vide">' + E(r.erreur || 'Pas de réponse.') + '</p>';
-      }).catch(function () { zone.innerHTML = '<p class="q-vide">L’IA est injoignable pour le moment. Réessayez dans un instant.</p>'; });
+      }).catch(function () { zone.innerHTML = navigator.onLine === false ? '<p class="q-vide">Hors connexion : l’IA a besoin du réseau. Les réponses du guide (itinéraires, lieux, météo par mois…) restent disponibles sur les fiches gardées hors ligne.</p>' : '<p class="q-vide">L’IA est injoignable pour le moment. Réessayez dans un instant.</p>'; });  // 29/12/2026 : message hors ligne
   });
   function envoyer(q, d) {  // question sans réponse : transmise aux robots, la réponse est ajoutée au site sous 24 h
     var depot = 'pablopacaut17-sudo/dix-mille-escales', m = location.hostname.match(/^([^.]+)\.github\.io$/), seg = location.pathname.split('/').filter(Boolean);
@@ -1625,7 +1630,7 @@
       if (q.length < 3) { rep.innerHTML = '<p class="q-vide">Posez une question, par exemple « Faut-il un visa pour le Japon ? ».</p>'; return; }
       rep.innerHTML = '<div aria-label="Je cherche…" role="status"><span class="sk l"></span><span class="sk c"></span><span class="sk b"></span></div>';
       chargerIndex(function (err) {
-        if (err) { rep.innerHTML = '<p class="q-vide">La recherche est indisponible pour le moment. Réessayez dans un instant.</p>'; return; }
+        if (err) { rep.innerHTML = navigator.onLine === false ? '<p class="q-vide">Hors connexion : la boîte à questions a besoin de l’index des villes, pas encore gardé sur cet appareil. Ouvrez-la une fois avec du réseau, ensuite elle marchera sans.</p>' : '<p class="q-vide">La recherche est indisponible pour le moment. Réessayez dans un instant.</p>'; return; }  // 29/12/2026 : message hors ligne
         chercherCelebre(q, trouverVille(q)).catch(function () { return null; }).then(function (cel) {
         var vc = trouverVille(q);
         var ch = chiffreDemande(q);
