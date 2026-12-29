@@ -30,6 +30,43 @@ QUESTIONS = [
     ("kyoto-jp", "Les incontournables ?", ["Fushimi", "Kiyomizu"], []),
     ("paris-fr", "Les incontournables ?", ["Eiffel", "Louvre"], ["Louis Vuitton", "Vénus de Milo"]),
 ]
+# 29/12/2026 (journée « Dix Mille Escales », séance 1) : 20 villes variées (grandes, moyennes et petites, tous les continents) :
+# incontournables très connus, itinéraire d'une journée qui ne soit pas que des musées, et les nouvelles rubriques.
+INTERDITS = ["undefined", "NaN", "[object Object]", "Université pontificale"]
+VILLES_20 = [
+    ("prague-cz", ["Pont Charles|pont Charles", "Horloge|horloge", "Château|château"]),
+    ("kyoto-jp", ["Fushimi", "Kiyomizu", "Kinkaku"]),
+    ("rome-it", ["Colisée", "Trevi", "Panthéon"]),
+    ("lisbonne-pt", ["Belém", "Hiéronymites|Jerónimos", "Saint-Georges|São Jorge"]),
+    ("marrakech-ma", ["Koutoubia", "Jemaa", "Majorelle"]),
+    ("new-york-us", ["Liberté", "Central Park", "Brooklyn"]),
+    ("rio-de-janeiro-br", ["Christ", "Pain de Sucre"]),
+    ("bangkok-th", ["Palais royal|Grand Palais", "Émeraude|Emeraude"]),
+    ("sydney-au", ["Opéra", "Harbour Bridge"]),
+    ("annecy-fr", ["Lac d'Annecy|lac d'Annecy|Lac d’Annecy", "Château|château"]),
+    ("sarlat-la-caneda-fr", ["Saint-Sacerdos", "Boétie"]),
+    ("essaouira-ma", ["Mogador|Skala"]),
+    ("chefchaouen-ma", ["Mosquée|Mosque|Outa"]),
+    ("lijiang-cn", ["Vieille Ville|vieille ville"]),
+    ("hoi-an-vn", ["Pont Japonais|pont Japonais"]),
+    ("savannah-us", ["Forsyth|Saint-Jean|Saint John"]),
+    ("banff-ca", ["Cave and Basin|Banff"]),
+    ("valparaiso-cl", ["Sotomayor|Ascensor|Baburizza"]),
+    ("paraty-br", ["Igreja|Forte|Paraty"]),
+    ("rotorua-nz", ["Rotorua|Pohutu"]),
+]
+for _s, _att in VILLES_20:
+    QUESTIONS.append((_s, "Les incontournables ?", _att, INTERDITS))
+    QUESTIONS.append((_s, "Que faire en 1 jour ?", ["Jour|jour|Matin|matin|Balade|balade|étape|Étape"], INTERDITS))
+# Nouvelles rubriques (végétarien / végan, chiens, pas cher, parcs naturels) dans la boîte d'autres villes que Prague
+for _s in ("rome-it", "new-york-us", "lisbonne-pt", "sydney-au", "annecy-fr"):
+    QUESTIONS += [
+        (_s, "Restaurant végétarien ?", ["végétarien|végan|vegan|Végétarien"], INTERDITS),
+        (_s, "Voyager avec son chien ?", ["chien"], INTERDITS),
+        (_s, "Dormir pas cher ?", ["auberge|camping|maison d|Auberge|Camping"], INTERDITS),
+        (_s, "Manger pas cher ?", ["pas cher|restauration rapide|boulangerie|marché|Restauration rapide"], INTERDITS),
+        (_s, "Parcs naturels près d'ici ?", ["parc|Parc|réserve|Réserve"], INTERDITS),
+    ]
 RECHERCHES = [
     ("tour Eiffel", ["Tour Eiffel|tour Eiffel"]),
     ("Colisée", ["Colisée|Rome"]),
@@ -37,9 +74,17 @@ RECHERCHES = [
     ("paella", ["Valence"]),
     ("végétarien Prague", ["Prague"]),
     ("manger Londres", ["Londres"]),
+    ("végétarien Rome", ["Rome"]),           # 29/12/2026 : nouvelles rubriques dans la recherche
+    ("chien Lisbonne", ["Lisbonne"]),
+    ("pas cher Prague", ["Prague"]),
+    ("parc national Sydney", ["Sydney"]),
+    ("Fushimi", ["Fushimi"]),
+    ("pont Charles", ["Prague"]),
 ]
-PAGES = [("prague-cz", ["Itinéraires", "Autour de moi"]), ("lisbonne-pt", ["Itinéraires|incontournables"]),
-         ("kyoto-jp", ["Itinéraires"])]
+PAGES = [("prague-cz", ["Itinéraires", "Autour de moi", "Végétariens, chiens et petit budget", "Parcs naturels régionaux|Parcs nationaux"]),
+         ("lisbonne-pt", ["Itinéraires|incontournables"]), ("kyoto-jp", ["Itinéraires"]),
+         ("rome-it", ["Itinéraires", "Végétariens, chiens et petit budget"]), ("annecy-fr", ["Itinéraires|incontournables", "Végétariens, chiens et petit budget"]),
+         ("new-york-us", ["Itinéraires", "Végétariens, chiens et petit budget"])]
 
 
 def ok(txt, attendus, interdits):

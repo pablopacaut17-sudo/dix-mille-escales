@@ -27,7 +27,13 @@ import argparse, json, re, time, urllib.parse
 import commun as c
 
 SPARQL = "https://query.wikidata.org/sparql"
-SEUIL = {"phare": 12, "intermediaire": 12, "autre": 10}
+# 29/12/2026 (séance 1 de la journée « Dix Mille Escales ») : 50 221 villes « autre » sur 66 332 n'avaient AUCUN lieu relevé
+# (Annecy : ni le palais de l'Isle ni le pont des Amours ; Paraty, Byron Bay : rien). Un seuil de 10 Wikipédia ne convient
+# qu'aux grandes villes : seuil abaissé pour les villes moyennes et petites (même liste de classes, même rayon).
+SEUIL = {"phare": 12, "intermediaire": 8, "autre": 5}
+# Lignes demandées à Wikidata (avant le tri des classes) : à Bangkok, 250 ne suffisaient pas (districts, stations et
+# universités très connus passaient devant Wat Arun) ; 400 pour les villes phares.
+LIGNES = {"phare": 400, "intermediaire": 250, "autre": 250}
 RAYON = {"phare": 15, "intermediaire": 12, "autre": 8}
 RELECTURE_JOURS = 60
 # Sous-requête triée par notoriété (15/12/2026, 2e passage) : les 250 lieux les plus connus d'abord, PUIS leurs classes ; sans
@@ -36,7 +42,7 @@ REQUETE = """SELECT ?i ?iLabel ?c ?sl ?cl ?clLabel WHERE {
   { SELECT ?i ?c ?sl WHERE {
       SERVICE wikibase:around { ?i wdt:P625 ?c . bd:serviceParam wikibase:center "Point(%s %s)"^^geo:wktLiteral ; wikibase:radius "%s" . }
       ?i wikibase:sitelinks ?sl . FILTER(?sl >= %d)
-    } ORDER BY DESC(?sl) LIMIT 250 }
+    } ORDER BY DESC(?sl) LIMIT %d }
   OPTIONAL { ?i wdt:P31 ?cl . }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en,mul". }
 }"""
@@ -46,7 +52,7 @@ EXCLUS = re.compile(
     r"(ville|city|town|village|commune|municipalit|arrondissement|district|borough|ward|quartier administratif|cadastral|"
     r"préfecture|prefecture|province|région|region|county|comté|état fédéré|state of|capitale|capital|agglom|metropol|"
     r"localité|locality|human settlement|établissement humain|suburb|banlieue|census|lieu habité|populated place|lieu-dit|hameau|hamlet|neighbo(u)?rhood|"
-    r"gare|station|halte|aéroport|airport|airfield|héliport|port de|harbou?r|terminal|ligne|line\b|"
+    r"chemin de fer|railway|gare|station|halte|aéroport|airport|airfield|héliport|port de|harbou?r|terminal|ligne|line\b|"
     r"université|university|école|school|lycée|college|collège|institut|institute|académie|academy|"
     r"entreprise|company|business|société|organisation|organization|club|équipe|team|ligue|league|parti|"
     r"hôpital|hospital|clinique|ambassade|embassy|consulat|consulate|ministère|ministry|tribunal|court\b|prison|"
@@ -61,7 +67,7 @@ EXCLUS = re.compile(
 
 # Type affiché sur la fiche (mêmes types que robot_lieux / static/visite.js)
 TYPES = [
-    (r"pont|bridge", "Pont"),
+    (r"\bpont\b|\bponts\b|bridge", "Pont"),  # 29/12/2026 : « pontificale » n'est pas un pont
     (r"place|square|plaza|piazza", "Place"),
     (r"rue|street|avenue|boulevard|promenade|allée|pedestrian|piétonn|esplanade|quai", "Rue"),
     (r"sanctuaire|shrine|temple|église|church|cathédrale|cathedral|basilique|basilica|chapelle|chapel|mosquée|mosque|"
@@ -89,7 +95,7 @@ GARDES = re.compile(r"(porte de (la )?ville|hôtel de ville|mur(s)? de (la )?vil
 
 # Une classe de visite sûre l'emporte sur une classe exclue (15/12/2026) : le pont Charles est aussi un « pont routier »
 # (road), une abbaye contient « bay », une cathédrale peut être « métropolitaine », un château abrite un « musée »…
-SURS = re.compile(r"(pont|bridge|cathédrale|cathedral|église|church|basilique|basilica|abbaye|abbey|monastère|monastery|temple|"
+SURS = re.compile(r"(\bpont\b|\bponts\b|bridge|\bwat\b|vihara|gurdwara|dagoba|cathédrale|cathedral|église|church|basilique|basilica|abbaye|abbey|monastère|monastery|temple|"
                   r"sanctuaire|shrine|mosquée|mosque|synagogue|pagode|pagoda|château|castle|palais|palace|forteresse|fortress|"
                   r"citadelle|citadel|musée|museum|jardin|garden|place publique|town square|city square|piazza|plaza|"
                   r"site archéologique|archaeological site|monument|tour d'observation|observation tower|zoo|aquarium)", re.I)
@@ -109,7 +115,7 @@ EVENEMENTS = re.compile(
     r"procession|mouvement|movement|patrimoine culturel|développeur|developer|studio|maison de disques|label|"
     r"série|groupe de musique|band\b|festival|matsuri)", re.I)
 VISITE = re.compile("|".join(m for m, _ in TYPES) + r"|attraction touristique|tourist attraction|bâtiment|building|édifice|"
-                    r"structure|complexe|maison|house|villa|manoir|site\b|ensemble architectural|vestige|grotte|cave|cascade|"
+                    r"structure|complexe|maison|house|villa|manoir|site\b|chemin|sentier|footpath|path\b|trail\b|ensemble architectural|vestige|grotte|cave|cascade|"
                     r"waterfall|lac\b|lake|île|island|volcan|volcano|gratte-ciel|skyscraper|planétarium|observatoire", re.I)
 
 
@@ -119,7 +125,8 @@ VISITE = re.compile("|".join(m for m, _ in TYPES) + r"|attraction touristique|to
 DISPARUS = re.compile(r"(détruit|destroyed|démoli|demolished|disparu|defunct|former\b|ancien(ne)? (bâtiment|édifice|palais|château|église)|"
                       r"haute couture|fashion house|maison de couture|\bmarque\b|\bbrand\b|œuvre d'art|work of art|artwork|tableau|painting|"
                       r"peinture|entité territoriale)", re.I)
-VERSION = 2  # 21/12/2026 : DISPARUS + œuvres près d'un musée ; les villes phares et intermédiaires relevées avant sont relues d'abord
+VERSION = 3  # 29/12/2026 : seuils abaissés (intermédiaires 8, autres 5), « pontificale » ≠ pont, wat, chemins ; toutes les villes relues d'abord.
+# Avant : 21/12/2026 : DISPARUS + œuvres près d'un musée ; les villes phares et intermédiaires relevées avant sont relues d'abord
 
 
 def oeuvres_au_musee(res):
@@ -153,7 +160,7 @@ def type_de(classes):
 
 def interroger(v, niveau):
     r = RAYON.get(niveau, 8)
-    q = REQUETE % (v["lon"], v["lat"], r, SEUIL.get(niveau, 10))
+    q = REQUETE % (v["lon"], v["lat"], r, SEUIL.get(niveau, 5), LIGNES.get(niveau, 250))
     brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": q, "format": "json"}), delai=30, timeout=90)
     if brut is None:
         return None
@@ -197,7 +204,20 @@ def main():
     p.add_argument("--max", type=int, default=1500, help="villes par passage")
     p.add_argument("--duree-max", type=float, default=60, help="minutes")
     p.add_argument("--demo", action="store_true")
+    p.add_argument("--essai", help="slugs séparés par des virgules : interroge Wikidata et affiche, sans rien enregistrer (29/12/2026)")
     a = p.parse_args()
+    if a.essai:
+        par_slug = {v["slug"]: v for v in c.villes()}
+        for s_ in a.essai.split(","):
+            v = par_slug.get(s_.strip())
+            if not v:
+                print(s_, ": ville inconnue"); continue
+            r = interroger(v, v.get("niveau", "autre"))
+            print(f"== {s_} ({v.get('niveau')}, seuil {SEUIL.get(v.get('niveau'), 5)}) : {len(r) if r is not None else 'ÉCHEC'} lieux")
+            for x in (r or [])[:25]:
+                print(f"   {x[1]} · {x[4]} Wikipédia · {x[5]} · {x[6]}")
+            time.sleep(1.5)
+        return
     doc = c.lire("incontournables.json", {}) or {}
     vs = doc.setdefault("villes", {})
     jour = c.horodatage()[:10]
@@ -212,8 +232,9 @@ def main():
         anciennes = sorted((v for v in villes if str(v["id"]) in vs and vs[str(v["id"])].get("date", "") < limite),
                            key=lambda v: vs[str(v["id"])].get("date", ""))
         # 21/12/2026 : villes phares et intermédiaires relevées avec les anciens filtres (VERSION) relues en premier
-        vieilles = [v for v in villes if v.get("niveau") in ("phare", "intermediaire") and str(v["id"]) in vs
-                    and (vs[str(v["id"])].get("v") or 1) < VERSION]
+        # 29/12/2026 (VERSION 3) : toutes les villes relevées avant, phares et intermédiaires d'abord, puis les autres par population
+        vieilles = [v for v in villes if str(v["id"]) in vs and (vs[str(v["id"])].get("v") or 1) < VERSION]
+        vieilles.sort(key=lambda v: v.get("niveau") not in ("phare", "intermediaire"))
         a_faire = (vieilles + jamais + anciennes)[:a.max]
         t0, faits, echecs = time.time(), 0, 0
         for v in a_faire:
