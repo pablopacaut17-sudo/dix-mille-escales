@@ -1,78 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-29T03:56:40Z",
+ "date": "2026-12-29T08:18:28Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "san-martin-pe",
-  "julfa-ir",
-  "columbia-us-4381982",
-  "divinolandia-br",
-  "zurich-ch",
-  "dickinson-us",
-  "christchurch-nz",
-  "oodi-bw",
-  "sydney-au",
-  "kano-ng"
+  "londres-gb",
+  "paris-fr",
+  "koubia-gn",
+  "terrassa-es",
+  "suzhou-cn-1793743",
+  "lilongwe-mw",
+  "ikare-ng",
+  "imbert-do",
+  "campo-limpo-br",
+  "goiania-br",
+  "deqing-cn",
+  "melbourne-au"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "« Où manger à Julfa ? » → « Ras Al Khaimah · Émirats arabes unis Les spécialités de Émirats arabes unis ne sont pas encore relevées par le guide (robot Spécialités, Wikidata) : cherchez les plats marqués « cu »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "« Quelles sont les spécialités culinaires à Julfa ? » → « Ras Al Khaimah · Émirats arabes unis Les spécialités de Émirats arabes unis ne sont pas encore relevées par le guide (robot Spécialités, Wikidata) : cherchez les plats marqués « cu »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : monnaie",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "« Quelle monnaie utilise-t-on à Julfa ? » devrait citer IRR (riyal iranien) → « Ras Al Khaimah · Émirats arabes unis À Ras Al Khaimah, on paie en dirham des Émirats arabes unis (AED). Pas la réponse attendue ? ✨ Demander à l’IA Signaler une »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : langue",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "« Quelle langue parle-t-on à Julfa ? » devrait citer persan → « Ras Al Khaimah · Émirats arabes unis Langue(s) officielle(s) ou principale(s) du pays (Émirats arabes unis) : arabe. Selon la région, on n’y parle pas forcément »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse fausse : aéroport",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "la fiche donne NAJ Nakhchivan International Airport → « Ras Al Khaimah · Émirats arabes unis Aéroports les plus proches de Ras Al Khaimah : Ras Al Khaimah International Airport (RKT), 20 km, international Sharjah Int »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : nombre d'habitants",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "réponse 241 000  fiche 8 810 → « Ras Al Khaimah · Émirats arabes unis Ras Al Khaimah compte 241 000 habitants (2009)  et environ 352 000 avec son agglomération ; elle se cla »"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Réponse qui ne parle pas de la ville demandée",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "« Que manger à Julfa ? » → « Ras Al Khaimah · Émirats arabes unis Les spécialités de Émirats arabes unis ne sont pas encore relevées par le guide (robot Spécialités, Wikidata) : cherchez les plats marqués « cu »"
-  },
-  {
-   "gravite": "grave",
-   "categorie": "Réponse fausse : distance depuis Paris",
-   "ou": "Julfa (Iran, petite)",
-   "detail": "à vol d'oiseau ≈ 3 585 km  réponse [5250.0  820.0] → « Paris · Ras Al Khaimah Distance à vol d’oiseau entre Paris et Ras Al Khaimah : 5 250 km. En avion  un vol direct dure environ 6 h 55 (estima »"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
-  "grave": 3,
-  "a_corriger": 5,
+  "grave": 0,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }
