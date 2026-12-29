@@ -1,36 +1,23 @@
 {
  "robot": "vitesse",
  "titre": "Vitesse et accessibilité (téléphone)",
- "date": "2026-12-29T18:27:35Z",
+ "date": "2026-12-29T19:26:49Z",
  "verifie": {
   "pages mesurées": 10
  },
  "villes": [
-  "karmeta-in",
-  "somerfield-nz",
-  "sassenheim-nl",
-  "isfahan-ir",
-  "campinas-br",
-  "sparta-us-4659177"
+  "tauranga-nz",
+  "richmond-us-5387428",
+  "ramiros-ao",
+  "sheffield-gb",
+  "pamplemousses-mu",
+  "ota-jp"
  ],
- "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Chargement complet lent",
-   "ou": "Somerfield (petite)",
-   "detail": "6.7 s"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Page trop lourde sur téléphone",
-   "ou": "Campinas (grande)",
-   "detail": "2 687 Ko transférés (42 requêtes)  au-delà de 2500 Ko"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
-  "a_surveiller": 1
+  "a_corriger": 0,
+  "a_surveiller": 0
  }
 }
