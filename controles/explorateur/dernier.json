@@ -1,53 +1,41 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-29T18:42:58Z",
+ "date": "2026-12-29T19:27:04Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 258,
+  "sections repliables ouvertes": 8,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 102,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "ushtobe-kz",
-  "diamond-creek-au",
-  "gislaved-se",
-  "suwon-kr",
-  "belem-br",
-  "huapinol-mx",
-  "auckland-nz",
-  "bendigo-au"
+  "tauranga-nz",
+  "richmond-us-5387428",
+  "ramiros-ao",
+  "sheffield-gb",
+  "pamplemousses-mu",
+  "ota-jp",
+  "brasilia-br",
+  "giron-co"
  ],
  "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [téléphone]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
-  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Bouton qui ne fait rien",
-   "ou": "Mon carnet [ordinateur]",
-   "detail": "« Exporter mon carnet » touché : rien ne change sur la page"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 3
+  "a_surveiller": 1
  }
 }
