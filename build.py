@@ -2244,7 +2244,11 @@ META_REDACTION = re.compile(
     r"|\b(?:nos|mes) (?:faits|données|informations|sources|renseignements)\b|\bdont (?:je|nous) dispos\w*"
     r"|\bje ne (?:peux|dispose|suis|sais)\b|\bnous ne (?:pouvons|disposons|savons)\b|\bje n.ai pas\b"
     r"|\bil n.est donc pas possible\b|\bne (?:sont|est) pas précisé(?:e|s|es)? ici\b|\bce guide s.en tient\b"
-    r"|\bfourni(?:e|s|es)? ici\b|\ben tant qu.(?:IA|assistant)", re.I)
+    r"|\bfourni(?:e|s|es)? ici\b|\ben tant qu.(?:IA|assistant)"
+    # 31/12/2026 (Mubi, contrôle de cohérence) : « Ces seules données ne suffisent pas à décrire ses lieux…, et ce guide se limite
+    # donc à ce qui est établi. »
+    r"|\bces (?:seules )?(?:données|informations|éléments)\b|\bne suffisent pas à (?:décrire|dire|présenter)\b"
+    r"|\bce guide se (?:limite|borne|contente)\b|\bà ce qui est établi\b", re.I)
 
 
 def sans_meta(t):
