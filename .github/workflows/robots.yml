@@ -86,6 +86,7 @@ jobs:
           python3 robots/robot_langues_regions.py --duree-max 20 || true  # langue officielle de la ville ou de sa région (Wikidata CC0), 31/12/2026
       - name: Météo et qualité de l'air
         continue-on-error: true
+        timeout-minutes: 40  # 31/12/2026 : bloquée 4 h le 30/12 (19 h 49-23 h 50 UTC), la base n'était plus enregistrée
         run: python3 robots/robot_meteo.py
         env: { OPENMETEO_KEY: "${{ secrets.OPENMETEO_KEY }}" }
       - name: Enregistrer

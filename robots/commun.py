@@ -99,7 +99,17 @@ def http(url, donnees=None, essais=3, delai=30, timeout=120):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 if r.status == 204:
                     return b""
-                return r.read()
+                # 31/12/2026 : le 30/12, robot_meteo est resté bloqué 4 h dans r.read() (réponse qui arrive au compte-gouttes :
+                # le délai ne vaut que pour chaque paquet) ; la base n'a pas été enregistrée ni publiée. Lecture par morceaux,
+                # abandonnée au bout de 3 fois le délai au total.
+                fin, morceaux = time.time() + 3 * timeout, []
+                while True:
+                    m = r.read(65536)
+                    if not m:
+                        return b"".join(morceaux)
+                    morceaux.append(m)
+                    if time.time() > fin:
+                        raise TimeoutError(f"réponse trop lente (plus de {3 * timeout} s au total)")
         except urllib.error.HTTPError as e:
             if e.code in (400, 404):
                 return None  # inutile de réessayer

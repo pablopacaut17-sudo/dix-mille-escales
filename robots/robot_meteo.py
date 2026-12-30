@@ -57,7 +57,11 @@ def main():
     if a.demo:
         V = [v for v in V if v["slug"] in ("lisbonne-pt", "porto-pt", "tokyo-jp")]
     ok = ech = 0
+    t0 = time.time()
     for i in range(0, len(V), LOT):
+        if time.time() - t0 > 30 * 60:  # 31/12/2026 : jamais plus de 30 min (blocage de 4 h le 30/12) ; le reste au passage suivant
+            print(f"Météo : 30 min écoulées, {len(V) - i} villes remises au passage suivant.")
+            break
         lot = V[i:i + LOT]
         if a.demo:
             from datetime import date, timedelta
