@@ -1,143 +1,59 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-29T23:54:30Z",
+ "date": "2026-12-30T07:09:14Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 8,
+  "sections repliables ouvertes": 4,
   "boutons touchés": 257,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 112,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "rostock-de",
-  "perth-au",
-  "port-harcourt-ng",
-  "gualeguaychu-ar",
-  "por-do-sol-br",
-  "newton-us",
-  "ankara-tr",
-  "sunshine-coast-au"
+  "campo-novo-do-parecis-br",
+  "kano-ng",
+  "north-shore-nz",
+  "loa-janan-id",
+  "moscou-ru",
+  "highbury-au",
+  "alaquas-es",
+  "chagni-et"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Rostock (Allemagne, moyenne) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Moscou (Russie, grande) [téléphone]",
+   "detail": "la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Perth (Australie, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Moscou (Russie, grande) [téléphone]",
+   "detail": "onglet « À faire » : la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Port Harcourt (Nigeria, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Gualeguaychú (Argentine, petite) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Pôr do Sol (Brésil, moyenne) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Newton (États-Unis, petite) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Ankara (Turquie, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Accueil [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Moscou (Russie, grande) [téléphone]",
+   "detail": "onglet « Dormir » : la page dépasse de 1762 px : div.m (2136 px), span (526 px « accessible en fauteuil »), div.i (2136 px), a.donner-avis (405 px « Donner mon avis »)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Destinations [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Rostock (Allemagne, moyenne) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Perth (Australie, grande) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Port Harcourt (Nigeria, grande) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Gualeguaychú (Argentine, petite) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Pôr do Sol (Brésil, moyenne) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Newton (États-Unis, petite) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Ankara (Turquie, grande) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Sunshine Coast (Australie, moyenne) [ordinateur]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_RESET"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 17,
+  "a_corriger": 3,
   "a_surveiller": 1
  }
 }
