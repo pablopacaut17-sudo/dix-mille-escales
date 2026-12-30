@@ -1,18 +1,15 @@
-# Cohérence des données — 30/12/2026 07:24 UTC
+# Cohérence des données — 30/12/2026 16:39 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8120 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7982 distances de lieux.
 
-Villes contrôlées : campo-novo-do-parecis-br, kano-ng, wellington-nz, loa-janan-id, moscou-ru, macgregor-au-6943576, alaquas-es, chagni-et, lahti-fi, maceio-br, puebla-mx, piedras-negras-mx, izaz-sy, cofradia-mx, melbourne-au, maracanau-br, zhangjiagang-cn, nova-vida-ao, camapua-br, benin-city-ng, townsville-au, vellore-in, stockholm-se, roxburgh-park-au, cabanillas-del-campo-es, katsina-ala-ng, iasi-ro, montevideo-uy, tijuana-mx, leon-ni, shilin-cn, enumclaw-us, perth-au, itabuna-br, bekasi-id, mwala-ke, sisa-pe, pikine-sn, newcastle-au, higashiosaka-jp, berlin-de, warriewood-au, krasnopillya-ua, shanto-et, zabrze-pl, asuncion-py, jacksonville-us, south-fulton-us, enkakad-in, callaway-us, adelaide-au, maracay-ve, xining-cn, laghouat-dz, san-martin-co-3792385, nairobi-ke, central-coast-au, kutahya-tr, belgrade-rs, warkworth-nz, ikskile-lv, trust-feed-za, sollentuna-se, caracas-ve, dallas-us, oceanside-us, rokucho-jp, dunellen-us, sydney-au, santana-br, maoming-cn, kyengera-ug, aperibe-br, kigali-rw, logan-city-au, shinagawa-jp, barcelone-es, bunbury-au, goole-gb, gafour-tn …
+Villes contrôlées : copenhague-dk, st-helens-gb, el-vigia-ve, zangiabad-ir, mooloolaba-au, odenthal-de, trujillo-pe, mexicali-mx, lower-hutt-nz, mbuji-mayi-cd, khuy-ir, jinzhou-cn, brisbane-au, berryville-us, cauquenes-cl, waku-kungo-ao, chesapeake-us, banha-eg, prague-cz, favoriten-at, vila-velha-br, arsodiya-in, rangeville-au, thurles-ie, goiania-br, queens-us, ballarat-au, nouakchott-mr, mohammadpur-bd, wuxi-cn, adelaide-au, heroica-caborca-mx, piracema-br, kleinmond-za, alvaro-obregon-mx, ndola-zm, hambourg-de, amsterdam-zuid-nl, bage-br, kyurdarmir-az, woongarrah-au, nyrany-cz, cordoba-ar, calgary-ca, tauranga-nz, yaounde-cm, van-tr, kallakurichi-in, perth-au, allapattah-us, santo-estevao-br, nyahururu-ke, acapulco-de-juarez-mx, el-jadida-ma, bucarest-ro, vykhino-zhulebino-ru, sao-joao-de-meriti-br, gharo-pk, maubara-tl, staritsa-ru, manaus-br, phoenix-us, geelong-au, giza-eg, al-qamishli-sy, manille-ph, auckland-nz, winsted-us, seropedica-br, sidi-allal-el-bahraoui-ma, corpus-christi-us, el-dibir-so, paris-fr, livorno-it, porto-velho-br, shella-in, mont-dore-nc, sol-posto-pt, quito-ec, port-au-prince-ht …
 
-## 🟠 À corriger (2)
-
-### Texte suspect dans les données (1)
-- **Téhéran (IR, teheran-ir)** : complet.guide.voir : gabarit non rempli ({{ … }}) — « et une zone de libre globe debout or fabriqués à partir de {{unité|34|kilogrammes}} d'or et un 51,366 étonnantes pierres »
+## 🟠 À corriger (1)
 
 ### Texte rédigé qui parle d'une autre ville (1)
-- **Yenagoa (NG, yenagoa-ng)** : l'accroche cite Delta et pas Yenagoa : « Ville relativement jeune, fondée le 1er octobre 1996, elle se découvre à travers quelques sites bien identifiés et un rythme de vie propre au delta.… »
+- **Calgary (CA, calgary-ca)** : l'accroche cite Inglewood et pas Calgary : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
 
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -23,8 +20,13 @@ Villes contrôlées : campo-novo-do-parecis-br, kano-ng, wellington-nz, loa-jana
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
+### Adresse d'une autre ville (code postal d'un autre département) (3)
+- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
+
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
+- **Al Qāmishlī (SY, al-qamishli-sy)** : « Qamichli, au nord-est de la Syrie, est une ville née des campements de réfugiés chrétiens et kurdes, dont la gare, les églises et les mémoriaux racontent encore… »
 
 ## Notes
 
