@@ -52,6 +52,50 @@
     if (m) bandeau('hl-maj', 'Connexion retrouvée', 'Recharger', recharger);
   });
 
+  /* 4. Voyant « Hors ligne » (30/12/2026, séance « Réparation hors ligne ») : toujours visible et discret, sur l'accueil,
+     dans Mon carnet et dans le menu (barre du haut sur ordinateur, pastille sur « Carnet » dans la barre du bas sur téléphone) :
+     « ✈️ Hors ligne : prêt — X pages gardées », « Hors ligne : en préparation… » ou « Hors ligne : pas disponible sur ce navigateur ».
+     Toucher → page d'aide (Android et iPhone). */
+  var etatSW = null, tEtat = 0, AIDE = root + 'static/aide-hors-ligne.html';
+  var cssV = '.dme-voyant{display:inline-flex;align-items:center;gap:.35rem;max-width:100%;box-sizing:border-box;margin:.4rem 0 .6rem;padding:.25rem .7rem;'
+    + 'border-radius:999px;border:1px solid var(--line,#c9d3cf);color:var(--muted,#3d5560);font:600 .82rem/1.3 system-ui,sans-serif;text-decoration:none;background:transparent}'
+    + '.dme-voyant.pret{border-color:#2E7D4F;color:#2E7D4F}.dme-voyant.prep{border-color:#B7791F;color:#8A5A12}'
+    + '[data-theme=dark] .dme-voyant.pret{color:#7FD3A0;border-color:#7FD3A0}[data-theme=dark] .dme-voyant.prep{color:#F2C46B;border-color:#F2C46B}'
+    + '.mainnav .dme-voyant{margin:0;font-size:.78rem}.barre-bas a{position:relative}.barre-bas .dme-pastille{position:absolute;top:2px;right:18%;font-size:.7rem;line-height:1}';
+  function texteVoyant() {
+    if (!SW || !window.caches) return ['non', 'Hors ligne : pas disponible sur ce navigateur', ''];
+    if (etatSW && etatSW.pret) { var n = etatSW.pages || 1; return ['pret', '✈️ Hors ligne : prêt — ' + n + ' page' + (n > 1 ? 's' : '') + ' gardée' + (n > 1 ? 's' : ''), '✈️']; }
+    if (navigator.onLine === false && navigator.serviceWorker.controller) return ['pret', '✈️ Hors ligne : version gardée sur cet appareil', '✈️'];
+    return ['prep', '⏳ Hors ligne : en préparation…', '⏳'];
+  }
+  function voyant(id) { var a = document.createElement('a'); a.id = id; a.href = AIDE; a.className = 'dme-voyant'; a.setAttribute('role', 'status'); a.title = 'Ce qui marche sans réseau, et comment préparer le téléphone'; return a; }
+  function majVoyant() {
+    if (!document.getElementById('dme-voyant-css')) { var st = document.createElement('style'); st.id = 'dme-voyant-css'; st.textContent = cssV; document.head.appendChild(st); }
+    var t = texteVoyant(), L = [];
+    var accueil = !document.body.getAttribute('data-root') && document.querySelector('main.wrap'), carnet = document.getElementById('carnet-hl');
+    var v = document.getElementById('dmeVoyant');
+    if (!v && (accueil || carnet)) { v = voyant('dmeVoyant'); if (carnet) carnet.insertAdjacentElement('afterend', v); else accueil.insertBefore(v, accueil.firstChild); }
+    else if (v && carnet && v.previousElementSibling !== carnet) carnet.insertAdjacentElement('afterend', v);
+    if (v) L.push(v);
+    var nav = document.querySelector('.mainnav'), w = document.getElementById('dmeVoyantMenu');
+    if (nav && !w) { w = voyant('dmeVoyantMenu'); nav.appendChild(w); }
+    if (w) L.push(w);
+    L.forEach(function (n) { n.className = 'dme-voyant ' + t[0]; if (n.textContent !== t[1]) n.textContent = t[1]; });
+    var k = document.querySelector('.barre-bas a[href$="carnet/"]');
+    if (k) { var p = k.querySelector('.dme-pastille'); if (!p) { p = document.createElement('span'); p.className = 'dme-pastille'; p.setAttribute('aria-hidden', 'true'); k.appendChild(p); } p.textContent = t[2]; k.setAttribute('aria-label', 'Carnet — ' + t[1]); }
+  }
+  function demanderEtat() {
+    clearTimeout(tEtat);
+    var c = SW && navigator.serviceWorker.controller;
+    if (c) { c.postMessage({ etat: 1 }); if (!etatSW || !etatSW.pret || etatSW.manque) c.postMessage({ completer: 1 }); }
+    majVoyant();
+    tEtat = setTimeout(demanderEtat, etatSW && etatSW.pret ? 60000 : 2500);
+  }
+  if (SW) navigator.serviceWorker.addEventListener('message', function (e) { if (e.data && e.data.etat) { etatSW = e.data.etat; majVoyant(); } });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', demanderEtat); else setTimeout(demanderEtat, 0);
+  setTimeout(majVoyant, 1500); setTimeout(majVoyant, 4000);  // barre du bas et carnet construits par d'autres scripts
+  document.addEventListener('click', function () { setTimeout(majVoyant, 300); }, true);  // carnet redessiné
+
   if (!SW) return;
   var avant = !!navigator.serviceWorker.controller, recharge = false;
   navigator.serviceWorker.register(root + 'sw.js', { updateViaCache: 'none' }).then(function (reg) {
@@ -61,6 +105,7 @@
   }).catch(function () {});
   // Nouvelle version installée pendant que la page est ouverte : petit bandeau (la page suivante sera de toute façon à jour)
   navigator.serviceWorker.addEventListener('controllerchange', function () {
+    setTimeout(demanderEtat, 300);
     if (!avant || recharge) { avant = true; return; }
     bandeau('hl-maj', 'Nouvelle version', 'Recharger', function () { recharge = true; recharger(); });
   });

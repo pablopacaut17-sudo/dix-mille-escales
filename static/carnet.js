@@ -35,7 +35,15 @@
     var bg = box.querySelector('.carnet-garder');
     function maj() { var on = dedans(); bg.textContent = on ? (masc ? '✓ Gardé hors ligne' : '✓ Gardée hors ligne') : '⤓ Garder hors ligne'; bg.classList.toggle('on', on);
       bg.title = on ? 'Dans mon carnet et lisible sans réseau sur cet appareil. Toucher pour retirer.' : 'Met dans mon carnet et garde une copie lisible sans réseau.'; }
-    bg.onclick = function () { basculer(); maj(); };
+    bg.onclick = function () {
+      basculer(); maj();
+      // 30/12/2026 : « gardée ✓ » seulement quand le service worker confirme que la copie est faite
+      if (!dedans() || !SW || !navigator.serviceWorker.controller) return;
+      bg.textContent = '⏳ Enregistrement hors ligne…';
+      var fini = function () { navigator.serviceWorker.removeEventListener('message', recu); clearTimeout(t); maj(); };
+      var recu = function (e) { if (e.data && e.data.garde) fini(); }, t = setTimeout(fini, 30000);
+      navigator.serviceWorker.addEventListener('message', recu);
+    };
     maj();
   }
 

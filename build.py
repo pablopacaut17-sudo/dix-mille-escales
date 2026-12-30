@@ -3948,6 +3948,9 @@ def main():
     # villes à l'ancienne adresse, vide depuis le déménagement vers le deuxième espace (chasseur d'erreurs, 28/11/2026).
     accueil = accueil.replace("<head>", "<head>" + ESPACE2_JS, 1)
     accueil = accueil.replace('<meta name="theme-color" content="#12313B">', '<meta name="theme-color" content="#12313B">' + APPLE_META, 1)
+    # 30/12/2026 (« Réparation hors ligne ») : service worker enregistré dès la tête de l'accueil (= start_url du manifeste),
+    # sans attendre la fin de la page : l'application est protégée hors ligne quelques secondes plus tôt.
+    accueil = accueil.replace("</head>", '<script>if("serviceWorker"in navigator&&window.isSecureContext)navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(function(){})</script></head>', 1)
     accueil = accueil.replace("</body>", '<script src="static/hors-ligne.js"></script></body>', 1)  # application hors ligne (29/12/2026)
     # 09/12/2026 (confort de lecture) : la liste des villes de la carte et de la recherche part dans static/accueil.json au lieu
     # d'être écrite dans la page (1,5 Mo de moins à lire avant d'afficher l'accueil sur téléphone) ; aucune donnée en moins.

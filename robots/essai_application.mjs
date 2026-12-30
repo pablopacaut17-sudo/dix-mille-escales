@@ -9,7 +9,7 @@
      3. couper le réseau ;
      4. recharger l'accueil, les 3 pages et une page jamais vue (jamais de page blanche ni d'erreur du navigateur) ;
      5. fermer, rouvrir avec le même stockage, toujours sans réseau (comme une application relancée en mode avion).
-   Plus un scénario « ouverture courte » : l'application ouverte 25 s seulement en 4G lente, fermée, rouverte en mode avion.
+   Plus un scénario « ouverture courte » : l'application ouverte 12 s seulement (--court) en 4G lente, fermée, rouverte en mode avion.
 
    node essai_application.mjs --site cr|dme [--dossier <copie locale>] [--distant https://…/] [--rapide]
         [--navigateurs chromium,webkit] [--json rapport.json]
@@ -37,7 +37,8 @@ if (arg('pages')) CONF.pages = String(arg('pages')).split(',');
 if (arg('jamais')) CONF.jamais = String(arg('jamais'));
 const DOSSIER = arg('dossier', ''), RAPIDE = !!arg('rapide'), DISTANT = arg('distant', CONF.distant);
 const NAVS = String(arg('navigateurs', 'chromium,webkit')).split(',');
-const DEBIT = RAPIDE ? 50e6 / 8 : 1.6e6 / 8, LATENCE = RAPIDE ? 5 : 150; // octets/s, ms
+const COURT = +arg('court', 12); // secondes d'ouverture du scénario « ouverture courte »
+const DEBIT = (RAPIDE ? 50e6 : +arg('debit', 1.6) * 1e6) / 8, LATENCE = RAPIDE ? 5 : +arg('latence', 150); // octets/s, ms (--debit en Mbit/s)
 
 /* ---------- Serveur ralentisseur : copie locale (comme GitHub Pages) ou relais vers le site en ligne ---------- */
 let libre = 0; // débit partagé par toutes les réponses (une seule « antenne »)
@@ -74,6 +75,7 @@ function servir(req, res) {
         else { corps = fs.readFileSync(p); type = TYPES[path.extname(p)] || 'application/octet-stream'; const st = fs.statSync(p);
           entetes['Last-Modified'] = st.mtime.toUTCString(); entetes.ETag = '"' + st.size + '-' + (+st.mtime) + '"'; }
         entetes['Cache-Control'] = 'max-age=600';
+        if (entetes.ETag && req.headers['if-none-match'] === entetes.ETag) { res.writeHead(304, entetes); return res.end(); } // comme GitHub Pages
       } else {
         const r = await new Promise((ok, ko) => https.get(DISTANT + u.pathname + u.search, { headers: { 'Accept-Encoding': 'identity', 'User-Agent': 'essai-application' } }, ok).on('error', ko));
         const bouts = []; for await (const b of r) bouts.push(b); corps = Buffer.concat(bouts);
@@ -162,19 +164,19 @@ async function scenario(nom, BASE) {
   ctx = await type.launchPersistentContext(dir, { ...opts, locale: 'fr-FR', serviceWorkers: 'allow', offline: true });
   page = ctx.pages()[0] || await ctx.newPage();
   for (const p of [CONF.depart, CONF.pages[1], CONF.jamais]) { const r = await ouvrir(page, BASE + p, 2500); R.etapes.push({ etape: 'relancée hors ligne', ...r });
+    if (p === CONF.depart) R.voyant_hors_ligne = (await etatApp(page)).voyant;
     if (!r.bon) pb('relancée hors ligne, page en échec : ' + p + ' (' + (r.erreur || (r.blanche ? 'page blanche' : r.titre)) + ')'); }
-  const e2 = await etatApp(page); R.voyant_hors_ligne = e2.voyant;
   await ctx.close(); fs.rmSync(dir, { recursive: true, force: true }); coupe = false;
-  // Ouverture courte : 25 s en 4G lente, puis mode avion
+  // Ouverture courte : COURT s en 4G lente (on regarde l'accueil puis on ferme), puis mode avion
   const dir2 = fs.mkdtempSync(path.join(os.tmpdir(), 'essai-court-'));
   ctx = await type.launchPersistentContext(dir2, { ...opts, locale: 'fr-FR', serviceWorkers: 'allow' });
   page = ctx.pages()[0] || await ctx.newPage();
-  await ouvrir(page, BASE + CONF.depart, 25000);
+  const tc = Date.now(); await ouvrir(page, BASE + CONF.depart, 200); await page.waitForTimeout(Math.max(0, COURT * 1000 - (Date.now() - tc)));
   await ctx.close(); coupe = true;
   ctx = await type.launchPersistentContext(dir2, { ...opts, locale: 'fr-FR', serviceWorkers: 'allow', offline: true });
   page = ctx.pages()[0] || await ctx.newPage();
-  const c = await ouvrir(page, BASE + CONF.depart, 2500); R.ouverture_courte = c;
-  if (!c.bon) pb('ouverte 25 s puis mode avion : la page de départ ne s’ouvre pas (' + (c.erreur || (c.blanche ? 'page blanche' : c.titre)) + ')');
+  const c = await ouvrir(page, BASE + CONF.depart, 2500); R.ouverture_courte = { secondes: COURT, ...c };
+  if (!c.bon) pb('ouverte ' + COURT + ' s puis mode avion : la page de départ ne s’ouvre pas (' + (c.erreur || (c.blanche ? 'page blanche' : c.titre)) + ')');
   await ctx.close(); fs.rmSync(dir2, { recursive: true, force: true }); coupe = false;
   R.erreurs_js = [...new Set(erreursJs)].slice(0, 8);
   return R;
@@ -183,7 +185,7 @@ async function scenario(nom, BASE) {
 const serveur = http.createServer(servir);
 await new Promise(ok => serveur.listen(0, '127.0.0.1', ok));
 const BASE = `http://127.0.0.1:${serveur.address().port}${CONF.chemin}`;
-console.log(`Essai application hors ligne — ${SITE} — ${DOSSIER ? 'copie locale ' + DOSSIER : 'site en ligne ' + DISTANT + CONF.chemin} — ${RAPIDE ? 'réseau rapide' : '4G lente (1,6 Mbit/s, 150 ms)'}`);
+console.log(`Essai application hors ligne — ${SITE} — ${DOSSIER ? 'copie locale ' + DOSSIER : 'site en ligne ' + DISTANT + CONF.chemin} — ${RAPIDE ? 'réseau rapide' : 'réseau lent (' + (DEBIT * 8 / 1e6).toLocaleString('fr-FR') + ' Mbit/s, ' + LATENCE + ' ms)'}`);
 const rapport = { site: SITE, date: new Date().toISOString().slice(0, 16).replace('T', ' '), source: DOSSIER ? 'copie locale' : DISTANT + CONF.chemin, reseau: RAPIDE ? 'rapide' : '4G lente', resultats: [] };
 for (const n of NAVS) {
   console.log('— ' + n);
