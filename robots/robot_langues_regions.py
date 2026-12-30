@@ -48,6 +48,8 @@ def interroger(lot, pays_cc):
         if not nom or re.match(r"^Q\d+$", nom) or "langue des signes" in nom.lower():
             continue
         nom = re.sub(r"^langue ", "", nom)
+        # 31/12/2026 (essai) : « anglais britannique », « néerlandais belge » → la langue elle-même
+        nom = re.sub(r" (britannique|belge|de Belgique|américain|canadien|suisse|du Canada|d'Afrique du Sud)$", "", nom)
         l = res.setdefault(b["gn"]["value"], [])
         if nom not in l:
             l.append(nom)
