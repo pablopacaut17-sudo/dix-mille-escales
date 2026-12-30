@@ -8,4 +8,4 @@ Rapports des robots de contrôle (dernier passage de chacun). Historique : un fi
 | Explorateur du site (téléphone et ordinateur) | 2026-12-30 17:15 | 0 | 0 | 1 | [dernier.md](explorateur/dernier.md) |
 | Application hors ligne (Android et iPhone, 4G lente) | 2026-12-30 08:26 | 0 | 0 | 0 | [dernier.md](hors-ligne/dernier.md) |
 | Questions-réponses par ville | 2026-12-30 17:40 | 0 | 0 | 0 | [dernier.md](questions/dernier.md) |
-| Vitesse et accessibilité (téléphone) | 2026-12-30 13:00 | 0 | 0 | 0 | [dernier.md](vitesse/dernier.md) |
+| Vitesse et accessibilité (téléphone) | 2026-12-30 22:52 | 0 | 0 | 0 | [dernier.md](vitesse/dernier.md) |
