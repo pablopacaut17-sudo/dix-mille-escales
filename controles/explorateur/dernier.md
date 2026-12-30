@@ -1,15 +1,13 @@
-# Explorateur du site (téléphone et ordinateur) — 30/12/2026 07:09 UTC
+# Explorateur du site (téléphone et ordinateur) — 30/12/2026 16:54 UTC
 
-Durée : 16 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 257 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 254 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : campo-novo-do-parecis-br, kano-ng, north-shore-nz, loa-janan-id, moscou-ru, highbury-au, alaquas-es, chagni-et
+Villes contrôlées : belgrade-rs, amadora-pt, caxias-br, zangiabad-ir, mooloolaba-au, odenthal-de, lima-pe, santiago-de-queretaro-mx
 
-## 🟠 À corriger (3)
+## 🟠 À corriger (1)
 
-### Débordement sur téléphone (390 px) (3)
-- **Moscou (Russie, grande) [téléphone]** : la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)
-- **Moscou (Russie, grande) [téléphone]** : onglet « À faire » : la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)
-- **Moscou (Russie, grande) [téléphone]** : onglet « Dormir » : la page dépasse de 1762 px : div.m (2136 px), span (526 px « accessible en fauteuil »), div.i (2136 px), a.donner-avis (405 px « Donner mon avis »)
+### Erreur JavaScript ou console (1)
+- **Santiago de Querétaro (Mexique, grande) [téléphone]** : Console : Failed to load resource: net::ERR_CONNECTION_REFUSED
 
 ## 🟡 À surveiller (1)
 

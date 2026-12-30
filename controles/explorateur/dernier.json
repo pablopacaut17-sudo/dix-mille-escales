@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-30T07:09:14Z",
+ "date": "2026-12-30T16:54:39Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
-  "boutons touchés": 257,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,33 +15,21 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "campo-novo-do-parecis-br",
-  "kano-ng",
-  "north-shore-nz",
-  "loa-janan-id",
-  "moscou-ru",
-  "highbury-au",
-  "alaquas-es",
-  "chagni-et"
+  "belgrade-rs",
+  "amadora-pt",
+  "caxias-br",
+  "zangiabad-ir",
+  "mooloolaba-au",
+  "odenthal-de",
+  "lima-pe",
+  "santiago-de-queretaro-mx"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Moscou (Russie, grande) [téléphone]",
-   "detail": "la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Moscou (Russie, grande) [téléphone]",
-   "detail": "onglet « À faire » : la page dépasse de 96 px : div.i (470 px « Гончарная улица 3 с3 »), div.i (470 px « Horaires : lun-mar, sam-dim 11 »), div.i (470 px), a (393 px « Avis et photos »)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Moscou (Russie, grande) [téléphone]",
-   "detail": "onglet « Dormir » : la page dépasse de 1762 px : div.m (2136 px), span (526 px « accessible en fauteuil »), div.i (2136 px), a.donner-avis (405 px « Donner mon avis »)"
+   "categorie": "Erreur JavaScript ou console",
+   "ou": "Santiago de Querétaro (Mexique, grande) [téléphone]",
+   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_REFUSED"
   },
   {
    "gravite": "a_surveiller",
@@ -53,7 +41,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 3,
+  "a_corriger": 1,
   "a_surveiller": 1
  }
 }
