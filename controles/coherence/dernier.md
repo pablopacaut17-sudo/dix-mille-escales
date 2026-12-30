@@ -1,16 +1,18 @@
-# Cohérence des données — 29/12/2026 22:29 UTC
+# Cohérence des données — 30/12/2026 07:24 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 7818 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8120 distances de lieux.
 
-Villes contrôlées : azare-ng, ubiaja-ng, los-angeles-us, kamarhati-in, hasselt-nl, balsas-br, alexandrie-eg, matias-barbosa-br, hoofddorp-nl, port-moresby-pg, yachiyo-jp-13132800, yokohama-jp, chanute-us, west-raleigh-us, auckland-nz, cali-co, bruxelles-be, noosa-heads-au, zomba-mw, melfi-td, monterrey-mx, bhilwara-in, vigneux-de-bretagne-fr, ipojuca-br, ilorin-ng, uyuni-bo, valladolid-es, dili-tl, dakoutun-cn, riyad-sa, brooklyn-park-us, denver-us, sydney-au, buenos-aires-ar, koln-de, kings-park-au, abomey-calavi-bj, cala-za, santiago-de-queretaro-mx, skudai-my, uhingen-de, ciudad-del-este-py, khartoum-sd, veinticinco-de-mayo-ar, pisa-it, bendigo-au, kundapura-in, bursa-tr, laguna-salada-do, whitby-ca, perth-au, santiago-du-chili-cl, berlin-de, redbank-plains-au, al-manaqil-sd, kete-krachi-gh, ecatepec-de-morelos-mx, poblacion-ph, nettetal-de, punto-fijo-ve, bamako-ml, campestre-do-maranhao-br, bytom-pl, central-coast-au, fanlou-cn, bayan-nur-cn, pearl-city-us, kitchener-ca, adelaide-au, valencia-ve, kiev-ua, pacific-pines-au, rabak-sd, maboke-za, montreal-ca, bhiwandi-in, rombergpark-lucklemberg-de, francisco-beltrao-br, monrovia-lr, lomas-de-sargentillo-ec …
+Villes contrôlées : campo-novo-do-parecis-br, kano-ng, wellington-nz, loa-janan-id, moscou-ru, macgregor-au-6943576, alaquas-es, chagni-et, lahti-fi, maceio-br, puebla-mx, piedras-negras-mx, izaz-sy, cofradia-mx, melbourne-au, maracanau-br, zhangjiagang-cn, nova-vida-ao, camapua-br, benin-city-ng, townsville-au, vellore-in, stockholm-se, roxburgh-park-au, cabanillas-del-campo-es, katsina-ala-ng, iasi-ro, montevideo-uy, tijuana-mx, leon-ni, shilin-cn, enumclaw-us, perth-au, itabuna-br, bekasi-id, mwala-ke, sisa-pe, pikine-sn, newcastle-au, higashiosaka-jp, berlin-de, warriewood-au, krasnopillya-ua, shanto-et, zabrze-pl, asuncion-py, jacksonville-us, south-fulton-us, enkakad-in, callaway-us, adelaide-au, maracay-ve, xining-cn, laghouat-dz, san-martin-co-3792385, nairobi-ke, central-coast-au, kutahya-tr, belgrade-rs, warkworth-nz, ikskile-lv, trust-feed-za, sollentuna-se, caracas-ve, dallas-us, oceanside-us, rokucho-jp, dunellen-us, sydney-au, santana-br, maoming-cn, kyengera-ug, aperibe-br, kigali-rw, logan-city-au, shinagawa-jp, barcelone-es, bunbury-au, goole-gb, gafour-tn …
 
 ## 🟠 À corriger (2)
 
-### Texte rédigé qui parle d'une autre ville (2)
-- **Veinticinco de Mayo (AR, veinticinco-de-mayo-ar)** : l'accroche cite Buenos Aires et pas Veinticinco de Mayo : « À 25 de Mayo, localité fondée le 8 novembre 1836 dans la province de Buenos Aires, la vie se déroule surtout sur les places et dans les parcs. On y vient pour f… »
-- **Calgary (CA, calgary-ca)** : l'accroche cite Inglewood et pas Calgary : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
+### Texte suspect dans les données (1)
+- **Téhéran (IR, teheran-ir)** : complet.guide.voir : gabarit non rempli ({{ … }}) — « et une zone de libre globe debout or fabriqués à partir de {{unité|34|kilogrammes}} d'or et un 51,366 étonnantes pierres »
 
-## 🟡 À surveiller (12)
+### Texte rédigé qui parle d'une autre ville (1)
+- **Yenagoa (NG, yenagoa-ng)** : l'accroche cite Delta et pas Yenagoa : « Ville relativement jeune, fondée le 1er octobre 1996, elle se découvre à travers quelques sites bien identifiés et un rythme de vie propre au delta.… »
+
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -21,14 +23,8 @@ Villes contrôlées : azare-ng, ubiaja-ng, los-angeles-us, kamarhati-in, hasselt
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Adresse d'une autre ville (code postal d'un autre département) (4)
-- **Paris (FR, paris-fr)** : faire « Arkose Issy-les-Moulineaux - Bloc » : code postal 92130 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
-- **Paris (FR, paris-fr)** : sante « Institut hospitalier franco-britannique - Site Kléber » : code postal 92300 (la ville est dans le 75)
-- **Strasbourg (FR, strasbourg-fr)** : acheter « Landbäckerei Zimmerer » : code postal 77694 (la ville est dans le 67)
-
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **Nehe (CN, nehe-cn)** : « Ce guide se limite donc à ce qui est établi et à des conseils généraux pour bien préparer votre séjour.… »
+- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
 
 ## Notes
 
