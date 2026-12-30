@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-30T16:54:39Z",
+ "date": "2026-12-30T17:15:59Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 254,
+  "sections repliables ouvertes": 2,
+  "boutons touchés": 255,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,22 +15,16 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "belgrade-rs",
-  "amadora-pt",
-  "caxias-br",
-  "zangiabad-ir",
-  "mooloolaba-au",
-  "odenthal-de",
-  "lima-pe",
-  "santiago-de-queretaro-mx"
+  "ribeirao-br",
+  "touba-sn",
+  "grandview-woodlands-ca",
+  "fayetteville-us",
+  "goiania-br",
+  "brassall-au",
+  "sydney-au",
+  "petrzalka-sk"
  ],
  "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Erreur JavaScript ou console",
-   "ou": "Santiago de Querétaro (Mexique, grande) [téléphone]",
-   "detail": "Console : Failed to load resource: net::ERR_CONNECTION_REFUSED"
-  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
@@ -41,7 +35,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 1
  }
 }
