@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 30/12/2026 07:53 UTC
+# Questions-réponses par ville — 30/12/2026 16:54 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, campo-novo-do-parecis-br, maputo-mz, logan-city-au, loa-janan-id, berlin-de, highbury-au, alaquas-es, chagni-et, dusseldorf-de, rio-de-janeiro-br
+Villes contrôlées : kyoto-jp, lisbonne-pt, voronezh-ru, amadora-pt, caxias-br, zangiabad-ir, mooloolaba-au, odenthal-de, quito-ec, calgary-ca, gold-coast-au, nouakchott-mr
 
 ✅ Aucun problème trouvé.
 
