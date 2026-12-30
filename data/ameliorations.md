@@ -17,6 +17,7 @@ Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en h
   | Ville jamais vue | « Pas de connexion », sans liste | « Pas de connexion » + liste des pages gardées |
   | Voyant | aucun | « ✈️ Hors ligne : prêt — X pages gardées » |
 
+- **Après, sur le site EN LIGNE** (publication de 08 h 22 UTC, robot relancé, réseau lent 1,6 Mbit/s) : Chromium/Android prêt en 5,1 s, WebKit/iPhone en 3,0 s (avant : 19,0 s et 19,7 s), 23 fichiers (184 Ko) à l'installation au lieu de 26 (2,6 Mo) ; accueil, 2 villes, carnet, ville jamais vue (avec liste), relance hors ligne et ouverture courte : **tout passe sur les deux navigateurs**. Limite : WebKit de Playwright n'est pas exactement Safari en mode « écran d'accueil » : les points propres à l'iPhone sont dans static/aide-hors-ligne.html.
 - Nouveau robot de contrôle « application hors ligne » (controle-hors-ligne.yml, chaque nuit à 4 h 47 UTC) : le scénario complet sur Android ET iPhone, rapport dans la branche « controles » (controles/hors-ligne/), issue en cas de panne (robots/robot_hors_ligne.py).
 - Tests : build.py --limite 50 (démo), node --check de tous les scripts, essai complet avant / après. Aucun appel payant, aucun secret, rien supprimé, aucun dépôt créé ; volume et modèle du robot Rédaction et static/ia-consignes.json inchangés.
 
