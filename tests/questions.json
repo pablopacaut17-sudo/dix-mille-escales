@@ -904,5 +904,15 @@
    "undefined",
    "Impossible"
   ]
+ },
+ {
+  "q": "Quelle langue parle-t-on à Montréal ?",
+  "contient": [
+   "français"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
  }
 ]

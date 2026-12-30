@@ -46,6 +46,7 @@ différences quotidiennes (à confirmer par le journal journal/archiveur.json, b
 | robot_feries | Jours fériés relevés (feries_releves) | chaque jour | années | feries_releves/ | 43 Ko | < 5 Ko |
 | robot_visiteurs | D'où viennent les visiteurs (visiteurs) | chaque jour | écrasé | visiteurs/ | 158 Ko | < 20 Ko |
 | robot_langues | Langues (langues) | chaque jour | écrasé | langues/ | 21 Ko | < 1 Ko |
+| robot_langues_regions (créé le 31/12/2026) | Langue officielle de la ville ou de sa région (langues_regions) | 4/jour (lots), relu tous les 90 jours | archivé dès sa création | langues_regions/ (une clé par ville) | ≈ 0,5 Mo | < 5 Ko |
 | robot_avis | Avis (avis) | chaque jour | écrasé | avis/ | < 1 Ko | < 1 Ko |
 | robot_agglomerations | Agglomérations (agglomerations) | chaque jour | écrasé | agglomerations/ | 29 Ko | < 1 Ko |
 | robot_specialites | Plats et boissons (specialites) | chaque semaine | écrasé | specialites/ | 32 Ko | < 5 Ko |
@@ -100,6 +101,9 @@ et vélos, fêtes relevées, photos (crédits), nom français, plats du pays, po
 entrée avec un passeport français, ambassade et consulats de France, en plus des 11 données déjà lisibles. Restent
 lisibles seulement par la page Archives (clé par lieu ou par région, pas par ville) : notoriété, chiffres des lieux,
 histoires, DATAtourisme, baignade, liens, langues, visiteurs (régions NUTS), agglomérations, avis.
+31/12/2026 : mots utiles (langues) et visiteurs du pays désormais lisibles aussi sur la fiche (« Voir à une date passée »), ainsi que
+la nouvelle donnée langues_regions ; restent par la page Archives seulement : notoriété, chiffres des lieux, histoires, DATAtourisme,
+baignade, liens, agglomérations, avis, visiteurs par région NUTS.
 
 ## Place
 

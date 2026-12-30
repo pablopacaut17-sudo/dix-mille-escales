@@ -46,6 +46,18 @@
     el.textContent='↑ '+f(Jt-w/360)+'  ↓ '+f(Jt+w/360);
   });
 
+  /* Lune ce soir (31/12/2026, « Ciel de nuit ») : âge de la lune depuis la nouvelle lune du 6 janvier 2000 à 18 h 14 UTC,
+     mois synodique moyen de 29,530589 jours (à quelques heures près) ; phase, part éclairée et prochaine pleine lune */
+  scope.querySelectorAll('[data-moon]').forEach(function(el){
+    try{var S=29.530588853,N0=947182440000,j=(Date.now()-N0)/864e5,age=((j%S)+S)%S,fr=age/S,ecl=Math.round((1-Math.cos(2*Math.PI*fr))/2*100);
+      var nom=age<1||age>S-1?'nouvelle lune':Math.abs(age-S/2)<1?'pleine lune':fr<0.23?'premier croissant':fr<0.27?'premier quartier':fr<0.5?'gibbeuse croissante':fr<0.73?'gibbeuse décroissante':fr<0.77?'dernier quartier':'dernier croissant';
+      if(+el.getAttribute('data-moon')<0&&/croissant|quartier|gibbeuse/.test(nom))nom+=' (vue « à l’envers » dans l’hémisphère sud)';
+      var pl=Date.now()+((S/2-age+S)%S)*864e5,z=el.getAttribute('data-moontz')||undefined;
+      if(Math.abs(age-S/2)<1)pl+=S*864e5;
+      var d=new Intl.DateTimeFormat('fr-FR',{timeZone:z,day:'numeric',month:'long'}).format(new Date(pl));
+      el.textContent=nom.charAt(0).toUpperCase()+nom.slice(1)+' ('+ecl+' % éclairée) · pleine lune vers le '+d;}catch(e){el.textContent='–';}
+  });
+
   /* Filtres des listes de lieux */
   scope.querySelectorAll('[data-filter-for]').forEach(function(box){
     var list=document.getElementById(box.getAttribute('data-filter-for'));if(!list)return;

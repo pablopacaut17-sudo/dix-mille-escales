@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: "vitesse, horsligne, verif, relecture, langues (plusieurs séparés par des virgules)"
+        description: "vitesse, horsligne, verif, relecture, langues, regions (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
       villes:
@@ -76,6 +76,12 @@ jobs:
           mkdir -p diag && cd diag
           python3 ../robots/relecture_fiches.py --langues > langues.log 2>&1 || true
           cat langues.log
+      - name: "31/12/2026 : langues des régions (robot_langues_regions.py --essai), sans rien enregistrer"
+        if: contains(inputs.quoi, 'regions')
+        run: |
+          mkdir -p diag
+          python3 robots/robot_langues_regions.py --essai montreal-ca,quebec-ca,toronto-ca,barcelone-es,bilbao-es,madrid-es,geneve-ch,zurich-ch,lugano-ch,bruxelles-be,antwerp-be,liege-be,bolzano-it,cardiff-gb,chennai-in,helsinki-fi > diag/regions.txt 2>&1 || true
+          cat diag/regions.txt
       - name: Dossier du résultat
         run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)

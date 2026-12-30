@@ -525,6 +525,16 @@ def note_fr(x):
 TYPES_BAS = {"Galerie": -18, "Musée": -6, "Mémorial": -30}
 
 
+def auteur_photo(a):
+    """31/12/2026 (feuille de route) : crédit photo affiché comme une adresse web (Montréal : « https://www.pxfuel.com/ ») :
+    on montre le nom du site (« pxfuel.com »), et « auteur inconnu » pour un crédit vide ou « unknown »."""
+    a = re.sub(r"\s+", " ", str(a or "")).strip()
+    if not a or re.fullmatch(r"(?i)(unknown|inconnu|unknown author|auteur inconnu|anonymous|anonyme)( author)?", a):
+        return "auteur inconnu"
+    m_ = re.fullmatch(r"(?i)(?:https?://)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:/\S*)?", a)
+    return m_.group(1) if m_ else a
+
+
 def img_commons(u, alt):
     """Photo Commons (vignette 800 px du robot Photos) : 480 px sur téléphone, 800 px sur grand écran (21/12/2026, robot
     Vitesse : Lisala à 2,8 Mo sur téléphone à cause des photos)."""
@@ -619,7 +629,7 @@ def liste_lieux(rub, items, niveau="phare"):
             ph = (h_.get("f") or {}).get("photo")
             if ph:
                 plus += (f'<figure class="vignette">{img_commons(ph["u"], f["nom"])}'
-                         f'<figcaption><a href="{E(ph["page"])}" rel="noopener" target="_blank">{E(ph["a"])}{(" · " + E(ph["l"])) if ph.get("l") else ""}</a></figcaption></figure>')
+                         f'<figcaption><a href="{E(ph["page"])}" rel="noopener" target="_blank">{E(auteur_photo(ph.get("a")))}{(" · " + E(ph["l"])) if ph.get("l") else ""}</a></figcaption></figure>')
             if h_.get("f"):
                 plus += f'<div class="i carac">{E(carac_txt(h_["f"]))}</div>'
             if h_.get("r"):
@@ -2373,6 +2383,8 @@ def page_ville(v, ctx):
         enc = {k: x for k, x in enc.items() if k != "superficie_km2"}
     if re.match(r"^\d{1,4}$", str(enc.get("fondation") or "")) and int(enc["fondation"]) > date.today().year:
         enc = {k: x for k, x in enc.items() if k != "fondation"}  # « fondée en 3000 » (même règle que robot_controle)
+    if isinstance(enc.get("photo"), dict) and enc["photo"].get("auteur"):
+        enc = dict(enc, photo=dict(enc["photo"], auteur=auteur_photo(enc["photo"]["auteur"])))
     guide = lire_gz(f"guides/{v['id']}.json.gz") or {}
     guide_en = {}
     if guide.get("langue") and guide["langue"] != "fr":  # petites villes : guide Wikivoyage en anglais (08/12/2026)
@@ -2453,6 +2465,8 @@ def page_ville(v, ctx):
              ("Heure locale", f'<span data-tz="{E(v["fuseau"])}">–</span>'), ("Décalage", f'<span data-offset="{E(v["fuseau"])}">–</span>'),
              ("Saison", f'<span data-season="{v["lat"]}">–</span>'),
              ("Soleil aujourd’hui", f'<span data-sun="{v["lat"]},{v["lon"]}" data-suntz="{E(v["fuseau"])}">–</span>'),
+             # 31/12/2026 (Regard du voyageur, « Ciel de nuit ») : phase de la lune ce soir et prochaine pleine lune, calculées dans le navigateur
+             ("Lune ce soir", f'<span data-moon="{v["lat"]}" data-moontz="{E(v["fuseau"])}">–</span>'),
              ("Depuis Paris", trajet)]
     pr = ctx["pratique"].get(v["pays"], {})
     if pr.get("prises"):
@@ -2482,7 +2496,12 @@ def page_ville(v, ctx):
         facts.append(("Surnom", enc["surnoms"][0]))
     if pays.get("monnaie_nom"):
         facts.append(("Monnaie", E(maj(pays["monnaie_nom"])) + (f"<br><small>{change}</small>" if change else "")))
-    if pays.get("langues"):
+    lg_ici = ctx.get("langues_regions", {}).get(str(v["id"]))
+    if lg_ici:
+        # 31/12/2026 : la langue de la ville ou de sa région d'abord (Montréal : « Français · Canada : anglais, français »)
+        facts.append(("Langues", E(maj(", ".join(lg_ici))) + (f"<br><small>{E(nom_pays)} : {E(', '.join(pays['langues']))}</small>"
+                                                                if pays.get("langues") else "")))
+    elif pays.get("langues"):
         facts.append(("Langues", E(maj(", ".join(pays["langues"])))))
     if pays.get("indicatif"):
         facts.append(("Indicatif", E(pays["indicatif"])))
@@ -2490,7 +2509,7 @@ def page_ville(v, ctx):
         facts.append(("Capitale du pays", E(capitale)))
     elif capitale:
         facts.append(("Statut", "Capitale du pays"))
-    dl = "".join(f"<div><dt>{k}</dt><dd>{val if k in ('Heure locale', 'Décalage', 'Saison', 'Monnaie', 'Soleil aujourd’hui') else (val if '<' in str(val) else E(str(val)))}</dd></div>" for k, val in facts)
+    dl = "".join(f"<div><dt>{k}</dt><dd>{val if k in ('Heure locale', 'Décalage', 'Saison', 'Monnaie', 'Soleil aujourd’hui', 'Lune ce soir') else (val if '<' in str(val) else E(str(val)))}</dd></div>" for k, val in facts)
 
     photo = ""
     if enc.get("photo"):
@@ -2722,7 +2741,7 @@ def page_ville(v, ctx):
         corps.append(f'<section class="block" id="galerie"><h2>{E(v["nom"])} en images</h2><div class="galerie">'
                      + "".join(f'<figure>{img_commons(f["histoire"]["f"]["photo"]["u"], f["nom"])}'
                                f'<figcaption><b>{E(f["nom"])}</b><br><a href="{E(f["histoire"]["f"]["photo"]["page"])}" rel="noopener" target="_blank">'
-                               f'{E(f["histoire"]["f"]["photo"]["a"])}{(" · " + E(f["histoire"]["f"]["photo"]["l"])) if f["histoire"]["f"]["photo"].get("l") else ""}</a></figcaption></figure>' for f in gal[:12])
+                               f'{E(auteur_photo(f["histoire"]["f"]["photo"].get("a")))}{(" · " + E(f["histoire"]["f"]["photo"]["l"])) if f["histoire"]["f"]["photo"].get("l") else ""}</a></figcaption></figure>' for f in gal[:12])
                      + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres (auteurs et licences indiqués sous chaque photo).</p></section>')
 
     if dec_html:
@@ -2770,6 +2789,7 @@ def page_ville(v, ctx):
                      f'<p class="note">Source : gouvernement du Canada (données ouvertes). Pour les voyageurs français, la '
                      f'<a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/{slug_fd(nom_pays)}/" rel="noopener" target="_blank">fiche du ministère des Affaires étrangères</a> fait foi.</p></section>')
     langues_ = sorted(pays.get("langues", [])[:3], key=lambda l: l == "anglais")  # la langue locale avant l'anglais
+    langues_ = [l for l in ctx.get("langues_regions", {}).get(str(v["id"]), []) if l != "anglais"] + langues_  # 31/12/2026 : catalan à Barcelone
     lg_nom = next((l for l in langues_ if l in ctx["langues"]), "")
     lg = ctx["langues"].get(lg_nom) if lg_nom else None
     if lg:
@@ -2902,6 +2922,7 @@ def page_ville(v, ctx):
                "niveau": v["niveau"], "fuseau": v["fuseau"], "lat": v["lat"], "lon": v["lon"], "distance_paris": round(d_paris),
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
+               "langues_ici": ctx.get("langues_regions", {}).get(str(v["id"]), []),
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
@@ -3679,6 +3700,9 @@ def main():
     ctx["pratique"] = (lire("pratique.json", {}) or {}).get("pays", {})
     ctx["pourboire_eau"] = (lire("pourboire_eau.json", {}) or {}).get("pays", {})  # 21/12/2026
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
+    # 31/12/2026 : langue officielle de la ville ou de sa région (Montréal : français, Barcelone : catalan…), robot_langues_regions.py
+    ctx["langues_regions"] = {k: x["langues"] for k, x in ((lire("langues_regions.json", {}) or {}).get("villes", {}) or {}).items()
+                              if x.get("langues")}
     ctx["histoires"] = {}
     dh = os.path.join(DONNEES, "histoires")
     if os.path.isdir(dh):
@@ -4058,7 +4082,7 @@ def main():
                ("Wikidata (volcans du Global Volcanism Program)", "https://www.wikidata.org/wiki/Property:P1886", "Volcans actifs proches de chaque ville", "CC0"),
                ("Banque centrale européenne", "https://www.ecb.europa.eu/", "Taux de change de référence", "Données publiques"),
                ("CLDR (Unicode)", "https://cldr.unicode.org/", "Noms des pays, langues et monnaies en français", "Licence Unicode"),
-               ("Wikidata", "https://www.wikidata.org/", "Fondation, événements, maires, jumelages, patrimoine, personnalités", "CC0"),
+               ("Wikidata", "https://www.wikidata.org/", "Fondation, événements, maires, jumelages, patrimoine, personnalités, langue officielle des régions", "CC0"),
                ("Wikipédia en français", "https://fr.wikipedia.org/", "Résumés et sections Histoire, Culture, Gastronomie…", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
                ("Wikipédia en anglais, espagnol, allemand, italien, portugais, néerlandais", "https://www.wikipedia.org/", "Début de l’article des petites villes sans article en français (non traduit)", "CC BY-SA 4.0, textes repris avec lien vers l’article"),
                ("Eurostat", "https://ec.europa.eu/eurostat/", "D’où viennent les visiteurs, en Europe (nuitées par région et par pays de résidence)", "réutilisation libre, mention de la source"),
@@ -4096,7 +4120,7 @@ def main():
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
             "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "parcs": "Parcs nationaux (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
-            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)", "baignade": "Eaux de baignade (data.gouv.fr, ministère de la Santé)", "pourboire_eau": "Pourboire et eau du robinet (Wikivoyage)"}
+            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)", "baignade": "Eaux de baignade (data.gouv.fr, ministère de la Santé)", "pourboire_eau": "Pourboire et eau du robinet (Wikivoyage)", "langues_regions": "Langues des régions (Wikidata)"}
     lignes = ""
     for k, n in noms.items():
         j = ctx["journal"].get(k)

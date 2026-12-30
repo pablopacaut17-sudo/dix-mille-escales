@@ -3,33 +3,7 @@
  "traitees": [
   "|Fréquentation gare de Lyon"
  ],
- "sans_reponse": [
-  {
-   "q": "Quelle est la hauteur de Tour Chiayi à Chiayi City ?",
-   "slug": "",
-   "d": "2026-12-17"
-  },
-  {
-   "q": "Quelle est la hauteur de Tour Chiayi à Chiayi City ?",
-   "slug": "",
-   "d": "2026-12-25"
-  },
-  {
-   "q": "Faut-il laisser un pourboire à Buenos Aires ?",
-   "slug": "buenos-aires-ar",
-   "d": "2026-12-29"
-  },
-  {
-   "q": "Faut-il laisser un pourboire à Banksia Grove ?",
-   "slug": "banksia-grove-au",
-   "d": "2026-12-29"
-  },
-  {
-   "q": "Faut-il laisser un pourboire à Jamshedpur ?",
-   "slug": "jamshedpur-in",
-   "d": "2026-12-29"
-  }
- ],
+ "sans_reponse": [],
  "signalements": [],
  "maj": "2026-12-30T14:32:01Z",
  "sans_reponse_traites": [
@@ -8966,6 +8940,31 @@
   [
    "upper-mount-gravatt-au",
    "Faut-il laisser un pourboire à Upper Mount Gravatt ?",
+   "2026-12-29"
+  ],
+  [
+   "",
+   "Quelle est la hauteur de Tour Chiayi à Chiayi City ?",
+   "2026-12-17"
+  ],
+  [
+   "",
+   "Quelle est la hauteur de Tour Chiayi à Chiayi City ?",
+   "2026-12-25"
+  ],
+  [
+   "buenos-aires-ar",
+   "Faut-il laisser un pourboire à Buenos Aires ?",
+   "2026-12-29"
+  ],
+  [
+   "banksia-grove-au",
+   "Faut-il laisser un pourboire à Banksia Grove ?",
+   "2026-12-29"
+  ],
+  [
+   "jamshedpur-in",
+   "Faut-il laisser un pourboire à Jamshedpur ?",
    "2026-12-29"
   ]
  ]

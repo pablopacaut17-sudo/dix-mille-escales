@@ -99,6 +99,7 @@
     l.push(
       ['aeroports', 'aeroports:' + g, 'Aéroports proches', function (v) { return liste(v, function (x) { return E(x[1]) + (x[0] ? ' (' + E(x[0]) + ')' : '') + ' · ' + E(x[2]) + ' km'; }); }],
       ['transports_villes', g, 'Lignes de transport en commun (OpenStreetMap)', function (v) { var li = (v && v.lignes) || {}; return '<p>' + Object.keys(li).map(function (k) { return E(k) + ' : ' + li[k] + ' ligne(s)'; }).join(' · ') + '</p>' + (v && v.reseaux ? '<p>Réseaux : ' + v.reseaux.map(E).join(', ') + '</p>' : ''); }],
+      ['langues_regions', 'villes/' + g, 'Langue de la ville ou de sa région', function (v) { return '<p>' + ((v && v.langues && v.langues.length) ? '<b>' + E(v.langues.join(', ')) + '</b>' : 'Les langues du pays (aucune langue propre relevée ce jour-là).') + '</p>'; }],  // 31/12/2026
       ['reseaux', 'villes/' + g, 'Réseaux de transport et vélos en libre-service', function (v) { return liste(v, function (x) { return E(x.e || x.n || '') + (x.t ? ' <small>(' + E(x.t) + ')</small>' : ''); }); }],
       ['fetes_releves', g, 'Fêtes et festivals relevés', function (v) { return liste(v && v.fetes, function (x) { return E(x.nom || ''); }, 20); }],
       ['photos', g, 'Photos de la ville (crédits et licences)', function (v) { return liste(v && v.photos, function (x) { var t = String(x.t || 'Photo').slice(0, 80); return (x.page || x.u ? '<a href="' + E(x.page || x.u) + '" rel="noopener" target="_blank">' + E(t) + '</a>' : E(t)) + (x.a ? ' · ' + E(x.a) : '') + (x.l ? ' · ' + E(x.l) : ''); }); }],
@@ -110,6 +111,10 @@
       ['formalites_jour', 'passeports', 'Entrée avec un passeport français', function (v) { var x = v && v.FR && v.FR[cc]; return '<p>' + (x ? '<b>' + E(/^\d+$/.test(x) ? 'sans visa, ' + x + ' jours' : x) + '</b>' : 'Pas de donnée pour ce pays.') + '</p>'; }],
       ['diplomatie', cc + '/FR', 'Ambassade et consulats de France', function (v) { return liste(v, function (x) { return E(x.nom || '') + (x.adresse ? ' · ' + E(x.adresse) : '') + (x.telephone ? ' · ' + E(x.telephone) : ''); }); }]
     );
+    // 31/12/2026 (inventaire des archives repris) : visiteurs du pays et mots utiles, jusque-là lisibles seulement par la page Archives
+    var nomPays = function (c) { try { return new Intl.DisplayNames(['fr'], { type: 'region' }).of(c); } catch (e) { return c; } };
+    l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
+    if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);
     if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);
     return l;
   }

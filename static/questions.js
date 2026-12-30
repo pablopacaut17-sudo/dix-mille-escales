@@ -1278,6 +1278,7 @@
       return aV(d.nom, 1) + ', on paie en <b>' + E(d.monnaie || 'monnaie locale') + '</b>' + (d.devise ? ' (' + E(d.devise) + ')' : '') + '.'
         + (d.taux ? ' Aujourd’hui, 1 € vaut environ <b>' + virg(Math.round(d.taux * 100) / 100) + ' ' + E(d.devise) + '</b> (Banque centrale européenne).' : (d.devise === 'EUR' ? ' C’est l’euro, comme en France.' : ''));
     }
+    if (a(/(langue|parle|parler)/) && d.langues_ici && d.langues_ici.length) return 'Langue(s) officielle(s) ' + aV(d.nom) + ' (ville ou région, Wikidata) : <b>' + E(d.langues_ici.join(', ')) + '</b>.' + (d.langues && d.langues.length ? ' Pour tout le pays (' + E(d.pays) + ') : ' + E(d.langues.join(', ')) + '.' : '');  // 31/12/2026 : Montréal, Barcelone, Genève
     if (a(/(langue|parle|parler)/)) return d.langues && d.langues.length ? 'Langue(s) officielle(s) ou principale(s) du pays (' + E(d.pays) + ') : <b>' + E(d.langues.join(', ')) + '</b>. Selon la région, on n’y parle pas forcément toutes ces langues ' + aV(d.nom) + '.' : manque(d, 'les langues');
     // Changement d'heure (base des fuseaux horaires IANA intégrée au navigateur, domaine public), 08/12/2026
     if (a(/(changement d.heure|change.t.on d.heure|heure d.ete|heure d.hiver)/) && d.fuseau) {

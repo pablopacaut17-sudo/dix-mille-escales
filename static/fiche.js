@@ -11,7 +11,13 @@
     ['dormir', 'Dormir', 'Hôtels, auberges et maisons d’hôtes.'], ['faire', 'Activités', 'Plages, sports, loisirs.'], ['acheter', 'Acheter', 'Marchés, boutiques et artisanat.'], ['bouger', 'Gares et stations', 'Gares, stations, gares routières et terminaux de ferry.']];
   var GUIDE = [['comprendre', 'Comprendre {v}'], ['circuler', 'Se déplacer'], ['voir', 'Le guide : que voir'], ['faire', 'Le guide : que faire'], ['manger', 'Le guide : où manger'], ['sortir', 'Sortir le soir'], ['loger', 'Le guide : où dormir'], ['acheter', 'Le guide : shopping'], ['securite', 'Sécurité sur place'], ['sante', 'Santé'], ['communiquer', 'Communiquer'], ['respecter', 'Coutumes et savoir-vivre'], ['environs', 'Le guide : aux environs']];
   var JOURS = { Mo: 'lun', Tu: 'mar', We: 'mer', Th: 'jeu', Fr: 'ven', Sa: 'sam', Su: 'dim', PH: 'jours fériés', off: 'fermé' };
-  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
+  function AUT(a) {  // 31/12/2026 : crédit photo « https://www.pxfuel.com/ » → « pxfuel.com » ; vide ou « unknown » → « auteur inconnu » (même règle que build.py)
+    a = String(a || '').replace(/\s+/g, ' ').trim();
+    if (!a || /^(unknown|inconnu|unknown author|auteur inconnu|anonymous|anonyme)( author)?$/i.test(a)) return 'auteur inconnu';
+    var m = a.match(/^(?:https?:\/\/)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:\/\S*)?$/i);
+    return m ? m[1] : a;
+  }
+  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Lune ce soir': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
   function lireJson(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
       var o = new Uint8Array(b);
@@ -45,7 +51,7 @@
     var vn = villeNom(), h = '';
     if (f.wikivoyage) h += '<div class="i wv">« ' + E(f.wikivoyage) + ' » <small>(Wikivoyage)</small></div>';
     var ph = f.histoire && f.histoire.f && f.histoire.f.photo;
-    if (ph) h += '<figure class="vignette"><img src="' + E(ph.u) + '" alt="' + E(f.nom) + '" loading="lazy" decoding="async"><figcaption><a href="' + E(ph.page) + '" rel="noopener" target="_blank">' + E(ph.a) + (ph.l ? ' · ' + E(ph.l) : '') + '</a></figcaption></figure>';
+    if (ph) h += '<figure class="vignette"><img src="' + E(ph.u) + '" alt="' + E(f.nom) + '" loading="lazy" decoding="async"><figcaption><a href="' + E(ph.page) + '" rel="noopener" target="_blank">' + E(AUT(ph.a)) + (ph.l ? ' · ' + E(ph.l) : '') + '</a></figcaption></figure>';
     if (f.histoire && f.histoire.f) h += '<div class="i carac">' + E(carac(f.histoire.f)) + '</div>';
     if (f.histoire && f.histoire.r) h += '<details class="histoire"><summary>Histoire</summary><p>' + E(f.histoire.r) + '</p><p><a href="https://fr.wikipedia.org/wiki/' + encodeURIComponent(f.histoire.t.replace(/ /g, '_')) + '" target="_blank" rel="noopener">Lire l’article Wikipédia</a></p></details>';
     (f.avis || []).slice(0, 2).forEach(function (a) { h += '<div class="i avis-l">' + a.note + '/5 · « ' + E(a.texte.slice(0, 300)) + ' » <small>' + E(a.date || '') + '</small></div>'; });
@@ -98,7 +104,7 @@
       return ' srcset="' + E([960, 1280, 1600].map(function (w) { return u.replace(/([?&]width=)\d+/, '$1' + w) + ' ' + w + 'w'; }).join(', ')) + '" sizes="(max-width: 700px) 320px, 100vw" fetchpriority="high"';  // téléphone : la 960 px (29/12/2026)
     }
     if (c.photo) {
-      var cr = [c.photo.auteur, c.photo.licence].filter(Boolean).join(' · ') || 'Wikimedia Commons';
+      var cr = [c.photo.auteur && AUT(c.photo.auteur), c.photo.licence].filter(Boolean).join(' · ') || 'Wikimedia Commons';
       document.querySelector('.hero').insertAdjacentHTML('beforebegin', '<figure class="hero-photo"><img src="' + E(c.photo.url) + '"' + srcset(c.photo.url) + ' alt="Vue de ' + E(d.nom) + '" decoding="async"><figcaption>Photo : <a href="' + E(c.photo.page) + '" rel="noopener" target="_blank">' + E(cr) + '</a></figcaption></figure>');
     }
     if (c.blason) document.querySelector('.city').insertAdjacentHTML('afterbegin', '<img class="blason" src="' + E(c.blason.url) + '" alt="Blason de ' + E(d.nom) + '">');
@@ -327,7 +333,7 @@
       h += sec('sante', 'Santé et urgences', hs);
     }
     var gal = tous.filter(function (x) { return x.histoire && x.histoire.f && x.histoire.f.photo; }).sort(function (a, b) { return (b.patrimoine_mondial ? 1 : 0) - (a.patrimoine_mondial ? 1 : 0); }).slice(0, 12);
-    if (gal.length) h += sec('galerie', E(d.nom) + ' en images', '<div class="galerie">' + gal.map(function (x) { var p_ = x.histoire.f.photo; return '<figure><img src="' + E(p_.u) + '" alt="' + E(x.nom) + '" loading="lazy" decoding="async"><figcaption><b>' + E(x.nom) + '</b><br><a href="' + E(p_.page) + '" rel="noopener" target="_blank">' + E(p_.a) + (p_.l ? ' · ' + E(p_.l) : '') + '</a></figcaption></figure>'; }).join('') + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres.</p>');
+    if (gal.length) h += sec('galerie', E(d.nom) + ' en images', '<div class="galerie">' + gal.map(function (x) { var p_ = x.histoire.f.photo; return '<figure><img src="' + E(p_.u) + '" alt="' + E(x.nom) + '" loading="lazy" decoding="async"><figcaption><b>' + E(x.nom) + '</b><br><a href="' + E(p_.page) + '" rel="noopener" target="_blank">' + E(AUT(p_.a)) + (p_.l ? ' · ' + E(p_.l) : '') + '</a></figcaption></figure>'; }).join('') + '</div><p class="note">Photos : Wikimedia Commons, sous licences libres.</p>');
     if (d.decouvertes) h += d.decouvertes;
     var au = c.alentours || [], pr = (d.proches || []).filter(function (p) { return p.km >= 15 && p.km <= 150; }).slice(0, 4);
     if (au.length || pr.length) {
