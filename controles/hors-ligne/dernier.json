@@ -1,0 +1,42 @@
+{
+ "robot": "hors-ligne",
+ "titre": "Application hors ligne (Android et iPhone, 4G lente)",
+ "date": "2026-12-30T07:20:44Z",
+ "verifie": {
+  "navigateurs": 2,
+  "pages essayées": 24
+ },
+ "villes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "hors ligne",
+   "ou": "Chromium (Pixel 7, Android)",
+   "detail": "pas de voyant « Hors ligne » sur l’accueil"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "hors ligne",
+   "ou": "Chromium (Pixel 7, Android)",
+   "detail": "page jamais vue : pas de liste des pages gardées"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "hors ligne",
+   "ou": "WebKit (iPhone 13, Safari)",
+   "detail": "pas de voyant « Hors ligne » sur l’accueil"
+  },
+  {
+   "gravite": "a_corriger",
+   "categorie": "hors ligne",
+   "ou": "WebKit (iPhone 13, Safari)",
+   "detail": "page jamais vue : pas de liste des pages gardées"
+  }
+ ],
+ "corrige": [],
+ "totaux": {
+  "grave": 0,
+  "a_corriger": 4,
+  "a_surveiller": 0
+ }
+}
