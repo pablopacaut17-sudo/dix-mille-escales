@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-30T17:15:59Z",
+ "date": "2026-12-30T22:43:18Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 2,
-  "boutons touchés": 255,
+  "sections repliables ouvertes": 6,
+  "boutons touchés": 260,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 108,
+  "onglets cliqués": 104,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "ribeirao-br",
-  "touba-sn",
-  "grandview-woodlands-ca",
-  "fayetteville-us",
-  "goiania-br",
-  "brassall-au",
-  "sydney-au",
-  "petrzalka-sk"
+  "toowoomba-au",
+  "rio-real-br",
+  "gejiu-cn",
+  "camarate-pt",
+  "teshi-old-town-gh",
+  "te-aro-nz",
+  "kendale-lakes-us",
+  "pikine-sn"
  ],
  "problemes": [
   {
