@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 30/12/2026 00:35 UTC
+# Questions-réponses par ville — 30/12/2026 07:53 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, melbourne-au, omsk-ru, tecuci-ro, minya-eg, varna-bg, camayenne-gn, barrack-heights-au, belur-in, itabuna-br, central-coast-au
+Villes contrôlées : londres-gb, paris-fr, campo-novo-do-parecis-br, maputo-mz, logan-city-au, loa-janan-id, berlin-de, highbury-au, alaquas-es, chagni-et, dusseldorf-de, rio-de-janeiro-br
 
 ✅ Aucun problème trouvé.
 
