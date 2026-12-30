@@ -1,0 +1,43 @@
+name: "Robot de contrôle : application hors ligne"
+
+# 30/12/2026 (séance « Réparation hors ligne », Pablo : « Le hors ligne ne marche pas sur les deux sites »).
+# Chaque nuit, sur le site EN LIGNE, le scénario complet de Pablo, sur Android (Chromium, Pixel 7) ET iPhone (WebKit, iPhone 13) :
+# 4G lente (1,6 Mbit/s, 150 ms), service worker aux commandes et voyant « prêt », 3 pages, mode avion, accueil + pages +
+# page jamais vue (page « hors connexion » avec la liste des pages gardées), application fermée puis relancée sans réseau,
+# ouverture courte (25 s) puis mode avion. Script : robots/essai_application.mjs (le même que Cotes & Routes).
+# Rapport : branche « controles », dossier controles/hors-ligne/ ; issue s'il y a une panne. Gratuit, sans IA.
+# Surveillé par le battement (battement.yml) : « schedule » + « workflow_dispatch ».
+
+on:
+  schedule:
+    - cron: "47 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: { group: controle-hors-ligne, cancel-in-progress: false }
+
+jobs:
+  controler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Navigateurs (Chromium et WebKit)
+        run: |
+          mkdir -p /tmp/essai && cd /tmp/essai && npm i --no-save --silent playwright > /dev/null 2>&1
+          npx playwright install --with-deps chromium webkit > /dev/null 2>&1
+      - name: Essai complet de l'application
+        timeout-minutes: 30
+        run: cd /tmp/essai && node "$GITHUB_WORKSPACE/robots/essai_application.mjs" --site dme --json /tmp/application.json
+      - name: Rapport
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: test -f /tmp/application.json && python3 robots/robot_hors_ligne.py /tmp/application.json || true
