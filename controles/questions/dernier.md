@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 30/12/2026 17:40 UTC
+# Questions-réponses par ville — 30/12/2026 22:43 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : kyoto-jp, lisbonne-pt, ribeirao-br, touba-sn, grandview-woodlands-ca, fayetteville-us, la-paz-bo, brassall-au, sydney-au, petrzalka-sk, keng-hau-hk, jakarta-id
+Villes contrôlées : prague-cz, rome-it, city-of-port-phillip-au, rio-real-br, deir-ez-zor-sy, camarate-pt, teshi-old-town-gh, te-aro-nz, kendale-lakes-us, port-harcourt-ng, brooklyn-us, teziutlan-mx
 
 ✅ Aucun problème trouvé.
 

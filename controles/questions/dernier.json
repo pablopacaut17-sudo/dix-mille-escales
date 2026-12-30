@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-30T17:40:10Z",
+ "date": "2026-12-30T22:43:13Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "ribeirao-br",
-  "touba-sn",
-  "grandview-woodlands-ca",
-  "fayetteville-us",
-  "la-paz-bo",
-  "brassall-au",
-  "sydney-au",
-  "petrzalka-sk",
-  "keng-hau-hk",
-  "jakarta-id"
+  "prague-cz",
+  "rome-it",
+  "city-of-port-phillip-au",
+  "rio-real-br",
+  "deir-ez-zor-sy",
+  "camarate-pt",
+  "teshi-old-town-gh",
+  "te-aro-nz",
+  "kendale-lakes-us",
+  "port-harcourt-ng",
+  "brooklyn-us",
+  "teziutlan-mx"
  ],
  "problemes": [],
  "corrige": [],
