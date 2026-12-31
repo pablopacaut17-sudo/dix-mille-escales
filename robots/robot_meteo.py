@@ -36,7 +36,7 @@ def qualite_air(lot, demo):
          "current": "european_aqi,pm2_5"}
     if cle:
         q["apikey"] = cle
-    brut = c.http(base + "?" + urllib.parse.urlencode(q), delai=20)
+    brut = c.http(base + "?" + urllib.parse.urlencode(q), delai=5, timeout=30)  # 31/12/2026 : poignée de main TLS bloquée 2 min par lot (30 min perdues le 31/12)
     if not brut:
         return {}
     rep = json.loads(brut)
@@ -71,7 +71,7 @@ def main():
                               "precipitation_sum": [random.choice([0, 0, 0.4, 3.2]) for _ in range(7)],
                               "weather_code": [random.choice([0, 1, 3, 61]) for _ in range(7)]}} for _ in lot]
         else:
-            brut = c.http(url(lot), delai=20)
+            brut = c.http(url(lot), delai=5, timeout=30)  # 31/12/2026 : idem, 30 s au lieu de 120 s par essai
             if brut is None:
                 ech += len(lot)
                 continue
