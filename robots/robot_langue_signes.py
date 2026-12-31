@@ -18,15 +18,16 @@ import commun as c
 
 SPARQL = "https://query.wikidata.org/sparql"
 RELECTURE_JOURS = 7
-REQUETE = """SELECT ?cc ?l ?lfr ?len WHERE {
+REQUETE = """SELECT ?cc ?l ?lfr ?len ?sl WHERE {
   hint:Query hint:optimizer "None" .
   ?l wdt:P31 wd:Q34228 ;
      wdt:P17|wdt:P2341 ?p .
   ?p wdt:P297 ?cc .
+  ?l wikibase:sitelinks ?sl .
   OPTIONAL { ?l rdfs:label ?lfr . FILTER(LANG(?lfr) = "fr") }
   OPTIONAL { ?l rdfs:label ?len . FILTER(LANG(?len) = "en") }
 }"""  # 31/12/2026 : sans service de libellés ni sous-classes (UNION évaluée sur tout Wikidata : erreurs 500 ; chemin « P17|P2341 » à partir des langues des signes)
-MAX_PAR_PAYS = 4
+MAX_PAR_PAYS = 3
 
 
 def nettoyer(nom):
@@ -54,11 +55,13 @@ def interroger():
         q = b["l"]["value"].rsplit("/", 1)[-1]
         l = res.setdefault(cc, [])
         if not any(x[0] == q for x in l):
-            l.append([q, nom, 1 if b.get("lfr") else 0])
+            l.append([q, nom, int(float(b.get("sl", {}).get("value", 0) or 0))])
     sortie = {}
     for cc, l in res.items():
+        # 31/12/2026 : la langue la plus connue d'abord (nombre de Wikipédia) ; les langues anciennes ou très locales
+        # (« Anglo-Saxon Monastic Sign Language », « Marseille Sign Language ») passent après ou sont écartées
         l.sort(key=lambda x: (-x[2], len(x[1])))
-        sortie[cc] = [{"nom": x[1], "qid": x[0]} for x in l[:MAX_PAR_PAYS]]
+        sortie[cc] = [{"nom": x[1], "qid": x[0]} for i, x in enumerate(l[:MAX_PAR_PAYS]) if i == 0 or x[2] >= max(3, l[0][2] // 4)]
     return sortie
 
 
