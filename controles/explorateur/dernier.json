@@ -1,30 +1,36 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-30T23:57:42Z",
+ "date": "2026-12-31T07:12:26Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 2,
-  "boutons touchés": 254,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 246,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 102,
+  "onglets cliqués": 104,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "berlin-de",
-  "velky-saris-sk",
-  "krsehir-tr",
-  "singapur-in",
-  "santiago-du-chili-cl",
-  "orlando-us",
-  "donmatias-co",
-  "oyo-ng"
+  "city-of-port-phillip-au",
+  "krasnoyarsk-ru",
+  "lukwatini-za",
+  "chhindwara-in",
+  "talkha-eg",
+  "allegheny-west-us",
+  "sao-pedro-dos-ferros-br",
+  "nicosia-it"
  ],
  "problemes": [
+  {
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [téléphone]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
+  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
@@ -36,6 +42,6 @@
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 1
+  "a_surveiller": 2
  }
 }
