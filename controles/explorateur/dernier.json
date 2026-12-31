@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-30T22:43:18Z",
+ "date": "2026-12-30T23:57:42Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 6,
-  "boutons touchés": 260,
+  "sections repliables ouvertes": 2,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 104,
+  "onglets cliqués": 102,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "toowoomba-au",
-  "rio-real-br",
-  "gejiu-cn",
-  "camarate-pt",
-  "teshi-old-town-gh",
-  "te-aro-nz",
-  "kendale-lakes-us",
-  "pikine-sn"
+  "berlin-de",
+  "velky-saris-sk",
+  "krsehir-tr",
+  "singapur-in",
+  "santiago-du-chili-cl",
+  "orlando-us",
+  "donmatias-co",
+  "oyo-ng"
  ],
  "problemes": [
   {
