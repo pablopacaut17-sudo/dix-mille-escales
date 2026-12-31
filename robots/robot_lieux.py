@@ -113,7 +113,12 @@ CUISINES = {"portuguese": "portugaise", "seafood": "fruits de mer", "fish": "poi
             "middle_eastern": "orientale", "caribbean": "antillaise", "senegalese": "sénégalaise", "barbecue": "barbecue",
             "donut": "beignets", "bubble_tea": "thé aux perles", "juice": "jus de fruits", "dessert": "desserts", "pasta": "pâtes",
             "friture": "friterie", "savory_pancakes": "galettes", "japanese;sushi": "japonaise, sushis", "grill": "grillades",
-            "tapas": "tapas", "bagel": "bagels", "hot_dog": "hot-dogs", "fish_and_chips": "fish and chips", "dumpling": "raviolis"}
+            "tapas": "tapas", "bagel": "bagels", "hot_dog": "hot-dogs", "fish_and_chips": "fish and chips", "dumpling": "raviolis",
+            # 31/12/2026 (restaurants par cuisine : « cuisine italian pizza », « beef bowl » affichés en anglais à Tokyo)
+            "italian_pizza": "pizza italienne", "beef_bowl": "bol de bœuf (gyūdon)", "fried_chicken": "poulet frit", "yakiniku": "yakiniku (grillades)",
+            "yakitori": "yakitori", "tonkatsu": "tonkatsu", "okonomiyaki": "okonomiyaki", "udon": "udon", "soba": "soba", "izakaya": "izakaya",
+            "tex-mex": "tex-mex", "wings": "ailes de poulet", "sausage": "saucisses", "pancake": "crêpes", "waffle": "gaufres", "chocolate": "chocolat",
+            "frozen_yogurt": "yaourt glacé", "salad": "salades", "soup": "soupes", "hotpot": "fondue chinoise (hot pot)", "dim_sum": "dim sum"}
 NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",

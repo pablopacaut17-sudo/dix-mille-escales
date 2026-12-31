@@ -922,9 +922,13 @@
   // « Garder dans Mon carnet » (31/12/2026) : la carte taxi est copiée dans le carnet (localStorage « dme-carnet », liste « cartes »,
   // 20 au plus), affichée par la page Mon carnet, lisible sans réseau
   document.addEventListener('click', function (ev) {
-    var b = ev.target && ev.target.closest ? ev.target.closest('.q-garder-taxi') : null;
+    var b = ev.target && ev.target.closest ? ev.target.closest('.q-garder-taxi, .q-garder') : null;
     if (!b) return;
-    var c0 = b.parentNode && b.parentNode.previousElementSibling, html = c0 && c0.classList.contains('q-taxi') ? c0.outerHTML : '';
+    var html = '';
+    if (b.classList.contains('q-garder-taxi')) { var c0 = b.parentNode && b.parentNode.previousElementSibling; html = c0 && c0.classList.contains('q-taxi') ? c0.outerHTML : ''; }
+    else {  // toute autre réponse de la boîte : la réponse entière, sans ses boutons
+      var w = b.closest('.q-texte'); if (w) { var k = w.cloneNode(true); k.querySelectorAll('.q-btn, .q-ia-rep, button').forEach(function (x) { var pp = x.closest('p.note'); (pp && pp.querySelector('.q-btn') ? pp : x).remove(); }); html = k.innerHTML; }
+    }
     if (!html) return;
     try {
       var c = JSON.parse(localStorage.getItem('dme-carnet') || '{}') || {};
@@ -932,7 +936,7 @@
       c.cartes.unshift({ titre: b.getAttribute('data-titre'), html: html, date: new Date().toISOString().slice(0, 10) });
       c.cartes = c.cartes.slice(0, 20);
       localStorage.setItem('dme-carnet', JSON.stringify(c));
-      b.textContent = '✅ Gardée dans Mon carnet'; b.disabled = true;
+      b.textContent = b.classList.contains('q-garder') ? '✅ Gardée dans Mon carnet' : '✅ Gardée dans Mon carnet'; b.disabled = true;
     } catch (e) { b.textContent = 'Impossible de garder la carte sur cet appareil'; }
   });
   function taxiQ(q, d, f) {
@@ -1652,7 +1656,8 @@
   function boutonIA(q, d, petit) {
     if (!IA_URL) return '';
     var faux = ' <button type="button" class="q-btn q-faux" data-q="' + E(q) + '" data-slug="' + E(d.slug || '') + '">Signaler une erreur</button>';
-    if (petit) return '<p class="note">Pas la réponse attendue ? <button type="button" class="q-btn q-ia" data-q="' + E(q) + '" data-slug="' + E(d.slug || '') + '">✨ Demander à l’IA</button>' + faux + '</p><div class="q-ia-rep"></div>';
+    var garde = ' <button type="button" class="q-btn q-garder" data-titre="' + E(q) + (d.nom && norm(q).indexOf(norm(d.nom)) < 0 ? ' (' + E(d.nom) + ')' : '') + '">📌 Garder</button>';  // dans Mon carnet, lisible sans réseau (31/12/2026)
+    if (petit) return '<p class="note">Pas la réponse attendue ? <button type="button" class="q-btn q-ia" data-q="' + E(q) + '" data-slug="' + E(d.slug || '') + '">✨ Demander à l’IA</button>' + faux + garde + '</p><div class="q-ia-rep"></div>';
     return '<p><button type="button" class="q-btn q-ia" data-q="' + E(q) + '" data-slug="' + E(d.slug || '') + '">✨ Demander à l’IA</button></p><div class="q-ia-rep"></div>';
   }
   function miseIA(t) {

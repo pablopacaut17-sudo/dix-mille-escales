@@ -99,7 +99,7 @@
       + (pz.length ? '<h2 id="carnet-pays">Mes pays (' + pz.length + ')</h2><ul class="o-liste">' + pz.map(function (x, i) {
         return '<li><a href="' + root + 'pays/' + E(x.code) + '/"><b>' + E(x.nom) + '</b></a><small>gardé le ' + E(x.date) + '</small><button type="button" data-p="' + i + '">Retirer</button></li>'; }).join('') + '</ul>' : '')
       // 31/12/2026 : cartes taxi gardées depuis la boîte à questions (« montrer au taxi l'adresse de l'hôtel X »)
-      + ((c.cartes || []).length ? '<h2 id="carnet-taxi">Mes cartes taxi (' + c.cartes.length + ')</h2><p class="note">À montrer au chauffeur, même sans réseau.</p>' + c.cartes.map(function (x, i) {
+      + ((c.cartes || []).length ? '<h2 id="carnet-taxi">Mes réponses et cartes taxi (' + c.cartes.length + ')</h2><p class="note">Gardées depuis la boîte à questions (bouton « 📌 Garder ») : lisibles même sans réseau.</p>' + c.cartes.map(function (x, i) {
         return '<details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5rem"><b>' + E(x.titre) + '</b><small>gardée le ' + E(x.date) + '</small></summary>' + String(x.html || '').replace(/<script[\s\S]*?<\/script>|\son\w+="[^"]*"/gi, '') + '<button type="button" data-taxi="' + i + '">Retirer</button></details>'; }).join('') : '')
       + '<h2 id="carnet-itin">Mes itinéraires (' + it.length + ')</h2>' + (it.length ? '<ul class="o-liste">' + it.map(function (x, i) {
         return '<li><a href="' + E(x.lien) + '"><b>' + E(x.titre) + '</b></a><small>' + x.jours + ' jours · créé le ' + E(x.date) + '</small><button type="button" data-it="' + i + '">Retirer</button></li>'; }).join('') + '</ul>'
