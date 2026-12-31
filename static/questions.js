@@ -978,7 +978,7 @@
     var resto = / (restaurants?|restos?|manger|diner|dejeuner|ou trouver|meilleurs?|bons?|adresses?|cuisine|plats?|bars?|cafes?) /.test(n);
     for (var i = 0; i < CUI_Q.length; i++) {
       var c = CUI_Q[i];
-      if (c[0].test(n) && (resto || i === 0 || /^(Restaurants de sushis|Restaurants de ramen|Kebabs|Burgers|Crêperies)$/.test(c[1]) && !/ (recette|histoire|origine|parle|langue) /.test(n))) return [c[1], c[2]];
+      if (c[0].test(n) && (resto || i === 0 || / (fruits de mer|huitres?) /.test(n) || /^(Restaurants de sushis|Restaurants de ramen|Kebabs|Burgers|Crêperies)$/.test(c[1]) && !/ (recette|histoire|origine|parle|langue) /.test(n))) return [c[1], c[2]];
     }
     return null;
   }
