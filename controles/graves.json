@@ -11,15 +11,8 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/vitesse/dernier.md"
   },
   "questions": {
-   "date": "2026-12-31T00:27:46Z",
-   "graves": [
-    {
-     "gravite": "grave",
-     "categorie": "Réponse fausse : monnaie",
-     "ou": "Bruxelles (Belgique, grande)",
-     "detail": "« Quelle monnaie utilise-t-on à Bruxelles ? » devrait citer EUR (euro) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »"
-    }
-   ],
+   "date": "2026-12-31T07:56:32Z",
+   "graves": [],
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/questions/dernier.md"
   },
   "explorateur": {
@@ -33,6 +26,6 @@
    "rapport": "https://github.com/pablopacaut17-sudo/dix-mille-escales/blob/controles/controles/hors-ligne/dernier.md"
   }
  },
- "date": "2026-12-31T07:28:36Z",
- "nb_graves": 1
+ "date": "2026-12-31T07:56:32Z",
+ "nb_graves": 0
 }

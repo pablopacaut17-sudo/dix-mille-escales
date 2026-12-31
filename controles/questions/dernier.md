@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 31/12/2026 00:27 UTC
+# Questions-réponses par ville — 31/12/2026 07:56 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, bruxelles-be, mandurah-au, ouagadougou-bf, abingdon-us, cupira-br, guarulhos-br, gubakha-ru, sasolburg-za, santo-domingo-este-do, marang-my
+Villes contrôlées : londres-gb, paris-fr, newcastle-au, bucarest-ro, lukwatini-za, chhindwara-in, talkha-eg, allegheny-west-us, sao-pedro-dos-ferros-br, nicosia-it, camias-ph, oklahoma-city-us
 
-## 🔴 Graves (1)
-
-### Réponse fausse : monnaie (1)
-- **Bruxelles (Belgique, grande)** : « Quelle monnaie utilise-t-on à Bruxelles ? » devrait citer EUR (euro) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »
+✅ Aucun problème trouvé.
 
 ## Notes
 
