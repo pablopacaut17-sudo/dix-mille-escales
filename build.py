@@ -3045,7 +3045,9 @@ def page_ville(v, ctx):
                              "urgences": f.get("urgences", "")} for f in sante_[:8]]
         donnees["nb_sante"] = len(sante_)
     if aeros:
-        donnees["aeroports"] = [{"code": x[0], "nom": x[1], "km": x[2], "international": bool(x[3])} for x in aeros]
+        _co = ctx.get("aeroports_coords", {})  # 31/12/2026 : coordonnées (robot_aeroports.py, aeroports_meta.json « coords »)
+        donnees["aeroports"] = [{"code": x[0], "nom": x[1], "km": x[2], "international": bool(x[3]),
+                                 **({"lat": _co[x[0]][0], "lon": _co[x[0]][1]} if x[0] in _co else {})} for x in aeros]
     if gs.get("aller"):
         donnees["aller"] = couper_txt(gs["aller"]["texte"], 700)
     if acces:
@@ -3699,6 +3701,7 @@ def main():
             with gzip.open(p_, "rt", encoding="utf-8") as f:
                 ctx["aeroports"] = json.load(f)
             break
+    ctx["aeroports_coords"] = (lire("aeroports_meta.json", {}) or {}).get("coords", {}) or {}
     # Liens morts (robot_liens : deux échecs nets à un jour d'écart) : le site web du lieu n'est plus affiché
     LIENS_MORTS.clear()
     LIENS_MORTS.update(u for u, e in (lire_gz("liens.json.gz") or {}).items() if e[2] >= 2)

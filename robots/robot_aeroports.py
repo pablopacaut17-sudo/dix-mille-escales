@@ -27,7 +27,9 @@ def main():
     p.add_argument("--forcer", action="store_true")
     a = p.parse_args()
     ancien = c.lire("aeroports_meta.json")
-    if ancien and not a.forcer and not a.demo and (c.maintenant() - datetime.fromisoformat(ancien["date"].replace("Z", "+00:00"))).days < 30:
+    # 31/12/2026 : coordonnées des aéroports (idée « Arrivée de nuit » : hôtels et pharmacies près de l'aéroport) ; un relevé
+    # sans elles est refait une fois sans attendre les 30 jours
+    if ancien and ancien.get("coords") and not a.forcer and not a.demo and (c.maintenant() - datetime.fromisoformat(ancien["date"].replace("Z", "+00:00"))).days < 30:
         print("Aéroports à jour (moins de 30 jours) : rien à faire.")
         return
     if a.demo:
@@ -61,7 +63,9 @@ def main():
         if cand:
             res[str(v["id"])] = [[x[2], x[3], round(d), 1 if x[4] else 0, x[5]] for _, d, x in cand[:3]]
     c.ecrire_gz("aeroports.json.gz", res)
-    c.ecrire("aeroports_meta.json", {"date": c.horodatage(), "aeroports": len(aeros), "villes": len(res)})
+    utiles = {x[0] for l in res.values() for x in l}
+    coords = {x[2]: [round(x[0], 4), round(x[1], 4)] for x in aeros if x[2] in utiles}
+    c.ecrire("aeroports_meta.json", {"date": c.horodatage(), "aeroports": len(aeros), "villes": len(res), "coords": coords})
     c.journal("aeroports", "ok", aeroports=len(aeros), villes_avec_aeroport=len(res), mode="démo" if a.demo else "réel")
     print(f"Aéroports : {len(aeros)} aéroports, {len(res)} villes en ont au moins un à moins de {RAYON} km.")
 

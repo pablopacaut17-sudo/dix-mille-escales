@@ -1009,6 +1009,22 @@
       return cuiQ[0] + ' ' + aV(d.nom) + ' (' + cpt(lc.length, 'adresse signalée', 'adresses signalées') + '), les plus proches ' + de + ' :'
         + liste(lc.slice(0, 10), function (x) { return ligne(x, 'cuisine ' + x.cuisine); }) + src + lien(d, 'manger', 'Toutes les adresses pour manger');
     }
+    // Arrivée de nuit (31/12/2026, idée du Regard du voyageur) : « j'arrive à 23 h à l'aéroport de Lisbonne », « atterrir de nuit à Rome » :
+    // aéroport le plus proche, hôtels autour de lui, adresses ouvertes 24 h/24 (horaires OpenStreetMap), comment rejoindre le centre.
+    if (/ (aeroport|atterri[rs]?|atterrissage|vol|avion) /.test(n) && / (nuit|tard|minuit|23 ?h|22 ?h|00 ?h|0 ?h|1 ?h|2 ?h|3 ?h|4 ?h|5 ?h|soir|matin tot|tot le matin) /.test(n)
+        && / (arrive|arrivee|arriver|atterri[rs]?|atterrissage|debarque|dormir|hotel|rejoindre|aller) /.test(n) && (d.aeroports || []).length) {
+      var ap = d.aeroports[0], hn = '<p>Aéroport le plus proche : <b>' + E(ap.nom) + '</b> (' + E(ap.code) + '), à ' + nb(ap.km) + ' km ' + deV(d.nom) + '.</p>';
+      var h24 = function (x) { return /24\/7|24 ?h ?\/ ?24|00:00-24:00/.test(x.horaires || ''); };
+      if (ap.lat != null) {
+        var pres = (L || []).filter(function (x) { return x.lat != null && (x.rubrique === 'dormir' || h24(x)); });
+        pres.forEach(function (x) { x._d = distKm(ap.lat, ap.lon, x.lat, x.lon); });
+        var ho = pres.filter(function (x) { return x.rubrique === 'dormir' && x._d <= 8; }).sort(function (a, b) { return a._d - b._d; }).slice(0, 6);
+        var ou = pres.filter(function (x) { return x.rubrique !== 'dormir' && h24(x) && x._d <= 10; }).sort(function (a, b) { return a._d - b._d; }).slice(0, 5);
+        hn += ho.length ? '<p><b>Dormir près de l’aéroport</b> (à moins de 8 km) :</p>' + liste(ho, function (x) { return ligne(x).replace(/, [\d,]+ (k?m)/, ', ' + m_(x._d) + ' de l’aéroport'); }) : '<p>Aucun hébergement recensé à moins de 8 km de l’aéroport dans OpenStreetMap.</p>';
+        if (ou.length) hn += '<p><b>Ouvert 24 h/24 près de l’aéroport</b> :</p>' + liste(ou, function (x) { return ligne(x).replace(/, [\d,]+ (k?m)/, ', ' + m_(x._d) + ' de l’aéroport'); });
+      }
+      return hn + (d.aller ? '<p><b>Rejoindre le centre</b> : ' + E(d.aller) + '</p>' : '') + '<p class="note">De nuit, les transports en commun s’arrêtent souvent vers minuit : vérifiez le dernier départ sur le site de l’aéroport, et prenez un taxi à la station officielle (pour l’adresse : « montrer au taxi l’adresse de l’hôtel X »).</p>' + src + lien(d, 'guide-aller', 'Voir comment s’y rendre');
+    }
     // Végétariens et végans
     if (/ (vegan|vegans|vegane|veganes|vegetalien|vegetaliens|vegetarien|vegetarienne|vegetariens|vegetariennes|veggie|sans viande) /.test(n)) {
       var vg = / (vegan|vegans|vegane|veganes|vegetalien|vegetaliens) /.test(n);

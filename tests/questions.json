@@ -964,5 +964,12 @@
    "À montrer au chauffeur",
    "この住所までお願いします"
   ]
+ },
+ {
+  "q": "j'arrive à 23 h à l'aéroport de Lisbonne, où dormir ?",
+  "contient": [
+   "Aéroport le plus proche",
+   "Lisbonne"
+  ]
  }
 ]
