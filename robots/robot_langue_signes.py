@@ -19,12 +19,12 @@ import commun as c
 SPARQL = "https://query.wikidata.org/sparql"
 RELECTURE_JOURS = 7
 REQUETE = """SELECT ?cc ?l ?lfr ?len WHERE {
-  ?l wdt:P31 wd:Q34228 .
-  { ?l wdt:P17 ?p . } UNION { ?l wdt:P2341 ?p . }
+  ?l wdt:P31 wd:Q34228 ;
+     wdt:P17|wdt:P2341 ?p .
   ?p wdt:P297 ?cc .
   OPTIONAL { ?l rdfs:label ?lfr . FILTER(LANG(?lfr) = "fr") }
   OPTIONAL { ?l rdfs:label ?len . FILTER(LANG(?len) = "en") }
-}"""  # 31/12/2026 : sans service de libellés ni sous-classes (la 1re version tombait en 500/504 depuis GitHub)
+}"""  # 31/12/2026 : sans service de libellés ni sous-classes (UNION évaluée sur tout Wikidata : erreurs 500 ; chemin « P17|P2341 » à partir des langues des signes)
 MAX_PAR_PAYS = 4
 
 
