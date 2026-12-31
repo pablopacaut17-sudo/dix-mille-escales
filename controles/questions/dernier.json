@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-31T15:20:12Z",
+ "date": "2026-12-31T17:53:07Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
   "kyoto-jp",
   "lisbonne-pt",
-  "azare-ng",
-  "darwin-au",
-  "maceio-br",
-  "manhattan-us",
-  "pretoria-za",
-  "xangri-la-br",
-  "peterborough-gb",
-  "jinzhong-cn",
-  "koster-za",
-  "elsternwick-au"
+  "imperatriz-br",
+  "aba-ng",
+  "calipatria-us",
+  "perth-au",
+  "mado-gashi-ke",
+  "zawiya-ly",
+  "rutchenkivskyi-ua",
+  "ankang-cn",
+  "geelong-au",
+  "prestons-au"
  ],
- "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Pas de réponse",
-   "ou": "Elsternwick (Australie, petite)",
-   "detail": "« Que faire en 1 jour à Elsternwick ? » : rien"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 0
  }
 }

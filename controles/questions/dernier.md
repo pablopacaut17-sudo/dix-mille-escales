@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 31/12/2026 15:20 UTC
+# Questions-réponses par ville — 31/12/2026 17:53 UTC
 
-Durée : 12 min. Vérifié : 420 questions posées.
+Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : kyoto-jp, lisbonne-pt, azare-ng, darwin-au, maceio-br, manhattan-us, pretoria-za, xangri-la-br, peterborough-gb, jinzhong-cn, koster-za, elsternwick-au
+Villes contrôlées : kyoto-jp, lisbonne-pt, imperatriz-br, aba-ng, calipatria-us, perth-au, mado-gashi-ke, zawiya-ly, rutchenkivskyi-ua, ankang-cn, geelong-au, prestons-au
 
-## 🟠 À corriger (1)
-
-### Pas de réponse (1)
-- **Elsternwick (Australie, petite)** : « Que faire en 1 jour à Elsternwick ? » : rien
+✅ Aucun problème trouvé.
 
 ## Notes
 
