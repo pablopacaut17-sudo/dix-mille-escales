@@ -919,6 +919,22 @@
     'arabe': 'من فضلك، خذني إلى هذا العنوان.', 'polonais': 'Proszę mnie zawieźć pod ten adres.', 'vietnamien': 'Làm ơn đưa tôi đến địa chỉ này.', 'hindi': 'कृपया मुझे इस पते पर ले चलिए।',
     'thaï': 'กรุณาพาไปที่อยู่นี้', 'indonésien': 'Tolong antar saya ke alamat ini.', 'malais': 'Tolong bawa saya ke alamat ini.', 'tchèque': 'Odvezte mě prosím na tuto adresu.',
     'hongrois': 'Kérem, vigyen el erre a címre.', 'roumain': 'Vă rog să mă duceți la această adresă.', 'suédois': 'Kan du köra mig till den här adressen, tack.', 'croate': 'Molim vas, odvezite me na ovu adresu.' };
+  // « Garder dans Mon carnet » (31/12/2026) : la carte taxi est copiée dans le carnet (localStorage « dme-carnet », liste « cartes »,
+  // 20 au plus), affichée par la page Mon carnet, lisible sans réseau
+  document.addEventListener('click', function (ev) {
+    var b = ev.target && ev.target.closest ? ev.target.closest('.q-garder-taxi') : null;
+    if (!b) return;
+    var c0 = b.parentNode && b.parentNode.previousElementSibling, html = c0 && c0.classList.contains('q-taxi') ? c0.outerHTML : '';
+    if (!html) return;
+    try {
+      var c = JSON.parse(localStorage.getItem('dme-carnet') || '{}') || {};
+      c.cartes = (c.cartes || []).filter(function (x) { return x.titre !== b.getAttribute('data-titre'); });
+      c.cartes.unshift({ titre: b.getAttribute('data-titre'), html: html, date: new Date().toISOString().slice(0, 10) });
+      c.cartes = c.cartes.slice(0, 20);
+      localStorage.setItem('dme-carnet', JSON.stringify(c));
+      b.textContent = '✅ Gardée dans Mon carnet'; b.disabled = true;
+    } catch (e) { b.textContent = 'Impossible de garder la carte sur cet appareil'; }
+  });
   function taxiQ(q, d, f) {
     var n = ' ' + norm(q) + ' ';
     if (!(/ (taxis?|chauffeurs?|vtc|uber|grab|bolt|tuk tuk|rickshaw) /.test(n) && / (adresse|montrer|dire|emmener|amener|conduire|aller|ecrire|carte|expliquer|comprendre) /.test(n))
@@ -933,6 +949,7 @@
       + (f && f.lat != null ? '<p style="margin:6px 0 0;font-size:.7em">GPS : ' + f.lat + ', ' + f.lon + ' · <a href="https://www.openstreetmap.org/?mlat=' + f.lat + '&mlon=' + f.lon + '#map=18/' + f.lat + '/' + f.lon + '" target="_blank" rel="noopener">voir sur la carte</a></p>' : '')
       + (f && f.telephone ? '<p style="margin:4px 0 0;font-size:.7em">☎ ' + E(f.telephone) + '</p>' : '') + '</div>';
     return '<p>À montrer au chauffeur' + (ph && ph[0] !== 'français' ? ' (phrase en ' + E(ph[0]) + ')' : '') + ' : tournez l’écran vers lui, il n’y a rien à dire.</p>' + carte
+      + '<p><button type="button" class="q-btn q-garder-taxi" data-titre="' + E((f ? (f.nom_local || f.nom) + ', ' : '') + d.nom) + '">📌 Garder dans Mon carnet (lisible sans réseau)</button></p>'
       + (f ? (f.adresse ? '' : '<p class="note">OpenStreetMap ne donne pas l’adresse de ce lieu : montrez aussi la carte (lien ci-dessus) ou le message de confirmation de votre réservation.</p>')
         : '<p class="note">Donnez le nom du lieu (« montrer au taxi l’adresse de l’hôtel Avenida », « aller à la gare en taxi ») pour avoir son adresse sur la carte. Les adresses sont celles d’OpenStreetMap, écrites comme dans le pays.</p>')
       + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL) ; phrase traduite par le guide.</p>';

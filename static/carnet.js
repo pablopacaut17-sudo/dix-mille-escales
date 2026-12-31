@@ -98,6 +98,9 @@
       : '<p class="o-vide">Aucune ville gardée. Sur une fiche, touchez « Garder hors ligne ».</p>')
       + (pz.length ? '<h2 id="carnet-pays">Mes pays (' + pz.length + ')</h2><ul class="o-liste">' + pz.map(function (x, i) {
         return '<li><a href="' + root + 'pays/' + E(x.code) + '/"><b>' + E(x.nom) + '</b></a><small>gardé le ' + E(x.date) + '</small><button type="button" data-p="' + i + '">Retirer</button></li>'; }).join('') + '</ul>' : '')
+      // 31/12/2026 : cartes taxi gardées depuis la boîte à questions (« montrer au taxi l'adresse de l'hôtel X »)
+      + ((c.cartes || []).length ? '<h2 id="carnet-taxi">Mes cartes taxi (' + c.cartes.length + ')</h2><p class="note">À montrer au chauffeur, même sans réseau.</p>' + c.cartes.map(function (x, i) {
+        return '<details><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.5rem"><b>' + E(x.titre) + '</b><small>gardée le ' + E(x.date) + '</small></summary>' + String(x.html || '').replace(/<script[\s\S]*?<\/script>|\son\w+="[^"]*"/gi, '') + '<button type="button" data-taxi="' + i + '">Retirer</button></details>'; }).join('') : '')
       + '<h2 id="carnet-itin">Mes itinéraires (' + it.length + ')</h2>' + (it.length ? '<ul class="o-liste">' + it.map(function (x, i) {
         return '<li><a href="' + E(x.lien) + '"><b>' + E(x.titre) + '</b></a><small>' + x.jours + ' jours · créé le ' + E(x.date) + '</small><button type="button" data-it="' + i + '">Retirer</button></li>'; }).join('') + '</ul>'
         : '<p class="o-vide">Aucun itinéraire gardé.</p>')
@@ -107,6 +110,7 @@
       + '<details id="carnet-sauvegarde"' + (v.length || it.length ? '' : ' open') + '><summary style="cursor:pointer;min-height:44px;display:flex;align-items:center"><h2 style="display:inline;margin:0">Sauvegarde</h2></summary><p class="note">Le carnet est gardé dans ce navigateur. Pour le retrouver sur un autre appareil, exportez-le puis importez-le.</p>'
       + '<div class="o-actions"><button type="button" id="carnet-export">Exporter mon carnet</button><label class="o-bouton">Importer un carnet<input type="file" accept=".json" id="carnet-import" hidden></label><button type="button" id="carnet-vider">Tout effacer</button></div></details>';
     page.querySelectorAll('[data-v]').forEach(function (b) { b.onclick = function () { var c = lire(), x = c.villes.splice(+b.getAttribute('data-v'), 1)[0]; if (x) horsLigne({ oublier: x.slug }); garder(c); rendre(); }; });
+    page.querySelectorAll('[data-taxi]').forEach(function (b) { b.onclick = function () { var c = lire(); (c.cartes || []).splice(+b.getAttribute('data-taxi'), 1); garder(c); rendre(); }; });
     page.querySelectorAll('[data-p]').forEach(function (b) { b.onclick = function () { var c = lire(), x = c.pays.splice(+b.getAttribute('data-p'), 1)[0]; if (x) horsLigne({ oublier: 'pays:' + x.code }); garder(c); rendre(); }; });
     place();
     var ob = page.querySelector('#carnet-oublier');

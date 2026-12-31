@@ -206,6 +206,19 @@ def distance_km(a, b):
     return 2 * 6371 * math.asin(math.sqrt(x))
 
 
+def adresse_osm(t):
+    """Adresse d'un lieu telle qu'écrite dans le pays (carte taxi de la boîte à questions, 31/12/2026).
+    Japon, Corée… : pas de rue, mais quartier, îlot et numéro (addr:quarter, addr:neighbourhood, addr:block_number) ;
+    avant le 31/12/2026, une adresse japonaise se réduisait à « 2, 160-0023 »."""
+    if t.get("addr:full"):
+        return t["addr:full"].strip()[:160]
+    rue = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
+    if not t.get("addr:street") and (t.get("addr:block_number") or t.get("addr:quarter") or t.get("addr:neighbourhood")):
+        bloc = "-".join(x for x in (t.get("addr:block_number"), t.get("addr:housenumber")) if x)
+        rue = " ".join(x for x in (t.get("addr:quarter") or t.get("addr:suburb"), t.get("addr:neighbourhood"), bloc) if x)
+    return ", ".join(x for x in (rue, t.get("addr:postcode")) if x)
+
+
 def normaliser(el, date, v=None, alentours=False):
     t = el.get("tags", {})
     cle = next((t[k] for k in CLES if t.get(k) in TYPE), None)
@@ -236,9 +249,8 @@ def normaliser(el, date, v=None, alentours=False):
         type_ = "Pont" if t.get("bridge") not in (None, "", "no") else "Place" if t.get("area") == "yes" else "Rue"
     if alentours:
         rubrique = "alentours"
-    rue = " ".join(x for x in (t.get("addr:street"), t.get("addr:housenumber")) if x)
     f = {"id": f"osm:{el['type']}/{el['id']}", "rubrique": rubrique, "type": type_, "nom": nom,
-         "adresse": ", ".join(x for x in (rue, t.get("addr:postcode")) if x),
+         "adresse": adresse_osm(t),
          "lat": round(lat, 6), "lon": round(lon, 6), "horaires": t.get("opening_hours", ""),
          "cuisine": ", ".join(CUISINES.get(x.strip(), x.strip().replace("_", " "))
                               for x in t.get("cuisine", "").split(";") if x.strip()),
