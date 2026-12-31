@@ -33,8 +33,27 @@ REQUETE = """SELECT ?gn ?l ?lLabel WHERE {
 }"""
 
 
-def interroger(lot, pays_cc):
-    q = REQUETE % (" ".join(json.dumps(str(v["id"])) for v in lot), PAYS[pays_cc], PAYS[pays_cc])
+# 31/12/2026 (2e séance) : Barcelone, Genève, Zurich restaient sans langue : leur numéro GeoNames dans Wikidata n'est pas
+# celui du guide. Deuxième essai par le numéro Wikidata de la fiche (encyclo/_qid.json, robot Encyclopédie).
+REQUETE_QID = """SELECT ?v ?l ?lLabel WHERE {
+  VALUES ?v { %s }
+  ?v wdt:P131* ?r .
+  ?r wdt:P37 ?l .
+  FILTER(?r != wd:%s)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr". }
+}"""
+
+
+def interroger(lot, pays_cc, table_qid=None):
+    """Langues par id de ville. Avec table_qid ({id: qid}), interroge par numéro Wikidata au lieu de GeoNames."""
+    if table_qid is not None:
+        par_q = {table_qid[str(v["id"])]: str(v["id"]) for v in lot if re.match(r"^Q\d+$", table_qid.get(str(v["id"]), ""))}
+        if not par_q:
+            return {}
+        q = REQUETE_QID % (" ".join("wd:" + x for x in par_q), PAYS[pays_cc])
+    else:
+        par_q = None
+        q = REQUETE % (" ".join(json.dumps(str(v["id"])) for v in lot), PAYS[pays_cc], PAYS[pays_cc])
     brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": q, "format": "json"}), delai=30, timeout=120)
     if brut is None:
         return None
@@ -50,7 +69,10 @@ def interroger(lot, pays_cc):
         nom = re.sub(r"^langue ", "", nom)
         # 31/12/2026 (essai) : « anglais britannique », « néerlandais belge » → la langue elle-même
         nom = re.sub(r" (britannique|belge|de Belgique|américain|canadien|suisse|du Canada|d'Afrique du Sud)$", "", nom)
-        l = res.setdefault(b["gn"]["value"], [])
+        cle = par_q.get(b["v"]["value"].rsplit("/", 1)[-1]) if par_q is not None else b["gn"]["value"]
+        if not cle:
+            continue
+        l = res.setdefault(cle, [])
         if nom not in l:
             l.append(nom)
     return res
@@ -72,6 +94,7 @@ def main():
     ap.add_argument("--essai", help="slugs séparés par des virgules : interroge et affiche, n'enregistre rien")
     a = ap.parse_args()
     pays = c.lire("pays.json", {}) or {}
+    table = c.lire("encyclo/_qid.json", {}) or {}
     if a.essai:
         par_slug = {v["slug"]: v for v in c.villes()}
         for s_ in a.essai.split(","):
@@ -80,6 +103,9 @@ def main():
                 print(s_, ": ville inconnue ou pays non suivi"); continue
             r = interroger([v], v["pays"])
             l = (r or {}).get(str(v["id"]), [])
+            if not l and table.get(str(v["id"])):
+                time.sleep(1.5)
+                l = (interroger([v], v["pays"], table) or {}).get(str(v["id"]), [])
             print(f"{s_} : {', '.join(l) or '—'}  (pays : {', '.join((pays.get(v['pays']) or {}).get('langues', []))})"
                   f"{'' if utile(l, (pays.get(v['pays']) or {}).get('langues')) else '  → rien de plus que le pays'}")
             time.sleep(1.5)
@@ -96,7 +122,10 @@ def main():
         limite = time.strftime("%Y-%m-%d", time.gmtime(time.time() - RELECTURE_JOURS * 86400))
         villes = [v for v in c.villes() if v["pays"] in PAYS]
         villes.sort(key=lambda v: -(v.get("population") or 0))
+        # 31/12/2026 : les villes restées sans langue avant le 2e essai (numéro Wikidata) sont relues une fois, tout de suite
         a_faire = [v for v in villes if str(v["id"]) not in vs] + \
+            [v for v in villes if str(v["id"]) in vs and not vs[str(v["id"])].get("langues")
+             and not vs[str(v["id"])].get("q") and table.get(str(v["id"]))] + \
             sorted((v for v in villes if str(v["id"]) in vs and vs[str(v["id"])].get("date", "") < limite),
                    key=lambda v: vs[str(v["id"])].get("date", ""))
         a_faire = a_faire[:a.max]
@@ -115,10 +144,21 @@ def main():
                     echecs += 1
                     time.sleep(20 * echecs)
                     continue
+                # 2e essai par le numéro Wikidata pour les villes sans réponse par GeoNames
+                sans = [v for v in lot if not r.get(str(v["id"])) and table.get(str(v["id"]))]
+                if sans:
+                    time.sleep(2)
+                    r2 = interroger(sans, cc, table)
+                    if r2 is None:
+                        echecs += 1
+                    else:
+                        r.update({k: x for k, x in r2.items() if x})
                 for v in lot:
                     l = r.get(str(v["id"]), [])
                     # on garde aussi les villes « sans plus » (liste vide) pour ne pas les relire chaque nuit
                     vs[str(v["id"])] = {"langues": l if utile(l, lp) else [], "date": jour}
+                    if table.get(str(v["id"])):
+                        vs[str(v["id"])]["q"] = 1  # 2e essai (numéro Wikidata) fait
                     faits += 1
                 time.sleep(2)  # une requête à la fois (règles d'usage de query.wikidata.org)
     doc["source"] = "Wikidata (CC0) : langue officielle (P37) de la ville ou de sa région, province, canton (P131)"
