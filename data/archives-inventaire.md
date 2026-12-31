@@ -108,6 +108,9 @@ baignade, liens, agglomérations, avis, visiteurs par région NUTS.
 31/12/2026 (2e séance) : agglomérations (clé par ville) lisibles sur la fiche et par la boîte (« population de l'agglomération de Lyon
 le 20 décembre »), ainsi que langue_signes ; restent par la page Archives seulement : notoriété, chiffres des lieux, histoires,
 DATAtourisme, baignade, liens, avis (une seule clé « villes »), visiteurs par région NUTS.
+31/12/2026 (3e séance) : chiffres des lieux (clé « lieux », filtrée sur la ville) lisibles sur la fiche et par la boîte ; histoire
+(h<NN>/<Qid>) et notoriété (lieux/<Qid>) d'un lieu nommé lisibles par la boîte ; restent par la page Archives seulement : DATAtourisme,
+baignade, liens, avis (une seule clé « villes »), visiteurs par région NUTS.
 
 ## Place
 

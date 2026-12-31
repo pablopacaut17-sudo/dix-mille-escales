@@ -1883,6 +1883,27 @@
             if (jfe) { rep.innerHTML = tete + fetesPassees(jfe) + boutonIA(q, d, 1) + '</div>'; return; }
             var jf = feriesQ(q);  // « jours fériés en France en 2015 » (archives des jours fériés, 07/12/2026)
             if (jf) { rep.innerHTML = tete + '<p>Lecture des archives des jours fériés…</p></div>'; feriesPasses(jf, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            // 31/12/2026 (archives de tout) : un lieu nommé à une date passée : histoire (Wikipédia) et notoriété (nombre de Wikipédia)
+            // « histoire de la tour Eiffel le 20 décembre », « évolution de la notoriété du Colisée » (clés h<NN>/<Qid> et lieux/<Qid>)
+            var nq = ' ' + norm(q) + ' ', jl = dateCitee(nq), evl = / (evolution|historique|a change|archives?) /.test(nq);
+            if (f && f.wikidata && /^Q\d+$/.test(f.wikidata) && (jl || evl) && / (histoire|anecdotes?|notoriete|celebre|connu|wikipedia|description) /.test(nq)) {
+              var qn = f.wikidata, jour0 = jl || new Date().toISOString().slice(0, 10), noto = / (notoriete|celebre|connu|wikipedia) /.test(nq) && !/ (histoire|anecdotes?|description) /.test(nq);
+              rep.innerHTML = tete + '<p>Lecture des archives…</p></div>';
+              chargerArchives(function (A) {
+                if (!A) { rep.innerHTML = tete + '<p>Archives indisponibles pour le moment.</p>' + boutonIA(q, d, 1) + '</div>'; return; }
+                var th = noto ? 'notoriete' : 'histoires', cle = noto ? 'lieux/' + qn : 'h' + ('0' + (+qn.slice(1) % 100)).slice(-2) + '/' + qn;
+                var fin = function (h) { rep.innerHTML = tete + h + '<p class="note">Archives du guide (robot Archiveur) ; ' + (noto ? 'Wikidata, CC0' : 'Wikipédia, CC BY-SA 4.0') + '. <a href="' + root + 'archives/">Toutes les archives</a></p>' + boutonIA(q, d, 1) + '</div>'; };
+                var aff = function (v) { return noto ? 'présent dans <b>' + nb(v[0] || 0) + ' Wikipédia</b> (relevé du ' + dateFr(v[1] || '') + ')' : (v.r ? '<p>' + E(String(v.r).slice(0, 900)) + '</p>' : '<p>Pas de texte d’histoire relevé.</p>'); };
+                (evl && !jl ? A.evolution(th, cle, 10).then(function (ev) {
+                  if (!ev.liste.length) return '<p>Aucun changement archivé récemment pour ' + E(f.nom) + ' (' + (noto ? 'notoriété' : 'histoire') + ', archives depuis le ' + dateFr(ev.depuis) + ').</p>';
+                  return '<p><b>' + E(f.nom) + '</b>, ' + (noto ? 'notoriété' : 'histoire') + ' : ' + ev.liste.length + ' relevé(s) différent(s).</p><ul>' + ev.liste.map(function (e) { return '<li>' + dateFr(e.jour) + ' : ' + (e.retire ? 'retiré' : noto ? aff(e.valeur) : 'texte mis à jour') + '</li>'; }).join('') + '</ul>';
+                }) : A.valeur(th, cle, jour0).then(function (r) {
+                  if (r.valeur === undefined) return '<p>' + E(f.nom) + ' : pas encore archivé au ' + dateLongue(jour0) + ' (archives depuis le ' + dateFr(r.depuis) + ').</p>';
+                  return '<p><b>' + E(f.nom) + '</b> au ' + dateLongue(jour0) + ' (relevé du ' + dateFr(r.jour) + ') : ' + (noto ? aff(r.valeur) + '.</p>' : '</p>' + aff(r.valeur));
+                })).then(fin, function () { fin('<p>Archives indisponibles pour le moment.</p>'); });
+              });
+              return;
+            }
             var aq = archivesQ(q);  // « aéroports près de Lyon le 20 décembre », « évolution des lignes de bus à Lyon » (29/12/2026)
             if (aq) { rep.innerHTML = tete + '<p>Lecture des archives…</p></div>'; archivesRep(aq, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jpop = popQ(q);  // « population de Lyon en 1990 » (archives de la population, 07/12/2026)

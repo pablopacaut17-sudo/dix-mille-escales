@@ -5,7 +5,7 @@
 > - [x] *(31/12/2026)* Cohérence : nom de quartier homonyme d'une autre ville (Inglewood à Calgary) plus signalé.
 > - [x] *(31/12/2026)* Plats : « pizza Lyon », « ramen Paris » → restaurants de cette cuisine dans la fiche (recherche et boîte).
 > - [x] *(31/12/2026)* Regard du voyageur, idée « malentendants » (2e moitié) : carte taxi (phrase dans la langue du pays, nom local, adresse, GPS), gardée dans Mon carnet pour le hors ligne ; adresses japonaises complètes (robot_lieux.py adresse_osm).
-> - [x] *(31/12/2026)* Archives : chiffres des lieux lisibles à une date passée (fiche et boîte).
+> - [x] *(31/12/2026)* Archives : chiffres des lieux lisibles à une date passée (fiche et boîte) ; histoire et notoriété d'un lieu nommé (boîte).
 > - [x] *(31/12/2026)* Regard du voyageur, idée nouvelle « Arrivée de nuit » (1re partie) : hôtels et adresses 24 h/24 près de l'aéroport ; « 📌 Garder » sous chaque réponse de la boîte.
 > **Reste en priorité** : (1) vérifier issue 98 fermée après republication, journal/langue_signes.json sur donnees-base (≈ 150 pays) ; (2) incontournables : remesurer les itinéraires complets vers le 4/01 ; (3) carte taxi : adresses japonaises lues en entier (addr:full, addr:quarter, addr:neighbourhood, addr:block_number : fait le 31/12, arrive avec le passage hebdomadaire de chaque région, sans retraitement forcé) → vérifier vers le 8/01 sur Tokyo (Hilton Tokyo : « 2, 160-0023 » avant) ; (4) après le prochain passage du robot Aéroports : vérifier « coords » dans aeroports_meta.json (donnees-base) et la question « j'arrive à 23 h à l'aéroport de Lisbonne » en ligne (hébergements près de l'aéroport) ; Regard du voyageur : « Voyager avec un traitement médical » ; (5) Rédaction arrêtée (crédits API, Pablo seul).
 
