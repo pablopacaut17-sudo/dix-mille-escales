@@ -51,4 +51,11 @@ jobs:
           git config user.name "robot-dix-mille-escales"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ia-a-verifier.json
-          git diff --cached --quiet || (git commit -m "Réponses de l'IA à vérifier" && (git push || (git pull --rebase && git push)))
+          # 31/12/2026 : 2 essais ne suffisaient pas quand une séance poussait en même temps (échec de 14 h 43 UTC) : 5 essais
+          if ! git diff --cached --quiet; then
+            git commit -m "Réponses de l'IA à vérifier"
+            for i in 1 2 3 4 5; do
+              git push && break
+              sleep $((i * 15)); git pull --rebase --autostash || { git rebase --abort 2>/dev/null; git fetch --unshallow 2>/dev/null; git pull --rebase; }
+            done
+          fi
