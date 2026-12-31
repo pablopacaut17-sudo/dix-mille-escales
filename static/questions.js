@@ -1193,6 +1193,7 @@
   function visiteQ(q, rk, f) {
     var n = ' ' + norm(q) + ' ', k = joursDemandes(q);
     var verbe = / (faire|visiter|voir|programme|itineraire|passer|decouvrir|balade|parcours|circuit|propose|proposer|organiser) /.test(n);
+    if (!rk && / (agenda|evenements?|manifestations?) /.test(n)) return null;  // « événements ce week-end à X » : l'agenda (31/12/2026)
     if (rk) {
       var quoi = / (manger|restaurants?|resto|dejeuner|diner|boire|bars?|cafes?) /.test(n) ? 'manger' : / (commerces?|magasins?|courses|boulangeries?|marches?|supermarches?) /.test(n) ? 'acheter' : / (voir|visiter|monuments?) /.test(n) ? 'voir' : '';
       if (/ (moi|ici|je suis|ma position) /.test(n)) return { m: 'autour', o: { km: rk, geo: true, quoi: quoi } };
@@ -1316,6 +1317,18 @@
     // Questions précises que les sujets prévus comprendraient mal : directement la recherche dans les textes
     if (luneQ(q)) return lune(d, m, q);
     if (a(/(lever du soleil|coucher du soleil|se leve|se couche|duree du jour|longueur du jour|nuit polaire|soleil de minuit|heure doree|golden hour|heure bleue|blue hour)/)) return soleil(d, m, q);
+    // 31/12/2026 (4e séance, « événements datés ») : agenda des offices de tourisme (DATAtourisme, villes françaises)
+    if (a(/(agenda|evenements?|manifestations?|que se passe t il|ce week end|marches? de noel|sorties? culturelles?)/) && !a(/(histoire|historiques?|dates? cles)/)) {
+      var ag = d.agenda || [];
+      if (!ag.length) return (/^(FR|RE|GP|MQ|GF|YT)$/.test(d.cc || '') ? 'Aucun événement à venir n’est annoncé par les offices de tourisme pour ' + E(d.nom) + ' (DATAtourisme).' : 'L’agenda des offices de tourisme n’est collecté que pour la France (DATAtourisme). Pour ' + E(d.nom) + ', voyez les fêtes et festivals de la fiche.') + lien(d, 'fetes', 'Fêtes et festivals');
+      var we = a(/ce week end/), auj = new Date(), lim = null;
+      if (we) { var j6 = new Date(auj); j6.setDate(auj.getDate() + ((7 - auj.getDay()) % 7)); lim = j6.toISOString().slice(0, 10); }
+      var l2 = lim ? ag.filter(function (x) { return x[1] <= lim; }) : ag;
+      if (!l2.length) l2 = ag;
+      return (lim && l2 !== ag ? 'Ce week-end ' : 'Prochains événements ') + aV(d.nom) + ' (offices de tourisme) :'
+        + liste(l2.slice(0, 10), function (x) { return '<b>' + E(x[0]) + '</b> · ' + (x[2] && x[2] !== x[1] ? 'du ' + dateLongue(x[1]) + ' au ' + dateLongue(x[2]) : 'le ' + dateLongue(x[1])) + (x[3] ? ' · ' + E(x[3]) : ''); })
+        + '<p class="note">Source : DATAtourisme, données des offices de tourisme (Licence Ouverte 2.0). Dates à confirmer auprès des organisateurs.</p>' + lien(d, 'agenda', 'Agenda sur la fiche');
+    }
     // 21/12/2026 : qualité des eaux de baignade (France, classement officiel sur 4 saisons, robot_baignade.py)
     if (a(/(eaux? de baignade|qualite de l eau|eau (est )?(propre|sale|polluee)|se baigner|baignade (propre|surveillee|autorisee|interdite)|sites? de baignade)/) && !a(/robinet/)) {
       if (!d.baignade || !d.baignade.length) return (/^(FR|GP|MQ|GF|RE|YT)$/.test(d.cc || '') ? 'Aucun site de baignade officiellement suivi à moins de 10 km ' + deV(d.nom) + ' (contrôle sanitaire du ministère de la Santé).' : 'Le classement officiel des eaux de baignade n’est encore collecté que pour la France (data.gouv.fr) : pour ' + E(d.pays) + ', consultez les autorités locales ou, en Europe, le site de l’Agence européenne pour l’environnement.') + lien(d);

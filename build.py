@@ -3031,6 +3031,13 @@ def page_ville(v, ctx):
     bq2_ = baignade_proche(v, ctx)
     if bq2_:
         donnees["baignade"] = bq2_
+    # 31/12/2026 (4e séance, Regard du voyageur « événements datés ») : agenda DATAtourisme lisible par la boîte (« agenda à Blaye »,
+    # « que faire ce week-end à Blaye »), jusque-là seulement dans la section HTML des fiches complètes ; événements passés écartés.
+    auj_ = date.today().isoformat()
+    ag_ = [x for x in ((ctx.get("datatourisme") or {}).get(str(v["id"])) or {}).get("evenements", [])
+           if x.get("n") and x.get("du") and (x.get("au") or x["du"]) >= auj_]
+    if ag_:
+        donnees["agenda"] = [[x["n"], x["du"], x.get("au") or x["du"], x.get("a") or ""] for x in sorted(ag_, key=lambda x: x["du"])[:15]]
     pe_ = ctx.get("pourboire_eau", {}).get(v["pays"], {})
     if pe_.get("pourboire") or pe_.get("eau"):
         donnees["pourboire_eau"] = {k: pe_[k] for k in ("pourboire", "eau", "url", "titre") if pe_.get(k)}
