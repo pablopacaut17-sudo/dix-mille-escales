@@ -2258,7 +2258,10 @@ META_REDACTION = re.compile(
     # 31/12/2026 (Mubi, contrôle de cohérence) : « Ces seules données ne suffisent pas à décrire ses lieux…, et ce guide se limite
     # donc à ce qui est établi. »
     r"|\bces (?:seules )?(?:données|informations|éléments)\b|\bne suffisent pas à (?:décrire|dire|présenter)\b"
-    r"|\bce guide se (?:limite|borne|contente)\b|\bà ce qui est établi\b", re.I)
+    r"|\bce guide se (?:limite|borne|contente)\b|\bà ce qui est établi\b"
+    # 31/12/2026 (4e séance, Chikhli, contrôle de cohérence) : « Ce guide s'appuie donc sur ce que l'on sait du climat et du coût
+    # de la vie pour préparer un séjour sans rien inventer. »
+    r"|\bce guide s.appuie\b|\bsans rien inventer\b", re.I)
 
 
 def sans_meta(t):
