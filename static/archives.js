@@ -130,6 +130,14 @@
       if (!a.length) return '<p>Aucun site de baignade contrôlé à moins de 10 km ce jour-là.</p>';
       return liste(a, function (x) { return '<b>' + E(x[0] || '') + '</b>' + (x[4] ? ' (' + E(x[4]) + ')' : '') + ' : ' + E(x[3] || 'non classé') + (x[5] === 'mer' ? ' · mer' : x[5] === 'douce' ? ' · eau douce' : '') + ' · ' + String(Math.round(km(x) * 10) / 10).replace('.', ',') + ' km'; }, 15) + '<p class="note">Ministère de la Santé (data.gouv.fr), Licence Ouverte 2.0.</p>';
     }]);
+    // 31/12/2026 (4e séance) : DATAtourisme (sites et agenda des offices de tourisme), clé « villes/<id> »
+    if (/^(FR|RE|GP|MQ|GF|YT|PM|BL|MF)$/.test(cc)) l.push(['datatourisme', 'villes/' + g, 'Sites et agenda des offices de tourisme (DATAtourisme)', function (v) {
+      v = v || {}; var si = v.sites || [], ev = v.evenements || [];
+      if (!si.length && !ev.length) return '<p>Rien de relevé pour cette ville ce jour-là.</p>';
+      return (si.length ? '<p><b>Sites</b> (' + si.length + ')</p>' + liste(si, function (x) { return E(x.n || '') + (x.c ? ' <small>(' + E(x.c) + ')</small>' : '') + (x.km != null ? ' · ' + String(x.km).replace('.', ',') + ' km' : ''); }, 12) : '')
+        + (ev.length ? '<p><b>Agenda</b> (' + ev.length + ')</p>' + liste(ev, function (x) { return E(x.n || '') + (x.du ? ' · ' + dateFr(x.du) + (x.au && x.au !== x.du ? ' au ' + dateFr(x.au) : '') : ''); }, 12) : '')
+        + '<p class="note">DATAtourisme, Licence Ouverte 2.0.</p>';
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
     if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);
