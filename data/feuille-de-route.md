@@ -160,10 +160,10 @@ Rapports : branche `controles`, dossier `controles/<robot>/` (dernier.md + un fi
 - [x] Régression rétablie (15/12, 16 h 50) : la fusion 213f501 (recherche universelle) avait écrasé 36dcb50 (questions.js) et 683c523
   (style.css, robot_vitesse.py). **Règle pour toutes les séances : après un rebase avec conflits sur questions.js / style.css, vérifier
   que les lignes ajoutées par les commits des autres séances sont toujours là** (git show <commit> -- <fichier>).
-- [ ] Questions-réponses, 2e passage : Kyoto « 2 jours » ne cite qu'un incontournable sur 5 (Kinkaku-ji, Fushimi Inari, Kiyomizu-dera,
+- [x] *(31/12/2026 : vérifié sur les données en ligne : le programme de 2 jours cite Kinkaku-ji, Fushimi Inari, Kiyomizu-dera et le château de Nijō)* Questions-réponses, 2e passage : Kyoto « 2 jours » ne cite qu'un incontournable sur 5 (Kinkaku-ji, Fushimi Inari, Kiyomizu-dera,
   Ginkaku-ji, Arashiyama) : voir le retraitement OSM et le robot Notoriété ; Peshawar « 1 jour » sans réponse (délai ?) ; villes jumelles de
   part et d'autre d'une frontière d'État (Kansas City KS/MO, Texarkana TX/AR, Bristol TN/VA, Bluefield WV/VA) prises pour des doublons par
-  build.py (seuil 3 km, même nom) : il faudrait la région GeoNames (admin1) dans villes.json pour les distinguer. *(Grand chantier du 15/12, 21 h UTC)* Kyoto : voir le robot Incontournables ; villes jumelles et doublons : faits à 18 h 58 (région GeoNames, fusion jusqu'à 6 km dans la même région). Reste : Peshawar « 1 jour » sans réponse.
+  build.py (seuil 3 km, même nom) : il faudrait la région GeoNames (admin1) dans villes.json pour les distinguer. *(Grand chantier du 15/12, 21 h UTC)* Kyoto : voir le robot Incontournables ; villes jumelles et doublons : faits à 18 h 58 (région GeoNames, fusion jusqu'à 6 km dans la même région). Peshawar « 1 jour » : répond (31/12/2026, 6 étapes dont le fort de Bala Hissar).
 - [~] *(21/12/2026 : photos Commons des fiches en 480 px sur téléphone (srcset), Lisala 2,8 Mo et Sokoto 3,1 Mo à remesurer ; marchés limités au cercle + 5 km dans la liste « marches » aussi, São Paulo 43 km)* À traiter (pas sûr de corriger automatiquement) : contraste 4,4:1 et pages Outils / Planificateur à 5,3 Mo (robot Vitesse : à revoir
   APRÈS la publication du 15/12 16 h, le gris assombri n'était pas encore en ligne) ; liens de crédit photo de 17 px de haut (« auteur · CC BY-SA »,
   agrandir la zone touchable à 24 px) ; case à cocher 13 px du planificateur ; Sokoto 3,1 Mo (photos) ; São Paulo : marché « Antigo Mercado »
