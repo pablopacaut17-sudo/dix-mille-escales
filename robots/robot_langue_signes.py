@@ -2,7 +2,7 @@
 """
 Robot Langue des signes (31/12/2026, « Regard du voyageur » : voyageurs sourds ou malentendants) : pour chaque pays,
 la ou les langues des signes en usage (« langue des signes française », « American Sign Language »…), lues dans
-Wikidata (CC0) : éléments « langue des signes » (Q34228, ou une de ses sous-classes directes) rattachés au pays
+Wikidata (CC0) : éléments « langue des signes » (Q34228) rattachés au pays
 par « pays » (P17) ou « langue indigène de » (P2341).
 
 Sortie : langue_signes.json (branche donnees-base) {"pays": {"FR": ["langue des signes française"]}, "source", "licence", "maj"} ;
@@ -18,14 +18,13 @@ import commun as c
 
 SPARQL = "https://query.wikidata.org/sparql"
 RELECTURE_JOURS = 7
-REQUETE = """SELECT DISTINCT ?cc ?l ?lLabel ?lfr WHERE {
-  { ?l wdt:P31 wd:Q34228 . } UNION { ?l wdt:P31/wdt:P279 wd:Q34228 . }
+REQUETE = """SELECT ?cc ?l ?lfr ?len WHERE {
+  ?l wdt:P31 wd:Q34228 .
   { ?l wdt:P17 ?p . } UNION { ?l wdt:P2341 ?p . }
   ?p wdt:P297 ?cc .
-  FILTER NOT EXISTS { ?l wdt:P576 ?fin . }
   OPTIONAL { ?l rdfs:label ?lfr . FILTER(LANG(?lfr) = "fr") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
-}"""
+  OPTIONAL { ?l rdfs:label ?len . FILTER(LANG(?len) = "en") }
+}"""  # 31/12/2026 : sans service de libellés ni sous-classes (la 1re version tombait en 500/504 depuis GitHub)
 MAX_PAR_PAYS = 4
 
 
@@ -47,7 +46,7 @@ def interroger():
     res = {}
     for b in lignes:
         cc = b["cc"]["value"].upper()
-        nom = nettoyer(b.get("lfr", {}).get("value") or b.get("lLabel", {}).get("value"))
+        nom = nettoyer(b.get("lfr", {}).get("value") or b.get("len", {}).get("value"))
         if not nom:
             continue
         # les langues au nom français d'abord ; on garde le numéro Wikidata pour le lien
