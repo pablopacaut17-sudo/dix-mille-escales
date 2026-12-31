@@ -225,6 +225,18 @@
     return aV(d.nom, 1) + ', il est <b>' + h + '</b>, soit ' + txt + '.';
   }
 
+  function jetlag(d) {
+    var now = new Date();
+    function t(z) { var o = {}; new Intl.DateTimeFormat('en-US', { timeZone: z, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).formatToParts(now).forEach(function (x) { o[x.type] = x.value; }); return Date.UTC(+o.year, +o.month - 1, +o.day, +o.hour % 24, +o.minute); }
+    var dec = Math.round((t(d.fuseau) - t('Europe/Paris')) / 36e5);
+    if (Math.abs(dec) < 3) return '<p>Depuis la France, l’écart est faible : pas de vrai décalage horaire à prévoir.</p>';
+    var est = dec > 0;
+    return '<p>Depuis la France, vous partez vers l’<b>' + (est ? 'est' : 'ouest') + '</b> (' + Math.abs(dec) + ' fuseaux) : ' + (est ? 'c’est le sens le plus difficile, il faut avancer son horloge interne' : 'c’est le sens le plus facile, il suffit de se coucher plus tard') + '. On compte souvent environ un jour d’adaptation par heure de décalage.</p><ul>'
+      + '<li>Vivez tout de suite à l’heure locale (repas, coucher), en évitant une longue sieste le jour de l’arrivée (20 à 30 minutes au plus).</li>'
+      + '<li>' + (est ? 'Cherchez la lumière du jour le <b>matin</b> et évitez les écrans et la lumière forte le soir.' : 'Cherchez la lumière du jour en <b>fin de journée</b> pour retarder le sommeil.') + ' Heures du soleil : « lever du soleil ' + aV(d.nom) + ' ».</li>'
+      + '<li>Buvez de l’eau pendant le vol, limitez l’alcool et la caféine après le milieu de journée.</li></ul>'
+      + '<p class="note">Conseils généraux, pas un avis médical : en cas de traitement à heure fixe (insuline, pilule…), demandez à votre médecin comment le décaler.</p>';
+  }
   function moisCite(q) { for (var i = 0; i < 12; i++) if ((' ' + q + ' ').indexOf(' ' + MOIS[i] + ' ') > -1) return i; return -1; }
 
   function climatMois(d, i) {
@@ -1334,6 +1346,8 @@
         + liste(vis.pays.arrivees, function (o) { return E(o[1]) + ' : ' + String(o[2]).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f') + ' arrivées'; });
       return rv + 'Source : ' + (vOC ? 'OCDE (CC BY 4.0)' : 'Eurostat') + '. Aucun chiffre officiel n’existe pour la ville elle-même.' + lien(d, 'visiteurs', 'Voir sur la fiche');
     }
+    // 31/12/2026 (4e séance, Regard du voyageur « décalage horaire et jet-lag ») : « comment supporter le jet lag à Tokyo ? »
+    if (a(/(jet ?lag|decalage horaire.*(adapter|supporter|recuperer|eviter|fatigue|conseils?|gerer)|(adapter|supporter|recuperer|eviter|gerer|conseils?).*decalage horaire)/)) return heure(d) + jetlag(d);
     if (a(/ (quelle heure|l heure|heure locale|decalage|fuseau)/)) return heure(d);
     if (a(/(visa|passeport|formalit| entrer | entree |frontiere|esta |autorisation)/)) {
       if (!d.formalites) return manque(d, 'les formalités');
