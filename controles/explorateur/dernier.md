@@ -1,8 +1,8 @@
-# Explorateur du site (téléphone et ordinateur) — 31/12/2026 07:12 UTC
+# Explorateur du site (téléphone et ordinateur) — 31/12/2026 12:02 UTC
 
-Durée : 13 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 246 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 104 onglets cliqués, 250 liens internes vérifiés.
+Durée : 14 min. Vérifié : 24 pages visitées, 10 sections repliables ouvertes, 255 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 110 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : city-of-port-phillip-au, krasnoyarsk-ru, lukwatini-za, chhindwara-in, talkha-eg, allegheny-west-us, sao-pedro-dos-ferros-br, nicosia-it
+Villes contrôlées : kidsgrove-gb, chinautla-gt, cruzeiro-br-12434388, koipadi-in, maracaibo-ve, apeldoorn-nl, windsor-ca-6182959, osaka-jp
 
 ## 🟡 À surveiller (2)
 
