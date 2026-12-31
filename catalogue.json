@@ -38,10 +38,10 @@
    "titre": "Prévisions météo à 7 jours des villes",
    "source": "Open-Meteo, CC BY 4.0",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-30",
-   "jours": 15,
+   "dernier": "2026-12-31",
+   "jours": 16,
    "cles": 3109,
-   "octets": 2459513,
+   "octets": 2625321,
    "rythme": "jour",
    "par_pays": false
   },
@@ -203,10 +203,10 @@
    "titre": "Lieux et événements DATAtourisme (France)",
    "source": "DATAtourisme, Licence Ouverte 2.0",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-30",
-   "jours": 15,
+   "dernier": "2026-12-31",
+   "jours": 16,
    "cles": 2108,
-   "octets": 37325877,
+   "octets": 39880295,
    "rythme": "jour",
    "par_pays": false
   },
@@ -313,10 +313,10 @@
    "titre": "Journaux des robots (ce que chaque robot a fait)",
    "source": "Dix Mille Escales",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-30",
-   "jours": 15,
-   "cles": 55,
-   "octets": 268860,
+   "dernier": "2026-12-31",
+   "jours": 16,
+   "cles": 56,
+   "octets": 287052,
    "rythme": "jour",
    "par_pays": false
   },
@@ -324,10 +324,10 @@
    "titre": "Incontournables de chaque ville (lieux les plus connus, Wikidata)",
    "source": "Wikidata, CC0",
    "depuis": "2026-12-21",
-   "dernier": "2026-12-30",
-   "jours": 7,
+   "dernier": "2026-12-31",
+   "jours": 8,
    "cles": 69442,
-   "octets": 6879247,
+   "octets": 9398295,
    "rythme": "jour",
    "par_pays": false
   },
@@ -346,10 +346,10 @@
    "titre": "Pourboire et eau du robinet par pays (phrases de Wikivoyage)",
    "source": "Wikivoyage, CC BY-SA 4.0",
    "depuis": "2026-12-22",
-   "dernier": "2026-12-23",
-   "jours": 2,
+   "dernier": "2026-12-31",
+   "jours": 3,
    "cles": 254,
-   "octets": 20982,
+   "octets": 36144,
    "rythme": "jour",
    "par_pays": true
   },
@@ -374,7 +374,18 @@
    "octets": 441909,
    "rythme": "jour",
    "par_pays": false
+  },
+  "langues_regions": {
+   "titre": "Langue officielle de la ville ou de sa région (31/12/2026)",
+   "source": "Wikidata, CC0",
+   "depuis": "2026-12-31",
+   "dernier": "2026-12-31",
+   "jours": 1,
+   "cles": 6002,
+   "octets": 29886,
+   "rythme": "jour",
+   "par_pays": false
   }
  },
- "maj": "2026-12-30"
+ "maj": "2026-12-31"
 }
