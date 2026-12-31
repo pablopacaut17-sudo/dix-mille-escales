@@ -123,6 +123,13 @@
       if (!a.length) return '<p>Aucun chiffre de lieu relevé pour cette ville ce jour-là.</p>';
       return liste(a, function (x) { var m = x.m || {}; return '<b>' + E(x.t || '') + '</b> : ' + [m.vi ? n_(m.vi) + ' visiteurs' + (m.vi_an ? ' (' + m.vi_an + ')' : '') : '', m.fr ? n_(m.fr) + ' passages' + (m.fr_an ? ' (' + m.fr_an + ')' : '') : '', m.ca ? n_(m.ca) + ' places' : ''].filter(Boolean).join(', '); }, 20) + '<p class="note">Wikidata, CC0.</p>';
     }]);
+    // 31/12/2026 (4e séance) : eaux de baignade (France), clé « sites » (toute la liste), filtrée à 10 km de la ville comme la fiche
+    if (cc === 'FR' && d.lat != null) l.push(['baignade', 'sites', 'Qualité des eaux de baignade (sites à moins de 10 km)', function (v) {
+      var r = Math.PI / 180, km = function (x) { var a = Math.sin((x[1] - d.lat) * r / 2), b = Math.sin((x[2] - d.lon) * r / 2); return 12742 * Math.asin(Math.sqrt(a * a + Math.cos(d.lat * r) * Math.cos(x[1] * r) * b * b)); };
+      var a = (Array.isArray(v) ? v : []).filter(function (x) { return Array.isArray(x) && x[1] != null && km(x) <= 10; }).sort(function (x, y) { return km(x) - km(y); });
+      if (!a.length) return '<p>Aucun site de baignade contrôlé à moins de 10 km ce jour-là.</p>';
+      return liste(a, function (x) { return '<b>' + E(x[0] || '') + '</b>' + (x[4] ? ' (' + E(x[4]) + ')' : '') + ' : ' + E(x[3] || 'non classé') + (x[5] === 'mer' ? ' · mer' : x[5] === 'douce' ? ' · eau douce' : '') + ' · ' + String(Math.round(km(x) * 10) / 10).replace('.', ',') + ' km'; }, 15) + '<p class="note">Ministère de la Santé (data.gouv.fr), Licence Ouverte 2.0.</p>';
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
     if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);

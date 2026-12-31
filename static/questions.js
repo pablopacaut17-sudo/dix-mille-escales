@@ -540,7 +540,8 @@
     [/(nom francais|nom en francais|s appelait)/, 'noms'],
     // 31/12/2026 (2e séance) : agglomération, langue de la région, visiteurs du pays, mots utiles
     [/(agglomeration|aire urbaine)/, 'agglomerations'], [/(langues? des signes)/, 'langue_signes'], [/(mots utiles|phrases utiles)/, 'langues'],
-    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/(visiteurs|touristes etrangers)/, 'visiteurs']
+    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/(visiteurs|touristes etrangers)/, 'visiteurs'],
+    [/(baignade|qualite de l eau)/, 'baignade']  // 31/12/2026 (4e séance)
   ];
   function archivesQ(q0) {
     var q = ' ' + norm(q0) + ' ', j = dateCitee(q), ev = /( evolution | historique | a change| ont change| changements? | archives? )/.test(q);
