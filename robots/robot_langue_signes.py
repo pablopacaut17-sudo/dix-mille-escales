@@ -19,6 +19,7 @@ import commun as c
 SPARQL = "https://query.wikidata.org/sparql"
 RELECTURE_JOURS = 7
 REQUETE = """SELECT ?cc ?l ?lfr ?len WHERE {
+  hint:Query hint:optimizer "None" .
   ?l wdt:P31 wd:Q34228 ;
      wdt:P17|wdt:P2341 ?p .
   ?p wdt:P297 ?cc .

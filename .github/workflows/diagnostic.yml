@@ -89,6 +89,9 @@ jobs:
         run: |
           mkdir -p diag
           DME_DONNEES=$PWD/diag python3 robots/robot_langue_signes.py --force > diag/signes.txt 2>&1 || true
+          cd robots && python3 -c "import robot_langue_signes as r;print(r.REQUETE)" > ../diag/signes.rq && cd ..
+          curl -s -m 90 -G -A "DixMilleEscales/1.0 (https://github.com/${{ github.repository }})" -H "Accept: application/sparql-results+json" --data-urlencode query@diag/signes.rq https://query.wikidata.org/sparql | head -c 1500 >> diag/signes.txt || true
+          echo >> diag/signes.txt
           python3 -c "import json;d=json.load(open('diag/langue_signes.json'))['pays'];print(len(d),'pays');[print(k,[x['nom'] for x in d[k]]) for k in ('FR','US','GB','JP','BE','CH','CA','ES','DE','BR','IN','CN')]" >> diag/signes.txt 2>&1 || true
           cat diag/signes.txt
       - name: Dossier du résultat
