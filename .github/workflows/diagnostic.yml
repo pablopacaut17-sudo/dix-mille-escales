@@ -79,7 +79,9 @@ jobs:
       - name: "31/12/2026 : langues des régions (robot_langues_regions.py --essai), sans rien enregistrer"
         if: contains(inputs.quoi, 'regions')
         run: |
-          mkdir -p diag
+          mkdir -p diag data/encyclo
+          # 31/12/2026 (2e séance) : numéros Wikidata des fiches, pour le 2e essai du robot (Barcelone, Genève, Zurich)
+          curl -sfL --retry 3 -o data/encyclo/_qid.json https://raw.githubusercontent.com/${{ github.repository }}/donnees-encyclopedie/encyclo/_qid.json || true
           python3 robots/robot_langues_regions.py --essai montreal-ca,quebec-ca,toronto-ca,barcelone-es,bilbao-es,madrid-es,geneve-ch,zurich-ch,lugano-ch,bruxelles-be,antwerp-be,liege-be,bolzano-it,cardiff-gb,chennai-in,helsinki-fi > diag/regions.txt 2>&1 || true
           cat diag/regions.txt
       - name: Dossier du résultat
