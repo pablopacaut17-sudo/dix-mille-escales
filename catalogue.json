@@ -27,10 +27,10 @@
    "titre": "Taux de change du jour (BCE)",
    "source": "Banque centrale européenne, réutilisation libre",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-30",
-   "jours": 11,
+   "dernier": "2026-12-31",
+   "jours": 12,
    "cles": 31,
-   "octets": 5153,
+   "octets": 5629,
    "rythme": "jour",
    "par_pays": false
   },
@@ -258,10 +258,10 @@
    "titre": "Textes encyclopédiques des villes",
    "source": "Wikipédia, CC BY-SA 4.0",
    "depuis": "2026-12-16",
-   "dernier": "2026-12-30",
-   "jours": 4,
+   "dernier": "2026-12-31",
+   "jours": 5,
    "cles": 215867,
-   "octets": 35250924,
+   "octets": 35279312,
    "rythme": "jour",
    "par_pays": false
   },
@@ -385,6 +385,17 @@
    "octets": 29886,
    "rythme": "jour",
    "par_pays": false
+  },
+  "langue_signes": {
+   "titre": "Langues des signes de chaque pays",
+   "source": "Wikidata, CC0",
+   "depuis": "2026-12-31",
+   "dernier": "2026-12-31",
+   "jours": 1,
+   "cles": 155,
+   "octets": 3242,
+   "rythme": "jour",
+   "par_pays": true
   }
  },
  "maj": "2026-12-31"
