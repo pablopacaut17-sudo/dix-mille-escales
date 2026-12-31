@@ -1,28 +1,35 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-30T22:43:13Z",
+ "date": "2026-12-31T00:27:46Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "prague-cz",
-  "rome-it",
-  "city-of-port-phillip-au",
-  "rio-real-br",
-  "deir-ez-zor-sy",
-  "camarate-pt",
-  "teshi-old-town-gh",
-  "te-aro-nz",
-  "kendale-lakes-us",
-  "port-harcourt-ng",
-  "brooklyn-us",
-  "teziutlan-mx"
+  "barcelone-es",
+  "istanbul-tr",
+  "bruxelles-be",
+  "mandurah-au",
+  "ouagadougou-bf",
+  "abingdon-us",
+  "cupira-br",
+  "guarulhos-br",
+  "gubakha-ru",
+  "sasolburg-za",
+  "santo-domingo-este-do",
+  "marang-my"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "grave",
+   "categorie": "Réponse fausse : monnaie",
+   "ou": "Bruxelles (Belgique, grande)",
+   "detail": "« Quelle monnaie utilise-t-on à Bruxelles ? » devrait citer EUR (euro) → « Bruxelles La Monnaie : capacité : 1 700 places. Ouvrir la fiche de Bruxelles · Article Wikipédia D’après Wikidata et Wikipédia. Pas la réponse attendue ? ✨ Dema »"
+  }
+ ],
  "corrige": [],
  "totaux": {
-  "grave": 0,
+  "grave": 1,
   "a_corriger": 0,
   "a_surveiller": 0
  }
