@@ -60,6 +60,7 @@ THEMES = [
     ("incontournables", "Incontournables de chaque ville (lieux les plus connus, Wikidata)", "donnees-base", ["incontournables.json"], "Wikidata, CC0", "jour", None),
     ("baignade", "Qualité des eaux de baignade (France, classement officiel)", "donnees-base", ["baignade.json"], "data.gouv.fr, Licence Ouverte 2.0", "jour", None),
     ("pourboire_eau", "Pourboire et eau du robinet par pays (phrases de Wikivoyage)", "donnees-base", ["pourboire_eau.json"], "Wikivoyage, CC BY-SA 4.0", "jour", None),
+    ("langue_signes", "Langues des signes de chaque pays", "donnees-base", ["langue_signes.json"], "Wikidata, CC0", "jour", None),  # 31/12/2026
     ("langues_regions", "Langue officielle de la ville ou de sa région (31/12/2026)", "donnees-base", ["langues_regions.json"], "Wikidata, CC0", "jour", None),
     ("aeroports", "Aéroports proches de chaque ville", "donnees-base", ["aeroports.json.gz", "aeroports_meta.json"], "OurAirports, domaine public", "semaine", None),
     ("fetes_releves", "Fêtes et festivals relevés par ville", "donnees-decouvertes", ["fetes/"], "Wikidata CC0, DATAtourisme Licence Ouverte", "jour", None),
@@ -83,7 +84,7 @@ THEMES = [
 ]
 
 PAR_CLE = {"securite": "pays", "urgences": "pays", "pratique": "pays", "visiteurs": "pays", "langues": "langues",
-           "cout_jour": "pays", "specialites": "pays", "pourboire_eau": "pays", "conseils_canada": "fichier", "feries_releves": "fichier"}
+           "cout_jour": "pays", "specialites": "pays", "pourboire_eau": "pays", "langue_signes": "pays", "conseils_canada": "fichier", "feries_releves": "fichier"}
 
 
 def journal_ecrire(info):

@@ -68,7 +68,7 @@ def interroger(lot, pays_cc, table_qid=None):
             continue
         nom = re.sub(r"^langue ", "", nom)
         # 31/12/2026 (essai) : « anglais britannique », « néerlandais belge » → la langue elle-même
-        nom = re.sub(r" (britannique|belge|de Belgique|américain|canadien|suisse|du Canada|d'Afrique du Sud)$", "", nom)
+        nom = re.sub(r" (britannique|belge|de Belgique|américain|canadien|suisse|de Suisse|du Canada|du Québec|d'Afrique du Sud)$", "", nom)
         cle = par_q.get(b["v"]["value"].rsplit("/", 1)[-1]) if par_q is not None else b["gn"]["value"]
         if not cle:
             continue

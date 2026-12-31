@@ -84,6 +84,7 @@ jobs:
           python3 robots/robot_baignade.py || true  # qualité des eaux de baignade en France (data.gouv.fr, Licence Ouverte 2.0), 21/12/2026
           python3 robots/robot_pourboire_eau.py || true  # pourboire et eau du robinet par pays (Wikivoyage, CC BY-SA), 21/12/2026
           python3 robots/robot_langues_regions.py --duree-max 20 || true  # langue officielle de la ville ou de sa région (Wikidata CC0), 31/12/2026
+          python3 robots/robot_langue_signes.py || true  # langue(s) des signes de chaque pays (Wikidata CC0), une fois par semaine, 31/12/2026
       - name: Météo et qualité de l'air
         continue-on-error: true
         timeout-minutes: 40  # 31/12/2026 : bloquée 4 h le 30/12 (19 h 49-23 h 50 UTC), la base n'était plus enregistrée
@@ -96,7 +97,7 @@ jobs:
           cout.json cout_series.json meteo aeroports.json.gz aeroports_meta.json journal/change.json journal/feries.json
           journal/securite.json journal/formalites.json journal/cout.json journal/meteo.json journal/aeroports.json
           urgences.json journal/urgences.json conseils journal/conseils.json pratique.json journal/pratique.json langues.json journal/langues.json avis.json journal/avis.json
-          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json specialites.json journal/specialites.json notoriete.json journal/notoriete.json incontournables.json journal/incontournables.json pourboire_eau.json journal/pourboire_eau.json baignade.json journal/baignade.json langues_regions.json journal/langues_regions.json
+          agglomerations.json journal/agglomerations.json visiteurs.json journal/visiteurs.json specialites.json journal/specialites.json notoriete.json journal/notoriete.json incontournables.json journal/incontournables.json pourboire_eau.json journal/pourboire_eau.json baignade.json journal/baignade.json langues_regions.json journal/langues_regions.json langue_signes.json journal/langue_signes.json
 
   encyclopedie:
     needs: villes

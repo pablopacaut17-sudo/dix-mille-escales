@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: "vitesse, horsligne, verif, relecture, langues, regions (plusieurs séparés par des virgules)"
+        description: "vitesse, horsligne, verif, relecture, langues, regions, signes (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
       villes:
@@ -84,6 +84,13 @@ jobs:
           curl -sfL --retry 3 -o data/encyclo/_qid.json https://raw.githubusercontent.com/${{ github.repository }}/donnees-encyclopedie/encyclo/_qid.json || true
           python3 robots/robot_langues_regions.py --essai montreal-ca,quebec-ca,toronto-ca,barcelone-es,bilbao-es,madrid-es,geneve-ch,zurich-ch,lugano-ch,bruxelles-be,antwerp-be,liege-be,bolzano-it,cardiff-gb,chennai-in,helsinki-fi > diag/regions.txt 2>&1 || true
           cat diag/regions.txt
+      - name: "31/12/2026 : langues des signes par pays (robot_langue_signes.py --force), dans diag/ seulement"
+        if: contains(inputs.quoi, 'signes')
+        run: |
+          mkdir -p diag
+          DME_DONNEES=$PWD/diag python3 robots/robot_langue_signes.py --force > diag/signes.txt 2>&1 || true
+          python3 -c "import json;d=json.load(open('diag/langue_signes.json'))['pays'];print(len(d),'pays');[print(k,[x['nom'] for x in d[k]]) for k in ('FR','US','GB','JP','BE','CH','CA','ES','DE','BR','IN','CN')]" >> diag/signes.txt 2>&1 || true
+          cat diag/signes.txt
       - name: Dossier du résultat
         run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)
