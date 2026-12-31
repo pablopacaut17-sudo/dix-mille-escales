@@ -552,7 +552,7 @@
     [/(nom francais|nom en francais|s appelait)/, 'noms'],
     // 31/12/2026 (2e séance) : agglomération, langue de la région, visiteurs du pays, mots utiles
     [/(agglomeration|aire urbaine)/, 'agglomerations'], [/(langues? des signes)/, 'langue_signes'], [/(mots utiles|phrases utiles)/, 'langues'],
-    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/(visiteurs|touristes etrangers)/, 'visiteurs'],
+    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/((visiteurs|touristes)( etrangers)? (dans|de) la region|nuitees)/, 'visiteurs_region'], [/(visiteurs|touristes etrangers)/, 'visiteurs'],
     [/(baignade|qualite de l eau)/, 'baignade'], [/(datatourisme|offices? de tourisme|agenda|evenements)/, 'datatourisme']  // 31/12/2026 (4e séance)
   ];
   function archivesQ(q0) {
@@ -569,7 +569,7 @@
   function archivesRep(x, d) {
     return new Promise(function (ok) {
       chargerArchives(function (A) {
-        var c = A && A.choix ? A.choix(d).filter(function (e) { return e[0] === x.theme; })[0] : null;
+        var c = A && A.choix ? A.choix(d).filter(function (e) { return (e[4] || e[0]) === x.theme; })[0] : null;
         if (!c) { ok('<p>Cette donnée n’est pas encore archivée pour ' + E(d.nom) + '. <a href="' + root + 'archives/">Toutes les archives</a></p>'); return; }
         var note = '<p class="note">Archives du guide (robot Archiveur, depuis le 16 décembre 2026). Sur la fiche : « Voir à une date passée ». <a href="' + root + 'archives/">Toutes les archives</a></p>';
         if (x.ev) {

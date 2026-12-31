@@ -113,7 +113,8 @@ DATAtourisme, baignade, liens, avis (une seule clé « villes »), visiteurs par
 baignade, liens, avis (une seule clé « villes »), visiteurs par région NUTS.
 31/12/2026 (4e séance) : eaux de baignade (clé « sites », filtrée à 10 km de la ville) et DATAtourisme (clé « villes/<id> » : sites et
 agenda des offices de tourisme) lisibles sur la fiche des villes françaises et par la boîte (« agenda de Blaye le 28 décembre ») ;
-restent par la page Archives seulement : liens (1 million de clés, par adresse web), avis (une seule clé « villes », vide), visiteurs par région NUTS.
+visiteurs par région NUTS 2 (clé « regions/<code> ») lisibles aussi sur la fiche et par la boîte (« touristes étrangers dans la région de Lyon le
+28 décembre ») ; restent par la page Archives seulement : liens (1 million de clés, par adresse web), avis (une seule clé « villes », vide).
 
 ## Place
 

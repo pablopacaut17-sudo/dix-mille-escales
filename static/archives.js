@@ -139,6 +139,9 @@
         + '<p class="note">DATAtourisme, Licence Ouverte 2.0.</p>';
     }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
+    // 31/12/2026 (4e séance) : part des nuitées étrangères de la région NUTS 2 (Eurostat), clé « regions/<code> » ; 5e élément = nom pour la boîte
+    var vr = d.visiteurs && d.visiteurs.region;
+    if (vr && vr.code) l.push(['visiteurs', 'regions/' + vr.code, 'Visiteurs étrangers dans la région ' + (vr.nom || vr.code) + ' (Eurostat)', function (v) { return v && v.etrangers_pct != null ? '<p>Année ' + E(v.annee || '') + ' : <b>' + String(v.etrangers_pct).replace('.', ',') + ' %</b> des nuitées passées par des visiteurs étrangers' + (v.nuitees ? ' (' + Number(v.nuitees).toLocaleString('fr-FR') + ' nuitées en tout)' : '') + ', dans la région ' + E(v.nom || vr.nom || '') + ', pas seulement la ville.</p><p class="note">Eurostat, CC BY 4.0.</p>' : resume(v); }, 'visiteurs_region']);
     l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
     if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);
     if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);
