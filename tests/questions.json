@@ -914,5 +914,35 @@
    "undefined",
    "Impossible"
   ]
+ },
+ {
+  "q": "Population de l'agglomération de Lyon le 20 décembre ?",
+  "contient": [
+   "agglomération"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
+ },
+ {
+  "q": "Évolution de la langue officielle à Barcelone ?",
+  "contient": [
+   "Langue de la ville"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
+ },
+ {
+  "q": "Quelle langue des signes à Lyon ?",
+  "contient": [
+   "langue des signes française"
+  ],
+  "interdit": [
+   "undefined",
+   "Impossible"
+  ]
  }
 ]

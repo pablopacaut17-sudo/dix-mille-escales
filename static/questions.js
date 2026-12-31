@@ -536,7 +536,10 @@
     [/(pourboire|eau du robinet)/, 'pourboire_eau'], [/(cout de la vie)/, 'cout_jour'], [/(plats?|specialites)/, 'specialites'],
     [/(visa|formalites|passeport)/, 'formalites_jour'], [/(festivals?|fetes)/, 'fetes_releves'], [/(infos? pratiques|prises? electriques?)/, 'pratique'],
     [/(article wikipedia|wikipedia|encyclopedi)/, 'encyclopedie'], [/(wikivoyage|guide de voyage)/, 'guides'], [/(texte du guide|conseils du guide)/, 'redaction'],
-    [/(nom francais|nom en francais|s appelait)/, 'noms']
+    [/(nom francais|nom en francais|s appelait)/, 'noms'],
+    // 31/12/2026 (2e séance) : agglomération, langue de la région, visiteurs du pays, mots utiles
+    [/(agglomeration|aire urbaine)/, 'agglomerations'], [/(langues? des signes)/, 'langue_signes'], [/(mots utiles|phrases utiles)/, 'langues'],
+    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(visiteurs|touristes etrangers)/, 'visiteurs']
   ];
   function archivesQ(q0) {
     var q = ' ' + norm(q0) + ' ', j = dateCitee(q), ev = /( evolution | historique | a change| ont change| changements? | archives? )/.test(q);
@@ -1278,6 +1281,8 @@
       return aV(d.nom, 1) + ', on paie en <b>' + E(d.monnaie || 'monnaie locale') + '</b>' + (d.devise ? ' (' + E(d.devise) + ')' : '') + '.'
         + (d.taux ? ' Aujourd’hui, 1 € vaut environ <b>' + virg(Math.round(d.taux * 100) / 100) + ' ' + E(d.devise) + '</b> (Banque centrale européenne).' : (d.devise === 'EUR' ? ' C’est l’euro, comme en France.' : ''));
     }
+    // 31/12/2026 (Regard du voyageur : voyageurs sourds ou malentendants) : robot_langue_signes.py (Wikidata CC0), par pays
+    if (a(/(langue des signes|langues des signes|sourds?|malentendants?)/)) return d.signes && d.signes.length ? 'Langue(s) des signes en usage ' + (d.pays ? 'dans le pays (' + E(d.pays) + ')' : '') + ' : <b>' + E(d.signes.join(', ')) + '</b> (Wikidata, CC0).' : manque(d, 'la langue des signes');
     if (a(/(langue|parle|parler)/) && d.langues_ici && d.langues_ici.length) return 'Langue(s) officielle(s) ' + aV(d.nom) + ' (ville ou région, Wikidata) : <b>' + E(d.langues_ici.join(', ')) + '</b>.' + (d.langues && d.langues.length ? ' Pour tout le pays (' + E(d.pays) + ') : ' + E(d.langues.join(', ')) + '.' : '');  // 31/12/2026 : Montréal, Barcelone, Genève
     if (a(/(langue|parle|parler)/)) return d.langues && d.langues.length ? 'Langue(s) officielle(s) ou principale(s) du pays (' + E(d.pays) + ') : <b>' + E(d.langues.join(', ')) + '</b>. Selon la région, on n’y parle pas forcément toutes ces langues ' + aV(d.nom) + '.' : manque(d, 'les langues');
     // Changement d'heure (base des fuseaux horaires IANA intégrée au navigateur, domaine public), 08/12/2026

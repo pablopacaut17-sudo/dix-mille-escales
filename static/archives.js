@@ -113,6 +113,9 @@
     );
     // 31/12/2026 (inventaire des archives repris) : visiteurs du pays et mots utiles, jusque-là lisibles seulement par la page Archives
     var nomPays = function (c) { try { return new Intl.DisplayNames(['fr'], { type: 'region' }).of(c); } catch (e) { return c; } };
+    // 31/12/2026 (2e séance) : agglomérations (ONU), clé par ville « villes/<id> » vérifiée sur la branche archives
+    l.push(['agglomerations', 'villes/' + g, 'Population de l’agglomération (ONU)', function (v) { return v && v.n ? '<p>' + (v.nom ? E(v.nom) + ' : ' : '') + '<b>' + Number(v.n).toLocaleString('fr-FR') + ' habitants</b> (Nations unies, World Urbanization Prospects, CC BY 3.0 IGO)</p>' : resume(v); }]);
+    l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
     if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);
     if (d.devise && d.devise !== 'EUR') l.splice(2, 0, ['change_jour', 'taux/' + d.devise, 'Taux de change (1 € en ' + d.devise + ')', function (v) { return '1 € = <b>' + String(v).replace('.', ',') + ' ' + E(d.devise) + '</b>'; }]);

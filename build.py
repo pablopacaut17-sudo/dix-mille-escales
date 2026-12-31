@@ -2503,6 +2503,10 @@ def page_ville(v, ctx):
                                                                 if pays.get("langues") else "")))
     elif pays.get("langues"):
         facts.append(("Langues", E(maj(", ".join(pays["langues"])))))
+    ls_ = ctx.get("langue_signes", {}).get(v["pays"], [])
+    if ls_:  # 31/12/2026 (Regard du voyageur : voyageurs sourds ou malentendants)
+        facts.append(("Langue des signes", ", ".join(f'<a href="https://www.wikidata.org/wiki/{E(x["qid"])}" rel="noopener" target="_blank">{E(x["nom"])}</a>' for x in ls_)
+                      + " <small>(Wikidata, CC0)</small>"))
     if pays.get("indicatif"):
         facts.append(("Indicatif", E(pays["indicatif"])))
     if capitale and capitale != v["nom"]:
@@ -2923,6 +2927,7 @@ def page_ville(v, ctx):
                "monnaie": pays.get("monnaie_nom", ""), "devise": devise, "taux": ctx["change"].get("taux", {}).get(devise),
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
                "langues_ici": ctx.get("langues_regions", {}).get(str(v["id"]), []),
+               "signes": [x["nom"] for x in ctx.get("langue_signes", {}).get(v["pays"], [])],
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
@@ -3699,6 +3704,7 @@ def main():
     ctx["urgences"] = (lire("urgences.json", {}) or {}).get("pays", {})
     ctx["pratique"] = (lire("pratique.json", {}) or {}).get("pays", {})
     ctx["pourboire_eau"] = (lire("pourboire_eau.json", {}) or {}).get("pays", {})  # 21/12/2026
+    ctx["langue_signes"] = (lire("langue_signes.json", {}) or {}).get("pays", {})  # 31/12/2026 : robot_langue_signes.py (Wikidata CC0)
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
     # 31/12/2026 : langue officielle de la ville ou de sa région (Montréal : français, Barcelone : catalan…), robot_langues_regions.py
     ctx["langues_regions"] = {k: x["langues"] for k, x in ((lire("langues_regions.json", {}) or {}).get("villes", {}) or {}).items()
@@ -4120,7 +4126,7 @@ def main():
                         suivi.update(json.load(f))
     noms = {"guides": "Guides (Wikivoyage)", "aeroports": "Aéroports (OurAirports)", "surveillance_etat": "Surveillance (rapport du matin)", "villes": "Liste des villes (GeoNames)", "lieux_0": "Lieux, robot 1 (OpenStreetMap)", "lieux_1": "Lieux, robot 2 (OpenStreetMap)",
             "lieux_2": "Lieux, robot 3 (OpenStreetMap)", "lieux_3": "Lieux, robot 4 (OpenStreetMap)", "conseils": "Conseils aux voyageurs (Canada)", "pratique": "Prises, tension, conduite (Wikidata)", "langues": "Mots utiles (Wikivoyage)", "histoires": "Histoire des lieux (Wikipédia)", "avis": "Avis des lecteurs", "urgences": "Numéros d’urgence (Wikidata)", "meteo": "Météo (Open-Meteo)", "redaction": "Rédaction (IA)", "climat": "Climat (NASA POWER)", "archives_meteo": "Archives météo (Open-Meteo)", "archives_noaa": "Archives météo (stations NOAA)", "archives_rattrapage": "Archives météo, rattrapage du passé (stations NOAA)", "archives_change": "Archives du change (BCE)", "archives_conseils": "Archives des conseils aux voyageurs", "archives_air": "Archives de la qualité de l’air (Open-Meteo)", "archives_feries": "Archives des jours fériés (Nager.Date)", "archives_population": "Archives de la population (Wikidata)", "archives_fetes": "Archives des fêtes et festivals (Wikidata)", "seismes": "Séismes (USGS)", "gdacs": "Catastrophes naturelles (GDACS)", "mer": "Température de la mer (NOAA)", "popularite": "Popularité (Wikimedia)", "carburants": "Prix des carburants (France)", "volcans": "Volcans (Wikidata)", "parcs": "Parcs nationaux (Wikidata)", "eruptions": "Éruptions (NOAA NCEI)", "seismes_meurtriers": "Séismes meurtriers (NOAA NCEI)", "tsunamis": "Tsunamis (NOAA NCEI)", "cyclones": "Cyclones (NOAA IBTrACS)", "visiteurs": "Visiteurs (Eurostat, OCDE)", "controle": "Contrôle automatique des données", "securite": "Sécurité (Département d’État)",
-            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)", "baignade": "Eaux de baignade (data.gouv.fr, ministère de la Santé)", "pourboire_eau": "Pourboire et eau du robinet (Wikivoyage)", "langues_regions": "Langues des régions (Wikidata)"}
+            "formalites": "Formalités (Passport Index)", "cout": "Coût de la vie (Banque mondiale)", "encyclopedie": "Encyclopédie (Wikidata, Wikipédia)", "lieux": "Lieux (OpenStreetMap)", "meteo": "Météo (Open-Meteo)", "feries": "Jours fériés (Nager.Date)", "change": "Change (BCE)", "photos": "Photos des villes (Wikimedia Commons)", "fetes": "Fêtes et festivals (Wikidata)", "reseaux": "Réseaux de transport (Mobility Database)", "datatourisme": "Offices de tourisme (DATAtourisme)", "baignade": "Eaux de baignade (data.gouv.fr, ministère de la Santé)", "pourboire_eau": "Pourboire et eau du robinet (Wikivoyage)", "langues_regions": "Langues des régions (Wikidata)", "langue_signes": "Langue des signes (Wikidata)"}
     lignes = ""
     for k, n in noms.items():
         j = ctx["journal"].get(k)
