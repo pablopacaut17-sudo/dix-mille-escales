@@ -197,6 +197,10 @@
         rubVille.push({ t: 'lien', href: root + 'villes/' + vc.s + '/#' + r[1], label: vc.n + ' › ' + r[2], sub: vc.p, onglet: r[0] });
       });
     }
+    // 31/12/2026 : « pizza Lyon », « ramen Paris » (une cuisine + une ville, sans question) : la boîte répond avec les
+    // restaurants de cette cuisine dans la fiche (questions.js, cuisineQ)
+    var cu = vc && !question && t.match(/ (pizzas?|pizzerias?|sushis?|ramens?|kebabs?|burgers?|crepes?|creperies?|tapas|tacos|italiens?|japonais|chinois|indiens?|thais?|vietnamiens?|libanais|coreens?|marocains?|grecs?|portugais|mexicains?|couscous|falafels?|fruits de mer|pho|curry) /);
+    if (cu) rub.unshift({ t: 'question', q: (/^(pizza|sushi|ramen|kebab|burger|crepe|creperie|tapas|tacos|couscous|falafel|fruits de mer|pho|curry)/.test(cu[1]) ? cu[1] : 'restaurant ' + cu[1]) + ' à ' + vc.n, label: '🍽️ ' + cu[1].charAt(0).toUpperCase() + cu[1].slice(1) + ' à ' + vc.n, sub: vc.p + ' · restaurants de la fiche, les plus proches' });
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
     var vl = [], tq = mots_.join(' ') || n;

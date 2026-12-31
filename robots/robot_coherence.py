@@ -301,8 +301,11 @@ def controler_fiche(R, v, d, P, index_noms):
             # grande ville dont elle est un quartier (Kyivskyi, quartier de Poltava) n'est pas fausse : à surveiller seulement.
             # « À corriger » quand elle nomme une ville du guide éloignée de plus de 40 km.
             mots = " " + cc.norm(acc) + " "
+            # 31/12/2026 : Calgary « réserves naturelles d'Inglewood » (quartier de Calgary, homonyme d'Inglewood, Californie) :
+            # un nom qui figure aussi dans les lieux ou quartiers de la fiche est un nom local, pas une autre ville.
+            locaux = " ".join(" " + cc.norm(x) + " " for x in noms_fiche(d))
             loin = [nom for n_, (nom, la, lo) in GRANDES.items() if " " + n_ + " " in mots
-                    and cc.km(v["lat"], v["lon"], la, lo) > 40]
+                    and cc.km(v["lat"], v["lon"], la, lo) > 40 and " " + n_ + " " not in locaux]
             if loin:
                 R.probleme("a_corriger", "Texte rédigé qui parle d'une autre ville", ou, f"l'accroche cite {loin[0]} et pas {v['nom']} : « {acc[:160]}… »")
             else:
@@ -310,6 +313,26 @@ def controler_fiche(R, v, d, P, index_noms):
     for chemin, t in textes(d):
         for nom, extrait in cc.textes_suspects(t):
             R.probleme("a_corriger", "Texte suspect dans les données", ou, f"{chemin} : {nom} — « {extrait} »")
+
+
+def noms_fiche(d, prof=0):
+    """Tous les noms de lieux, quartiers et sites de la fiche (champs « nom », listes de couples [nom, …])."""
+    out = []
+    if prof > 4:
+        return out
+    if isinstance(d, dict):
+        for k, x in d.items():
+            if k in ("nom", "quartier", "adresse") and isinstance(x, str):
+                out.append(x)
+            elif isinstance(x, (dict, list)):
+                out += noms_fiche(x, prof + 1)
+    elif isinstance(d, list):
+        for x in d[:400]:
+            if isinstance(x, list) and x and isinstance(x[0], str):
+                out.append(x[0])
+            elif isinstance(x, (dict, list)):
+                out += noms_fiche(x, prof + 1)
+    return out
 
 
 # ------------------------------------------------------------------ démo
@@ -334,6 +357,12 @@ def demo():
          "avis": {"accroche": "Grenoble, capitale des Alpes, séduit par ses montagnes, son téléphérique et ses bulles."},
          "voir": [{"nom": "Musée undefined", "type": "Musée"}]}
     controler_fiche(R, V[0], d, {"FR": {"monnaie": "EUR", "langues": ["français"]}}, {v["slug"]: v for v in V})
+    R2 = cc.Rapport("coherence", "démo nom local")
+    d2 = dict(d, voir=[{"nom": "Parc de Grenoble", "type": "Parc"}], avis={"accroche": "Testville et le parc de Grenoble, au bord de l'eau."})
+    controler_fiche(R2, V[0], d2, {"FR": {"monnaie": "EUR", "langues": ["français"]}}, {v["slug"]: v for v in V})
+    if any(p["categorie"] == "Texte rédigé qui parle d'une autre ville" for p in R2.problemes):
+        print("❌ nom local (lieu de la fiche) pris pour une autre ville"); sys.exit(1)
+    print("✅ nom local (lieu de la fiche) non signalé")
     attendus = ["Population nulle ou absente", "Population impossible", "Deux villes avec la même adresse de page", "Doublon probable",
                 "Fuseau horaire d'un autre continent", "Monnaie du pays fausse", "Distance à Paris fausse", "Climat : maximum sous le minimum",
                 "Climat : pluie impossible", "Climat : été du mauvais côté de l'année", "Météo passée impossible", "Distance d'un lieu fausse",

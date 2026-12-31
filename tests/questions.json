@@ -944,5 +944,25 @@
    "undefined",
    "Impossible"
   ]
+ },
+ {
+  "q": "pizza à Paris",
+  "contient": [
+   "Pizzerias|catégorie « pizzerias »",
+   "Paris"
+  ]
+ },
+ {
+  "q": "restaurant japonais à Lyon",
+  "contient": [
+   "Restaurants japonais|catégorie « restaurants japonais »"
+  ]
+ },
+ {
+  "q": "montrer l'adresse de mon hôtel au taxi à Tokyo",
+  "contient": [
+   "À montrer au chauffeur",
+   "この住所までお願いします"
+  ]
  }
 ]

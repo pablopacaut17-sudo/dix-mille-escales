@@ -21,6 +21,11 @@ on:
         default: ""
   push:
     branches: [main]
+    # 31/12/2026 : une poussée qui ne touche que le journal, la feuille de route ou les notes (data/*.md, README.md)
+    # ne relance plus la publication : elle annulait la publication en cours (9 annulations l'après-midi du 31/12).
+    paths-ignore:
+      - "data/*.md"
+      - "README.md"
 
 permissions:
   contents: write

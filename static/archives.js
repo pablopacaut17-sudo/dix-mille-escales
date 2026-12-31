@@ -115,6 +115,14 @@
     var nomPays = function (c) { try { return new Intl.DisplayNames(['fr'], { type: 'region' }).of(c); } catch (e) { return c; } };
     // 31/12/2026 (2e séance) : agglomérations (ONU), clé par ville « villes/<id> » vérifiée sur la branche archives
     l.push(['agglomerations', 'villes/' + g, 'Population de l’agglomération (ONU)', function (v) { return v && v.n ? '<p>' + (v.nom ? E(v.nom) + ' : ' : '') + '<b>' + Number(v.n).toLocaleString('fr-FR') + ' habitants</b> (Nations unies, World Urbanization Prospects, CC BY 3.0 IGO)</p>' : resume(v); }]);
+    // 31/12/2026 (3e séance) : chiffres des lieux (Wikidata : visiteurs, fréquentation, capacité), jusque-là par la page Archives
+    // seulement ; la clé « lieux » est la liste de tous les lieux (≈ 650 Ko compressés), filtrée ici sur la ville.
+    l.push(['chiffres', 'lieux', 'Chiffres des lieux (visiteurs, fréquentation, capacité)', function (v) {
+      var n_ = function (x) { return Number(x).toLocaleString('fr-FR'); };
+      var a = (Array.isArray(v) ? v : []).filter(function (x) { return x.s === d.slug; });
+      if (!a.length) return '<p>Aucun chiffre de lieu relevé pour cette ville ce jour-là.</p>';
+      return liste(a, function (x) { var m = x.m || {}; return '<b>' + E(x.t || '') + '</b> : ' + [m.vi ? n_(m.vi) + ' visiteurs' + (m.vi_an ? ' (' + m.vi_an + ')' : '') : '', m.fr ? n_(m.fr) + ' passages' + (m.fr_an ? ' (' + m.fr_an + ')' : '') : '', m.ca ? n_(m.ca) + ' places' : ''].filter(Boolean).join(', '); }, 20) + '<p class="note">Wikidata, CC0.</p>';
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     l.push(['visiteurs', 'pays/' + cc, 'D’où viennent les visiteurs du pays', function (v) { return v && v.origines ? '<p>Année ' + E(v.annee || '') + '</p>' + liste(v.origines, function (x) { return E(nomPays(x[0])) + ' : ' + String(x[1]).replace('.', ',') + ' %'; }) : resume(v); }]);
     if (d.phrases && d.phrases.langue) l.push(['langues', 'langues/' + d.phrases.langue, 'Mots utiles en ' + d.phrases.langue, function (v) { return liste(v && v.lignes, function (x) { return E(String(x).replace(/^▸\s*/, '')); }, 10); }]);

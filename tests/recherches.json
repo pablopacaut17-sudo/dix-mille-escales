@@ -14,6 +14,8 @@
  {"q": "plage", "contient": ["plage"]},
  {"q": "convertisseur", "contient": ["Convertisseur"]},
  {"q": "manger Londres", "contient": ["Londres › Où manger"]},
+ {"q": "pizza Lyon", "contient": ["Pizza à Lyon"]},
+ {"q": "ramen Paris", "contient": ["Ramen à Paris"]},
  {"q": "visa Japon", "contient": ["Japon › Visa"]},
  {"q": "Que faire à Prague en 2 jours ?", "contient": ["Réponse du guide", "Prague"]},
  {"q": "où manger à Lyon ?", "contient": ["Lyon › Où manger"]},

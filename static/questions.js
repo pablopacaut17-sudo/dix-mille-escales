@@ -41,7 +41,8 @@
   // un nom de mois seul n'est pris pour une ville qu'en dernier recours (après les autres villes et les pays), jamais devant
   // la ville de la page (trouverVille)
   var parMois = false;
-  var COURANTS = { change: 1, taux: 1, prix: 1, temps: 1, semaine: 1, hier: 1, demain: 1, avant: 1, apres: 1, centre: 1, plage: 1, ville: 1, gare: 1, port: 1, pont: 1, marche: 1, eglise: 1, musee: 1, parc: 1 };
+  var COURANTS = { change: 1, taux: 1, prix: 1, temps: 1, semaine: 1, hier: 1, demain: 1, avant: 1, apres: 1, centre: 1, plage: 1, ville: 1, gare: 1, port: 1, pont: 1, marche: 1, eglise: 1, musee: 1, parc: 1,
+    dire: 1, aller: 1, montrer: 1, emmener: 1, conduire: 1, adresse: 1, chauffeur: 1 };  // 31/12/2026 : « dire au taxi… » → Diré (Mali)
   function trouverVilleIndex(q) {  // parMois = vrai si la ville trouvée n'est qu'un nom de mois
     parMois = false;
     return trouverVilleIndex1(q, false) || trouverVilleIndex1(q, true);
@@ -539,7 +540,7 @@
     [/(nom francais|nom en francais|s appelait)/, 'noms'],
     // 31/12/2026 (2e séance) : agglomération, langue de la région, visiteurs du pays, mots utiles
     [/(agglomeration|aire urbaine)/, 'agglomerations'], [/(langues? des signes)/, 'langue_signes'], [/(mots utiles|phrases utiles)/, 'langues'],
-    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(visiteurs|touristes etrangers)/, 'visiteurs']
+    [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/(visiteurs|touristes etrangers)/, 'visiteurs']
   ];
   function archivesQ(q0) {
     var q = ' ' + norm(q0) + ' ', j = dateCitee(q), ev = /( evolution | historique | a change| ont change| changements? | archives? )/.test(q);
@@ -907,6 +908,59 @@
   /* Nouvelles rubriques voyageurs (15/12/2026, OpenStreetMap ODbL et Wikidata CC0) : « restaurant végétarien / vegan à X »,
      « hôtel acceptant les chiens à X », « parc à chiens à X », « dormir pas cher à X », « manger pas cher à X »,
      « parcs naturels régionaux / réserves naturelles près de X ». Données de la fiche, triées par distance. */
+  /* Carte « taxi » (31/12/2026, Regard du voyageur : voyageurs sourds ou malentendants, et tous ceux qui ne parlent pas la langue) :
+     « montrer l'adresse de mon hôtel au taxi », « dire au chauffeur d'aller à la gare » : une carte en gros caractères à montrer
+     au chauffeur (nom du lieu, adresse telle qu'écrite dans OpenStreetMap, donc dans la langue du pays, ville, coordonnées)
+     et une phrase toute faite dans la langue du pays. Rien à télécharger de plus. */
+  var TAXI_PH = { 'anglais': 'Please take me to this address.', 'espagnol': 'Por favor, lléveme a esta dirección.', 'catalan': 'Si us plau, porti’m a aquesta adreça.',
+    'italien': 'Mi porti a questo indirizzo, per favore.', 'allemand': 'Bitte bringen Sie mich zu dieser Adresse.', 'portugais': 'Por favor, leve-me a este endereço.',
+    'néerlandais': 'Breng me alstublieft naar dit adres.', 'japonais': 'この住所までお願いします。', 'chinois': '请带我去这个地址。', 'mandarin': '请带我去这个地址。',
+    'coréen': '이 주소로 가 주세요.', 'russe': 'Отвезите меня, пожалуйста, по этому адресу.', 'turc': 'Lütfen beni bu adrese götürün.', 'grec': 'Παρακαλώ, πηγαίνετέ με σε αυτή τη διεύθυνση.',
+    'arabe': 'من فضلك، خذني إلى هذا العنوان.', 'polonais': 'Proszę mnie zawieźć pod ten adres.', 'vietnamien': 'Làm ơn đưa tôi đến địa chỉ này.', 'hindi': 'कृपया मुझे इस पते पर ले चलिए।',
+    'thaï': 'กรุณาพาไปที่อยู่นี้', 'indonésien': 'Tolong antar saya ke alamat ini.', 'malais': 'Tolong bawa saya ke alamat ini.', 'tchèque': 'Odvezte mě prosím na tuto adresu.',
+    'hongrois': 'Kérem, vigyen el erre a címre.', 'roumain': 'Vă rog să mă duceți la această adresă.', 'suédois': 'Kan du köra mig till den här adressen, tack.', 'croate': 'Molim vas, odvezite me na ovu adresu.' };
+  function taxiQ(q, d, f) {
+    var n = ' ' + norm(q) + ' ';
+    if (!(/ (taxis?|chauffeurs?|vtc|uber|grab|bolt|tuk tuk|rickshaw) /.test(n) && / (adresse|montrer|dire|emmener|amener|conduire|aller|ecrire|carte|expliquer|comprendre) /.test(n))
+        || / (prix|tarifs?|combien|coute|pourboire|appeler|numero|telephone|station de taxi|ou prendre|arnaque) /.test(n)) return '';
+    var lg = (d.langues_ici && d.langues_ici.length ? d.langues_ici : d.langues || []).map(function (x) { return String(x).toLowerCase().replace(/ (de |d’|du ).*$/, ''); });
+    var ph = lg.map(function (x) { return TAXI_PH[x] ? [x, TAXI_PH[x]] : null; }).filter(Boolean)[0];
+    var ville = E(d.nom) + (d.nom_local ? ' (' + E(d.nom_local) + ')' : '') + ', ' + E(d.pays);
+    var carte = '<div class="q-taxi" style="border:2px solid currentColor;border-radius:12px;padding:14px;margin:8px 0;font-size:1.35em;line-height:1.35">'
+      + (ph && ph[0] !== 'français' ? '<p lang="' + ({ anglais: 'en', espagnol: 'es', italien: 'it', allemand: 'de', portugais: 'pt', japonais: 'ja', chinois: 'zh', mandarin: 'zh', 'coréen': 'ko', russe: 'ru', arabe: 'ar' }[ph[0]] || '') + '" style="margin:0 0 8px">' + E(ph[1]) + '</p>' : '')
+      + (f ? '<p style="margin:0"><b>' + E(f.nom_local || f.nom) + '</b>' + (f.nom_local && f.nom_local !== f.nom ? ' <small>(' + E(f.nom) + ')</small>' : '') + '</p>' + (f.adresse ? '<p style="margin:4px 0 0">' + E(f.adresse) + '</p>' : '') : '')
+      + '<p style="margin:4px 0 0">' + ville + '</p>'
+      + (f && f.lat != null ? '<p style="margin:6px 0 0;font-size:.7em">GPS : ' + f.lat + ', ' + f.lon + ' · <a href="https://www.openstreetmap.org/?mlat=' + f.lat + '&mlon=' + f.lon + '#map=18/' + f.lat + '/' + f.lon + '" target="_blank" rel="noopener">voir sur la carte</a></p>' : '')
+      + (f && f.telephone ? '<p style="margin:4px 0 0;font-size:.7em">☎ ' + E(f.telephone) + '</p>' : '') + '</div>';
+    return '<p>À montrer au chauffeur' + (ph && ph[0] !== 'français' ? ' (phrase en ' + E(ph[0]) + ')' : '') + ' : tournez l’écran vers lui, il n’y a rien à dire.</p>' + carte
+      + (f ? (f.adresse ? '' : '<p class="note">OpenStreetMap ne donne pas l’adresse de ce lieu : montrez aussi la carte (lien ci-dessus) ou le message de confirmation de votre réservation.</p>')
+        : '<p class="note">Donnez le nom du lieu (« montrer au taxi l’adresse de l’hôtel Avenida », « aller à la gare en taxi ») pour avoir son adresse sur la carte. Les adresses sont celles d’OpenStreetMap, écrites comme dans le pays.</p>')
+      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL) ; phrase traduite par le guide.</p>';
+  }
+  // Cuisine demandée (31/12/2026) : [nom affiché, motif cherché dans le champ « cuisine » des lieux (en français, robot_lieux.py)]
+  var CUI_Q = [
+    [/ (pizzas?|pizzerias?) /, 'Pizzerias', /pizza/], [/ (italiens?|italiennes?) /, 'Restaurants italiens', /italienne|pizza|pâtes/],
+    [/ (sushis?|sushi bars?) /, 'Restaurants de sushis', /sushi/], [/ (ramens?) /, 'Restaurants de ramen', /ramen|nouilles/], [/ (japonais|japonaises?) /, 'Restaurants japonais', /japonaise|sushi|ramen/],
+    [/ (chinois|chinoises?|dim sum) /, 'Restaurants chinois', /chinoise|dim sum/], [/ (indiens?|indiennes?|curry) /, 'Restaurants indiens', /indienne|curry/],
+    [/ (kebabs?|doner|durum) /, 'Kebabs', /kebab|turque/], [/ (burgers?|hamburgers?) /, 'Burgers', /burger/], [/ (crepes?|creperies?|galettes?) /, 'Crêperies', /crêpe|galette/],
+    [/ (tapas|espagnols?|espagnoles?|paella) /, 'Restaurants espagnols et bars à tapas', /espagnole|tapas/], [/ (mexicains?|mexicaines?|tacos|burritos?) /, 'Restaurants mexicains', /mexicaine|tacos|tex-mex/],
+    [/ (thais?|thailandais|thailandaises?) /, 'Restaurants thaïs', /thaïe/], [/ (vietnamiens?|vietnamiennes?|pho|bo bun) /, 'Restaurants vietnamiens', /vietnamienne/],
+    [/ (libanais|libanaises?|falafels?) /, 'Restaurants libanais', /libanaise|falafel|orientale/], [/ (coreens?|coreennes?|bibimbap) /, 'Restaurants coréens', /coréenne/],
+    [/ (marocains?|marocaines?|couscous|tajines?) /, 'Restaurants marocains', /marocaine|couscous/], [/ (grecs?|grecques?|gyros) /, 'Restaurants grecs', /grecque/],
+    [/ (portugais|portugaises?) /, 'Restaurants portugais', /portugaise/], [/ (fruits de mer|poissons?|huitres?) /, 'Restaurants de poisson et de fruits de mer', /fruits de mer|poisson/],
+    [/ (turcs?|turques?) /, 'Restaurants turcs', /turque|kebab/], [/ (africains?|africaines?|senegalais|ethiopiens?) /, 'Restaurants africains', /africaine|sénégalaise|éthiopienne/],
+    [/ (glaces? (italiennes?|artisanales?)|glaciers? (artisanal|italien)|marchands? de glaces?|manger une glace|une glace) /, 'Glaciers', /glaces/], [/ (grillades?|steak house|steakhouse|barbecue) /, 'Grillades et barbecue', /grillades|barbecue/]
+  ];
+  function cuisineQ(n) {
+    if (/ (vegan|vegetarien|halal|casher|kasher|sans gluten|enfants?|bebes?|chiens?|toilettes?) /.test(n)) return null;
+    // « pizza Lyon » (deux mots), « où manger une pizza », « restaurant italien », mais pas « tour de Pise » ni « italien » seul (langue)
+    var resto = / (restaurants?|restos?|manger|diner|dejeuner|ou trouver|meilleurs?|bons?|adresses?|cuisine|plats?|bars?|cafes?) /.test(n);
+    for (var i = 0; i < CUI_Q.length; i++) {
+      var c = CUI_Q[i];
+      if (c[0].test(n) && (resto || i === 0 || /^(Restaurants de sushis|Restaurants de ramen|Kebabs|Burgers|Crêperies)$/.test(c[1]) && !/ (recette|histoire|origine|parle|langue) /.test(n))) return [c[1], c[2]];
+    }
+    return null;
+  }
   function voyageursQ(q, d, f, L) {
     var n = ' ' + norm(q) + ' ';
     function m_(x) { return x < 1 ? Math.max(10, Math.round(x * 100) * 10) + ' m' : virg(Math.round(x * 10) / 10) + ' km'; }
@@ -923,6 +977,16 @@
       if (!le.length) return 'Aucun' + (rubE === 'dormir' ? ' hébergement' : rubE === 'manger' ? ' restaurant ni café' : 'e adresse') + ' ' + aV(d.nom) + ' n’est encore signalé' + (rubE ? '' : 'e') + ' avec une table à langer, des chaises hautes ou un coin enfants dans OpenStreetMap (champs « changing_table », « highchair » et « kids_area », collectés depuis le 29 décembre 2026 : la fiche se complète au fil des passages des robots). Beaucoup d’établissements en ont sans que ce soit renseigné : demandez en réservant. Pour les sorties, essayez « que faire avec des enfants ' + aV(d.nom) + ' ».' + lien(d);
       return (rubE === 'dormir' ? 'Hébergements' : rubE === 'manger' ? 'Restaurants et cafés' : 'Adresses') + ' pratiques avec des enfants ' + aV(d.nom) + ' (' + cpt(le.length, 'adresse signalée', 'adresses signalées') + '), les plus proches ' + de + ' :'
         + liste(proches(le).slice(0, 10), function (x) { return ligne(x, x.enfants); }) + src;
+    }
+    // 31/12/2026 (feuille de route, Plats) : « pizza à Lyon », « restaurant japonais à Paris », « ramen Paris » : restaurants de la
+    // fiche filtrés par leur cuisine OpenStreetMap (champ « cuisine », traduit par robot_lieux.py), les plus proches d'abord.
+    var cuiQ = cuisineQ(n);
+    if (cuiQ && !/ (horaires?|ouverts?|ferme|telephone|adresse de|prix|coute|combien|histoire|recette|origine) /.test(n)) {
+      var lc = (L || []).filter(function (x) { return x.lat != null && x.cuisine && (x.rubrique === 'manger' || /^(Restaurant|Restauration rapide|Café|Glacier)$/.test(x.type)) && cuiQ[1].test(x.cuisine.toLowerCase()); });
+      if (!lc.length) return 'Aucune adresse ' + aV(d.nom) + ' n’est encore signalée dans la catégorie « ' + cuiQ[0].toLowerCase() + ' » dans OpenStreetMap (champ « cuisine »). Beaucoup d’adresses n’indiquent pas leur cuisine : voyez la liste complète de la fiche.' + lien(d, 'manger', 'Où manger');
+      proches(lc);
+      return cuiQ[0] + ' ' + aV(d.nom) + ' (' + cpt(lc.length, 'adresse signalée', 'adresses signalées') + '), les plus proches ' + de + ' :'
+        + liste(lc.slice(0, 10), function (x) { return ligne(x, 'cuisine ' + x.cuisine); }) + src + lien(d, 'manger', 'Toutes les adresses pour manger');
     }
     // Végétariens et végans
     if (/ (vegan|vegans|vegane|veganes|vegetalien|vegetaliens|vegetarien|vegetarienne|vegetariens|vegetariennes|veggie|sans viande) /.test(n)) {
@@ -1789,6 +1853,8 @@
             if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var tx = taxiQ(q, d, f);  // carte à montrer au chauffeur de taxi (31/12/2026)
+            if (tx) { rep.innerHTML = tete + tx + boutonIA(q, d, 1) + '</div>'; return; }
             var ov = ouvertQ(q, d, L, f);
             if (ov) { rep.innerHTML = tete + ov + boutonIA(q, d, 1) + '</div>'; return; }
             var rk = rayonQ(q);
