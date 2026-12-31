@@ -111,6 +111,8 @@ DATAtourisme, baignade, liens, avis (une seule clé « villes »), visiteurs par
 31/12/2026 (3e séance) : chiffres des lieux (clé « lieux », filtrée sur la ville) lisibles sur la fiche et par la boîte ; histoire
 (h<NN>/<Qid>) et notoriété (lieux/<Qid>) d'un lieu nommé lisibles par la boîte ; restent par la page Archives seulement : DATAtourisme,
 baignade, liens, avis (une seule clé « villes »), visiteurs par région NUTS.
+31/12/2026 (4e séance) : eaux de baignade (clé « sites », filtrée à 10 km de la ville) lisibles sur la fiche des villes françaises et
+par la boîte ; restent par la page Archives seulement : DATAtourisme, liens, avis (une seule clé « villes », vide), visiteurs par région NUTS.
 
 ## Place
 

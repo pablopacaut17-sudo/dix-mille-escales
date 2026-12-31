@@ -2,6 +2,13 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 31 décembre 2026 (4e séance, 19 h 15-20 h 10)
+- Publication : le passage de 16 h 22 UTC a fini avec succès vers 18 h 25 UTC (groupe base 1 h 27, publier ≈ 33 min) ; aucune poussée de code pendant la génération pour ne pas l'annuler. Rapport du robot : tout fonctionne (1 échec réparé tout seul).
+- Contrôles : 0 🔴 ; 1 🟠 Explorateur (Nairobi, « Dormir », débordement de 219 px : grille de cartes de lieux sans min-width → min(300px,100%) et overflow-wrap pour toutes les fiches). Issue 98 (langue des signes à Lyon) : donnée relevée par le groupe base (153 pays) et publiée à 18 h 25 UTC.
+- Archives : qualité des eaux de baignade (France) lisible à une date passée (archives.js, filtre à 10 km comme la fiche, testé sous Node sur l'archive réelle : Biarritz → 15 sites, Grande Plage, Côte des Basques…) et par la boîte (ARCH_Q).
+- Regard du voyageur : « Voyager avec un traitement médical » (questions.js medicQ) : ordonnance, boîte d'origine, liquides en cabine, certificat Schengen (art. 75) dans l'espace Schengen, sinon ambassade et OICS ; lien vers la fiche officielle du pays. 3 questions ajoutées au testeur. Idée nouvelle : décalage horaire et jet-lag.
+- Questions : 0 signalement, 0 réponse à vérifier, 0 sans réponse ; aucune issue « Question ». Rédaction toujours arrêtée (crédits API, Pablo seul).
+
 ## 31 décembre 2026 (3e séance « Amélioration », 16 h 25-17 h 20 heure de Paris)
 - **Pannes et contrôles** : publication en marche (poussée de 15 h 19 UTC en cours de publication ; passage de 13 h 54 UTC : groupe base dans la météo à 15 h 21, langue_signes pas encore enregistrée) ; rapport du robot du 31/12 : Dix Mille Escales 87 passages, 0 échec. Robot testeur (issue 98) : 3 questions ajoutées par la 2e séance (agglomération de Lyon à une date passée, évolution de la langue à Barcelone, langue des signes à Lyon) car le site en ligne n'était pas encore republié ; essayées ici sur une copie locale (Tokyo) : les 2 premières répondent depuis les archives, la 3e attend le groupe base.
 - **Publication annulée par les poussées** (9 annulations l'après-midi du 31/12) : robots.yml ne relance plus la publication pour une poussée qui ne touche que data/*.md ou README.md (paths-ignore) ; journal et feuille de route peuvent être poussés sans rien annuler.

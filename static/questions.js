@@ -940,6 +940,25 @@
       b.textContent = b.classList.contains('q-garder') ? '✅ Gardée dans Mon carnet' : '✅ Gardée dans Mon carnet'; b.disabled = true;
     } catch (e) { b.textContent = 'Impossible de garder la carte sur cet appareil'; }
   });
+  /* 31/12/2026 (4e séance, Regard du voyageur « Voyager avec un traitement médical ») : « puis-je emporter mes médicaments
+     au Japon ? », « voyager avec de l'insuline à Rome ». Aucune source ouverte ne donne les règles de chaque pays : règles
+     générales sûres + certificat Schengen (art. 75 de la convention d'application) dans l'espace Schengen + renvoi vers la
+     fiche officielle du pays. 0 octet de données. */
+  var SCHENGEN = ' AT BE BG HR CZ DK EE FI FR DE GR HU IS IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH ';
+  function medicQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/(medicaments?|medocs?|traitement (medical|medicamenteux)|ordonnances?|insuline|seringues?|stupefiants?|psychotropes?|anti ?douleurs?|somniferes?|codeine|tramadol|ritaline|methylphenidate)/.test(q)) return null;
+    if (/(pharmacie|ouvert|ou acheter|prix|horaires?)/.test(q) && !/(emporter|apporter|passer|douane|avion|valise|bagage|autoris|interdit|voyager avec|ramener)/.test(q)) return null;
+    var sch = SCHENGEN.indexOf(' ' + (d.cc || '') + ' ') >= 0, fr = d.cc === 'FR';
+    var fd = d.conseils && d.conseils.fd ? 'https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/' + d.conseils.fd + '/' : 'https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/';
+    return '<p>Voyager avec un traitement médical ' + aV(d.nom) + ' (' + E(d.pays) + ') :</p><ul>'
+      + '<li>Gardez les médicaments <b>dans leur boîte d’origine</b>, en bagage cabine, avec <b>l’ordonnance</b> (de préférence avec le nom de la molécule, car les noms de marque changent d’un pays à l’autre), en quantité adaptée à la durée du séjour.</li>'
+      + '<li>Les médicaments liquides nécessaires pendant le vol échappent à la limite des 100 ml en cabine, sur présentation d’un justificatif ; pour l’insuline, les stylos et les seringues, emportez un certificat médical (en anglais si possible).</li>'
+      + (fr ? '<li>Vous êtes déjà en France : pas de formalité pour un traitement personnel venant d’un autre pays de l’espace Schengen, hors stupéfiants et psychotropes (voir ci-dessous).</li>' : '')
+      + (sch ? '<li><b>Espace Schengen</b> : pour un médicament classé <b>stupéfiant ou psychotrope</b> (certains antidouleurs, traitements du TDAH, de substitution…), demandez un <b>certificat Schengen</b> (article 75 de la convention d’application de l’accord de Schengen), rempli par le médecin qui prescrit et visé par l’autorité de santé du pays de départ (en France, l’agence régionale de santé) ; il couvre au plus 30 jours de traitement.</li>'
+        : '<li><b>Hors espace Schengen</b>, chaque pays a ses règles : certains limitent ou interdisent des médicaments courants en France (codéine, tramadol, somnifères, stimulants du TDAH…) ou demandent une autorisation avant l’arrivée. Interrogez l’<b>ambassade du pays</b> avant de partir ; l’Organe international de contrôle des stupéfiants (OICS, Nations unies) publie aussi les règles déclarées par chaque pays.</li>')
+      + '</ul><p>Règles de santé et d’entrée du pays : <a href="' + E(fd) + '" rel="noopener" target="_blank">Conseils aux voyageurs du ministère des Affaires étrangères</a> (rubrique « Santé »), qui font foi.' + lien(d, 'formalites', 'Formalités sur la fiche') + '</p>';
+  }
   function taxiQ(q, d, f) {
     var n = ' ' + norm(q) + ' ';
     if (!(/ (taxis?|chauffeurs?|vtc|uber|grab|bolt|tuk tuk|rickshaw) /.test(n) && / (adresse|montrer|dire|emmener|amener|conduire|aller|ecrire|carte|expliquer|comprendre) /.test(n))
@@ -1913,6 +1932,8 @@
             if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var mq = medicQ(q, d);  // voyager avec un traitement médical (31/12/2026, 4e séance)
+            if (mq) { rep.innerHTML = tete + mq + boutonIA(q, d, 1) + '</div>'; return; }
             var tx = taxiQ(q, d, f);  // carte à montrer au chauffeur de taxi (31/12/2026)
             if (tx) { rep.innerHTML = tete + tx + boutonIA(q, d, 1) + '</div>'; return; }
             var ov = ouvertQ(q, d, L, f);
