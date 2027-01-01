@@ -207,6 +207,7 @@
     // 01/01/2027 (3e séance) : « nouvel an chinois Pékin », « Têt Hanoï » → la boîte (date de l'année et usages)
     if (vc && !question && / (nouvel an (chinois|lunaire|vietnamien|coreen)|fete du printemps|tet|seollal|imlek) /.test(t)) rub.unshift({ t: 'question', q: 'nouvel an lunaire à ' + vc.n, label: '🧧 Nouvel An lunaire à ' + vc.n, sub: vc.p + ' · date et usages pour le voyageur' });
     if (vc && !question && / (ramadan|ramadhan|ramazan|iftar|aid el fitr) /.test(t)) rub.unshift({ t: 'question', q: 'ramadan à ' + vc.n, label: '🌙 Ramadan à ' + vc.n, sub: vc.p + ' · dates et usages pour le voyageur' });
+    if (vc && !question && / (shabbat|chabbat|sabbat) /.test(t)) rub.unshift({ t: 'question', q: 'shabbat à ' + vc.n, label: '🕯️ Shabbat à ' + vc.n, sub: vc.p + ' · transports et commerces' });  // 01/01/2027 (3e séance)
     if (vc && !question && / (week ?ends?|jours? de repos|repos hebdomadaire) /.test(t)) rub.unshift({ t: 'question', q: 'quels jours est le week-end à ' + vc.n + ' ?', label: '📅 Week-end à ' + vc.n, sub: vc.p + ' · jours de repos du pays' });
     if (vc && !question && / (consignes?|bagages?|casiers?|valises?|luggage) /.test(t)) rub.unshift({ t: 'question', q: 'consigne à bagages à ' + vc.n, label: '🧳 Consignes à bagages à ' + vc.n, sub: vc.p + ' · les plus proches du centre' });
     add('Aller directement à', rub);
