@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2027-01-01T08:12:40Z",
+ "date": "2027-01-01T15:58:08Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "londres-gb",
-  "paris-fr",
-  "wollongong-au",
-  "red-hill-au",
-  "zumarraga-es",
-  "douala-cm",
-  "adelaide-au",
-  "stockholm-se",
-  "jiaxing-cn",
-  "santa-marta-co",
-  "kamloops-ca",
-  "pal-lahara-in"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "townsville-au",
+  "kawambwa-zm",
+  "melbourne-au",
+  "maua-br",
+  "ciudad-juarez-mx",
+  "lafiagi-ng",
+  "copenhague-dk",
+  "kangra-in",
+  "urumqi-cn",
+  "vargem-br"
  ],
  "problemes": [],
  "corrige": [],

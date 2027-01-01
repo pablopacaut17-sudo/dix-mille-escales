@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 01/01/2027 08:12 UTC
+# Questions-réponses par ville — 01/01/2027 15:58 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, wollongong-au, red-hill-au, zumarraga-es, douala-cm, adelaide-au, stockholm-se, jiaxing-cn, santa-marta-co, kamloops-ca, pal-lahara-in
+Villes contrôlées : kyoto-jp, lisbonne-pt, townsville-au, kawambwa-zm, melbourne-au, maua-br, ciudad-juarez-mx, lafiagi-ng, copenhague-dk, kangra-in, urumqi-cn, vargem-br
 
 ✅ Aucun problème trouvé.
 
