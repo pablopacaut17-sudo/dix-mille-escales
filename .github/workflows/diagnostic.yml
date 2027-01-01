@@ -109,6 +109,9 @@ jobs:
             curl -s -m 60 -D - -H "Origin: https://pablopacaut17-sudo.github.io" "https://data.education.gouv.fr/api/explore/$v/catalog/datasets/fr-en-calendrier-scolaire/records?limit=3&where=annee_scolaire%3D%222026-2027%22" | head -c 3000 >> diag/vacances.txt || true
             echo >> diag/vacances.txt
           done
+          echo "== groupé" >> diag/vacances.txt
+          curl -s -m 60 -G "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-calendrier-scolaire/records" --data-urlencode 'select=description,zones,start_date,end_date,annee_scolaire' --data-urlencode 'group_by=description,zones,start_date,end_date,annee_scolaire' --data-urlencode 'where=annee_scolaire in ("2026-2027","2027-2028") and zones in ("Zone A","Zone B","Zone C")' --data-urlencode 'order_by=start_date' --data-urlencode 'limit=100' >> diag/vacances.txt || true
+          echo >> diag/vacances.txt
           curl -s -m 60 -o diag/zoneA.ics https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-A.ics || true
           head -c 1500 diag/zoneA.ics >> diag/vacances.txt || true
           cat diag/vacances.txt
