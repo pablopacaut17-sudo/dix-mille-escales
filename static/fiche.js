@@ -317,6 +317,9 @@
         + (d.transports.reseaux && d.transports.reseaux.length ? '<p>Réseaux et exploitants : ' + E(d.transports.reseaux.join(', ')) + '.</p>' : '')
         + '<p class="note">D’après OpenStreetMap. Pour comparer avion, train, bus et voiture : <a href="' + root + 'trajets/#de=' + d.slug + '">comparateur de trajets</a>.</p>');
     }
+    if (d.trains_nuit && d.trains_nuit.length) h += sec('trains-nuit', 'Trains de nuit', '<p class="lead">' + d.trains_nuit.length + ' ligne' + (d.trains_nuit.length > 1 ? 's' : '') + ' de train de nuit passe' + (d.trains_nuit.length > 1 ? 'nt' : '') + ' par ' + E(d.nom) + ' :</p><ul>'
+      + d.trains_nuit.map(function (x) { return '<li><b>' + E(x.from || '?') + ' → ' + E(x.to || '?') + '</b>' + (x.name ? ' · ' + E(x.name) : '') + (x.operator ? ' (' + E(x.operator) + ')' : '') + '</li>'; }).join('')
+      + '</ul><p class="note">D’après OpenStreetMap (ODbL). Jours de circulation et réservation : site de l’exploitant.</p>');  // 01/01/2027
     // Santé et urgences
     if ((d.urgences && d.urgences.length) || (d.sante && d.sante.length) || (d.representations && d.representations.length)) {
       var TR = { embassy: 'Ambassade', consulate: 'Consulat', consulate_general: 'Consulat général', honorary_consul: 'Consul honoraire' };

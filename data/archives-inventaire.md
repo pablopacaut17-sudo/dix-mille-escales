@@ -116,6 +116,10 @@ agenda des offices de tourisme) lisibles sur la fiche des villes françaises et 
 visiteurs par région NUTS 2 (clé « regions/<code> ») lisibles aussi sur la fiche et par la boîte (« touristes étrangers dans la région de Lyon le
 28 décembre ») ; restent par la page Archives seulement : liens (1 million de clés, par adresse web), avis (une seule clé « villes », vide).
 
+01/01/2027 : état des liens (clé par adresse web) lisible par la boîte pour un lieu nommé (« le site du Louvre marchait-il le 30 décembre ? ») ;
+plus aucune donnée lisible seulement par la page Archives (avis : clé « villes » toujours vide). Nouvelle donnée : trains de nuit
+(robot_osm, clés « nuit:<relation> » de transports/osm-N.json) archivés par le thème transports_villes ; lecture à une date passée à ajouter.
+
 ## Place
 
 - 29/12/2026 : dépôt 2,83 Go, branche archives 609 Mo (journal de l'archiveur) ; à ≈ 3,4 Mo par jour, le seuil de 3,3 Go

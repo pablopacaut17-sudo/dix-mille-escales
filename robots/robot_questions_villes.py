@@ -137,7 +137,7 @@ def verifier(R, v, d, pays, cle, q, rep, portee, mois):
             R.probleme("grave", "Réponse fausse : distance depuis Paris", ou, f"à vol d'oiseau ≈ {vrai:,.0f} km, réponse {kms[:3]} → « {r[:140]} »".replace(",", " "))
     if cle in ("demi", "voir", "depuis-hotel", "pres") and VIDE.search(r[:200]):
         R.probleme("a_corriger", "Réponse vide ou évasive", ou, f"« {q} » → « {r[:160]} »")
-    if cle == "budget" and not re.search(r"€|euro|\d", r):
+    if cle == "budget" and not re.search(r"€|euro|\d|ne publie pas de niveau des prix", r):
         R.probleme("a_corriger", "Budget sans montant", ou, f"« {r[:160]} »")
     if cle == "quand" and not any(m_ in r.lower() for m_ in MOIS):
         R.probleme("a_surveiller", "« Quand partir » sans mois", ou, f"« {r[:160]} »")

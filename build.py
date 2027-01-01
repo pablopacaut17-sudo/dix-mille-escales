@@ -11,7 +11,7 @@ Lit les données (data/) produites par les robots et fabrique le site complet da
   python3 build.py --limite 50      # seulement les 50 premières villes (test rapide)
 Variable facultative : SITE_URL (ex. https://dixmilleescales.fr) pour le plan du site.
 """
-import argparse, gzip, html, json, math, os, re, shutil, sys
+import argparse, gzip, html, json, math, os, re, shutil, sys, unicodedata
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote as quote_url
 
@@ -154,6 +154,58 @@ def horaires_fr(h):
     for k, v in JOURS.items():
         h = h.replace(k, v)
     return h.replace(";", " ; ").replace(",", ", ")
+
+
+def _n_gare(t):
+    t = unicodedata.normalize("NFKD", str(t or "").lower())
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", "".join(ch for ch in t if not unicodedata.combining(ch))).split())
+
+
+GENERIQUES_GARE = {"saint", "sainte", "san", "santa", "sankt", "st", "bad", "gare", "station", "new", "nord", "sud", "est", "ouest",
+                   "la", "le", "les", "el", "los", "las", "port", "porto", "villa", "ville", "mont", "val", "bahnhof", "central"}
+
+
+def index_trains_nuit(trains):
+    """Trains de nuit (OpenStreetMap, 01/01/2027) rangés par nom de gare de départ ou d'arrivée : « Paris Est » → paris,
+    paris est ; « Wien Hbf » → wien, wien hbf. Une ville les retrouve par son nom français ou local."""
+    ix = {}
+    for ident, x in trains.items():
+        for cle in ("from", "to"):
+            mots = _n_gare(x.get(cle)).split()
+            for n in range(1, min(3, len(mots)) + 1):
+                ix.setdefault(" ".join(mots[:n]), set()).add(ident)
+    return ix
+
+
+def trains_nuit_ville(v, ctx):
+    ix = ctx.get("nuit_index") or {}
+    if not ix:
+        return []
+    ids = set()
+    for nom in {_n_gare(v.get("nom")), _n_gare(v.get("nom_local"))}:
+        if len(nom) >= 3 and nom not in GENERIQUES_GARE and (ctx.get("nuit_nom", {}).get(nom, (v.get("id"),))[0] == v.get("id")):
+            ids |= ix.get(nom, set())
+    res = []
+    for i in sorted(ids):
+        x = ctx["trains_nuit"][i]
+        res.append({k: x[k] for k in ("name", "from", "to", "operator") if x.get(k)})
+    vus, out = set(), []
+    for x in sorted(res, key=lambda y: (y.get("from", ""), y.get("to", ""))):
+        k = (x.get("from"), x.get("to"), x.get("name"))
+        if k not in vus:
+            vus.add(k); out.append(x)
+    return out[:12]
+
+
+def sans_gabarit(t):
+    """Modèles Wikivoyage laissés dans le texte (« {{Tableau des destinations | Aeroflot… », contrôle Cohérence du
+    01/01/2027) : modèles complets retirés, modèle ouvert coupé jusqu'à la fin de sa ligne, accolades seules retirées."""
+    if "{{" not in t and "}}" not in t:
+        return t
+    for _ in range(3):
+        t = re.sub(r"\{\{[^{}]*\}\}", "", t)
+    t = re.sub(r"\{\{[^\n]*", "", t).replace("}}", "")
+    return re.sub(r"[ \t]+\n", "\n", re.sub(r"[ \t]{2,}", " ", t)).strip()
 
 
 def texte_html(t, ouvert=3):
@@ -2392,7 +2444,8 @@ def page_ville(v, ctx):
     guide_en = {}
     if guide.get("langue") and guide["langue"] != "fr":  # petites villes : guide Wikivoyage en anglais (08/12/2026)
         guide_en, guide = guide, {}
-    gs = guide.get("sections", {})
+    gs = {k: (dict(x, texte=sans_gabarit(x["texte"])) if isinstance(x, dict) and isinstance(x.get("texte"), str) else x)
+          for k, x in (guide.get("sections") or {}).items()}  # « {{Tableau des destinations » (Almaty, 01/01/2027)
     # Introduction de l'article Wikivoyage : collectée par robot_guides mais jamais affichée (audit « toute donnée
     # lisible », 08/12/2026) : placée en tête de « Comprendre », ou seule sous ce titre, sauf si le texte la reprend déjà
     intro_g = " ".join((guide.get("intro") or "").split())
@@ -2804,6 +2857,11 @@ def page_ville(v, ctx):
                      + "".join(f'<tr><td>{E(x.split(":", 1)[0].strip())}</td><td><b>{E(x.split(":", 1)[1].strip())}</b></td></tr>' if ":" in x else f'<tr><td colspan="2">{E(x)}</td></tr>' for x in lg["lignes"][:20])
                      + f'</tbody></table></div><p class="note">D’après le <a href="{E(lg["url"])}" rel="noopener" target="_blank">{E(lg["titre"])}</a> de Wikivoyage (licence CC BY-SA), qui en contient bien plus.</p></section>')
     tr = ctx["transports"].get(v["id"])
+    tnuit = trains_nuit_ville(v, ctx)
+    if tnuit:  # 01/01/2027 : trains de nuit au départ ou à l'arrivée (OpenStreetMap)
+        corps.append(f'<section class="block" id="trains-nuit"><h2>Trains de nuit</h2><p class="lead">{len(tnuit)} ligne{"s" if len(tnuit) > 1 else ""} de train de nuit passe{"nt" if len(tnuit) > 1 else ""} par {E(v["nom"])} :</p><ul>'
+                     + "".join(f'<li><b>{E(x.get("from", "?"))} → {E(x.get("to", "?"))}</b>' + (f' · {E(x["name"])}' if x.get("name") else "") + (f' ({E(x["operator"])})' if x.get("operator") else "") + '</li>' for x in tnuit)
+                     + '</ul><p class="note">D’après OpenStreetMap (ODbL). Jours de circulation et réservation : site de l’exploitant.</p></section>')
     if tr and tr.get("lignes"):
         NOMS_MODES = [("metro", "métro"), ("tram", "tram"), ("bus", "bus"), ("train", "train"), ("ferry", "ferry")]
         parts = [f'<b>{nombre(tr["lignes"][m])}</b> ligne{"s" if tr["lignes"][m] > 1 else ""} de {n}' for m, n in NOMS_MODES if tr["lignes"].get(m)]
@@ -3022,6 +3080,8 @@ def page_ville(v, ctx):
         donnees["urgences"] = ctx["urgences"][v["pays"]]
     if tr and tr.get("lignes"):
         donnees["transports"] = tr
+    if tnuit:
+        donnees["trains_nuit"] = tnuit
     if av_ville.get("ville"):
         donnees["avis_ville"] = av_ville["ville"][:10]
     if lg:
@@ -3770,13 +3830,23 @@ def main():
     ctx["celebres"] = {}
     ctx["reseaux"] = (lire("reseaux.json", {}) or {}).get("villes", {})
     ctx["datatourisme"] = (lire_gz("datatourisme.json.gz") or {}).get("villes", {})
-    ctx["transports"] = {}
+    ctx["transports"], ctx["trains_nuit"] = {}, {}
     dtr = os.path.join(DONNEES, "transports")
     if os.path.isdir(dtr):
         for fn in os.listdir(dtr):
             if fn.endswith(".json"):
                 for k, x in (lire(f"transports/{fn}") or {}).items():
-                    ctx["transports"][int(k)] = x
+                    if k.startswith("nuit:"):
+                        ctx["trains_nuit"][k[5:]] = x  # trains de nuit (robot_osm, 01/01/2027)
+                    elif k.isdigit():
+                        ctx["transports"][int(k)] = x
+    ctx["nuit_index"] = index_trains_nuit(ctx["trains_nuit"])
+    # homonymes (Vienne en Isère / Vienne en Autriche, « to=Vienne ») : seule la ville la plus peuplée d'un nom reçoit ses trains
+    ctx["nuit_nom"] = {}
+    for v_ in villes if ctx["nuit_index"] else []:
+        for nom_ in {_n_gare(v_.get("nom")), _n_gare(v_.get("nom_local"))}:
+            if nom_ in ctx["nuit_index"] and (v_.get("population") or 0) > ctx["nuit_nom"].get(nom_, (0, 0))[1]:
+                ctx["nuit_nom"][nom_] = (v_["id"], v_.get("population") or 0)
     ctx["conseils"] = {}
     dcv = os.path.join(DONNEES, "conseils")
     if os.path.isdir(dcv):

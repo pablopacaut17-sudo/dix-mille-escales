@@ -14,11 +14,11 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: "vitesse, horsligne, verif, relecture, langues, regions, signes (plusieurs séparés par des virgules)"
+        description: "vitesse, horsligne, verif, relecture, langues, regions, signes, sonde (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
       villes:
-        description: "relecture : villes à relire (slugs séparés par des virgules, vide = les 10 villes)"
+        description: "relecture ou sonde : villes (slugs séparés par des virgules, vide = les 10 villes / Cornebarrieu et Lisbonne)"
         required: false
         default: ""
 
@@ -94,6 +94,12 @@ jobs:
           echo >> diag/signes.txt
           python3 -c "import json;d=json.load(open('diag/langue_signes.json'))['pays'];print(len(d),'pays');[print(k,[x['nom'] for x in d[k]]) for k in ('FR','US','GB','JP','BE','CH','CA','ES','DE','BR','IN','CN')]" >> diag/signes.txt 2>&1 || true
           cat diag/signes.txt
+      - name: "01/01/2027 : sonde des fiches (débordement onglet par onglet, sections présentes), robots/sonde_pages.py"
+        if: contains(inputs.quoi, 'sonde')
+        run: |
+          mkdir -p diag
+          python3 robots/sonde_pages.py "${{ inputs.villes || 'cornebarrieu-fr,lisbonne-pt' }}" > diag/sonde.txt 2>&1 || true
+          cat diag/sonde.txt
       - name: Dossier du résultat
         run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)

@@ -62,6 +62,15 @@ JS_ETAT = """() => {
       if (r.right > W + 2 && r.width > 0 && vis(e) && !e.closest('.og-tabs,.table-scroll,pre,.maplibregl-map,[style*="overflow"]') && !dansBande(e))
         deb.push(e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : '') + ' (' + Math.round(r.right) + ' px' + (e.children.length ? '' : ' « ' + (e.textContent || '').trim().slice(0, 30) + ' »') + ')');
     });
+    // 01/01/2027 (Cornebarrieu, « ? ») : aucun coupable hors bandes → on nomme quand même les plus larges, avec leur parent
+    if (!deb.length) document.querySelectorAll('body *').forEach(e => {
+      const r = e.getBoundingClientRect();
+      if (r.right > W + 2 && r.width > 0 && vis(e) && !/fixed|sticky/.test(getComputedStyle(e).position)) {
+        const p = e.parentElement, nom = x => x ? x.tagName.toLowerCase() + (x.id ? '#' + x.id : '') + (x.className && typeof x.className === 'string' ? '.' + x.className.split(' ')[0] : '') : '';
+        deb.push(nom(e) + ' dans ' + nom(p) + ' (' + Math.round(r.right) + ' px, ' + getComputedStyle(e).position + (e.children.length ? '' : ' « ' + (e.textContent || '').trim().slice(0, 30) + ' »') + ')');
+      }
+    });
+    if (!deb.length) deb.push('aucun élément visible : pseudo-élément ou marge négative (largeur ' + document.documentElement.scrollWidth + ' px)');
   }
   return {texte: document.body ? document.body.innerText : '', vides, charge: charge.slice(0, 5), deborde: document.documentElement.scrollWidth - W, deb: deb.slice(-4),
           titre: (document.querySelector('h1') || {innerText: ''}).innerText};

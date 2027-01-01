@@ -677,7 +677,7 @@
     if (!/(ferie|jours? off|pont )/.test(q)) return null;
     var an = q.match(/ (?:en|annee|de) (19\d\d|20\d\d) /), j = dateCitee(q, 1);
     if (j && / (19|20)\d\d /.test(q)) return { jour: j, an: j.slice(0, 4) };
-    if (an && +an[1] !== new Date().getFullYear()) return { an: an[1] };
+    if (an) return { an: an[1] }; /* 01/01/2027 : l'année en cours aussi (la liste « prochains » n'en donnait que 6) */
     return null;
   }
   function feriesPasses(x, d) {
@@ -1419,7 +1419,9 @@
         + 'Source : prix-carburants.gouv.fr (Licence Ouverte 2.0).' + lien(d, 'carburants', 'Voir la fiche');
     }
     if (a(/(combien|prix|cout|coute|cher|budget|argent)/) && !a(/(habitant|km|kilometre|temps de vol|heure)/)) {
-      if (!d.cout) return manque(d, 'les prix');
+      if (!d.cout) return 'La Banque mondiale ne publie pas de niveau des prix pour ' + E(d.pays || d.nom) + ' : le guide ne peut pas estimer un budget fiable pour ' + E(d.nom) + '.'
+        + (d.monnaie || d.devise ? ' On y paie en <b>' + E(d.monnaie || d.devise) + '</b>' + (d.taux ? ' (1 € ≈ ' + virg(Math.round(d.taux * 100) / 100) + ' ' + E(d.devise) + ', Banque centrale européenne)' : '') + '.' : '')
+        + ' Comptez plutôt sur les prix affichés par les hébergements et restaurants de la fiche.' + lien(d);  /* Nouméa, 01/01/2027 : territoire absent des données Banque mondiale */
       var pr = d.cout.prix;
       return aV(d.nom, 1) + ', les prix sont en moyenne à <b>' + Math.round(d.cout.indice * 100) + ' %</b> de ceux de la France. Estimations par personne :'
         + liste(Object.keys(pr), function (k) { return E(k.charAt(0).toUpperCase() + k.slice(1)) + ' : ≈ ' + virg(pr[k]) + ' €'; })
@@ -1529,6 +1531,16 @@
     if (a(/ (air|pollution)/)) return d.air ? 'Qualité de l’air ' + aV(d.nom) + ' : <b>' + E(d.air.qualite) + '</b> (indice européen ' + d.air.indice + ', particules fines ' + d.air.pm25 + ' µg/m³).' : manque(d, 'la qualité de l’air');
     if (a(/(lever|coucher|duree du jour|longueur du jour|nuit polaire|soleil de minuit)/) || (a(/soleil/) && !a(/heures? de soleil|ensoleill/))) return soleil(d, m);
     if (a(/(ferie|fete nationale|jours? off)/)) return d.feries ? 'Prochains jours fériés (' + E(d.pays) + ') :' + liste(d.feries, function (f) { return '<b>' + E(f.date) + '</b> : ' + E(f.nom); }) : manque(d, 'les jours fériés');
+    // 01/01/2027 (Regard du voyageur : voyager en train de nuit) : lignes de nuit OpenStreetMap (robot_osm.py, build.py trains_nuit)
+    if (a(/(trains? de nuit|trains? couchettes?|trains?-couchettes?|night ?trains?|nightjet|euronight|wagons?-lits?|sleeper)/)) {
+      var tn = d.trains_nuit || [], qn_ = ' ' + norm(q) + ' ';
+      if (!tn.length) return 'Aucune ligne de train de nuit n’est encore connue au départ ou à l’arrivée ' + aV(d.nom) + ' dans OpenStreetMap (le relevé se complète chaque semaine, région par région).' + lien(d, 'transports-communs', 'Voir les transports');
+      var cible = tn.filter(function (x) { return (norm((x.from || '') + ' ' + (x.to || '') + ' ' + (x.name || '')).split(' ')).some(function (m) { return m.length > 3 && qn_.indexOf(' ' + m + ' ') >= 0 && norm(d.nom).indexOf(m) < 0; }); });
+      var l_ = cible.length ? cible : tn;
+      return (cible.length ? 'Train' + (cible.length > 1 ? 's' : '') + ' de nuit correspondant à votre trajet ' : 'Trains de nuit ') + 'passant par <b>' + E(d.nom) + '</b> :'
+        + liste(l_, function (x) { return '<b>' + E(x.from || '?') + ' → ' + E(x.to || '?') + '</b>' + (x.name ? ' · ' + E(x.name) : '') + (x.operator ? ' (' + E(x.operator) + ')' : ''); })
+        + 'D’après OpenStreetMap (ODbL) ; jours de circulation et réservation : site de l’exploitant.' + lien(d, 'trains-nuit', 'Voir les trains de nuit');
+    }
     if (a(/(dormir|hotel|loger|logement|hebergement|auberge|nuit )/)) return d.dormir ? 'Où dormir ' + aV(d.nom) + ' (' + cpt(d.nb_dormir, 'adresse recensée', 'adresses recensées') + ') :' + liste(d.dormir, function (x) { return '<b>' + E(x.nom) + '</b>, ' + E(x.type.toLowerCase()) + (x.adresse ? ', ' + E(x.adresse) : ''); }) + lien(d, 'dormir', 'Voir toutes les adresses') : manque(d, 'les hébergements');
     if (a(/(manger|restaurant|resto|boire| bar |cafe|gastronom|specialit|plat |cuisine)/)) {
       var g = a(/(specialit|plat |gastronom|cuisine locale)/) && d.gastronomie ? '<p>' + E(d.gastronomie) + '</p>' : '';
@@ -1947,6 +1959,25 @@
                 }) : A.valeur(th, cle, jour0).then(function (r) {
                   if (r.valeur === undefined) return '<p>' + E(f.nom) + ' : pas encore archivé au ' + dateLongue(jour0) + ' (archives depuis le ' + dateFr(r.depuis) + ').</p>';
                   return '<p><b>' + E(f.nom) + '</b> au ' + dateLongue(jour0) + ' (relevé du ' + dateFr(r.jour) + ') : ' + (noto ? aff(r.valeur) + '.</p>' : '</p>' + aff(r.valeur));
+                })).then(fin, function () { fin('<p>Archives indisponibles pour le moment.</p>'); });
+              });
+              return;
+            }
+            // 01/01/2027 (archives de tout, dernière donnée lisible seulement par la page Archives) : état du site web d'un lieu
+            // nommé, relevé par le robot Liens cassés (thème « liens », une clé par adresse web) : « le site du Louvre marchait-il le 20 décembre ? »
+            if (f && f.site && /^https?:/.test(f.site) && / (site|sites|lien|page web|site web|site internet) /.test(nq) && / (marche|marchait|fonctionne|fonctionnait|en ligne|mort|casse|accessible|verifie|etat|evolution|historique) /.test(nq)) {
+              var jour1 = jl || new Date().toISOString().slice(0, 10), u0 = f.site;
+              rep.innerHTML = tete + '<p>Lecture des archives des liens…</p></div>';
+              chargerArchives(function (A) {
+                var fin = function (h) { rep.innerHTML = tete + h + '<p class="note">Archives du guide (robot Liens cassés : un lien n’est déclaré mort qu’après deux échecs nets à un jour d’écart ; les refus d’accès ne comptent pas). <a href="' + root + 'archives/">Toutes les archives</a></p>' + boutonIA(q, d, 1) + '</div>'; };
+                if (!A) return fin('<p>Archives indisponibles pour le moment.</p>');
+                var etat = function (v) { var ok = /^[23]\d\d$/.test(String(v[1])), mort = (v[2] || 0) >= 2; return mort ? '<b>hors service</b> (' + E(v[1]) + ', ' + v[2] + ' échecs de suite)' : ok ? '<b>en ligne</b> (réponse ' + E(v[1]) + ')' : (v[2] ? 'en échec une fois (' + E(v[1]) + '), à confirmer' : 'sans réponse nette (' + E(v[1]) + ', accès refusé aux robots : souvent normal)'); };
+                (evl && !jl ? A.evolution('liens', u0, 10).then(function (ev) {
+                  if (!ev.liste.length) return '<p>Aucun changement archivé pour le site de ' + E(f.nom) + ' (archives depuis le ' + dateFr(ev.depuis) + ').</p>';
+                  return '<p>Site de <b>' + E(f.nom) + '</b> (' + E(u0) + ') : ' + ev.liste.length + ' relevé(s).</p><ul>' + ev.liste.map(function (e) { return '<li>' + dateFr(e.jour) + ' : ' + (e.retire ? 'plus suivi' : 'testé le ' + dateFr(e.valeur[0]) + ', ' + etat(e.valeur)) + '</li>'; }).join('') + '</ul>';
+                }) : A.valeur('liens', u0, jour1).then(function (r) {
+                  if (r.valeur === undefined) return '<p>Le site de ' + E(f.nom) + ' n’est pas encore archivé au ' + dateLongue(jour1) + ' (archives depuis le ' + dateFr(r.depuis) + ').</p>';
+                  return '<p>Site de <b>' + E(f.nom) + '</b> (<a href="' + E(u0) + '" target="_blank" rel="noopener nofollow">' + E(u0.replace(/^https?:\/\/(www\.)?/, '').slice(0, 60)) + '</a>) au ' + dateLongue(jour1) + ' : dernier test le ' + dateFr(r.valeur[0]) + ', ' + etat(r.valeur) + '.</p>';
                 })).then(fin, function () { fin('<p>Archives indisponibles pour le moment.</p>'); });
               });
               return;

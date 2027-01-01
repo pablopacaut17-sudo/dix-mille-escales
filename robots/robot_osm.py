@@ -17,7 +17,7 @@ Données : © contributeurs OpenStreetMap, licence ODbL ; fichiers fournis par G
   python3 robots/robot_osm.py --part 0 --parts 4
   python3 robots/robot_osm.py --fichier test.osm.pbf     # test sur un fichier local
 """
-import argparse, gzip, json, math, os, shutil, subprocess, sys, time, urllib.request, zlib
+import argparse, gzip, json, math, os, re, shutil, subprocess, sys, time, urllib.request, zlib
 from datetime import datetime, timedelta
 import commun as c
 import robot_lieux as L
@@ -206,11 +206,29 @@ class Grille:
                     yield v
 
 
+NUIT = re.compile(r"night|nuit|nacht|notte|nocturn|\bnatt(?:åg|tåg|tog)|nočn|nocn|nocny|sleeper|couchette|\bEN\s?\d|euronight|nightjet|schlaf|liegewagen|ночн", re.I)
+
+
+def train_de_nuit(t):
+    """Trains de nuit (01/01/2027, Regard du voyageur « Voyager en train de nuit ») : route=train avec service=night,
+    ou nom / marque de train de nuit (Nightjet, EuroNight, Intercités de nuit, Caledonian Sleeper…)."""
+    if t.get("route") != "train":
+        return None
+    txt = " ".join(t.get(k, "") for k in ("name", "brand", "service", "ref"))
+    if t.get("service") != "night" and not NUIT.search(txt):
+        return None
+    x = {k: t[k][:80] for k in ("name", "ref", "from", "to", "operator", "brand") if t.get(k)}
+    return x if (x.get("from") and x.get("to")) or x.get("name") else None
+
+
 def transports(points, grille, accu_t):
     """Lignes de transport en commun : comptées pour chaque ville dont le cercle urbain contient le centre de la ligne."""
     for typ, ident, lat, lon, t in points:
         if typ != "relation" or t.get("route") not in MODES:
             continue
+        tn = train_de_nuit(t)
+        if tn:
+            accu_t.setdefault("_nuit", {})[str(ident)] = tn
         for v in grille.proches(lat, lon, 15):
             if dist(v["lat"], v["lon"], lat, lon) <= max(v["_r"], 5):
                 x = accu_t.setdefault(v["id"], {"lignes": {}, "reseaux": {}})
@@ -421,6 +439,8 @@ def main():
         c.ecrire(f"diplomatie/osm-{a.part}.json", list(diplo.values()), compact=True)
         if accu_t:
             anc_t = c.lire(f"transports/osm-{a.part}.json", {}) or {}
+            for ident, x in accu_t.pop("_nuit", {}).items():
+                anc_t["nuit:" + ident] = x  # trains de nuit : une clé par ligne (archivée comme les autres par l'archiveur)
             for vid, x in accu_t.items():
                 anc_t[str(vid)] = {"lignes": {m: len(s_) for m, s_ in x["lignes"].items()},
                                    "reseaux": [n for n, _ in sorted(x["reseaux"].items(), key=lambda y: -y[1])[:5]]}
