@@ -1,35 +1,35 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-31T17:29:16Z",
+ "date": "2026-12-31T23:51:53Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 4,
-  "boutons touchés": 252,
+  "sections repliables ouvertes": 0,
+  "boutons touchés": 253,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 106,
+  "onglets cliqués": 110,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "imperatriz-br",
-  "nairobi-ke",
-  "calipatria-us",
-  "perth-au",
-  "mado-gashi-ke",
-  "zawiya-ly",
-  "rutchenkivskyi-ua",
-  "ankang-cn"
+  "logan-city-au",
+  "cornebarrieu-fr",
+  "adelaide-au",
+  "enoggera-au",
+  "columbia-us",
+  "bemowo-pl",
+  "suzhou-cn-1793743",
+  "la-dolorita-ve"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
    "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Nairobi (Kenya, grande) [téléphone]",
-   "detail": "onglet « Dormir » : la page dépasse de 219 px : div.m (593 px), div.i (593 px « Church Road 71 »), div.i (593 px « Horaires : lun-dim 07:00-20:00 »), div.i (593 px)"
+   "ou": "Cornebarrieu (France, petite) [téléphone]",
+   "detail": "onglet « Plus » : la page dépasse de 131 px : ?"
   },
   {
    "gravite": "a_surveiller",
