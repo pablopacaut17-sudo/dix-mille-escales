@@ -30,6 +30,8 @@ on:
       # du testeur : les pousser n'annule plus la publication en cours (4 annulations le matin du 01/01).
       - "tests/**"
       - ".github/workflows/diagnostic.yml"
+      - ".github/workflows/relance-auto.yml"
+      - ".github/workflows/battement.yml"
       - "robots/sonde_pages.py"
       - "robots/verif_en_ligne.py"
       - "robots/mesure_vitesse.py"

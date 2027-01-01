@@ -1629,6 +1629,23 @@
       if (!d.alentours) return manque(d, 'les sites des alentours') + (d.proches ? ' Villes voisines du guide : ' + d.proches.map(function (p) { return E(p.nom) + ' (' + p.km + ' km)'; }).join(', ') + '.' : '');
       return 'À visiter autour ' + deV(d.nom) + ' :' + liste(d.alentours, function (x) { return '<b>' + E(x.nom) + '</b>, ' + E(x.type.toLowerCase()) + ', ' + virg(x.km) + ' km ' + E(x.direction) + (x.patrimoine_mondial ? ' (patrimoine mondial)' : ''); }) + lien(d, 'alentours', 'Voir toutes les excursions');
     }
+    // 01/01/2027 (3e séance, idée « Saison touristique et affluence ») : « Venise est-elle bondée en août ? », « quand y a-t-il
+    // le moins de touristes à Rome ? » : mois de plus forte curiosité (lectures Wikipédia, déjà dans la fiche) et grandes vacances
+    // de l'hémisphère ; réponse honnête : un indice, pas un comptage de visiteurs. 0 octet.
+    if (a(/(bondee?s?|affluence|foule|beaucoup de (monde|touristes)|moins de (monde|touristes)|peu de touristes|haute saison|basse saison|hors saison|periode creuse|eviter (la foule|les touristes)|envahie? (de|par) (touristes|monde)|surtourisme)/)) {
+      var MQa = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+      var sudA = d.lat != null && d.lat < 0, vac = sudA ? [11, 0] : [6, 7], pic = (d.popularite && d.popularite.pic) || [];
+      var forts = pic.concat(vac.filter(function (i) { return pic.indexOf(i) < 0; }));
+      var creux = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].filter(function (i) { return forts.indexOf(i) < 0 && forts.indexOf((i + 11) % 12) < 0 && forts.indexOf((i + 1) % 12) < 0 && i !== 11 && (sudA || i !== 0); });
+      var dit = m > -1 ? (forts.indexOf(m) >= 0 ? '<b>' + MQa[m] + '</b> fait partie des mois les plus demandés : attendez-vous à du monde et à des prix plus élevés.' : '<b>' + MQa[m] + '</b> n’est pas un mois de pointe d’après ces indices : en principe moins de monde qu’en haute saison.') + ' ' : '';
+      return dit + 'Indices d’affluence ' + deV(d.nom) + ' : '
+        + (pic.length ? 'on s’intéresse le plus à la ville en <b>' + pic.map(function (i) { return MQa[i]; }).join(', ') + '</b> (lectures de l’article Wikipédia, Wikimedia CC0) ; ' : '')
+        + 'les grandes vacances de l’hémisphère ' + (sudA ? 'sud tombent en décembre-janvier' : 'nord tombent en juillet-août') + ', avec aussi Noël et le Nouvel An.'
+        + (creux.length ? ' Mois sans doute plus calmes : ' + creux.slice(0, 4).map(function (i) { return MQa[i]; }).join(', ') + ' (à croiser avec la météo).' : '')
+        + ' Pour éviter la foule sur place : visitez les sites célèbres à l’ouverture ou en fin de journée, et en semaine plutôt que le week-end.'
+        + '<p class="note">Indice calculé par Dix Mille Escales, pas un comptage des visiteurs ; les fêtes et salons locaux peuvent remplir la ville à d’autres dates (voir « fêtes ' + aV(d.nom) + ' »).</p>'
+        + lien(d, 'quand-partir', 'Voir le climat mois par mois');
+    }
     // « Quel temps en été à Rome ? » : le climat de la saison, pas les prévisions de la semaine (chasseur d'erreurs, 01/12/2026)
     var sai = q.match(/ (en |l )(ete|hiver|printemps|automne) /);
     if (sai && m < 0 && d.climat) {

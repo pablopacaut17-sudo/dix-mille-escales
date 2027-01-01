@@ -31,3 +31,20 @@ jobs:
             echo "Relance : $nom ($id)"
             gh api -X POST "repos/$REPO/actions/runs/$id/rerun-failed-jobs" >/dev/null 2>&1 || echo "  (relance impossible)"
           done < /tmp/echecs.txt
+      # 01/01/2027 : une publication annulée sans passage plus récent (le 01/01, passage de 6 h 35 UTC annulé à 6 h 48 en pleine
+      # génération, sans nouvelle poussée) laissait le site sans republication jusqu'au passage suivant : on la relance une fois.
+      - name: Relancer une publication annulée restée sans suite
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh api "repos/$REPO/actions/workflows/robots.yml/runs?per_page=5" \
+            --jq '.workflow_runs[] | "\(.status) \(.conclusion) \(.updated_at) \(.event)"' > /tmp/pub.txt || exit 0
+          cat /tmp/pub.txt
+          if grep -qE '^(in_progress|queued|waiting|pending) ' /tmp/pub.txt; then echo "Un passage est en cours : rien à faire."; exit 0; fi
+          read -r st concl maj ev < /tmp/pub.txt || exit 0
+          if [ "$concl" != "cancelled" ]; then echo "Dernier passage : $concl."; exit 0; fi
+          age=$(( $(date -u +%s) - $(date -u -d "$maj" +%s) ))
+          if [ "$age" -lt 1200 ]; then echo "Annulation récente ($age s) : on attend."; exit 0; fi
+          echo "Dernier passage annulé il y a $age s sans suite : relance de la publication."
+          gh api -X POST "repos/$REPO/actions/workflows/robots.yml/dispatches" -f ref=main -f 'inputs[groupes]=publier' || echo "  (relance impossible)"
