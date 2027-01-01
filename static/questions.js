@@ -1494,13 +1494,13 @@
     var pmTxt = function () {
       var l = [];
       if (pmQ.numerique) l.push('<b>' + Math.round(pmQ.numerique[0]) + ' %</b> des adultes du pays' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' ont payé ou reçu de l’argent par carte, téléphone ou virement dans l’année (' + E(pmQ.numerique[1]) + ')');
-      if (pmQ.carte) l.push('<b>' + Math.round(pmQ.carte[0]) + ' %</b> ont payé un achat avec une carte de débit ou de crédit (' + E(pmQ.carte[1]) + ')');
+      if (pmQ.carte) l.push('<b>' + Math.round(pmQ.carte[0]) + ' %</b> ont payé en magasin par carte ou téléphone (' + E(pmQ.carte[1]) + ')');
       if (pmQ.compte) l.push(Math.round(pmQ.compte[0]) + ' % ont un compte en banque ou de monnaie mobile (' + E(pmQ.compte[1]) + ')');
-      if (pmQ.atm) l.push(nb(Math.round(pmQ.atm[0])) + ' distributeurs de billets pour 100 000 adultes (' + E(pmQ.atm[1]) + ' ; en France ≈ 85)');
+      if (pmQ.atm) l.push(nb(Math.round(pmQ.atm[0])) + ' distributeurs de billets pour 100 000 adultes (' + E(pmQ.atm[1]) + (pmQ.fr && pmQ.fr.atm ? ' ; en France : ' + nb(Math.round(pmQ.fr.atm[0])) : '') + ')');
       return l.length ? liste(l, function (x) { return x; }) + '<p class="note">Source : Banque mondiale, enquête Global Findex et FMI (Financial Access Survey), CC BY 4.0 ; chiffres du pays entier, les villes paient en général plus par carte que les campagnes.</p>' : '';
     };
     if (/ (faut il (avoir |prendre |emporter )?(des |du )?(especes|liquide|cash|argent liquide)|especes ou (la )?carte|carte ou (des )?especes|payer (par |en |avec )(la |une |ma |les )?cartes?|paiements? (par |en )cartes?|cartes? (bancaires?|bleues?|de credit|visa|mastercard) (est elle |sont elles |est |sont )?(acceptees?|passent|passe|marchent|marche)|accepte(nt)? (t on |t il |t elle |t ils )?(la |les )?cartes?|paie t on (par |en )cartes?|payer sans contact|sans contact) /.test(n)) {
-      var pct_ = pmQ.carte ? Math.min(pmQ.carte[0] + 20, pmQ.numerique ? pmQ.numerique[0] : 100) : (pmQ.numerique ? pmQ.numerique[0] : null);  // les achats par carte comptent d'abord (Japon : 98 % de paiements numériques, 68 % d'achats par carte)
+      var pct_ = pmQ.carte ? Math.min(pmQ.carte[0] + 15, pmQ.numerique ? pmQ.numerique[0] : 100) : (pmQ.numerique ? pmQ.numerique[0] : null);  // les achats par carte comptent d'abord (Japon : 98 % de paiements numériques, 68 % d'achats par carte)
       var avis_ = pct_ == null ? 'Nous n’avons pas de chiffre pour ce pays : prévoyez un peu d’espèces en plus de la carte.'
         : pct_ >= 90 ? 'La carte (et le paiement par téléphone) est la règle presque partout : gardez seulement un peu d’espèces pour les petits commerces, marchés, pourboires et toilettes payantes.'
         : pct_ >= 65 ? 'La carte passe dans la plupart des commerces des villes, mais les espèces restent courantes : prévoyez-en pour les marchés, petits restaurants, taxis et transports.'
@@ -1516,7 +1516,7 @@
       var dt = ((bch ? d.bureaux_change : d.distributeurs) || []).filter(function (x) { return x.lat != null; });
       var quoi_ = bch ? ['bureau de change', 'recensé', 'recensés', 'Bureaux de change'] : ['distributeur de billets', 'recensé', 'recensés', 'Distributeurs de billets'];
       var cons_ = (d.devise && d.devise !== 'EUR' ? ' Monnaie : ' + E(d.monnaie || d.devise) + '.' : '') + ' Conseil : préférez un distributeur d’une banque (à l’intérieur ou près d’une agence) à ceux des boutiques de souvenirs, refusez la « conversion dynamique » (payer dans votre monnaie) et évitez les bureaux de change des aéroports, souvent plus chers.';
-      if (pmQ.atm && !bch) cons_ += ' Dans le pays, on compte ' + nb(Math.round(pmQ.atm[0])) + ' distributeurs pour 100 000 adultes (FMI via la Banque mondiale, ' + E(pmQ.atm[1]) + ' ; en France ≈ 85).';
+      if (pmQ.atm && !bch) cons_ += ' Dans le pays, on compte ' + nb(Math.round(pmQ.atm[0])) + ' distributeurs pour 100 000 adultes (FMI via la Banque mondiale, ' + E(pmQ.atm[1]) + (pmQ.fr && pmQ.fr.atm ? ' ; en France : ' + nb(Math.round(pmQ.fr.atm[0])) : '') + ').';
       if (!dt.length) return 'Aucun ' + quoi_[0] + ' n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (le relevé se complète chaque semaine, ville par ville).' + cons_ + lien(d);
       dt.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
       dt.sort(function (a, b) { return a._d - b._d; });

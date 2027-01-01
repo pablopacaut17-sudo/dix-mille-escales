@@ -143,7 +143,7 @@
     // 01/01/2027 (23 h 15) : espèces ou carte (robot_paiements.py, Banque mondiale), clé « pays/<CC> »
     l.push(['paiements', 'pays/' + cc, 'Espèces ou carte : paiements par carte et distributeurs du pays (Banque mondiale)', function (v) {
       if (!v) return '';
-      var L_ = { numerique: 'paiement par carte, téléphone ou virement', carte: 'achat par carte', compte: 'compte en banque ou mobile', atm: 'distributeurs pour 100 000 adultes' };
+      var L_ = { numerique: 'paiement par carte, téléphone ou virement', carte: 'achats en magasin par carte ou téléphone', compte: 'compte en banque ou mobile', atm: 'distributeurs pour 100 000 adultes' };
       return '<ul>' + Object.keys(L_).filter(function (k) { return v[k]; }).map(function (k) { return '<li>' + L_[k] + ' : <b>' + String(v[k][0]).replace('.', ',') + (k === 'atm' ? '' : ' %') + '</b> (' + E(v[k][1]) + ')</li>'; }).join('') + '</ul><p class="note">Banque mondiale (Global Findex, FMI), CC BY 4.0.</p>';
     }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026

@@ -4,7 +4,7 @@ Robot Paiements (01/01/2027, « Regard du voyageur » : « Espèces ou carte ban
 comment on paie, d'après la Banque mondiale (licence CC BY 4.0) :
   - « numerique » : part des adultes (15 ans et plus) qui ont fait ou reçu un paiement numérique (carte, téléphone,
     virement) dans l'année (enquête Global Findex, un relevé tous les 3 ou 4 ans : 2011, 2014, 2017, 2021, 2024…) ;
-  - « carte » : part des adultes qui ont payé un achat avec une carte de débit ou de crédit (Global Findex) ;
+  - « carte » : part des adultes qui ont payé un achat en magasin par carte ou téléphone (Global Findex, fin25e2) ;
   - « compte » : part des adultes qui ont un compte en banque ou de monnaie mobile (Global Findex, aussi dans les WDI) ;
   - « atm » : nombre de distributeurs de billets pour 100 000 adultes (FMI, Financial Access Survey, dans les WDI).
 Les codes des indicateurs Global Findex (source 28 de l'API) sont retrouvés par leur nom à chaque passage (ils changent
@@ -25,10 +25,12 @@ import commun as c
 
 API = "https://api.worldbank.org/v2"
 RELECTURE_JOURS = 30
+ANNEE_MIN = "2014"  # chiffre plus ancien écarté
 # clé -> (source de l'API, code connu ou None, motif du nom à chercher parmi les indicateurs de la source)
 INDICATEURS = {
     "numerique": (28, None, r"^made or received a digital payment"),
-    "carte": (28, None, r"^used a (debit or credit card|credit or debit card|debit card or credit card)"),
+    # 01/01/2027 (diagnostic depuis GitHub) : « fin25e2 » (Findex 2025) ; à défaut « fin3 » (carte ou téléphone, tout paiement)
+    "carte": (28, None, [r"^used (a )?mobile phone or card to pay for (an )?in-?store purchase", r"^used a card or mobile phone to make payments"]),
     "compte": (2, "FX.OWN.TOTL.ZS", None),
     "atm": (2, "FB.ATM.TOTL.P5", None),
 }
@@ -44,19 +46,32 @@ def lire_json(url, timeout=180):
         return None
 
 
-def trouver_code(source, motif):
-    """Code de l'indicateur de la source dont le nom commence par le motif, pour le total des 15 ans et plus."""
-    rep = lire_json(f"{API}/sources/{source}/indicators?format=json&per_page=5000")
+_LISTES = {}
+
+
+def trouver_code(source, motifs):
+    """Code de l'indicateur de la source dont le nom commence par le premier motif qui trouve, total des 15 ans et plus."""
+    if source not in _LISTES:
+        _LISTES[source] = lire_json(f"{API}/sources/{source}/indicators?format=json&per_page=5000")
+    rep = _LISTES[source]
     if not (isinstance(rep, list) and len(rep) > 1 and rep[1]):
         return None, None
+    for motif in ([motifs] if isinstance(motifs, str) else motifs):
+        code, nom = _choisir(rep[1], motif)
+        if code:
+            return code, nom
+    return None, None
+
+
+def _choisir(liste, motif):
     cand = []
-    for x in rep[1]:
+    for x in liste:
         nom = (x.get("name") or "").strip()
         n = nom.lower()
-        if not re.search(motif, n) or "age 15+" not in n:
+        if not re.search(motif, n) or "% age 15+" not in n:
             continue
         # le total des adultes seulement : pas « , female », « , poorest 40% », « older adults », « rural »…
-        if re.search(r"(female|male|poorest|richest|young|older|primary|secondary|tertiary|rural|urban|in labor|out of labor|income)", n):
+        if re.search(r", (women|men)\b", n) or re.search(r"(female|male|poorest|richest|young|older|primary|secondary|tertiary|rural|urban|in labor|out of labor|income)", n):
             continue
         cand.append((len(nom), nom, x.get("id")))
     if not cand:
@@ -80,6 +95,8 @@ def serie(source, code):
             # les agrégats (« 1W », « ZH », « EU »…) n'ont pas de code ISO3 de pays ou ont un chiffre dans le code
             if v is None or len(pays) != 2 or not pays.isalpha() or len(cc3) != 3 or pays in ("EU", "XK") and cc3 != "XKX":
                 continue
+            if an[:4] < ANNEE_MIN:  # 01/01/2027 : distributeurs des États-Unis de 2009 au diagnostic : trop ancien pour un voyageur
+                continue
             if pays not in res or an > res[pays][1]:
                 res[pays] = [round(float(v), 1), an[:4]]
         if res:
@@ -99,7 +116,7 @@ def main():
         c.journal("paiements", "ok", pays=len(doc["pays"]), informations=0, mode="réel", note="relus il y a moins de 30 jours")
         return
     if a.demo:
-        pays = {"JP": {"numerique": [97.9, "2021"], "carte": [68.4, "2021"], "compte": [98.4, "2021"], "atm": [112.4, "2022"]},
+        pays = {"JP": {"numerique": [97.9, "2021"], "carte": [71.3, "2024"], "compte": [98.4, "2021"], "atm": [112.4, "2022"]},
                 "FR": {"numerique": [98.5, "2021"], "carte": [86.0, "2021"], "compte": [99.0, "2021"], "atm": [85.3, "2022"]},
                 "PT": {"numerique": [91.9, "2021"], "carte": [70.2, "2021"], "compte": [93.2, "2021"], "atm": [158.0, "2022"]},
                 "IN": {"numerique": [35.2, "2021"], "carte": [5.8, "2021"], "compte": [77.5, "2021"], "atm": [20.9, "2022"]}}

@@ -598,7 +598,7 @@ def paiements_txt(pm):
     if pm.get("numerique"):
         p.append(f'paiement par carte, téléphone ou virement : <b>{round(pm["numerique"][0])} %</b> des adultes ({E(pm["numerique"][1])})')
     if pm.get("carte"):
-        p.append(f'achat par carte : {round(pm["carte"][0])} %')
+        p.append(f'achats en magasin par carte ou téléphone : {round(pm["carte"][0])} %')
     if pm.get("atm"):
         p.append(f'{nombre(round(pm["atm"][0]))} distributeurs pour 100 000 adultes')
     return maj(" · ".join(p))
@@ -3025,7 +3025,8 @@ def page_ville(v, ctx):
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
                "langues_ici": ctx.get("langues_regions", {}).get(str(v["id"]), []),
                "signes": [x["nom"] for x in ctx.get("langue_signes", {}).get(v["pays"], [])],
-               **({"paiements": ctx["paiements"][v["pays"]]} if ctx.get("paiements", {}).get(v["pays"]) else {}),
+               **({"paiements": {**ctx["paiements"][v["pays"]], **({"fr": ctx["paiements"]["FR"]} if v["pays"] != "FR" and ctx["paiements"].get("FR") else {})}}
+                  if ctx.get("paiements", {}).get(v["pays"]) else {}),
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
