@@ -1164,6 +1164,7 @@
      (marchés, spécialités à rapporter), liquides en cabine, météo du départ ; assemblé depuis la fiche, 0 octet de données. */
   function dernierJourQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
+    if (/ (plu|pleuvoir|pleut|neige|neige|temps|meteo|fait il|faisait il) /.test(q) && !/ (je pars|on part|nous partons|avant (mon|notre|le) (depart|vol|avion|train)) /.test(q)) return '';  // « a-t-il plu ces derniers jours à Lyon ? » = archives météo (testeur, 01/01/2027, 19 h 15)
     if (!/ (dernier jour|derniere journee|derniers jours|jour du depart|avant (mon|notre|le) (depart|vol|avion|train)|je pars (demain|ce soir|aujourd hui|dans [a-z0-9]+ (heures?|h))|on part (demain|ce soir|aujourd hui)|nous partons (demain|ce soir)|depart (demain|ce soir)|mon vol est (a|ce soir|demain)|j ai rendu (la|ma) chambre|apres avoir rendu (la|ma) chambre|check out|checkout) /.test(q) || !d.nom) return '';
     var h = '<p><b>Dernier jour ' + aV(d.nom) + '</b> : pour partir sans stress.</p><ul>';
     var dem = new Date(Date.now() + 864e5).toISOString().slice(0, 10), m = (d.meteo || []).filter(function (x) { return x && x.date === dem; })[0];
