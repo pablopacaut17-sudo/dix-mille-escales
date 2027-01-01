@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 01/01/2027 18:11 UTC
+# Questions-réponses par ville — 01/01/2027 22:44 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : londres-gb, paris-fr, sennar-sd, edens-landing-au, hamilton-nz, katito-ke, bacabal-br, belorechensk-ru, montreal-ca, sydney-au, antananarivo-mg, sadhaura-in
+Villes contrôlées : prague-cz, rome-it, westchester-us, mexico-mx, kasese-ug, sengkurong-bn, tlalnepantla-mx, fortaleza-br, perth-au, ibarra-ec, dallas-au, wellington-nz
 
-## 🟠 À corriger (1)
-
-### Météo sans température (1)
-- **Montréal (Canada, grande)** : « Quel temps fait-il à Montréal en décembre ? » → « Montréal · Canada Avec le temps · Boulangerie Adresse : Boulevard Monk 5960, H4E 3H6 Horaires (OpenStreetMap, à vérifier) : mer.-ven. 8 h-17 h, sam.-dim. 9 h-17 »
+✅ Aucun problème trouvé.
 
 ## Notes
 
