@@ -121,6 +121,8 @@ plus aucune donnée lisible seulement par la page Archives (avis : clé « ville
 (robot_osm, clés « nuit:<relation> » de transports/osm-N.json) archivés par le thème transports_villes ; lecture à une date passée
 faite le 01/01/2027 (2e séance) : fiche (« Voir à une date passée », un choix par ligne) et boîte (« trains de nuit au départ de Vienne le 30 décembre ? »).
 
+01/01/2027 (4e séance) : journal des lieux (nouveaux lieux, horaires, fermetures) lisible aussi par la boîte (« qu'est-ce qui a changé à Lyon ? », « les horaires du musée X ont-ils changé ? »), 30 changements par ville dans les données.
+
 ## Place
 
 - 29/12/2026 : dépôt 2,83 Go, branche archives 609 Mo (journal de l'archiveur) ; à ≈ 3,4 Mo par jour, le seuil de 3,3 Go
