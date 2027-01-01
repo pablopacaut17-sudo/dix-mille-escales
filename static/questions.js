@@ -1036,6 +1036,26 @@
       + '<p>Jours fériés exacts de l’année : demandez « jours fériés ' + aV(d.nom) + ' en ' + an + ' ».</p>'
       + '<p class="note">Dates habituelles de ces fêtes (les jours fériés officiels peuvent être déplacés d’une année à l’autre) ; conseils résumés par Dix Mille Escales, à titre indicatif.</p>';
   }
+  /* 01/01/2027 (Regard du voyageur, « Fêtes qui changent le voyage », 2e partie) : Holi et Diwali suivent le calendrier lunaire
+     indien, qu'aucun navigateur ne calcule : petite table d'années VÉRIFIÉES sur la liste officielle des jours fériés du
+     gouvernement indien (DoPT, O.M. F. No. 12/2/2023-JCA du 16/07/2026, annexe I, Delhi). Ajouter une année seulement après
+     vérification sur la liste officielle de cette année-là ; sinon, réponse sans date. 0 octet de données. */
+  var FETES_INDE = { 2027: { holi: [3, 23], holika: [3, 22], diwali: [10, 29], naraka: [10, 28] } };
+  function indeQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ', holi = / (holi|fete des couleurs) /.test(q), diw = / (diwali|deepavali|divali|dipavali|fete des lumieres (en inde|indienne|a )) /.test(q);
+    if (!holi && !diw) return '';
+    if (diw && / fete des lumieres /.test(q) && / lyon /.test(q)) return '';
+    var ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear(), T = FETES_INDE[an];
+    var dt = function (m) { return new Date(Date.UTC(an, m[0] - 1, m[1])).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).replace(/ 1 /, ' 1er '); };
+    var ici = d.cc === 'IN' ? 'À ' + E(d.nom) + ' et dans toute l’Inde' : d.cc === 'NP' ? 'Au Népal (Holi se dit Phagu Purnima, Diwali Tihar)' : ['MU', 'FJ', 'TT', 'GY', 'SR', 'MY', 'SG', 'LK'].indexOf(d.cc) >= 0 ? 'À ' + E(d.nom) + ' (forte communauté hindoue)' : 'En Inde';
+    var h = '';
+    if (holi) h += '<p><b>Holi ' + an + '</b>' + (T ? ' : le <b>' + dt(T.holi) + '</b> (jour férié national), précédé la veille au soir, le ' + dt(T.holika) + ', des feux de Holika Dahan.' : ' : date fixée chaque année par le calendrier lunaire indien (pleine lune de phalguna, fin février à fin mars) ; je n’ai pas encore de date vérifiée pour cette année.') + '</p>'
+      + '<p>' + ici + ' : on se lance poudres colorées et eau dans la rue, de la matinée au début d’après-midi. Portez de vieux vêtements, protégez téléphone et yeux, huilez cheveux et peau ; beaucoup de commerces ferment le matin, les transports roulent moins. Voyageuses : restez en groupe, l’alcool et le bhang (boisson au cannabis) rendent certaines foules pénibles. À Mathura et Vrindavan, les fêtes durent une semaine.</p>';
+    if (diw) h += '<p><b>Diwali ' + an + '</b>' + (T ? ' : le <b>' + dt(T.diwali) + '</b> (jour férié national ; dans le sud, Kerala et Tamil Nadu notamment, la fête principale est la veille, le ' + dt(T.naraka) + ').' : ' : date fixée chaque année par le calendrier lunaire indien (nouvelle lune de kartika, mi-octobre à mi-novembre) ; je n’ai pas encore de date vérifiée pour cette année.') + '</p>'
+      + '<p>' + ici + ' : fête des lumières sur cinq jours, lampes et guirlandes partout, pétards et feux d’artifice jusque tard (la pollution de l’air monte fortement à Delhi et dans le nord). C’est la grande période des retours en famille : <b>trains et avions pleins et chers</b>, réservez tôt ; commerces très animés avant la fête, fermés le jour même.</p>';
+    return h + '<p>Jours fériés exacts : demandez « jours fériés ' + aV(d.nom) + ' en ' + an + ' ».</p>'
+      + '<p class="note">' + (T ? 'Dates de la liste officielle des jours fériés ' + an + ' du gouvernement indien (DoPT, Delhi) ; certains États décalent d’un jour. ' : '') + 'Conseils résumés par Dix Mille Escales, à titre indicatif.</p>';
+  }
   function lunaireQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/ (nouvel an (chinois|lunaire|vietnamien|coreen)|fete du printemps|chunjie|chun jie|tet|seollal|imlek|annee du (rat|buffle|tigre|lapin|dragon|serpent|cheval|chevre|singe|coq|chien|cochon)) /.test(q)) return '';
@@ -2194,6 +2214,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var inq = indeQ(q, d);  // Holi et Diwali, dates vérifiées (01/01/2027, séance du soir)
+            if (inq) { rep.innerHTML = tete + inq + boutonIA(q, d, 1) + '</div>'; return; }
             var fvq = fetesVoyageQ(q, d);  // Semaine d'or, Songkran… (01/01/2027, 3e séance)
             if (fvq) { rep.innerHTML = tete + fvq + boutonIA(q, d, 1) + '</div>'; return; }
             var lq = lunaireQ(q, d);  // voyager pendant le Nouvel An lunaire (01/01/2027, 3e séance), avant les archives des fêtes (« fête du Printemps 2027 »)
