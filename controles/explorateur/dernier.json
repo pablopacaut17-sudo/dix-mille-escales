@@ -1,89 +1,53 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2027-01-01T17:41:16Z",
+ "date": "2027-01-01T22:43:43Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 10,
-  "boutons touchés": 250,
+  "sections repliables ouvertes": 5,
+  "boutons touchés": 265,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 102,
+  "onglets cliqués": 108,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "bogota-co",
-  "mwene-cd",
-  "simferopol-ua",
-  "la-sierra-co",
-  "kampala-ug",
-  "richmond-nz",
-  "kamuhanda-ruyenzi-rw",
-  "gold-coast-au"
+  "westchester-us",
+  "fort-worth-us",
+  "suleja-ng",
+  "sengkurong-bn",
+  "tlalnepantla-mx",
+  "buenos-aires-ar",
+  "sydney-au",
+  "ibarra-ec"
  ],
  "problemes": [
   {
    "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/mwene-cd/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [téléphone]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/mwene-cd/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [téléphone]",
-   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/mwene-cd/lieux.json.gz"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Buenos Aires (Argentine, grande) [téléphone]",
+   "detail": "la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)"
   },
   {
    "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [téléphone]",
-   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/mwene-cd/lieux.json.gz"
+   "categorie": "Débordement sur téléphone (390 px)",
+   "ou": "Buenos Aires (Argentine, grande) [téléphone]",
+   "detail": "onglet « À faire » : la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)"
   },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
    "ou": "Accueil [ordinateur]",
    "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [ordinateur]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dix-mille-escales/villes/mwene-cd/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [ordinateur]",
-   "detail": "404 https://pablopacaut17-sudo.github.io/dme-donnees/villes/mwene-cd/lieux.json.gz"
-  },
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [ordinateur]",
-   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/mwene-cd/lieux.json.gz"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Mwene (Congo-Kinshasa, moyenne) [ordinateur]",
-   "detail": "404 https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/espace2/villes/mwene-cd/lieux.json.gz"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 4,
-  "a_surveiller": 5
+  "a_corriger": 2,
+  "a_surveiller": 1
  }
 }
