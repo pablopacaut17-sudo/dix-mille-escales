@@ -125,6 +125,7 @@ faite le 01/01/2027 (2e séance) : fiche (« Voir à une date passée », un cho
 
 ## Place
 
+- **01/01/2027 : estimation corrigée.** Le dépôt entier (taille GitHub) est passé de 2 671 Mo (21/12) à 2 882 Mo (01/01) : **≈ 15 Mo par jour** sur 14 jours (régression linéaire), dont ≈ 6 Mo seulement pour la branche archives ; le reste vient des branches de données et des espaces 2 et 3 remplacés à chaque passage (leurs anciennes versions restent comptées). Au plafond de l'archiveur (3,3 Go), atteint **vers le 29/01/2027**, il ne garderait plus que la liste des données changées. Le rapport du matin calcule désormais cette date lui-même (robot_surveillance.py prevision_plafond) et la signale à moins de 45 jours. Contenu atteignable mesuré (taille brute des fichiers, dédoublonnée) : ≈ 3,1 Go, dont espace2 et espace3 ≈ 740 Mo et 9 branches de diagnostic périmées (diag-*, amelioration-diag, chasseur-diag, verif-climat) ≈ 135 Mo.
 - 29/12/2026 : dépôt 2,83 Go, branche archives 609 Mo (journal de l'archiveur) ; à ≈ 3,4 Mo par jour, le seuil de 3,3 Go
   serait atteint vers **mi-mai 2027**.
 - Dépôt mesuré le 16/12/2026 : 2,51 Go (API GitHub), dont branche archives ≈ 343 Mo (météo 322 Mo).
