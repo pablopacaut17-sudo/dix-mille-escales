@@ -118,7 +118,8 @@ visiteurs par région NUTS 2 (clé « regions/<code> ») lisibles aussi sur la f
 
 01/01/2027 : état des liens (clé par adresse web) lisible par la boîte pour un lieu nommé (« le site du Louvre marchait-il le 30 décembre ? ») ;
 plus aucune donnée lisible seulement par la page Archives (avis : clé « villes » toujours vide). Nouvelle donnée : trains de nuit
-(robot_osm, clés « nuit:<relation> » de transports/osm-N.json) archivés par le thème transports_villes ; lecture à une date passée à ajouter.
+(robot_osm, clés « nuit:<relation> » de transports/osm-N.json) archivés par le thème transports_villes ; lecture à une date passée
+faite le 01/01/2027 (2e séance) : fiche (« Voir à une date passée », un choix par ligne) et boîte (« trains de nuit au départ de Vienne le 30 décembre ? »).
 
 ## Place
 
