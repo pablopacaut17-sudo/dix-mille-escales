@@ -563,6 +563,7 @@
     // 31/12/2026 (2e séance) : agglomération, langue de la région, visiteurs du pays, mots utiles
     [/(agglomeration|aire urbaine)/, 'agglomerations'], [/(langues? des signes)/, 'langue_signes'], [/(mots utiles|phrases utiles)/, 'langues'],
     [/(langues? (officielles?|parlees?)|quelle langue|langue de la region)/, 'langues_regions'], [/(chiffres des lieux|capacite|nombre de places|frequentation des (lieux|monuments|musees))/, 'chiffres'], [/((visiteurs|touristes)( etrangers)? (dans|de) la region|nuitees)/, 'visiteurs_region'], [/(visiteurs|touristes etrangers)/, 'visiteurs'],
+    [/(especes ou (la )?carte|paiements? (par|en) carte|payer par carte|distributeurs? (de billets )?pour 100)/, 'paiements'],  // 01/01/2027 (23 h 15) : robot_paiements.py
     [/(baignade|qualite de l eau)/, 'baignade'], [/(datatourisme|offices? de tourisme|agenda|evenements)/, 'datatourisme']  // 31/12/2026 (4e séance)
   ];
   function archivesQ(q0) {
