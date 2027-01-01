@@ -33,10 +33,12 @@ jobs:
       - name: Journal précédent
         run: |
           mkdir -p donnees/journal
-          curl -sfL --retry 3 -o donnees/journal/reserve.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/donnees-reserve/journal/reserve.json" || rm -f donnees/journal/reserve.json
+          for f in reserve retrait_reserve; do
+            curl -sfL --retry 3 -o donnees/journal/$f.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/donnees-reserve/journal/$f.json" || rm -f donnees/journal/$f.json
+          done
       - name: Comparer la source et les 4 dépôts de réserve
         run: python3 robots/robot_reserve.py
       - name: Enregistrer (plusieurs essais)
         run: |
-          for i in 1 2 3; do python3 robots/sauver.py --branche donnees-reserve --chemins journal/reserve.json && exit 0; sleep $((i*20)); done
+          for i in 1 2 3; do python3 robots/sauver.py --branche donnees-reserve --chemins journal/reserve.json $(test -f donnees/journal/retrait_reserve.json && echo journal/retrait_reserve.json) && exit 0; sleep $((i*20)); done
           exit 1

@@ -1,0 +1,49 @@
+# Retrait des thèmes recopiés dans les dépôts de réserve (préparé le 01/01/2027). Pour datatourisme, notoriete,
+# incontournables, encyclopedie, histoires, guides, redaction, photos et liens, garde dans la branche archives index.json et
+# les 14 derniers jours (que les dépôts de réserve viennent chercher chaque nuit), retire les fichiers plus anciens déjà
+# présents à l'identique dans dix-mille-escales-donnees-3…6, et republie la branche en un seul commit (place libérée).
+# Ne fait rien tant que la copie n'a pas été vérifiée deux passages nocturnes de suite (journal/reserve.json) ET que
+# data/reserve-retrait.json n'est pas « actif » (premier retrait lancé à la main par une séance : essai = non).
+name: Retrait des archives recopiées en réserve
+
+on:
+  schedule:
+    - cron: "7 7 * * 0"   # dimanche, après la vérification de 5 h 47 et loin des passages Archives, Popularité et Archiveur
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "oui = calcule seulement ce qui serait retiré ; non = retire pour de vrai (exige la vérification)"
+        required: false
+        default: "oui"
+
+permissions:
+  contents: write
+
+concurrency: { group: archives, cancel-in-progress: false }
+
+env:
+  DME_DONNEES: ${{ github.workspace }}/donnees
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  retirer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: "robots\ndata/reserve-retrait.json" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Journal de la vérification
+        run: |
+          mkdir -p donnees/journal
+          curl -sfL --retry 3 -o donnees/journal/reserve.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/donnees-reserve/journal/reserve.json" || rm -f donnees/journal/reserve.json
+      - name: Retirer (ou essai)
+        run: |
+          git config --global user.name robot-dix-mille-escales; git config --global user.email robot-dix-mille-escales@users.noreply.github.com
+          python3 robots/robot_retrait_reserve.py ${{ (github.event_name == 'workflow_dispatch' && inputs.essai != 'non') && '--essai' || '' }}
+      - name: Enregistrer le journal (avec celui de la vérification, plusieurs essais)
+        run: |
+          test -f donnees/journal/reserve.json || exit 0
+          for i in 1 2 3; do python3 robots/sauver.py --branche donnees-reserve --chemins journal/reserve.json journal/retrait_reserve.json && exit 0; sleep $((i*20)); done
+          exit 1

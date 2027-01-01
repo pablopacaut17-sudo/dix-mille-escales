@@ -228,6 +228,11 @@ def taille_gz(obj):
     return len(gzip.compress(json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode(), 6))
 
 
+# même répartition que static/archives.js (RESERVE) et robots/robot_reserve.py
+RESERVE_DEPOTS = {"datatourisme": 3, "notoriete": 4, "incontournables": 4, "encyclopedie": 5, "histoires": 5, "guides": 5,
+                  "redaction": 6, "photos": 6, "liens": 6}
+
+
 def reconstruire_etat(arch, nom, mode):
     """Cache perdu : empreintes recalculées à partir des jours déjà archivés (valeurs complètes seulement)."""
     d = os.path.join(arch, nom)
@@ -239,6 +244,25 @@ def reconstruire_etat(arch, nom, mode):
         for fn in fs:
             if fn.endswith(".json.gz"):
                 fichiers.append(os.path.join(racine, fn))
+    # 01/01/2027 : les fichiers anciens des thèmes recopiés dans les dépôts de réserve (dix-mille-escales-donnees-3…6) peuvent
+    # être retirés d'ici (robot_retrait_reserve.py, 14 derniers jours gardés) : on lit aussi la copie du dépôt de réserve,
+    # sinon un cache perdu ferait tout réécrire comme « changé ».
+    n_res = RESERVE_DEPOTS.get(nom)
+    if n_res:
+        copie = os.path.join(os.path.dirname(os.path.abspath(arch)), f"reserve-{n_res}-{nom}")
+        if not os.path.isdir(copie):
+            url = f"https://github.com/pablopacaut17-sudo/dix-mille-escales-donnees-{n_res}.git"
+            r = subprocess.run(["git", "clone", "--quiet", "--depth", "1", "--filter=blob:none", "--no-checkout", "--branch", "archives", url, copie],
+                               capture_output=True)
+            if r.returncode == 0:
+                subprocess.run(["git", "-C", copie, "sparse-checkout", "set", "--no-cone", f"/{nom}/"], capture_output=True)
+                subprocess.run(["git", "-C", copie, "checkout", "--quiet", "archives"], capture_output=True)
+        deja = {os.path.relpath(f, d) for f in fichiers}
+        for racine, _, fs in os.walk(os.path.join(copie, nom)):
+            for fn in fs:
+                rel = os.path.relpath(os.path.join(racine, fn), os.path.join(copie, nom))
+                if fn.endswith(".json.gz") and rel not in deja:
+                    fichiers.append(os.path.join(racine, fn))
     jour_de = lambda p: re.search(r"(\d{4}-\d{2}-\d{2})", p).group(1) if re.search(r"(\d{4}-\d{2}-\d{2})", p) else ""
     for p in sorted(fichiers, key=jour_de):
         j = lire_fichier(p) or {}

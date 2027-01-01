@@ -1,0 +1,4 @@
+{
+ "actif": false,
+ "note": "01/01/2027 : mettre « actif »: true seulement après le premier retrait fait et vérifié par une séance Amélioration (au plus tôt le 03/01/2027, après deux passages nocturnes identiques : journal/reserve.json, branche donnees-reserve, pret_a_retirer). Ensuite retrait-reserve.yml le refait chaque dimanche tout seul."
+}

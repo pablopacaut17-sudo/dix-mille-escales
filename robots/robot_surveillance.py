@@ -303,6 +303,12 @@ def main():
                              + " (recopier-archives.yml du dépôt de réserve en échec ?).")
         if age_r > 50:
             problemes.append(f"Dépôts de réserve : dernière vérification il y a {age_r:.0f} h (verifier-reserve.yml arrêté ?).")
+    rtr = c.lire("journal/retrait_reserve.json")
+    if rtr and rtr.get("date"):
+        infos.append(f"Retrait des archives recopiées en réserve ({rtr['date'][:10]}) : {rtr.get('etat', '?')}"
+                     + (f", {nombre(rtr['retires'])} fichier(s) anciens retirés de la branche archives" if rtr.get("etat") == "fait" else "") + ".")
+        if str(rtr.get("etat", "")).startswith("abandon"):
+            problemes.append(f"Retrait des archives recopiées en réserve : {rtr['etat']}.")
 
     oublis = non_enregistres()
     if oublis:

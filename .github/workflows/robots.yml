@@ -66,6 +66,9 @@ on:
       - "robots/robot_encyclopedie.py"  # 01/01/2027 : robot de données, lu par la publication seulement via sa branche
       - "robots/robot_reserve.py"       # 01/01/2027 : vérification des dépôts de réserve (verifier-reserve.yml)
       - ".github/workflows/verifier-reserve.yml"
+      - ".github/workflows/retrait-reserve.yml"
+      - "robots/robot_retrait_reserve.py"
+      - "data/reserve-retrait.json"
 
 permissions:
   contents: write
