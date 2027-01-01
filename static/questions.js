@@ -1113,7 +1113,7 @@
     var p = planHoraires(String(f.horaires || '').split(/\s*;\s*/).filter(function (x) { return !/^((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b[^;]*|PH)\s*(off|closed)?$/i.test(x.trim()); }).join('; '));
     var note = '<p class="note">Indices tirés des horaires OpenStreetMap du lieu (contributeurs, ODbL), pas une mesure de fréquentation : vacances scolaires, jours fériés, expositions temporaires et gratuités changent tout. Réservez un créneau sur le site officiel quand c’est possible. La saison compte aussi : demandez « ' + E(d.nom) + ' est-elle bondée en août ? ».</p>';
     var gen = '<li>Arrivez <b>à l’ouverture</b> ou dans les <b>deux dernières heures</b> : le milieu de journée (11 h-15 h) est presque partout le plus chargé, avec les groupes.</li><li>Préférez la <b>semaine</b> au week-end, et évitez les jours fériés et les vacances scolaires du pays.</li>';
-    if (!p || p === 'toujours') return '<p>Pour éviter la foule à <b>' + E(f.nom) + '</b>' + (p === 'toujours' ? ' (ouvert en permanence d’après OpenStreetMap)' : f.horaires ? ' (horaires trop particuliers pour que je les lise sans risque d’erreur : ' + E(heuresFr(f.horaires)) + ')' : ' (horaires non renseignés dans OpenStreetMap)') + ' :</p><ul>' + (p === 'toujours' ? '<li>Tôt le matin ou tard le soir, c’est presque toujours plus calme.</li>' : '') + gen + '</ul>' + note;
+    if (!p || p === 'toujours') return '<p>Pour éviter la foule, <b>' + E(f.nom) + '</b>' + (p === 'toujours' ? ' (ouvert en permanence d’après OpenStreetMap)' : f.horaires ? ' (horaires trop particuliers pour que je les lise sans risque d’erreur : ' + E(heuresFr(f.horaires)) + ')' : ' (horaires non renseignés dans OpenStreetMap)') + ' :</p><ul>' + (p === 'toujours' ? '<li>Tôt le matin ou tard le soir, c’est presque toujours plus calme.</li>' : '') + gen + '</ul>' + note;
     var ferme = [], fin = [], debut = [];
     for (var j = 0; j < 7; j++) {
       if (!p[j].length) { ferme.push(j); continue; }
@@ -1131,7 +1131,7 @@
     if (noct.length) li.push('<li><b>Nocturne</b> le ' + noct.map(function (j) { return JOURS_FR[j] + ' (jusqu’à ' + hmFr(fin[j] % 1440) + ')'; }).join(', ') + ' : la fin de soirée est en général le moment le plus calme.</li>');
     var d0 = ouverts.length ? Math.min.apply(null, ouverts.map(function (j) { return debut[j]; })) : null;
     if (d0 != null) li.push('<li>Ouverture à <b>' + hmFr(d0) + '</b> (selon le jour) : être devant l’entrée un quart d’heure avant évite la première file.</li>');
-    return '<p>Pour éviter la foule à <b>' + E(f.nom) + '</b> :</p><ul>' + li.join('') + gen + '</ul><p>Horaires : ' + E(heuresFr(f.horaires)) + '</p>' + note;
+    return '<p>Pour éviter la foule, <b>' + E(f.nom) + '</b> :</p><ul>' + li.join('') + gen + '</ul><p>Horaires : ' + E(heuresFr(f.horaires)) + '</p>' + note;
   }
   function medicQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
