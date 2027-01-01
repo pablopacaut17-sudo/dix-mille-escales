@@ -63,6 +63,7 @@ on:
       - "robots/robot_surveillance.py"
       - "robots/robot_tsunamis.py"
       - "robots/robot_volcans.py"
+      - "robots/robot_encyclopedie.py"  # 01/01/2027 : robot de données, lu par la publication seulement via sa branche
 
 permissions:
   contents: write
@@ -106,6 +107,7 @@ jobs:
         run: python3 robots/preparer.py
       - name: Change, jours fériés, sécurité, formalités, coût de la vie
         continue-on-error: true
+        timeout-minutes: 170  # 01/01/2027 : aucune limite jusque-là (notoriété 40 + incontournables 60 + langues 20 min + le reste) ; une source bloquée ne retient plus la base des heures
         run: |
           python3 robots/robot_change.py || true
           python3 robots/robot_feries.py || true

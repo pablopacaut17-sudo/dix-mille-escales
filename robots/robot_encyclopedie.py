@@ -510,6 +510,44 @@ def completer_populations(V, duree_s):
     return faites
 
 
+def completer_wikipedia_autre(V, duree_s):
+    """01/01/2027 : le début de l'article d'une autre langue (wikipedia_autre, 08/12/2026) n'était ajouté qu'aux fiches
+    refaites ; or les petites villes ne sont refaites que tous les 240 jours : 0 ville en bénéficiait (rapport du matin).
+    Rattrapage : fiches sans article en français ni « autre_vu », les plus peuplées d'abord, liens des éléments lus par
+    paquets de 50 (wbgetentities, sitelinks), puis début de l'article anglais, espagnol… ; « autre_vu » évite de relire."""
+    t0, vues, ajoutes = time.monotonic(), 0, 0
+    a_faire = []
+    for v in sorted(V, key=lambda v: -v["population"]):
+        f = c.lire(f"encyclo/{v['id']}.json")
+        if f and f.get("qid", "Q0") != "Q0" and not f.get("wikipedia") and not f.get("wikipedia_autre") and not f.get("autre_vu"):
+            a_faire.append((v, f))
+    for i in range(0, len(a_faire), 50):
+        if time.monotonic() - t0 > duree_s:
+            break
+        lot = a_faire[i:i + 50]
+        rep = api(WIKIDATA, action="wbgetentities", ids="|".join(f["qid"] for _, f in lot), props="sitelinks")
+        if rep is None:
+            break
+        ents = rep.get("entities") or {}
+        for v, f in lot:
+            if time.monotonic() - t0 > duree_s:
+                break
+            sl = (ents.get(f["qid"]) or {}).get("sitelinks") or {}
+            try:
+                wa = wikipedia_autre(sl) if any(lg + "wiki" in sl for lg in LANGUES_AUTRES) else None
+            except Exception as ex:  # jamais bloquant
+                print(f"    {v['nom']} : {ex}"); continue
+            if wa:
+                f["wikipedia_autre"] = wa
+                ajoutes += 1
+            f["autre_vu"] = 1
+            c.ecrire(f"encyclo/{v['id']}.json", f, compact=True)
+            vues += 1
+    print(f"Wikipédia d'une autre langue (rattrapage) : {vues} fiches relues, {ajoutes} débuts d'article ajoutés, "
+          f"{max(0, len(a_faire) - vues)} restantes.")
+    return ajoutes, max(0, len(a_faire) - vues)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--max-villes", type=int, default=8000)
@@ -571,6 +609,7 @@ def main():
             print(f"{len(a_rattacher)} fiches sans article Wikipédia à rattacher à un meilleur élément.")
         lot = a_rattacher + lot[:max(0, a.max_villes - len(a_rattacher))]
     populations = 0 if (a.demo or a.ville) else completer_populations(V, 20 * 60)
+    autres, autres_restantes = (0, 0) if (a.demo or a.ville) else completer_wikipedia_autre(V, 15 * 60)
     print(f"{len(lot)} ville(s) à traiter.")
     LIMITE_S[0] = a.duree_max * 60
     table = {} if a.demo else correspondances(lot)
@@ -621,7 +660,8 @@ def main():
         if not a.demo:
             time.sleep(0.3)
     c.journal("encyclopedie", "ok" if ech == 0 else "partiel", villes_a_jour=ok, sans_wikidata=sans, echecs=ech,
-              villes_couvertes=len(suivi), rattachees_par_le_nom=rattachees, populations_ajoutees=populations, mode="démo" if a.demo else "réel")
+              villes_couvertes=len(suivi), rattachees_par_le_nom=rattachees, populations_ajoutees=populations,
+              wikipedia_autre_ajoutes=autres, wikipedia_autre_restantes=autres_restantes, mode="démo" if a.demo else "réel")
     print(f"Encyclopédie : {ok} villes à jour, {sans} sans fiche Wikidata, {ech} échecs.")
 
 
