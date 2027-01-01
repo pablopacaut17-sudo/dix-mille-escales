@@ -1,36 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2027-01-01T00:28:39Z",
+ "date": "2027-01-01T05:22:20Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "noumea-nc",
-  "weinan-cn",
-  "auckland-nz",
-  "siguiri-gn",
-  "callao-pe",
-  "romanshorn-ch",
-  "samara-ru",
-  "khartoum-sd",
-  "ituiutaba-br",
-  "ogushi-jp"
+  "kyoto-jp",
+  "lisbonne-pt",
+  "rutherford-au",
+  "cuenca-ec",
+  "brisbane-au",
+  "santa-cruz-de-la-sierra-bo",
+  "las-vegas-us",
+  "oslo-no",
+  "visby-se",
+  "bole-cn",
+  "churachandpur-in",
+  "fes-ma"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Budget sans montant",
-   "ou": "Nouméa (Nouvelle-Calédonie, petite)",
-   "detail": "« Nouméa · Nouvelle-Calédonie Les robots n’ont pas encore collecté les prix pour Nouméa. Ils passent régulièrement : revenez bientôt. Voir la fiche de Nouméa Pas  »"
+   "gravite": "a_surveiller",
+   "categorie": "Lieu cité loin de la ville",
+   "ou": "Oslo (Norvège, grande)",
+   "detail": "« Que visiter en 3 jours à Oslo ? » : une étape à 639 km"
   }
  ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
-  "a_surveiller": 0
+  "a_corriger": 0,
+  "a_surveiller": 1
  }
 }
