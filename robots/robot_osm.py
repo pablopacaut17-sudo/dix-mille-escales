@@ -40,10 +40,10 @@ FILTRES = [
     "nwr/landuse=winter_sports", "nwr/boundary=national_park,protected_area", "nwr/railway=station", "nwr/heritage=1",
     "r/route=hiking",
     "nwr/amenity=hospital,clinic,pharmacy,doctors,dentist,embassy", "nwr/office=diplomatic",
-    "nwr/amenity=toilets,drinking_water,charging_station,coworking_space,luggage_locker,left_luggage", "nwr/office=coworking",  # consignes à bagages : 01/01/2027
+    "nwr/amenity=toilets,drinking_water,charging_station,coworking_space,luggage_locker,left_luggage,atm,bureau_de_change", "nwr/office=coworking",  # consignes à bagages : 01/01/2027 ; distributeurs et bureaux de change : 01/01/2027 (19 h 15)
     "r/route=bus,trolleybus,tram,subway,light_rail,monorail,ferry,train",
 ]
-COMMODITES = ("toilets", "drinking_water", "luggage_locker", "left_luggage")  # gardées même sans nom (toilettes publiques, eau potable)
+COMMODITES = ("toilets", "drinking_water", "charging_station", "luggage_locker", "left_luggage", "atm", "bureau_de_change")  # 01/01/2027 : bornes sans nom aussi (comme robot_lieux.py, 40 par ville au plus)  # gardées même sans nom (toilettes publiques, eau potable)
 MODES = {"bus": "bus", "trolleybus": "bus", "tram": "tram", "subway": "metro", "light_rail": "tram", "monorail": "metro", "ferry": "ferry", "train": "train"}
 PAYS_REPRESENTES = {"FR", "BE", "CH", "CA"}  # ambassades et consulats recherchés
 
@@ -356,7 +356,7 @@ def ecrire(accu, part, date):
         autour = sorted([f for f in liste if f["rubrique"] == "alentours"], key=lambda f: f.get("distance_km", 99))[:300]
         urbains = [f for f in liste if f["rubrique"] not in ("alentours", "pratique")]
         pratique = []
-        for t_, n_ in (("Toilettes publiques", 60), ("Eau potable", 60), ("Borne de recharge", 40), ("Espace de coworking", 40), ("Consigne à bagages", 20)):  # les plus proches du centre suffisent (poids des données)
+        for t_, n_ in (("Toilettes publiques", 60), ("Eau potable", 60), ("Borne de recharge", 40), ("Espace de coworking", 40), ("Consigne à bagages", 20), ("Distributeur de billets", 20), ("Bureau de change", 10)):  # les plus proches du centre suffisent (poids des données)
             pratique += sorted([f for f in liste if f["rubrique"] == "pratique" and f["type"] == t_], key=lambda f: f.get("distance_km", 99))[:n_]
         if niveaux.get(vid) == "autre" and len(urbains) > MAX_AUTRES:  # petites villes et quartiers : les plus complets
             urbains = sorted(urbains, key=lambda f: -f["infos"])[:MAX_AUTRES]

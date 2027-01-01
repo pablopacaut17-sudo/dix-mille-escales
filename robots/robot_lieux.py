@@ -25,7 +25,7 @@ DELAI_REQUETE = 240  # secondes accordées au serveur pour une requête ; au-del
 FREQUENCE = {"phare": 7, "intermediaire": 30, "autre": 120}
 PAUSE = {"phare": 8, "intermediaire": 6, "autre": 2}  # secondes entre deux villes (politesse envers Overpass)
 CIBLES = {
-    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental|coworking_space|luggage_locker|left_luggage", None),
+    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental|coworking_space|luggage_locker|left_luggage|atm|bureau_de_change", None),
     "office": ("coworking", None),  # espaces de coworking (01/12/2026)
     "railway": ("station", None),
     "tourism": ("hotel|hostel|guest_house|museum|attraction|viewpoint|gallery|zoo|aquarium", None),
@@ -85,6 +85,7 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "charging_station": ("Borne de recharge", "pratique"), "coworking_space": ("Espace de coworking", "pratique"),
         "coworking": ("Espace de coworking", "pratique"),
         "luggage_locker": ("Consigne à bagages", "pratique"), "left_luggage": ("Consigne à bagages", "pratique"),  # 01/01/2027
+        "atm": ("Distributeur de billets", "pratique"), "bureau_de_change": ("Bureau de change", "pratique"),  # 01/01/2027 (19 h 15) : espèces
         # Édifices religieux, ponts, places, tours, palais, remparts (14/12/2026, demande de Pablo : « à Prague, que des
         # musées ») : gardés seulement s'ils ont une fiche Wikidata ou une protection patrimoniale (voir NOTABLES_SEULS)
         "place_of_worship": ("Lieu de culte", "voir"), "church": ("Église", "voir"), "cathedral": ("Église", "voir"),
@@ -124,7 +125,7 @@ NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
           "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant", "vege", "chiens", "enfants")
-COMMODITES = {"toilets", "drinking_water", "charging_station", "luggage_locker", "left_luggage"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
+COMMODITES = {"toilets", "drinking_water", "charging_station", "luggage_locker", "left_luggage", "atm", "bureau_de_change"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
 # Prises des bornes de recharge (clés socket:* d'OpenStreetMap) → noms courants
 PRISES = {"type2_combo": "CCS", "type2": "Type 2", "chademo": "CHAdeMO", "tesla_supercharger": "Tesla", "type1_combo": "CCS1",
           "type1": "Type 1", "gb_t_dc": "GB/T DC", "gb_t_ac": "GB/T", "schuko": "domestique", "type3c": "Type 3"}
@@ -235,7 +236,7 @@ def normaliser(el, date, v=None, alentours=False):
         if t.get("access") in ("private", "no", "customers", "permit") or t.get("drinking_water") == "no" or \
                 (cle == "charging_station" and (t.get("motorcar") == "no" or t.get("bicycle") == "designated")):
             return None  # toilettes réservées aux clients d'un café, eau non potable : inutiles au voyageur
-        nom = t.get("name:fr") or t.get("name") or TYPE[cle][0]
+        nom = t.get("name:fr") or t.get("name") or (cle in ("atm", "bureau_de_change") and (t.get("brand") or t.get("operator"))) or TYPE[cle][0]
     if not cle or not nom or lat is None:
         return None
     if t.get("access") in ("private", "no", "customers") and cle in ("swimming_pool", "sports_centre", "fitness_centre", "climbing", "stadium", "playground"):
@@ -302,6 +303,8 @@ def normaliser(el, date, v=None, alentours=False):
             f["puissance_kw"] = round(pmax) if pmax >= 10 else round(pmax, 1)
         if t.get("operator") or t.get("network") or t.get("brand"):
             f["exploitant"] = t.get("operator") or t.get("network") or t.get("brand")
+    if cle in ("atm", "bureau_de_change") and (t.get("operator") or t.get("brand")):  # banque du distributeur (01/01/2027)
+        f["exploitant"] = t.get("operator") or t.get("brand")
     # En famille (29/12/2026) : table à langer, chaises hautes, coin enfants sur les restaurants, cafés, hôtels, magasins, musées…
     # (les toilettes publiques gardent leur champ « table_a_langer »)
     if cle != "toilets" and rubrique in ("manger", "dormir", "acheter", "faire", "voir"):

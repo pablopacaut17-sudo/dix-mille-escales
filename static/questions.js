@@ -1481,6 +1481,25 @@
           return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
         }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Horaires et prix à vérifier sur place ; votre hébergement peut aussi garder vos valises.</p>';
     }
+    // 01/01/2027 (19 h 15, Regard du voyageur « espèces ou carte ») : distributeurs de billets et bureaux de change OpenStreetMap
+    var bch = / (bureaux? de change|changer (de l |mon |mes |des )?(argent|euros?|dollars?|devises?|billets?)|exchange office) /.test(n);
+    if (bch || / (distributeurs? (de billets|automatiques?|d argent|de banque)?|dab|gab|atm|retirer (de l )?(argent|especes|liquide|cash)|retrait (d argent|d especes)|ou trouver (de l )?(argent|especes|liquide|cash)) /.test(n)) {
+      var dt = ((bch ? d.bureaux_change : d.distributeurs) || []).filter(function (x) { return x.lat != null; });
+      var quoi_ = bch ? ['bureau de change', 'recensé', 'recensés', 'Bureaux de change'] : ['distributeur de billets', 'recensé', 'recensés', 'Distributeurs de billets'];
+      var cons_ = (d.devise && d.devise !== 'EUR' ? ' Monnaie : ' + E(d.monnaie || d.devise) + '.' : '') + ' Conseil : préférez un distributeur d’une banque (à l’intérieur ou près d’une agence) à ceux des boutiques de souvenirs, refusez la « conversion dynamique » (payer dans votre monnaie) et évitez les bureaux de change des aéroports, souvent plus chers.';
+      if (!dt.length) return 'Aucun ' + quoi_[0] + ' n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (le relevé se complète chaque semaine, ville par ville).' + cons_ + lien(d);
+      dt.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      dt.sort(function (a, b) { return a._d - b._d; });
+      return quoi_[3] + ' les plus proches ' + de + ' (' + cpt(d['nb_' + (bch ? 'bureaux_change' : 'distributeurs')] || dt.length, quoi_[1], quoi_[2]) + ' ' + aV(d.nom) + ') :'
+        + liste(dt.slice(0, 6), function (x) {
+          var det = [];
+          if (x.exploitant && x.exploitant !== x.nom) det.push(E(x.exploitant));
+          if (x.adresse) det.push(E(x.adresse));
+          if (x.horaires) det.push('horaires : ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires));
+          if (x.fauteuil === 'oui') det.push('accessible en fauteuil');
+          return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
+        }) + '<p>' + cons_.trim() + '</p><p class="note">Source : OpenStreetMap (contributeurs, ODbL) ; frais et plafonds de retrait à vérifier auprès de votre banque.</p>';
+    }
     if (/ (co ?working|coworkings?|espaces? de travail partages?|bureaux? partages?) /.test(n)) {
       var c = (d.coworking || []).filter(function (x) { return x.lat != null; });
       if (!c.length) return 'Aucun espace de coworking n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (ou les robots ne sont pas encore passés). Les cafés signalés avec Wi-Fi peuvent dépanner : demandez « café avec wifi ' + aV(d.nom) + ' ».' + lien(d);
