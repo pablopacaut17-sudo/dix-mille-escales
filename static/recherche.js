@@ -213,6 +213,8 @@
     if (vc && !question && / (consignes?|bagages?|casiers?|valises?|luggage) /.test(t)) rub.unshift({ t: 'question', q: 'consigne à bagages à ' + vc.n, label: '🧳 Consignes à bagages à ' + vc.n, sub: vc.p + ' · les plus proches du centre' });
     // 01/01/2027 (5e séance) : « arrivée Lisbonne », « premier jour Lisbonne » → la boîte (l'essentiel pour commencer)
     if (vc && !question && / (premier jour|premiere journee|arrivee|arriver|viens d arriver|par quoi commencer) /.test(t) && !/ (aeroport|nuit|23 h|minuit) /.test(t)) rub.unshift({ t: 'question', q: 'je viens d’arriver à ' + vc.n + ', par quoi commencer ?', label: '👋 Premier jour à ' + vc.n, sub: vc.p + ' · argent, urgences, transports, premiers lieux' });
+    // 01/01/2027 (séance du soir) : « dernier jour Lisbonne », « départ Lisbonne » → la boîte (bagages, aéroport, derniers achats)
+    if (vc && !question && / (dernier jour|derniere journee|jour du depart|depart|je pars|check out) /.test(t) && !/ (premier|arrivee|train de nuit|trains? de nuit) /.test(t)) rub.unshift({ t: 'question', q: 'dernier jour à ' + vc.n + ' avant le départ, que faire ?', label: '🧳 Dernier jour à ' + vc.n, sub: vc.p + ' · bagages, aéroport, derniers achats' });
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
     var vl = [], tq = mots_.join(' ') || n;

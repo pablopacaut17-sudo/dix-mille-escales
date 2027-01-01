@@ -12,6 +12,8 @@
   // mots courants qui sont aussi d'autres noms de villes (« Manger » = Munger, Inde) : jamais pris seuls pour une ville
   // (« Où manger ? » sur la fiche de Londres répondait pour Munger, recherche universelle, 15/12/2026)
   ('manger dormir boire sortir visiter voyager loger acheter nager marcher').split(' ').forEach(function (m) { vide[m] = 1; });
+  // 01/01/2027 : « dernier jour à Tokyo avant mon vol » comparait Tokyo et Vólos (Grèce, alias « Vol ») : mots du départ jamais pris seuls pour une ville
+  ('vol vols avion depart demain soir dernier derniere chambre valise valises bagages escale').split(' ').forEach(function (m) { vide[m] = 1; });
   var index = null, noms = null, paysNoms = null, cache = {};
 
   function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`\-|?!.,;:()«»"]/g, ' ').replace(/\s+/g, ' ').trim(); }
@@ -1098,6 +1100,31 @@
       + '<p class="note">Réponse assemblée à partir de la fiche (météo, OpenStreetMap, Wikivoyage, conseils aux voyageurs) ; vérifiez les horaires sur place.</p>';
     return h;
   }
+  /* 01/01/2027 (Amélioration du soir ; Regard du voyageur, idée « Dernier jour et départ ») : « je pars demain de Lisbonne,
+     que faire ? », « dernier jour à Rome » : consignes à bagages, aéroport et temps de trajet indicatif, derniers achats
+     (marchés, spécialités à rapporter), liquides en cabine, météo du départ ; assemblé depuis la fiche, 0 octet de données. */
+  function dernierJourQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/ (dernier jour|derniere journee|derniers jours|jour du depart|avant (mon|notre|le) (depart|vol|avion|train)|je pars (demain|ce soir|aujourd hui|dans [a-z0-9]+ (heures?|h))|on part (demain|ce soir|aujourd hui)|nous partons (demain|ce soir)|depart (demain|ce soir)|mon vol est (a|ce soir|demain)|j ai rendu (la|ma) chambre|apres avoir rendu (la|ma) chambre|check out|checkout) /.test(q) || !d.nom) return '';
+    var h = '<p><b>Dernier jour ' + aV(d.nom) + '</b> : pour partir sans stress.</p><ul>';
+    var dem = new Date(Date.now() + 864e5).toISOString().slice(0, 10), m = (d.meteo || []).filter(function (x) { return x && x.date === dem; })[0];
+    if (m && m.max != null) h += '<li>🌤️ Demain : ' + E(m.ciel || '') + ', ' + Math.round(m.min) + ' à ' + Math.round(m.max) + ' °C' + (m.pluie > 1 ? ', pluie ' + String(m.pluie).replace('.', ',') + ' mm : gardez un imperméable hors de la valise' : '') + '.</li>';
+    var cg = (d.consignes || []).filter(function (x) { return x && x.nom; });
+    h += '<li>🧳 Bagages après avoir rendu la chambre : ' + (cg.length ? 'consignes connues : <b>' + E(cg.slice(0, 3).map(function (x) { return x.nom; }).join(', ')) + '</b> (demandez « où laisser mes bagages ' + aV(d.nom) + ' » pour les plus proches de vous)' : 'demandez d’abord à votre hébergement, beaucoup gardent les valises quelques heures ; les grandes gares ont souvent une consigne') + '.</li>';
+    var ap = (d.aeroports || [])[0];
+    if (ap) {
+      var mn = Math.round(ap.km * 1.3 / 35 * 60 / 5) * 5 + 10;  // route ≈ 1,3 × vol d'oiseau, ≈ 35 km/h en moyenne en ville, + 10 min
+      h += '<li>✈️ Aéroport : <b>' + E(ap.nom) + '</b> (' + E(ap.code) + '), à ' + nb(ap.km) + ' km ; comptez grossièrement <b>' + (mn >= 60 ? Math.floor(mn / 60) + ' h ' + (mn % 60 ? String(mn % 60).padStart(2, '0') : '') : mn + ' min') + '</b> de trajet hors embouteillages, puis 2 h avant un vol international (1 h 30 en Europe, espace Schengen).</li>';
+    }
+    var mk = (d.marches || []).filter(function (x) { return x && x.nom; });
+    var sp = (d.specialites_locales || []).map(function (x) { return x && x.nom; }).filter(Boolean);
+    if (mk.length || sp.length) h += '<li>🛍️ Derniers achats : ' + (sp.length ? 'spécialités de la ville et de la région : <b>' + E(sp.slice(0, 4).join(', ')) + '</b>' : '') + (sp.length && mk.length ? ' ; ' : '') + (mk.length ? 'marchés : ' + E(mk.slice(0, 3).map(function (x) { return x.nom; }).join(', ')) : '') + '.</li>';
+    h += '<li>💧 En cabine : liquides en flacons de 100 ml au plus, dans un sachet transparent d’un litre (règle encore appliquée dans la plupart des aéroports) ; confitures, fromages frais, huile et alcool vont en soute. Hors de l’Union européenne, les produits frais (viande, lait, fruits) sont souvent interdits à l’arrivée.</li>';
+    if (d.devise && d.devise !== 'EUR') h += '<li>💶 Monnaie : dépensez ou changez vos derniers ' + E(d.monnaie || d.devise) + ' avant le contrôle de sécurité ; les pièces ne se rachètent presque jamais.</li>';
+    h += '</ul><p>Pour la dernière demi-journée, demandez : « que faire en une demi-journée ' + aV(d.nom) + ' », « restaurants ouverts maintenant ' + aV(d.nom) + ' », « comment aller à l’aéroport ' + deV(d.nom).replace(/^de /, 'depuis ') + ' ».</p>'
+      + '<p class="note">Réponse assemblée à partir de la fiche (OpenStreetMap, Wikidata, prévisions météo) ; temps de trajet estimé à vol d’oiseau, à vérifier sur le site de l’aéroport ou des transports.</p>';
+    return h;
+  }
   /* 01/01/2027 (archives de tout : journal des lieux lu par la boîte) : « qu'est-ce qui a changé à Lyon ? », « nouveaux
      restaurants à Lyon », « lieux fermés définitivement à Lyon », « les horaires du musée X ont-ils changé ? » : journal des
      changements OpenStreetMap relevés par le guide (d.changements, 30 derniers, robot_osm.py), 0 octet de plus. */
@@ -2177,6 +2204,8 @@
             if (chq) { rep.innerHTML = tete + chq + boutonIA(q, d, 1) + '</div>'; return; }
             var pjq = premierJourQ(q, d);  // « je viens d'arriver à Lisbonne, par quoi commencer ? » (01/01/2027, 5e séance)
             if (pjq) { rep.innerHTML = tete + pjq + boutonIA(q, d, 1) + '</div>'; return; }
+            var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
+            if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
             if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);
