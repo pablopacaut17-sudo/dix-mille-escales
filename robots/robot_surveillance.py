@@ -35,6 +35,7 @@ ATTENDUS = {
     "pourboire_eau": ("base", 24 * 3, "Pourboire et eau du robinet (Wikivoyage)"),  # 21/12/2026
     "langues_regions": ("base", 24 * 3, "Langues des régions (Wikidata)"),  # 31/12/2026
     "langue_signes": ("base", 24 * 9, "Langue des signes (Wikidata)"),  # 31/12/2026, relue chaque semaine
+    "paiements": ("base", 24 * 3, "Espèces ou carte (Banque mondiale)"),  # 01/01/2027, journal écrit à chaque passage
     "change": ("base", 30, "Change"), "feries": ("base", 30, "Jours fériés"), "securite": ("base", 30, "Sécurité"),
     "formalites": ("base", 30, "Formalités"), "cout": ("base", 30, "Coût de la vie"), "visiteurs": ("base", 24 * 8, "Visiteurs (Eurostat)"), "meteo": ("base", 30, "Météo"),
     "climat": ("climat", 30, "Climat"), "encyclopedie": ("encyclopedie", 30, "Encyclopédie"),

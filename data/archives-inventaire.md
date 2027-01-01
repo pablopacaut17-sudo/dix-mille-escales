@@ -48,6 +48,7 @@ différences quotidiennes (à confirmer par le journal journal/archiveur.json, b
 | robot_langues | Langues (langues) | chaque jour | écrasé | langues/ | 21 Ko | < 1 Ko |
 | robot_langues_regions (créé le 31/12/2026) | Langue officielle de la ville ou de sa région (langues_regions) | 4/jour (lots), relu tous les 90 jours | archivé dès sa création | langues_regions/ (une clé par ville) | ≈ 0,5 Mo | < 5 Ko |
 | robot_langue_signes (créé le 31/12/2026, 2e séance) | Langues des signes de chaque pays (langue_signes) | chaque semaine | archivé dès sa création | langue_signes/ (clé « pays/XX ») | < 20 Ko | < 1 Ko |
+| robot_paiements (créé le 01/01/2027, séance de 23 h 15) | Espèces ou carte : paiements numériques, cartes, comptes (Global Findex) et distributeurs (FMI) par pays (paiements) | tous les 30 jours | archivé dès sa création | paiements/ (clé « pays/XX ») | < 50 Ko | < 1 Ko (lisible : fiche « Voir à une date passée », boîte « faut-il des espèces à Tokyo ? ») |
 | robot_avis | Avis (avis) | chaque jour | écrasé | avis/ | < 1 Ko | < 1 Ko |
 | robot_agglomerations | Agglomérations (agglomerations) | chaque jour | écrasé | agglomerations/ | 29 Ko | < 1 Ko |
 | robot_specialites | Plats et boissons (specialites) | chaque semaine | écrasé | specialites/ | 32 Ko | < 5 Ko |

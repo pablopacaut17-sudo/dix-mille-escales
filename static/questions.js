@@ -350,6 +350,13 @@
     eglise: 1, parc: 1, plage: 1, marche: 1, boulangerie: 1, pharmacie: 1, hopital: 1, cinema: 1, theatre: 1, piscine: 1,
     the: 1, pizza: 1, pizzeria: 1, brasserie: 1, bistro: 1, bistrot: 1, snack: 1, kebab: 1, sushi: 1, glacier: 1, tabac: 1,
     supermarche: 1, banque: 1, poste: 1, taxi: 1, metro: 1, bus: 1, aeroport: 1, port: 1, centre: 1, ville: 1, vieux: 1 };
+  /* Mots d'une question de voyageur : un lieu dont le nom n'a que ces mots (« Avec le temps », boulangerie de Montréal)
+     n'est pas cité par « Quel temps fait-il à Montréal en décembre ? » (robot Questions-réponses, issue 106, 01/01/2027) */
+  var MOTS_QUESTION = { temps: 1, meteo: 1, climat: 1, pluie: 1, soleil: 1, neige: 1, chaud: 1, froid: 1, heure: 1, heures: 1,
+    prix: 1, cout: 1, budget: 1, visa: 1, monnaie: 1, langue: 1, langues: 1, jours: 1, semaine: 1, week: 1, end: 1, mois: 1,
+    voir: 1, manger: 1, dormir: 1, boire: 1, sortir: 1, partir: 1, visiter: 1, faire: 1, quoi: 1, combien: 1, securite: 1,
+    decembre: 1, janvier: 1, fevrier: 1, mars: 1, avril: 1, mai: 1, juin: 1, juillet: 1, aout: 1, septembre: 1, octobre: 1, novembre: 1,
+    aujourd: 1, hui: 1, demain: 1, maintenant: 1, soir: 1, matin: 1, nuit: 1 };
   function lieuCite(q0, lieux, ville) {
     var qn = ' ' + norm(q0).replace(/[^a-z0-9 ]/g, ' ') + ' ', meilleur = null, lg = 0;
     var vn = ' ' + norm(ville || '').replace(/[^a-z0-9 ]/g, ' ') + ' ';
@@ -359,7 +366,7 @@
       if (ws.every(function (w) { return vn.indexOf(' ' + w + ' ') > -1; })) return;  // « Quimper » (la gare) : c'est le nom de la ville, pas un lieu cité
       // « DS Café Bordeaux » : hors nom de la ville, il ne reste qu'un mot courant ; « combien coûte un café à Bordeaux ? »
       // demande un prix, pas ce bar (chasseur d'erreurs, 01/12/2026)
-      if (!ws.some(function (w) { return vn.indexOf(' ' + w + ' ') < 0 && !MOTS_COURANTS[w]; })) return;
+      if (!ws.some(function (w) { return vn.indexOf(' ' + w + ' ') < 0 && !MOTS_COURANTS[w] && !(MOTS_QUESTION[w] && qn.indexOf(' ' + norm(f.nom).replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim() + ' ') < 0); })) return;
       if (ws.every(function (w) { return qn.indexOf(' ' + w + ' ') > -1 || qn.indexOf(' ' + w.replace(/s$/, '') + ' ') > -1; }) && ws.join('').length > lg) { meilleur = f; lg = ws.join('').length; }
     });
     return meilleur;
@@ -1482,12 +1489,34 @@
           return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
         }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Horaires et prix à vérifier sur place ; votre hébergement peut aussi garder vos valises.</p>';
     }
+    // 01/01/2027 (22 h, « espèces ou carte », 2e partie) : robot_paiements.py (Banque mondiale, Global Findex, CC BY 4.0), par pays
+    var pmQ = d.paiements || {};
+    var pmTxt = function () {
+      var l = [];
+      if (pmQ.numerique) l.push('<b>' + Math.round(pmQ.numerique[0]) + ' %</b> des adultes du pays' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' ont payé ou reçu de l’argent par carte, téléphone ou virement dans l’année (' + E(pmQ.numerique[1]) + ')');
+      if (pmQ.carte) l.push('<b>' + Math.round(pmQ.carte[0]) + ' %</b> ont payé un achat avec une carte de débit ou de crédit (' + E(pmQ.carte[1]) + ')');
+      if (pmQ.compte) l.push(Math.round(pmQ.compte[0]) + ' % ont un compte en banque ou de monnaie mobile (' + E(pmQ.compte[1]) + ')');
+      if (pmQ.atm) l.push(nb(Math.round(pmQ.atm[0])) + ' distributeurs de billets pour 100 000 adultes (' + E(pmQ.atm[1]) + ' ; en France ≈ 85)');
+      return l.length ? liste(l, function (x) { return x; }) + '<p class="note">Source : Banque mondiale, enquête Global Findex et FMI (Financial Access Survey), CC BY 4.0 ; chiffres du pays entier, les villes paient en général plus par carte que les campagnes.</p>' : '';
+    };
+    if (/ (faut il (avoir |prendre |emporter )?(des |du )?(especes|liquide|cash|argent liquide)|especes ou (la )?carte|carte ou (des )?especes|payer (par |en |avec )(la |une |ma |les )?cartes?|paiements? (par |en )cartes?|cartes? (bancaires?|bleues?|de credit|visa|mastercard) (est elle |sont elles |est |sont )?(acceptees?|passent|passe|marchent|marche)|accepte(nt)? (t on |t il |t elle |t ils )?(la |les )?cartes?|paie t on (par |en )cartes?|payer sans contact|sans contact) /.test(n)) {
+      var pct_ = pmQ.carte ? Math.min(pmQ.carte[0] + 20, pmQ.numerique ? pmQ.numerique[0] : 100) : (pmQ.numerique ? pmQ.numerique[0] : null);  // les achats par carte comptent d'abord (Japon : 98 % de paiements numériques, 68 % d'achats par carte)
+      var avis_ = pct_ == null ? 'Nous n’avons pas de chiffre pour ce pays : prévoyez un peu d’espèces en plus de la carte.'
+        : pct_ >= 90 ? 'La carte (et le paiement par téléphone) est la règle presque partout : gardez seulement un peu d’espèces pour les petits commerces, marchés, pourboires et toilettes payantes.'
+        : pct_ >= 65 ? 'La carte passe dans la plupart des commerces des villes, mais les espèces restent courantes : prévoyez-en pour les marchés, petits restaurants, taxis et transports.'
+        : 'Les espèces restent le moyen de paiement le plus sûr : retirez au distributeur d’une banque dès l’arrivée et gardez des petites coupures ; la carte sert surtout dans les hôtels et grandes enseignes.';
+      var dq_ = (d.distributeurs || []).length;
+      return 'Espèces ou carte ' + aV(d.nom) + ' ? ' + avis_ + pmTxt()
+        + (d.devise ? '<p>Monnaie : <b>' + E(d.monnaie || d.devise) + '</b>' + (d.devise !== 'EUR' ? ' (' + E(d.devise) + ') ; refusez la « conversion dynamique » (payer dans votre monnaie), presque toujours plus chère' : '') + '.</p>' : '')
+        + (dq_ ? '<p>' + cpt(d.nb_distributeurs || dq_, 'distributeur de billets recensé', 'distributeurs de billets recensés') + ' ' + aV(d.nom) + ' dans OpenStreetMap : demandez « où retirer de l’argent ' + aV(d.nom) + ' ? » pour les plus proches.</p>' : '') + lien(d);
+    }
     // 01/01/2027 (19 h 15, Regard du voyageur « espèces ou carte ») : distributeurs de billets et bureaux de change OpenStreetMap
     var bch = / (bureaux? de change|changer (de l |mon |mes |des )?(argent|euros?|dollars?|devises?|billets?)|exchange office) /.test(n);
     if (bch || / (distributeurs? (de billets|automatiques?|d argent|de banque)?|dab|gab|atm|retirer (de l )?(argent|especes|liquide|cash)|retrait (d argent|d especes)|ou trouver (de l )?(argent|especes|liquide|cash)) /.test(n)) {
       var dt = ((bch ? d.bureaux_change : d.distributeurs) || []).filter(function (x) { return x.lat != null; });
       var quoi_ = bch ? ['bureau de change', 'recensé', 'recensés', 'Bureaux de change'] : ['distributeur de billets', 'recensé', 'recensés', 'Distributeurs de billets'];
       var cons_ = (d.devise && d.devise !== 'EUR' ? ' Monnaie : ' + E(d.monnaie || d.devise) + '.' : '') + ' Conseil : préférez un distributeur d’une banque (à l’intérieur ou près d’une agence) à ceux des boutiques de souvenirs, refusez la « conversion dynamique » (payer dans votre monnaie) et évitez les bureaux de change des aéroports, souvent plus chers.';
+      if (pmQ.atm && !bch) cons_ += ' Dans le pays, on compte ' + nb(Math.round(pmQ.atm[0])) + ' distributeurs pour 100 000 adultes (FMI via la Banque mondiale, ' + E(pmQ.atm[1]) + ' ; en France ≈ 85).';
       if (!dt.length) return 'Aucun ' + quoi_[0] + ' n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (le relevé se complète chaque semaine, ville par ville).' + cons_ + lien(d);
       dt.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
       dt.sort(function (a, b) { return a._d - b._d; });

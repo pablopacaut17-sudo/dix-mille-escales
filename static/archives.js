@@ -140,6 +140,12 @@
     }]);
     // 01/01/2027 : trains de nuit (robot_osm, clé « nuit:<relation> » du thème transports_villes), un choix par ligne ; 5e élément = nom pour la boîte
     (d.trains_nuit || []).forEach(function (t) { if (t && t.id) l.push(['transports_villes', 'nuit:' + t.id, 'Train de nuit ' + (t.name || ((t.from || '?') + ' → ' + (t.to || '?'))), function (v) { return v ? '<p>' + E(v.name || '') + (v.from || v.to ? ' · ' + E(v.from || '?') + ' → ' + E(v.to || '?') : '') + (v.operator ? ' · ' + E(v.operator) : '') + '</p><p class="note">OpenStreetMap, ODbL.</p>' : ''; }, 'trains_nuit']); });
+    // 01/01/2027 (23 h 15) : espèces ou carte (robot_paiements.py, Banque mondiale), clé « pays/<CC> »
+    l.push(['paiements', 'pays/' + cc, 'Espèces ou carte : paiements par carte et distributeurs du pays (Banque mondiale)', function (v) {
+      if (!v) return '';
+      var L_ = { numerique: 'paiement par carte, téléphone ou virement', carte: 'achat par carte', compte: 'compte en banque ou mobile', atm: 'distributeurs pour 100 000 adultes' };
+      return '<ul>' + Object.keys(L_).filter(function (k) { return v[k]; }).map(function (k) { return '<li>' + L_[k] + ' : <b>' + String(v[k][0]).replace('.', ',') + (k === 'atm' ? '' : ' %') + '</b> (' + E(v[k][1]) + ')</li>'; }).join('') + '</ul><p class="note">Banque mondiale (Global Findex, FMI), CC BY 4.0.</p>';
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     // 31/12/2026 (4e séance) : part des nuitées étrangères de la région NUTS 2 (Eurostat), clé « regions/<code> » ; 5e élément = nom pour la boîte
     var vr = d.visiteurs && d.visiteurs.region;

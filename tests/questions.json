@@ -1177,5 +1177,16 @@
    "Lisbonne",
    "conversion dynamique"
   ]
+ },
+ {
+  "q": "Quel temps fait-il à Montréal en décembre ?",
+  "contient": [
+   "Montréal",
+   "°C"
+  ],
+  "interdit": [
+   "Boulangerie",
+   "Avec le temps"
+  ]
  }
 ]

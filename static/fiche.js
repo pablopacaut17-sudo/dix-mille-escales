@@ -17,6 +17,8 @@
     var m = a.match(/^(?:https?:\/\/)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:\/\S*)?$/i);
     return m ? m[1] : a;
   }
+  // 01/01/2027 : comme build.py, une valeur qui contient « < » est déjà du HTML (lien « Langue des signes » affiché en code brut
+  // sur les fiches légères, ligne « Paiements »)
   var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Lune ce soir': 1, 'Week-end': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
   function lireJson(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
@@ -109,7 +111,7 @@
     }
     if (c.blason) document.querySelector('.city').insertAdjacentHTML('afterbegin', '<img class="blason" src="' + E(c.blason.url) + '" alt="Blason de ' + E(d.nom) + '">');
     // Fiche d'identité
-    h += '<section class="facts" aria-label="Fiche d’identité"><dl>' + (c.facts || []).map(function (x) { return '<div><dt>' + E(x[0]) + '</dt><dd>' + (HTML_OK[x[0]] || /<br>/.test(x[1]) ? x[1] : E(x[1])) + '</dd></div>'; }).join('') + '</dl></section>';
+    h += '<section class="facts" aria-label="Fiche d’identité"><dl>' + (c.facts || []).map(function (x) { return '<div><dt>' + E(x[0]) + '</dt><dd>' + (HTML_OK[x[0]] || /</.test(x[1]) ? x[1] : E(x[1])) + '</dd></div>'; }).join('') + '</dl></section>';
     if (d.securite && d.securite.niveau >= 2) h += '<p class="alerte" style="--a:#C99A00"><b>Sécurité : niveau ' + d.securite.niveau + ' sur 4, ' + E(d.securite.libelle.toLowerCase()) + '.</b> Consultez les Conseils aux voyageurs du ministère des Affaires étrangères avant de partir.</p>';
     if (c.resume) h += sec('en-bref', 'En bref', prose(c.resume, 4));
     var txt = c.textes || {};

@@ -592,6 +592,17 @@ def auteur_photo(a):
     return m_.group(1) if m_ else a
 
 
+def paiements_txt(pm):
+    """01/01/2027 : « carte ou téléphone : 98 % des adultes (2021) · carte : 68 % · 112 distributeurs pour 100 000 adultes »."""
+    p = []
+    if pm.get("numerique"):
+        p.append(f'paiement par carte, téléphone ou virement : <b>{round(pm["numerique"][0])} %</b> des adultes ({E(pm["numerique"][1])})')
+    if pm.get("carte"):
+        p.append(f'achat par carte : {round(pm["carte"][0])} %')
+    if pm.get("atm"):
+        p.append(f'{nombre(round(pm["atm"][0]))} distributeurs pour 100 000 adultes')
+    return maj(" · ".join(p))
+
 def img_commons(u, alt):
     """Photo Commons (vignette 800 px du robot Photos) : 480 px sur téléphone, 800 px sur grand écran (21/12/2026, robot
     Vitesse : Lisala à 2,8 Mo sur téléphone à cause des photos)."""
@@ -2572,6 +2583,9 @@ def page_ville(v, ctx):
     if ls_:  # 31/12/2026 (Regard du voyageur : voyageurs sourds ou malentendants)
         facts.append(("Langue des signes", ", ".join(f'<a href="https://www.wikidata.org/wiki/{E(x["qid"])}" rel="noopener" target="_blank">{E(x["nom"])}</a>' for x in ls_)
                       + " <small>(Wikidata, CC0)</small>"))
+    pm_ = ctx.get("paiements", {}).get(v["pays"])
+    if pm_ and (pm_.get("numerique") or pm_.get("carte")):  # 01/01/2027 : espèces ou carte (Banque mondiale, Global Findex)
+        facts.append(("Paiements", paiements_txt(pm_) + ' <small>(Banque mondiale, Global Findex, CC BY 4.0)</small>'))
     if pays.get("indicatif"):
         facts.append(("Indicatif", E(pays["indicatif"])))
     if capitale and capitale != v["nom"]:
@@ -3011,6 +3025,7 @@ def page_ville(v, ctx):
                "langues": pays.get("langues", []), "indicatif": pays.get("indicatif", ""), "capitale": capitale,
                "langues_ici": ctx.get("langues_regions", {}).get(str(v["id"]), []),
                "signes": [x["nom"] for x in ctx.get("langue_signes", {}).get(v["pays"], [])],
+               **({"paiements": ctx["paiements"][v["pays"]]} if ctx.get("paiements", {}).get(v["pays"]) else {}),
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
@@ -3801,6 +3816,7 @@ def main():
     ctx["urgences"] = (lire("urgences.json", {}) or {}).get("pays", {})
     ctx["pratique"] = (lire("pratique.json", {}) or {}).get("pays", {})
     ctx["pourboire_eau"] = (lire("pourboire_eau.json", {}) or {}).get("pays", {})  # 21/12/2026
+    ctx["paiements"] = (lire("paiements.json", {}) or {}).get("pays", {})  # 01/01/2027 : robot_paiements.py (Banque mondiale, CC BY 4.0)
     ctx["langue_signes"] = (lire("langue_signes.json", {}) or {}).get("pays", {})  # 31/12/2026 : robot_langue_signes.py (Wikidata CC0)
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
     # 31/12/2026 : langue officielle de la ville ou de sa région (Montréal : français, Barcelone : catalan…), robot_langues_regions.py
