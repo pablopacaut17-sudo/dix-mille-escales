@@ -279,6 +279,10 @@
       var nc = d.nb_coworking || d.coworking.length;
       BC += '<p class="lead"><b>Espaces de coworking</b> (' + nb(nc) + ') : ' + d.coworking.slice(0, 10).map(function (f) { return E(f.nom || '') + (f.wifi === 'oui' ? ' <span class="d">(Wi-Fi)</span>' : ''); }).join(', ') + (nc > 10 ? ' …' : '') + '</p>';
     }
+    if (d.consignes && d.consignes.length) {  // consignes à bagages (01/01/2027)
+      var lc = d.consignes;
+      BC += '<p class="lead"><b>Consignes à bagages</b> (' + nb(d.nb_consignes || lc.length) + ') : la plus proche du centre à ' + String(lc[0].distance_km || 0).replace('.', ',') + ' km' + (lc[0].direction && lc[0].distance_km >= 0.3 ? ' ' + E(lc[0].direction) : '') + (lc[0].nom ? ' (' + E(lc[0].nom) + ')' : '') + '. Demandez « où laisser mes bagages… » dans la boîte à questions.</p>';
+    }
     if (ESS.length || COM.length || BC) h += sec('essentiels', 'Plages, marchés, randonnées, sport, quartiers et commodités', ESS.map(function (x) {
       var n = d['nb_' + x[0]] || d[x[0]].length;
       return '<p class="lead"><b>' + x[1] + '</b> (' + nb(n) + ') : ' + d[x[0]].slice(0, 15).map(function (f) { return E(f.nom) + (x[0] === 'sport' && f.type ? ' <span class="d">(' + E(f.type.toLowerCase()) + ')</span>' : '') + (f.distance_km > 3 && f.direction ? ' <span class="d">(' + String(f.distance_km).replace('.', ',') + ' km ' + E(f.direction) + ')</span>' : ''); }).join(', ') + (n > 15 ? ' …' : '') + '</p>';

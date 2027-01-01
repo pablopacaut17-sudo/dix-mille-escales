@@ -2391,7 +2391,7 @@ def page_ville(v, ctx):
     infos_pratique = 0
     # Bornes de recharge et espaces de coworking (01/12/2026) : mêmes listes compactes
     for cle_, type_, n_max in (("toilettes", "Toilettes publiques", 10), ("eau_potable", "Eau potable", 5),
-                               ("bornes", "Borne de recharge", 6), ("coworking", "Espace de coworking", 10)):  # peu, pour le poids du site
+                               ("bornes", "Borne de recharge", 6), ("coworking", "Espace de coworking", 10), ("consignes", "Consigne à bagages", 6)):  # peu, pour le poids du site
         l_ = sorted([f for f in pratique_ if f["type"] == type_], key=lambda f: f.get("distance_km", 99))
         if l_:
             champs_ = ("nom", "lat", "lon", "distance_km", "direction", "payant", "fauteuil", "table_a_langer", "horaires") if cle_ in ("toilettes", "eau_potable") \
@@ -2920,6 +2920,11 @@ def page_ville(v, ctx):
         l_ = essentiels["coworking"]
         n_ = essentiels["nb_coworking"]
         blocs_q.append(f'<p class="lead"><b>Espaces de coworking</b> ({n_}) : ' + ", ".join(E(x.get("nom", "")) + (" <span class=\"d\">(Wi-Fi)</span>" if x.get("wifi") == "oui" else "") for x in l_[:10]) + (" …" if n_ > 10 else "") + "</p>")
+    if essentiels.get("consignes"):  # 01/01/2027 (Regard du voyageur : bagages le jour du départ)
+        l_ = essentiels["consignes"]
+        blocs_q.append(f'<p class="lead"><b>Consignes à bagages</b> ({essentiels["nb_consignes"]}) : la plus proche du centre à {str(l_[0].get("distance_km", 0)).replace(".", ",")} km'
+                       + (f" {E(l_[0]['direction'])}" if l_[0].get("direction") and l_[0].get("distance_km", 0) >= 0.3 else "")
+                       + (f" ({E(l_[0]['nom'])})" if l_[0].get("nom") else "") + ". Demandez « où laisser mes bagages… » dans la boîte à questions.</p>")
     if blocs_q:
         corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport, quartiers et commodités</h2>' + "".join(blocs_q)
                      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p></section>')

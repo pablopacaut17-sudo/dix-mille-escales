@@ -1148,6 +1148,20 @@
           return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
         }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Disponibilité et prix à vérifier dans l’application de l’opérateur avant de vous déplacer.</p>';
     }
+    // 01/01/2027 (Regard du voyageur : le jour du départ, après avoir rendu la chambre) : consignes et casiers OpenStreetMap
+    if (/ (consignes?|casiers?|bagageries?|left luggage|luggage) /.test(n) || (/ (bagages?|valises?|sacs? a dos) /.test(n) && / (laisser|deposer|garder|stocker|entreposer|ou mettre) /.test(n))) {
+      var cg = (d.consignes || []).filter(function (x) { return x.lat != null; });
+      if (!cg.length) return 'Aucune consigne à bagages n’est encore recensée ' + aV(d.nom) + ' dans OpenStreetMap (le relevé se complète chaque semaine). Pensez à demander à votre hébergement : beaucoup gardent les valises le jour du départ ; les grandes gares ont souvent une consigne.' + lien(d);
+      cg.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      cg.sort(function (a, b) { return a._d - b._d; });
+      return 'Consignes à bagages les plus proches ' + de + ' (' + cpt(d.nb_consignes || cg.length, 'recensée', 'recensées') + ' ' + aV(d.nom) + ') :'
+        + liste(cg.slice(0, 6), function (x) {
+          var det = [];
+          if (x.adresse) det.push(E(x.adresse));
+          if (x.horaires) det.push('horaires : ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires));
+          return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
+        }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Horaires et prix à vérifier sur place ; votre hébergement peut aussi garder vos valises.</p>';
+    }
     if (/ (co ?working|coworkings?|espaces? de travail partages?|bureaux? partages?) /.test(n)) {
       var c = (d.coworking || []).filter(function (x) { return x.lat != null; });
       if (!c.length) return 'Aucun espace de coworking n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (ou les robots ne sont pas encore passés). Les cafés signalés avec Wi-Fi peuvent dépanner : demandez « café avec wifi ' + aV(d.nom) + ' ».' + lien(d);
