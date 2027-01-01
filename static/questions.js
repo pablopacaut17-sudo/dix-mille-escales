@@ -1072,6 +1072,32 @@
       + '<p>Horaires d’un lieu précis : demandez « horaires de … ' + aV(d.nom) + ' » ou « restaurants ouverts le ' + we[0] + ' ' + aV(d.nom) + ' ».</p>'
       + '<p class="note">Jours du week-end d’après les données internationales CLDR (Unicode) intégrées à votre navigateur ; certaines régions ou entreprises font autrement.</p>';
   }
+  /* 01/01/2027 (Amélioration, 5e séance ; Regard du voyageur, idée « Premier jour sur place ») : « je viens d'arriver à Lisbonne,
+     par quoi commencer ? » : réponse courte qui assemble ce que la fiche sait déjà (heure, météo du jour, argent, urgences, eau,
+     pourboire, transports, 3 lieux à voir, prudence), avec les questions à poser ensuite ; 0 octet de données. */
+  function premierJourQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/ (je viens d arriver|viens d arriver|vient d arriver|venons d arriver|tout juste arrive|juste arrive|premier jour sur place|premiere journee sur place|premieres heures|a l arrivee par quoi|par quoi commencer|que faire en arrivant|quoi faire en arrivant|en arrivant (a|au|aux|en) [a-z]+ (que|quoi|par)|je debarque|on debarque) /.test(q) || !d.nom) return '';
+    var h = '<p><b>Premier jour ' + aV(d.nom) + '</b> : l’essentiel pour bien commencer.</p><ul>';
+    try { if (d.fuseau) h += '<li>🕒 Heure locale : <b>' + new Date().toLocaleTimeString('fr-FR', { timeZone: d.fuseau, hour: '2-digit', minute: '2-digit' }) + '</b> (réglez votre téléphone sur l’heure automatique).</li>'; } catch (e) { }
+    var auj = new Date().toISOString().slice(0, 10), m = (d.meteo || []).filter(function (x) { return x && x.date === auj; })[0] || (d.meteo || [])[0];
+    if (m && m.max != null) h += '<li>🌤️ Météo ' + (m.date === auj ? 'du jour' : 'prévue le ' + E(m.date)) + ' : ' + E(m.ciel || '') + ', ' + Math.round(m.min) + ' à ' + Math.round(m.max) + ' °C' + (m.pluie > 1 ? ', pluie ' + String(m.pluie).replace('.', ',') + ' mm : prenez un parapluie' : '') + '.</li>';
+    if (d.monnaie || d.devise) h += '<li>💶 Argent : on paie en <b>' + E(d.monnaie || d.devise) + '</b>' + (d.devise && d.devise !== 'EUR' ? ' (' + E(d.devise) + ') ; retirez au distributeur d’une banque plutôt qu’au bureau de change de l’aéroport, et refusez la conversion en euros proposée par le terminal' : '') + '.</li>';
+    var u = (d.urgences || []).map(function (x) { return x && x.numero; }).filter(Boolean);
+    if (u.length) h += '<li>🚨 Urgences : <b>' + E(u.slice(0, 3).join(', ')) + '</b>' + (d.indicatif ? ' ; indicatif du pays ' + E(d.indicatif) : '') + '. Notez l’adresse de votre hébergement.</li>';
+    var pe = d.pourboire_eau || {};
+    if (pe.eau && pe.eau.length) h += '<li>🚰 Eau du robinet, d’après Wikivoyage : « ' + E(String(pe.eau[0]).slice(0, 220)) + ' »</li>';
+    else if (d.nb_eau_potable) h += '<li>🚰 ' + d.nb_eau_potable + ' point' + (d.nb_eau_potable > 1 ? 's' : '') + ' d’eau potable connu' + (d.nb_eau_potable > 1 ? 's' : '') + ' en ville (demandez « où remplir ma gourde ' + aV(d.nom) + ' »).</li>';
+    var tl = d.transports && d.transports.lignes, TN = { metro: 'métro', tram: 'tram', bus: 'bus', train: 'train', ferry: 'bateau' }, tt = [];
+    if (tl) Object.keys(TN).forEach(function (k) { if (tl[k]) tt.push(TN[k] + ' (' + tl[k] + ' ligne' + (tl[k] > 1 ? 's' : '') + ')'); });
+    if (tt.length) h += '<li>🚇 Se déplacer : ' + E(tt.join(', ')) + ' ; achetez une carte ou un titre rechargeable dès la première station.</li>';
+    var v = (d.voir || []).map(function (x) { return x && x.nom; }).filter(Boolean).slice(0, 3);
+    if (v.length) h += '<li>📍 Pour commencer : <b>' + E(v.join(', ')) + '</b>.</li>';
+    if (d.conseils_ville && d.conseils_ville.length) h += '<li>⚠️ Prudence : ' + E(String(d.conseils_ville[0]).slice(0, 200)) + '</li>';
+    h += '</ul><p>Ensuite, demandez : « pourboire ' + aV(d.nom) + ' », « que faire en 1 jour ' + aV(d.nom) + ' », « où manger ' + aV(d.nom) + ' », « pharmacie ouverte ' + aV(d.nom) + ' », « mots utiles ' + aV(d.nom) + ' ».</p>'
+      + '<p class="note">Réponse assemblée à partir de la fiche (météo, OpenStreetMap, Wikivoyage, conseils aux voyageurs) ; vérifiez les horaires sur place.</p>';
+    return h;
+  }
   /* 01/01/2027 (archives de tout : journal des lieux lu par la boîte) : « qu'est-ce qui a changé à Lyon ? », « nouveaux
      restaurants à Lyon », « lieux fermés définitivement à Lyon », « les horaires du musée X ont-ils changé ? » : journal des
      changements OpenStreetMap relevés par le guide (d.changements, 30 derniers, robot_osm.py), 0 octet de plus. */
@@ -2149,6 +2175,8 @@
             if (flq) { rep.innerHTML = tete + flq + boutonIA(q, d, 1) + '</div>'; return; }
             var chq = changementsQ(q, d, f);  // journal des lieux : nouveaux, fermés, horaires changés (01/01/2027, 4e séance)
             if (chq) { rep.innerHTML = tete + chq + boutonIA(q, d, 1) + '</div>'; return; }
+            var pjq = premierJourQ(q, d);  // « je viens d'arriver à Lisbonne, par quoi commencer ? » (01/01/2027, 5e séance)
+            if (pjq) { rep.innerHTML = tete + pjq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
             if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);

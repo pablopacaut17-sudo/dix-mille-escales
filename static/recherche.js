@@ -211,6 +211,8 @@
     if (vc && !question && / (shabbat|chabbat|sabbat) /.test(t)) rub.unshift({ t: 'question', q: 'shabbat à ' + vc.n, label: '🕯️ Shabbat à ' + vc.n, sub: vc.p + ' · transports et commerces' });  // 01/01/2027 (3e séance)
     if (vc && !question && / (week ?ends?|jours? de repos|repos hebdomadaire) /.test(t)) rub.unshift({ t: 'question', q: 'quels jours est le week-end à ' + vc.n + ' ?', label: '📅 Week-end à ' + vc.n, sub: vc.p + ' · jours de repos du pays' });
     if (vc && !question && / (consignes?|bagages?|casiers?|valises?|luggage) /.test(t)) rub.unshift({ t: 'question', q: 'consigne à bagages à ' + vc.n, label: '🧳 Consignes à bagages à ' + vc.n, sub: vc.p + ' · les plus proches du centre' });
+    // 01/01/2027 (5e séance) : « arrivée Lisbonne », « premier jour Lisbonne » → la boîte (l'essentiel pour commencer)
+    if (vc && !question && / (premier jour|premiere journee|arrivee|arriver|viens d arriver|par quoi commencer) /.test(t) && !/ (aeroport|nuit|23 h|minuit) /.test(t)) rub.unshift({ t: 'question', q: 'je viens d’arriver à ' + vc.n + ', par quoi commencer ?', label: '👋 Premier jour à ' + vc.n, sub: vc.p + ' · argent, urgences, transports, premiers lieux' });
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
     var vl = [], tq = mots_.join(' ') || n;
