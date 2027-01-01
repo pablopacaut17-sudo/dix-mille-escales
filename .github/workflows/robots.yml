@@ -26,6 +26,26 @@ on:
     paths-ignore:
       - "data/*.md"
       - "README.md"
+      # 01/01/2027 : outils de contrôle et de diagnostic (ni le site ni les robots de collecte ne les lisent) et questions
+      # du testeur : les pousser n'annule plus la publication en cours (4 annulations le matin du 01/01).
+      - "tests/**"
+      - ".github/workflows/diagnostic.yml"
+      - "robots/sonde_pages.py"
+      - "robots/verif_en_ligne.py"
+      - "robots/mesure_vitesse.py"
+      - "robots/mesure_itineraires.py"
+      - "robots/essai_hors_ligne.py"
+      - "robots/essai_application.mjs"
+      - "robots/relecture_fiches.py"
+      - "robots/explorateur_recherche.py"
+      - "robots/robot_explorateur.py"
+      - "robots/robot_coherence.py"
+      - "robots/robot_controle.py"
+      - "robots/robot_vitesse.py"
+      - "robots/robot_hors_ligne.py"
+      - "robots/robot_questions_villes.py"
+      - "robots/test_lieux.py"
+      - "robots/controles_commun.py"
 
 permissions:
   contents: write

@@ -171,7 +171,7 @@
   }
   function luneQ(q0) {  // question sur la lune ou le ciel de nuit (avant les lieux : un bar « La Pleine Lune » ne doit pas voler la réponse)
     var q = ' ' + norm(q0) + ' ';
-    return /( lunes? |pleine lune|nouvelle lune|lunaire|sans lune|nuit noire|ciel noir|voir les etoiles|observer (les etoiles|le ciel)|etoiles? filantes?|perseides?|geminides?|voie lactee)/.test(q) && !/lune de miel/.test(q);
+    return /( lunes? |pleine lune|nouvelle lune|lunaire|sans lune|nuit noire|ciel noir|voir les etoiles|observer (les etoiles|le ciel)|etoiles? filantes?|perseides?|geminides?|voie lactee)/.test(q) && !/lune de miel/.test(q) && !/(nouvel an lunaire|calendrier lunaire|fete lunaire)/.test(q);  // 01/01/2027 : Nouvel An lunaire → lunaireQ
   }
   function lune(d, mois, q) {
     var jd = function (t) { return t / 864e5 + 2440587.5; }, ms = function (j) { return (j - 2440587.5) * 864e5; };
@@ -997,6 +997,41 @@
         : '<p>À ' + E(d.nom) + ' (' + E(d.pays) + '), le ramadan change peu la vie quotidienne du voyageur ; les quartiers et restaurants de tradition musulmane vivent surtout le soir, après l’iftar.</p>')
       + '<p>Heure du coucher du soleil (rupture du jeûne) : demandez « coucher du soleil ' + aV(d.nom) + ' le ' + (r.deb ? r.deb.getUTCDate() + ' ' + r.deb.toLocaleDateString('fr-FR', { month: 'long', timeZone: 'UTC' }) : '…') + ' ».</p>'
       + '<p class="note">Dates calculées par votre navigateur (calendrier hégirien Umm al-Qura) ; usages résumés par Dix Mille Escales, à titre indicatif. Voir aussi les Conseils aux voyageurs du ministère des Affaires étrangères.</p>';
+  }
+  // 01/01/2027 (3e séance, Regard du voyageur, idée nouvelle « Voyager pendant le Nouvel An lunaire ») : date du Nouvel An chinois
+  // (Chunjie), du Têt ou du Seollal de l'année citée, calculée par le calendrier chinois (ou coréen « dangi ») intégré au navigateur,
+  // et ce qu'il change pour le voyageur (transports pleins, commerces fermés) ; 0 octet.
+  var PAYS_LUNAIRE = { CN: 'Nouvel An chinois (fête du Printemps, Chunjie)', TW: 'Nouvel An lunaire (Chunjie)', HK: 'Nouvel An lunaire', MO: 'Nouvel An lunaire',
+    SG: 'Nouvel An chinois', MY: 'Nouvel An chinois', VN: 'Têt (Tết Nguyên Đán)', KR: 'Seollal (Nouvel An lunaire coréen)', ID: 'Imlek (Nouvel An chinois)', BN: 'Nouvel An chinois', PH: 'Nouvel An chinois' };
+  function nouvelAnLunaire(an, cal) {
+    var f; try { f = new Intl.DateTimeFormat('en-u-ca-' + cal, { month: 'numeric', day: 'numeric', timeZone: 'UTC' }); } catch (e) { return null; }
+    for (var t = Date.UTC(an, 0, 15); t < Date.UTC(an, 1, 25); t += 864e5) {
+      var p = f.formatToParts(new Date(t)), m = '', j = '';
+      p.forEach(function (x) { if (x.type === 'month') m = x.value; if (x.type === 'day') j = x.value; });
+      if (m === '1' && j === '1') return new Date(t);
+    }
+    return null;
+  }
+  function lunaireQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/ (nouvel an (chinois|lunaire|vietnamien|coreen)|fete du printemps|chunjie|chun jie|tet|seollal|imlek|annee du (rat|buffle|tigre|lapin|dragon|serpent|cheval|chevre|singe|coq|chien|cochon)) /.test(q)) return '';
+    if (/ tet /.test(q) && !/ (fete du tet|nouvel|vietnam|pendant le tet|le tet) /.test(q) && d.cc !== 'VN') return '';
+    var ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear(), cal = d.cc === 'KR' ? 'dangi' : 'chinese';
+    var j = nouvelAnLunaire(an, cal);
+    if (!ma && j && j.getTime() + 15 * 864e5 < Date.now()) { an += 1; j = nouvelAnLunaire(an, cal); }
+    if (!j) return '';
+    var fmt = function (x) { return x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+    var ANI = ['du singe', 'du coq', 'du chien', 'du cochon', 'du rat', 'du buffle', 'du tigre', 'du lapin', 'du dragon', 'du serpent', 'du cheval', 'de la chèvre'], nomF = PAYS_LUNAIRE[d.cc || ''];
+    var h = '<p><b>' + (nomF || 'Nouvel An lunaire') + ' ' + an + '</b> : le <b>' + fmt(j) + '</b> (année ' + ANI[an % 12] + ' dans le zodiaque chinois)'
+      + '. Les fêtes durent plusieurs jours autour de cette date (jusqu’à la fête des Lanternes, quinze jours après, en Chine).</p>';
+    if (nomF) h += '<p>' + E(d.nom) + ' (' + E(d.pays) + ') pendant cette période :</p><ul>'
+      + '<li>C’est la plus grande fête de l’année : des centaines de millions de personnes rentrent dans leur famille. <b>Trains, avions et bus sont pleins</b> et plus chers pendant les semaines qui l’entourent (en Chine, la « migration du Printemps », chunyun) : réservez très tôt.</li>'
+      + '<li>Beaucoup de <b>commerces, restaurants familiaux et administrations ferment</b> de trois jours à une semaine (jours fériés officiels) ; les grands hôtels, centres commerciaux et sites touristiques restent en général ouverts, souvent bondés.</li>'
+      + '<li>À voir : décorations rouges, marchés aux fleurs, danses du lion et du dragon, feux d’artifice et pétards (interdits dans certaines grandes villes), temples très fréquentés le premier jour.</li>'
+      + '<li>Usages : on offre de l’argent dans des enveloppes rouges ; évitez le blanc et le noir pour un cadeau, et de parler de malheur les premiers jours.</li></ul>';
+    else h += '<p>À ' + E(d.nom) + ' (' + E(d.pays) + '), le Nouvel An lunaire n’est pas un jour férié national ; les quartiers chinois ou vietnamiens, s’il y en a, le fêtent souvent (défilés, danses du lion).</p>';
+    return h + '<p>Jours fériés du pays cette année-là : demandez « jours fériés ' + aV(d.nom) + ' en ' + an + ' ».</p>'
+      + '<p class="note">Date calculée par votre navigateur (calendrier ' + (cal === 'dangi' ? 'lunaire coréen' : 'chinois') + ' intégré, données Unicode CLDR) ; usages résumés par Dix Mille Escales, à titre indicatif.</p>';
   }
   // 01/01/2027 (Regard du voyageur, idée « Jour de repos hebdomadaire ») : jours du week-end du pays d'après les données CLDR
   // intégrées au navigateur (Intl.Locale weekInfo : vendredi-samedi en Arabie saoudite, dimanche seul en Inde…) ; 0 octet.
@@ -2004,6 +2039,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var lq = lunaireQ(q, d);  // voyager pendant le Nouvel An lunaire (01/01/2027, 3e séance), avant les archives des fêtes (« fête du Printemps 2027 »)
+            if (lq) { rep.innerHTML = tete + lq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
             if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);
