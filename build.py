@@ -3020,7 +3020,7 @@ def page_ville(v, ctx):
     if ctx.get("meteo_passee", {}).get(str(v["id"])):
         donnees["meteo_passee"] = ctx["meteo_passee"][str(v["id"])]
     if ctx.get("journal_lieux", {}).get(str(v["id"])):
-        donnees["changements"] = ctx["journal_lieux"][str(v["id"])][:12]
+        donnees["changements"] = ctx["journal_lieux"][str(v["id"])][:30]  # 30 depuis le 01/01/2027 (boîte : « qu'est-ce qui a changé à X ? »), la fiche en montre 12
     fh_ = [[x["nom"], sorted(ctx["fetes_ed"][x["qid"]], key=lambda y: (y[0], y[1] or ""))[-12:]]
            for x in ((lire(f"fetes/{v['id']}.json") or {}).get("fetes") or []) if x.get("qid") in ctx.get("fetes_ed", {})]
     if fh_:

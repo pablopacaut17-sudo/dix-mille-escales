@@ -382,7 +382,8 @@
     var segs = h.split(/\s*;\s*/);
     for (var i = 0; i < segs.length; i++) {
       if (!segs[i]) continue;
-      var parts = segs[i].split(/,\s*(?=(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/), remis = {};
+      // « Su,Tu-Th 09:30-17:30 » : une liste de jours n'est coupée qu'après une heure ou « off » (01/01/2027)
+      var parts = segs[i].replace(/(\d|off|closed)\s*,\s*(?=(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)\b)/g, '$1\u0001').split('\u0001'), remis = {};
       for (var k = 0; k < parts.length; k++) {
         var m = parts[k].match(/^((?:(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)(?:-(?:Mo|Tu|We|Th|Fr|Sa|Su))?\s*,?\s*)*)\s*(.*)$/);
         if (!m) return null;
@@ -1070,6 +1071,67 @@
       + (d.cc === 'IL' ? '<p><b>Shabbat</b> : du vendredi au coucher du soleil au samedi soir, la plupart des <b>bus, trains et tramways ne circulent pas</b> (sauf à Haïfa et Eilat, et quelques lignes ou taxis collectifs « sherout »), beaucoup de commerces et restaurants ferment, surtout à Jérusalem ; Tel-Aviv reste plus animée. Dans les hôtels, un « ascenseur de shabbat » s’arrête à chaque étage. Prévoyez vos trajets et vos courses avant le vendredi après-midi ; l’heure exacte du coucher du soleil : demandez « coucher du soleil ' + aV(d.nom) + ' vendredi ».</p>' : '')
       + '<p>Horaires d’un lieu précis : demandez « horaires de … ' + aV(d.nom) + ' » ou « restaurants ouverts le ' + we[0] + ' ' + aV(d.nom) + ' ».</p>'
       + '<p class="note">Jours du week-end d’après les données internationales CLDR (Unicode) intégrées à votre navigateur ; certaines régions ou entreprises font autrement.</p>';
+  }
+  /* 01/01/2027 (archives de tout : journal des lieux lu par la boîte) : « qu'est-ce qui a changé à Lyon ? », « nouveaux
+     restaurants à Lyon », « lieux fermés définitivement à Lyon », « les horaires du musée X ont-ils changé ? » : journal des
+     changements OpenStreetMap relevés par le guide (d.changements, 30 derniers, robot_osm.py), 0 octet de plus. */
+  var CHAMP_CHG = { nom: 'nom', horaires: 'horaires', adresse: 'adresse', type: 'catégorie', payant: 'entrée payante', site: 'site web', telephone: 'téléphone', fauteuil: 'accès en fauteuil' };
+  function changementsQ(q0, d, f) {
+    var q = ' ' + norm(q0) + ' ';
+    var horaires = / (changements? d horaires?|nouveaux? horaires?) /.test(q) || (/ horaires? /.test(q) && / (change|changes|changees?|bouge|modifies?|modifiees?) /.test(q));
+    var nouveaux = / (nouveaux? (lieux?|restaurants?|bars?|cafes?|hotels?|adresses?|commerces?|boutiques?|musees?)|nouvelles? (adresses?|boutiques?)|(ce qui|lieux? qui) (a|ont) ouvert|ouvert recemment|vient d ouvrir|viennent d ouvrir) /.test(q);
+    var fermes = / (lieux?|restaurants?|bars?|cafes?|commerces?|boutiques?|hotels?|adresses?) (fermes? definitivement|disparus?|qui (a|ont) (ferme|disparu))|(a|ont) ferme (recemment|definitivement)|fermetures? definitives?/.test(q);
+    var tout = / (quoi de neuf|qu est ce qui a change|qu est ce qui change|ce qui a change|nouveautes?|derniers? changements?) /.test(q) && !/ (visa|conseils?|taux|devises?|monnaie|securite|formalites?|meteo|temps|population|heure|fuseau|prix) /.test(q);
+    if (!(horaires || nouveaux || fermes || tout)) return '';
+    var l = (d.changements || []).slice();
+    var nomF = f && f.nom ? norm(f.nom) : '';
+    if (nomF) l = l.filter(function (x) { return norm(x[2]) === nomF; });
+    if (horaires) l = l.filter(function (x) { return x[1] === 'modifié' && x[3] === 'horaires'; });
+    else if (nouveaux && !fermes) l = l.filter(function (x) { return x[1] === 'nouveau'; });
+    var TYP = [[/ restaurants? /, /(restaurant|restauration|pizz|brasserie|fast)/i], [/ bars? /, /(bar|pub)/i], [/ cafes? /, /(café|salon de thé)/i], [/ hotels? /, /(hôtel|auberge|hostel|hébergement|maison d.hôtes|appartement)/i], [/ musees? /, /(musée|galerie)/i]];
+    var typ = null; TYP.forEach(function (t) { if (!typ && t[0].test(q)) typ = t[1]; });
+    if (typ && !nomF) l = l.filter(function (x) { return x[1] !== 'modifié' && typ.test(x[3] || ''); });
+    else if (fermes && !nouveaux) l = l.filter(function (x) { return x[1] === 'disparu'; });
+    var quoi = horaires ? ['changement d’horaires', 'changements d’horaires'] : nouveaux && !fermes ? ['nouveau lieu', 'nouveaux lieux'] : fermes && !nouveaux ? ['lieu disparu', 'lieux disparus'] : ['changement', 'changements'];
+    var note = '<p class="note">Archives du guide : à chaque nouvelle lecture d’OpenStreetMap (contributeurs, ODbL), environ une fois par semaine, les nouveaux lieux, les changements d’horaires, de nom ou d’adresse et les lieux qui ont disparu sont gardés avec leur date (les deux derniers mois ici ; tout l’historique dans la page Archives du guide). Un changement relevé peut aussi être une correction faite par un contributeur.</p>';
+    if (!l.length) return '<p>Aucun ' + quoi[0] + ' relevé' + (nomF ? ' pour <b>' + E(f.nom) + '</b>' : '') + ' ' + aV(d.nom) + ' ces deux derniers mois dans les lectures d’OpenStreetMap du guide.</p>' + note;
+    var J = function (x) { return '<b>' + E(dateFr(x[0]).slice(0, 5)) + '</b> : '; };
+    var li = l.slice(0, 15).map(function (x) {
+      if (x[1] === 'nouveau') return '<li>' + J(x) + 'nouveau lieu, <b>' + E(x[2]) + '</b>' + (x[3] ? ' (' + E(x[3]) + ')' : '') + '</li>';
+      if (x[1] === 'disparu') return '<li>' + J(x) + '<b>' + E(x[2]) + '</b>' + (x[3] ? ' (' + E(x[3]) + ')' : '') + ' n’apparaît plus dans OpenStreetMap (fermé ou retiré ?), vu pour la dernière fois le ' + E(dateFr(x[4]) || '?') + '</li>';
+      return '<li>' + J(x) + E(x[2]) + ', ' + E(CHAMP_CHG[x[3]] || x[3]) + ' : ' + (x[4] == null || x[4] === '' ? 'non renseigné' : E(String(x[4]))) + ' → ' + (x[5] == null || x[5] === '' ? 'retiré' : E(String(x[5]))) + '</li>';
+    }).join('');
+    return '<p>' + (l.length > 1 ? l.length + ' ' + quoi[1] + ' relevés' : '1 ' + quoi[0] + ' relevé') + (nomF ? ' pour <b>' + E(f.nom) + '</b>' : '') + ' ' + aV(d.nom) + ' (les plus récents d’abord) :</p><ul>' + li + '</ul>' + note;
+  }
+  /* 01/01/2027 (Regard du voyageur, « Heures de pointe et jours d'affluence d'un lieu ») : « quand éviter la foule au
+     Louvre ? » : indices tirés des horaires OpenStreetMap du lieu (jour de fermeture hebdomadaire → lendemain chargé,
+     nocturnes plus calmes, heure d'ouverture), présentés comme des indices et non comme une mesure ; 0 octet de plus. */
+  function fouleQ(q0, d, f) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!f || !/ (eviter (la |les )?(foule|monde|queues?|files?( d attente)?|touristes)|moins de (monde|foule|touristes|queue)|sans (la )?(foule|queue)|peu de monde|heures? creuses?|heures? de pointe|affluence|bondee?s?|plein de monde|moment le plus calme|plus calme|faire la queue|files? d attente|attente) /.test(q)) return '';
+    // fermetures exceptionnelles datées (« Dec 28-Jan 01 off ») et jours fériés (« PH off ») mises de côté : seule la semaine type compte ici
+    var p = planHoraires(String(f.horaires || '').split(/\s*;\s*/).filter(function (x) { return !/^((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\b[^;]*|PH)\s*(off|closed)?$/i.test(x.trim()); }).join('; '));
+    var note = '<p class="note">Indices tirés des horaires OpenStreetMap du lieu (contributeurs, ODbL), pas une mesure de fréquentation : vacances scolaires, jours fériés, expositions temporaires et gratuités changent tout. Réservez un créneau sur le site officiel quand c’est possible. La saison compte aussi : demandez « ' + E(d.nom) + ' est-elle bondée en août ? ».</p>';
+    var gen = '<li>Arrivez <b>à l’ouverture</b> ou dans les <b>deux dernières heures</b> : le milieu de journée (11 h-15 h) est presque partout le plus chargé, avec les groupes.</li><li>Préférez la <b>semaine</b> au week-end, et évitez les jours fériés et les vacances scolaires du pays.</li>';
+    if (!p || p === 'toujours') return '<p>Pour éviter la foule à <b>' + E(f.nom) + '</b>' + (p === 'toujours' ? ' (ouvert en permanence d’après OpenStreetMap)' : f.horaires ? ' (horaires trop particuliers pour que je les lise sans risque d’erreur : ' + E(heuresFr(f.horaires)) + ')' : ' (horaires non renseignés dans OpenStreetMap)') + ' :</p><ul>' + (p === 'toujours' ? '<li>Tôt le matin ou tard le soir, c’est presque toujours plus calme.</li>' : '') + gen + '</ul>' + note;
+    var ferme = [], fin = [], debut = [];
+    for (var j = 0; j < 7; j++) {
+      if (!p[j].length) { ferme.push(j); continue; }
+      fin[j] = Math.max.apply(null, p[j].map(function (r) { return r[1]; }));
+      debut[j] = Math.min.apply(null, p[j].map(function (r) { return r[0]; }));
+    }
+    var ouverts = [0, 1, 2, 3, 4, 5, 6].filter(function (j) { return ferme.indexOf(j) < 0; });
+    var fins = ouverts.map(function (j) { return fin[j]; }).sort(function (a, b) { return a - b; }), mediane = fins[Math.floor(fins.length / 2)];
+    var noct = ouverts.filter(function (j) { return fin[j] >= mediane + 90 && fin[j] >= 19 * 60; });
+    var li = [];
+    if (ferme.length && ferme.length < 7) {
+      var lend = ferme.map(function (j) { return (j + 1) % 7; }).filter(function (j) { return ferme.indexOf(j) < 0; });
+      li.push('<li>Fermé le <b>' + ferme.map(function (j) { return JOURS_FR[j]; }).join(', ') + '</b>' + (lend.length ? ' : le <b>' + lend.map(function (j) { return JOURS_FR[j]; }).join(', ') + '</b>, lendemain de fermeture, est souvent plus chargé.' : '.') + '</li>');
+    }
+    if (noct.length) li.push('<li><b>Nocturne</b> le ' + noct.map(function (j) { return JOURS_FR[j] + ' (jusqu’à ' + hmFr(fin[j] % 1440) + ')'; }).join(', ') + ' : la fin de soirée est en général le moment le plus calme.</li>');
+    var d0 = ouverts.length ? Math.min.apply(null, ouverts.map(function (j) { return debut[j]; })) : null;
+    if (d0 != null) li.push('<li>Ouverture à <b>' + hmFr(d0) + '</b> (selon le jour) : être devant l’entrée un quart d’heure avant évite la première file.</li>');
+    return '<p>Pour éviter la foule à <b>' + E(f.nom) + '</b> :</p><ul>' + li.join('') + gen + '</ul><p>Horaires : ' + E(heuresFr(f.horaires)) + '</p>' + note;
   }
   function medicQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
@@ -2083,6 +2145,10 @@
             if (fvq) { rep.innerHTML = tete + fvq + boutonIA(q, d, 1) + '</div>'; return; }
             var lq = lunaireQ(q, d);  // voyager pendant le Nouvel An lunaire (01/01/2027, 3e séance), avant les archives des fêtes (« fête du Printemps 2027 »)
             if (lq) { rep.innerHTML = tete + lq + boutonIA(q, d, 1) + '</div>'; return; }
+            var flq = fouleQ(q, d, f);  // « quand éviter la foule au Louvre ? » (01/01/2027, 4e séance)
+            if (flq) { rep.innerHTML = tete + flq + boutonIA(q, d, 1) + '</div>'; return; }
+            var chq = changementsQ(q, d, f);  // journal des lieux : nouveaux, fermés, horaires changés (01/01/2027, 4e séance)
+            if (chq) { rep.innerHTML = tete + chq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
             if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);
