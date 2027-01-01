@@ -17,7 +17,7 @@
     var m = a.match(/^(?:https?:\/\/)?(?:www\.)?([a-z0-9.-]+\.[a-z]{2,})(?:\/\S*)?$/i);
     return m ? m[1] : a;
   }
-  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Lune ce soir': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
+  var HTML_OK = { 'Heure locale': 1, 'Décalage': 1, 'Saison': 1, 'Monnaie': 1, 'Soleil aujourd’hui': 1, 'Lune ce soir': 1, 'Week-end': 1, 'Pourboire': 1, 'Eau du robinet': 1 };  // 29/12/2026 : pourboire et eau (texte déjà échappé par build.py + lien Wikivoyage) s'affichaient en code HTML brut, et la longue adresse faisait déborder l'onglet « Pratique » sur téléphone
   function lireJson(url) {
     return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function (b) {
       var o = new Uint8Array(b);

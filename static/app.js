@@ -58,6 +58,13 @@
       el.textContent=nom.charAt(0).toUpperCase()+nom.slice(1)+' ('+ecl+' % éclairée) · pleine lune vers le '+d;}catch(e){el.textContent='–';}
   });
 
+  /* Week-end du pays (01/01/2027, « Jour de repos hebdomadaire ») : données CLDR intégrées au navigateur (Intl.Locale weekInfo) */
+  scope.querySelectorAll('[data-weekend]').forEach(function(el){
+    try{var lc=new Intl.Locale('und-'+el.getAttribute('data-weekend')),w=lc.getWeekInfo?lc.getWeekInfo():lc.weekInfo;if(!w||!w.weekend){el.closest('div').hidden=true;return;}
+      var J=['','lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'],we=w.weekend.map(function(x){return J[x];});
+      el.textContent=we.join(' et ')+(we.join(',')==='samedi,dimanche'?' (comme en France)':we.length<2?' seulement (banques et administrations fermées ce jour-là)':' (différent de la France : banques et administrations fermées ces jours-là)');}catch(e){var p_=el.closest('div');if(p_)p_.hidden=true;}
+  });
+
   /* Filtres des listes de lieux */
   scope.querySelectorAll('[data-filter-for]').forEach(function(box){
     var list=document.getElementById(box.getAttribute('data-filter-for'));if(!list)return;

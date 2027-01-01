@@ -2525,6 +2525,8 @@ def page_ville(v, ctx):
              ("Soleil aujourd’hui", f'<span data-sun="{v["lat"]},{v["lon"]}" data-suntz="{E(v["fuseau"])}">–</span>'),
              # 31/12/2026 (Regard du voyageur, « Ciel de nuit ») : phase de la lune ce soir et prochaine pleine lune, calculées dans le navigateur
              ("Lune ce soir", f'<span data-moon="{v["lat"]}" data-moontz="{E(v["fuseau"])}">–</span>'),
+             # 01/01/2027 (Regard du voyageur, « Jour de repos hebdomadaire ») : jours du week-end du pays, données CLDR du navigateur
+             ("Week-end", f'<span data-weekend="{E(v["pays"])}">–</span>'),
              ("Depuis Paris", trajet)]
     pr = ctx["pratique"].get(v["pays"], {})
     if pr.get("prises"):
@@ -2571,7 +2573,7 @@ def page_ville(v, ctx):
         facts.append(("Capitale du pays", E(capitale)))
     elif capitale:
         facts.append(("Statut", "Capitale du pays"))
-    dl = "".join(f"<div><dt>{k}</dt><dd>{val if k in ('Heure locale', 'Décalage', 'Saison', 'Monnaie', 'Soleil aujourd’hui', 'Lune ce soir') else (val if '<' in str(val) else E(str(val)))}</dd></div>" for k, val in facts)
+    dl = "".join(f"<div><dt>{k}</dt><dd>{val if k in ('Heure locale', 'Décalage', 'Saison', 'Monnaie', 'Soleil aujourd’hui', 'Lune ce soir', 'Week-end') else (val if '<' in str(val) else E(str(val)))}</dd></div>" for k, val in facts)
 
     photo = ""
     if enc.get("photo"):
