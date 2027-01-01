@@ -821,6 +821,45 @@
     });
     });
   }
+  /* 01/01/2027 (Regard du voyageur, « Saison touristique et affluence », 2e partie) : vacances scolaires françaises par zone,
+     lues par le navigateur dans le calendrier scolaire officiel (ministère de l'Éducation nationale, data.education.gouv.fr,
+     Licence Ouverte 2.0 ; API sans clé, CORS ouvert, vérifiée depuis GitHub le 01/01/2027). Rien n'est stocké (0 octet) ; le
+     calendrier est publié d'avance et ne change pas, rien à archiver. mois : 0-11 ou -1 (toute l'année scolaire). */
+  var VAC_API = 'https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-calendrier-scolaire/records';
+  function remplirVacances() {  // appelé pendant la construction de la réponse : remplit la zone juste après son affichage
+    var essais = 0;
+    (function chercher() {  // la réponse peut être affichée un peu plus tard (lecture des données de la ville)
+      var zs = document.querySelectorAll('.q-vacances:not([data-ok])');
+      if (!zs.length && ++essais < 40) return setTimeout(chercher, 150);
+      [].forEach.call(zs, function (z) {
+        z.setAttribute('data-ok', '1'); z.innerHTML = '<p class="note">Vacances scolaires françaises…</p>';
+        vacancesFr(+z.getAttribute('data-mois')).then(function (h) { z.innerHTML = h; });
+      });
+    })();
+    return '';
+  }
+  function vacancesFr(mois) {
+    var an = new Date().getFullYear(), m0 = new Date().getMonth(), y = m0 >= 7 ? an : an - 1;
+    var annees = '"' + y + '-' + (y + 1) + '","' + (y + 1) + '-' + (y + 2) + '"';
+    var u = VAC_API + '?select=description,zones,start_date,end_date&group_by=description,zones,start_date,end_date'
+      + '&where=' + encodeURIComponent('annee_scolaire in (' + annees + ') and zones in ("Zone A","Zone B","Zone C")') + '&order_by=start_date&limit=100';
+    var jr = function (iso, moins) { var t = new Date(new Date(iso).getTime() - (moins ? 864e5 : 0)); return t.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', timeZone: 'Europe/Paris' }).replace(/^1 /, '1er '); };
+    return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) {
+      var l = (j.results || []).filter(function (x) { return x.start_date && x.end_date && new Date(x.end_date) > new Date(); });
+      if (mois > -1) l = l.filter(function (x) {  // vacances qui touchent le mois demandé (prochaine occurrence)
+        var a = new Date(x.start_date), b = new Date(x.end_date), yy = mois >= m0 ? an : an + 1, d1 = new Date(Date.UTC(yy, mois, 1)), d2 = new Date(Date.UTC(yy, mois + 1, 1));
+        return a < d2 && b > d1;
+      });
+      if (!l.length) return mois > -1 ? '<p>🇫🇷 Aucune vacance scolaire française ce mois-là : peu de familles françaises en voyage.</p>' : '';
+      var par = {};
+      var vus = {};  // deux fins possibles pour les mêmes vacances (élèves / enseignants) : la première seulement
+      l = l.filter(function (x) { var k = x.description + '|' + x.zones + '|' + x.start_date; if (vus[k]) return false; vus[k] = 1; return true; });
+      l.forEach(function (x) { var k = x.description + '|' + x.start_date + '|' + x.end_date; (par[k] = par[k] || { x: x, z: [] }).z.push(String(x.zones).replace('Zone ', '')); });
+      return '<p>🇫🇷 <b>Vacances scolaires françaises</b>' + (mois > -1 ? ' ce mois-là' : '') + ' (les familles françaises voyagent, trains et hébergements se remplissent) :</p><ul>'
+        + Object.keys(par).slice(0, mois > -1 ? 6 : 9).map(function (k) { var p = par[k]; return '<li>' + E(p.x.description) + ', zone' + (p.z.length > 1 ? 's ' : ' ') + p.z.sort().join(', ') + (p.x.start_date === p.x.end_date ? ' : le ' + jr(p.x.start_date) : ' : du ' + jr(p.x.start_date) + ' au ' + jr(p.x.end_date, 1)) + '</li>'; }).join('')
+        + '</ul><p class="note">Calendrier scolaire officiel (ministère de l’Éducation nationale, data.education.gouv.fr, Licence Ouverte 2.0), lu à l’instant ; zone A : Lyon, Bordeaux, Dijon… ; B : Lille, Marseille, Nantes, Strasbourg… ; C : Paris, Montpellier, Toulouse.</p>';
+    }).catch(function () { return '<p class="note">Vacances scolaires françaises : calendrier officiel momentanément injoignable (education.gouv.fr/calendrier-scolaire).</p>'; });
+  }
   /* Plage : conditions du moment (Open-Meteo, CC BY 4.0) : eau, vagues, vent, UV. Les drapeaux de baignade
      et les alertes officielles ne sont pas en données ouvertes : on le dit, avec le lien officiel. */
   function plageDirect(f, d) {
@@ -1767,7 +1806,7 @@
     // 01/01/2027 (3e séance, idée « Saison touristique et affluence ») : « Venise est-elle bondée en août ? », « quand y a-t-il
     // le moins de touristes à Rome ? » : mois de plus forte curiosité (lectures Wikipédia, déjà dans la fiche) et grandes vacances
     // de l'hémisphère ; réponse honnête : un indice, pas un comptage de visiteurs. 0 octet.
-    if (a(/(bondee?s?|affluence|foule|beaucoup de (monde|touristes)|moins de (monde|touristes)|peu de touristes|haute saison|basse saison|hors saison|periode creuse|eviter (la foule|les touristes)|envahie? (de|par) (touristes|monde)|surtourisme)/)) {
+    if (a(/(vacances scolaires|bondee?s?|affluence|foule|beaucoup de (monde|touristes)|moins de (monde|touristes)|peu de touristes|haute saison|basse saison|hors saison|periode creuse|eviter (la foule|les touristes)|envahie? (de|par) (touristes|monde)|surtourisme)/)) {
       var MQa = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
       var sudA = d.lat != null && d.lat < 0, vac = sudA ? [11, 0] : [6, 7], pic = (d.popularite && d.popularite.pic) || [];
       var forts = pic.concat(vac.filter(function (i) { return pic.indexOf(i) < 0; }));
@@ -1779,6 +1818,7 @@
         + (creux.length ? ' Mois sans doute plus calmes : ' + creux.slice(0, 4).map(function (i) { return MQa[i]; }).join(', ') + ' (à croiser avec la météo).' : '')
         + ' Pour éviter la foule sur place : visitez les sites célèbres à l’ouverture ou en fin de journée, et en semaine plutôt que le week-end.'
         + '<p class="note">Indice calculé par Dix Mille Escales, pas un comptage des visiteurs ; les fêtes et salons locaux peuvent remplir la ville à d’autres dates (voir « fêtes ' + aV(d.nom) + ' »).</p>'
+        + '<div class="q-vacances" data-mois="' + m + '"></div>' + remplirVacances()
         + lien(d, 'quand-partir', 'Voir le climat mois par mois');
     }
     // « Quel temps en été à Rome ? » : le climat de la saison, pas les prévisions de la semaine (chasseur d'erreurs, 01/12/2026)
