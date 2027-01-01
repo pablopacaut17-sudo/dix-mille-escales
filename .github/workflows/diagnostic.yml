@@ -100,6 +100,18 @@ jobs:
           mkdir -p diag
           python3 robots/sonde_pages.py "${{ inputs.villes || 'cornebarrieu-fr,lisbonne-pt' }}" > diag/sonde.txt 2>&1 || true
           cat diag/sonde.txt
+      - name: "01/01/2027 : calendrier scolaire (data.education.gouv.fr, Licence Ouverte) : API et en-têtes CORS, pour « Venise est-elle bondée en février ? »"
+        if: contains(inputs.quoi, 'vacances')
+        run: |
+          mkdir -p diag
+          for v in v2.1 v2.0; do
+            echo "== $v" >> diag/vacances.txt
+            curl -s -m 60 -D - -H "Origin: https://pablopacaut17-sudo.github.io" "https://data.education.gouv.fr/api/explore/$v/catalog/datasets/fr-en-calendrier-scolaire/records?limit=3&where=annee_scolaire%3D%222026-2027%22" | head -c 3000 >> diag/vacances.txt || true
+            echo >> diag/vacances.txt
+          done
+          curl -s -m 60 -o diag/zoneA.ics https://fr.ftp.opendatasoft.com/openscol/fr-en-calendrier-scolaire/Zone-A.ics || true
+          head -c 1500 diag/zoneA.ics >> diag/vacances.txt || true
+          cat diag/vacances.txt
       - name: Dossier du résultat
         run: mkdir -p diag && touch diag/res.txt
       - name: Enregistrer (branche diagnostic)
