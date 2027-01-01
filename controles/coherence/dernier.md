@@ -1,10 +1,10 @@
-# Cohérence des données — 01/01/2027 07:43 UTC
+# Cohérence des données — 01/01/2027 15:57 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8307 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8118 distances de lieux.
 
-Villes contrôlées : al-mawsil-al-jadidah-iq, koln-de, quakertown-us, ibarra-ec, adelaide-au, dallas-us, emerald-au, tohana-in, petrzalka-sk, bweyogerere-ug, oita-jp, souk-ahras-dz, logan-city-au, manaus-br, soweto-za, ibitita-br, pompano-beach-us, lichtenau-de, harbin-cn, sofia-bg, panthersville-us, itaquaquecetuba-br, auckland-nz, phoenix-us, goonellabah-au, khujner-in, seville-es, akbou-dz, binjai-id, mandera-ke, hamilton-nz, belo-horizonte-br, ibadan-ng, biritiba-mirim-br, thornton-us, la-croix-rouge-fr, baoshan-cn, omsk-ru, spanish-lake-us, santa-rita-br, melbourne-au, port-au-prince-ht, nunawading-au, wah-fu-hk, crawley-gb, asilah-ma, ala-er-cn, dolisie-cg, ballarat-au, la-paz-bo, luanda-ao, ingeniero-jacobacci-ar, choloma-hn, sandymount-ie, tokyo-jp, londres-gb, cochituate-us, osasco-br, brisbane-au, the-bronx-us, waitara-au, kurihama-jp, tsentralno-miskyi-ua, makabana-cg, norzagaray-ph, gabela-ao, gold-coast-au, santiago-du-chili-cl, lilongwe-mw, trairi-br, odessa-us, saint-josse-ten-noode-be, wanzhou-cn, vienne-at, three-points-us, ica-pe, sydney-au, houston-us, henley-beach-au, birbhaddar-in …
+Villes contrôlées : north-shore-nz, kawambwa-zm, adelaide-au, guadalajara-de-buga-co, ecatepec-de-morelos-mx, eldoret-ke, samara-ru, kangra-in, patna-in, carrizal-ve, mona-vale-au, raseiniai-lt, novi-sad-rs, airoli-in, dorset-park-ca, medellin-co, saint-paul-us, kisangani-cd, townsville-au, zorgo-bf, melbourne-au, cagua-ve, new-york-us, mbandaka-cd, birmingham-gb, bandar-seri-begawan-bn, tirunelveli-in, fartura-br, birkdale-au, lesznowola-pl, furth-de, dongxing-cn, mauldin-us, belem-br, san-miguel-sv, durban-za, wollongong-au, komtikas-et, sydney-au, valledupar-co, ciudad-juarez-mx, modakeke-ng, kiev-ua, hatti-in, datong-cn, rio-do-oeste-br, inala-au, tecklenburg-de, modena-it, haldwani-in, north-lawndale-us, goiania-br, concord-us, matola-mz, bendigo-au, obudu-ng, auckland-nz, bahia-blanca-ar, merida-mx, koudougou-bf, oslo-no, tiruvennanallur-in, chongqing-cn, irai-br, cannon-hill-au, budapest-vi-kerulet-hu, groningen-nl, zhalantun-cn, brocklehurst-ca, campinas-br, campeche-mx, lusaka-zm, wellington-nz, dedifla-ci, brisbane-au, zipaquira-co, calgary-ca, khenifra-ma, bucarest-ro, furaydis-il …
 
-## 🟡 À surveiller (10)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,12 +15,8 @@ Villes contrôlées : al-mawsil-al-jadidah-iq, koln-de, quakertown-us, ibarra-ec
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (2)
-- **Al Mawşil al Jadīdah (IQ, al-mawsil-al-jadidah-iq)** : « Mossoul compte plus de deux millions d'habitants et s'étend de part et d'autre du Tigre, avec un patrimoine religieux, historique et populaire qui se découvre à… »
-- **Heshan (CN, heshan-cn)** : « Les lieux réunis dans ces faits associent parcs urbains, monuments commémoratifs, musées et un site archéologique. Ce sont des étapes à enchaîner au fil des pla… »
-
-### Adresse d'une autre ville (code postal d'un autre département) (1)
-- **Aureilhan (FR, aureilhan-fr)** : faire « CrossFit Tarbes » : code postal 32730 (la ville est dans le 65)
+### Accroche rédigée qui ne nomme pas la ville (1)
+- **Calgary (CA, calgary-ca)** : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
 
 ## Notes
 
