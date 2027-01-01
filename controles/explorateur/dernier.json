@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2026-12-31T23:51:53Z",
+ "date": "2027-01-01T05:22:17Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 0,
-  "boutons touchés": 253,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 260,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,22 +15,16 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "logan-city-au",
-  "cornebarrieu-fr",
-  "adelaide-au",
-  "enoggera-au",
-  "columbia-us",
-  "bemowo-pl",
-  "suzhou-cn-1793743",
-  "la-dolorita-ve"
+  "rutherford-au",
+  "cuenca-ec",
+  "auckland-nz",
+  "sao-paulo-br",
+  "las-vegas-us",
+  "prague-cz",
+  "visby-se",
+  "bole-cn"
  ],
  "problemes": [
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Cornebarrieu (France, petite) [téléphone]",
-   "detail": "onglet « Plus » : la page dépasse de 131 px : ?"
-  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
@@ -41,7 +35,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 1,
+  "a_corriger": 0,
   "a_surveiller": 1
  }
 }
