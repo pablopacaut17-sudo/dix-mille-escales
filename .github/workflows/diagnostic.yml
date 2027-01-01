@@ -100,6 +100,7 @@ jobs:
           mkdir -p diag
           DME_DONNEES=$PWD/diag python3 robots/robot_paiements.py --force > diag/paiements.txt 2>&1 || true
           python3 -c "import json;d=json.load(open('diag/paiements.json'));print(d['indicateurs']);p=d['pays'];print(len(p),'pays');[print(k,p.get(k)) for k in ('FR','JP','PT','DE','US','GB','IN','CN','MA','TH','BR','SE')]" >> diag/paiements.txt 2>&1 || true
+          curl -s -m 120 'https://api.worldbank.org/v2/sources/28/indicators?format=json&per_page=5000' | python3 -c "import json,sys;r=json.load(sys.stdin);[print(x['id'],'|',x['name']) for x in r[1] if 'card' in x['name'].lower() and '15+' in x['name'] and not any(w in x['name'].lower() for w in ('female','male','poorest','richest','young','older','primary','secondary','tertiary','rural','urban','labor','income'))]" >> diag/paiements.txt 2>&1 || true
           cat diag/paiements.txt
       - name: "01/01/2027 : sonde des fiches (débordement onglet par onglet, sections présentes), robots/sonde_pages.py"
         if: contains(inputs.quoi, 'sonde')
