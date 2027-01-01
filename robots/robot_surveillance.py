@@ -288,6 +288,22 @@ def main():
     elif not en_cours:
         problemes.append("Archiveur : aucun passage enregistré (journal/archiveur.json absent de la branche donnees-archiveur).")
 
+    # 01/01/2027 : dépôts de réserve dix-mille-escales-donnees-3…6 (installés le 01/01) : copie vérifiée chaque matin par
+    # robot_reserve.py (verifier-reserve.yml) ; les 9 thèmes ne quittent la branche archives qu'après 2 passages identiques.
+    rsv = c.lire("journal/reserve.json")
+    if rsv and rsv.get("date"):
+        th = rsv.get("themes") or {}
+        ko = [t for t, e in th.items() if not e.get("identique")]
+        infos.append(f"Dépôts de réserve : {len(th) - len(ko)} thème(s) sur {len(th)} recopiés à l'identique ; "
+                     f"{rsv.get('jours_identiques_de_suite', 0)} passage(s) nocturne(s) identique(s) de suite sur {rsv.get('jours_requis', 2)} requis"
+                     + (" : prêts à être retirés de la branche archives (séance Amélioration)." if rsv.get("pret_a_retirer") else "."))
+        age_r = (maintenant - date_iso(rsv["date"])).total_seconds() / 3600
+        if ko and age_r < 30:
+            problemes.append("Dépôts de réserve : copie incomplète pour " + ", ".join(f"{t} (-{th[t].get('depot')})" for t in ko)
+                             + " (recopier-archives.yml du dépôt de réserve en échec ?).")
+        if age_r > 50:
+            problemes.append(f"Dépôts de réserve : dernière vérification il y a {age_r:.0f} h (verifier-reserve.yml arrêté ?).")
+
     oublis = non_enregistres()
     if oublis:
         problemes.append("Robots dont les données ne sont jamais enregistrées (ajouter leurs fichiers à « sauver.py --chemins » "

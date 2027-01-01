@@ -1,0 +1,42 @@
+# Vérification des dépôts de réserve (01/01/2027). Les dépôts publics dix-mille-escales-donnees-3 à -6 recopient chaque nuit
+# à 4 h 23 UTC 9 thèmes lourds de la branche « archives » (datatourisme ; notoriete, incontournables ; encyclopedie, histoires,
+# guides ; redaction, photos, liens). Ce robot compare chaque matin, sans jeton ni téléchargement des fichiers (arbres git
+# seuls), la liste des fichiers et les index.json de chaque thème, et compte les passages nocturnes identiques de suite
+# (robots/robot_reserve.py → journal/reserve.json, branche donnees-reserve, lu par le rapport du matin). Les thèmes ne sont
+# retirés de la branche archives d'ici qu'après deux passages identiques de suite (« pret_a_retirer »), jamais avant.
+name: Vérification des dépôts de réserve
+
+on:
+  schedule:
+    - cron: "47 5 * * *"
+    - cron: "17 9 * * *"   # secours, toujours dans la fenêtre 4 h 43-11 h 30 UTC (avant le passage de l'archiveur)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: verifier-reserve, cancel-in-progress: false }
+
+env:
+  DME_DONNEES: ${{ github.workspace }}/donnees
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: robots }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Journal précédent
+        run: |
+          mkdir -p donnees/journal
+          curl -sfL --retry 3 -o donnees/journal/reserve.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/donnees-reserve/journal/reserve.json" || rm -f donnees/journal/reserve.json
+      - name: Comparer la source et les 4 dépôts de réserve
+        run: python3 robots/robot_reserve.py
+      - name: Enregistrer (plusieurs essais)
+        run: |
+          for i in 1 2 3; do python3 robots/sauver.py --branche donnees-reserve --chemins journal/reserve.json && exit 0; sleep $((i*20)); done
+          exit 1

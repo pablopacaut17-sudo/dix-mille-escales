@@ -64,6 +64,8 @@ on:
       - "robots/robot_tsunamis.py"
       - "robots/robot_volcans.py"
       - "robots/robot_encyclopedie.py"  # 01/01/2027 : robot de données, lu par la publication seulement via sa branche
+      - "robots/robot_reserve.py"       # 01/01/2027 : vérification des dépôts de réserve (verifier-reserve.yml)
+      - ".github/workflows/verifier-reserve.yml"
 
 permissions:
   contents: write
