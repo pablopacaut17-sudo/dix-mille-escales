@@ -1188,5 +1188,18 @@
    "Boulangerie",
    "Avec le temps"
   ]
+ },
+ {
+  "q": "Faut-il des espèces à Tokyo ?",
+  "contient": [
+   "Espèces ou carte à Tokyo",
+   "yen"
+  ]
+ },
+ {
+  "q": "Peut-on payer par carte à Lisbonne ?",
+  "contient": [
+   "Espèces ou carte à Lisbonne"
+  ]
  }
 ]

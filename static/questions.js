@@ -1502,7 +1502,7 @@
     if (/ (faut il (avoir |prendre |emporter )?(des |du )?(especes|liquide|cash|argent liquide)|especes ou (la )?carte|carte ou (des )?especes|payer (par |en |avec )(la |une |ma |les )?cartes?|paiements? (par |en )cartes?|cartes? (bancaires?|bleues?|de credit|visa|mastercard) (est elle |sont elles |est |sont )?(acceptees?|passent|passe|marchent|marche)|accepte(nt)? (t on |t il |t elle |t ils )?(la |les )?cartes?|paie t on (par |en )cartes?|payer sans contact|sans contact) /.test(n)) {
       var pct_ = pmQ.carte ? Math.min(pmQ.carte[0] + 15, pmQ.numerique ? pmQ.numerique[0] : 100) : (pmQ.numerique ? pmQ.numerique[0] : null);  // les achats par carte comptent d'abord (Japon : 98 % de paiements numériques, 68 % d'achats par carte)
       var avis_ = pct_ == null ? 'Nous n’avons pas de chiffre pour ce pays : prévoyez un peu d’espèces en plus de la carte.'
-        : pct_ >= 90 ? 'La carte (et le paiement par téléphone) est la règle presque partout : gardez seulement un peu d’espèces pour les petits commerces, marchés, pourboires et toilettes payantes.'
+        : pct_ >= 90 ? 'Presque tout le monde paie par carte ou téléphone dans le pays : la carte passe dans la plupart des commerces, mais gardez un peu d’espèces pour les petits commerces, marchés, taxis, pourboires et toilettes payantes.'
         : pct_ >= 65 ? 'La carte passe dans la plupart des commerces des villes, mais les espèces restent courantes : prévoyez-en pour les marchés, petits restaurants, taxis et transports.'
         : 'Les espèces restent le moyen de paiement le plus sûr : retirez au distributeur d’une banque dès l’arrivée et gardez des petites coupures ; la carte sert surtout dans les hôtels et grandes enseignes.';
       var dq_ = (d.distributeurs || []).length;
