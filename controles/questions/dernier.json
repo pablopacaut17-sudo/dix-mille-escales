@@ -1,36 +1,29 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2027-01-01T05:22:20Z",
+ "date": "2027-01-01T08:12:40Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "rutherford-au",
-  "cuenca-ec",
-  "brisbane-au",
-  "santa-cruz-de-la-sierra-bo",
-  "las-vegas-us",
-  "oslo-no",
-  "visby-se",
-  "bole-cn",
-  "churachandpur-in",
-  "fes-ma"
+  "londres-gb",
+  "paris-fr",
+  "wollongong-au",
+  "red-hill-au",
+  "zumarraga-es",
+  "douala-cm",
+  "adelaide-au",
+  "stockholm-se",
+  "jiaxing-cn",
+  "santa-marta-co",
+  "kamloops-ca",
+  "pal-lahara-in"
  ],
- "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Lieu cité loin de la ville",
-   "ou": "Oslo (Norvège, grande)",
-   "detail": "« Que visiter en 3 jours à Oslo ? » : une étape à 639 km"
-  }
- ],
+ "problemes": [],
  "corrige": [],
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 1
+  "a_surveiller": 0
  }
 }

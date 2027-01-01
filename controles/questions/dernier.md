@@ -1,13 +1,10 @@
-# Questions-réponses par ville — 01/01/2027 05:22 UTC
+# Questions-réponses par ville — 01/01/2027 08:12 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : kyoto-jp, lisbonne-pt, rutherford-au, cuenca-ec, brisbane-au, santa-cruz-de-la-sierra-bo, las-vegas-us, oslo-no, visby-se, bole-cn, churachandpur-in, fes-ma
+Villes contrôlées : londres-gb, paris-fr, wollongong-au, red-hill-au, zumarraga-es, douala-cm, adelaide-au, stockholm-se, jiaxing-cn, santa-marta-co, kamloops-ca, pal-lahara-in
 
-## 🟡 À surveiller (1)
-
-### Lieu cité loin de la ville (1)
-- **Oslo (Norvège, grande)** : « Que visiter en 3 jours à Oslo ? » : une étape à 639 km
+✅ Aucun problème trouvé.
 
 ## Notes
 
