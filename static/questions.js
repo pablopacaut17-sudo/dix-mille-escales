@@ -1928,6 +1928,12 @@
         var villeCible = vc ? vc[1] : villePage;
         if (cel && villeCible && cel[1] !== villeCible && !motsLieu(cel[0]).some(function (m) { return m.length > 2 && !GENERIQUES.test(m); })) cel = null;
         if (cel && archivesQ(q)) cel = null;  // 29/12/2026 : « Aéroports proches il y a une semaine ? » n'est pas l'aéroport de Madala
+        // 01/01/2027 (robot testeur, issue 98) : « le site du Louvre marchait-il le 30 décembre ? » et « histoire de la tour Eiffel
+        // le 20 décembre » s'arrêtaient à la carte du lieu célèbre : ces questions d'archives d'un lieu sont lues dans la fiche de sa ville
+        var celVille = null;
+        if (cel) { var nqc = ' ' + norm(q) + ' ', dtc = dateCitee(nqc) || / (evolution|historique|a change|archives?) /.test(nqc);
+          if (dtc && (/ (site|sites|lien|page web|site web|site internet) /.test(nqc) && / (marche|marchait|fonctionne|fonctionnait|en ligne|mort|casse|accessible|verifie|etat|evolution|historique) /.test(nqc)
+            || / (histoire|anecdotes?|notoriete|celebre|connu|wikipedia|description) /.test(nqc))) { celVille = [cel[2], cel[1], cel[0]]; cel = null; } }
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;
@@ -1942,7 +1948,10 @@
           return;
         }
         var ld = ch ? lieuDemande(q) : '';
-        var v = trouverVille(q), slug = v ? v[1] : derniere;
+        var v = trouverVille(q), slug;
+        // « histoire de la tour de Belém le 30 décembre » : Belém (Brésil) n'est que le nom du lieu, la ville est celle du lieu célèbre
+        if (celVille && (!v || (' ' + motsLieu(celVille[2]).join(' ') + ' ').indexOf(' ' + motsLieu(v[0]).join(' ') + ' ') >= 0)) v = celVille;
+        slug = v ? v[1] : derniere;
         var cp0 = !v && changeQ(q);  // « taux de change du yen il y a un mois » sans ville : la devise suffit (archives, 16/12/2026)
         if (cp0 && cp0.dev) {
           rep.innerHTML = '<div class="q-texte"><p>Lecture des archives du change…</p></div>';
@@ -2020,6 +2029,11 @@
             }
             // 01/01/2027 (archives de tout, dernière donnée lisible seulement par la page Archives) : état du site web d'un lieu
             // nommé, relevé par le robot Liens cassés (thème « liens », une clé par adresse web) : « le site du Louvre marchait-il le 20 décembre ? »
+            if (f && !(f.site && /^https?:/.test(f.site)) && (jl || evl) && / (site|sites|page web|site web|site internet) /.test(nq) && / (marche|marchait|fonctionne|fonctionnait|en ligne|mort|casse|accessible|verifie|etat|evolution|historique) /.test(nq)) {
+              // 01/01/2027 (issue 98) : lieu sans site web connu : le dire plutôt que montrer la carte du lieu
+              rep.innerHTML = tete + '<p>Aucun site web n’est connu pour <b>' + E(f.nom) + '</b> dans les données du guide (OpenStreetMap) : le robot Liens cassés n’a donc rien testé ni archivé pour ce lieu.</p><p class="note"><a href="' + root + 'archives/">Toutes les archives</a></p>' + boutonIA(q, d, 1) + '</div>';
+              return;
+            }
             if (f && f.site && /^https?:/.test(f.site) && / (site|sites|lien|page web|site web|site internet) /.test(nq) && / (marche|marchait|fonctionne|fonctionnait|en ligne|mort|casse|accessible|verifie|etat|evolution|historique) /.test(nq)) {
               var jour1 = jl || new Date().toISOString().slice(0, 10), u0 = f.site;
               rep.innerHTML = tete + '<p>Lecture des archives des liens…</p></div>';

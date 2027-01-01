@@ -1,10 +1,10 @@
 # Feuille de route de Dix Mille Escales
 
-> **Amélioration du 01/01/2027, 2e séance (7 h 10-8 h, heure de Paris ; détails dans data/ameliorations.md)** : publication en marche, 0 🔴, 0 🟠 ; testeur relancé (issue 98 : test passé avant que les pages soient servies).
+> **Amélioration du 01/01/2027, 2e séance (7 h 10-8 h, heure de Paris ; détails dans data/ameliorations.md)** : publication en marche, 0 🔴, 0 🟠 ; issue 98 corrigée à la source (question d'archives d'un lieu célèbre lue dans la fiche de sa ville).
 > - [x] *(01/01/2027)* Design : Lisbonne, barre d'onglets à 662 px au lieu de 1 830 px sur téléphone (fiche d'identité et bandeau « en direct » rangés dans Pratique, carte du monde masquée sur téléphone, onglets.js).
 > - [x] *(01/01/2027)* Archives : trains de nuit lisibles à une date passée (fiche, boîte « trains de nuit au départ de Vienne le 30 décembre ? »).
 > - [x] *(01/01/2027)* Regard du voyageur, idée nouvelle « Voyager pendant le ramadan » faite (boîte, 0 octet).
-> **Reste en priorité** : (1) issue 98 : doit se fermer au testeur relancé ; (2) trains de nuit : vérifier vers le 8/01 les clés « nuit: » sur donnees-lieux-0…3 puis « train de nuit depuis Paris pour Vienne » et « trains de nuit au départ de Vienne le … » en ligne ; (3) incontournables : remesurer vers le 4/01 ; (4) carte taxi japonaise vers le 8/01 ; (5) Lisbonne encore sans bloc « Autour de moi » (le décor du haut et la boîte sont là) : à vérifier en ligne ; (6) Rédaction arrêtée (crédits API, Pablo seul).
+> **Reste en priorité** : (1) issue 98 : doit se fermer au testeur après la publication de ce correctif ; (2) trains de nuit : vérifier vers le 8/01 les clés « nuit: » sur donnees-lieux-0…3 puis « train de nuit depuis Paris pour Vienne » et « trains de nuit au départ de Vienne le … » en ligne ; (3) incontournables : remesurer vers le 4/01 ; (4) carte taxi japonaise vers le 8/01 ; (5) Lisbonne encore sans bloc « Autour de moi » (le décor du haut et la boîte sont là) : à vérifier en ligne ; (6) Rédaction arrêtée (crédits API, Pablo seul).
 
 > **Amélioration du 01/01/2027 (6 h-6 h 55, heure de Paris ; détails dans data/ameliorations.md)** : publication en marche, 0 🔴 ; 4 🟠 traités.
 > - [x] *(01/01/2027)* Testeur (issue 98) : « jours fériés à Lyon en 2027 » (l'année en cours n'allait plus aux archives) corrigé.
