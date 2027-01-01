@@ -9,7 +9,8 @@ Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en h
 - Feuille de route : sections « recherche universelle » et « itinéraires » cochées (tous leurs points faits ; reste la remesure des itinéraires vers le 4/01).
 - Archives : trains de nuit lisibles à une date passée (fiche → « Voir à une date passée », un choix par ligne, clé « nuit:<relation> » du thème transports_villes ; boîte « trains de nuit au départ de Vienne le 30 décembre ? », toutes les lignes lues et réunies) ; build.py garde l'identifiant de chaque ligne.
 - Regard du voyageur, idée nouvelle « Voyager pendant le ramadan » faite : dates du ramadan et de l'Aïd el-Fitr de l'année citée (calendrier hégirien Umm al-Qura du navigateur, à un jour près), usages pour le voyageur dans les pays à majorité musulmane (questions.js ramadanQ) ; 0 octet. « Voyager pendant le ramadan 2027 à Istanbul ? » → 8 février-8 mars, Aïd le 9 mars.
-- Questions : 0 signalement, 0 à vérifier, 0 sans réponse ; 2 questions ajoutées au testeur (trains de nuit à une date passée, ramadan à Marrakech).
+- Regard du voyageur, idée nouvelle « Jour de repos hebdomadaire » (boîte) : « quels jours est le week-end au Caire ? » → vendredi et samedi, Delhi → dimanche seul, d'après les données CLDR intégrées au navigateur (Intl.Locale weekInfo), avant « que faire ce week-end » ; 0 octet.
+- Questions : 0 signalement, 0 à vérifier, 0 sans réponse ; 4 questions ajoutées au testeur (trains de nuit à une date passée, ramadan à Marrakech, histoire de la tour de Belém, week-end à Riyad).
 - Rédaction : toujours arrêtée (crédits API à zéro, Pablo seul), 28 879 villes sur 29 000.
 
 ## 1er janvier 2027 (séance « Amélioration », 6 h-6 h 55 heure de Paris)

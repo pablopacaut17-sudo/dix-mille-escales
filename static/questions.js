@@ -998,6 +998,21 @@
       + '<p>Heure du coucher du soleil (rupture du jeûne) : demandez « coucher du soleil ' + aV(d.nom) + ' le ' + (r.deb ? r.deb.getUTCDate() + ' ' + r.deb.toLocaleDateString('fr-FR', { month: 'long', timeZone: 'UTC' }) : '…') + ' ».</p>'
       + '<p class="note">Dates calculées par votre navigateur (calendrier hégirien Umm al-Qura) ; usages résumés par Dix Mille Escales, à titre indicatif. Voir aussi les Conseils aux voyageurs du ministère des Affaires étrangères.</p>';
   }
+  // 01/01/2027 (Regard du voyageur, idée « Jour de repos hebdomadaire ») : jours du week-end du pays d'après les données CLDR
+  // intégrées au navigateur (Intl.Locale weekInfo : vendredi-samedi en Arabie saoudite, dimanche seul en Inde…) ; 0 octet.
+  function reposQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/ (jours? de repos|jour de conge hebdomadaire|repos hebdomadaire|semaine de travail|quels? jours? (est|sont|c est|tombe) (le )?week ?end|week ?end (est|tombe|c est) (quel|le vendredi|le samedi|le jeudi)|le week ?end (au|en|a|aux) [a-z]+ (est|c est|tombe)) /.test(q) || !d.cc) return '';
+    var w = null; try { var lc = new Intl.Locale('und-' + d.cc); w = lc.getWeekInfo ? lc.getWeekInfo() : lc.weekInfo; } catch (e) { w = null; }
+    if (!w || !w.weekend) return '';
+    var J = ['', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+    var we = w.weekend.map(function (x) { return J[x]; }), std = we.join(',') === 'samedi,dimanche';
+    return '<p>Week-end' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' : <b>' + we.join(' et ') + '</b>' + (we.length < 2 ? ' (un seul jour de repos hebdomadaire)' : '') + ' ; la semaine commence le ' + J[w.firstDay || 1] + '.</p>'
+      + (std ? '<p>Comme en France : administrations, banques et bureaux fermés le week-end ; commerces souvent ouverts le samedi.</p>'
+        : '<p>Différent de la France : administrations, banques et beaucoup de bureaux sont fermés ' + (we.length > 1 ? 'ces jours-là' : 'ce jour-là') + ' et ouverts le ' + (we.indexOf('dimanche') < 0 ? 'dimanche' : 'samedi') + ' ; les commerces, marchés et centres commerciaux restent souvent ouverts' + (we.indexOf('vendredi') >= 0 ? ', parfois avec une pause pendant la grande prière du vendredi, vers midi' : '') + '. Prévoyez vos démarches (banque, consulat, change) en conséquence.</p>')
+      + '<p>Horaires d’un lieu précis : demandez « horaires de … ' + aV(d.nom) + ' » ou « restaurants ouverts le ' + we[0] + ' ' + aV(d.nom) + ' ».</p>'
+      + '<p class="note">Jours du week-end d’après les données internationales CLDR (Unicode) intégrées à votre navigateur ; certaines régions ou entreprises font autrement.</p>';
+  }
   function medicQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/(medicaments?|medocs?|traitement (medical|medicamenteux)|ordonnances?|insuline|seringues?|stupefiants?|psychotropes?|anti ?douleurs?|somniferes?|codeine|tramadol|ritaline|methylphenidate)/.test(q)) return null;
@@ -1989,6 +2004,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
+            if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);
             if (vq0 && vq0.m === 'itin') { repVisite(vq0); return; }
             var dj = derniersJours(q, d);  // « a-t-il plu ces derniers jours ? » (randonneurs, 05/12/2026) : archives de la fiche, 0 octet de plus
