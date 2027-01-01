@@ -1,15 +1,10 @@
-# Cohérence des données — 31/12/2026 22:21 UTC
+# Cohérence des données — 01/01/2027 05:21 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8388 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8250 distances de lieux.
 
-Villes contrôlées : weifang-cn, box-hill-au, union-gap-us, lower-hutt-nz, ibirite-br, san-diego-us, talhar-pk, durban-za, nanuque-br, brisbane-au, voronezh-ru, derby-gb, vinsady-ru, hayward-us, giv-at-hananya-il, cali-co, mahallat-damanah-eg, ait-melloul-ma, hong-kong-island-hk, bellmere-au, gates-north-gates-us, port-moresby-pg, tinaquillo-ve, toronto-ca, shahriar-ir, kisangani-cd, ajuricaba-br, auckland-nz, stockholm-se, amsterdam-west-nl, treptow-de, escondido-us, masinayakkanpatti-in, barquisimeto-ve, um-jar-al-gharbiyya-sd, hosaina-et, kentron-am, hebersham-au, melrose-us-5126550, hamilton-nz, puente-alto-cl, dallas-us, krsehir-tr, mbuji-mayi-cd, lavinia-br, sydney-au, hambourg-de, uzhhorod-ua, gjirokaster-al, saint-louis-de-terrebonne-ca, yotsuya-jp, santiago-du-chili-cl, la-mohammedia-tn, ladysmith-za, changzhi-cn, everton-park-au, jonesboro-us, gold-coast-au, los-angeles-cl, ciudad-nezahualcoyotl-mx, yogyakarta-id, lagos-ng, toay-ar, perth-au, paris-fr, cheremushky-ua, prosperidad-es, jersey-city-us, janiuay-ph, barranquilla-co, piet-retief-za, al-junaynah-sd, khulna-bd, murwillumbah-au, pollock-pines-us, cairns-au, ayacucho-pe, new-york-us, kuningan-id, n-djamena-td …
+Villes contrôlées : atsabe-tl, itaquera-br, sydney-au, cali-co, jacmel-ht, rostov-on-don-ru, visby-se, bole-cn, churachandpur-in, benin-city-ng, kousseri-cm, kenton-za, la-havane-cu, gottingen-de, boiling-spring-lakes-us, kaohsiung-tw, tangua-br, central-coast-au, warwick-farm-au, catia-la-mar-ve, auckland-nz, barquisimeto-ve, stamford-us, madrid-es, bikin-ru, ekibastuz-kz, jowzdan-ir, omdurman-sd, kissidougou-gn, kanyosha-bi, mexicali-mx, saint-etienne-fr, paris-us-4303602, changwon-kr, joao-dourado-br, wollongong-au, kingsley-au, sao-jose-br-3448742, brisbane-au, curitiba-br, pasadena-us, moscou-ru, ahtari-fi, chhatarpur-in, ap-tan-ngai-vn, pointe-noire-cg, saurimo-ao, kericho-ke, san-diego-us, bremen-de, san-pedro-de-tutule-hn, zigong-cn, quixada-br, bendigo-au, auki-sb, coquimbo-cl, adelaide-au, guarulhos-br, st-louis-us, yekaterinburg-ru, killamarsh-gb, shenglilu-cn, jiushixia-cn, niamey-ne, ziguinchor-sn, itu-ng, santiago-de-queretaro-mx, saint-quentin-en-yvelines-fr, columbia-hills-ca, izmir-tr, sao-pedro-da-agua-branca-br, lower-hutt-nz, holland-park-west-au, raposo-tavares-br, perth-au, cordoba-ar, santa-lucia-cotzumalguapa-gt, saint-petersbourg-ru, leer-de, qianjiang-cn-8408334 …
 
-## 🟠 À corriger (1)
-
-### Texte suspect dans les données (1)
-- **Almaty (KZ, almaty-kz)** : complet.guide.aller : gabarit non rempli ({{ … }}) — « ormation sur les vols). (dernière mise à jour : août 2018) {{Tableau des destinations | Aeroflot. (dernière mise à jour : »
-
-## 🟡 À surveiller (13)
+## 🟡 À surveiller (11)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -20,17 +15,13 @@ Villes contrôlées : weifang-cn, box-hill-au, union-gap-us, lower-hutt-nz, ibir
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (3)
-- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
-- **Miraflores (PE, miraflores-pe)** : « On y passe facilement d'une fondation d'art précolombien à un café de quartier ou à une table de fine dining.… »
-- **Calgary (CA, calgary-ca)** : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
-
-### Adresse d'une autre ville (code postal d'un autre département) (2)
+### Adresse d'une autre ville (code postal d'un autre département) (3)
 - **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
 - **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
+- **Igny (FR, igny-fr)** : sante « Dr Laure FOURMY » : code postal 78350 (la ville est dans le 91)
 
-### Texte qui ne cite pas la ville (1)
-- **Al Khums (LY, al-khums-ly)** : resume : « Khoms (arabe : الخمس) est une ville portuaire du nord-ouest de la Libye et le chef-lieu de la chabiyat d'Al Mourqoub. Elle se trouve à 120 k… »
+### Accroche rédigée qui ne nomme pas la ville (1)
+- **East Hampton (US, east-hampton-us)** : « Entre musées, forts et grands parcs au bord de l'eau, cette ville offre une belle variété de visites pour qui aime mêler histoire et nature. Les lieux se succèd… »
 
 ## Notes
 
