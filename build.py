@@ -188,7 +188,9 @@ def trains_nuit_ville(v, ctx):
     res = []
     for i in sorted(ids):
         x = ctx["trains_nuit"][i]
-        res.append({k: x[k] for k in ("name", "from", "to", "operator") if x.get(k)})
+        y = {k: x[k] for k in ("name", "from", "to", "operator") if x.get(k)}
+        y["id"] = str(i)  # 01/01/2027 : clé d'archive « nuit:<id> » (thème transports_villes), lecture à une date passée
+        res.append(y)
     vus, out = set(), []
     for x in sorted(res, key=lambda y: (y.get("from", ""), y.get("to", ""))):
         k = (x.get("from"), x.get("to"), x.get("name"))

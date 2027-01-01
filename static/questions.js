@@ -544,7 +544,7 @@
      pour Rome ». Même lecture que « Voir à une date passée » (static/archives.js, fonction choix). */
   var ARCH_Q = [
     [/(previsions?|prevoyait|annoncait)/, 'previsions'], [/(aeroports?)/, 'aeroports'], [/(ambassade|consulat)/, 'diplomatie'],
-    [/(lignes? de (bus|tram|metro)|transports? en commun|lignes? de transport)/, 'transports_villes'], [/(reseaux? de transport|velos? en libre service|vls )/, 'reseaux'],
+    [/ trains? de nuit /, 'trains_nuit'], [/(lignes? de (bus|tram|metro)|transports? en commun|lignes? de transport)/, 'transports_villes'], [/(reseaux? de transport|velos? en libre service|vls )/, 'reseaux'],
     [/(incontournables|lieux les plus connus)/, 'incontournables'], [/(photos?)/, 'photos'], [/(numeros? d urgence|urgences?)/, 'urgences'],
     [/(pourboire|eau du robinet)/, 'pourboire_eau'], [/(cout de la vie)/, 'cout_jour'], [/(plats?|specialites)/, 'specialites'],
     [/(visa|formalites|passeport)/, 'formalites_jour'], [/(festivals?|fetes)/, 'fetes_releves'], [/(infos? pratiques|prises? electriques?)/, 'pratique'],
@@ -569,7 +569,15 @@
   function archivesRep(x, d) {
     return new Promise(function (ok) {
       chargerArchives(function (A) {
-        var c = A && A.choix ? A.choix(d).filter(function (e) { return (e[4] || e[0]) === x.theme; })[0] : null;
+        var cs = A && A.choix ? A.choix(d).filter(function (e) { return (e[4] || e[0]) === x.theme; }) : [], c = cs[0] || null;
+        // 01/01/2027 : donnée à plusieurs clés (trains de nuit : une par ligne) : toutes lues et réunies
+        if (cs.length > 1 && !x.ev) {
+          Promise.all(cs.slice(0, 12).map(function (e) { return A.valeur(e[0], e[1], x.jour).then(function (r) { return r.valeur === undefined ? '' : '<li><b>' + E(e[2]) + '</b> (relevé du ' + A.dateFr(r.jour) + ')' + e[3](r.valeur) + '</li>'; }, function () { return ''; }); })).then(function (t) {
+            var h = t.filter(Boolean);
+            ok(h.length ? '<p>' + E(d.nom) + ' au ' + A.dateFr(x.jour) + ' : ' + h.length + ' donnée(s) archivée(s).</p><ul>' + h.join('') + '</ul><p class="note">Archives du guide (robot Archiveur).</p>' : '<p>Rien d’archivé au ' + A.dateFr(x.jour) + ' pour ' + E(d.nom) + ' (donnée ajoutée récemment : première archive au prochain passage du robot Archiveur). <a href="' + root + 'archives/">Toutes les archives</a></p>');
+          });
+          return;
+        }
         if (!c) { ok('<p>Cette donnée n’est pas encore archivée pour ' + E(d.nom) + '. <a href="' + root + 'archives/">Toutes les archives</a></p>'); return; }
         var note = '<p class="note">Archives du guide (robot Archiveur, depuis le 16 décembre 2026). Sur la fiche : « Voir à une date passée ». <a href="' + root + 'archives/">Toutes les archives</a></p>';
         if (x.ev) {
@@ -957,6 +965,39 @@
      générales sûres + certificat Schengen (art. 75 de la convention d'application) dans l'espace Schengen + renvoi vers la
      fiche officielle du pays. 0 octet de données. */
   var SCHENGEN = ' AT BE BG HR CZ DK EE FI FR DE GR HU IS IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH ';
+  // 01/01/2027 (Regard du voyageur, idée nouvelle « Voyager pendant le ramadan ») : dates du ramadan et de l'Aïd el-Fitr
+  // calculées dans le navigateur (calendrier hégirien Umm al-Qura d'Intl, à un jour près selon l'observation de la lune),
+  // usages pour le voyageur dans les pays à majorité musulmane ; 0 octet de données.
+  var PAYS_MUSULMANS = ' MA DZ TN LY EG SD MR SN ML NE TD SO DJ KM GM GN SL BF SA AE QA BH KW OM YE JO SY IQ PS TR IR AF PK BD MV ID MY BN UZ KZ KG TJ TM AZ AL XK ';
+  function moisHegire(an) {
+    var f; try { f = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { year: 'numeric', month: 'numeric', day: 'numeric' }); } catch (e) { return null; }
+    var r = { deb: null, fin: null };
+    for (var t = Date.UTC(an, 0, 1); t < Date.UTC(an + 1, 0, 1); t += 864e5) {
+      var p = f.formatToParts(new Date(t + 432e5)), m = 0, j = 0;
+      p.forEach(function (x) { if (x.type === 'month') m = +x.value; if (x.type === 'day') j = +x.value; });
+      if (m === 9 && j === 1 && !r.deb) r.deb = new Date(t);
+      if (m === 10 && j === 1 && r.deb && !r.fin) r.fin = new Date(t);
+    }
+    return r.deb ? r : null;
+  }
+  function ramadanQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!/ (ramadan|ramadhan|ramazan|aid el fitr|aid al fitr|eid|iftar|jeune musulman) /.test(q)) return '';
+    var ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear(), r = moisHegire(an);
+    if (!ma && r && r.fin && r.fin < new Date()) { an += 1; r = moisHegire(an); }
+    if (!r) return '';
+    var fmt = function (x) { return x ? x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '?'; };
+    var veille = r.fin ? new Date(r.fin.getTime() - 864e5) : null, mus = PAYS_MUSULMANS.indexOf(' ' + (d.cc || '') + ' ') >= 0;
+    return '<p><b>Ramadan ' + an + '</b> : du <b>' + fmt(r.deb) + '</b> au <b>' + fmt(veille) + '</b> environ ; <b>Aïd el-Fitr</b> (fin du jeûne) le ' + fmt(r.fin) + '. Les dates réelles peuvent varier d’un jour selon le pays et l’observation de la lune.</p>'
+      + (mus ? '<p>' + E(d.nom) + ' (' + E(d.pays) + ') pendant le ramadan :</p><ul>'
+        + '<li>Du lever au coucher du soleil, beaucoup d’habitants ne mangent ni ne boivent : évitez de manger, boire ou fumer <b>en public</b> dans la journée (c’est mal vu, et interdit par la loi dans certains pays) ; hôtels et restaurants pour touristes restent en général ouverts.</li>'
+        + '<li>Horaires réduits pour les administrations, boutiques et musées ; restaurants souvent fermés à midi, très animés après la rupture du jeûne (<b>iftar</b>, au coucher du soleil) et tard le soir.</li>'
+        + '<li>L’<b>Aïd el-Fitr</b> est un jour férié de plusieurs jours : transports et hébergements pleins, beaucoup de commerces fermés ; réservez tôt.</li>'
+        + '<li>Vente d’alcool parfois suspendue ou limitée pendant tout le mois.</li></ul>'
+        : '<p>À ' + E(d.nom) + ' (' + E(d.pays) + '), le ramadan change peu la vie quotidienne du voyageur ; les quartiers et restaurants de tradition musulmane vivent surtout le soir, après l’iftar.</p>')
+      + '<p>Heure du coucher du soleil (rupture du jeûne) : demandez « coucher du soleil ' + aV(d.nom) + ' le ' + (r.deb ? r.deb.getUTCDate() + ' ' + r.deb.toLocaleDateString('fr-FR', { month: 'long', timeZone: 'UTC' }) : '…') + ' ».</p>'
+      + '<p class="note">Dates calculées par votre navigateur (calendrier hégirien Umm al-Qura) ; usages résumés par Dix Mille Escales, à titre indicatif. Voir aussi les Conseils aux voyageurs du ministère des Affaires étrangères.</p>';
+  }
   function medicQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/(medicaments?|medocs?|traitement (medical|medicamenteux)|ordonnances?|insuline|seringues?|stupefiants?|psychotropes?|anti ?douleurs?|somniferes?|codeine|tramadol|ritaline|methylphenidate)/.test(q)) return null;
@@ -2004,6 +2045,8 @@
             if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var rq = ramadanQ(q, d);  // voyager pendant le ramadan (01/01/2027)
+            if (rq) { rep.innerHTML = tete + rq + boutonIA(q, d, 1) + '</div>'; return; }
             var mq = medicQ(q, d);  // voyager avec un traitement médical (31/12/2026, 4e séance)
             if (mq) { rep.innerHTML = tete + mq + boutonIA(q, d, 1) + '</div>'; return; }
             var tx = taxiQ(q, d, f);  // carte à montrer au chauffeur de taxi (31/12/2026)

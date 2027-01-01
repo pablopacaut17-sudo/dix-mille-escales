@@ -138,6 +138,8 @@
         + (ev.length ? '<p><b>Agenda</b> (' + ev.length + ')</p>' + liste(ev, function (x) { return E(x.n || '') + (x.du ? ' · ' + dateFr(x.du) + (x.au && x.au !== x.du ? ' au ' + dateFr(x.au) : '') : ''); }, 12) : '')
         + '<p class="note">DATAtourisme, Licence Ouverte 2.0.</p>';
     }]);
+    // 01/01/2027 : trains de nuit (robot_osm, clé « nuit:<relation> » du thème transports_villes), un choix par ligne ; 5e élément = nom pour la boîte
+    (d.trains_nuit || []).forEach(function (t) { if (t && t.id) l.push(['transports_villes', 'nuit:' + t.id, 'Train de nuit ' + (t.name || ((t.from || '?') + ' → ' + (t.to || '?'))), function (v) { return v ? '<p>' + E(v.name || '') + (v.from || v.to ? ' · ' + E(v.from || '?') + ' → ' + E(v.to || '?') : '') + (v.operator ? ' · ' + E(v.operator) : '') + '</p><p class="note">OpenStreetMap, ODbL.</p>' : ''; }, 'trains_nuit']); });
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     // 31/12/2026 (4e séance) : part des nuitées étrangères de la région NUTS 2 (Eurostat), clé « regions/<code> » ; 5e élément = nom pour la boîte
     var vr = d.visiteurs && d.visiteurs.region;
