@@ -213,6 +213,8 @@
     if (vc && !question && / (consignes?|bagages?|casiers?|valises?|luggage) /.test(t)) rub.unshift({ t: 'question', q: 'consigne à bagages à ' + vc.n, label: '🧳 Consignes à bagages à ' + vc.n, sub: vc.p + ' · les plus proches du centre' });
     // 01/01/2027 (5e séance) : « arrivée Lisbonne », « premier jour Lisbonne » → la boîte (l'essentiel pour commencer)
     if (vc && !question && / (premier jour|premiere journee|arrivee|arriver|viens d arriver|par quoi commencer) /.test(t) && !/ (aeroport|nuit|23 h|minuit) /.test(t)) rub.unshift({ t: 'question', q: 'je viens d’arriver à ' + vc.n + ', par quoi commencer ?', label: '👋 Premier jour à ' + vc.n, sub: vc.p + ' · argent, urgences, transports, premiers lieux' });
+    // 01/01/2027 (séance de 19 h 15) : « pass transport Lisbonne », « ticket journée Prague » → la boîte (prix du guide, calcul)
+    if (vc && !question && / (pass|passe|ticket|billet|carte) (de )?(transports?|metro|bus|tram|journee|touristique|24 ?h|48 ?h|72 ?h) /.test(t)) rub.unshift({ t: 'question', q: 'pass de transport à ' + vc.n + ', ça vaut le coup ?', label: '🎫 Pass de transport à ' + vc.n, sub: vc.p + ' · prix du guide, à partir de combien de trajets' });
     // 01/01/2027 (séance du soir) : « dernier jour Lisbonne », « départ Lisbonne » → la boîte (bagages, aéroport, derniers achats)
     if (vc && !question && / (dernier jour|derniere journee|jour du depart|depart|je pars|check out) /.test(t) && !/ (premier|arrivee|train de nuit|trains? de nuit) /.test(t)) rub.unshift({ t: 'question', q: 'dernier jour à ' + vc.n + ' avant le départ, que faire ?', label: '🧳 Dernier jour à ' + vc.n, sub: vc.p + ' · bagages, aéroport, derniers achats' });
     add('Aller directement à', rub);

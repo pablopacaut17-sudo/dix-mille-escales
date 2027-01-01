@@ -1184,6 +1184,37 @@
       + '<p class="note">Réponse assemblée à partir de la fiche (OpenStreetMap, Wikidata, prévisions météo) ; temps de trajet estimé à vol d’oiseau, à vérifier sur le site de l’aéroport ou des transports.</p>';
     return h;
   }
+  /* 01/01/2027 (séance de 19 h 15, Regard du voyageur « petit budget transport ») : « pass de transport à Lisbonne, ça vaut
+     le coup ? », « ticket journée métro Prague », « carte touristique Rome » : phrases du guide Wikivoyage (rubrique « Se
+     déplacer », CC BY-SA, déjà collectée) qui citent un pass, une carte ou un ticket avec un prix, réseau de la fiche, et une
+     règle de calcul simple (à partir de combien de trajets un pass se rentabilise) ; 0 octet de plus, aucun appel payant. */
+  function passQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !/ (pass (de )?transports?|pass (metro|bus|tram|journee|touristique|navigo|illimite)|passe (de )?transports?|(carte|ticket|billet|titre|abonnement)s? (de transports?|touristiques?|journee|journalier|illimite|24 ?h|48 ?h|72 ?h|[1-7] jours?|(de |d )?une journee|semaine|hebdomadaire)|(city ?card|citypass|travelcard|oyster|viva viagem|navegante|lisboa card|roma pass|paris visite)|(prix|cout|combien coute) (d un |du |des )?(ticket|billet|trajet)s? (de |du )?(metro|bus|tram|transport)) /.test(q)) return null;
+    var p1 = textesCache[d.slug] ? Promise.resolve(textesCache[d.slug]) : (d.complet ? Promise.resolve({ resume: d.complet.resume, textes: d.complet.textes, guide: d.complet.guide })
+      : lireJson(root + 'villes/' + d.slug + '/textes.json.gz').catch(function () { return {}; }));
+    return p1.then(function (T) {
+      T = T || {}; textesCache[d.slug] = T;
+      var G = T.guide || {}, ph = [];
+      var MOT = /(pass\b|passe\b|carte|card|ticket|billet|titre|abonnement|forfait|travelcard|oyster|zapping|navegante|viva viagem|journ[ée]e|24 ?h|48 ?h|72 ?h|illimit)/i;
+      var PRIX = /(\d+(?:[.,]\d+)?\s?(?:€|euros?|EUR|\$|US\$|£|CHF|Kč|CZK|zł|PLN|Ft|HUF|kr|DKK|SEK|NOK|¥|yens?|JPY|bahts?|THB|dirhams?|MAD|TL|lires?|₺|R\$|pesos?|soles?)|(?:€|\$|£|¥|₺)\s?\d+(?:[.,]\d+)?)/;
+      ['circuler', 'aller', 'comprendre', 'voir', 'faire'].forEach(function (k) {
+        (G[k] || '').split(/\n+/).forEach(function (par) {
+          (par.match(/[^.!?]+(?:[.!?](?=\s|$)|$)/g) || []).forEach(function (x) { x = x.trim(); if (x.length > 25 && x.length < 420 && MOT.test(x) && PRIX.test(x) && ph.indexOf(x) < 0) ph.push(x); });
+        });
+      });
+      var h = '<p><b>Pass et tickets de transport ' + aV(d.nom) + '</b></p>';
+      if (ph.length) h += '<p>Ce qu’en dit le guide Wikivoyage (rubrique « Se déplacer ») :</p>' + ph.slice(0, 5).map(function (x) { return '<p class="q-extrait">' + E(x) + '</p>'; }).join('')
+        + '<p class="note">Texte Wikivoyage (contributeurs, CC BY-SA)' + (d.complet && d.complet.guide_source && d.complet.guide_source.url ? ', <a href="' + E(d.complet.guide_source.url) + '" rel="noopener" target="_blank">article</a>' : '') + ' : les prix changent souvent, vérifiez-les sur le site de l’exploitant avant d’acheter.</p>';
+      else h += '<p>Le guide Wikivoyage de ' + E(d.nom) + ' ne donne pas de prix de pass ou de ticket.</p>';
+      var L = d.transports && d.transports.lignes;
+      if (L) h += '<p>Réseau ' + aV(d.nom) + ' : ' + Object.keys(L).map(function (k) { return L[k] + ' ligne(s) de ' + k.replace('metro', 'métro'); }).join(', ') + '.</p>';
+      else h += '<p>Aucun réseau de transport en commun n’est recensé pour ' + E(d.nom) + ' : un pass n’a sans doute pas d’intérêt, le centre se visite à pied, en taxi ou en voiture.</p>';
+      h += '<p><b>Le calcul</b> : divisez le prix du pass par celui d’un ticket simple. Un pass d’une journée coûte en général 3 à 5 tickets : il ne vaut le coup que si vous prenez au moins autant de trajets ce jour-là (aller, retour, et 1 ou 2 sauts entre quartiers éloignés). Les itinéraires du guide sont pensés à pied : si vos étapes sont à moins de 2 km les unes des autres, des tickets à l’unité (ou une carte rechargeable) suffisent souvent. Une carte touristique (musées + transports) n’est rentable qu’avec 2 ou 3 entrées payantes par jour.</p>'
+        + '<p>Pour préparer : « que faire en 1 jour ' + aV(d.nom) + ' » (distances entre les étapes), « comment aller à l’aéroport ' + deV(d.nom).replace(/^de /, 'depuis ') + ' ».</p>';
+      return h;
+    });
+  }
   /* 01/01/2027 (archives de tout : journal des lieux lu par la boîte) : « qu'est-ce qui a changé à Lyon ? », « nouveaux
      restaurants à Lyon », « lieux fermés définitivement à Lyon », « les horaires du musée X ont-ils changé ? » : journal des
      changements OpenStreetMap relevés par le guide (d.changements, 30 derniers, robot_osm.py), 0 octet de plus. */
@@ -2266,6 +2297,8 @@
             if (chq) { rep.innerHTML = tete + chq + boutonIA(q, d, 1) + '</div>'; return; }
             var pjq = premierJourQ(q, d);  // « je viens d'arriver à Lisbonne, par quoi commencer ? » (01/01/2027, 5e séance)
             if (pjq) { rep.innerHTML = tete + pjq + boutonIA(q, d, 1) + '</div>'; return; }
+            var psq = passQ(q, d);  // « pass de transport à Lisbonne, ça vaut le coup ? » (01/01/2027, séance de 19 h 15)
+            if (psq) { rep.innerHTML = tete + '<p>Lecture du guide…</p></div>'; psq.then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »

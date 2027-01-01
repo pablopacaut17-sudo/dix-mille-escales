@@ -346,7 +346,10 @@ ESPACE2_JS = ("<script>(function(){var F=window.fetch;if(!F||window.__e2)return;
               "E3='https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales-donnees-2/donnees/villes/',"
               "B='https://raw.githubusercontent.com/pablopacaut17-sudo/dix-mille-escales/';"
               "window.fetch=function(u,o){var s=typeof u==='string'?u:(u&&u.url)||'',m=R.exec(s),t=this,a=arguments;"
-              "if(!m)return F.apply(t,a);var h=0;for(var i=0;i<m[1].length;i++)h+=m[1].charCodeAt(i);"
+              "if(!m)return F.apply(t,a);"
+              # 01/01/2027 : fiche sans aucun lieu (marque data-sans-lieux, ex. Mwene) : plus 4 requêtes 404 (Explorateur), même réponse qu'avant
+              "if(m[2]==='lieux'&&document.querySelector('[data-sans-lieux=\"'+m[1]+'\"]'))return Promise.resolve(new Response('{}',{status:404}));"
+              "var h=0;for(var i=0;i<m[1].length;i++)h+=m[1].charCodeAt(i);"
               "var f=m[1]+'/'+m[2]+'.json.gz',L=h%2?[E3+f,B+'espace3/villes/'+f,E2+f]:[E2+f,B+'espace2/villes/'+f,E3+f];"
               "function essai(k){if(k>=L.length)return F.apply(t,a);"
               "return F.call(t,L[k]).then(function(r){return r.ok?r:essai(k+1);},function(){return essai(k+1);});}"
@@ -3226,8 +3229,10 @@ def page_ville(v, ctx):
                  f'<p class="tagline">{E(v["nom"])}, {texte_population(populations(v, enc))}, {E(nom_pays)}. {nombre(total_infos)} informations dans cette fiche.</p></section>'
                  + (f'<p class="note" id="doublon">Cette fiche fait double emploi avec la fiche principale de <a href="../{E(v["doublon_de"][0])}/">{E(v["doublon_de"][1])}</a> '
                     '(même ville, enregistrée deux fois dans GeoNames) : elle n’apparaît plus dans la recherche, et ses informations peuvent être moins complètes.</p>' if v.get("doublon_de") else "")
-                 + f'<div id="fiche-dyn" data-slug="{v["slug"]}" data-niveau="{v["niveau"]}"><p class="note">Chargement de la fiche…</p></div>')
+                 + f'<div id="fiche-dyn" data-slug="{v["slug"]}" data-niveau="{v["niveau"]}"' + ('' if tous else f' data-sans-lieux="{v["slug"]}"') + '><p class="note">Chargement de la fiche…</p></div>')
         return page_legere("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, leger, image=(enc.get("photo") or {}).get("url"))
+    if not tous:  # 01/01/2027 : aucun lieux.json.gz écrit → le navigateur ne le demande plus (ESPACE2_JS)
+        corps.append(f'<i hidden data-sans-lieux="{v["slug"]}"></i>')
     return page("../../", f"{v['nom']} ({nom_pays}) – Dix Mille Escales", desc, "\n".join(corps), image=(enc.get("photo") or {}).get("url"))
 
 
