@@ -1,8 +1,8 @@
-# Cohérence des données — 01/01/2027 15:57 UTC
+# Cohérence des données — 01/01/2027 16:57 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8118 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8275 distances de lieux.
 
-Villes contrôlées : north-shore-nz, kawambwa-zm, adelaide-au, guadalajara-de-buga-co, ecatepec-de-morelos-mx, eldoret-ke, samara-ru, kangra-in, patna-in, carrizal-ve, mona-vale-au, raseiniai-lt, novi-sad-rs, airoli-in, dorset-park-ca, medellin-co, saint-paul-us, kisangani-cd, townsville-au, zorgo-bf, melbourne-au, cagua-ve, new-york-us, mbandaka-cd, birmingham-gb, bandar-seri-begawan-bn, tirunelveli-in, fartura-br, birkdale-au, lesznowola-pl, furth-de, dongxing-cn, mauldin-us, belem-br, san-miguel-sv, durban-za, wollongong-au, komtikas-et, sydney-au, valledupar-co, ciudad-juarez-mx, modakeke-ng, kiev-ua, hatti-in, datong-cn, rio-do-oeste-br, inala-au, tecklenburg-de, modena-it, haldwani-in, north-lawndale-us, goiania-br, concord-us, matola-mz, bendigo-au, obudu-ng, auckland-nz, bahia-blanca-ar, merida-mx, koudougou-bf, oslo-no, tiruvennanallur-in, chongqing-cn, irai-br, cannon-hill-au, budapest-vi-kerulet-hu, groningen-nl, zhalantun-cn, brocklehurst-ca, campinas-br, campeche-mx, lusaka-zm, wellington-nz, dedifla-ci, brisbane-au, zipaquira-co, calgary-ca, khenifra-ma, bucarest-ro, furaydis-il …
+Villes contrôlées : montreal-ca, dili-tl, auckland-nz, canoas-br, rayon-azmol-ua, khartoum-north-sd, bogota-co, soddy-daisy-us, prague-cz, vejalpur-in, garland-us, saint-peters-gb, harekala-in, taizhou-cn-8400694, banjul-gm, porto-walter-br, lilyfield-au, sinfra-ci, jacksonville-us, logan-city-au, sydney-au, codo-br, yuryevets-ru, shubra-al-khaymah-eg, trujillo-pe, fayetteville-us-4110486, krasnoyarsk-ru, karabaglar-tr, coyoacan-mx, leeuwarden-nl, vengara-in, wuwei-cn, asosa-et, estreito-br, botanic-ridge-au, kindu-cd, santiago-de-los-caballeros-do, newcastle-au, melbourne-au, crato-br, suzzara-it, lubumbashi-cd, lima-pe, maywood-us, belgrade-rs, baharestan-ir, el-paso-us, yasenevo-ru, gampaha-lk, bijie-cn, adwa-et, doutor-camargo-br, landsdale-au, mbale-ug, mexico-mx, lower-hutt-nz, adelaide-au, cidade-ademar-br, varenikovskaya-ru, alger-dz, rio-de-janeiro-br, summit-view-us, berlin-de, anqing-cn, riviere-des-prairiespointe-aux-trembles-ca, sector-6-ro, kalka-in, agra-in, yandev-ng, japura-br, greenwith-au, errachidia-ma, leon-de-los-aldama-mx, cairns-au, brisbane-au, jaragua-do-sul-br, nailsworth-gb, kano-ng, cali-co, east-amherst-us …
 
 ## 🟡 À surveiller (8)
 
@@ -16,7 +16,7 @@ Villes contrôlées : north-shore-nz, kawambwa-zm, adelaide-au, guadalajara-de-b
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **Calgary (CA, calgary-ca)** : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
+- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
 
 ## Notes
 
