@@ -1012,6 +1012,27 @@
     }
     return null;
   }
+  // 01/01/2027 (3e séance, idée « Fêtes qui changent le voyage ») : fêtes à date fixe qui remplissent trains et hôtels
+  // (Semaine d'or au Japon et en Chine, Nouvel An bouddhiste d'avril en Asie du Sud-Est) ; 0 octet.
+  var FETES_VOYAGE = [
+    { re: /(golden week|semaine d or)/, cc: 'JP', nom: 'Golden Week (« Semaine d’or »)', deb: [4, 29], fin: [5, 5], txt: 'quatre jours fériés rapprochés (jour de Shōwa, de la Constitution, de la Verdure, des Enfants) : les Japonais partent en masse ; shinkansen, avions et hôtels pleins et plus chers, sites célèbres (Kyoto, Nara, Hakone) bondés. Réservez des mois à l’avance ou évitez ces dates.' },
+    { re: /(golden week|semaine d or|fete nationale chinoise|semaine doree)/, cc: 'CN', nom: 'Semaine d’or de la fête nationale', deb: [10, 1], fin: [10, 7], txt: 'sept jours de congé national : des centaines de millions de voyages en Chine ; trains à grande vitesse complets (billets ouverts 15 jours avant), Grande Muraille, Cité interdite et Shanghai (le Bund) saturés, quotas de visiteurs atteints tôt le matin.' },
+    { re: /(songkran|nouvel an thai|fete de l eau)/, cc: 'TH', nom: 'Songkran (Nouvel An thaï)', deb: [4, 13], fin: [4, 15], txt: 'grande bataille d’eau dans les rues (Bangkok, et surtout Chiang Mai, parfois toute une semaine) : protégez téléphone et papiers dans une pochette étanche ; beaucoup d’habitants rentrent en province, bus et trains pleins ; routes dangereuses ces jours-là.' },
+    { re: /(pi mai|pii mai|nouvel an lao)/, cc: 'LA', nom: 'Pi Mai (Nouvel An lao)', deb: [4, 14], fin: [4, 16], txt: 'fête de l’eau, processions et bains de bouddhas, très vivante à Luang Prabang ; hébergements pleins, réservez.' },
+    { re: /(choul chnam|nouvel an khmer)/, cc: 'KH', nom: 'Choul Chnam Thmey (Nouvel An khmer)', deb: [4, 14], fin: [4, 16], txt: 'trois jours fériés : Phnom Penh se vide, Angkor et les provinces se remplissent ; commerces et administrations fermés.' },
+    { re: /(thingyan|nouvel an birman)/, cc: 'MM', nom: 'Thingyan (Nouvel An birman)', deb: [4, 13], fin: [4, 16], txt: 'fête de l’eau de plusieurs jours : presque tout ferme (banques, administrations, beaucoup de restaurants).' }];
+  function fetesVoyageQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ', ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear();
+    var F = FETES_VOYAGE.filter(function (x) { return x.re.test(q); });
+    if (!F.length) return '';
+    var x = F.filter(function (y) { return y.cc === d.cc; })[0] || F[0];
+    if (!ma && new Date(Date.UTC(an, x.fin[0] - 1, x.fin[1])) < new Date()) an += 1;
+    var dt = function (m) { return new Date(Date.UTC(an, m[0] - 1, m[1])).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }).replace(/ 1 /, ' 1er '); };
+    return '<p><b>' + x.nom + ' ' + an + '</b> : du <b>' + dt(x.deb) + '</b> au <b>' + dt(x.fin) + '</b>' + (x.cc !== d.cc ? ' (' + ({ JP: 'Japon', CN: 'Chine', TH: 'Thaïlande', LA: 'Laos', KH: 'Cambodge', MM: 'Birmanie' })[x.cc] + ')' : '') + '.</p>'
+      + '<p>' + (x.cc === d.cc ? 'À ' + E(d.nom) + ' et dans tout le pays : ' : 'Dans ce pays : ') + x.txt + '</p>'
+      + '<p>Jours fériés exacts de l’année : demandez « jours fériés ' + aV(d.nom) + ' en ' + an + ' ».</p>'
+      + '<p class="note">Dates habituelles de ces fêtes (les jours fériés officiels peuvent être déplacés d’une année à l’autre) ; conseils résumés par Dix Mille Escales, à titre indicatif.</p>';
+  }
   function lunaireQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/ (nouvel an (chinois|lunaire|vietnamien|coreen)|fete du printemps|chunjie|chun jie|tet|seollal|imlek|annee du (rat|buffle|tigre|lapin|dragon|serpent|cheval|chevre|singe|coq|chien|cochon)) /.test(q)) return '';
@@ -2041,6 +2062,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var fvq = fetesVoyageQ(q, d);  // Semaine d'or, Songkran… (01/01/2027, 3e séance)
+            if (fvq) { rep.innerHTML = tete + fvq + boutonIA(q, d, 1) + '</div>'; return; }
             var lq = lunaireQ(q, d);  // voyager pendant le Nouvel An lunaire (01/01/2027, 3e séance), avant les archives des fêtes (« fête du Printemps 2027 »)
             if (lq) { rep.innerHTML = tete + lq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
