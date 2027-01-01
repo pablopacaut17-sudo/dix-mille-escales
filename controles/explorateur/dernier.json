@@ -1,28 +1,28 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2027-01-01T05:22:17Z",
+ "date": "2027-01-01T07:33:01Z",
  "verifie": {
   "pages visitées": 24,
   "sections repliables ouvertes": 4,
-  "boutons touchés": 260,
+  "boutons touchés": 257,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
   "suggestions ouvertes": 2,
   "icônes « Chercher » touchées": 2,
-  "onglets cliqués": 110,
+  "onglets cliqués": 106,
   "liens internes vérifiés": 250
  },
  "villes": [
-  "rutherford-au",
-  "cuenca-ec",
-  "auckland-nz",
-  "sao-paulo-br",
-  "las-vegas-us",
-  "prague-cz",
-  "visby-se",
-  "bole-cn"
+  "pudong-cn",
+  "chelyabinsk-ru",
+  "quakertown-us",
+  "ananindeua-br",
+  "melbourne-au",
+  "san-antonio-us",
+  "willoughby-au",
+  "tohana-in"
  ],
  "problemes": [
   {
