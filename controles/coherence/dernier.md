@@ -1,8 +1,8 @@
-# Cohérence des données — 01/01/2027 16:57 UTC
+# Cohérence des données — 01/01/2027 23:29 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8275 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8351 distances de lieux.
 
-Villes contrôlées : montreal-ca, dili-tl, auckland-nz, canoas-br, rayon-azmol-ua, khartoum-north-sd, bogota-co, soddy-daisy-us, prague-cz, vejalpur-in, garland-us, saint-peters-gb, harekala-in, taizhou-cn-8400694, banjul-gm, porto-walter-br, lilyfield-au, sinfra-ci, jacksonville-us, logan-city-au, sydney-au, codo-br, yuryevets-ru, shubra-al-khaymah-eg, trujillo-pe, fayetteville-us-4110486, krasnoyarsk-ru, karabaglar-tr, coyoacan-mx, leeuwarden-nl, vengara-in, wuwei-cn, asosa-et, estreito-br, botanic-ridge-au, kindu-cd, santiago-de-los-caballeros-do, newcastle-au, melbourne-au, crato-br, suzzara-it, lubumbashi-cd, lima-pe, maywood-us, belgrade-rs, baharestan-ir, el-paso-us, yasenevo-ru, gampaha-lk, bijie-cn, adwa-et, doutor-camargo-br, landsdale-au, mbale-ug, mexico-mx, lower-hutt-nz, adelaide-au, cidade-ademar-br, varenikovskaya-ru, alger-dz, rio-de-janeiro-br, summit-view-us, berlin-de, anqing-cn, riviere-des-prairiespointe-aux-trembles-ca, sector-6-ro, kalka-in, agra-in, yandev-ng, japura-br, greenwith-au, errachidia-ma, leon-de-los-aldama-mx, cairns-au, brisbane-au, jaragua-do-sul-br, nailsworth-gb, kano-ng, cali-co, east-amherst-us …
+Villes contrôlées : srinagar-in, yerbabuena-mx, maracaibo-ve, huckarde-de, kirov-ru, sayama-jp, mbita-ke, ballarat-au, guaratingueta-br, whanganui-nz, labe-gn, adelaide-au, ecatepec-de-morelos-mx, chandrapur-in, port-harcourt-ng, whalley-ca, pentecoste-br, novosibirsk-ru, isfahan-ir, margate-city-us, valencia-ve, seini-ro, mykilska-borshchahivka-ua, ampang-my, almis-du-guigou-ma, lower-hutt-nz, vitoria-de-santo-antao-br, st-johns-park-au, kiambu-ke, auckland-nz, jacksonville-us, causeway-bay-hk, douala-cm, chetumal-mx, nuestra-senora-del-rosario-de-caa-cati-ar, voronezh-ru, yishui-cn, studio-city-us, belem-br, gattinara-it, le-mans-fr, ezhou-cn-1811619, ouragahio-ci, hobart-au, indaiatuba-br, saint-johns-nz, praia-cv, sydney-au, iztapalapa-mx, taohuayuan-cn, nouakchott-mr, elizabeth-us, santa-barbara-de-goias-br, moscou-ru, taiyuan-cn, greenville-us-5222476, sao-paulo-br, tielt-be, ussuriysk-ru, kakinada-in, abuko-gm, tauranga-nz, nova-friburgo-br, lospalos-tl, chlef-dz, perth-au, ciudad-nezahualcoyotl-mx, nipani-in, pretoria-za, ajax-ca, joao-alfredo-br, dublin-ie, kunshan-cn, iron-mountain-us, arequipa-pe, wadenswil-ch, circoiscrizione-viii-it, laohekou-cn, dananon-ci, wollongong-au …
 
 ## 🟡 À surveiller (8)
 
@@ -16,7 +16,7 @@ Villes contrôlées : montreal-ca, dili-tl, auckland-nz, canoas-br, rayon-azmol-
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
 ### Accroche rédigée qui ne nomme pas la ville (1)
-- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
+- **Oujda (MA, oujda-ma)** : « Ce guide reste volontairement sobre, faute d'informations sur ses lieux, son climat et ses pratiques locales.… »
 
 ## Notes
 
