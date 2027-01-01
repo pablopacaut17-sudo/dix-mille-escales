@@ -74,6 +74,32 @@ def nombre(n):
     return f"{n:,}".replace(",", "\u202f")
 
 
+PLAFOND_DEPOT = 3_300_000_000  # même valeur que robot_archiveur.py
+
+
+def prevision_plafond(hist, maintenant, jours_fenetre=14, plafond=PLAFOND_DEPOT):
+    """Pente (octets par jour, moindres carrés) de la taille du dépôt sur les derniers jours du journal de l'archiveur, et date
+    à laquelle le plafond serait atteint. None si moins de 4 mesures sur au moins 3 jours."""
+    pts = []
+    for h in hist:
+        try:
+            t, v = date_iso(h["date"]), float(h["depot_octets"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if (maintenant - t).total_seconds() <= jours_fenetre * 86400:
+            pts.append(((t - maintenant).total_seconds() / 86400, v))
+    if len(pts) < 4 or max(p[0] for p in pts) - min(p[0] for p in pts) < 3:
+        return None
+    mx = sum(p[0] for p in pts) / len(pts); my = sum(p[1] for p in pts) / len(pts)
+    den = sum((p[0] - mx) ** 2 for p in pts)
+    pente = sum((p[0] - mx) * (p[1] - my) for p in pts) / den if den else 0
+    actuel = max(pts)[1]
+    if pente <= 0:
+        return pente, None, None
+    jours = max(0.0, (plafond - actuel) / pente)
+    return pente, jours, maintenant + timedelta(days=jours)
+
+
 def heure_paris():
     from zoneinfo import ZoneInfo
     return datetime.now(ZoneInfo("Europe/Paris"))
@@ -246,6 +272,19 @@ def main():
             problemes.append(f"Archiveur : dernier passage il y a {age_a:.0f} h (les données changées ne sont plus archivées).")
         if arj.get("alerte"):
             problemes.append(f"Archiveur : {arj['alerte']}. Écrire à Claude depuis la conversation : « relis les bilans » (dépôts de réserve).")
+        # 01/01/2027 : la date du plafond (3,3 Go, au-delà l'archiveur ne garde plus que la liste des clés changées) était estimée à
+        # la main (« mi-mai 2027 » à 3,4 Mo/jour) alors que le dépôt prend ≈ 19 Mo/jour (branches de données et espaces remplacés
+        # à chaque passage, pas seulement les archives) : la date est désormais calculée sur les 14 derniers jours du journal.
+        prev = prevision_plafond(arj.get("historique") or [], maintenant)
+        if prev:
+            pente, jours, quand = prev
+            infos.append(f"Place : le dépôt grossit de {pente / 1e6:.1f} Mo par jour (14 derniers jours) ; ".replace(".", ",", 1)
+                         + (f"plafond de l'archiveur (3,3 Go) atteint vers le {quand:%d/%m/%Y} (dans {jours:.0f} jours)." if jours is not None
+                            else "plafond de l'archiveur (3,3 Go) pas en vue."))
+            if jours is not None and jours < 45:
+                problemes.append(f"Place : plafond de 3,3 Go du dépôt atteint vers le {quand:%d/%m/%Y} (dans {jours:.0f} jours) ; ensuite "
+                                 "l'archiveur ne garde plus que la liste des données changées. Pablo : installer les dépôts de réserve "
+                                 "dix-mille-escales-donnees-3 à -6 (écrire à Claude depuis la conversation : « installe les dépôts de réserve »).")
     elif not en_cours:
         problemes.append("Archiveur : aucun passage enregistré (journal/archiveur.json absent de la branche donnees-archiveur).")
 
