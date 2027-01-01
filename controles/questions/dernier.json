@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2026-12-31T17:53:07Z",
+ "date": "2027-01-01T00:28:39Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "imperatriz-br",
-  "aba-ng",
-  "calipatria-us",
-  "perth-au",
-  "mado-gashi-ke",
-  "zawiya-ly",
-  "rutchenkivskyi-ua",
-  "ankang-cn",
-  "geelong-au",
-  "prestons-au"
+  "barcelone-es",
+  "istanbul-tr",
+  "noumea-nc",
+  "weinan-cn",
+  "auckland-nz",
+  "siguiri-gn",
+  "callao-pe",
+  "romanshorn-ch",
+  "samara-ru",
+  "khartoum-sd",
+  "ituiutaba-br",
+  "ogushi-jp"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Budget sans montant",
+   "ou": "Nouméa (Nouvelle-Calédonie, petite)",
+   "detail": "« Nouméa · Nouvelle-Calédonie Les robots n’ont pas encore collecté les prix pour Nouméa. Ils passent régulièrement : revenez bientôt. Voir la fiche de Nouméa Pas  »"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
