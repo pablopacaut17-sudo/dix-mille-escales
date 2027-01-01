@@ -203,6 +203,9 @@
     if (cu) rub.unshift({ t: 'question', q: (/^(pizza|sushi|ramen|kebab|burger|crepe|creperie|tapas|tacos|couscous|falafel|fruits de mer|pho|curry)/.test(cu[1]) ? cu[1] : 'restaurant ' + cu[1]) + ' à ' + vc.n, label: '🍽️ ' + cu[1].charAt(0).toUpperCase() + cu[1].slice(1) + ' à ' + vc.n, sub: vc.p + ' · restaurants de la fiche, les plus proches' });
     // 01/01/2027 : « train de nuit Paris », « consigne Lyon » (sans question) : la boîte répond (trains de nuit, consignes à bagages)
     if (vc && !question && / (trains? de nuit|night ?trains?|nightjet|euronight|couchettes?) /.test(t)) rub.unshift({ t: 'question', q: 'train de nuit à ' + vc.n, label: '🚆 Trains de nuit à ' + vc.n, sub: vc.p + ' · lignes OpenStreetMap' });
+    // 01/01/2027 (2e séance) : « ramadan Marrakech », « week-end Riyad » → la boîte (dates du ramadan, jours de repos du pays)
+    if (vc && !question && / (ramadan|ramadhan|ramazan|iftar|aid el fitr) /.test(t)) rub.unshift({ t: 'question', q: 'ramadan à ' + vc.n, label: '🌙 Ramadan à ' + vc.n, sub: vc.p + ' · dates et usages pour le voyageur' });
+    if (vc && !question && / (week ?ends?|jours? de repos|repos hebdomadaire) /.test(t)) rub.unshift({ t: 'question', q: 'quels jours est le week-end à ' + vc.n + ' ?', label: '📅 Week-end à ' + vc.n, sub: vc.p + ' · jours de repos du pays' });
     if (vc && !question && / (consignes?|bagages?|casiers?|valises?|luggage) /.test(t)) rub.unshift({ t: 'question', q: 'consigne à bagages à ' + vc.n, label: '🧳 Consignes à bagages à ' + vc.n, sub: vc.p + ' · les plus proches du centre' });
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
