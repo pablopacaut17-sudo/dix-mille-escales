@@ -1,29 +1,36 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2027-01-01T15:58:08Z",
+ "date": "2027-01-01T18:11:08Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "kyoto-jp",
-  "lisbonne-pt",
-  "townsville-au",
-  "kawambwa-zm",
-  "melbourne-au",
-  "maua-br",
-  "ciudad-juarez-mx",
-  "lafiagi-ng",
-  "copenhague-dk",
-  "kangra-in",
-  "urumqi-cn",
-  "vargem-br"
+  "londres-gb",
+  "paris-fr",
+  "sennar-sd",
+  "edens-landing-au",
+  "hamilton-nz",
+  "katito-ke",
+  "bacabal-br",
+  "belorechensk-ru",
+  "montreal-ca",
+  "sydney-au",
+  "antananarivo-mg",
+  "sadhaura-in"
  ],
- "problemes": [],
+ "problemes": [
+  {
+   "gravite": "a_corriger",
+   "categorie": "Météo sans température",
+   "ou": "Montréal (Canada, grande)",
+   "detail": "« Quel temps fait-il à Montréal en décembre ? » → « Montréal · Canada Avec le temps · Boulangerie Adresse : Boulevard Monk 5960, H4E 3H6 Horaires (OpenStreetMap, à vérifier) : mer.-ven. 8 h-17 h, sam.-dim. 9 h-17 »"
+  }
+ ],
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 0,
+  "a_corriger": 1,
   "a_surveiller": 0
  }
 }
