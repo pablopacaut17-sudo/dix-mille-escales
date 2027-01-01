@@ -19,7 +19,7 @@
     { id: 'manger', nom: 'Manger', long: 'Manger et sortir', secs: ['manger', 'guide-manger', 'voyageurs', 'sortir', 'guide-sortir', 'gastronomie', 'donnees-robots'] },
     { id: 'dormir', nom: 'Dormir', long: 'Dormir : quartiers et hébergements', secs: ['quartiers', 'guide-loger', 'dormir'] },
     { id: 'autour', nom: 'Autour', long: 'Autour de moi et aux alentours', secs: ['autour-moi', 'alentours', 'guide-environs', 'plages', 'parcs', 'parcs-regionaux', 'proches'] },
-    { id: 'pratique', nom: 'Pratique', long: 'Pratique : transports, argent, visa, sécurité, langue', secs: ['guide-aller', 'arriver', 'formalites', 'budget', 'guide-circuler', 'bouger', 'transports-communs', 'trains-nuit', 'conseils', 'conseils-ville', 'securite', 'guide-securite', 'arnaques', 'sante', 'guide-sante', 'urgences', 'langue', 'guide-communiquer', 'guide-respecter', 'pratique', 'lexique', 'feries', 'facts', 'change-histoire', 'office-tourisme', 'reseaux'] },
+    { id: 'pratique', nom: 'Pratique', long: 'Pratique : transports, argent, visa, sécurité, langue', secs: ['guide-aller', 'arriver', 'formalites', 'budget', 'guide-circuler', 'bouger', 'transports-communs', 'trains-nuit', 'conseils', 'conseils-ville', 'securite', 'guide-securite', 'arnaques', 'sante', 'guide-sante', 'urgences', 'langue', 'guide-communiquer', 'guide-respecter', 'pratique', 'lexique', 'feries', 'facts', 'en-direct', 'change-histoire', 'office-tourisme', 'reseaux'] },
     { id: 'meteo', nom: 'Météo', long: 'Météo, climat et archives', secs: ['meteo', 'quand-partir', 'climat', 'meteo-passee', 'mer'] },
     { id: 'plus', nom: 'Plus', long: 'Comprendre la ville : histoire, chiffres, archives', secs: ['en-bref', 'essentiel', 'avis', 'guide-comprendre', 'initie', 'profils', 'faq', 'histoire', 'culture', 'inspirations', 'geographie', 'economie', 'sport', 'transports', 'personnalites', 'jumelages', 'savoir', 'porto', 'quiz', 'popularite', 'visiteurs', 'population-histoire', 'seismes-volcans', 'tsunamis-cyclones', 'catastrophes', 'changements', 'avis-lecteurs', 'wikivoyage-autre'] }
   ];
@@ -125,6 +125,7 @@
 #autour-moi .am-geo{background:var(--sea);color:#fff}\
 #autour-moi .am-rep:not(:empty){margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}\
 @media (max-width:700px){\
+.og-main-manuelle .hero .map-wrap,.og-main-manuelle .hero .sky-note{display:none}\
 .og-barre{margin-left:-1.25rem;margin-right:-1.25rem;padding:0;box-shadow:0 4px 10px rgba(18,49,59,.06)}\
 .og-tabs{display:grid;grid-template-columns:repeat(var(--og-nb,7),1fr);gap:0;overflow:visible}\
 .og-tab{padding:.45rem .1rem .4rem;font-size:.74rem;border-radius:0;border-bottom-width:3px;white-space:nowrap;letter-spacing:-.01em}\
@@ -257,13 +258,23 @@
     var main = principal(), root = document.body.getAttribute('data-root') || '../../';
     var secs = collecter(main);
     if (secs.length < 3) return;
+    // 01/01/2027 (feuille de route, design : Lisbonne) : sur une fiche rédigée à la main, la fiche d'identité et le bandeau
+    // « en direct » (heure, soleil) sont hors de <main>, entre le décor du haut et les onglets : la barre tombait à ≈ 1 700 px
+    // sur téléphone. Ils rejoignent l'onglet Pratique ; la carte du monde du décor est masquée sur téléphone (css).
+    if (!main.querySelector('.hero')) {
+      var ext = Array.prototype.slice.call(document.querySelectorAll('section.facts, div.facts')).filter(function (s) { return !main.contains(s); });
+      if (ext.length) secs = ext.concat(secs);
+      var liv = document.querySelector('body > .live');
+      if (liv && !main.contains(liv)) { var sl = document.createElement('section'); sl.id = 'en-direct'; sl.className = 'og-en-direct'; sl.appendChild(liv); secs.push(sl); }
+      document.body.classList.add('og-main-manuelle');
+    }
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     var haut = document.querySelector('.top'); if (haut) document.documentElement.style.setProperty('--og-haut', haut.offsetHeight + 'px');
     // Ancien sommaire, chapitres et colonne de sommaire des fiches rédigées : remplacés par les onglets
     document.querySelectorAll('.sommaire, main > .chapter, .chapter').forEach(function (x) { x.remove(); });
     var toc = document.querySelector('.toc'); if (toc) { toc.style.display = 'none'; var b = toc.parentElement; if (b) { b.style.display = 'block'; } }
     var h1 = document.querySelector('h1.city'), nomVille = (d && d.nom) || (h1 ? h1.childNodes[0].textContent.trim() : document.title.split(' – ')[0]);
-    var premier = secs[0], parent = premier.parentElement;
+    var premier = secs.filter(function (x) { return main.contains(x); })[0] || secs[0], parent = premier.parentElement;
     // 1. Résumé de l'essentiel, au-dessus des onglets : 3 lignes, chiffres clés, recherche dans la fiche, boîte à questions
     var resume = document.createElement('div'); resume.className = 'og-resume'; resume.id = 'resume';
     var intro = introTexte(d);
