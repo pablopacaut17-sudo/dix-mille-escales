@@ -46,6 +46,21 @@ on:
       - "robots/robot_questions_villes.py"
       - "robots/test_lieux.py"
       - "robots/controles_commun.py"
+      # robots des autres workflows (Archives, Popularité, Surveillance) : build.py ne lit que leurs données, pas leur code
+      - "robots/robot_archives_*.py"
+      - "robots/robot_archiveur.py"
+      - "robots/robot_carburants.py"
+      - "robots/robot_cyclones.py"
+      - "robots/robot_eruptions.py"
+      - "robots/robot_gdacs.py"
+      - "robots/robot_mer.py"
+      - "robots/robot_parcs.py"
+      - "robots/robot_popularite.py"
+      - "robots/robot_seismes.py"
+      - "robots/robot_seismes_meurtriers.py"
+      - "robots/robot_surveillance.py"
+      - "robots/robot_tsunamis.py"
+      - "robots/robot_volcans.py"
 
 permissions:
   contents: write

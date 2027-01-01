@@ -156,6 +156,9 @@ def lire_json(chemin, defaut):
         return defaut
 
 
+COUVERTURE = {}  # {jour: [villes archivées, dont NOAA]} : le journal montrait « 0 ajoutée » quand tout était déjà complet
+
+
 def completer(dossier, jours, stations, mes, proches, compact=False):
     """Ajoute aux fichiers des jours les villes sans relevé (station la plus proche ayant mesuré). {jour: villes ajoutées}."""
     bilan = {}
@@ -189,6 +192,7 @@ def completer(dossier, jours, stations, mes, proches, compact=False):
                     ajout += 1
                     break
         bilan[jour] = ajout
+        COUVERTURE[jour] = [len(vil), len(st_)]  # 01/01/2027 : villes archivées ce jour-là, dont par une station NOAA (cumul)
         if not ajout:
             continue
         if not compact:
@@ -284,7 +288,8 @@ def main():
     bilan = completer(a.dossier, jours, stations, mes, proches)
     total_ajout = sum(bilan.values())
     c.journal("archives_noaa", "ok" if proches else "partiel", stations=len(stations), villes_avec_station=len(proches),
-              ajoutees=total_ajout, jours={k: v for k, v in bilan.items()}, informations=total_ajout * len(CHAMPS))
+              ajoutees=total_ajout, jours={k: v for k, v in bilan.items()}, informations=total_ajout * len(CHAMPS),
+              couverture={k: {"villes": v[0], "dont_noaa": v[1]} for k, v in sorted(COUVERTURE.items(), reverse=True)})
 
 
 if __name__ == "__main__":
