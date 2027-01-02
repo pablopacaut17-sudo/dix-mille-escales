@@ -1,0 +1,24 @@
+{
+ "date": "2027-01-02T04:42:30Z",
+ "jour": "2027-01-02",
+ "fichiers": 1,
+ "octets": 151628,
+ "changements": 1498,
+ "themes": {
+  "tournages": "1498 changées, 0 retirées, 151628 octets (base)"
+ },
+ "branche_octets": 638275069,
+ "depot_octets": 2940606464,
+ "alerte": "",
+ "historique": [
+  {
+   "date": "2027-01-02T04:42:30Z",
+   "jour": "2027-01-02",
+   "fichiers": 1,
+   "octets": 151628,
+   "changements": 1498,
+   "branche_octets": 638275069,
+   "depot_octets": 2940606464
+  }
+ ]
+}
