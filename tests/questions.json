@@ -1287,5 +1287,14 @@
    "Soldes",
    "6 janvier 2027"
   ]
+ },
+ {
+  "q": "Quelle monnaie utilise-t-on à Maní ?",
+  "contient": [
+   "peso colombien|COP"
+  ],
+  "interdit": [
+   "Côte d’Ivoire"
+  ]
  }
 ]

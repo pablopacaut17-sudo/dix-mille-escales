@@ -185,7 +185,8 @@ def main():
     a = ap.parse_args()
     doc = c.lire("tournages.json", {}) or {}
     limite = time.strftime("%Y-%m-%dT", time.gmtime(time.time() - RELECTURE_JOURS * 86400))
-    if not a.demo and not a.force and doc.get("villes") and doc.get("maj", "") > limite:
+    if not a.demo and not a.force and doc.get("villes") and doc.get("maj", "") > limite and not doc.get("tranches_en_echec"):
+        # 02/01/2027 : un relevé partiel (tranches Wikidata en échec) est repris au passage suivant du groupe base, pas une semaine plus tard
         print("Tournages : relus cette semaine, rien à faire.")
         return
     echecs = 0
@@ -205,7 +206,7 @@ def main():
         for k, v in doc["villes"].items():  # tranche manquante : on garde l'ancien relevé de ces villes
             res.setdefault(k, v)
     doc = {"villes": res, "source": "Wikidata (CC0) : lieu de tournage (P915) des films et séries présents dans au moins %d Wikipédia" % SEUIL,
-           "licence": "CC0", "maj": c.horodatage()}
+           "licence": "CC0", "maj": c.horodatage(), "tranches_en_echec": echecs}
     c.ecrire("tournages.json", doc, compact=True)
     nl = sum(len(x) for x in res.values())
     no = sum(len(l["oeuvres"]) for x in res.values() for l in x)
