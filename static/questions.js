@@ -1553,6 +1553,20 @@
           return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
         }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Une laverie automatique demande souvent des pièces : prévoyez de la monnaie ; horaires à vérifier sur place.</p>';
     }
+    // 02/01/2027 (Regard du voyageur : voyager à vélo) : stations de réparation en libre-service (amenity=bicycle_repair_station),
+    // magasins et locations de vélos de la fiche (OpenStreetMap)
+    if (/ (reparer (mon |un |le |mes )?velos?|reparation (de |du )?velos?|crevaison|creve|pneu (creve|a plat)|chambre a air|pompe (a velo|pour (mon )?velo)|gonfler (mes |les )?pneus|atelier (de )?velos?|magasins? de velos?|velociste|bike (repair|shop)|louer (un )?velo|location de velos?) /.test(n)) {
+      var rv = (d.reparation_velo || []).filter(function (x) { return x.lat != null; });
+      var louer_ = / (louer|location) /.test(n);
+      var mv = (L || []).filter(function (x) { return x.lat != null && (louer_ ? x.type === 'Location de vélos' : x.type === 'Magasin de vélos'); });
+      [rv, mv].forEach(function (l) { l.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); }); l.sort(function (a, b) { return a._d - b._d; }); });
+      var h_ = '';
+      if (!louer_) h_ += rv.length ? 'Stations de réparation de vélos en libre-service (pompe et outils) les plus proches ' + de + ' (' + cpt(d.nb_reparation_velo || rv.length, 'recensée', 'recensées') + ' ' + aV(d.nom) + ') :' + liste(rv.slice(0, 5), function (x) { return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + carte(x); })
+        : '<p>Aucune station de réparation de vélos en libre-service n’est encore recensée ' + aV(d.nom) + ' dans OpenStreetMap (relevé depuis le 2 janvier 2027, il se complète chaque semaine).</p>';
+      h_ += mv.length ? (louer_ ? 'Locations de vélos' : 'Magasins et ateliers de vélos') + ' les plus proches ' + de + ' :' + liste(mv.slice(0, 6), function (x) { return '<b>' + E(x.nom) + '</b>, ' + m_(x._d) + (x.adresse ? ' · ' + E(x.adresse) : '') + (x.horaires ? ' · 🕒 ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires) : '') + carte(x); })
+        : '<p>Aucun' + (louer_ ? 'e location' : ' magasin') + ' de vélos n’est recensé' + (louer_ ? 'e' : '') + ' dans la fiche ' + deV(d.nom) + '.</p>';
+      return h_ + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). À confirmer sur place.</p>';
+    }
     // 01/01/2027 (22 h, « espèces ou carte », 2e partie) : robot_paiements.py (Banque mondiale, Global Findex, CC BY 4.0), par pays
     var pmQ = d.paiements || {};
     var pmTxt = function () {

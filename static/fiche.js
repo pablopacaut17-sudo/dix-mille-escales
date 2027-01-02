@@ -289,9 +289,9 @@
       var l = d[x[0]]; if (!l || !l.length) return;
       BC += '<p class="lead"><b>' + x[1] + '</b> (' + nb(d['nb_' + x[0]] || l.length) + ') : le plus proche du centre à ' + String(l[0].distance_km || 0).replace('.', ',') + ' km' + (l[0].direction && l[0].distance_km >= 0.3 ? ' ' + E(l[0].direction) : '') + (l[0].nom || l[0].exploitant ? ' (' + E(l[0].nom || l[0].exploitant) + ')' : '') + '. Demandez « où retirer de l’argent… » dans la boîte à questions.</p>';
     });
-    [['laveries', 'Laveries'], ['pressings', 'Pressings']].forEach(function (x) {  // lessive en voyage (02/01/2027)
+    [['laveries', 'Laveries'], ['pressings', 'Pressings'], ['reparation_velo', 'Stations de réparation de vélos en libre-service']].forEach(function (x) {  // lessive en voyage (02/01/2027)
       var l = d[x[0]]; if (!l || !l.length) return;
-      BC += '<p class="lead"><b>' + x[1] + '</b> (' + nb(d['nb_' + x[0]] || l.length) + ') : la plus proche du centre à ' + String(l[0].distance_km || 0).replace('.', ',') + ' km' + (l[0].direction && l[0].distance_km >= 0.3 ? ' ' + E(l[0].direction) : '') + (l[0].nom ? ' (' + E(l[0].nom) + ')' : '') + '. Demandez « où faire une lessive… » dans la boîte à questions.</p>';
+      BC += '<p class="lead"><b>' + x[1] + '</b> (' + nb(d['nb_' + x[0]] || l.length) + ') : la plus proche du centre à ' + String(l[0].distance_km || 0).replace('.', ',') + ' km' + (l[0].direction && l[0].distance_km >= 0.3 ? ' ' + E(l[0].direction) : '') + (l[0].nom ? ' (' + E(l[0].nom) + ')' : '') + '. Demandez « ' + (x[0] === 'reparation_velo' ? 'où réparer mon vélo' : 'où faire une lessive') + '… » dans la boîte à questions.</p>';
     });
     if (ESS.length || COM.length || BC) h += sec('essentiels', 'Plages, marchés, randonnées, sport, quartiers et commodités', ESS.map(function (x) {
       var n = d['nb_' + x[0]] || d[x[0]].length;

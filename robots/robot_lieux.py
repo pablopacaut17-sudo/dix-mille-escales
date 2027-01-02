@@ -25,7 +25,7 @@ DELAI_REQUETE = 240  # secondes accordées au serveur pour une requête ; au-del
 FREQUENCE = {"phare": 7, "intermediaire": 30, "autre": 120}
 PAUSE = {"phare": 8, "intermediaire": 6, "autre": 2}  # secondes entre deux villes (politesse envers Overpass)
 CIBLES = {
-    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental|coworking_space|luggage_locker|left_luggage|atm|bureau_de_change", None),
+    "amenity": ("restaurant|cafe|bar|pub|fast_food|ice_cream|marketplace|bus_station|ferry_terminal|hospital|clinic|pharmacy|doctors|dentist|bicycle_rental|coworking_space|luggage_locker|left_luggage|atm|bureau_de_change|bicycle_repair_station", None),
     "office": ("coworking", None),  # espaces de coworking (01/12/2026)
     "railway": ("station", None),
     "tourism": ("hotel|hostel|guest_house|museum|attraction|viewpoint|gallery|zoo|aquarium", None),
@@ -85,7 +85,8 @@ TYPE = {"restaurant": ("Restaurant", "manger"), "cafe": ("Café", "manger"), "ba
         "charging_station": ("Borne de recharge", "pratique"), "coworking_space": ("Espace de coworking", "pratique"),
         "coworking": ("Espace de coworking", "pratique"),
         "luggage_locker": ("Consigne à bagages", "pratique"), "left_luggage": ("Consigne à bagages", "pratique"),  # 01/01/2027
-        "laundry": ("Laverie", "pratique"), "dry_cleaning": ("Pressing", "pratique"),  # 02/01/2027 (Regard du voyageur : lessive en voyage)
+        "laundry": ("Laverie", "pratique"), "dry_cleaning": ("Pressing", "pratique"),
+        "bicycle_repair_station": ("Réparation de vélos", "pratique"),  # 02/01/2027 (Regard du voyageur : voyager à vélo), pompe et outils en libre-service  # 02/01/2027 (Regard du voyageur : lessive en voyage)
         "atm": ("Distributeur de billets", "pratique"), "bureau_de_change": ("Bureau de change", "pratique"),  # 01/01/2027 (19 h 15) : espèces
         # Édifices religieux, ponts, places, tours, palais, remparts (14/12/2026, demande de Pablo : « à Prague, que des
         # musées ») : gardés seulement s'ils ont une fiche Wikidata ou une protection patrimoniale (voir NOTABLES_SEULS)
@@ -126,7 +127,7 @@ NIVEAU = {"adresse": "critique", "lat": "critique", "lon": "critique",
           "nom": "important", "horaires": "important", "type": "important", "payant": "important"}
 CHAMPS = ("nom", "type", "adresse", "lat", "lon", "horaires", "cuisine", "etoiles", "payant",
           "site", "telephone", "fauteuil", "terrasse", "table_a_langer", "wifi", "prises", "puissance_kw", "exploitant", "vege", "chiens", "enfants")
-COMMODITES = {"toilets", "drinking_water", "charging_station", "luggage_locker", "left_luggage", "atm", "bureau_de_change", "laundry", "dry_cleaning"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
+COMMODITES = {"toilets", "drinking_water", "charging_station", "luggage_locker", "left_luggage", "atm", "bureau_de_change", "laundry", "dry_cleaning", "bicycle_repair_station"}  # toilettes publiques, eau potable (30/11/2026), bornes de recharge (01/12/2026) : gardées même sans nom
 # Prises des bornes de recharge (clés socket:* d'OpenStreetMap) → noms courants
 PRISES = {"type2_combo": "CCS", "type2": "Type 2", "chademo": "CHAdeMO", "tesla_supercharger": "Tesla", "type1_combo": "CCS1",
           "type1": "Type 1", "gb_t_dc": "GB/T DC", "gb_t_ac": "GB/T", "schuko": "domestique", "type3c": "Type 3"}
