@@ -1,10 +1,10 @@
-# Cohérence des données — 02/01/2027 08:46 UTC
+# Cohérence des données — 02/01/2027 11:48 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8140 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8074 distances de lieux.
 
-Villes contrôlées : sri-jayewardenepura-kotte-lk, sonora-br, bengaluru-in, heist-op-den-berg-be, coronango-mx, tepa-gh, brasilia-br, vancouver-us, cidade-dutra-br, omsk-ru, craigmore-au, brits-za, ilorin-ng, tauranga-nz, cherkasy-ua, angul-in, philadelphie-us, brisbane-au, hetauda-np, iracema-br-6317298, konya-tr, kotor-me, atotonilco-de-tula-mx, aru-cd, curitiba-br, upper-west-side-us, cajamarca-pe, madrid-es, fitzroy-north-au, beni-mellal-ma, ibadan-ng, gold-coast-au, charleroi-be, bur-said-ae, montreal-ca, auckland-nz, mathura-in, palmital-br-3455337, katmandou-np, loudeac-fr, koolauloa-us, giriftu-ke, montevideo-uy, ciudad-de-villa-de-alvarez-mx, parana-ar, krasnoyarsk-ru, emerald-au-2167425, rufisque-sn, soweto-za, canberra-au, limassol-cy, nor-hachn-am, ottawa-ca, sydney-au, navotas-ph, las-toscas-ar, delhi-in, sutysky-ua, morolica-hn, kafr-shukr-eg, campinas-br, mesquite-us, sacaba-bo, ufa-ru, fitzroy-au, bauchi-ng, abobo-ci, hamilton-nz, hannover-de, huixian-chengguanzhen-cn, calgary-ca, melbourne-au, probolinggo-id, sarandi-br-3447997, goyang-si-kr, vielsalm-be, saginaw-township-north-us, bosfontein-za, barquisimeto-ve, bellevue-us …
+Villes contrôlées : yenicaga-tr, zapopan-mx, kanpur-in, minsk-by, sago-ci, quito-ec, antsirabe-mg, auckland-nz, angers-fr, manresa-es, newcastle-au, villa-de-arriaga-mx, capixaba-br, yawnghwe-mm, keperra-au, ipatinga-br, nouakchott-mr, gravesend-us, xinshi-cn, santiago-de-los-caballeros-do, ranchi-in, copenhague-dk, ozubulu-ng, maceio-br, motherwell-za, adelaide-au, ryazanskiy-ru, ust-nera-ru, bendigo-au, limon-hn, jayanca-pe, bukan-ir, mirrabooka-au, linhares-br, abidjan-ci, aguascalientes-mx, shiyeli-kz, chicago-us, bozhou-cn, berlin-de, masoko-tz, bogota-co, rufisque-est-sn, perth-au, subotica-rs, santa-cruz-de-bezana-es, dunedin-nz, vincent-us, isaias-coelho-br, kaithal-in, elermore-vale-au, artur-alvim-br, kinshasa-cd, tonala-mx, tay-ang-vn, ecatepec-de-morelos-mx, can-tho-vn, kiev-ua, gondola-mz, belem-br, lira-ug, melbourne-au, zoetermeer-nl, nizhniy-ingash-ru, manukau-city-nz, west-end-ca, alto-garcas-br, sinah-iq, burwood-au-7932622, la-serena-cl, camayenne-gn, north-peoria-us, yougu-pk, queens-us, sanya-cn, oslo-no, diacohou-sud-ci, porto-alegre-br, hurghada-eg, sydney-au …
 
-## 🟡 À surveiller (11)
+## 🟡 À surveiller (8)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,13 +15,8 @@ Villes contrôlées : sri-jayewardenepura-kotte-lk, sonora-br, bengaluru-in, hei
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (3)
-- **Calgary (CA, calgary-ca)** : « Des jardins du Devonian Gardens aux réserves naturelles d'Inglewood, la ville se découvre au rythme que vous choisissez.… »
-- **Damas (SY, damas-sy)** : « Faute de données sur ses quartiers, ses sites ou son climat, il se limite à des repères généraux pour préparer un séjour en toute sécurité.… »
-- **Sino-Singapore Tianjin Eco-city (CN, sino-singapore-tianjin-eco-city-cn)** : « Tianjin Eco-city est une ville chinoise d'environ 100 000 habitants, où les parcs et les espaces naturels occupent une place importante. On y mêle volontiers un… »
-
-### Texte qui ne cite pas la ville (1)
-- **Sino-Singapore Tianjin Eco-city (CN, sino-singapore-tianjin-eco-city-cn)** : resume : « L'éco-cité de Tianjin est un projet de ville nouvelle écologiste, situé au nord de Binhai New Area. Elle est le fruit de la collaboration en… »
+### Adresse d'une autre ville (code postal d'un autre département) (1)
+- **Toulon (FR, toulon-fr)** : sante « Polyclinique Les Fleurs » : code postal 10100 (la ville est dans le 83)
 
 ## Notes
 
