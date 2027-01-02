@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2027-01-02T06:59:56Z",
+ "date": "2027-01-02T11:32:41Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 7,
-  "boutons touchés": 260,
+  "sections repliables ouvertes": 10,
+  "boutons touchés": 252,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,22 +15,16 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "jiaxing-cn",
-  "fes-al-bali-ma",
-  "den-den-tn",
-  "malambo-co",
-  "santiago-de-los-caballeros-do",
-  "saugus-us",
-  "voronezh-ru",
-  "ashford-gb-2656954"
+  "yenicaga-tr",
+  "monterrey-mx",
+  "kanpur-in",
+  "kharkiv-ua",
+  "baringo-ke",
+  "fortaleza-br",
+  "sale-al-jadida-ma",
+  "auckland-nz"
  ],
  "problemes": [
-  {
-   "gravite": "a_surveiller",
-   "categorie": "Fichier introuvable (requête en échec)",
-   "ou": "Accueil [téléphone]",
-   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
-  },
   {
    "gravite": "a_surveiller",
    "categorie": "Fichier introuvable (requête en échec)",
@@ -42,6 +36,6 @@
  "totaux": {
   "grave": 0,
   "a_corriger": 0,
-  "a_surveiller": 2
+  "a_surveiller": 1
  }
 }
