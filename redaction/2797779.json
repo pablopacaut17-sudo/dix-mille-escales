@@ -1,0 +1,41 @@
+{
+ "accroche": "Geel est une petite ville belge de moins de 35 000 habitants, où églises, musée et nombreux parcs se découvrent à pied en une journée tranquille. Le centre se parcourt sans effort, et la ville offre une halte calme loin des grands axes.",
+ "pourquoi": [
+  "Le Gasthuismuseum et la Gallery L.o.L.a. permettent de découvrir l'histoire locale et l'art contemporain dans un même après-midi.",
+  "La ville compte un grand nombre de lieux de culte, de la Sint-Amandskerk à la Sint-Franciscuskerk, qui racontent son patrimoine religieux.",
+  "Les parcs sont nombreux, du Stadspark Geel au Park van Larum en passant par le HivePark, ce qui convient à des promenades sans programme chargé.",
+  "Le Rozendaalhof, château de la ville, ajoute une touche de patrimoine architectural à la visite.",
+  "Le Mémorial de la Seconde Guerre mondiale et la Herdenkingstuin invitent à un moment de recueillement."
+ ],
+ "conseils": [
+  "Commencez par le centre, où se concentrent plusieurs églises et le Gasthuismuseum, ce qui permet de limiter les déplacements.",
+  "Prévoyez une pause au Stadspark Geel, le parc le plus central de la liste, pour se reposer entre deux visites.",
+  "Les horaires d'ouverture des musées et des églises ne figurent pas dans nos informations : vérifiez-les avant de vous déplacer.",
+  "La Kinderboerderij De Bogaard, un zoo pour enfants, convient à une visite avec des familles ; renseignez-vous sur place pour les conditions d'accès.",
+  "Pour déjeuner dans un cadre local, la Brasserie de Post est le restaurant de cuisine locale cité dans nos informations.",
+  "Si vous cherchez une cuisine régionale plus variée, Woods et Pita Geel proposent des plats régionaux, Pita Geel ajoutant pizzas et kebabs.",
+  "Les amateurs de cuisine d'ailleurs trouveront Koji (japonaise et thaïe) et Pita Sfinx (égyptienne, shawarma).",
+  "Pour un repas rapide, les frituries Frituur Floortje et Frietboetiek by Hilde sont bien représentées dans la ville."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville compte beaucoup de parcs et de petites chapelles, qui demandent du temps.",
+  "Arriver sans vérifier les jours et heures d'ouverture des musées, galeries et lieux de culte, car ces informations ne sont pas détaillées ici.",
+  "Négliger les petites chapelles : plusieurs sont répertoriées (Sint-Dimpnakapel, Kapel van Kievermont) et méritent un détour à pied.",
+  "Se limiter aux enseignes de restauration rapide alors que la ville propose aussi des tables locales et des cuisines du monde."
+ ],
+ "quand_partir": "Les normales climatiques n'étant pas fournies dans les informations disponibles, il n'est pas possible de recommander une saison précise à partir de données vérifiées. Consultez des sources météorologiques avant de fixer vos dates, en particulier si vous souhaitez passer une grande partie de votre temps dans les parcs.",
+ "un_jour": [
+  "Matin : visite du Gasthuismuseum, puis de la Sint-Amandskerk, toutes deux proches du centre.",
+  "Midi : déjeuner à la Brasserie de Post, restaurant de cuisine locale.",
+  "Après-midi : détente au Stadspark Geel, puis découverte de la Gallery L.o.L.a.",
+  "Fin de journée : promenade vers le Rozendaalhof, château de la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique, avec le Gasthuismuseum, la Sint-Amandskerk, la Gallery L.o.L.a. et le Stadspark Geel, puis dîner à Woods pour la cuisine régionale.",
+  "Jour 2 : parcours des églises et chapelles, de la Sint-Jozefkerk à la Sint-Franciscuskerk, avec les petites chapelles de Kievermont et de Sint-Dimpnakapel, complété par la visite du Rozendaalhof et du Park van Larum.",
+  "Jour 3 : journée plus libre, avec la Kinderboerderij De Bogaard, le HivePark, le Leopard A2, le Mémorial WOII et la Herdenkingstuin, puis déjeuner à Koji ou Pita Sfinx selon votre envie."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux de patrimoine local, d'églises et de petits musées, qui aime flâner dans les parcs et découvrir une ville à son rythme.",
+ "date": "2026-12-18T21:52:05Z",
+ "modele": "claude-haiku-5-5"
+}

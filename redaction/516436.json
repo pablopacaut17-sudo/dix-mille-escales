@@ -1,0 +1,44 @@
+{
+ "accroche": "Obninsk, ville de l'oblast de Kalouga, a vu s'ouvrir en 1954 la première centrale nucléaire au monde destinée à produire de l'électricité. Entre manoirs, mémoriaux et douze instituts de recherche, elle offre une escapade inattendue, à la fois scientifique et historique.",
+ "pourquoi": [
+  "Une histoire scientifique unique : c'est ici que la centrale nucléaire d'Obninsk a été inaugurée le 27 juin 1954, premier réacteur au monde réservé à la production d'électricité.",
+  "Un patrimoine à deux visages, entre les ruines du manoir de Belkino, la Усадьба Морозовой et des mémoriaux consacrés à l'atome comme à la Seconde Guerre mondiale.",
+  "Un lien direct avec la marine nucléaire : le réacteur pilote du premier sous-marin nucléaire russe y a été monté et testé.",
+  "Une ville tournée vers la recherche, qui compte douze instituts spécialisés en ingénierie électronucléaire, radiologie médicale et météorologie, entre autres.",
+  "Un séjour à petit budget : le niveau des prix y est nettement inférieur à celui de la France."
+ ],
+ "conseils": [
+  "Commencez par le Musée d'histoire de la ville (Музей истории города Обнинска) : il donne le contexte indispensable pour comprendre la vocation scientifique d'Obninsk.",
+  "Prévoyez de la marche, car les lieux à voir sont répartis dans toute la ville, entre sites historiques, mémoriaux et ruines.",
+  "Les noms des lieux figurent en cyrillique : notez-les dans l'alphabet russe pour les montrer aux habitants ou aux chauffeurs de taxi.",
+  "Pour une cuisine géorgienne, rendez-vous à Тифлисъ ; pour la cuisine japonaise, Мияке ; pour la cuisine russe, Оливье.",
+  "Pour un repas rapide, Kapibara propose des sushis et Stardogs des hot-dogs. Pour un café, Surf Coffee figure deux fois dans la liste des adresses.",
+  "Si vous voyagez avec des enfants ou aimez les animaux, le Котокафе Котесла, un café à chats, sort de l'ordinaire.",
+  "Prenez le temps de lire les plaques et inscriptions des mémoriaux : elles rappellent l'occupation allemande de la région d'octobre à décembre 1941.",
+  "Le train est le moyen le plus simple d'arriver : la ville est facile d'accès depuis la gare de Kiev, à Moscou.",
+  "Pour une découverte plus personnelle, flânez près des lieux liés aux amoureux, comme la Беседка влюбленных et le Мост влюбленных."
+ ],
+ "a_eviter": [
+  "Ne venez pas uniquement pour la centrale : une bonne part des lieux intéressants touche au patrimoine russe ancien et à la mémoire de guerre.",
+  "Ne sous-estimez pas l'hiver : les températures maximales moyennes de décembre à février sont négatives, jusqu'à -7,1 °C en janvier.",
+  "Ne comptez pas sur des horaires précis sans les vérifier : pour les musées, les cafés et les restaurants, consultez les établissements avant de vous y rendre.",
+  "Ne réduisez pas la visite à une demi-journée, car les sites sont dispersés et demandent du temps pour être vraiment découverts.",
+  "N'oubliez pas les mois de pluie : juillet est le mois le plus arrosé, avec 87 mm de précipitations en moyenne, et prévoyez un vêtement imperméable."
+ ],
+ "quand_partir": "Juillet est le mois le plus chaud, avec une température maximale moyenne de 23,8 °C, mais aussi le plus pluvieux de l'année. Mai, juin, août et septembre offrent des températures agréables, autour de 17 à 23 °C, avec quelques averses. De décembre à février, les maximales moyennes restent négatives et la ville est très froide.",
+ "un_jour": [
+  "Matinée au Musée d'histoire de la ville (Музей истории города Обнинска) pour replacer Obninsk dans son histoire.",
+  "Visite du manoir de Belkino (Усадьба), puis des ruines de la propriété de Belkino (Руины усадьбы Белкино) et de la Усадьба Морозовой.",
+  "Pause au Беседка влюбленных, puis promenade jusqu'au Мост влюбленных.",
+  "Déjeuner à Тифлисъ, pour la cuisine géorgienne.",
+  "Après-midi au mémorial Frédéric Joliot-Curie (Фредерик Жолио-Кюри) et devant le Памятник Курчатову, avant de finir au Памятник А. С. Пушкину."
+ ],
+ "trois_jours": [
+  "jour 1 : Musée d'histoire de la ville (Музей истории города Обнинска), manoir de Belkino (Усадьба), ruines de Belkino (Руины усадьбы Белкино), Усадьба Морозовой, puis dîner à Тифлисъ.",
+  "jour 2 : mémoriaux Вечный Огонь, Мемориал первопроходцам атомного подводного флота, Миг-29 et Памятник первопроходцам атомной энергетики, avec le mémorial Frédéric Joliot-Curie et la Беседка влюбленных en fin de journée.",
+  "jour 3 : Дуб №421, Домик Табулевича, pause au Котокафе Котесла, puis dîner à Мияке ou Оливье selon l'envie."
+ ],
+ "pour_qui": "Les voyageurs curieux d'histoire scientifique et de mémoire du XXe siècle, qui apprécient les villes calmes et les balades à pied.",
+ "date": "2026-12-09T09:30:07Z",
+ "modele": "claude-haiku-5-5"
+}

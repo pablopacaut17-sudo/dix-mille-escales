@@ -1,0 +1,41 @@
+{
+ "accroche": "Noida, ville indienne d'environ 294 000 habitants, se découvre d'abord à pied, à travers des dizaines d'espaces verts répartis par blocs et secteurs. Entre parcs, réserve d'oiseaux et adresses de cuisine variée, elle offre une escapade calme et très concrète.",
+ "pourquoi": [
+  "Le nombre d'espaces verts est remarquable : les listes comptent des dizaines de parcs, du petit square de quartier au jardin plus vaste.",
+  "L'Okhla Bird Sanctuary, classée réserve naturelle, offre un cadre idéal pour observer les oiseaux loin de l'agitation urbaine.",
+  "Le Mughal garden et le Noida Botanical Garden permettent de varier les promenades entre jardin d'inspiration moghole et collections botaniques.",
+  "La table est variée : cuisine régionale, chats et gol gappe de rue, sucreries, pains parathas, pizzas et burgers y cohabitent.",
+  "Le Shirdi Sai Baba Mandir, classé comme mémorial, constitue une visite à part dans le parcours de la ville."
+ ],
+ "conseils": [
+  "Repérez les parcs par leur numéro de bloc ou de secteur (Sector 15, Sector 21, Sector 52, Block J…), car la plupart n'ont pas de nom distinctif.",
+  "Vérifiez l'emplacement exact des parcs sur une carte avant de partir, car plusieurs noms reviennent deux fois dans la liste, comme DDA Park ou B-Block Park.",
+  "Pour goûter les gol gappe et les chats de rue, Chatkaara, Mangala Chat Wale et Bansal Sweets figurent parmi les adresses à retenir.",
+  "Pour les douceurs, Aggarwal Bikaneri Sweets et Bikanervala sont des adresses bien identifiées dans les faits.",
+  "Pour un repas végétarien, Santushti Vegetarian Restaurant est le nom à chercher, puisqu'il l'indique clairement.",
+  "Pour un petit-déjeuner ou une pause salée, Vish Paratha Stall et Zahra Restaurant, classé café, sont des options simples.",
+  "Le Okhla Bird Sanctuary est une réserve naturelle : renseignez-vous sur les conditions d'accès avant de vous y rendre, les faits ne les précisent pas.",
+  "Les horaires et tarifs des lieux ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de sources récentes."
+ ],
+ "a_eviter": [
+  "Partir sans carte : la plupart des parcs sont désignés par un bloc ou un secteur, ce qui complique les repérages à la marche.",
+  "Supposer qu'un nom de parc est unique : certains apparaissent deux fois dans la liste, comme DDA Park ou L-Block Park.",
+  "Compter sur des horaires ou des prix fixes : ces informations ne figurent pas dans les faits et peuvent avoir changé.",
+  "Se limiter aux enseignes de restauration rapide : la liste contient surtout des adresses indiennes et régionales qui méritent le détour."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Noida, je ne peux donc pas recommander une saison à partir de ces données. Avant de partir, consultez des prévisions récentes et adaptez vos visites en plein air, comme les parcs et la réserve d'oiseaux, à la température du moment.",
+ "un_jour": [
+  "Matin : promenade au Noida Botanical Garden, puis découverte du Mughal garden.",
+  "Midi : déjeuner à Santushti Vegetarian Restaurant ou à Dilli 6.",
+  "Après-midi : observation des oiseaux à l'Okhla Bird Sanctuary.",
+  "Fin de journée : gol gappe chez Chatkaara ou Bansal Sweets, puis visite du Shirdi Sai Baba Mandir."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs du centre, avec Central Park Pocket 4, Triangle park, Smriti Van et Mansarovar Park (Sector 15), puis dîner chez Kuki Kathi Junction.",
+  "jour 2 : journée nature avec le Noida Botanical Garden, le Mughal garden et l'Okhla Bird Sanctuary, puis fin d'après-midi au Shirdi Sai Baba Mandir.",
+  "jour 3 : parcs de secteurs, notamment Sector 21 park, sector 26 park, D Block Sector 36 Park et E-Block Park Sector 52, avec déjeuner à Flavours Of South et dîner chez Eden kitchen ou Metro Dhaba."
+ ],
+ "pour_qui": "Le voyageur curieux de vie de quartier, qui aime marcher dans les parcs, observer la nature et découvrir une cuisine indienne simple et variée en prenant son temps.",
+ "date": "2026-12-18T20:16:50Z",
+ "modele": "claude-haiku-5-5"
+}

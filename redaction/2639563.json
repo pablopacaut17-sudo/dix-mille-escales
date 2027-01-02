@@ -1,0 +1,39 @@
+{
+ "accroche": "Redcar est une ville britannique d'environ 37 000 habitants, à taille humaine. Les faits vérifiés dont nous disposons ne décrivent pas encore ses lieux, c'est pourquoi ce guide reste volontairement sobre et renvoie aux sources locales.",
+ "pourquoi": [
+  "Sa population d'environ 37 000 habitants en fait une ville à taille humaine, où le séjour peut rester simple et sans grande distance à parcourir.",
+  "Située au Royaume-Uni, elle peut s'intégrer à un itinéraire plus large dans le pays.",
+  "Une visite de quelques jours suffit pour prendre le rythme local d'une ville de cette taille."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des commerces et des sites que vous comptez visiter, car ils peuvent changer selon les jours.",
+  "Consultez l'office de tourisme local ou un site officiel pour la liste des lieux à voir, plutôt que de vous fier à une liste non vérifiée.",
+  "Renseignez-vous sur les transports en commun et les itinéraires avant votre arrivée.",
+  "Vérifiez les moyens de paiement acceptés et prévoyez de la monnaie locale pour les petites dépenses.",
+  "Contrôlez les documents de voyage applicables aux ressortissants français avant le départ.",
+  "Téléchargez une carte hors ligne de la zone, utile si le réseau mobile est faible.",
+  "Pour un séjour de plusieurs jours, réservez votre hébergement à l'avance.",
+  "Demandez à votre hébergement ses conseils de proximité : il connaît souvent mieux que quiconque les services utiles du quartier."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires, qui peuvent varier selon le jour de la semaine et la saison.",
+  "Se fier uniquement à ce guide pour choisir ses visites, puisque les faits disponibles ne décrivent pas les lieux.",
+  "Négliger la vérification des documents de voyage avant le départ.",
+  "Arriver sans réservation d'hébergement pour un séjour de plusieurs jours."
+ ],
+ "quand_partir": "Les normales climatiques de Redcar ne figurent pas dans les faits vérifiés disponibles, et ce guide ne peut donc pas recommander une saison en particulier. Consultez un service météorologique britannique pour les moyennes mensuelles avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : renseignez-vous auprès de l'office de tourisme local sur les lieux ouverts ce jour-là.",
+  "Midi : déjeunez dans un établissement repéré à l'avance grâce à une source locale à jour.",
+  "Après-midi : visitez un site choisi dans la liste officielle de la ville, en tenant compte des horaires vérifiés.",
+  "Fin de journée : prenez le temps de flâner dans la ville et de repérer les transports pour le lendemain."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement et repérage des transports et des services de proximité.",
+  "jour 2 : visites des sites retenus avec l'office de tourisme, en alternant lieux intérieurs et extérieurs selon la météo consultée.",
+  "jour 3 : temps libre pour revisiter un lieu apprécié, puis départ en ayant vérifié les horaires de transport."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux qui aiment préparer leur visite eux-mêmes et découvrir une ville de taille modeste à leur propre rythme.",
+ "date": "2026-12-18T21:45:42Z",
+ "modele": "claude-haiku-5-5"
+}

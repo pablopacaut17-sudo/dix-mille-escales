@@ -1,0 +1,41 @@
+{
+ "accroche": "Gembloux, ville belge de 21 676 habitants, se découvre à pied entre parcs, jardins, châteaux et vestiges. Ses espaces verts nombreux et sa cuisine variée en font une étape agréable pour qui aime flâner sans programme trop serré.",
+ "pourquoi": [
+  "Les parcs et jardins sont nombreux en ville, du Jardin botanique au Jardin de pluie, en passant par le Parc d'Epinal et le Parc du Manoir.",
+  "Trois châteaux (Château du Bailli, Château de la Tour, Château-ferme de Liroux) offrent plusieurs visites possibles dans une même journée.",
+  "Le Mémorial de la Bataille de Gembloux, la Statue de Sigebert et l'Albert 1er ajoutent une dimension historique à la promenade.",
+  "La présence de la faculté GxABT et de l'Institut Technique Horticole donne à la ville une atmosphère étudiante et horticole, sensible au Pot'AG Potager étudiant.",
+  "La restauration est variée : cuisines italienne, japonaise, marocaine, chinoise, tapas, mais aussi friture et glaces."
+ ],
+ "conseils": [
+  "Commencez par le centre autour de la Place Saint Guibert et de l'Église Saint-Guibert, qui se parcourent aisément à pied.",
+  "Le Beffroi de Gembloux et la Tour des Sarasins sont de bons repères pour vous orienter entre deux visites.",
+  "Les horaires d'ouverture des châteaux, du Jardin botanique et des autres lieux ne figurent pas dans nos données : vérifiez-les sur place ou auprès des gestionnaires avant de vous déplacer.",
+  "Pour une pause rapide, Panos et Frit City répondent aux envies de sandwich ou de friture.",
+  "Pour un repas plus posé, Il Padrino, Dynasty ou L'Oliveto proposent des cuisines différentes en restaurant.",
+  "Ça passe Cream est l'adresse à retenir pour une glace entre deux promenades.",
+  "La Cour des Noyers et le Parc du Manoir permettent une pause calme au cours de la journée.",
+  "Si vous voyagez en groupe, prévoyez de réserver : les capacités des établissements ne sont pas renseignées ici."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas la visite des châteaux sans avoir vérifié leurs conditions d'accès, qui ne sont pas précisées dans nos données.",
+  "Ne vous limitez pas à une seule adresse de restauration : la diversité des cuisines se trouve dans plusieurs établissements.",
+  "Ne partez pas vers la Réserve naturelle agréée de l'Escaille sans avoir repéré l'itinéraire, les accès n'étant pas détaillés ici.",
+  "Ne comptez pas sur des prix ou des horaires indiqués dans ce guide : confirmez-les avant votre venue."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne contiennent pas de normales climatiques pour Gembloux, nous ne pouvons donc pas désigner une saison idéale avec certitude. Les nombreux espaces verts et jardins se parcourent probablement plus agréablement par beau temps. Vérifiez les prévisions avant de partir.",
+ "un_jour": [
+  "Matinée au Jardin botanique, puis détente au Jardin de pluie.",
+  "Visite de l'Église Saint-Guibert, du Beffroi de Gembloux et de la Statue de Sigebert.",
+  "Déjeuner à Napora Pizzeria, Rosalie ou Makizoku, selon votre envie.",
+  "Après-midi au Parc d'Epinal et au Parc du Manoir, avant une glace chez Ça passe Cream."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville. Place Saint Guibert, Église Saint-Guibert, Beffroi de Gembloux, Tour des Sarasins, Statue de Sigebert et Albert 1er.",
+  "Jour 2 : nature et jardins. Réserve naturelle agréée de l'Escaille, ancien moulin de l'Escaille, Jardin botanique, Parc de la faculté de GxABT et Pot'AG Potager étudiant.",
+  "Jour 3 : châteaux et mémoire. Château de la Tour, Château-ferme de Liroux, Zone de repos du Mémorial de la Bataille de Gembloux, puis dîner à Il Padrino ou L'Oliveto."
+ ],
+ "pour_qui": "Gembloux conviendra particulièrement aux voyageurs curieux de nature urbaine et d'histoire locale, qui aiment flâner dans les jardins et goûter à des cuisines variées sans programme serré.",
+ "date": "2026-12-18T22:48:52Z",
+ "modele": "claude-haiku-5-5"
+}

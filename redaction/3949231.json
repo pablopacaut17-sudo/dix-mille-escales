@@ -1,0 +1,43 @@
+{
+ "accroche": "Jacobo Hunter, ville péruvienne d'environ 46 000 habitants, se découvre entre belvédères, palais et plus de trente parcs. Sa carte de restaurants, des chicharronerías aux cevicherías en passant par les grillades, invite à prendre le temps de s'asseoir à table.",
+ "pourquoi": [
+  "Plus de trente parcs figurent dans les lieux recensés, ce qui permet de ponctuer chaque visite d'une pause au vert.",
+  "Trois belvédères, dont le Mirador de Cerro Salaverry et le Mirador de Sachaca, offrent des points de vue sur la ville.",
+  "La Mansión del Fundador, classée comme musée, et le Palacio Goyeneche donnent un aperçu du patrimoine bâti local.",
+  "La vingtaine de restaurants recensés couvrent des registres variés : cuisine péruvienne, poisson, grillades, cuisine chinoise et cuisine régionale.",
+  "Des lieux plus inattendus, comme le Dino Park Arequipa ou le Monumento a los bomberos, complètent la visite."
+ ],
+ "conseils": [
+  "Plusieurs noms se répètent ou se ressemblent : La Mansión del Fundador apparaît à la fois comme musée et comme belvédère, et Los Angeles côtoie Parque Los Ángeles. Vérifiez l'emplacement exact avant de vous déplacer.",
+  "Les données disponibles ne donnent ni adresses ni horaires. Confirmez-les sur place ou auprès de sources locales à jour avant de planifier votre journée.",
+  "Les belvédères se combinent bien avec une visite de parc : prévoyez de regrouper les deux dans la même demi-journée.",
+  "Pour un déjeuner rapide et typique, la Chicharroneria Yndrid et la Chicharroneria La Quequita sont spécialisées dans le porc.",
+  "Pour le poisson, les établissements spécialisés Cevichería Perla Negra et Orillas sont les plus indiqués.",
+  "Pour goûter la cuisine régionale, La Lucila, Koricancha, La Chelita et El Sombrero Arequipeño sont des adresses à retenir.",
+  "Si vous voyagez avec des enfants, le Dino Park Arequipa figure parmi les lieux à privilégier.",
+  "Le Parque El Bosque et le Parque Lara offrent des espaces de pause agréables entre deux visites."
+ ],
+ "a_eviter": [
+  "Se fier à une adresse ou à un horaire sans les vérifier, car ces informations ne figurent pas dans les données disponibles.",
+  "Confondre des lieux aux noms proches, comme Juan Pablo et Juan Pablo Vizcardo y Guzmán, ou les deux entrées Los Angeles.",
+  "Limiter sa visite à un seul parc alors qu'une trentaine sont recensés, au risque de passer à côté de la variété du réseau d'espaces verts.",
+  "Enchaîner uniquement des restaurants de même type alors que la sélection couvre des cuisines très différentes.",
+  "Se rendre dans les belvédères sans avoir vérifié les conditions du moment, faute de données de terrain fiables dans les faits fournis."
+ ],
+ "quand_partir": "Les faits fournis ne comprennent aucune normale climatique pour Jacobo Hunter, je ne peux donc pas indiquer la meilleure saison à partir de données vérifiées. Consultez des relevés mensuels récents avant de fixer vos dates, surtout si vous prévoyez de nombreuses visites en extérieur, comme les parcs et les belvédères.",
+ "un_jour": [
+  "Matin : monter au Mirador de Cerro Salaverry, puis rejoindre le Mirador de Sachaca pour un second point de vue.",
+  "Fin de matinée : visite de La Mansión del Fundador (Musée).",
+  "Midi : déjeuner à la Chicharroneria Yndrid ou à La Cecilia.",
+  "Après-midi : découverte du Palacio Goyeneche, puis promenade au Parque El Bosque.",
+  "Soirée : dîner à la Cevichería Perla Negra ou à Orillas."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et patrimoine. Palacio Goyeneche, La Mansión del Fundador (Musée), Monumento a los bomberos, puis dîner à Parrillas Mai-Sumac.",
+  "Jour 2 : belvédères et parcs. Mirador de Cerro Salaverry, Mirador de Sachaca, Villa el Golf, Parque César Vallejo, avec un déjeuner à La Lucila.",
+  "Jour 3 : parcs et saveurs. Dino Park Arequipa, Parque del Amauta, Parque Lara, puis repas à Kin Fu, La Chelita ou El Sombrero Arequipeño selon l'envie."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux de patrimoine et de gastronomie, qui aime alterner visites de musées, points de vue et promenades dans les parcs.",
+ "date": "2026-12-18T21:27:48Z",
+ "modele": "claude-haiku-5-5"
+}

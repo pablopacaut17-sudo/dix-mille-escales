@@ -1,0 +1,43 @@
+{
+ "accroche": "Yew Tee est une station du métro MRT de Singapour, entourée de plus d'une trentaine de parcs, jardins et espaces verts. C'est un bon point de départ pour explorer les parcs de quartier et les espaces naturels des environs.",
+ "pourquoi": [
+  "Le quartier compte plus d'une trentaine de parcs et jardins, des petits terrains de jeux de quartier aux espaces plus vastes comme Yew Tee Park ou Stagmont Park.",
+  "La Kranji Marshes, réserve naturelle, offre une vraie respiration loin de l'agitation urbaine.",
+  "Bukit Panjang permet de rejoindre le sommet, et la Raptor Tower sert de belvédère pour profiter du paysage.",
+  "La table est variée : cuisine indienne, japonaise, thaïe, malaisienne, locale, ainsi que de nombreux cafés et bubble teas.",
+  "Les prix sont sensiblement plus bas qu'en France, avec un indice de 0,79 par rapport à la France selon les données disponibles."
+ ],
+ "conseils": [
+  "Arrivez par le métro MRT, la station étant le point d'entrée naturel du quartier.",
+  "Prévoyez un parapluie en permanence : plusieurs mois dépassent 200 mm de pluie, et novembre comme janvier sont particulièrement arrosés.",
+  "Commencez vos balades dans les parcs tôt le matin, quand il fait encore plus frais avant la chaleur de la journée, les températures maximales dépassant 28 °C toute l'année.",
+  "Emportez de l'eau et une protection solaire : les températures maximales moyennes restent autour de 30 °C.",
+  "Pour la cuisine locale, Rasa Rasa @ Teck Whye et Han's sont de bonnes adresses pour un repas simple et typique.",
+  "Pour un café ou un petit-déjeuner rapide, Ya Kun Kaya Toast et Coffee Bean sont faciles à trouver dans le secteur.",
+  "Vérifiez les horaires d'ouverture des réserves et sites avant de partir, ces informations n'étant pas disponibles ici.",
+  "Organisez vos déplacements entre les parcs à l'avance, car ils sont dispersés dans un territoire assez vaste.",
+  "Avec un niveau de prix inférieur à celui de la France, un repas dans un restaurant local reste un choix budgétaire raisonnable."
+ ],
+ "a_eviter": [
+  "Prévoir de tout visiter en une seule journée : la liste des parcs est longue et les distances entre eux peuvent être importantes.",
+  "Partir sans parapluie en fin d'année, période où les pluies sont les plus abondantes.",
+  "Sous-estimer la chaleur et l'humidité, même en dehors de la saison la plus pluvieuse, avec des maxima autour de 30 °C.",
+  "Compter sur les sorties en plein après-midi dans les parcs sans prévoir de pause à l'ombre ou au café.",
+  "Se fier uniquement aux horaires anciens : vérifiez-les sur place ou avant le départ pour les réserves et sites comme la Kranji Marshes."
+ ],
+ "quand_partir": "Les températures maximales moyennes restent stables entre 28,7 et 30,4 °C toute l'année, il n'y a donc pas de mauvaise saison thermique. Février (96 mm, 18 jours de pluie) et juillet (152 mm, 21 jours) sont les mois les plus secs, alors que janvier (304 mm) et novembre (280 mm) sont les plus pluvieux. Les mois de février et juillet sont donc les plus favorables pour les balades en plein air.",
+ "un_jour": [
+  "Matin : commencer par Yew Tee Park, puis rejoindre Stagmont Park pour une promenade tranquille.",
+  "Midi : déjeuner local à Rasa Rasa @ Teck Whye, puis poursuivre vers Teck Whye Gardens.",
+  "Après-midi : monter au sommet de Bukit Panjang, puis rejoindre la Raptor Tower pour profiter du belvédère.",
+  "Fin de journée : terminer par un dîner chez Genki Sushi, pour une halte japonaise simple et facile."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du quartier avec Yew Tee Park, Stagmont Park, Limbang Park et Pavilion Playground, puis café à Ya Kun Kaya Toast.",
+  "Jour 2 : journée nature avec la Kranji Marshes, réserve naturelle, puis retour vers Bukit Panjang et la Raptor Tower pour le coucher de la journée.",
+  "Jour 3 : parcs et jardins plus calmes avec Keat Hong Garden, Sampan Garden et Sensory Garden, avec un déjeuner à Han's et un passage par Green House."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de nature urbaine et de parcs, qui apprécient la cuisine de quartier et un budget modéré.",
+ "date": "2026-12-09T15:30:11Z",
+ "modele": "claude-haiku-5-5"
+}

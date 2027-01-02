@@ -1,0 +1,42 @@
+{
+ "accroche": "Balen, en Belgique, compte près de 20 000 habitants et se découvre au fil de balades entre chapelles, églises et espaces naturels. Les visites peuvent y être menées à un rythme tranquille, en alternant patrimoine et nature.",
+ "pourquoi": [
+  "Les chapelles et églises y sont nombreuses, de la Sint-Andrieskerk à la Sint-Odradakapel de Scheps, ce qui permet de composer un parcours patrimonial sans trop de distance entre les étapes.",
+  "Les espaces naturels sont variés, avec la réserve De Vennen, la Grote Netevallei avec De Most et le site de Scheps.",
+  "Le Kruiermuseum offre une porte d'entrée sur l'histoire locale, à intégrer à une journée de visite.",
+  "Le Sint Andriesplein, classé comme mémorial, ajoute une dimension historique à la découverte de la ville.",
+  "L'offre de restauration est diversifiée, des sushis de Nami Sushi aux tapas de Villa van Dingenen, en passant par la cuisine régionale."
+ ],
+ "conseils": [
+  "Regroupez les chapelles par secteur, car Gerheide, Steeg et Scheps sont éloignées les unes des autres et vous gagnerez du temps en les enchaînant logiquement.",
+  "Vérifiez les horaires d'ouverture du musée et des lieux de culte avant de partir, car ces informations ne figurent pas dans les données dont je dispose.",
+  "Pour les réserves naturelles, prévoyez des chaussures adaptées, car les terrains peuvent être humides.",
+  "Restez sur les sentiers dans les espaces protégés pour préserver la faune et la flore.",
+  "Pour un repas rapide entre deux visites, Frituur De Kluis et de Passage sont des options simples.",
+  "Pour une pause sucrée ou un verre, Popping Berry's (glacier), De Koffieklap et Den Apotheker sont des étapes pratiques.",
+  "Pour un dîner plus soigné, Ter Hoolst (cuisine française) ou Brasserie De Waterhoek (cuisine régionale) changent agréablement du quotidien.",
+  "Si vous visitez le soir, renseignez-vous sur place sur les horaires de service des restaurants et pubs, qui peuvent varier."
+ ],
+ "a_eviter": [
+  "Ne pas construire son séjour uniquement autour du centre urbain, car les espaces naturels font partie des atouts de la commune.",
+  "Ne pas arriver sans avoir vérifié les horaires d'ouverture des musées et des lieux de culte, au risque de trouver des portes closes.",
+  "Ne pas quitter les sentiers dans les réserves, où l'on risque de déranger la faune et de se perdre.",
+  "Ne pas limiter ses repas aux seuls pubs : la ville propose aussi des cafés, des restaurants et des adresses de restauration rapide."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Balen, je ne peux donc pas recommander une saison précise en m'appuyant sur des chiffres. Consultez un service météorologique officiel avant de partir. Les sorties en réserves naturelles dépendent davantage du temps, et il est prudent de prévoir un programme de repli avec les lieux de culte et le musée en cas de pluie.",
+ "un_jour": [
+  "Matinée : visite du Kruiermuseum, puis de la Sint-Andrieskerk.",
+  "Fin de matinée : arrêt au Sint Andriesplein, mémorial à découvrir à pied.",
+  "Déjeuner à la Brasserie De Waterhoek, dans l'esprit de la cuisine régionale.",
+  "Après-midi : promenade dans la Natuurgebied De Vennen ou dans le site de Scheps, selon votre envie.",
+  "Soirée : verre au De Met ou à la Taverne Achter de Toren."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville. Visite du Kruiermuseum, de la Sint-Andrieskerk, de l'Onze-Lieve-Vrouw Onbevlekt Ontvangenkerk et du Sint Andriesplein. Déjeuner au De Orangerie et dîner au Theater.",
+  "Jour 2 : chapelles. Parcours de la Kapel Heilige Johannes, de la Kapel van Steeg, de la Kapel van Gerheide, de la Sint-Odradakapel et de la Sint-Odradakapel Scheps, avec l'Onze-Lieve-Vrouw van Altijddurende Bijstandkerk. Dîner à Ter Hoolst.",
+  "Jour 3 : nature. Promenade dans De Vennen, puis dans la Grote Netevallei avec De Most, avec un passage par Scheps. Déjeuner à l'Eetkaffee In de Statie et pause glacée chez Popping Berry's."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine religieux discret et de promenades dans la nature, qui aime alterner visites calmes et tables variées.",
+ "date": "2026-12-18T23:00:30Z",
+ "modele": "claude-haiku-5-5"
+}

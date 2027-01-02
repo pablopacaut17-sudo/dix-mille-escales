@@ -1,0 +1,44 @@
+{
+ "accroche": "Pavlovskaya est une stanitsa, un village cosaque fondé en 1822, qui compte un peu plus de 31 000 habitants. Entre son musée d'histoire locale, ses monuments et mémoriaux et une vingtaine d'adresses de restauration et de bars, elle se découvre à pied, sans précipitation.",
+ "pourquoi": [
+  "Fondée en 1822, la ville se raconte dans son Историко-краеведческий музей, le musée d'histoire et d'étude du patrimoine local, qui est le point de départ naturel de la visite.",
+  "Les monuments et mémoriaux y sont nombreux et rassemblés : un char T-34, un mémorial au soldat internationaliste, un mémorial aux victimes de la guerre et plusieurs monuments à Lénine.",
+  "Deux parcs figurent parmi les lieux à voir, ce qui permet de marquer une pause entre deux visites.",
+  "La restauration est variée, des chebureki de la Чебуречная à la pizza de Пиноккио, en passant par la cuisine du restaurant Кавказ et les brasseries bavaroises.",
+  "Les prix sont nettement plus bas qu'en France : selon les données, le niveau est d'environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Les noms sont en cyrillique : notez-les dans cet alphabet ou montrez-les écrits pour vous orienter et demander votre chemin.",
+  "Les horaires d'ouverture des musées, monuments et restaurants ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Commencez par le musée d'histoire locale pour comprendre le contexte avant de voir les monuments de la ville.",
+  "La ville étant de taille modeste, regroupez les monuments dans une même marche plutôt que de les répartir sur plusieurs jours.",
+  "Pour un déjeuner simple et rapide, la Столовая №1 ou la Чебуречная sont des adresses classées parmi les cafés, pratiques entre deux visites.",
+  "Pour un repas plus soigné, le restaurant Банкет et le restaurant Кавказ, présenté comme international, offrent davantage de choix.",
+  "Les bars et pubs, comme la Баварская пивная ou le bar Камелот, se prêtent plutôt à la fin de journée.",
+  "Profitez des parcs pour souffler, surtout en été, quand les températures sont les plus élevées.",
+  "Le budget reste modeste : prévoyez de quoi payer vos repas et visites sans compter, les prix étant environ moitié moindres qu'en France."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir l'ombre et l'eau : juillet et août dépassent en moyenne 32 °C de maximales.",
+  "Attendre une offre touristique de grande ville : Pavlovskaya compte environ 31 000 habitants, les choix sont donc plus restreints et mieux vaut s'organiser à l'avance.",
+  "Partir en hiver sans équipement chaud : en janvier, la température maximale moyenne n'atteint que 1,9 °C.",
+  "Ignorer la saison des pluies : juin, mai et octobre sont les mois les plus arrosés, avec respectivement 62, 61 et 55 mm.",
+  "Supposer que tout est affiché ou traduit : les noms des lieux sont en russe, et il vaut mieux les avoir notés à l'avance."
+ ],
+ "quand_partir": "Avril et septembre sont les mois les plus secs, avec respectivement 36 et 34 mm de pluie, et des maximales moyennes de 16,9 °C et 25,8 °C. Mai et octobre sont plus arrosés, tandis que juillet et août sont les plus chauds, avec des maximales moyennes supérieures à 32 °C.",
+ "un_jour": [
+  "Matin : visite du Историко-краеведческий музей, le musée d'histoire et d'étude du patrimoine local.",
+  "Fin de matinée : tour des monuments, du char Т-34 au Мемориал погибшим в годы войны, puis Комсомольская слава.",
+  "Midi : déjeuner à la Столовая №1 ou à la Чебуречная, adresses simples et rapides.",
+  "Après-midi : pause dans l'un des deux parcs, puis visite des mémoriaux Воину-Интернационалисту et Апостол Павел.",
+  "Soir : verre à la Баварская пивная ou au bar Камелот."
+ ],
+ "trois_jours": [
+  "Jour 1 : musée d'histoire locale le matin, puis monuments du char Т-34, du mémorial aux victimes de la guerre et de Комсомольская слава, et dîner au restaurant Банкет.",
+  "Jour 2 : mémoriaux Воину-Интернационалисту, Апостол Павел et les monuments à Lénine, avec des pauses dans les parcs, puis déjeuner à la Чебуречная et soirée à la Пивная.",
+  "Jour 3 : journée plus libre dans le centre, entre les cafés Братишка Джонни et Бистро, le restaurant Кавказ pour le déjeuner, la pizzeria Пиноккио le soir, et un dernier verre au bar Нептун."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de mémoire locales, qui aime les petites villes au rythme calme et au budget modeste.",
+ "date": "2026-12-09T17:04:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Heanor est une ville de 23 122 habitants au Royaume-Uni, où l'on trouve une dizaine d'églises, des parcs et plusieurs réserves naturelles. Elle se découvre à pied, au fil de parcs tranquilles et de petits musées inattendus.",
+ "pourquoi": [
+  "Le Vacuum Cleaner Museum and Repairer est un musée rare, consacré aux aspirateurs et à leur réparation, qui sort des circuits habituels.",
+  "Shipley Country Park offre un grand espace de nature, avec un belvédère d'observation de la faune (Wildlife Watching Area) pour qui aime observer les animaux.",
+  "Les réserves naturelles, comme Aldercar Flash et Red River, permettent des promenades calmes loin de l'agitation urbaine.",
+  "Les nombreux parcs de la ville, dont Heanor Memorial Park et Jubilee Park, conviennent à une pause au grand air entre deux visites.",
+  "Les églises de la ville, comme St Lawrence ou All Saints Church, donnent un aperçu du patrimoine religieux local."
+ ],
+ "conseils": [
+  "Commencez la journée par Shipley Country Park, qui occupe une grande place dans la liste des lieux à voir et peut vous prendre plusieurs heures.",
+  "Le belvédère Wildlife Watching Area se trouve dans le même secteur que le parc : prévoyez-le dans le même trajet plutôt que de faire deux allers-retours.",
+  "Pour le musée des aspirateurs, vérifiez les horaires d'ouverture avant de vous déplacer, les faits disponibles ne les mentionnant pas.",
+  "Si vous aimez la marche tranquille, combinez Aldercar Flash et Red River Local Nature Reserve, deux réserves naturelles aux ambiances différentes.",
+  "Pour une pause déjeuner simple, les cafés comme Nutbrook Coffee Shop ou Asda Café sont pratiques entre deux visites.",
+  "Pour dîner sur place, les pubs comme The Red Lion, Cherrywood Smokehouse ou The Jolly Colliers offrent une ambiance plus locale que la restauration rapide.",
+  "Pour un repas indien, Bay Leaf est une option de restaurant sur place, à réserver de préférence en soirée.",
+  "Les mémoriaux du territoire, comme celui de Great Northern Basin ou Cromford Canal, se visitent facilement en complément d'une promenade."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte près de trente lieux, et plusieurs sont des parcs ou des réserves qui demandent du temps.",
+  "Partir sans vérifier les horaires d'ouverture des églises, musées et cafés, qui ne figurent pas dans les données disponibles.",
+  "Se limiter à la restauration rapide : la ville propose aussi des pubs et un restaurant de fish and chips, plus intéressants pour goûter à l'ambiance locale.",
+  "Négliger les réserves naturelles en pensant que la ville n'offre que du bâti : Aldercar Flash et Red River sont des espaces à part entière."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Heanor, il n'est donc pas possible de recommander une saison précise à partir de ces données. Avant de partir, consultez les prévisions ou les normales d'un service météorologique officiel, car la plupart des lieux listés sont en plein air.",
+ "un_jour": [
+  "Matinée à Shipley Country Park, pour une promenade dans le parc et une observation depuis le belvédère Wildlife Watching Area.",
+  "Visite de Shipley Hill (Jardin) en fin de matinée, qui se situe dans le même secteur.",
+  "Déjeuner au Nutbrook Coffee Shop ou à l'Asda Café.",
+  "Après-midi au Vacuum Cleaner Museum and Repairer, musée atypique à découvrir sans contrainte de temps.",
+  "Fin de journée au Cherrywood Smokehouse ou au Red Lion, pour un dîner dans un pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec les églises St Lawrence, All Saints Church et St John's Church, suivie d'une promenade au Heanor Memorial Park, puis dîner au Red Lion.",
+  "Jour 2 : journée nature avec Shipley Country Park, le belvédère Wildlife Watching Area et Shipley Hill, puis un détour par le Vacuum Cleaner Museum and Repairer.",
+  "Jour 3 : marche dans les réserves naturelles Aldercar Flash Nature Reserve et Red River Local Nature Reserve, avec une visite du Woodside Nature Reserve Education Garden, et dîner au Bay Leaf."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux qui aime les promenades calmes, la nature ordinaire et les musées insolites, plutôt qu'aux amateurs de grands monuments.",
+ "date": "2026-12-18T22:39:43Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Novaïa Ousman est un village et le chef-lieu du raïon de Novousmanski, dans l’oblast de Voronej, traversé par la rivière Ousman. Ici, le rythme est celui d’une Russie provinciale : un musée d’histoire locale, quelques monuments, un zoo et de petits cafés.",
+ "pourquoi": [
+  "Un chef-lieu de raïon à taille humaine, loin des itinéraires habituels, pour qui veut découvrir la Russie de province.",
+  "Le musée de l’histoire locale du raïon, pour replacer le village dans son territoire avant de le parcourir.",
+  "Le monument au voïvode Sobakine et le monument au lion, deux repères faciles à relier à pied.",
+  "Un niveau de prix nettement inférieur à celui de la France, d’environ 46 % selon les données disponibles.",
+  "Un zoo, une sortie simple pour une journée en famille."
+ ],
+ "conseils": [
+  "Les lieux recensés sont peu nombreux : prévoyez de flâner plutôt que de courir d’un site à l’autre, une journée suffit pour les voir.",
+  "Les prix sont bas par rapport à la France, mais les données disponibles ne précisent pas les moyens de paiement : renseignez-vous avant de partir.",
+  "Les horaires du musée, du zoo et des restaurants ne sont pas connus ici ; vérifiez-les sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Pour un repas rapide, Русский аппетит propose burgers et sandwichs ; pour un café, Гранат et Жар Пицца sont cités.",
+  "Pour un dîner plus posé, Чародейка est un restaurant ; Три Истории est un bar pour la soirée.",
+  "En été, les maximales moyennes dépassent 27 °C en juillet et août : chapeau et eau sont bienvenus pour les promenades.",
+  "De décembre à février, les maximales moyennes sont négatives : habillez-vous en couches et prévoyez des vêtements chauds.",
+  "La rivière Ousman traverse le village : elle peut servir de fil conducteur pour vous repérer pendant vos balades."
+ ],
+ "a_eviter": [
+  "Venir en comptant sur une offre culturelle étendue : la liste des lieux à voir est courte.",
+  "Partir en plein hiver sans équipement adapté, les températures moyennes maximales étant négatives de décembre à février.",
+  "Oublier de vérifier les horaires des lieux, qui ne figurent pas dans les informations disponibles.",
+  "Chercher une restauration très variée : l’offre recensée se limite à quelques établissements.",
+  "Ignorer la pluie, présente toute l’année, avec entre 41 et 61 mm par mois."
+ ],
+ "quand_partir": "Juin, juillet et août sont les mois les plus chauds, avec des maximales moyennes de 24,6 °C en juin, 28,1 °C en juillet et 27,8 °C en août ; juin est aussi le mois le plus arrosé, avec 61 mm. Pour un séjour plus doux, mai (20,7 °C) et septembre (20,6 °C) offrent des températures agréables sans la chaleur estivale.",
+ "un_jour": [
+  "Matinée : le musée de l’histoire locale du raïon (Новоусманский районный краеведческий музей), pour situer le village et son territoire.",
+  "Fin de matinée : le monument au voïvode Sobakine (памятник воеводе Собакину), puis le monument au lion (памятник льву), à enchaîner à pied.",
+  "Déjeuner au restaurant Чародейка.",
+  "Après-midi : le zoo (Зоосад), puis une pause au café Гранат.",
+  "Soirée : un verre au bar Три Истории."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du musée (Новоусманский районный краеведческий музей), déjeuner rapide chez Русский аппетит, puis balade le long de la rivière Ousman.",
+  "jour 2 : visite du zoo (Зоосад) le matin, pause café chez Жар Пицца, dîner au restaurant Чародейка.",
+  "jour 3 : retour en flânant vers les monuments au voïvode Sobakine et au lion, café chez Гранат, verre au bar Три Истории avant de repartir."
+ ],
+ "pour_qui": "Ce village conviendra surtout au voyageur curieux de la Russie provinciale, qui aime flâner, visiter un musée local et découvrir un quotidien loin des grandes villes.",
+ "date": "2026-12-09T23:01:12Z",
+ "modele": "claude-haiku-5-5"
+}

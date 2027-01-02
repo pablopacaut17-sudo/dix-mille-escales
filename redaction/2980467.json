@@ -1,0 +1,44 @@
+{
+ "accroche": "Sainte-Marguerite, ville d'environ 20 000 habitants, réunit musées d'art contemporain et d'arts décoratifs, jardins et un belvédère sur les toits. Sa cuisine va de la pizzeria à la table française, à des prix alignés sur ceux de la France.",
+ "pourquoi": [
+  "Une offre muséale variée, du contemporain aux arts décoratifs en passant par la Cellule 516, qui permet de remplir plusieurs journées de visites.",
+  "Deux jardins, le Jardin de la Magalone et le Jardin de Corinthe, offrent des pauses vertes entre deux visites.",
+  "Le Toit de la Cité Radieuse, classé parmi les belvédères de la ville, donne une vue différente sur l'ensemble.",
+  "Une carte de restauration large : pizzas, sushis, grill argentin, cuisine asiatique et tables françaises.",
+  "Des prix au même niveau que la France, ce qui rend le budget facile à prévoir."
+ ],
+ "conseils": [
+  "Regroupez les musées le matin et réservez l'après-midi pour les jardins, plus agréables une fois la chaleur tombée.",
+  "Vérifiez horaires et jours d'ouverture avant de vous déplacer : ces informations ne figurent pas dans nos relevés et peuvent changer.",
+  "Pour le belvédère du Toit de la Cité Radieuse, privilégiez une journée claire afin de profiter de la vue.",
+  "En juillet et août, les températures moyennes dépassent 28 °C : prévoyez de l'eau, un chapeau et des visites au frais en milieu de journée.",
+  "Si vous venez en automne, emportez un imperméable : novembre est le mois le plus pluvieux, avec 10 jours de pluie en moyenne.",
+  "Pour manger vite, les enseignes de restauration rapide (Burger King, McDonald's, Corner Burger) et plusieurs pizzerias sont facilement accessibles.",
+  "Pour un repas plus posé, Massena, AM (Alexandre Mazzia) et Le Balagan proposent une cuisine française.",
+  "Les pizzerias sont nombreuses et variées : Trattoria del Sud da Vicenzo, Le Turf, Italova ou Pépé Pizza, selon l'envie du moment.",
+  "Réservez à l'avance pour les tables les plus demandées, notamment le soir et le week-end."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les sept lieux à visiter demandent plusieurs demi-journées.",
+  "Venir en novembre sans prévoir des visites en intérieur, le mois étant le plus arrosé de l'année.",
+  "Partir sans protection solaire en plein été, alors que juillet et août sont les mois les plus chauds et les plus secs.",
+  "Ne manger que dans les enseignes de restauration rapide et passer à côté des tables locales.",
+  "Se déplacer sans avoir vérifié les horaires des musées et du belvédère."
+ ],
+ "quand_partir": "Juin offre le meilleur compromis : environ 26 °C en moyenne, 20 mm de pluie répartis sur 4 jours seulement. Juillet et août sont les mois les plus secs (11 mm et 27 mm), mais aussi les plus chauds, avec près de 29 °C. Le printemps reste doux, avec des températures entre 17 et 21 °C, tandis que l'automne et l'hiver sont nettement plus humides.",
+ "un_jour": [
+  "Matin : visite du Musée d'art contemporain de Marseille.",
+  "Midi : déjeuner à Massena, une table française de type local.",
+  "Début d'après-midi : promenade au Jardin de la Magalone, puis au Jardin de Corinthe.",
+  "Fin d'après-midi : montée au Toit de la Cité Radieuse pour la vue depuis le belvédère.",
+  "Soir : dîner à AM (Alexandre Mazzia) ou au Palais d'Asie, selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Musée d'art contemporain de Marseille, puis visite du Musée des arts décoratifs, de la faïence et de la mode. Dîner à Italova.",
+  "Jour 2 : Jardin de la Magalone et Jardin de Corinthe, avec un déjeuner au Palais d'Asie ou à L'Argentin Grill. Fin de journée à La Grande Roue.",
+  "Jour 3 : visite de la Cellule 516 le matin, puis Toit de la Cité Radieuse en fin d'après-midi. Dîner à Nina Sushi ou au Balagan pour finir le séjour."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et d'art contemporain, qui aime alterner visites culturelles, pauses dans les jardins et bonnes tables à prix français.",
+ "date": "2026-12-10T00:01:32Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Iserlohn est une ville industrielle de Rhénanie-du-Nord-Westphalie, à 24 km au sud-est de Dortmund, entourée de sommets, de belvédères et de réserves naturelles. Elle se découvre au fil de musées d'histoire locale, de promenades en hauteur et de tables variées.",
+ "pourquoi": [
+  "Son passé industriel et artisanal est bien documenté, avec la Senffabrik G. Thomas, un musée d'artisanat et d'histoire postale et le Stadtmuseum.",
+  "Les sommets et belvédères, comme le Rodelberg, le Klippenkopf ou le Bismarckturm Iserlohn, offrent des points de vue sur les environs.",
+  "Les réserves naturelles et espaces protégés, comme le Mühlenberg et le Schlieperblock, permettent de sortir de la ville sans trop s'éloigner.",
+  "La restauration est variée, de la cuisine régionale du Schnöggel aux spécialités afghanes et persanes du Bukhara Restaurant, en passant par les pizzerias et les grills grecs.",
+  "Plusieurs mémoriaux rendent hommage à des habitants nommés, dont les Stolpersteine et le monument Eisernes Kreuz, ce qui donne à la visite une dimension de mémoire."
+ ],
+ "conseils": [
+  "Notez à l'avance les noms allemands des lieux, car ils sont souvent les seuls affichés, et plusieurs se répètent, comme le Mühlenberg et le Herdstein, qui apparaissent à la fois comme site et comme sommet.",
+  "Les horaires d'ouverture des musées, du zoo et des belvédères ne figurent pas dans nos relevés : vérifiez-les sur place ou sur les sites officiels avant de vous déplacer.",
+  "Prévoyez des chaussures de marche pour les sommets et réserves comme le Hilborn, le Nücksberg ou le Brandkopf.",
+  "Les prix sont en moyenne environ 5 % plus élevés qu'en France selon nos données : prévoyez un budget un peu supérieur.",
+  "Pour un repas rapide, le Bahnhofsgrill - Geflügelhof Stoltefuß (friture, barbecue, poulet) et Onkel Dimos (sandwichs) répondent à ce besoin.",
+  "Pour une pause sucrée, la Goldbäckerei Grote et le Cafe Spetsmann sont de bons choix, la première étant une boulangerie-pâtisserie.",
+  "Le Wippelbaum et le Schöner Südwestblick sont deux belvédères à associer à une même sortie en hauteur.",
+  "Le Vogelvoliere est un site adapté si vous voyagez avec des enfants, car il est classé parmi les zoos de la ville."
+ ],
+ "a_eviter": [
+  "Ne partez pas sans vérifier les horaires : plusieurs sites, notamment les musées, le zoo et les belvédères, peuvent être fermés selon les jours.",
+  "Ne partez pas en ville pour une journée de montagne : les sommets sont de modestes collines, mais ils demandent des chaussures adaptées, surtout en hiver.",
+  "Ne sous-estimez pas le budget restauration : les prix sont un peu plus élevés qu'en France.",
+  "Ne vous fiez pas uniquement aux noms : certains lieux portent le même nom pour des catégories différentes, par exemple le Herdstein, à la fois site et sommet."
+ ],
+ "quand_partir": "Les normales donnent une température maximale moyenne de 24,0 °C en juillet, contre 3,5 °C en janvier. Janvier est aussi le mois le plus pluvieux (91 mm), tandis qu'avril est le plus sec (47 mm). Pour les sorties en plein air, de mai à septembre offrent les conditions les plus douces.",
+ "un_jour": [
+  "Matin : visite du Stadtmuseum, puis du Altes Rathaus et du Danzturm.",
+  "Midi : déjeuner au Schnöggel, cuisine régionale.",
+  "Après-midi : Senffabrik G. Thomas et Städtische Galerie Die Welle.",
+  "Fin de journée : montée vers le Bismarckturm Iserlohn ou le Wippelbaum pour le point de vue."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et histoire, avec le Stadtmuseum, le Museum für Handwerk und Postgeschichte, la Senffabrik G. Thomas et la Städtische Galerie Die Welle.",
+  "jour 2 : nature et sommets, avec le Mühlenberg, le Schlieperblock, le Rodelberg, le Klippenkopf et le Duloh-Löbbecken-Kopf, avec des chaussures de marche.",
+  "jour 3 : patrimoine et mémoire, avec le Altes Rathaus, le Danzturm, le Ballots Brunnen, la Reformierte Kirche - versöhnung, le Eisernes Kreuz, les Stolpersteine et le château de Stünenburg, avec un dîner au Bukhara Restaurant ou à la Pizzeria Bella Italia."
+ ],
+ "pour_qui": "Un voyageur curieux d'histoire industrielle et de mémoire locale, qui aime les musées de métiers, les balades modestes en hauteur et les repas simples.",
+ "date": "2026-12-09T09:57:48Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Consolação est un district du centre de São Paulo, où se croisent histoire, vie intellectuelle et grandes familles de l'époque du café. Entre musées, galeries et cuisines venues du monde entier, le quartier se découvre à pied et au fil des rues.",
+ "pourquoi": [
+  "Le district compte parmi les régions historiques et culturelles les plus importantes de São Paulo, avec plusieurs musées et centres culturels à proximité les uns des autres.",
+  "Vila Buarque abrite la Confrérie de la Santa Casa de Misericórdia, le théâtre de l'université de São Paulo (TUSP) et le Centre universitaire Maria Antônia, qui rappellent le rôle intellectuel du quartier.",
+  "Higienópolis et Pacaembu, quartiers huppés, témoignent de l'héritage des grands producteurs de café du début du XXe siècle.",
+  "La Pinacoteca do Estado de São Paulo, le Museu de Arte de São Paulo et le Museu do Futebol offrent des visites variées, de l'art au football.",
+  "La carte des restaurants est très diversifiée : cuisines israélienne, mexicaine, libanaise, thaïlandaise, philippine, japonaise, hawaïenne ou bahianaise y côtoient les cafés et pâtisseries."
+ ],
+ "conseils": [
+  "Les stations de métro Consolação (ligne 2 - Verte) et Paulista et Higienópolis-Mackenzie (ligne 4 - Jaune, ViaQuatro) desservent le quartier : privilégiez-les pour vos déplacements.",
+  "La ligne 6 - Orange desservira le quartier à l'avenir, avec les stations Higienópolis–Mackenzie et Angélica-Pacaembu, mais elle n'est pas encore en service d'après les faits disponibles : ne comptez pas dessus pour votre séjour.",
+  "Le niveau des prix est d'environ 0,6 fois celui de la France selon les données disponibles, ce qui rend les repas et sorties plus abordables qu'à Paris.",
+  "Réservez une demi-journée pour le Museu de Arte de São Paulo et son Edifício Pietro Maria Bardi, dont la visite demande du temps.",
+  "Pour un déjeuner rapide, Z Deli Sandwich Shop et Art Esfiha proposent des formules de restauration rapide, avec sandwichs et sfihas.",
+  "Le Paradis Macarons et le Café Crio conviennent bien à une pause café ou dessert entre deux visites.",
+  "Pour goûter une cuisine régionale brésilienne, le Consulado da Bahia et le Taverna e Kaffee sont cités parmi les adresses du quartier.",
+  "Le Parque da Água Branca et la Galeria Ponto das Artes offrent des alternatives plus calmes entre deux visites de musées."
+ ],
+ "a_eviter": [
+  "Visiter le quartier pendant la saison des pluies sans prévoir de parapluie : janvier compte 243 mm de pluie sur 25 jours en moyenne.",
+  "Confondre le district de Consolação avec la seule station de métro du même nom : le quartier s'étend sur Vila Buarque, Higienópolis, Pacaembu et une partie de Cerqueira César.",
+  "Compter sur la ligne 6 - Orange pour vos trajets : elle n'est pas encore construite selon les faits fournis.",
+  "Vouloir tout voir en une journée : les musées principaux méritent chacun plusieurs heures.",
+  "Oublier de vérifier les horaires d'ouverture des musées et centres culturels avant de partir, les informations horaires n'étant pas fournies ici."
+ ],
+ "quand_partir": "La saison sèche va de juin à août, avec 19 à 39 mm de pluie mensuelle et 3 à 5 jours de pluie par mois, mais les températures maximales moyennes restent autour de 22 °C en juin et juillet. Mai et septembre offrent un bon compromis, avec 34 à 46 mm de pluie et des maximales de 23 à 27 °C. De décembre à mars, il fait chaud (environ 27 à 28 °C) mais les pluies sont plus abondantes, jusqu'à 243 mm en janvier.",
+ "un_jour": [
+  "Matin : visite de la Pinacoteca do Estado de São Paulo, puis de la Casa das Rosas.",
+  "Midi : déjeuner à l'Art Esfiha ou au Consulado da Bahia.",
+  "Après-midi : Museu do Futebol, ou Memorial da Resistência de São Paulo selon vos centres d'intérêt.",
+  "Soir : dîner à la Taverna e Kaffee, pub proposant une cuisine régionale brésilienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de Vila Buarque et Higienópolis, avec la Santa Casa, le TUSP, le Centre universitaire Maria Antônia, la Casa das Rosas et une pause au Paradis Macarons.",
+  "Jour 2 : journée musées avec le Museu de Arte de São Paulo (et son Edifício Pietro Maria Bardi), la Pinacoteca do Estado de São Paulo, le Museu do Futebol et le Centro Cultural Banco do Brasil São Paulo, avec déjeuner au Z Deli Sandwich Shop ou à la Taquería La Sabrosa Cocina de México.",
+  "Jour 3 : visite du Memorial da Resistência de São Paulo et du Memorial da América Latina, puis temps de détente au Parque da Água Branca, avec dîner au Bubbeleh Traditional Israeli Food ou au Thai E-San Restaurante Tailandês."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux d'histoire, de musées et de vie culturelle, qui aime alterner visites et découvertes gastronomiques variées.",
+ "date": "2026-12-09T12:10:31Z",
+ "modele": "claude-haiku-5-5"
+}

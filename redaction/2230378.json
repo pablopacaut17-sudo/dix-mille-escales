@@ -1,0 +1,36 @@
+{
+ "accroche": "Kekem est une ville camerounaise d'environ 27 000 habitants. Les faits disponibles sur elle sont peu nombreux, et ce guide se limite donc à ce qu'ils permettent de dire, en signalant ce qui manque.",
+ "pourquoi": [
+  "Elle offre un cadre à taille humaine, avec environ 27 000 habitants.",
+  "Elle peut se découvrir par la table, puisque deux restaurants y sont recensés.",
+  "Elle permet de voir une ville du Cameroun, à condition de compléter sur place les informations pratiques manquantes."
+ ],
+ "conseils": [
+  "Vérifiez avant le départ les horaires, les prix et les adresses, qui ne figurent pas dans les informations disponibles.",
+  "Notez l'orthographe exacte des noms des restaurants avant de partir, pour pouvoir les retrouver et les demander sur place.",
+  "Renseignez-vous auprès de votre hébergement ou de votre contact local sur les restaurants qu'ils recommandent et sur leurs heures d'ouverture.",
+  "Prévoyez plusieurs moyens de paiement et ne supposez pas à l'avance qu'ils seront acceptés.",
+  "Consultez les conseils de voyage officiels de votre pays concernant la sécurité et la santé avant de partir.",
+  "Demandez sur place comment vous déplacer dans la ville, car ces informations ne sont pas disponibles ici.",
+  "Gardez une copie de vos documents de voyage et des coordonnées de votre hébergement."
+ ],
+ "a_eviter": [
+  "Vous fier à un horaire ou à un prix non vérifié.",
+  "Vous rendre dans un restaurant sans avoir confirmé qu'il est ouvert ce jour-là.",
+  "Partir sans renseignements actualisés sur la sécurité et la santé."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, ce guide ne peut donc pas recommander une saison précise. Consultez un service météorologique fiable et les conseils de votre pays avant de fixer vos dates.",
+ "un_jour": [
+  "Déjeuner au Restaurant du Commissariat, le premier restaurant recensé pour cette ville.",
+  "Passer l'après-midi au nenetariat, second restaurant recensé, pour compléter la découverte de la table locale.",
+  "Demander à vos interlocuteurs sur place quelles autres adresses ou sorties ils recommandent, les faits n'en citant pas d'autres."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et installation, puis vérification sur place des horaires et des moyens de déplacement.",
+  "Jour 2 : découverte des deux restaurants recensés, Restaurant du Commissariat et nenetariat, selon leurs horaires d'ouverture.",
+  "Jour 3 : journée libre à organiser selon les recommandations obtenues sur place, les faits ne proposant pas d'autres lieux."
+ ],
+ "pour_qui": "Le voyageur autonome, prêt à préparer seul son séjour et à compléter sur place les informations qui manquent.",
+ "date": "2026-12-18T22:19:30Z",
+ "modele": "claude-haiku-5-5"
+}

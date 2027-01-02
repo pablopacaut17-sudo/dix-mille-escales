@@ -1,0 +1,42 @@
+{
+ "accroche": "Le 5e arrondissement occupe l'essentiel du Quartier latin, sur la rive gauche de la Seine, là où les Romains ont fondé Lutèce. Entre arènes antiques, thermes médiévaux, jardin des plantes et Panthéon, le quartier se visite au fil de l'histoire.",
+ "pourquoi": [
+  "Le quartier conserve des traces de la ville romaine, avec les Arènes de Lutèce et les vestiges des thermes à proximité du boulevard Saint-Michel.",
+  "Le Musée national du Moyen Âge, installé dans les Thermes et l'hôtel de Cluny, abrite notamment la célèbre tapisserie de La Dame à la licorne.",
+  "Le Jardin des plantes réunit le Muséum national d'histoire naturelle, sa Grande galerie de l'Évolution et la Ménagerie.",
+  "Le Panthéon abrite les tombes de femmes et d'hommes illustres de la France, et la montagne Sainte-Geneviève mène à l'église Saint-Étienne-du-Mont, où se trouve la châsse de sainte Geneviève.",
+  "La densité de musées, du Musée de la préfecture de police au Musée Curie, permet de varier les visites sur une même zone à pied."
+ ],
+ "conseils": [
+  "Prévoyez le Panthéon et l'église Saint-Étienne-du-Mont sur une même demi-journée, car ils se trouvent au sommet de la montagne Sainte-Geneviève.",
+  "Les Arènes de Lutèce, en plein air, se combinent bien avec une pause au Jardin des plantes voisin.",
+  "Le Musée national du Moyen Âge mérite du temps : la tapisserie de La Dame à la licorne demande une visite attentive.",
+  "Réservez votre demi-journée pour le Jardin des plantes si vous voulez profiter à la fois de la Grande galerie de l'Évolution et de la Ménagerie.",
+  "L'Institut du monde arabe propose des expositions thématiques tout au long de l'année : vérifiez le programme avant de venir.",
+  "Pour les amateurs de musées plus confidentiels, le Musée de l'enseignement public (rue Gay-Lussac) et le Musée de la Préfecture de police (rue des Carmes) offrent une autre approche de l'histoire parisienne.",
+  "Le niveau des prix est comparable à la moyenne française, ce qui permet de manger sans surcoût particulier par rapport au reste du pays.",
+  "Pour varier les repas, le quartier propose des cuisines très diverses, de la taiwanaise (Foodi Jia-Ba-Buay) à la péruvienne (La Cevicheria), en passant par la japonaise (Zen) ou la vietnamienne (Pho Tai)."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre les musées, le Jardin des plantes et le Panthéon, le quartier demande au moins deux ou trois jours.",
+  "Oublier que le Musée de l'Assistance publique - Hôpitaux de Paris et le Musée du service de santé des armées, au Val-de-Grâce, sont consacrés à l'histoire hospitalière et militaire : ce ne sont pas les mêmes thématiques que les grands musées d'art.",
+  "Ne pas vérifier les expositions temporaires de l'Institut du monde arabe avant de vous déplacer, puisque le programme change tout au long de l'année.",
+  "Se contenter des enseignes les plus visibles : plusieurs adresses intéressantes, comme Ty Louis (cuisine régionale) ou Le Bistrot lyonnais, sont moins connues des visiteurs de passage."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus chauds, avec des maximales autour de 24 à 25 °C, mais ce sont aussi des mois très pluvieux, juillet étant le plus arrosé avec 89 mm. Février est le mois le plus sec avec 46 mm de pluie et seulement 9 jours de pluie, tandis que les mois d'avril et d'août comptent 10 jours de pluie chacun ; janvier, avec une maximale moyenne de 7,1 °C, est le plus froid.",
+ "un_jour": [
+  "Matin : visite des Arènes de Lutèce, vestiges de l'amphithéâtre de la ville romaine.",
+  "Milieu de journée : Musée national du Moyen Âge (Thermes et hôtel de Cluny) et sa tapisserie de La Dame à la licorne.",
+  "Après-midi : promenade au Jardin des plantes, avec la Grande galerie de l'Évolution et la Ménagerie.",
+  "Fin d'après-midi : montée vers la montagne Sainte-Geneviève, jusqu'au Panthéon de Paris et à l'église Saint-Étienne-du-Mont.",
+  "Dîner : une table du quartier, par exemple Le Bistrot lyonnais (cuisine française) ou Zen (cuisine japonaise)."
+ ],
+ "trois_jours": [
+  "Jour 1 : l'époque romaine et médiévale. Arènes de Lutèce, Thermes et hôtel de Cluny (Musée national du Moyen Âge), puis le déjeuner à Ty Louis (cuisine régionale).",
+  "Jour 2 : la nature et les sciences. Muséum national d'histoire naturelle, Grande galerie de l'Évolution, Ménagerie, puis l'Institut du monde arabe pour une exposition en fin de journée.",
+  "Jour 3 : mémoire et institutions. Panthéon de Paris, église Saint-Étienne-du-Mont, Maison de Victor Hugo (Musée), Musée Curie, puis le Musée de la Préfecture de police ou le Musée de l'Assistance publique - Hôpitaux de Paris selon vos envies."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et de musées, qui aiment passer d'une institution à l'autre à pied et prendre leur temps dans les collections.",
+ "date": "2026-12-09T11:59:29Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Dashahe est une ville chinoise de taille modeste, d'environ 52 000 habitants, où les hivers sont frais et les étés chauds et très pluvieux. Le coût de la vie y est nettement plus bas qu'en France, ce qui en fait une escale pour voyageurs curieux qui aiment observer le quotidien d'une ville moyenne.",
+ "pourquoi": [
+  "Une ville à taille humaine, peu fréquentée par les voyageurs, où l'on peut observer la vie quotidienne sans foule.",
+  "Un budget modéré : selon l'indice disponible, le niveau des prix atteint environ 62 % de celui de la France.",
+  "Des saisons très contrastées, qui changent beaucoup l'expérience du lieu selon le mois choisi.",
+  "Une destination pour qui préfère les itinéraires hors des sentiers habituels et les découvertes au fil de la marche."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent ni sites, ni adresses, ni horaires : renseignez-vous sur place ou auprès de votre hébergement pour repérer les lieux qui vous intéressent.",
+  "Faites imprimer le nom et l'adresse de votre hébergement en caractères chinois, afin de pouvoir les montrer à un chauffeur de taxi ou à un passant.",
+  "Dans une ville de cette taille, la communication en anglais peut être limitée ; une application de traduction utilisable hors ligne sera très utile.",
+  "Prévoyez une veste chaude pour l'hiver : en janvier, la température maximale moyenne ne dépasse guère 5 °C.",
+  "En été, emportez un parapluie et des vêtements légers : juillet cumule les maximales les plus élevées (environ 33 °C) et la pluviosité la plus forte (214 mm en moyenne).",
+  "Pendant les grosses chaleurs de juin à août, planifiez les sorties extérieures tôt le matin ou en fin de journée.",
+  "Vérifiez à l'avance les moyens de paiement acceptés localement, car les données disponibles ne les détaillent pas.",
+  "Avec un niveau de prix bas, prévoyez un budget confortable, mais gardez un peu de marge pour les imprévus liés aux transports."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans préparation : juillet et août cumulent chaleur et fortes pluies.",
+  "Visiter en janvier ou février sans équipement adapté à des températures moyennes autour de 5 à 9 °C.",
+  "Compter sur des informations touristiques générales : les données dont nous disposons ne couvrent pas les sites, horaires ni tarifs.",
+  "Ne pas anticiper l'hébergement : dans une ville de cette taille, le choix peut être plus restreint que dans une grande agglomération."
+ ],
+ "quand_partir": "Octobre est probablement le mois le plus agréable, avec des maximales autour de 22 °C et des pluies modérées (33 mm en moyenne), et avril est également confortable (23 °C, 38 mm). Septembre reste doux mais plus arrosé (75 mm), tandis que l'hiver, de novembre à mars, est frais et la pluviosité faible.",
+ "un_jour": [
+  "Matin : parcourir à pied le centre-ville pour en repérer les axes principaux, en profitant de la fraîcheur des premières heures.",
+  "Midi : déjeuner dans un établissement fréquenté par les habitants plutôt que dans un lieu orienté vers les visiteurs, ce qui reste accessible avec un niveau de prix bas.",
+  "Après-midi : explorer les rues et les quartiers qui s'éloignent du centre, en gardant en tête le plan de votre hébergement.",
+  "Fin de journée : une dernière promenade à la lumière douce, puis un retour à l'hébergement avant la nuit, en ayant repéré à l'avance les moyens de transport."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation à l'hébergement, puis premier repérage à pied du centre-ville pour se familiariser avec les distances et les repères.",
+  "Jour 2 : journée consacrée aux quartiers, à pied et à l'heure où la ville est la plus animée, en prenant le temps d'observer la vie locale.",
+  "Jour 3 : sortie vers les environs, à identifier sur place, puis retour en fin de journée pour préparer le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux et autonome, qui aime découvrir le quotidien d'une ville moyenne et accepte que la communication soit parfois difficile.",
+ "date": "2026-12-09T12:18:35Z",
+ "modele": "claude-haiku-5-5"
+}

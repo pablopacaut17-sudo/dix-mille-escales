@@ -1,0 +1,42 @@
+{
+ "accroche": "Asti, ville de quelque 74 000 habitants dans le Piémont, rassemble un nombre inattendu de musées, d'églises et de mémoriaux pour une ville de cette taille. Entre la cathédrale, les vestiges romains et les jardins, on peut y passer une journée bien remplie sans jamais se presser.",
+ "pourquoi": [
+  "La cathédrale Santa Maria Assunta et les baptistères de San Pietro offrent un parcours religieux et architectural qui s'étend sur plusieurs siècles.",
+  "Les vestiges romains, avec la Domus Romana del Varrone et les antiche terme, permettent de remonter au passé antique de la ville.",
+  "La densité de musées, du Risorgimento à la géologie en passant par les arazzi Scassa, rend la visite culturelle variée.",
+  "Le Museo Alfieriano et le monument à Vittorio Alfieri rappellent la figure de l'écrivain, enfant de la ville.",
+  "L'oasi urbana La Bula et le Giardino Mauro Alganon offrent des pauses vertes au cœur de la ville."
+ ],
+ "conseils": [
+  "Pour les musées, vérifiez les horaires avant de partir : les faits disponibles n'en donnent aucun, et ils peuvent varier d'un site à l'autre.",
+  "Plusieurs noms se ressemblent, comme Cripta e museo di Sant'Anastasio et Cripta di San Anastasio, ou Domus Romana et Domus Romana del Varrone. Il peut s'agir des mêmes sites : confirmez-le sur place pour ne pas payer ou visiter deux fois.",
+  "Les deux Battistero (San Pietro et San Pietro in Consavia) sont à distinguer ; repérez-les sur un plan avant de construire votre itinéraire.",
+  "Groupez les lieux de mémoire, nombreux dans la ville, par secteur pour éviter les allers-retours inutiles.",
+  "Pour le déjeuner, La Piola di Garibaldi propose une cuisine piémontaise, plus typée que les options de restauration rapide.",
+  "Si vous cherchez une pause rapide entre deux visites, la piadina figure parmi les options de restauration rapide signalées, notamment à La Piadineria.",
+  "Pour un moment plus calme, Il Cicchetto et Il Brillo Parlante sont des restaurants italiens recensés ; réservez si vous voyez une affluence, car les faits ne disent rien sur les réservations.",
+  "Le Museo del Palio di Asti vaut une visite si vous voulez comprendre une tradition locale avant de regarder la ville."
+ ],
+ "a_eviter": [
+  "Ne pas construire une journée uniquement autour des musées : la ville compte beaucoup de lieux de culte et de mémoriaux qui se visitent facilement entre deux arrêts.",
+  "Ne pas supposer que tous les sites sont ouverts en même temps : vérifiez chaque horaire, les faits ne les indiquent pas.",
+  "Ne pas négliger les doublons dans la liste de restauration : La Piadineria apparaît deux fois, il vaut mieux vérifier l'adresse exacte avant de se déplacer.",
+  "Ne pas oublier que la Sinagoga est un lieu de culte : prévoyez une visite respectueuse de son usage."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Asti, je ne peux donc pas fonder de conseil saisonnier sur des données. Consultez avant le départ une source météorologique fiable pour la période visée, et adaptez votre programme en conséquence, notamment pour les parcours en extérieur comme le Giardino Mauro Alganon ou La Bula.",
+ "un_jour": [
+  "Matin : cathédrale Santa Maria Assunta, puis Battistero di San Pietro, à proximité.",
+  "Fin de matinée : Domus Romana del Varrone pour les vestiges romains.",
+  "Déjeuner : La Piola di Garibaldi, pour la cuisine piémontaise.",
+  "Après-midi : Museo del Palio di Asti ou Museo Alfieriano, selon vos centres d'intérêt, puis le monument à Vittorio Alfieri.",
+  "Fin de journée : pause au Giardino Mauro Alganon ou à l'oasi urbana La Bula."
+ ],
+ "trois_jours": [
+  "Jour 1 : Centre religieux et antiquité. Cathédrale Santa Maria Assunta, Battistero di San Pietro, Chiesa di San Martino, puis Domus Romana del Varrone et antiche terme.",
+  "Jour 2 : Musées et mémoire. Museo del Risorgimento, Museo Alfieriano, Pinacoteca Civica, Museo degli Arazzi Scassa, puis les monuments aux Partigiani et aux Alpini.",
+  "Jour 3 : Nature et curiosités. Giardino Mauro Alganon, oasi urbana La Bula, Museo Astense di Geologia, Mineralogia, Arte Mineraria, Cristallografia, et pause finale à Il Muretto pour une glace."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire, d'art religieux et de mémoire locale, qui aiment flâner entre musées et églises à un rythme tranquille.",
+ "date": "2026-12-18T20:55:47Z",
+ "modele": "claude-haiku-5-5"
+}

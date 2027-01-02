@@ -1,0 +1,41 @@
+{
+ "accroche": "Nowy Targ, ville de 33 763 habitants, se découvre à pied, entre églises, musées et monuments dédiés à des figures de la culture polonaise. Ses sommets et sa réserve naturelle en font aussi un bon point de départ pour la marche.",
+ "pourquoi": [
+  "Les lieux de culte sont nombreux, de l'église Sainte-Catherine à l'église Sainte-Anne en passant par l'église Saint-Jean-Paul II, ce qui permet de construire une visite à pied du centre.",
+  "Les musées, dont le Muzeum Podhalańskie im. Czesława Pajerskiego, le Muzeum Drukarstwa et la Wieża Wodna, donnent des repères sur l'histoire et les traditions locales.",
+  "Les mémoriaux, consacrés à Władysław Orkan, Adam Mickiewicz ou Jean-Paul II, rappellent les personnalités qui marquent la mémoire de la ville.",
+  "Les sommets de Kokoszków, Dział et Brzezinka, ainsi que la réserve Bór na Czerwonem, offrent un contraste net avec l'animation du centre.",
+  "L'offre de restauration est variée, entre cuisine régionale, pierogi, pizzas, cuisine japonaise et mexicaine."
+ ],
+ "conseils": [
+  "Commencez votre visite par les musées du centre, puis enchaînez avec les églises et les mémoriaux situés à proximité.",
+  "Pour un repas régional, Karczma u Borzanka, Bar Zajezdnia, Kaprys et Bar Rumcajs figurent parmi les adresses de la cuisine locale.",
+  "Pour des pierogi, l'adresse U SŁONIA 2.0 est répertoriée comme spécialisée dans ce plat polonais.",
+  "Pour une pause café, Szopa, Kawiarnia Krzywa 16 et Luna Cafe sont de bons points de repli entre deux visites.",
+  "Le Park im. Adama Mickiewicza et le Skwer Burmistrza Marka Fryźlewicza sont des espaces verts pratiques pour souffler.",
+  "Le mot Kościół signifie église : repérer ce terme sur les panneaux vous aidera à identifier les lieux de culte.",
+  "Pour les sommets, vérifiez la météo avant de partir et prévoyez des chaussures de marche adaptées.",
+  "Dans la réserve Bór na Czerwonem, respectez le statut d'espace naturel protégé et restez sur les chemins."
+ ],
+ "a_eviter": [
+  "Se limiter aux enseignes de restauration rapide alors que la liste propose de nombreuses tables régionales.",
+  "Sous-estimer les sommets de Kokoszków, Dział ou Brzezinka et partir sans préparation.",
+  "Entrer dans la réserve Bór na Czerwonem sans tenir compte de sa protection.",
+  "Oublier que les églises restent des lieux de culte et y entrer sans tenue correcte."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas indiquer de mois précis. Pour les sommets et la réserve Bór na Czerwonem, vérifiez les conditions de randonnée au moment du départ.",
+ "un_jour": [
+  "Matin : visite du Muzeum Podhalańskie im. Czesława Pajerskiego, puis du Muzeum Drukarstwa.",
+  "Midi : déjeuner régional à Karczma u Borzanka ou au Bar Zajezdnia.",
+  "Après-midi : églises Sainte-Catherine, Saint-Jean-Paul II et Sainte-Anne, avec le mémorial de Jean-Paul II.",
+  "Fin de journée : détente au Park im. Adama Mickiewicz, puis café à Kawiarnia Krzywa 16."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville avec le Muzeum Podhalańskie im. Czesława Pajerskiego, le Muzeum Drukarstwa et la Wieża Wodna, puis dîner à Kaprys.",
+  "Jour 2 : mémoriaux et églises, avec le Pomnik Władysława Orkana, le Pomnik im. Adama Mickiewicza, la Góralka czytająca Tygodnik Podhalański, les églises Sainte-Hedwige, du Sacré-Cœur et de Saint-Frère-Albert, puis pause au Skwer Burmistrza Marka Fryźlewicza.",
+  "Jour 3 : nature avec les sommets de Brzezinka, Kokoszków et Dział, et la réserve Bór na Czerwonem, avant un dernier repas à Villa Toscana."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de nature, qui aime marcher et goûter la cuisine régionale dans une ville à taille humaine.",
+ "date": "2026-12-18T21:54:54Z",
+ "modele": "claude-haiku-5-5"
+}

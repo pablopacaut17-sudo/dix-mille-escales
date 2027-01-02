@@ -1,0 +1,44 @@
+{
+ "accroche": "Jūrmala égrène une quinzaine de stations balnéaires le long du golfe de Riga, à 25 km de la capitale, entre pinèdes, plages de sable et anciennes villas de bains. Ici, on prend le temps : on flâne d'une station à l'autre, on visite des maisons d'écrivains et on finit sa journée devant la mer.",
+ "pourquoi": [
+  "Le cadre naturel : la ville s'étire sur les plages de sable du golfe de Riga, avec des pinèdes et des parcs comme le Dzintaru mežaparks ou le Mellužu parks.",
+  "Une histoire de villégiature ancienne : la réputation de la station remonte aux années 1790-1810, lorsque les officiers de l'armée russe venaient s'y reposer après les guerres napoléoniennes.",
+  "Des maisons d'écrivains à visiter : la maison de Rainis et Aspazija, à travers le Raiņa un Aspazijas vasarnīca et l'Aspazijas māja, offre une plongée dans la vie culturelle lettone.",
+  "Une vie culturelle estivale : la ville compte sur son festival d'été et son festival de musique pour attirer les visiteurs.",
+  "Des prix plus abordables qu'en France : l'indice fourni (0,745 par rapport à la France) situe le coût de la vie un peu en dessous du niveau français."
+ ],
+ "conseils": [
+  "Choisissez votre station de base plutôt que de chercher à tout voir : les noms s'enchaînent d'ouest en est (Ķemeri, Dubulti, Majori, Dzintari, Bulduri, Lielupe), chacun a son caractère.",
+  "Prévoyez des vêtements de pluie et de vent même en été : juillet et août sont les mois les plus arrosés de l'année, avec environ 72 à 73 mm de pluie.",
+  "Le Dzintaru mežaparks et le Mellužu parks sont des endroits agréables pour une pause à l'ombre entre deux plages.",
+  "La Réserve naturelle « Lielupes grīvas pļavas », près de l'embouchure de la Lielupe, convient aux promenades calmes et aux amateurs de nature.",
+  "Les galeries sont petites et se visitent facilement : la Inner Light Art Gallery et la Mākslas stacija « Dubulti » peuvent s'insérer dans une journée à la plage.",
+  "Pour dîner, les adresses listées vont des cafés aux restaurants géorgiens ou arméniens : Kinza House, Marani et Kaheti pour la cuisine géorgienne, Yerevan Pandok pour l'arménienne.",
+  "Pour une ambiance simple, le Lokāls Veranda et l'Alus Krodziņš proposent une cuisine locale, tandis que la Bitīte est une bonne halte sucrée pour un café et une part de gâteau.",
+  "Pour une pizza ou un repas sur le pouce face à la mer, le SeaSide Bar et le Moon Pizza sont des options pratiques.",
+  "Le Jūrmalas pilsētas muzejs donne un éclairage sur l'histoire locale et les différentes stations, utile pour mieux comprendre la ville avant de la parcourir."
+ ],
+ "a_eviter": [
+  "Confondre Jūrmala avec Riga : la station se trouve à 25 km de la capitale et mérite une visite à part entière, avec sa propre organisation.",
+  "Venir en hiver en pensant profiter de la plage : les températures maximales moyennes restent négatives de décembre à février (entre -1,7 et 0,8 °C).",
+  "Planifier une baignade sans regarder la météo : les mois de juillet et août cumulent les températures les plus douces et les plus fortes pluies.",
+  "Essayer de voir les vingt lieux répertoriés en une seule journée : les stations sont longues et les distances entre elles prennent du temps.",
+  "Oublier que la ville a une histoire de station thermale : les sources minérales et bains de boue faisaient partie de l'offre, mais leur disponibilité actuelle n'est pas précisée ici, donc vérifiez sur place avant de compter dessus."
+ ],
+ "quand_partir": "Les mois les plus doux sont juin, juillet et août, avec des maximales moyennes de 19,0 °C en juin, 21,9 °C en juillet et 21,2 °C en août. Ce sont aussi les mois où il pleut le plus, avec 69 à 73 mm par mois, donc prévoyez un imperméable. Mai et septembre offrent des températures plus fraîches (15 à 17 °C environ) et des précipitations un peu moindres.",
+ "un_jour": [
+  "Matin : une promenade dans le Dzintaru mežaparks, puis une visite de la Réserve naturelle « Lielupes grīvas pļavas » pour les paysages de prairies et de zones humides.",
+  "Midi : déjeuner au Lokāls Veranda ou au Cotton Club, puis une halte à la Bitīte pour un café.",
+  "Après-midi : visite du Raiņa un Aspazijas vasarnīca et de l'Aspazijas māja, les maisons de Rainis et Aspazija.",
+  "Fin d'après-midi : passage par la Mākslas stacija « Dubulti » ou la Inner Light Art Gallery.",
+  "Soir : dîner à la Zelta teļš (grillades) ou au Kinza House (cuisine géorgienne et méditerranéenne)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la partie ouest de la ville, avec Ķemeri et Jaunķemeri, la Réserve naturelle « Lielupes grīvas pļavas » et un dîner au Marani, restaurant géorgien.",
+  "Jour 2 : cœur de la station, entre Dubulti et Dzintari, avec les galeries Mākslas stacija « Dubulti » et Inner Light Art Gallery, le Dzintaru mežaparks, puis les maisons de Rainis et Aspazija et le Jūrmalas pilsētas muzejs.",
+  "Jour 3 : partie est, entre Majori, Bulduri et Lielupe, avec le Majoru muižas parks et le Mellužu parks, un déjeuner au Cafe 53 ou au Gliemežnīca, et une fin de journée au SeaSide Bar face à la mer."
+ ],
+ "pour_qui": "Le voyageur qui aime les promenades lentes en bord de mer, les parcs, la culture littéraire et les petites galeries, et qui se laisse porter par le rythme des stations plutôt que par une liste de monuments.",
+ "date": "2026-12-09T12:18:00Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Rosário est une petite ville brésilienne d'environ 43 000 habitants, loin des circuits touristiques habituels. Elle convient à qui veut voir un quotidien local, à un rythme lent et à petit budget.",
+ "pourquoi": [
+  "Vous y trouverez un Brésil intérieur, sans l'afflux de visiteurs des grandes destinations.",
+  "Le Parque da Cidade offre un espace de promenade pour sortir de l'agitation urbaine.",
+  "Le coût de la vie est nettement plus bas qu'en France : l'indice de prix fourni la situe à environ 60 % du niveau français.",
+  "La ville se parcourt sans effort, ce qui permet de flâner et de rencontrer les habitants au fil des journées.",
+  "Avec si peu de lieux à cocher, le séjour devient une occasion de prendre le temps, plutôt qu'une course aux monuments."
+ ],
+ "conseils": [
+  "Prévoyez de sortir tôt le matin ou en fin de journée : de septembre à novembre, les maxima moyens dépassent 35 °C.",
+  "Emportez une bouteille d'eau, un chapeau et de la crème solaire, surtout si vous marchez en plein midi.",
+  "Ayez de la monnaie sur vous pour les petites dépenses, les paiements de faible montant se font souvent en espèces dans ce type de commerce.",
+  "Le Parque da Cidade est un bon point de repère pour organiser vos déplacements à pied.",
+  "Pour un repas rapide et peu cher, KiDelícia Salgados est un choix simple qui vous permet de goûter la cuisine du quotidien.",
+  "Au Restaurante 20V, prenez le temps de déjeuner : c'est un bon moment pour échanger et observer la vie locale.",
+  "Si vous voyagez en saison humide, gardez un imperméable léger dans votre sac, les averses peuvent être intenses.",
+  "Adaptez votre emploi du temps à la météo plutôt que l'inverse : les journées de plein air se prévoient le matin, les activités calmes à l'après-midi."
+ ],
+ "a_eviter": [
+  "Visiter le centre et le parc en milieu de journée entre septembre et novembre, quand la chaleur est la plus forte.",
+  "Vous attendre à l'offre touristique d'une grande métropole : c'est une ville de taille modeste, et il faut s'organiser en conséquence.",
+  "Planifier une sortie en plein air en mars ou avril, les mois les plus pluvieux de l'année.",
+  "Partir sans eau, sans protection solaire et sans vêtement de pluie, en oubliant l'écart entre la saison sèche et la saison des pluies."
+ ],
+ "quand_partir": "De août à novembre, la saison est la plus sèche (moins de 30 mm de pluie par mois), mais les températures maximales moyennes atteignent 33 à 36 °C. De février à mai, les précipitations sont les plus abondantes, avec jusqu'à 327 mm en avril, tandis que les températures restent autour de 29 à 30 °C. Les mois de juin et juillet offrent un compromis, avec des maxima autour de 30 °C et des pluies en diminution.",
+ "un_jour": [
+  "Matin : promenade au Parque da Cidade, avant que la chaleur ne devienne intense.",
+  "Midi : déjeuner au Restaurante 20V.",
+  "Après-midi : pause à l'ombre, puis découverte à pied des rues proches du centre au rythme du quartier.",
+  "Fin de journée : en-cas rapide chez KiDelícia Salgados, avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier repérage à pied. Déjeuner ou en-cas chez KiDelícia Salgados pour prendre vos repères.",
+  "Jour 2 : matinée au Parque da Cidade, puis après-midi calme à l'ombre, en fin de journée, reprise de la balade dans la ville.",
+  "Jour 3 : repas au Restaurante 20V, temps libre pour flâner, puis départ."
+ ],
+ "pour_qui": "Le voyageur curieux, autonome et à l'aise dans les petites villes, qui cherche une immersion dans le quotidien brésilien et accepte une chaleur soutenue.",
+ "date": "2026-12-09T14:54:34Z",
+ "modele": "claude-haiku-5-5"
+}

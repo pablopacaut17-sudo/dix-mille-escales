@@ -1,0 +1,40 @@
+{
+ "accroche": "Leifeng est une petite ville chinoise d'environ 28 000 habitants, où la visite se fait surtout entre parcs et lieux de mémoire. Une escale calme, loin des grands circuits, pour qui aime flâner sans itinéraire trop serré.",
+ "pourquoi": [
+  "Neuf espaces verts sont recensés, du parc 梅岭公园 au parc 智慧公园, ce qui permet de rythmer la journée par des promenades.",
+  "Le 雷锋纪念馆 est le lieu le plus directement lié au nom de la ville et donne un point d'ancrage à la visite.",
+  "Le 雷锋文化主题公园 prolonge ce thème commémoratif dans un cadre de plein air.",
+  "Deux cantines, 涉外第九食堂 et 第五食堂, offrent une manière simple et directe de manger sur place."
+ ],
+ "conseils": [
+  "Notez les noms en caractères chinois (梅岭公园, 雷锋纪念馆, 乐喜湖公园...) et montrez-les à un chauffeur ou à un passant, car les transcriptions latines peuvent varier.",
+  "Plusieurs lieux portent le mot 公园 (parc) : repérez-les par leur nom complet plutôt que par le seul mot « parc ».",
+  "Vérifiez sur place les horaires d'ouverture du musée et des parcs, aucune information fiable à ce sujet n'étant disponible ici.",
+  "Les deux cantines citées sont un bon point de départ pour déjeuner ou dîner ; demandez ce qui est proposé ce jour-là plutôt que de vous fier à une carte.",
+  "Prévoyez un moyen de paiement mobile, d'usage courant en Chine, et gardez un peu de liquide en cas de besoin.",
+  "Gardez sur vous le nom de votre hébergement en caractères chinois pour pouvoir rentrer sans difficulté.",
+  "Choisissez quelques parcs plutôt que de tous les enchaîner : la visite gagne en qualité quand on prend le temps de s'asseoir et d'observer.",
+  "Pour vos déplacements, enregistrez à l'avance les noms des lieux en chinois dans une application de cartes."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : neuf parcs et un musée demandent un choix.",
+  "Se fier uniquement aux transcriptions romanisées des noms de lieux, source fréquente de confusion.",
+  "Supposer que les lieux sont ouverts sans avoir vérifié les horaires sur place.",
+  "Arriver sans un plan de repli, notamment si les conditions météo ne permettent pas les visites en plein air."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, aucune recommandation saisonnière fiable ne peut être formulée ici. Il est conseillé de consulter des données météo pour la période envisagée, en particulier si vous comptez passer une grande partie de votre temps dans les parcs.",
+ "un_jour": [
+  "Matin : promenade dans le 梅岭公园, premier parc de la journée.",
+  "Midi : déjeuner au 第五食堂.",
+  "Après-midi : visite du 雷锋纪念馆.",
+  "Fin de journée : détente au 雷锋文化主题公园, puis dîner au 涉外第九食堂."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs 梅岭公园, 杨梅公园 et 文轩公园 dans la journée, dîner au 涉外第九食堂.",
+  "Jour 2 : visite du 雷锋纪念馆 le matin, puis temps libre au 雷锋文化主题公园 l'après-midi, déjeuner au 第五食堂.",
+  "Jour 3 : parcs 乐喜湖公园, 梅溪湖中央公园, 麓谷五期社区公园 et 智慧公园, à répartir selon votre rythme."
+ ],
+ "pour_qui": "Ce sera surtout le voyageur curieux de lieux peu fréquentés, qui aime flâner dans les parcs et se débrouiller sans programme détaillé.",
+ "date": "2026-12-18T22:15:26Z",
+ "modele": "claude-haiku-5-5"
+}

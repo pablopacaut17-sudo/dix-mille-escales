@@ -1,0 +1,41 @@
+{
+ "accroche": "Mount Vernon Triangle regroupe un ensemble de musées, dont plusieurs consacrés à l'art, à l'histoire et aux sciences, ainsi qu'un jardin botanique. Les adresses pour manger y vont du café simple au restaurant de cuisine américaine, en passant par des tables thaïes, mexicaines ou indiennes.",
+ "pourquoi": [
+  "La concentration de musées est le principal atout du lieu : Smithsonian American Art Museum, Musée national d'histoire naturelle, Musée national de l'air et de l'espace, Museum of the Bible ou National Portrait Gallery permettent de構 composer des journées très riches.",
+  "Le Jardin botanique des États-Unis offre une pause verte entre deux visites d'intérieur.",
+  "La National Portrait Gallery et le National Museum of Women in the Arts se complètent bien pour qui s'intéresse à la représentation et à la création artistique.",
+  "La cuisine est variée : thaïe avec Sanphan Thai, mexicaine avec Mi Vida, indienne avec Bindaas, africaine avec Swahili Village, ou fruits de mer avec Mariscos 1133.",
+  "Les cafés comme La Colombe Coffee Roasters, Cascade Café ou Tatte Bakery & Cafe rendent faciles les pauses courtes entre deux visites."
+ ],
+ "conseils": [
+  "Répartissez les musées sur plusieurs jours plutôt que de tout enchaîner en une seule journée, car la liste est longue.",
+  "Vérifiez les horaires et les conditions d'accès de chaque établissement avant de partir, car les faits fournis ne les précisent pas.",
+  "Gardez le Jardin botanique des États-Unis pour une pause au milieu de la journée, entre deux visites en intérieur.",
+  "Pour un repas rapide entre deux musées, Yum's Ii Carryout, Five Guys ou Toastique font l'affaire.",
+  "Pour un repas plus posé, Founding Farmers & Distillers, Tunnicliff's Tavern et Ten Ten West End proposent de la cuisine américaine.",
+  "Swahili Village est classé en fine dining : c'est une bonne option pour un dîner soigné plutôt que pour un repas pressé.",
+  "Chopsmith et Toastique, qui proposent salades et sandwichs, conviennent si vous cherchez un repas léger.",
+  "Associer le National Museum of the American Latino à un dîner chez Mi Vida est une façon agréable de prolonger la visite."
+ ],
+ "a_eviter": [
+  "Vouloir tout visiter en une journée : la densité de musées demande du temps et de la concentration.",
+  "Partir sans avoir vérifié les horaires d'ouverture, qui ne figurent pas dans les informations disponibles.",
+  "Se contenter des restaurations rapides alors que la sélection propose des tables bien plus variées.",
+  "Négliger les pauses : les cafés de la liste permettent de recharger les batteries entre deux salles."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques, je ne peux donc pas recommander une saison précise. Avant le départ, consultez les moyennes mensuelles de température et de précipitations : elles vous aideront à choisir entre une journée surtout en intérieur et une visite plus longue au Jardin botanique des États-Unis.",
+ "un_jour": [
+  "Matin : visite du Smithsonian American Art Museum.",
+  "Midi : pause au Pavilion Café ou chez Tatte Bakery & Cafe.",
+  "Après-midi : Musée national de l'air et de l'espace, puis passage par le Jardin botanique des États-Unis si le temps le permet.",
+  "Soir : dîner à Founding Farmers & Distillers."
+ ],
+ "trois_jours": [
+  "Jour 1 : Smithsonian American Art Museum, National Portrait Gallery et National Museum of Women in the Arts, avec une pause au Cascade Café.",
+  "Jour 2 : Musée national d'histoire naturelle, Musée national d'histoire américaine et National Museum of the American Latino, avec dîner chez Mi Vida.",
+  "Jour 3 : Museum of the Bible, Rubell Museum DC et Jardin botanique des États-Unis, avec dîner à Mariscos 1133."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et d'art, qui apprécient de passer d'une visite culturelle à une pause gourmande variée.",
+ "date": "2026-12-18T22:47:38Z",
+ "modele": "claude-haiku-5-5"
+}

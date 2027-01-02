@@ -1,0 +1,44 @@
+{
+ "accroche": "Klatovy, chef-lieu du district de la région de Plzeň, a dû sa prospérité à la route qui relie la Bavière à la Bohême. Entre remparts, parcs et collines, c'est une ville qu'on découvre à son rythme, sans itinéraire chargé.",
+ "pourquoi": [
+  "Son histoire est lisible dans la ville : née en 1253, elle était un marché sur la route entre Bavière et Bohême, et elle est mentionnée à la Renaissance comme la septième ville la plus riche du royaume.",
+  "Les remparts (Městské hradby), la Černá věž et la Bílá věž offrent une promenade qui raconte le passé médiéval de la ville.",
+  "Les collines voisines, comme le Zaječí vrch, la Klatovská hůrka ou le Křesťanský vrch, permettent de sortir de la ville en quelques minutes à pied.",
+  "Les nombreux parcs, des Mercandinovy sady aux Vrchlického sady, rendent la ville agréable à traverser au fil des saisons.",
+  "Les musées sont variés, de la Barokní lékárna u Bílého jednorožce, une pharmacie baroque, aux collections du Vlastivědné muzeum Dr. Hostaše, en passant par la Galerie Klatovy et le PASK."
+ ],
+ "conseils": [
+  "Commencez par les remparts et les deux tours, Černá věž et Bílá věž, pour vous faire une première idée du plan de la ville.",
+  "Prévoyez des chaussures confortables : le centre se parcourt à pied, mais plusieurs sommets demandent une montée.",
+  "Vérifiez les horaires des musées avant de partir, car ils ne sont pas précisés dans les informations dont nous disposons.",
+  "Pour une pause, la Kolonáda et le Café Jednorožec sont des cafés du centre, tandis que la Čajovna U Naší milé Paní offre une autre ambiance.",
+  "Pour un repas typique, Beseda est présentée comme restaurant de cuisine régionale, et Klatovský Dvůr comme restaurant de la ville.",
+  "Pour dîner plus léger ou varié, Piccolo (italien), Everest (indien) et DAT FOOD (vietnamien, burgers) offrent des choix différents.",
+  "Le soir, le pivní studio Modrý abbé est un pub à essayer pour finir la journée.",
+  "Les prix sont environ 22 % inférieurs à ceux de la France, d'après les données disponibles : le budget reste donc modéré.",
+  "Les parcs et les collines se prêtent bien à une pause au calme entre deux visites."
+ ],
+ "a_eviter": [
+  "Visiter les musées sans avoir vérifié leurs horaires, qui ne figurent pas dans nos informations.",
+  "Vouloir tout voir en une seule demi-journée : les musées et les sommets méritent chacun du temps.",
+  "Ignorer les parcs et les collines en ne restant que dans le centre historique.",
+  "Venir en été sans prévoir de l'ombre et de l'eau : juillet est le mois le plus chaud, avec une moyenne de 24,1 °C.",
+  "Oublier que la pluie est présente toute l'année, avec des maxima mensuels autour de 84 à 87 mm en juin, juillet et août."
+ ],
+ "quand_partir": "Les mois les plus chauds sont juillet et août, avec des maxima moyens d'environ 24 °C, mais aussi les mois les plus arrosés, avec 86 et 87 mm de pluie. Mai et septembre offrent des températures douces, autour de 17 à 19 °C, pour des promenades confortables. En hiver, de décembre à février, les maxima moyens restent proches de 0 °C.",
+ "un_jour": [
+  "Matin : promenade le long des Městské hradby, puis visite de la Černá věž et de la Bílá věž.",
+  "Midi : déjeuner à Beseda, restaurant de cuisine régionale.",
+  "Début d'après-midi : visite du Vlastivědné muzeum Dr. Hostaše, puis de la Barokní lékárna u Bílého jednorožce.",
+  "Fin d'après-midi : montée au Zaječí vrch ou à la Klatovská hůrka pour le point de vue sur la ville.",
+  "Soirée : verre au pivní studio Modrý abbé."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre historique. Remparts, Černá věž et Bílá věž, Barokní lékárna u Bílého jednorožce, puis déjeuner à Beseda et pause au Café Jednorožec.",
+  "Jour 2 : collines et parcs. Montée au Zaječí vrch, puis à la Klatovská hůrka et au Křesťanský vrch, avec une pause dans les Mercandinovy sady et les Vrchlického sady, et dîner à Piccolo ou Everest.",
+  "Jour 3 : musées et détente. Vlastivědné muzeum Dr. Hostaše, Galerie Klatovy, Klatovské katakomby et PASK, puis fin de journée à la Čajovna U Naší milé Paní avant un dernier verre au pivní studio Modrý abbé."
+ ],
+ "pour_qui": "Ce voyageur qui aime flâner dans une petite ville historique, marcher en nature sans s'éloigner du centre et découvrir des musées sans se presser.",
+ "date": "2026-12-09T22:42:26Z",
+ "modele": "claude-haiku-5-5"
+}

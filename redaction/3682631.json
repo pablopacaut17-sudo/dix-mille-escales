@@ -1,0 +1,42 @@
+{
+ "accroche": "Envigado, ville d'environ 163 000 habitants en Colombie, se découvre à son rythme entre parcs, sommets, petits musées et sites archéologiques. Ses cafés et ses adresses de cuisine variée conviennent bien à celui qui aime flâner et prendre son temps.",
+ "pourquoi": [
+  "Les parcs sont nombreux et variés, du Parque de los chorritos au Parque Urbano El Dorado en passant par le Parque de las Ilusiones.",
+  "Les amateurs d'histoire peuvent visiter le Parque de los Petroglifos et le sitio arqueologico el Cacique.",
+  "Des sommets et belvédères comme Alto La Palma, Loma Esmeralda et Las Cometas permettent de prendre de la hauteur sur la ville.",
+  "Les musées et maisons-musées, comme Casa Museo Otraparte ou La Casa de las Piedritas, se prêtent à une visite à pied sans grande logistique.",
+  "La scène des cafés et des restaurants est riche, avec une vingtaine d'adresses, de la cuisine régionale aux pubs et aux burgers."
+ ],
+ "conseils": [
+  "Regroupez vos visites par type plutôt que par ordre d'apparition : les parcs urbains, les musées et les sommets demandent des rythmes différents.",
+  "Vérifiez les horaires d'ouverture et les jours de fermeture des musées et des sites avant de vous déplacer, car les faits fournis ne les indiquent pas.",
+  "Pour les sommets et les sites archéologiques, prévoyez de bonnes chaussures et de l'eau.",
+  "Le nom Otraparte désigne à la fois une maison-musée et un parc : précisez l'adresse exacte auprès de votre interlocuteur avant de partir.",
+  "Pour bien commencer la journée, Ganso & Castor propose petit-déjeuner, cuisine française et café.",
+  "Pour goûter la cuisine locale, Carpión (fruits de mer, grill, cuisine régionale) et Restaurante La Matriarca, Viva Envigado (cuisine régionale) sont les adresses les plus directement liées au terroir.",
+  "Pour travailler depuis un café, Yazen Coffee Studio - París et Altrove Restaurante Café Coworking proposent un espace de coworking.",
+  "Les réserves urbaines Humedal el Trianon et Parque Lineal Ambiental La Heliodora conviennent à une marche tranquille, loin de l'agitation du centre."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir toute la ville en une seule journée : la liste compte près de trente lieux à voir.",
+  "Ne pas vous fier aux prix ni aux horaires : les faits ne les mentionnent pas, il faut les confirmer sur place.",
+  "Ne pas vous fier à la seule liste des adresses : plusieurs enseignes, comme Federal Ribs et BBC Cervecería, apparaissent deux fois dans les sources, il faut donc vérifier l'établissement exact.",
+  "Ne pas entreprendre les sommets sans préparation, en particulier sans chaussures adaptées ni eau."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Envigado, il n'est donc pas possible de dire quelle saison est la plus agréable. Avant de réserver, consultez des données météorologiques locales, notamment si vous comptez passer beaucoup de temps en extérieur, dans les parcs, sur les sommets ou sur les sites archéologiques.",
+ "un_jour": [
+  "Matin : visite du Museo y Jardines El Castillo, puis de la Parroquia Santa Gertrudis.",
+  "Petit-déjeuner à Ganso & Castor.",
+  "Après-midi : Casa Museo Otraparte, puis le Parque Otraparte, et le Parque Urbano El Dorado.",
+  "Fin d'après-midi : montée jusqu'au belvédère Las Cometas.",
+  "Dîner à Carpión, pour la cuisine régionale et les fruits de mer."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et centre. Museo y Jardines El Castillo, Parroquia Santa Gertrudis, Casa Museo Otraparte, La Casa de las Piedritas, Auditorio Diego Echavarría M. et Museo Counitario GAV, avec un dîner à La Matriarca, Viva Envigado.",
+  "Jour 2 : nature et hauteur. Parque Urbano El Dorado, Parque de las Ilusiones, Parque Sabaneta, Humedal el Trianon, Parque Lineal Ambiental La Heliodora, puis Alto La Palma et Loma Esmeralda, avec une pause déjeuner à Altrove Restaurante Café Coworking.",
+  "Jour 3 : patrimoine et archéologie. Parque de los Petroglifos, sitio arqueologico el Cacique, Parque de Cristo Rey, Monumento al Obrero, Escultura Reto et Casa Finca San José, avec une soirée à BBC Cervecería."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime marcher, découvrir des musées et des sites modestes et prendre son temps autour d'un café plutôt que de courir après les grandes attractions.",
+ "date": "2026-12-18T20:27:13Z",
+ "modele": "claude-haiku-5-5"
+}

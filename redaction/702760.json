@@ -1,0 +1,44 @@
+{
+ "accroche": "Lozova doit son essor au chemin de fer : deux gares historiques, un quartier de marchands face à un quartier ouvrier, et des monuments de mémoire disséminés dans la ville. Prenez le temps de flâner entre les parcs et les mémoriaux pour en saisir l'histoire.",
+ "pourquoi": [
+  "Une ville née du rail : la première gare ouvre en 1869, une seconde suit en 1872 à la jonction avec la ligne vers Sébastopol, et la ville prend son élan à partir de cette date.",
+  "Deux visages de l'histoire urbaine : avant 1917, le quartier de Zaroudnevskaïa, avec ses maisons de pierre, son jardin public et son cinéma, s'opposait à celui de Avilovskaïa, autour de la gare, aux maisons de bois.",
+  "Des parcs variés, du parc de l'Amitié au parc dendrologique « Druzhba », en passant par le parc de la Victoire, le parc des cheminots et le square Chevtchenko.",
+  "Des mémoriaux en plein air : un T-34, un ISU-152, des canons ZiS-2 et ZiS-3, un MiG-21 et un monument aux soldats internationalistes.",
+  "Des prix nettement plus bas qu'en France : selon l'indicateur fourni, le niveau des prix atteint environ 40 % de celui de la France."
+ ],
+ "conseils": [
+  "Les deux gares historiques sont distantes de sept kilomètres : si vous voulez les voir toutes les deux, prévoyez le trajet dans votre journée.",
+  "Commencez par le musée d'histoire locale (Лозівський краєзнавчий музей) avant de parcourir les anciens quartiers : il éclaire le contexte ferroviaire et les deux parties de la ville.",
+  "Les mémoriaux se regardent en flânant, sans parcours imposé. Vérifiez sur place les conditions d'accès, car les horaires ne figurent pas dans nos sources.",
+  "Le parc dendrologique « Druzhba » est classé espace naturel protégé : c'est l'endroit le plus calme pour une pause loin de la circulation.",
+  "Les noms sont donnés ici en ukrainien (Лозова). Notez-les en cyrillique pour les demander ou les comparer sur les panneaux.",
+  "Avec un niveau de prix à environ 40 % de celui de la France, un budget modeste suffit pour les cafés et les repas.",
+  "Pour un café, deux adresses figurent dans nos sources (CarBar et Тройка) ; pour une halte plus tardive, le bar Прага.",
+  "Avant tout départ, consultez les recommandations officielles de votre pays sur la situation en Ukraine et adaptez votre projet en conséquence.",
+  "Les lieux du centre sont proches les uns des autres : une marche suffit souvent à relier les monuments, les parcs et la gare."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver : les températures maximales moyennes de décembre à février restent négatives.",
+  "Confondre les deux anciens quartiers, Zaroudnevskaïa et Avilovskaïa, qui n'avaient ni le même statut ni le même habitat avant 1917.",
+  "Sous-estimer la chaleur de juillet et août, avec une température maximale moyenne proche de 29,5 °C.",
+  "Se fier à des horaires supposés : ceux des musées, des parcs et des mémoriaux ne figurent pas dans nos sources, il faut les vérifier.",
+  "Partir sans avoir vérifié la situation sécuritaire actuelle dans la région."
+ ],
+ "quand_partir": "Les normales favorisent la fin de l'été et le début de l'automne : septembre affiche environ 22,6 °C de maximale moyenne pour 45 mm de pluie, et octobre environ 13,8 °C pour 42 mm. Mai est aussi agréable, avec 21,7 °C, bien que plus arrosé (55 mm). Juillet et août sont les mois les plus chauds, et juin le plus pluvieux avec 61 mm.",
+ "un_jour": [
+  "Matin : rejoignez les deux gares historiques, celle de 1869 et celle de 1872, pour comprendre le rôle du chemin de fer dans la naissance de la ville.",
+  "Late morning : visitez le musée d'histoire locale (Лозівський краєзнавчий музей) pour replacer la ville dans son contexte.",
+  "Midi : parcourez les mémoriaux, du T-34 au MiG-21, en passant par les canons ZiS-2 et ZiS-3, et le monument à Tarass Chevtchenko.",
+  "Après-midi : détendez-vous au parc de la Victoire ou au parc de l'Amitié, puis rejoignez le square Chevtchenko.",
+  "Soir : terminez au café CarBar ou au bar Прага, selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : les deux gares historiques, puis une marche dans les anciens quartiers, en gardant en tête la division entre Zaroudnevskaïa et Avilovskaïa.",
+  "Jour 2 : le musée d'histoire locale, puis le tour des mémoriaux (T-34, ISU-152, ZiS-2, ZiS-3, MiG-21, monument aux soldats internationalistes, mémorial militaire).",
+  "Jour 3 : les parcs, du parc des cheminots au square des députés, puis le parc dendrologique « Druzhba » pour une pause nature, et une dernière halte au café Тройка."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire ferroviaire et de mémoire militaire, qui préfère flâner dans les parcs et les quartiers plutôt que suivre une liste de sites à cocher.",
+ "date": "2026-12-09T12:06:06Z",
+ "modele": "claude-haiku-5-5"
+}

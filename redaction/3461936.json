@@ -1,0 +1,44 @@
+{
+ "accroche": "Guará est une ville brésilienne de plus de 125 000 habitants, où la vie se déroule surtout autour de ses nombreuses petites places, aires de jeux et espaces verts. On y vient moins pour des monuments que pour flâner entre les squares et goûter une cuisine de quartier variée.",
+ "pourquoi": [
+  "Le réseau de places et de parcs est dense : on trouve près de trente espaces verts ou de loisirs répertoriés, du Parque Ezechias Heringer au Parque ecologico do Lucio Costa.",
+  "Le Jardim Sensorial et la Área de Contemplação offrent des pauses plus calmes, loin de l'agitation des rues commerçantes.",
+  "La Área de Preservação Permanente rappelle que la ville garde des zones naturelles protégées au cœur du tissu urbain.",
+  "La carte gastronomique est riche et accessible : pastéis, açaí, pizzas, burgers, cuisine régionale et grillades se côtoient à quelques pas les uns des autres.",
+  "Les prix sont nettement plus bas qu'en France, avec un niveau moyen d'environ 0,6 fois celui de la France selon l'indice disponible."
+ ],
+ "conseils": [
+  "Pour un repas rapide et typique, la Pastelaria do beto propose pastéis, sandwichs et un prato executivo, une formule simple et pratique à midi.",
+  "Pour un déjeuner plus posé, le Restaurante e Bar Rocaille propose une cuisine régionale, et le Viva Leve une cuisine naturelle.",
+  "Après un repas lourd, l'Açaí Artesanal est une bonne adresse pour une pause fraîche, et l'American Cookies et le Cris Cakes conviennent pour le dessert ou un café.",
+  "Les parcs et places se visitent facilement à pied ou en voiture ; prévoyez de vous déplacer de l'un à l'autre plutôt que de tout concentrer sur une seule journée.",
+  "Le Parque Ezechias Heringer et le Parque Academia do Idoso sont fréquentés par les habitants pour le sport : arrivez tôt ou en fin de journée pour profiter de l'ombre et de l'animation locale.",
+  "Vérifiez les horaires d'ouverture directement sur place ou auprès des établissements avant de venir, car ils ne figurent pas dans les informations dont nous disposons.",
+  "La Churrascaria do Gaucho et le Traíra da Quinze sont des adresses à privilégier pour un dîner en sortie, notamment pour les grillades et la cuisine de bar.",
+  "Certains espaces sont modestes, comme le parquinho enferrujado : privilégiez les aires de jeux les mieux entretenues si vous venez avec des enfants.",
+  "Plusieurs établissements sont listés sous des noms voisins, comme les deux entrées Marietta & Marvin Casa Park : il s'agit probablement du même lieu, à confirmer sur place."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville est constituée de nombreux petits espaces dispersés, qui demandent du temps de déplacement.",
+  "Sous-estimer la chaleur en saison sèche, en particulier de septembre à novembre, lorsque les températures moyennes maximales dépassent 30 °C.",
+  "Ne pas prévoir d'eau ni de protection solaire lors des balades dans les parcs, où l'ombre peut être limitée.",
+  "Visiter la Área de Preservação Permanente comme un espace de loisirs ordinaire : il s'agit d'une zone naturelle protégée, qui impose de la respecter.",
+  "Partir sans vérifier les jours et horaires de fermeture des restaurants, dont les informations ne sont pas toutes disponibles."
+ ],
+ "quand_partir": "La saison la plus sèche va de mai à août, avec des précipitations très faibles, notamment en juin (5 mm) et juillet (2 mm), pour des températures maximales moyennes autour de 26 à 28 °C. Les mois de septembre et octobre sont plus chauds, jusqu'à 32,2 °C en moyenne en septembre, tandis que de novembre à mars les pluies sont abondantes, avec plus de 180 mm par mois.",
+ "un_jour": [
+  "Matin : commencer par le Parque Ezechias Heringer, puis rejoindre la Praça Cívica en marchant.",
+  "Midi : déjeuner à la Pastelaria do beto ou au Restaurante e Bar Rocaille selon l'envie.",
+  "Début d'après-midi : se rendre au Jardim Sensorial et à la Área de Contemplação pour une pause calme.",
+  "Fin d'après-midi : terminer par le Parque ecologico do Lucio Costa, en profitant de la lumière douce.",
+  "Soir : dîner à la Churrascaria do Gaucho ou au Traíra da Quinze, puis dessert à l'American Cookies."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des grands espaces verts, avec le Parque Ezechias Heringer, le Parque ecologico do Lucio Costa et le Bosque da QE 28/30, suivis d'un dîner à la Churrascaria do Gaucho.",
+  "jour 2 : balade dans les petites places du quartier, de la Praça Marrom Glacê à la Praça Ordem e Progresso et à la Praça da 505, avec déjeuner à la Pastelaria do beto et pause à l'Açaí Artesanal.",
+  "jour 3 : temps calme au Jardim Sensorial, au Jardim da QI 06 et à la Área de Contemplação, avec une cuisine plus variée le soir au Viva Leve, au Dom Badu Pizza Bar ou au Crepe Crocante."
+ ],
+ "pour_qui": "Ce guide conviendra surtout aux voyageurs curieux de vie de quartier, aux familles qui apprécient les espaces de jeux et aux amateurs de cuisine simple et abordable.",
+ "date": "2026-12-19T03:41:01Z",
+ "modele": "claude-haiku-5-5"
+}

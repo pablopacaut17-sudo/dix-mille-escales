@@ -1,0 +1,42 @@
+{
+ "accroche": "Jasło, ville de 37 851 habitants, se découvre au fil de ses musées, de ses églises et de ses nombreux mémoriaux, qui gardent la trace de son histoire. Entre parcs, sommets et adresses de restauration variées, on y avance à un rythme tranquille.",
+ "pourquoi": [
+  "Le patrimoine religieux est dense, avec la Kolegiata Wniebowzięcia NMP et plusieurs églises, dont le Kościół Świętego Stanisława et le Kościół pw. Świętego Antoniego.",
+  "La mémoire militaire occupe une place importante, avec de nombreux mémoriaux, dont le Grób Nieznanego Żołnierza et le Cmentarz wojenny nr 23 – Jasło.",
+  "Le musée en plein air « Karpacka Troja » et le Muzeum Regionalne im. dr. Stanisława Kadyiego offrent un regard sur le passé local.",
+  "Les espaces verts sont variés, du Park Miejski au Karpacki Ogród Deszczowy, ce qui permet de faire des pauses entre deux visites.",
+  "Les sommets de Łysa Góra et de Dział figurent parmi les lieux à découvrir autour de la ville."
+ ],
+ "conseils": [
+  "Vérifiez les horaires avant de partir : les informations dont je dispose n'en indiquent aucun, ni pour les musées, ni pour les églises, ni pour les restaurants.",
+  "Łysa Góra apparaît deux fois dans la liste, et U Schabińskiej également, sous deux graphies ; il s'agit probablement des mêmes lieux, à confirmer sur place.",
+  "Pour une cuisine régionale, les adresses citées sont u Schabińskiej et Bar 13, tandis que Społem Jasło Bar Mleczny propose un bar mleczny, une cantine de type populaire.",
+  "Pour un repas rapide, la ville compte plusieurs kebabs et pizzerias, comme Nogor Kebab, Pizza Burger Zone ou Jasielska Manufaktura Smaku.",
+  "Pour une pause sucrée, Amorino est cité pour ses glaces et ses gâteaux, et Fresh Gelato pour sa carte italienne.",
+  "Les lieux de mémoire appellent le recueillement : prenez le temps de les regarder calmement, notamment le Cmentarz wojenny nr 23 et la Golgota Wschodu.",
+  "Entre deux visites, les parcs Ogródek Jordanowski, Park Przydworski et Plac Inwalidów Wojennych offrent des pauses agréables.",
+  "Notez le nom polonais des lieux avec leur catégorie (musée, mémorial, parc, église) pour vous repérer facilement sur une carte."
+ ],
+ "a_eviter": [
+  "Ne pas tirer de conclusions sur les horaires ou les tarifs : ces informations manquent dans mes données et peuvent changer.",
+  "Ne pas enchaîner sans pause les mémoriaux, qui représentent une part importante de la liste ; alternez-les avec les parcs et les églises.",
+  "Ne pas prévoir un restaurant précis sans avoir vérifié qu'il est ouvert ce jour-là.",
+  "Ne pas attendre des services de grande ville : je ne dispose d'aucune information sur les transports ou les activités en soirée."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques, je ne peux donc pas recommander une saison en m'appuyant sur des données. La plupart des lieux étant en plein air (parcs, sommets, cimetières, mémoriaux), vérifiez la météo des jours prévus avant de partir.",
+ "un_jour": [
+  "Matin : visite du Muzeum Regionalne im. dr. Stanisława Kadyiego, puis de la Kolegiata Wniebowzięcia NMP.",
+  "Fin de matinée : découverte du Skansen Archeologiczny « Karpacka Troja » et de l'Ogródek Jordanowski.",
+  "Déjeuner à u Schabińskiej ou au Bar 13.",
+  "Après-midi : Pałac Sroczyńskich, puis le Park Miejski.",
+  "Fin de journée : recueillement au Grób Nieznanego Żołnierza, puis dîner à Pizzeria Pająk ou Da Grasso."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et culture. Muzeum Lizaka, MalGaleria II, Muzeum Regionalne im. dr. Stanisława Kadyiego et Skansen « Karpacka Troja ». Soirée au pub Piwnica.",
+  "jour 2 : patrimoine religieux et verdure. Kościół pw. Świętego Antoniego, Kościół Świętego Stanisława, Kościół pw. Matki Bożej Królowej Świata, Figura św. Jana Nepomucena, puis Park Przydworski, Karpacki Ogród Deszczowy et Teren Dworski.",
+  "jour 3 : mémoire et hauteurs. Łysa Góra et Dział, Golgota Wschodu, Cmentarz wojenny nr 23 – Jasło et Ławeczka Jerzego « Dudusia » Matuszkiewicza. Dîner à Katana pour changer de cuisine."
+ ],
+ "pour_qui": "Jasło conviendra surtout au voyageur curieux d'histoire et de mémoire, qui aime les visites à rythme tranquille entre musées, églises et espaces verts.",
+ "date": "2026-12-18T21:43:46Z",
+ "modele": "claude-haiku-5-5"
+}

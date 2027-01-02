@@ -1,0 +1,41 @@
+{
+ "accroche": "Ureña, ville vénézuélienne d'environ 56 500 habitants, se découvre à travers ses sept parcs et ses adresses de cuisine régionale. Les faits disponibles décrivent une ville de vie locale, de cafés, de restaurants et de bars plutôt qu'un parcours de monuments.",
+ "pourquoi": [
+  "Sept parcs sont recensés, du Parque Infantil Variara au Parque Santa Ana, ce qui en fait une ville où l'on peut passer du temps en plein air.",
+  "La cuisine régionale est bien représentée, avec des restaurants comme El Escobal, Los Angeles ou La Mona.",
+  "La vie du soir s'organise autour de bars variés, comme le Club de los Cambistas, Pooles Orlando ou la Bolera La Frontera.",
+  "Ureña est une ville de taille moyenne, où l'on se confronte davantage à la vie quotidienne qu'à une liste de sites à cocher."
+ ],
+ "conseils": [
+  "Commencez par les parcs : le Parque Valle Bonito, le Parque La Frontera et le Parque Santa Ana sont parmi les plus simples à inscrire dans une journée.",
+  "Notez les noms exactement tels qu'ils figurent sur place, en espagnol, pour demander votre chemin ou confirmer une adresse.",
+  "Les données comportent des doublons et des fautes de frappe : Karaoke Capricornio apparaît aussi sous la forme Karoke Capricornio, et plusieurs restaurants sont listés deux fois. Vérifiez le nom avant de vous déplacer.",
+  "Pour une pause sans repas, la Cafeteria y Pollera El Escobal est classée comme café.",
+  "Si vous voyagez avec des enfants, le Parque Infantil Variara est le seul parc recensé dont le nom indique un public jeune.",
+  "Les horaires d'ouverture, les tarifs et les modes de paiement ne figurent pas dans nos données : renseignez-vous sur place avant de compter sur un établissement.",
+  "Pour une soirée animée, le Karaoke Capricornio est classé comme bar, tout comme le Tomadero et la Bolera La Frontera.",
+  "Les restaurants El Paisa apparaissent sous deux appellations, Restauramte El Paisa et Estadero El Paisa : demandez laquelle est la bonne adresse."
+ ],
+ "a_eviter": [
+  "Se fier à un nom sans vérification, car les listes contiennent des doublons et des erreurs d'orthographe.",
+  "Confondre les types d'établissements : Pooles Orlando, le Club de los Cambistas ou la Bolera La Frontera sont des bars, et non des restaurants.",
+  "Planifier une sortie sans avoir confirmé les horaires, absents de nos données.",
+  "Considérer les listes comme exhaustives : elles ne donnent qu'un aperçu et ne garantissent pas l'état actuel des lieux."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Ureña : nous ne pouvons donc pas recommander une saison en fonction des températures ou des précipitations. Avant de partir, consultez des données météorologiques récentes pour la région, et renseignez-vous directement sur les horaires des parcs et des établissements.",
+ "un_jour": [
+  "Matin : pause café à la Cafeteria y Pollera El Escobal, dans le secteur du Parque El Antiguo Escobal.",
+  "Fin de matinée : promenade au Parque Quinta Nuevo Escobal, puis au Parque Santa Ana.",
+  "Déjeuner au Restauramte El Paisa, restaurant régional.",
+  "Après-midi : détente au Parque La Frontera, puis au Parque Valle Bonito.",
+  "Soirée : verre au Club de los Cambistas ou à la Bolera La Frontera."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourir le Parque El Antiguo Escobal et le Parque Quinta Nuevo Escobal, puis dîner chez El Escobal, restaurant régional.",
+  "Jour 2 : visiter le Parque Valle Bonito, le Parque Santa Ana et Santa Clara, déjeuner à Los Angeles, puis passer la soirée au Karaoke Capricornio.",
+  "Jour 3 : profiter du Parque La Frontera et du Parque Infantil Variara, déjeuner à La Mona, et finir la journée à Pooles Orlando ou au Tomadero."
+ ],
+ "pour_qui": "Le voyageur qui préfère la vie locale, les parcs et les tables régionales à une liste de monuments à cocher, et qui accepte de vérifier les informations sur place.",
+ "date": "2026-12-18T21:12:52Z",
+ "modele": "claude-haiku-5-5"
+}

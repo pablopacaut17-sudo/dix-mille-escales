@@ -1,0 +1,43 @@
+{
+ "accroche": "Localité japonaise d'environ 22 000 habitants, Tsurugi-asahimachi réunit sanctuaires, parcs et belvédères sur les hauteurs. C'est une escale calme pour qui aime la nature, les lieux de recueillement et la cuisine simple.",
+ "pourquoi": [
+  "Les sanctuaires et mémoriaux, dont le 白山比咩神社 et la 荒御前神社, offrent des lieux de recueillement au calme.",
+  "Le belvédère 獅子吼高原 (スカイ獅子吼) et les parcs voisins permettent de profiter de points de vue sur les hauteurs.",
+  "La cuisine est variée et simple : soba chez 草庵 ou 高田醤油, ramen, sushis chez 西川屋, cuisine japonaise et cafés.",
+  "Les musées, comme le 石川県ふれあい昆虫館 et le 獅子ワールド館, permettent une pause à l'intérieur entre deux promenades.",
+  "Les prix sont sensiblement plus bas qu'en France : l'indice fourni est d'environ 0,85 par rapport à la France."
+ ],
+ "conseils": [
+  "Repérez les lieux sur une carte avant de partir : la liste mêle la ville, les parcs et le plateau de Shishiku, qui forment des ensembles distincts.",
+  "Les noms sont souvent affichés uniquement en japonais. Notez-les en caractères, par exemple 白山比咩神社 ou 獅子吼高原, pour les montrer aux passants ou aux commerçants.",
+  "Dans les sanctuaires et devant les mémoriaux, adoptez une attitude silencieuse et mesurée, comme dans n'importe quel lieu de culte.",
+  "Les cafés comme cafeハッカ, 大屋醤油カフェ ou 喫茶倉ケ岳 se prêtent bien à une pause entre deux visites.",
+  "Pour le soba, les deux adresses 草庵 et 高田醤油 sont des maisons spécialisées, à privilégier si vous voulez goûter une spécialité locale.",
+  "En hiver, prévoyez des vêtements chauds : les températures maximales tombent autour de 7,5 °C en janvier et février.",
+  "Emportez un parapluie : les pluies sont abondantes en juillet, en septembre et surtout en décembre.",
+  "Le budget se prête bien à des repas variés, les prix étant environ 15 % en dessous de ceux pratiqués en France.",
+  "Les parcs 樹木公園 et あじさい公園 (parc de l'hortensia) sont de bons endroits pour une marche tranquille entre deux visites."
+ ],
+ "a_eviter": [
+  "Compter sur le 白山市立鶴来博物館, qui est indiqué comme fermé.",
+  "Venir en juillet ou en décembre sans équipement contre la pluie, les totaux mensuels étant de 229 mm et 260 mm.",
+  "Sous-estimer le froid d'hiver, avec des maximales proches de 7 à 8 °C en janvier et février.",
+  "Traiter les mémoriaux comme de simples décors photographiques : plusieurs sont dédiés à des personnes ou à des cérémonies.",
+  "Vouloir tout voir en une seule journée : les lieux se répartissent entre la ville, les parcs et les hauteurs."
+ ],
+ "quand_partir": "Avril, mai et octobre sont les mois les plus agréables, avec des températures maximales comprises entre 13,9 et 20,4 °C et des pluies plus modérées, notamment en avril (132 mm) et en mai (125 mm). Août est le mois le plus chaud (28 °C), mais juillet et septembre sont très arrosés. En hiver, de décembre à février, les maximales restent autour de 7 à 10 °C et décembre est le mois le plus pluvieux de l'année.",
+ "un_jour": [
+  "Matin : visite du 白山比咩神社, puis de la 荒御前神社 et du 白山奥宮遥拝所.",
+  "Midi : déjeuner de soba chez 草庵 ou chez 高田醤油（蕎麦屋）.",
+  "Après-midi : visite du 石川県ふれあい昆虫館 ou du 獅子ワールド館.",
+  "Fin d'après-midi : montée au belvédère 獅子吼高原 (スカイ獅子吼), puis pause au 高原のカフェ."
+ ],
+ "trois_jours": [
+  "jour 1 : Sanctuaires et mémoriaux. Visite du 白山比咩神社, de la 荒御前神社, du 國幣中社 白山比咩神社 et du 白山奥宮遥拝所. Dîner chez 西川屋 (sushis) ou au 八尾家 (okonomiyaki).",
+  "jour 2 : Hauteurs. Visite du belvédère 獅子吼高原 (スカイ獅子吼) puis de パーク獅子吼 et de もく遊りん. Route vers le sommet 倉ヶ岳, avec une pause à la 喫茶倉ケ岳. Déjeuner ou dîner à la 志良山荘.",
+  "jour 3 : Musées et parcs. Visite du 石川県林業試験場展示館, du 宝物館 et du 古宮公園. Promenade au 樹木公園 et à あじさい公園. Repas au 8番らーめん 鶴来店 ou chez Hello Hamburger, puis pause au 大屋醤油カフェ."
+ ],
+ "pour_qui": "Le voyageur curieux de nature et de lieux de recueillement, qui préfère les petites localités calmes et la cuisine simple aux grandes escales urbaines.",
+ "date": "2026-12-09T23:04:22Z",
+ "modele": "claude-haiku-5-5"
+}

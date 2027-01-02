@@ -1,0 +1,44 @@
+{
+ "accroche": "Beckum est une ville de Rhénanie-du-Nord-Westphalie, dans l'arrondissement de Warendorf, qui compte un peu moins de 38 000 habitants. Entre musées, galeries, anciennes carrières devenues espaces naturels et points de vue sur les collines, elle se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 37 800 habitants, qui se parcourt facilement à pied ou à vélo.",
+  "Une histoire locale bien représentée, avec le Stadtmuseum Beckum, le Beckumer Zementmuseum consacré au ciment et la Museumsschmiede Galen.",
+  "Une mémoire présente dans l'espace public, grâce à de nombreux mémoriaux, dont la Jüd. Gedenkstätte et le Gedenkstein de l'ancienne synagogue.",
+  "Des espaces naturels inattendus, comme le Steinbruch Friedrichshorst, réserve naturelle, ou l'ancien Steinbruch « Beese », espace naturel protégé.",
+  "Des panoramas accessibles, avec la Soestwarte, le Höxberg et le Stauferberg."
+ ],
+ "conseils": [
+  "Prenez un vélo pour suivre le Werseradweg jusqu'à la station 9, un belvédère qui offre une pause agréable au fil de la balade.",
+  "Prévoyez de bonnes chaussures pour les sommets et les anciennes carrières, dont les abords peuvent être irréguliers.",
+  "Beaucoup d'inscriptions sont en allemand : une application de traduction vous aidera devant les panneaux des mémoriaux.",
+  "Pour une cuisine régionale, le Brauhaus « Stiefel Jürgens » et Samson figurent parmi les adresses à retenir.",
+  "Pour un repas rapide, Atas Döner, Efes Kebab Haus ou Witwe Bolte (poulet et friture) répondent bien à la demande.",
+  "Pour un café ou une glace, Cafe Extrablatt et Eiscafe La Luna sont deux options simples.",
+  "Pour une soirée, Peters Pub et Cafe Bar Mythos sont des pubs, et le Rooftop Lounge propose un cadre de restaurant.",
+  "Les mémoriaux se visitent facilement à pied, en les regroupant par quartier pour gagner du temps.",
+  "Vérifiez les horaires des musées et des galeries sur place avant de partir, car ils ne figurent pas dans ces repères."
+ ],
+ "a_eviter": [
+  "Partir sans vêtement de pluie : janvier affiche 85 mm de précipitations, juillet 83 mm et décembre 82 mm.",
+  "Sous-estimer l'hiver : la température maximale moyenne de janvier n'atteint que 2,9 °C.",
+  "Croire que la ville est bon marché : selon l'indice fourni, les prix sont environ 5 % au-dessus du niveau français.",
+  "Se limiter aux enseignes de restauration rapide, alors que la ville propose aussi des restaurants régionaux.",
+  "Passer devant les mémoriaux sans s'arrêter : ils racontent une part importante de l'histoire locale."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et l'été : de mai à septembre, les températures maximales moyennes dépassent 17 °C, avec un sommet à 23,6 °C en juillet. Janvier et février sont les mois les plus froids, avec des maximales autour de 3 à 4 °C, et les pluies y sont abondantes. Avril est le mois le plus sec, avec 47 mm de pluie en moyenne.",
+ "un_jour": [
+  "Matin : visite du Stadtmuseum Beckum, puis de la Museumsschmiede Galen pour compléter l'histoire locale.",
+  "Midi : déjeuner au Brauhaus « Stiefel Jürgens » ou chez Samson, deux adresses de cuisine régionale.",
+  "Après-midi : le Beckumer Zementmuseum, puis une balade au Steinbruch Friedrichshorst.",
+  "Fin d'après-midi : montée vers le Höxberg ou le Stauferberg, ou halte au belvédère Soestwarte.",
+  "Soirée : verre au Peters Pub ou au Cafe Bar Mythos."
+ ],
+ "trois_jours": [
+  "jour 1 : ville et mémoire. Stadtmuseum Beckum, Museumsschmiede Galen, Mariensäule, Ehrenmal, Jüd. Gedenkstätte et Gedenkstein de l'ancienne synagogue.",
+  "jour 2 : nature et anciennes carrières. Steinbruch Friedrichshorst, ancien Steinbruch « Beese », Marienpark, Westenfeuermarkt, Aktivpark Phoenix, Blaue Lagune et Vogelvoliere.",
+  "jour 3 : art, panoramas et vélo. Atelier Peter Bednorz, Joy Dahlmann Art, Soestwarte, Höxberg, Stauferberg, puis le Werseradweg jusqu'à la station 9 et une halte à Eiscafe La Luna."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire locale, de mémoire et de nature, qui aime marcher ou pédaler à son rythme.",
+ "date": "2026-12-09T15:41:58Z",
+ "modele": "claude-haiku-5-5"
+}

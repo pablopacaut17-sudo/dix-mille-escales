@@ -1,0 +1,43 @@
+{
+ "accroche": "Goldasht est une ville iranienne d'environ 25 000 habitants, où les jardins et les espaces verts structurent la visite. Ses saisons sont très contrastées, et le printemps ou l'automne sont les moments les plus agréables pour la découvrir.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec une population d'environ 25 235 habitants, qui se prête à une découverte sans itinéraire trop chargé.",
+  "Une série de jardins à visiter, dont باغ تالار باباحسین, باغ فجر et باغ۴۱۰گلدشت.",
+  "Le mémorial گلزار شهدا قلعه سفید, un lieu à inclure dans la visite de la ville.",
+  "Le میدان بسیج, un parc où s'arrêter pour une promenade.",
+  "Une offre de restauration variée, du sandwich au restaurant en jardin avec باغ رستوران کاکتوس."
+ ],
+ "conseils": [
+  "Les informations disponibles sur la ville sont limitées : vérifiez sur place les horaires d'ouverture des jardins et du mémorial, qui ne sont pas précisés ici.",
+  "Notez les noms en persan (باغ تالار باباحسین, گلزار شهدا قلعه سفید, etc.) : c'est la façon la plus sûre de les demander aux habitants ou aux chauffeurs.",
+  "En été, les maxima dépassent 34 °C : planifiez les visites de jardins tôt le matin ou en fin de journée.",
+  "Emportez de l'eau pour vos déplacements, surtout de juin à septembre, quand les pluies sont presque absentes.",
+  "Pour un déjeuner rapide, ساندویچ گلدشت répond au besoin ; pour un repas plus posé, le restaurant باغ رستوران کاکتوس est le choix le plus adapté.",
+  "Adoptez une tenue sobre et respectueuse au mémorial, comme dans tout lieu de recueillement.",
+  "Le parc میدان بسیج se combine facilement avec la visite des jardins dans une même demi-journée.",
+  "L'indice de prix fourni (4,6 par rapport à la France) ne précise pas son unité : considérez-le comme une indication relative et comparez les tarifs sur place."
+ ],
+ "a_eviter": [
+  "Visiter les jardins en milieu de journée en juillet ou août, quand les maxima moyens atteignent 34 à 36 °C.",
+  "Venir en hiver sans prévoir la fraîcheur et les pluies, de novembre à avril.",
+  "Se fier uniquement aux noms français : la plupart des lieux ne sont connus ici que par leur nom en persan.",
+  "Partir sans avoir vérifié les horaires des lieux, faute d'information fiable dans les faits disponibles.",
+  "Supposer que les prix sont comparables à ceux de la France sans vérification."
+ ],
+ "quand_partir": "Le climat est contrasté : de juin à août, les maxima moyens dépassent 34 °C avec très peu de pluie. Mai (27,2 °C, 11 mm) et octobre (23,7 °C, 7 mm) offrent des températures plus douces et des conditions plus agréables pour marcher dans les jardins. Les mois de novembre à avril sont plus frais et plus pluvieux, janvier étant le mois le plus froid avec 7,5 °C de maximale moyenne.",
+ "un_jour": [
+  "Matin : visite du باغ تالار باباحسین (Jardin), avant la chaleur.",
+  "Fin de matinée : arrêt au باغ فجر (Jardin).",
+  "Après-midi : recueillement au گلزار شهدا قلعه سفید (Mémorial).",
+  "Fin d'après-midi : promenade au میدان بسیج (Parc).",
+  "Repas : sandwich chez ساندویچ گلدشت ou dîner au باغ رستوران کاکتوس (Restaurant)."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au باغ تالار باباحسین et au باغ۴۱۰گلدشت, deux jardins à visiter en début de journée, puis déjeuner au ساندویچ گلدشت.",
+  "jour 2 : visite du گلزار شهدا قلعه سفید (Mémorial), suivie d'une promenade au میدان بسیج (Parc), avec un repas au fast-food (فست فود).",
+  "jour 3 : visite du باغ فجر (Jardin) le matin, puis dîner au باغ رستوران کاکتوس (Restaurant) pour clore le séjour."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime les villes de taille modeste, les jardins et les lieux hors des circuits touristiques, et qui accepte de préparer lui-même son itinéraire.",
+ "date": "2026-12-09T18:47:06Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "North Plainfield, commune des États-Unis d'environ 22 000 habitants, se découvre à son rythme entre six parcs, un jardin et un musée. C'est une étape simple, sans programme chargé, idéale pour flâner et manger sur le pouce ou à table.",
+ "pourquoi": [
+  "Six parcs à découvrir, dont Green Brook Park, Milton Campbell Field et Notherwood Park, pour des promenades en plein air.",
+  "Le Shakespeare Garden et le Drake House Museum offrent une halte culturelle à l'échelle de la ville.",
+  "Une restauration variée, de la boulangerie-restaurant latino-américaine Brisas Bakery & Restaurant aux grillades de Texas Roadhouse en passant par les petits-déjeuners d'IHOP.",
+  "Deux lieux de culte, Grace Episcopal Church et Saint Mary's Roman Catholic Church, intéresseront ceux qui s'intéressent à la vie religieuse locale."
+ ],
+ "conseils": [
+  "Les horaires et les tarifs ne figurent pas dans les informations disponibles : vérifiez l'ouverture du Drake House Museum avant de vous déplacer.",
+  "Pour un petit-déjeuner, IHOP et Red Tower II sont tous deux signalés, et Red Tower II propose aussi des burgers.",
+  "Pour une pause pâtisserie ou un café à la latino-américaine, Brisas Bakery & Restaurant est l'adresse la plus spécifique de la liste.",
+  "Starbucks et Dunkin' apparaissent chacun à plusieurs reprises dans les adresses recensées, ce qui facilite une pause café en cours de route.",
+  "Pour un dîner plus posé, Miller's Ale House et The Brook sont des restaurants à table plutôt que de la restauration rapide.",
+  "Les parcs étant nombreux et répartis sur la ville, repérez leur emplacement avant de partir pour organiser vos visites par secteur.",
+  "Si vous entrez dans une église pendant un office, adoptez une attitude discrète et respectueuse.",
+  "Les Texas Roadhouse proposent des grillades, pour qui souhaite un repas copieux après une journée de marche."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, faute d'information fiable dans les données disponibles.",
+  "Chercher une offre culturelle dense : la liste des lieux à voir est courte, mieux vaut la prendre pour ce qu'elle est.",
+  "Ne manger que dans des fast-foods, alors que la liste compte aussi des restaurants à table et une boulangerie.",
+  "Oublier que plusieurs adresses sont en double dans la liste (Dunkin', McDonald's, Starbucks) : ce ne sont pas des lieux différents à chercher."
+ ],
+ "quand_partir": "Les données fournies ne comportent pas de normales climatiques, il n'est donc pas possible d'indiquer ici la meilleure saison en s'appuyant sur elles. Consultez les moyennes mensuelles de températures et de précipitations avant de réserver, puisque la plupart des visites sont en extérieur.",
+ "un_jour": [
+  "Petit-déjeuner à Red Tower II ou chez IHOP.",
+  "Matinée de promenade au Green Brook Park.",
+  "Déjeuner au Brisas Bakery & Restaurant.",
+  "Après-midi au Shakespeare Garden, puis visite du Drake House Museum (vérifier l'ouverture au préalable).",
+  "Dîner à Miller's Ale House ou à The Brook."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs Milton Campbell Field, Farley Road Park et Notherwood Park, avec un déjeuner au Brisas Bakery & Restaurant.",
+  "jour 2 : Mathewson Park, Green Acres Park et Shakespeare Garden, avec un dîner à Miller's Ale House.",
+  "jour 3 : Drake House Museum, Grace Episcopal Church et Saint Mary's Roman Catholic Church, avec un repas aux Texas Roadhouse en fin de journée."
+ ],
+ "pour_qui": "Le voyageur qui aime les promenades en plein air, les petites villes hors des circuits touristiques et les adresses simples, plutôt que les grands sites.",
+ "date": "2026-12-18T22:46:00Z",
+ "modele": "claude-haiku-5-5"
+}

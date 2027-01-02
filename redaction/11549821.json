@@ -1,0 +1,41 @@
+{
+ "accroche": "Les Corts est un quartier administratif de Barcelone, peuplé d'environ 46 400 habitants, où l'on découvre la ville à une échelle plus humaine. Entre musées variés, architecture du XXe siècle et tables de quartier, il offre une autre façon de regarder Barcelone.",
+ "pourquoi": [
+  "Le quartier concentre un nombre notable de musées, de l'archéologie avec le Museu d'Arqueologia de Catalunya à l'art contemporain avec le Museu d'Art Contemporani de Barcelona, en passant par la Fundació Joan Miró et le Museu Tàpies.",
+  "L'architecture moderne y est présente sur place, avec le Pavelló Mies van der Rohe, à voir pour qui s'intéresse au XXe siècle.",
+  "Les amateurs de football trouveront au Camp Nou Experience un musée consacré à ce stade.",
+  "La carte de restaurants est variée, avec des adresses catalanes, japonaises, indiennes, galiciennes et méditerranéennes pour tous les goûts.",
+  "Les prix y sont un peu plus doux qu'en France, avec un niveau d'environ 16 % inférieur."
+ ],
+ "conseils": [
+  "Commencez la journée par un café : Caelum, Buenas Migas ou Japonia Café sont cités pour boire un café, et ce dernier pour ses cakes.",
+  "Pour un déjeuner rapide, La Pausa, SandwiChez ou Nabuco Tiramisú proposent sandwichs, salades et pizzas selon l'envie.",
+  "Pour un dîner catalan, Casa Amalia et Can Vilaró sont les adresses à retenir ; pour des tapas, essayez Tosca del Carme ou la Pulpería A Gudiña.",
+  "Si vous aimez la cuisine japonaise, comparez Kyoka Via Augusta, Yü Sushi et Sushi Taller avant de choisir.",
+  "Réservez à l'avance les tables les plus demandées, comme LomoAlto, restaurant de fine dining spécialisé dans les grillades.",
+  "Le Refugi Antiaeri de la Plaça del Diamant, abri antiaérien, mérite une visite pour comprendre une page plus sombre de l'histoire de la ville.",
+  "Groupez vos visites de musées par thème plutôt que de les enchaîner au hasard, pour profiter de chacun sans précipitation.",
+  "Vérifiez les horaires d'ouverture des musées et sites avant de partir : ils ne figurent pas dans les informations dont nous disposons."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir des visites en intérieur : en juillet et août, la température maximale moyenne dépasse 28 °C.",
+  "Partir en septembre sans parapluie : c'est le mois le plus pluvieux, avec en moyenne 115 mm de pluie sur 11 jours.",
+  "Supposer que tout coûte aussi cher qu'en France : le niveau des prix y est un peu inférieur.",
+  "Organiser ses journées sans vérifier les horaires et jours de fermeture des musées, qui doivent être confirmés sur place ou en ligne."
+ ],
+ "quand_partir": "Mai, juin et octobre offrent des températures maximales douces, comprises entre 21 et 27 °C environ, avec des pluies modérées. Janvier est le mois le moins arrosé, avec 18 mm, mais aussi l'un des plus frais, avec une maximale moyenne de 14 °C. Septembre est à éviter si la pluie vous pose problème.",
+ "un_jour": [
+  "Matin : visite du Refugi Antiaeri de la Plaça del Diamant, puis du Pavelló Mies van der Rohe.",
+  "Midi : déjeuner à La Pausa, SandwiChez ou Casa Amalia, selon l'envie du moment.",
+  "Après-midi : Fundació Joan Miró, puis Museu d'Art Contemporani de Barcelona.",
+  "Fin de journée : dîner à Can Vilaró ou à LomoAlto pour une table plus formelle."
+ ],
+ "trois_jours": [
+  "Jour 1 : art et modernité, avec la Fundació Joan Miró, le Museu d'Art Contemporani de Barcelona et le Museu Tàpies, puis dîner à Tosca del Carme.",
+  "Jour 2 : football, égyptologie et Gaudí, avec le Camp Nou Experience, le Museu Egipci et la Gaudí Experiència, avec une pause à Japonia Café et un dîner à Yü Sushi.",
+  "Jour 3 : spectacle et archéologie, avec le CaixaForum Barcelona, le Museu de les Arts Escèniques et le Museu d'Arqueologia de Catalunya, puis un arrêt à la Pastelería Escribá Rambla De Les Flors et un dîner à la Pulpería A Gudiña."
+ ],
+ "pour_qui": "Ce quartier plaira surtout aux voyageurs curieux de musées et d'architecture, qui apprécient une ville vue au rythme de ses habitants et un budget un peu plus contenu qu'en France.",
+ "date": "2026-12-09T14:29:27Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Tikhoretsk est une ville du kraï de Krasnodar née autour d'une gare, et son histoire ferroviaire se lit encore dans ses rues. Ses monuments, ses parks et ses cafés en font une halte calme pour qui veut voir la Russie du Sud loin des circuits habituels.",
+ "pourquoi": [
+  "Le rail est au cœur de la ville : la gare, commencée en 1874, a fait naître le bourg, et Tikhoretsk reste un carrefour ferroviaire important du sud du pays, au croisement des lignes Rostov-sur-le-Don – Bakou et Volgograd – Novorossiisk.",
+  "La ville garde la trace de la guerre civile russe, dont la halte ferroviaire fut le théâtre de combats, notamment lors de la seconde campagne du Kouban en 1918.",
+  "Les mémoriaux et monuments y sont nombreux, du monument au Soldat inconnu au mémorial aux soldats tombés en Afghanistan, en passant par les statues de Lénine.",
+  "Les parks, comme le Городской Парк, le Парк имени Меньшикова ou la Зелёная роща, offrent des pauses agréables entre deux visites.",
+  "Les prix y sont nettement plus bas qu'en France, les données disponibles situant le niveau de prix à environ 46 % de celui de la France."
+ ],
+ "conseils": [
+  "Commencez par la gare : c'est elle qui explique la naissance de la ville, et le bourg s'est développé tout autour.",
+  "Le monument à la locomotive à vapeur, présent dans les lieux à voir, est une bonne entrée en matière pour comprendre l'importance du chemin de fer local.",
+  "Plusieurs lieux portent la mention « Mémorial » ou « Monument » : prévoyez de les visiter à pied, en vous arrêtant aux bancs des parks entre chaque étape.",
+  "Les cafés sont nombreux et variés, de la pizzeria à la cuisine géorgienne, avec Генацвале et Мама Зоя parmi les adresses citées.",
+  "Pour un repas rapide, les enseignes de restauration rapide (chicken, pizza, shawarma) sont bien représentées.",
+  "Les parks sont plus agréables aux beaux jours : en plein été, les températures maximales moyennes dépassent 30 °C.",
+  "Gardez un peu d'argent liquide et vérifiez à l'avance les moyens de paiement acceptés, les données disponibles ne précisant pas ce point.",
+  "Les noms des lieux sont en russe : copiez-les en caractères cyrilliques sur votre téléphone pour les montrer aux habitants ou aux chauffeurs."
+ ],
+ "a_eviter": [
+  "Venir en pleine nuit ou sans avoir repéré ses horaires d'accès aux monuments, dont les horaires ne sont pas connus ici : renseignez-vous sur place.",
+  "Confondre la date de fondation (1895) avec celle de la gare (1874) ou du statut de ville (1923) lorsque vous lisez les panneaux d'information.",
+  "Visiter uniquement le centre sans prendre le temps de marcher jusqu'aux parks, qui complètent bien la découverte des monuments.",
+  "Partir en hiver sans équipement adapté : en janvier, la température maximale moyenne n'est que de 1,9 °C."
+ ],
+ "quand_partir": "De juin à août, les températures maximales moyennes dépassent 28 °C, avec un pic à 32,5 °C en août, ce qui favorise les balades dans les parks. Les mois de mai et juin sont aussi ceux où il pleut le plus (61 et 62 mm en moyenne). Les mois de septembre et avril sont les plus secs, avec respectivement 34 et 36 mm de pluie en moyenne, et des maximales encore douces, autour de 26 °C en septembre.",
+ "un_jour": [
+  "Matinée : visite de la gare et du monument au Паровоз, pour retracer l'histoire ferroviaire de la ville.",
+  "Late morning : passage au monument à Lénine et au Бюст Ленина, puis au mémorial площадь Жукова.",
+  "Midi : déjeuner à Мама Зоя ou Журавли, deux cafés cités dans les adresses à découvrir.",
+  "Après-midi : promenade au Городской Парк, puis au Парк имени Меньшикова.",
+  "Fin de journée : pause à Генацвале ou У фонтана, avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : la gare et l'histoire ferroviaire. Visite du monument Паровоз (Monument), puis du site Паровоз (Site à voir), et déjeuner à Журавли. Dans l'après-midi, flânerie dans le Городской Парк.",
+  "Jour 2 : mémoire et monuments. Matinée au mémorial площадь Жукова et au monument Памятник Неизвестному Солдату, puis au mémorial Памятник погибшим воинам-афганцам. Déjeuner à Бирюса, et après-midi au Парк имени Меньшикова, puis au monument Иван Кочубей.",
+  "Jour 3 : nature et détente. Matinée à la Зелёная роща, avec le mémorial Пограничникам всех поколений et le monument Моряки с эшелона sur le trajet. Déjeuner à Люмьер, puis dernier arrêt au Парк (Parc) avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire ferroviaire et militaire, qui apprécient les monuments, les parks et la vie de quartier loin des grands centres touristiques.",
+ "date": "2026-12-09T11:17:07Z",
+ "modele": "claude-haiku-5-5"
+}

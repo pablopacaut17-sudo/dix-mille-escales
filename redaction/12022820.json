@@ -1,0 +1,42 @@
+{
+ "avertissement": "Les faits fournis sont incohérents : la ville est nommée « Washington » mais le pays est indiqué comme « Italie », la population (27 088) ne correspond à aucune métropole connue, et les lieux cités relèvent d'une même ville italienne. Aucune normale climatique n'est fournie. Ce guide se limite donc aux lieux, adresses de restauration et conseils figurant dans les faits, sans nommer la ville ni parler de climat. Il faudrait vérifier la fiche avant publication.",
+ "accroche": "Une ville italienne qui réunit, à quelques pas les uns des autres, opéra, peinture, égyptologie et design contemporain. Les lieux listés couvrent une large palette, de la pinacothèque aux musées d'arts décoratifs, en passant par les collections de Léonard de Vinci.",
+ "pourquoi": [
+  "Le Musée du théâtre de la Scala permet de découvrir l'envers d'un des grands lieux de l'opéra italien.",
+  "La Pinacothèque de Brera et le Museo Astronomico di Brera offrent deux visites complémentaires, l'une consacrée à la peinture, l'autre aux instruments et au savoir scientifique.",
+  "Le Museo Poldi Pezzoli et le Musée Bagatti Valsecchi font connaître deux maisons-musées qui restituent le goût d'une époque dans un cadre intime.",
+  "Le Museo Egizio, le Museo del Novecento et la Triennale Design Museum couvrent des périodes et des registres très différents, de l'Antiquité égyptienne au design contemporain.",
+  "La cuisine est variée, avec des pizzerias, des restaurants de cuisine régionale et des adresses venues d'autres traditions, comme la cuisine géorgienne, latino-américaine ou japonaise."
+ ],
+ "conseils": [
+  "Regroupez vos visites des musées de Brera : la pinacothèque et le Museo Astronomico sont proches l'un de l'autre dans les faits, ce qui permet de consacrer une seule demi-journée à ce quartier.",
+  "Pour le Musée du cénacle Léonard de Vinci, réservez à l'avance si possible : il s'agit d'un lieu de visite restreint qui s'organise mieux à l'avance.",
+  "Prévoyez le Museo Pietà Rondanini et la Pinacoteca du Castello Sforzesco dans le même parcours, car ces deux lieux se complètent autour de la sculpture et de la peinture.",
+  "Le Mudec, musée des cultures, et la galerie Still se visitent facilement dans la même journée et offrent un contraste net avec les collections plus anciennes.",
+  "Pour un déjeuner rapide entre deux visites, Puccia's Brothers et Flower Burger sont des options simples, tandis que Via pasteria et Osteria dei Formaggi conviennent mieux à un repas assis.",
+  "Si vous cherchez une pizza après vos visites, Rossopomodoro, Pizzeria Napoli1820 et I Capatosta figurent parmi les adresses listées.",
+  "Pour une pause sucrée ou un café, 12oz Cofee Joint est référencé pour ses desserts.",
+  "Vérifiez les horaires et les conditions de visite de chaque musée sur place ou auprès de chaque établissement, les faits ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste de musées est longue et mérite au moins deux ou trois demi-journées.",
+  "Traverser la ville sans itinéraire : regroupez les lieux par quartier pour gagner du temps.",
+  "Se contenter des enseignes de restauration rapide : la ville propose des tables plus intéressantes, comme Officina del riso ou Tenoha ramen club.",
+  "Négliger les lieux plus confidentiels, comme le Museo Martinitt e Stelline ou le Museo dei Mobili e delle Sculture Lignee, qui méritent un détour."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique, je ne peux donc pas indiquer de période idéale sur la base de données fiables. Les visites en musée sont par nature indépendantes de la météo, ce qui permet de les intégrer à un séjour quelle que soit la saison. Vérifiez les conditions météorologiques avant de partir.",
+ "un_jour": [
+  "Matin : visite de la Pinacothèque de Brera, puis du Museo Astronomico di Brera, qui se trouvent dans le même quartier.",
+  "Midi : déjeuner à Officina del riso ou à Via pasteria.",
+  "Après-midi : visite du Musée du théâtre de la Scala, puis du Museo Poldi Pezzoli.",
+  "Fin de journée : dîner à Osteria dei Formaggi ou café et dessert à 12oz Cofee Joint."
+ ],
+ "trois_jours": [
+  "Jour 1 : Pinacothèque de Brera, Museo Astronomico di Brera, Musée du théâtre de la Scala et Museo Poldi Pezzoli, avec un dîner à Osteria dei Formaggi.",
+  "Jour 2 : Pinacoteca del Castello Sforzesco, Museo Pietà Rondanini, Musée du cénacle Léonard de Vinci et Musée de Sant'Eustorgio, avec une pizza à Rossopomodoro ou à Pizzeria Napoli1820.",
+  "Jour 3 : Museo Egizio, Museo del Novecento, Triennale Design Museum et Mudec, avec un déjeuner à Puccia's Brothers ou à Flower Burger et une pause à Still ou EF Arte selon vos envies."
+ ],
+ "pour_qui": "Ce programme s'adresse surtout aux voyageurs curieux d'histoire de l'art, de musique et de design, qui aiment passer plusieurs heures dans les musées et découvrir la cuisine locale entre deux visites.",
+ "date": "2026-12-18T22:19:24Z",
+ "modele": "claude-haiku-5-5"
+}

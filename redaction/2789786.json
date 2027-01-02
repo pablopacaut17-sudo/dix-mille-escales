@@ -1,0 +1,41 @@
+{
+ "accroche": "Ostende, ville belge de 69 011 habitants, réunit musées, jardins, forts et une belle variété de tables. Vous pouvez y alterner visites culturelles et pauses gourmandes sans vous presser.",
+ "pourquoi": [
+  "Le musée Mu.ZEE, le Stadsmuseum et l'Ensorhuis offrent plusieurs visites culturelles différentes dans une même ville.",
+  "Le Mercator, navire-musée, et le Fort Napoleon permettent de découvrir l'histoire maritime et militaire locale.",
+  "Le jardin japonais Shin Kai Tei et le parc Kiwanispark offrent des espaces verts pour une pause au calme.",
+  "La Réserve naturelle De Grote Keignaart attire les amateurs de nature et d'observation.",
+  "La carte des restaurants est variée, de la cuisine de la mer aux spécialités marocaines, italiennes, espagnoles ou philippines."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les jours d'ouverture de chaque musée et site avant de partir, car les faits fournis ne les précisent pas.",
+  "Prévoyez une demi-journée pour le Mercator et le Fort Napoleon, qui se visitent bien à part.",
+  "Si vous aimez les arts, regroupez l'Ensorhuis, le Mu.ZEE et la Collection Vanmoerkerke dans une même journée.",
+  "Pour un déjeuner de poisson ou de fruits de mer, Dolce Mare, Apero Fish Palace et CultuurCafé De Grote Post sont cités parmi les adresses à retenir.",
+  "Pour une pause rapide ou un café, Expo & Kafie propose petit-déjeuner, salades et desserts.",
+  "Le Fort Napoleon accueille aussi un restaurant : c'est une option pratique si vous visitez le site sur place.",
+  "Pour les jardins et les parcs, privilégiez les heures de beau temps et prévoyez de la marche entre les sites.",
+  "Si vous voyagez avec des enfants, la Kinderboerderij « De Lange Schuur » est listée parmi les lieux à voir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste des lieux est longue et plusieurs méritent du temps.",
+  "Ne pas réserver à l'avance dans les restaurants les plus demandés, notamment les fine dining comme De Mangerie.",
+  "Partir sans vérifier les horaires : les informations sur les ouvertures ne figurent pas dans les faits fournis.",
+  "Se limiter aux restaurations rapides alors que la ville propose une offre de tables beaucoup plus variée."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Ostende, donc je ne peux pas recommander de période précise. Consultez des données météo fiables avant de fixer vos dates, surtout si vous prévoyez de visiter les jardins et le fort en extérieur.",
+ "un_jour": [
+  "Matin : visite du Mercator, le musée installé à bord d'un navire.",
+  "Midi : déjeuner de fruits de mer à Dolce Mare ou Apero Fish Palace.",
+  "Début d'après-midi : découverte du Mu.ZEE puis de l'Ensorhuis.",
+  "Fin d'après-midi : promenade au jardin Shin Kai Tei, puis dîner à Picobello ou à l'Angolo pour la cuisine italienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Mercator, déjeuner au CultuurCafé De Grote Post, puis découverte du Stadsmuseum Oostende.",
+  "Jour 2 : matinée au Fort Napoleon, déjeuner au restaurant du fort, après-midi au Mu.ZEE, à l'Ensorhuis et à la Collection Vanmoerkerke, dîner chez Al Amira.",
+  "Jour 3 : promenade au Shin Kai Tei et au Kiwanispark, visite de la Réserve naturelle De Grote Keignaart, déjeuner chez Pot Mami ou au Bistro des Belges, fin de journée à l'Astropolis Space Science Center."
+ ],
+ "pour_qui": "Ostende convient surtout aux voyageurs curieux de musées et d'histoire, aux amateurs de cuisine de la mer et aux familles qui apprécient les espaces verts.",
+ "date": "2026-12-18T20:59:32Z",
+ "modele": "claude-haiku-5-5"
+}

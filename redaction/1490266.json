@@ -1,0 +1,42 @@
+{
+ "accroche": "Tal'menka est une petite ville de Russie, d'environ 18 900 habitants, où l'on découvre une ville au rythme tranquille, entre patrimoine ferroviaire et vie de quartier. Le musée local, le parc central et les cafés et pubs du centre forment un parcours simple à faire à pied.",
+ "pourquoi": [
+  "Le patrimoine ferroviaire, avec le pont ferroviaire et la gare, donne une lecture concrète de l'histoire de la ville.",
+  "Le musée régional de краеведение (étude de la région) permet de situer Tal'menka dans son territoire avant de la parcourir.",
+  "Le parc central offre un espace de promenade au cœur de la ville.",
+  "La diversité des adresses, du café de quartier au pub en passant par les restaurants de grillades et de manti, permet de goûter plusieurs façons de manger sur place.",
+  "Avec une taille modeste, la ville se visite sans effort et laisse le temps de flâner."
+ ],
+ "conseils": [
+  "Commencez par le musée régional : il donne un contexte utile avant de voir les sites extérieurs.",
+  "Les sites ferroviaires (pont, gare, château d'eau) se regardent bien à pied dans une même demi-journée.",
+  "Les noms des établissements sont en cyrillique : notez-les ou montrez-les à l'écran pour les retrouver plus facilement.",
+  "Pour un repas rapide, les adresses de restauration rapide sont les plus simples à trouver et à utiliser.",
+  "Les pubs et bars ouvrent surtout en soirée : prévoyez-les pour la fin de journée.",
+  "Vérifiez les horaires d'ouverture du musée et des cafés sur place ou auprès de l'établissement, car ils ne sont pas fournis ici.",
+  "Le monument à Lénine est un bon repère pour organiser votre parcours dans le centre.",
+  "Pour goûter la cuisine locale, les adresses de manti (plats de pâte farcie) sont à essayer."
+ ],
+ "a_eviter": [
+  "Planifier une visite sans vérifier les horaires des musées et des cafés, dont les informations ne sont pas disponibles ici.",
+  "Se déplacer sans un plan ou sans noter le nom des lieux en cyrillique.",
+  "Concentrer toute la visite sur une seule journée sans prévoir de pause pour manger.",
+  "Arriver tard en soirée en comptant sur des établissements ouverts sans l'avoir confirmé."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés, nous ne pouvons donc pas recommander un mois précis. Consultez des données météo récentes pour la région avant de partir et adaptez vos vêtements à la saison choisie.",
+ "un_jour": [
+  "Matin : visite du Тальменский районный краеведческий музей pour découvrir l'histoire de la région.",
+  "Late morning : promenade vers le Железнодорожный мост, puis la gare (Здание железнодорожного вокзала).",
+  "Midi : déjeuner à la Шашлычный дворик ou à la Мантная.",
+  "Après-midi : détente au Центральный парк, puis passage devant la Водонапорная башня et le monument В. И. Ленин.",
+  "Soirée : verre au Бир хаус ou au У Санька."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Тальменский районный краеведческий музей, déjeuner au Тandыr хаус, puis après-midi au Центральный парк.",
+  "jour 2 : visite du Железнодорожный мост, de la Водонапорная башня et de la Здание железнодорожного вокзала, déjeuner à la Мария, puis soirée au Бочкари.",
+  "jour 3 : découverte du монумент В. И. Ленин, pause au Центральное ou aux Манты, déjeuner au #тутгриль, et fin de séjour au Краб."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de patrimoine ferroviaire et de vie locale, qui aime flâner, découvrir des adresses simples et prendre le temps dans une ville à taille humaine.",
+ "date": "2026-12-18T23:08:35Z",
+ "modele": "claude-haiku-5-5"
+}

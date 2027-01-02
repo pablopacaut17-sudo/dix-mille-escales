@@ -1,0 +1,42 @@
+{
+ "accroche": "Georgetown, ville du Guyana d'environ 235 000 habitants, se découvre à pied et à petites étapes, entre cathédrales, monuments et musées. Ses cafés et restaurants, où se mêlent cuisine guyanaise, caribéenne et asiatique, font partie du voyage.",
+ "pourquoi": [
+  "Le patrimoine religieux et historique est dense : la cathédrale St. George's, la cathédrale de l'Immaculée Conception et St. Andrew's Kirk se visitent dans un même parcours.",
+  "Les monuments rappellent l'histoire du pays, avec notamment le monument « Cuffy » de 1763, l'Independence Arch et l'African Liberation Monument.",
+  "Les musées offrent une bonne entrée en matière, avec le Guyana National Museum et le Walter Roth Museum.",
+  "Les parcs et le zoo permettent de sortir du centre sans quitter la ville, avec Bel Air Park, Nature's Way Park et le Guyana Zoo.",
+  "La scène culinaire est variée, des boulangeries-cafés aux restaurants guyanais, jamaïcains, chinois ou brésiliens, en passant par une adresse végétarienne."
+ ],
+ "conseils": [
+  "Commencez par les musées : le Guyana National Museum et le Walter Roth Museum donnent des repères utiles avant de voir les monuments.",
+  "Regroupez les monuments par secteur à pied, en partant du Cenotaph et de l'Independence Arch, pour limiter les déplacements.",
+  "Pour le déjeuner, Kairos Bakery and Coffee et Java Coffee Bar conviennent aux pauses courtes, tandis que Windjammer International Cuisine & Comfort Inn propose une cuisine régionale guyanaise et caribéenne.",
+  "Si vous aimez la cuisine guyanaise, Island Style Cafe and Juice Bar combine influences guyanaises, jamaïcaines et caribéennes.",
+  "Pour une pause sucrée, SweetFix Caketique est spécialisé dans les cakes et les cheesecakes.",
+  "Pour le dîner, Crab Shack est une adresse orientée fruits de mer, tandis que Wang Lou Restaurant propose une cuisine chinoise.",
+  "Certaines entrées de la liste ne portent qu'un nom sans description (plusieurs « Belvédère » aux intitulés très simples, par exemple) : vérifiez-les sur place ou auprès d'un habitant avant de faire le détour.",
+  "Vérifiez les horaires d'ouverture des musées, du zoo et des sites religieux directement auprès de chaque lieu, car ces informations ne figurent pas dans les données dont nous disposons."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : les monuments, musées et parcs sont répartis dans plusieurs quartiers et demandent du temps.",
+  "Se fier aux seules entrées génériques de la liste (« Home », « Office », « Work ») comme à des lieux touristiques identifiés.",
+  "Partir sans avoir vérifié les horaires d'ouverture des musées, du zoo et des églises, qui ne sont pas indiqués dans nos données.",
+  "Négliger les pauses repas : plusieurs cafés et restaurants ferment leurs portes à des heures que vous devrez confirmer sur place."
+ ],
+ "quand_partir": "Les données dont nous disposons ne contiennent pas de normales climatiques pour Georgetown, et nous ne pouvons donc pas recommander une période précise. Consultez avant votre départ les données météorologiques de référence pour la ville, afin de choisir des dates adaptées à vos visites en extérieur.",
+ "un_jour": [
+  "Matin : visite du Guyana National Museum, puis du Walter Roth Museum.",
+  "Fin de matinée : marche jusqu'au monument « Cuffy » de 1763, puis jusqu'au Cenotaph et à l'Independence Arch.",
+  "Midi : déjeuner à Island Style Cafe and Juice Bar ou chez Windjammer International Cuisine & Comfort Inn.",
+  "Après-midi : visite de la St. George's Cathedral, puis de la Cathedral of Immaculate Conception et de St. Andrew's Kirk.",
+  "Fin de journée : détente au Bel Air Park ou au Nature's Way Park."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec le Guyana National Museum, le Walter Roth Museum, le monument « Cuffy », le Cenotaph et l'Independence Arch, puis déjeuner à Kairos Bakery and Coffee.",
+  "Jour 2 : journée religieuse et nature avec la St. George's Cathedral, la Cathedral of Immaculate Conception et St. Andrew's Kirk, suivies d'une promenade à Bel Air Park ou Nature's Way Park, et dîner à Crab Shack.",
+  "Jour 3 : visites mémorielles et sortie au zoo, avec le Jagan Heritage Home, le Walter Rodney Memorial, l'African Liberation Monument et le Guyana Zoo, puis dîner chez Wang Lou Restaurant ou au Steppers vegetarian lounge."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire, de mémoire et de patrimoine, qui aime marcher, visiter des musées et découvrir une cuisine métissée.",
+ "date": "2026-12-18T20:20:13Z",
+ "modele": "claude-haiku-5-5"
+}

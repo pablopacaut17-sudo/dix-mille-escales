@@ -1,0 +1,39 @@
+{
+ "accroche": "Harrisonburg est une ville américaine d'environ 52 500 habitants, assez compacte pour se découvrir à pied. Les informations vérifiées disponibles sont peu nombreuses, donc ce guide reste volontairement général et signale ce qui manque.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à l'échelle humaine, où l'on se repère vite sans plan compliqué.",
+  "Une base agréable pour découvrir les États-Unis hors des grandes métropoles.",
+  "Un rythme calme, adapté à ceux qui préfèrent flâner et discuter avec les habitants plutôt que d'enchaîner les visites."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des lieux qui vous intéressent avant de vous déplacer, car ils ne figurent pas dans nos informations et peuvent changer.",
+  "À votre arrivée, passez par l'office de tourisme local pour obtenir des plans et des adresses à jour.",
+  "Vérifiez les distances entre les lieux que vous voulez voir : parfois la marche est simple, parfois un trajet en voiture ou en taxi est plus pratique.",
+  "Demandez aux habitants leurs adresses favorites : dans une ville de cette taille, les meilleures tables sont souvent celles que recommandent les gens du coin.",
+  "Aux États-Unis, il est d'usage de laisser un pourboire au restaurant ; prévoyez-le dans votre budget.",
+  "Souscrivez une assurance santé couvrant les voyages, car les soins médicaux y sont très coûteux pour les visiteurs.",
+  "Gardez une copie numérique de votre passeport et de vos documents, et téléchargez une carte hors ligne au cas où le réseau serait faible.",
+  "Emportez à la fois une carte bancaire et un peu d'espèces pour les petits commerces."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires : certains lieux peuvent fermer tôt ou ne pas ouvrir certains jours.",
+  "Surcharger une seule journée de visites en sous-estimant les distances et les temps de trajet.",
+  "Voyager sans assurance santé adaptée à un séjour à l'étranger.",
+  "Se fier à des informations anciennes trouvées en ligne sans les recouper avec une source récente."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne contiennent pas de normales climatiques pour Harrisonburg, nous ne pouvons donc pas recommander une période précise. Consultez un service météorologique officiel pour les mois envisagés et adaptez vos vêtements aux variations saisonnières de température.",
+ "un_jour": [
+  "Matin : commencez par une promenade à pied dans le centre-ville pour vous repérer.",
+  "Mi-journée : déjeunez dans un restaurant recommandé par l'office de tourisme ou par un habitant.",
+  "Après-midi : visitez un musée ou un lieu culturel de la ville, après avoir vérifié ses horaires.",
+  "Fin de journée : terminez par un café ou une promenade tranquille pour profiter de l'ambiance locale."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repérage à pied du centre-ville, avec passage à l'office de tourisme pour obtenir un plan.",
+  "jour 2 : visites thématiques selon vos centres d'intérêt, en confirmant horaires et accès sur place.",
+  "jour 3 : excursion dans les environs à définir avec l'office de tourisme, puis temps libre avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime découvrir une ville de taille moyenne à son rythme, loin des itinéraires les plus fréquentés.",
+ "date": "2026-12-18T21:17:35Z",
+ "modele": "claude-haiku-5-5"
+}

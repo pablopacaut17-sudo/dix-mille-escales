@@ -1,0 +1,42 @@
+{
+ "accroche": "Caicedonia est une ville colombienne d'environ 32 000 habitants, où les parcs urbains rythment la journée et où pizzerias et burgers occupent une large part de la carte. Dix lieux sont recensés ici, presque tous des parcs ou espaces sportifs, ce qui en fait une étape simple pour flâner entre deux trajets.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 32 000 habitants, qui permet de découvrir son quotidien sans la densité d'une grande métropole.",
+  "Un ensemble de parcs variés, du Parque Principal de Caicedonia au Parque Ciudadela, en passant par le Parque Infantil et La camelia.",
+  "Une offre de restauration rapide très fournie, avec pizzas, burgers, grillades, poulet frit et fruits de mer, répartis dans une vingtaine d'adresses.",
+  "Une pause glacée au Fresas y Chocolate, qui permet de finir une promenade de façon simple.",
+  "La possibilité de combiner plusieurs parcs et plusieurs restaurants sur une seule journée, sans itinéraire compliqué."
+ ],
+ "conseils": [
+  "Commencez par le Parque Principal de Caicedonia, qui sert de point de repère évident pour organiser le reste de votre visite.",
+  "Si vous aimez le barbecue, Asados y fritos jeanpi est la table à retenir de la liste, à côté de Carbon Burger & Ribs pour les grillades et les côtes.",
+  "Pour les burgers, la liste compte plusieurs adresses (Buffalos Burger, #BURGUER, Mac burger, Carbon Burger & Ribs) : comparez-les sur place plutôt que de vous limiter à une seule.",
+  "Les pizzerias sont nombreuses (Renuevos Pizza, BlackBox Pizza, Route 66 Pizza Caicedonia, Shoppers Pizzeria). Si vous voulez varier, alternez avec Alas 7 pour les wings ou Sabrosuras del Mar pour les fruits de mer.",
+  "Les deux entrées Jazz'burguer de la liste portent des noms très proches : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Les horaires d'ouverture des restaurants et des parcs ne figurent pas dans les informations disponibles : renseignez-vous sur place la veille de votre visite.",
+  "Les prix ne sont pas non plus précisés dans les données : demandez le tarif avant de commander, surtout pour les plats de fruits de mer.",
+  "Pour une pause fraîche entre deux visites de parcs, le Fresas y Chocolate, classé comme glacier, est un arrêt simple."
+ ],
+ "a_eviter": [
+  "Organiser toute la journée autour d'un seul type de repas : la liste est dominée par les pizzas et les burgers, il est plus agréable d'alterner.",
+  "Vous fier à un nom de restaurant sans vérifier l'adresse, notamment pour les deux Jazz'burguer proches dans la liste.",
+  "Partir sans avoir confirmé horaires et prix, qui ne figurent pas dans les informations disponibles.",
+  "Supposer que chaque parc dispose de services sur place (toilettes, restauration, ombre) : les données ne le précisent pas."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Caicedonia, je ne peux donc pas recommander une saison à partir de ces données. Avant de fixer vos dates, consultez des prévisions ou relevés récents pour la ville, et gardez en tête un plan de repli couvert, comme un déjeuner dans une pizzeria, si la pluie s'invite pendant la visite des parcs.",
+ "un_jour": [
+  "Matin : promenade au Parque Principal de Caicedonia, puis passage par le Parque Infantil.",
+  "Midi : déjeuner à Asados y fritos jeanpi ou à Alas 7.",
+  "Début d'après-midi : visite du Parque Ciudadela, puis du Parque la 9.",
+  "Fin d'après-midi : pause glacée au Fresas y Chocolate.",
+  "Soir : dîner pizza à Renuevos Pizza ou à Route 66 Pizza Caicedonia."
+ ],
+ "trois_jours": [
+  "Jour 1 : Parque Principal de Caicedonia, Parque Infantil et Parque la 9 dans la matinée et l'après-midi, puis dîner au Restaurante CHINA.",
+  "Jour 2 : Parque Solidaridad, Zona Verde Calle 13 et Parque guyana, avec un déjeuner au Carbon Burger & Ribs et une halte aux Buffalos Burger en fin de journée.",
+  "Jour 3 : La camelia, CER centro de acondisionamiento et Parque Ciudadela, avec Estadio Ciudadela pour finir la visite, puis dîner à Sabrosuras del Mar et glace au Fresas y Chocolate."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans les parcs sans programme chargé, goûter la cuisine de rue et s'arrêter dans une petite ville hors des circuits habituels.",
+ "date": "2026-12-18T21:59:31Z",
+ "modele": "claude-haiku-5-5"
+}

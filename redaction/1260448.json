@@ -1,0 +1,40 @@
+{
+ "accroche": "Panruti est une ville indienne d'environ 60 000 habitants, à taille assez humaine pour s'y repérer sans effort. Les données disponibles sont peu détaillées, mais elles décrivent une destination très abordable, qui se visite au mieux pendant la saison sèche.",
+ "pourquoi": [
+  "Une ville d'environ 60 000 habitants, à échelle humaine, où l'on peut se promener sans itinéraire trop chargé.",
+  "Un niveau de prix très bas : selon les données, il est d'environ 0,3 fois celui de la France.",
+  "Des températures maximales élevées mais assez stables toute l'année, entre 27,9 °C et 36,7 °C en moyenne.",
+  "Une destination pour sortir des circuits habituels, où le voyage tient surtout à l'observation du quotidien et aux rencontres."
+ ],
+ "conseils": [
+  "Les informations disponibles ne décrivent ni sites ni quartiers précis : avant de partir, consultez des sources récentes sur les lieux ouverts et leurs horaires.",
+  "Sortez tôt le matin ou en fin de journée, car les maximales moyennes dépassent 33 °C d'avril à septembre.",
+  "Emportez un chapeau et de l'eau pour les marches, même courtes, et hydratez-vous régulièrement.",
+  "Vérifiez l'offre d'hébergement avant l'arrivée, car les données ne permettent pas d'en juger ; une réservation évite les mauvaises surprises.",
+  "Avec des prix aussi bas, un petit budget suffit, mais demandez le montant avant tout achat pour éviter les malentendus.",
+  "Gardez de petites coupures pour régler les dépenses du quotidien, plus simples à gérer que les gros billets.",
+  "Si vous voyagez en octobre ou novembre, prévoyez un imperméable ou un parapluie, car ce sont les mois les plus arrosés.",
+  "Apprenez quelques formules de politesse dans la langue locale : elles ouvrent souvent la conversation avec les habitants."
+ ],
+ "a_eviter": [
+  "Partir en octobre ou en novembre, quand les pluies atteignent 206 à 250 mm par mois.",
+  "Planifier des visites en milieu de journée en avril, le mois le plus chaud (36,7 °C de maximale moyenne).",
+  "Arriver sans hébergement réservé ni repères précis, faute d'informations détaillées sur l'offre locale.",
+  "Vouloir un programme trop chargé : la ville se découvre mieux à pied et au rythme de ses habitants."
+ ],
+ "quand_partir": "Janvier et février sont les mois les plus agréables : les maximales restent entre 28 et 32 °C environ, avec peu de pluie (16 mm en janvier, 9 mm en février). Mars reste correct avec 18 mm, mais la chaleur monte ensuite. Octobre et novembre, avec 206 et 250 mm de pluie, sont à éviter.",
+ "un_jour": [
+  "Matin : marche dans le centre pendant la fraîcheur relative des premières heures, pour observer l'activité locale.",
+  "Fin de matinée : pause à l'ombre et repas dans une petite adresse choisie sur place.",
+  "Après-midi : repos pendant les heures les plus chaudes, puis retour dehors vers la fin de journée.",
+  "Soirée : balade à pied pour sentir l'ambiance de la ville avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première découverte à pied du centre-ville, au rythme léger de l'après-midi.",
+  "jour 2 : balade dans les quartiers de la ville, pauses fréquentes à l'ombre et échanges avec les habitants.",
+  "jour 3 : journée plus libre pour revenir aux endroits qui ont plu, puis préparation du départ."
+ ],
+ "pour_qui": "Le voyageur curieux, à l'aise avec l'imprévu et au budget modeste, qui préfère les villes à taille humaine aux circuits balisés.",
+ "date": "2026-12-09T11:35:00Z",
+ "modele": "claude-haiku-5-5"
+}

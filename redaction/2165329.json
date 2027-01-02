@@ -1,0 +1,43 @@
+{
+ "accroche": "Glenferrie, ville d'environ 21 000 habitants en Australie, se découvre au rythme de la marche entre parcs, jardins et petites galeries. C'est une étape idéale pour flâner, manger sur le pouce ou au restaurant, et prendre le temps.",
+ "pourquoi": [
+  "Une ville à taille humaine, peuplée d'environ 21 000 habitants, qui se parcourt volontiers à pied.",
+  "Un réseau dense de parcs, de réserves et de jardins, du Rose Garden au Sunken Garden en passant par le Central Lawn.",
+  "Une scène artistique avec plusieurs galeries, dont la Gallery Elysium, la Tusk Gallery Camberwell et The Australian Guild of Realist Artists.",
+  "Une cuisine variée : grecque, italienne, coréenne, indienne, japonaise, thaïe ou mexicaine, à quelques pas les unes des autres.",
+  "Des lieux de mémoire et de patrimoine, comme le War Memorial et le Melbourne Tram Museum, qui complètent la visite des espaces verts."
+ ],
+ "conseils": [
+  "Commencez la journée au Kupid Espresso, qui propose petit-déjeuner, café et sandwichs, ou au Hall St. Provider, qui sert aussi des salades.",
+  "Les parcs sont nombreux et souvent petits : regroupez-les par secteur pour limiter les trajets à pied.",
+  "Les faits disponibles ne précisent pas les horaires d'ouverture des galeries, musées et lieux de culte : vérifiez-les sur place ou sur leurs supports avant de vous déplacer.",
+  "Pour un dîner simple, les pizzerias Boss Pizzeria, Mamma Mia et Pizza Religion, la dernière cuisant au feu de bois, sont de bons points de départ.",
+  "Pour la cuisine asiatique, Gamsa Korean BBQ et Chan Korean Cuisine pour la Corée, Spice Lounge et Tandoori Den Camberwell pour l'Inde, Little Thai Princess pour la Thaïlande.",
+  "Le Central Lawn et l'Oak Lawn se prêtent à une pause en plein air entre deux visites.",
+  "Si vous entrez dans la St Mark's Anglican Church ou dans l'Immaculate Conception Church, respectez le calme des lieux et les éventuels offices.",
+  "Gardez une place pour une glace à la Piccolina Gelateria, à intégrer en fin de journée.",
+  "Si vous aimez l'histoire des transports, le Melbourne Tram Museum complète bien une visite des parcs."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte près de trente lieux, parcs et jardins compris.",
+  "Organiser votre journée sur des horaires supposés : les faits ne les donnent pas, confirmez-les avant de partir.",
+  "Enchaîner les restaurants du même type : la ville offre grec, italien, asiatique et mexicain, profitez-en pour varier.",
+  "Ignorer le War Memorial et les lieux de culte, qui demandent une attitude respectueuse et un peu de temps."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Glenferrie, nous ne pouvons donc pas recommander une saison en nous appuyant sur eux. Avant de fixer vos dates, consultez les relevés d'un service météorologique officiel pour la région, puis adaptez le programme : les parcs et jardins se visitent mieux par temps sec.",
+ "un_jour": [
+  "Petit-déjeuner au Kupid Espresso, puis marche jusqu'au Rose Garden et au Sunken Garden.",
+  "Matinée au Central Lawn et à l'Oak Lawn, avec une halte au Hitchmough Grasslands Garden.",
+  "Déjeuner à Haiku, café japonais, ou à Little Thai Princess pour la cuisine thaïe.",
+  "Après-midi à la Gallery Elysium, puis détente au Grace Park ou au Anderson Park.",
+  "Dîner chez Mamma Mia, suivi d'une glace à la Piccolina Gelateria."
+ ],
+ "trois_jours": [
+  "jour 1 : parcours des jardins et parcs, du Rose Garden et du Sunken Garden au Central Lawn, Oak Lawn et Hitchmough Grasslands Garden, avec une pause au Kupid Espresso le matin et un dîner chez Boss Pizzeria.",
+  "jour 2 : galeries et patrimoine, avec la Gallery Elysium, la Tusk Gallery Camberwell et The Australian Guild of Realist Artists, puis le War Memorial, les deux églises St Mark's Anglican Church et Immaculate Conception Church et le Melbourne Tram Museum, avec déjeuner à Hall St. Provider.",
+  "jour 3 : parcs de quartier et cuisine, de Anderson Park, Belmont Park et Fairview Park à Wakefield Gardens, Beswicke Square et Read Gardens, avec dîner au Gamsa Korean BBQ ou à Spice Lounge et glace à la Piccolina Gelateria."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans les parcs et les jardins, goûter des cuisines variées et s'arrêter dans des galeries sans programme serré.",
+ "date": "2026-12-18T22:51:42Z",
+ "modele": "claude-haiku-5-5"
+}

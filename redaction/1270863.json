@@ -1,0 +1,30 @@
+{
+ "accroche": "Govardhan est une ville indienne d'environ 20 000 habitants. Les faits vérifiés dont nous disposons ne décrivent ni ses lieux, ni ses quartiers, ni son histoire, si bien que ce guide reste volontairement sobre.",
+ "pourquoi": [
+  "Les faits fournis ne permettent pas d'énoncer des raisons précises de s'y rendre ; une enquête sur place ou des sources locales permettraient de les identifier."
+ ],
+ "conseils": [
+  "Avant le départ, renseignez-vous auprès de sources locales à jour sur les transports, l'hébergement et les services disponibles, car aucune information pratique n'est disponible dans les faits vérifiés.",
+  "Dans une ville de taille moyenne comme celle-ci, il est prudent de vérifier à l'avance si les distributeurs, pharmacies et commerces dont vous aurez besoin sont accessibles.",
+  "Prévoyez de communiquer dans l'une des langues locales ou d'utiliser une application de traduction, les faits ne indiquant pas le niveau d'anglais ou de français couramment pratiqué.",
+  "Conservez sur vous les coordonnées de votre hébergement et un moyen de contact, au cas où vous auriez besoin d'aide pour vous orienter.",
+  "Respectez les usages religieux et locaux, en particulier dans les lieux de culte, en vous renseignant sur la tenue et le comportement attendus."
+ ],
+ "a_eviter": [
+  "Se rendre sur place sans avoir vérifié l'hébergement et les moyens de transport disponibles.",
+  "Compter sur des services spécifiques sans les avoir confirmés, faute d'informations fiables dans les faits vérifiés.",
+  "Se fier à des informations anciennes ou non sourcées pour organiser son itinéraire."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune donnée climatique pour Govardhan, il n'est donc pas possible de recommander une période précise. Consultez des sources météorologiques locales récentes avant de fixer vos dates.",
+ "un_jour": [
+  "Aucun lieu n'est mentionné dans les faits vérifiés : un programme d'une journée ne peut pas être proposé sans inventer des étapes."
+ ],
+ "trois_jours": [
+  "jour 1 : Aucun lieu documenté dans les faits vérifiés ; prévoir une journée d'installation et de repérage des transports.",
+  "jour 2 : Aucun lieu documenté dans les faits vérifiés ; réserver la journée à la découverte libre de la ville, à compléter selon des sources locales.",
+  "jour 3 : Aucun lieu documenté dans les faits vérifiés ; garder une marge pour les imprévus et le départ."
+ ],
+ "pour_qui": "Ce guide ne peut pas désigner de profil de voyageur précis, faute de faits suffisants sur la ville ; un voyageur autonome, prêt à préparer son séjour avec des sources locales, sera le mieux placé.",
+ "date": "2026-12-18T22:59:23Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,39 @@
+{
+ "accroche": "Gogri Jamālpur est une ville indienne d'environ 37 750 habitants, à taille humaine. Les informations vérifiées sur elle sont peu nombreuses, mais elles suffisent pour une escale tranquille, avec un parc et deux adresses où manger.",
+ "pourquoi": [
+  "La ville compte environ 37 750 habitants, ce qui permet de la découvrir à pied sans grande logistique.",
+  "Elle dispose d'un parc, nommé « field » dans les données disponibles, qui peut servir de pause dans la journée.",
+  "Deux restaurants sont recensés, Junction point et Food Branch, ce qui offre au moins deux options pour les repas.",
+  "Une visite courte et sans programme chargé convient à qui souhaite voir la vie d'une ville indienne de taille moyenne."
+ ],
+ "conseils": [
+  "Les données disponibles ne mentionnent qu'un seul lieu à visiter, le parc « field » : prévoyez donc un séjour court et ne vous fiez pas à une offre touristique étendue.",
+  "Les horaires d'ouverture du parc et des restaurants ne sont pas renseignés : vérifiez-les sur place avant de vous déplacer.",
+  "Junction point et Food Branch sont les deux adresses connues pour manger : si l'une est fermée au moment de votre passage, l'autre peut servir de repli.",
+  "Les prix pratiqués dans les restaurants ne sont pas connus d'après nos données : prévoyez de la monnaie et demandez le tarif avant de commander.",
+  "Renseignez-vous auprès de votre hébergement ou d'habitants sur les transports vers la ville, car leurs modalités ne sont pas documentées ici.",
+  "Dans une ville de cette taille, un guide local ou un chauffeur peut vous faire gagner du temps, notamment pour trouver les adresses non recensées.",
+  "Gardez à l'esprit que les informations de ce guide sont limitées : emportez une carte à jour ou une application de cartographie hors ligne."
+ ],
+ "a_eviter": [
+  "Prévoir une journée remplie de visites : les données ne recensent qu'un seul lieu à voir.",
+  "Se présenter dans les restaurants sans vérifier leurs horaires, qui ne sont pas connus ici.",
+  "Compter sur des paiements par carte sans vérification préalable, les modes de paiement n'étant pas documentés.",
+  "Arriver sans plan de repli pour la nuit ou les transports, faute d'informations vérifiées sur ces services."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une saison en se fondant sur des normales. Consultez des sources météorologiques pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Matinée : arrivée et installation, puis marche jusqu'au parc « field ».",
+  "Milieu de journée : pause et déjeuner à Junction point.",
+  "Après-midi : temps libre dans le parc ou balade dans les rues alentour.",
+  "Fin de journée : dîner à Food Branch."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, visite du parc « field » et repas à Junction point.",
+  "Jour 2 : aucun autre lieu n'est recensé dans les faits vérifiés ; prévoyez une journée libre pour explorer la ville à votre rythme, en demandant conseil sur place.",
+  "Jour 3 : déjeuner à Food Branch avant le départ, après un dernier passage au parc « field » si le temps le permet."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, qui apprécie les villes indiennes peu fréquentées et qui est prêt à se débrouiller sur place sans programme détaillé.",
+ "date": "2026-12-18T21:43:50Z",
+ "modele": "claude-haiku-5-5"
+}

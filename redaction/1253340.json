@@ -1,0 +1,43 @@
+{
+ "accroche": "Vayalār est un village indien d'environ 25 000 habitants, où le voyage se vit à l'échelle du quotidien, entre un jardin, un musée, quelques parcs et les cafés et tea stalls où la vie locale se déroule. C'est une halte qui se savoure lentement, loin des grands circuits.",
+ "pourquoi": [
+  "Un village de taille humaine, avec ses 25 000 habitants, qui permet de se déplacer simplement et d'observer la vie locale sans la foule des grandes villes.",
+  "Une offre de restauration étonnamment variée pour un village, des cafés et pâtisseries aux cuisines régionale, indienne et arabe, en passant par la pizza.",
+  "Des lieux de nature et de mémoire, du jardin Nakshathra Udyanam au mémorial Homage to freedom fighters of India.",
+  "Des prix nettement plus bas qu'en France : le niveau général est d'environ 30 % de celui de la France, selon les données disponibles."
+ ],
+ "conseils": [
+  "Commencez la journée par un café dans une tea stall ou à l'Indian Coffee House : c'est le moyen le plus simple de sentir le rythme du village.",
+  "Les adresses précises et les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place et demandez autour de vous, les habitants sauront vous orienter.",
+  "Pour la cuisine régionale, Vaishnavam et Hotel Malyalees font partie des adresses à considérer. Demandez le niveau de piment avant de commander si vous ne connaissez pas les plats.",
+  "La cantine Onion Food Court de la KSRTC et Cafe Pachila proposent barbecue, chicken et biryani : une option pour un repas plus copieux.",
+  "Pour une pause l'après-midi, Udaya Bakery et Le Bon Cakes & Delicacies sont des cafés pratiques pour se reposer entre deux visites.",
+  "Avec des prix proches de 30 % du niveau français, un budget modeste suffit, mais gardez de petites coupures et de la monnaie pour les échoppes.",
+  "Regroupez le jardin, le musée, le mini park et le mémorial sur une même demi-journée si le temps le permet, en privilégiant les matinées.",
+  "Emportez de l'eau, une protection solaire et un parapluie : les températures restent élevées toute l'année, et les pluies peuvent être soudaines.",
+  "Adoptez une tenue sobre et respectueuse, notamment pour visiter le musée et le mémorial.",
+  "Demandez toujours l'autorisation avant de photographier des personnes."
+ ],
+ "a_eviter": [
+  "Venir en juin ou juillet sans plan B : ce sont les mois les plus pluvieux, avec 475 mm en juin selon les normales, ce qui complique fortement les visites en plein air.",
+  "Compter sur des horaires fixes sans vérification : les informations d'ouverture ne sont pas disponibles ici, confirmez-les avant de vous déplacer.",
+  "Entasser les visites à midi, lorsque la chaleur est la plus forte, alors que les températures maximales avoisinent 28 à 31 °C presque toute l'année.",
+  "Commander sans demander les ingrédients ou le niveau d'épices, surtout dans les établissements proposant des plats régionaux."
+ ],
+ "quand_partir": "Les températures maximales restent assez stables, entre 27,5 °C et 31,3 °C selon les mois. Les mois les plus secs sont décembre, janvier et février, avec 16 à 46 mm de pluie, ce qui les rend particulièrement agréables pour marcher et visiter. De juin à octobre, les précipitations sont nettement plus abondantes, avec un pic de 475 mm en juin.",
+ "un_jour": [
+  "Café du matin à l'Indian Coffee House ou au Cafe Coffee Day.",
+  "Visite du jardin Nakshathra Udyanam, tôt le matin avant la chaleur.",
+  "Déjeuner à Vaishnavam ou à l'Hotel Everest.",
+  "Visite du Smriti bhawan puis du mémorial Homage to freedom fighters of India.",
+  "Fin de journée au Mini park, suivie d'un dîner à Cafe Pachila ou au Pocket Diner."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Nakshathra Udyanam, déjeuner au Shenoy's Hotel, après-midi de pause à l'Udaya Bakery.",
+  "jour 2 : visite du Smriti bhawan et du mémorial Homage to freedom fighters of India, déjeuner à l'Hotel Malyalees, dîner à l'Onion Food Court de la KSRTC.",
+  "jour 3 : matin au Mini park avec un petit-déjeuner au Prabhu Tea Stall, journée libre pour flâner dans le village, dîner au Mehr (cuisine arabe, barbecue) ou au Le Bon Cakes & Delicacies."
+ ],
+ "pour_qui": "Vayalār conviendra surtout au voyageur curieux de la vie quotidienne indienne, qui aime la cuisine locale, les découvertes hors des circuits touristiques et les budgets modérés.",
+ "date": "2026-12-09T21:49:26Z",
+ "modele": "claude-haiku-5-5"
+}

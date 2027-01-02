@@ -1,0 +1,43 @@
+{
+ "accroche": "Wufeng, ville d'environ 65 000 habitants, se découvre à un rythme posé, entre musées, parcs et sommets accessibles. Entre bubble tea, bols de nouilles et cuisines variées, c'est une étape agréable pour qui aime flâner.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 65 000 habitants, où l'on circule sans se presser.",
+  "Une belle variété de musées, du musée du séisme 九二一地震教育園區 au musée de la culture des champignons 台灣菇類文化館, en passant par le 臺灣印刷探索館 consacré à l'impression.",
+  "Des parcs et des sommets, comme le 阿罩霧山 et le 阿罩霧鳳山, pour alterner visites et promenades.",
+  "Une scène culinaire diversifiée, des cafés à bubble tea aux marmites de 臭臭鍋 en passant par la pizza et les pâtes.",
+  "Des lieux de culte et un site archéologique, comme la grotte 北溝故宮文物典藏山洞, qui donnent du relief à la visite."
+ ],
+ "conseils": [
+  "Regroupez vos visites par type : musées d'un côté, parcs et sommets de l'autre, pour éviter les allers-retours inutiles.",
+  "Vérifiez les horaires de chaque musée et lieu de culte avant de partir, puis planifiez les plus fragiles en début de journée.",
+  "Le 朝陽山下早餐車 est un bon point de départ pour une matinée dehors, avant la montée vers les sommets.",
+  "Notez le nom des lieux en caractères chinois : c'est le moyen le plus sûr de le montrer à un chauffeur ou à un passant.",
+  "Pour une pause sucrée, 茶湯會, 老賴茶棧 et 清心福全 proposent du bubble tea, idéal entre deux visites.",
+  "Le nom de 臭臭鍋 l'annonce : le bouillon a un parfum très marqué, à privilégier si vous aimez les saveurs fortes.",
+  "Les parcs 萊園, 本堂公園 et 泉水埤生態園區 se prêtent bien à une promenade en fin de journée.",
+  "Si vous voulez changer des plats locaux, 88Pasta, 幸福角落 et le 披薩工廠 offrent des alternatives italiennes."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville se savoure mieux sur deux ou trois jours.",
+  "Négliger les parcs et les sommets, qui se combinent facilement avec les visites culturelles.",
+  "Partir sans les noms en chinois des lieux, ce qui complique les demandes sur place.",
+  "Se limiter aux enseignes de restauration rapide, alors que la liste propose de nombreuses tables locales.",
+  "Oublier de vérifier les horaires avant de vous déplacer."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Wufeng. Consultez les prévisions récentes avant de fixer vos dates, et gardez en tête les musées comme solution de repli si le temps se dégrade.",
+ "un_jour": [
+  "Matin : petit-déjeuner au 朝陽山下早餐車.",
+  "Matinée : montée vers le 阿罩霧山 ou le 阿罩霧鳳山.",
+  "Midi : déjeuner à la 京都豚骨拉麵 ou chez 吉蜂蒸餃.",
+  "Après-midi : visite du 台灣菇類文化館 puis du 臺灣印刷探索館.",
+  "Fin de journée : promenade au 本堂公園, suivie d'une pause au 茶湯會."
+ ],
+ "trois_jours": [
+  "jour 1 : journée des musées, avec le 九二一地震教育園區, le 臺灣印刷探索館, le 台灣菇類文化館, le 林獻堂文物紀念館 et le 亞洲大學附屬現代美術館.",
+  "jour 2 : journée nature, avec le 望峰公園, le 萊園, le 泉水埤生態園區, puis le 阿罩霧山 ou le 阿罩霧鳳山, et le dîner au 五路鍋聖.",
+  "jour 3 : journée patrimoine et lieux de culte, avec la 北溝故宮文物典藏山洞, le 新厝半月池, le 阿罩霧福德祠, le 霧峰南天宮 et la galerie 藝術廈門博覽會釆釆畫廊, avant un dîner au 大呼過癮臭臭鍋."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner musées, parcs et petites tables locales, et préfère une ville à taille humaine aux grandes destinations.",
+ "date": "2026-12-18T21:02:51Z",
+ "modele": "claude-haiku-5-5"
+}

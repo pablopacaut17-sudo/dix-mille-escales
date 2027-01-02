@@ -1,0 +1,41 @@
+{
+ "accroche": "Goya est en réalité une station du métro de Madrid, desservie par les lignes 2 et 4, et non une ville : ce guide s'intéresse donc à ce qu'on peut faire autour de cette station. Mise en service en 1924, elle donne accès à une série de musées et à des tables aux cuisines très variées.",
+ "pourquoi": [
+  "La station est un point d'accès simple à plusieurs musées, dont le Museo Nacional Centro de Arte Reina Sofía, le Museo Thyssen-Bornemisza et le Museo Sorolla.",
+  "Son histoire ferroviaire est ancienne : la première section de la ligne 2 a ouvert le 14 juin 1924, entre Sol et Ventas, et la ligne 4 a rejoint la station le 23 mars 1944.",
+  "Les amateurs de musées trouveront une offre très diverse, du Museo de Cera au Museo Nacional de Ciencias Naturales, en passant par le Museo del Romanticismo.",
+  "La restauration couvre des registres très différents, des tapas et cuisine régionale aux cuisines japonaise, mexicaine, chinoise ou argentine.",
+  "Les prix sont, d'après l'indice fourni, inférieurs d'environ 16 % à ceux de la France (0,843)."
+ ],
+ "conseils": [
+  "Goya étant une station de correspondance, vérifiez avant de partir quelle ligne vous mène le plus directement à votre premier musée, la ligne 2 et la ligne 4 n'ayant pas les mêmes directions.",
+  "Les lignes 2 et 4 se partagent la station : après Goya, la moitié des rames de la ligne 2 part vers Ventas et l'autre vers Diego de León, ce qui compte si vous changez de quartier.",
+  "Regroupez vos visites par thème : les grands musées d'art (Reina Sofía, Thyssen, Sorolla) se visitent plus facilement en une demi-journée qu'en les étalant sur plusieurs jours.",
+  "Pour un déjeuner rapide entre deux musées, les cafés et les adresses de brunch comme EL GUiRi, Brunch & Sweets ou Toma Cafe Olavide sont des options simples.",
+  "Si vous voulez goûter la cuisine locale, Malpica et Orio sont tous deux classés en cuisine régionale, et Museo del Jamón propose de la charcuterie espagnole.",
+  "Avec un budget serré, comptez sur la moindre cherté générale : l'indice de prix est sous celui de la France, mais les tarifs précis des musées et des tables ne figurent pas dans les données et sont à vérifier sur place.",
+  "Le Museo de Cera et la Casa Museo del Ratón Pérez sont des visites plus légères, adaptées aux enfants ou à une pause dans un programme chargé.",
+  "Pour les amateurs d'histoire urbaine, Andén Cero - Estación de Chamberí et le Museo de Historia de Madrid offrent un contrepoint pertinent aux musées d'art."
+ ],
+ "a_eviter": [
+  "Confondre Goya avec une ville : la station ne couvre pas un territoire urbain autonome, et vos visites seront centrées sur Madrid.",
+  "Passer à côté des correspondances : Goya est un nœud entre les lignes 2 et 4, et il est facile de prendre la mauvaise rame dans la direction opposée.",
+  "Prévoir un programme de plein air en plein été : les normales de juillet et août dépassent 34 °C de températures maximales moyennes, avec très peu de pluie.",
+  "Réserver toute sa journée à un seul musée : la densité de l'offre permet de mieux répartir ses visites, et les horaires précis ne figurent pas dans les données."
+ ],
+ "quand_partir": "Les mois les plus agréables, d'après les normales fournies, sont avril, mai et octobre, avec des maximales entre 19,8 °C et 24,6 °C. Juillet et août sont très chauds (34,7 °C et 34,6 °C en moyenne) mais très secs, avec 2 et 6 mm de pluie. Mars est le mois le plus arrosé (103 mm sur 12 jours de pluie), suivi de septembre (77 mm).",
+ "un_jour": [
+  "Commencer par la station Goya (lignes 2 et 4) pour rejoindre le premier musée de votre choix.",
+  "Visiter le Museo Nacional Centro de Arte Reina Sofía, puis le Museo Thyssen-Bornemisza pour compléter la matinée avec l'art moderne et les collections permanentes.",
+  "Déjeuner à Malpica ou Orio, deux adresses de cuisine régionale, ou chez Chez Madrid pour une cuisine européenne.",
+  "Terminer l'après-midi au Museo Sorolla ou au Museo del Romanticismo, plus calmes que les grands musées d'art."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte de la station et des musées d'art. Matinée au Museo Nacional Centro de Arte Reina Sofía, déjeuner chez Malpica, après-midi au Museo Thyssen-Bornemisza. Dîner chez Tierra Burrito Bar ou Tiki Taco selon l'envie.",
+  "jour 2 : Histoire et sciences. Visite du Museo de Historia de Madrid, puis du Museo Nacional de Ciencias Naturales. Pause au café Toma Cafe Olavide ou chez Pastelería América - dos, avant le Museo del Romanticismo en fin de journée.",
+  "jour 3 : Musées thématiques et détente. Matinée au Museo de Cera ou à la Casa Museo del Ratón Pérez, puis Museo ABC ou Espacio Fundación Telefónica. Déjeuner au Museo del Jamón, dîner au Patio de Leones ou à Bardbudo, avant de quitter la station Goya."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux amateurs de musées et d'histoire, qui apprécieront la densité de l'offre culturelle et la variété des tables autour de la station.",
+ "date": "2026-12-09T17:30:53Z",
+ "modele": "claude-haiku-5-5"
+}

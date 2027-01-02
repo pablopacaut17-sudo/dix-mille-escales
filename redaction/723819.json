@@ -1,0 +1,42 @@
+{
+ "accroche": "Ville slovaque de 82 927 habitants, Prešov réunit en un même parcours des musées, cinq galeries, un planétarium et une large palette d'adresses pour manger. C'est une étape qui se prête bien à une visite menée à votre rythme.",
+ "pourquoi": [
+  "Les amateurs de musées trouveront un ensemble assez dense, avec le Krajské múzeum Prešov, la Hasičská expozícia, le Múzeum vín et la synagogue orthodoxe.",
+  "Les galeries sont nombreuses : la Krajská galéria, l'Exteriérová galéria historického Prešova, la Mestská galéria Carraffka, la Galéria Átrium et la Galéria Kýchanie mozgu.",
+  "Les curieux du ciel peuvent visiter la Krajská hvezdáreň a planetárium v Prešove.",
+  "La cuisine est variée, entre pizzerias, cuisine italienne, américaine, asiatique, vietnamienne, indienne, régionale et plusieurs cafés.",
+  "L'Ekopark Holá Hora offre un espace de jardin pour une pause au vert entre deux visites."
+ ],
+ "conseils": [
+  "Le Krajské múzeum Prešov et la Hasičská expozícia font partie du même musée régional : vous pouvez donc les enchaîner sans repartir.",
+  "La galerie extérieure consacrée au Prešov historique se découvre à ciel ouvert, en marchant, ce qui en fait une bonne mise en bouche avant les espaces intérieurs.",
+  "Le Wave se présente comme un centre de culture indépendante et sert aussi bien le petit-déjeuner que les burgers, ce qui en fait une adresse pratique pour un repas dans la journée.",
+  "Pour un café avec un dessert, M-Caffé propose aussi du brunch, tandis que SAINT Coffee et Starbucks figurent également parmi les adresses recensées.",
+  "Si vous cherchez une cuisine locale, Sabaraca III et AL Dente proposent de la cuisine régionale à côté des pizzas.",
+  "Diktator Prešov est la plus polyvalente de la liste, avec pizzas, cuisine régionale, européenne, grillades et desserts : pratique si vos compagnons ont des goûts différents.",
+  "Soupculture est spécialisé dans les soupes et les bols, une option légère pour le déjeuner.",
+  "Pour l'Ekopark Holá Hora, prévoyez une tenue adaptée à la météo du jour, puisqu'il s'agit d'un espace extérieur."
+ ],
+ "a_eviter": [
+  "Ne vous fiez pas aveuglément aux libellés : la synagogue orthodoxe est indiquée à la fois comme musée et comme filiale d'une autre institution. Vérifiez sur place ce qui est réellement ouvert au public.",
+  "Ne partez pas sans avoir vérifié les horaires des musées, de la galerie et du planétarium : les informations disponibles ne les précisent pas.",
+  "Ne traitez pas les galeries comme un bloc unique : chacune a son identité propre, de la galerie en plein air à la Galéria Kýchanie mozgu, et mérite d'être regardée séparément.",
+  "Ne réduisez pas votre séjour à la restauration rapide : la liste comprend aussi des tables régionales, asiatiques et indiennes qui valent le détour."
+ ],
+ "quand_partir": "Les faits transmis ne contiennent pas de normales climatiques pour Prešov, donc aucune saison ne peut être recommandée ici en toute fiabilité. Avant de fixer vos dates, consultez des données météo récentes, en particulier si votre programme inclut l'Ekopark Holá Hora, qui se visite en extérieur.",
+ "un_jour": [
+  "Matin : visite du Krajské múzeum Prešov, puis de la Hasičská expozícia, qui fait partie du même musée régional.",
+  "Midi : déjeuner au Wave, centre de culture indépendante, ou chez Sabaraca III pour la cuisine régionale.",
+  "Après-midi : découverte des galeries, notamment la Krajská galéria et l'Exteriérová galéria historického Prešova.",
+  "Fin d'après-midi : séance à la Krajská hvezdáreň a planetárium, ou pause à l'Ekopark Holá Hora.",
+  "Soirée : dîner à Diktator Prešov ou au Steakhouse PRESHOW."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Krajské múzeum Prešov, Hasičská expozícia, Múzeum vín et la synagogue orthodoxe, en vérifiant au préalable son statut. Dîner chez AL Dente ou Fan Fan Tulipán Bar & Pizza.",
+  "Jour 2 : galeries. Krajská galéria, Exteriérová galéria historického Prešova, Mestská galéria Carraffka, Galéria Átrium et Galéria Kýchanie mozgu. Pause café chez SAINT Coffee ou M-Caffé, dîner chez Ciao! Prešov ou D'Angelo.",
+  "Jour 3 : nature et sciences. Ekopark Holá Hora dans la matinée, Krajská hvezdáreň a planetárium l'après-midi, puis dîner au NOZU bistro & coffee ou au PÂTÉ Asian Cuisine."
+ ],
+ "pour_qui": "Prešov conviendra surtout aux voyageurs curieux de musées et de galeries, qui aiment composer leur visite au fil des découvertes et sans programme trop chargé.",
+ "date": "2026-12-18T20:50:34Z",
+ "modele": "claude-haiku-5-5"
+}

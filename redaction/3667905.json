@@ -1,0 +1,42 @@
+{
+ "accroche": "Soacha compte plus de 650 000 habitants et s'étend sur des collines bordées de parcs, d'alamedas et de belvédères. C'est une ville à découvrir à pied, en prenant le temps de monter vers les points de vue.",
+ "pourquoi": [
+  "La ville offre une grande densité d'espaces verts, des parcs comme Parque Tierra Negra, Parque Logroño ou Parque Bosques del Portal, et de nombreuses alamedas.",
+  "Plusieurs sommets et belvédères, comme Santo Domingo, Las Cruces ou le Mirador Sierra Morena, permettent de dominer la ville.",
+  "La Réserve naturelle Humedal Tibanica offre un cadre plus sauvage, loin de l'agitation urbaine.",
+  "Les mémoriaux, comme celui consacré à Luis Carlos Galán Sarmiento ou à Simón Bolívar, invitent à s'arrêter sur l'histoire locale.",
+  "L'offre de restauration est variée, entre cafés, grillades, pizzerias et bars, ce qui permet de tester des adresses très simples."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer d'un espace vert à l'autre en journée, en laissant le temps de la marche, car les parcs et les sommets sont souvent espacés.",
+  "Commencez votre visite par les parcs les plus centraux, puis montez vers les sommets pour profiter de la lumière de l'après-midi sur la ville.",
+  "Renseignez-vous sur les horaires d'accès des réserves et des belvédères avant de partir, car ces informations ne figurent pas dans nos données.",
+  "Pour le café du matin, la Panaderia Okapi et Flor de liz sont deux options simples pour commencer la journée.",
+  "Pour un repas copieux à midi, El Corrientazo est une adresse pratique, alors que les amateurs de poulet pourront comparer El Rico Broaster, Parrilla Broaster et Popeyes.",
+  "Les bars comme La Rana Tolimense, La Tiendita ou Tu Cantina conviennent pour une soirée sans programme figé.",
+  "Pour les sommets et les espaces naturels, emportez de l'eau et des vêtements adaptés, et évitez de vous y attarder tard dans la journée.",
+  "Gardez à l'esprit les règles de prudence habituelles dans une grande agglomération : restez attentif à vos affaires et privilégiez les trajets en journée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les parcs, les sommets et la réserve demandent plusieurs heures de déplacement.",
+  "Partir pour les sommets sans prévoir de quoi boire et se protéger, car ces lieux sont exposés et éloignés des commerces.",
+  "Se fier uniquement à ce guide pour les horaires et les accès : ces informations ne sont pas vérifiées ici et peuvent changer.",
+  "Arriver tard dans un espace naturel ou sur un belvédère, puisque la visibilité et la lumière baissent en fin de journée.",
+  "Ne choisir que des restaurations rapides : les cafés et les adresses de quartier comme El Buen Gusto offrent une autre facette de la ville."
+ ],
+ "quand_partir": "Les données dont nous disposons ne comprennent pas de normales climatiques pour Soacha, il est donc impossible de recommander une saison précise sans l'inventer. Avant de partir, consultez les prévisions locales, en particulier si vous projetez de monter vers les sommets et les belvédères, plus exposés aux conditions météo.",
+ "un_jour": [
+  "Petit-déjeuner à la Panaderia Okapi, puis promenade au Parque Tierra Negra.",
+  "Route vers la Réserve naturelle Humedal Tibanica, à explorer à votre rythme.",
+  "Déjeuner à El Corrientazo, puis montée vers le Mirador Sierra Morena pour la vue sur la ville.",
+  "Fin de journée au Parque Logroño, puis verre dans un bar comme La Tiendita."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Parque Tierra Negra et à la Alameda Hortalizas, déjeuner à El Corrientazo, après-midi au Parque Bosques del Portal, soirée à Tu Cantina.",
+  "jour 2 : visite de la Réserve naturelle Humedal Tibanica le matin, puis montée vers les sommets Santo Domingo et Las Cruces l'après-midi, avec une pause à Gelados Coffee.",
+  "jour 3 : découverte des mémoriaux, dont celui consacré à Luis Carlos Galán Sarmiento et à Simón Bolívar, puis belvédère Mirador Sierra Morena, et dernier repas à Parrilla Broaster."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier, qui aime marcher dans les parcs, monter vers les points de vue et tester des cafés et des adresses simples sans chercher le tourisme classique.",
+ "date": "2026-12-18T20:09:36Z",
+ "modele": "claude-haiku-5-5"
+}

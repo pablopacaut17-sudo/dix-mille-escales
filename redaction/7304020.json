@@ -1,0 +1,43 @@
+{
+ "accroche": "Fenghuang se découvre à pied, entre ses portes de ville, ses ruelles et ses ponts qui enjambent la rivière. Ses sites portent la trace de l'écrivain Shen Congwen, dont la maison, la tombe et le nom reviennent à chaque coin de la vieille ville.",
+ "pourquoi": [
+  "La vieille ville se parcourt entièrement à pied, en passant par ses portes historiques, dont la porte nord (北门), la porte est (东门), la porte ouest (西门) et la porte Nanhua (南华门).",
+  "La maison de Shen Congwen (沈从文故居) et sa tombe (沈从文墓) offrent un lien direct avec la figure littéraire la plus associée à la ville.",
+  "Les édifices religieux et de clan, comme le Temple des Ancêtres du clan Yang, le temple Wanshou (万寿宫) ou le temple de la Reine du Ciel (天后宫), donnent un aperçu de la vie communautaire passée.",
+  "Le pont arc-en-ciel (虹桥) et les pierres de passage (跳岩) sur la rivière composent des points de vue et des haltes agréables au fil de la promenade.",
+  "Le parc de la montagne Nanhua (南华山公园) permet de sortir de la ville ancienne pour une pause plus calme."
+ ],
+ "conseils": [
+  "Commencez par les portes de la ville (北门, 东门, 西门, 南华门) : elles servent de repères naturels pour organiser votre parcours et revenir sur vos pas.",
+  "Réservez la matinée pour les sites les plus visités afin d'en profiter avant la foule, et gardez la fin de journée pour flâner au bord de l'eau.",
+  "Le pont 虹桥 et les pierres 跳岩 se regardent aussi bien de la rive que de l'eau ; prenez le temps de comparer les deux points de vue.",
+  "La maison de Shen Congwen et sa tombe se combinent facilement dans une même demi-journée, en suivant une logique de lecture de l'écrivain.",
+  "Le temple Yang et les autres édifices de clan se visitent en silence : ce sont des lieux de culte ou de mémoire familiale, à respecter.",
+  "Pour un repas simple, les cafés et adresses listés (砚咖啡, Soul Café, Gong Cha) conviennent bien à une pause entre deux visites.",
+  "Pour un plat local, le restaurant 镇竿黄牛肉粉馆, spécialisé dans les nouilles de riz au bœuf, est l'adresse à privilégier plutôt que les enseignes de chaîne.",
+  "Gardez de la monnaie et vérifiez à l'avance vos modes de paiement, car les petites échoppes et les cafés de rue peuvent ne pas accepter toutes les cartes."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la vieille ville et ses sites demandent du temps, surtout si vous voulez vous arrêter au bord de l'eau.",
+  "Ne voir la ville qu'à travers ses enseignes de chaîne (KFC, McDonald's, Mixue, Luckin) : elles sont présentes, mais elles ne vous donneront pas l'atmosphère locale.",
+  "Négliger les portes de la ville et passer directement d'un site à l'autre sans repérer l'organisation des rues, ce qui fait perdre du temps.",
+  "Traiter les temples et les lieux de mémoire comme de simples décors : beaucoup sont encore des lieux de culte ou de recueillement.",
+  "Arriver sans plan pour le retour : repérez à l'avance le point de rendez-vous (集合地点) et le chemin de sortie de la vieille ville."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Fenghuang, il n'est donc pas possible de recommander une saison à partir de ces seules données. Consultez des sources météorologiques fiables pour la période envisagée avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : entrée par la porte nord (北门) et visite de la maison de Shen Congwen (沈从文故居).",
+  "Milieu de matinée : détour par le Temple des Ancêtres du clan Yang et le temple Wanshou (万寿宫).",
+  "Midi : pause au restaurant 镇竿黄牛肉粉馆 ou dans un café comme 砚咖啡.",
+  "Après-midi : promenade jusqu'au pont 虹桥, puis aux pierres 跳岩 pour les vues sur la rivière.",
+  "Fin de journée : retour par la porte ouest (西门) ou la porte Nanhua (南华门), en passant par la tombe de Shen Congwen (沈从文墓) si l'horaire le permet."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des portes de la ville (北门, 东门, 西门, 南华门), du Temple des Ancêtres du clan Yang et du temple 天后宫, avec une pause au café Soul Café.",
+  "jour 2 : visite de la maison de Shen Congwen, de sa tombe, de la maison Xiong Xiling (熊希龄故居) et de la maison Qiu San Xing, puis promenade le long de la rivière jusqu'au pont 虹桥 et aux pierres 跳岩.",
+  "jour 3 : matinée au parc de la montagne Nanhua (南华山公园), retour vers le centre pour le musée de la vieille ville (古城博物馆) et le Wenhua Square (文化广场), et repas au restaurant 镇竿黄牛肉粉馆 avant le départ."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime marcher sans itinéraire rigide, s'intéresse à la littérature et à l'histoire locale, et apprécie les petites rues et les points de vue sur l'eau.",
+ "date": "2026-12-18T20:14:08Z",
+ "modele": "claude-haiku-5-5"
+}

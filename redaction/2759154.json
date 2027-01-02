@@ -1,0 +1,44 @@
+{
+ "accroche": "Bergen, commune des Pays-Bas d'environ 30 000 habitants, se découvre à pied entre musées, jardins et belvédères. Ses mémoriaux et ses réserves naturelles donnent à la visite une profondeur qu'on n'attend pas forcément d'une localité de cette taille.",
+ "pourquoi": [
+  "Le Museum Kranenburgh et le Het Sterkenhuis offrent deux musées à taille humaine, faciles à intégrer à une journée.",
+  "Plusieurs mémoriaux nominatifs, comme ceux de Bertha Reif-Strakosch, Moriz Reif ou Simon Trijtel, donnent à la visite une dimension personnelle et mémorielle.",
+  "Le Hertenkamp Bergen, zoo, et le Landje van Pietje, réserve naturelle, permettent de combiner nature et sorties simples.",
+  "Le Het Oude Hof, château entouré de son landgoed, invite à flâner dans un parc sans programme trop serré.",
+  "Les jardins comme De Karperton ou la Kruidenwerkplaats Herzeloyde se prêtent aux promenades calmes."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et adresses ne figurent pas dans mes sources : vérifiez-les avant de partir, en particulier pour le zoo et les musées.",
+  "Regroupez les lieux de nature, comme le Landje van Pietje, le Het Nieuwe Land van Stam et le Landgoed Het Oude Hof, sur une même demi-journée pour limiter les allers-retours.",
+  "Pour une pause entre deux visites, le Roos Tearoom propose cafés, tea et cakes, un choix simple et agréable.",
+  "Le IJspaleis Bergen, glacier, convient bien à une pause gourmande en fin de promenade.",
+  "Pour dîner, les styles varient : grillades chez Loetje, sushis chez Lady Papa, cuisine régionale et pancakes chez Duinvermaak.",
+  "Ruïnekerk Bergen et la Petrus en Pauluskerk peuvent se visiter dans la même balade, puisqu'elles sont toutes deux dans la liste des lieux à voir.",
+  "Prévoyez des chaussures confortables : beaucoup de sites sont des jardins, réserves ou belvédères qui se parcourent à pied.",
+  "Le pont Koedijkervlotbrug peut s'ajouter à une balade à pied sans demander de détour important.",
+  "Si vous tenez à un restaurant en particulier, renseignez-vous sur ses disponibilités avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires et tarifs des musées et du zoo, qui ne sont pas indiqués dans mes sources.",
+  "Vouloir tout voir en une seule journée : mieux vaut choisir deux ou trois thèmes, nature, mémoire ou musées, et les approfondir.",
+  "Traverser les mémoriaux trop rapidement : ils constituent la part la plus personnelle de la visite et méritent qu'on s'y arrête.",
+  "Supposer qu'une table sera disponible sans réservation ou sans vérification préalable.",
+  "Négliger les jardins et réserves, qui offrent les moments les plus calmes de la visite."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez les moyennes mensuelles d'une source météorologique fiable avant de fixer vos dates, en vous demandant si vous préférez les jardins et les promenades en extérieur ou les visites d'intérieur comme les musées.",
+ "un_jour": [
+  "Matin : visite du Museum Kranenburgh, puis du Het Sterkenhuis.",
+  "Midi : pause au Roos Tearoom ou déjeuner chez Duinvermaak.",
+  "Après-midi : promenade au Het Oude Hof et dans son landgoed, puis visite de la Ruïnekerk Bergen.",
+  "Fin d'après-midi : arrêt au belvédère De Fuik.",
+  "Soir : dîner chez Loetje ou Lady Papa, selon votre envie."
+ ],
+ "trois_jours": [
+  "jour 1 : Bergen centre, avec le Museum Kranenburgh, le Het Sterkenhuis, la Petrus en Pauluskerk et la Ruïnekerk Bergen, puis dîner au Restaurant Cunst ou au The Bourbon Room.",
+  "jour 2 : journée nature, avec le Hertenkamp Bergen, le Landje van Pietje, le Het Nieuwe Land van Stam et le Voedselbos De Groene Oase, complétée par une halte au Roos Tearoom.",
+  "jour 3 : mémoire et paysages, avec les mémoriaux de Bertha Reif-Strakosch, Moriz Reif, Heintje Trijtel-Melkman, Simon Trijtel et Vincent Weijand, le Russenmonument, le belvédère Schoorlse Nok, puis une pause glacée au IJspaleis Bergen."
+ ],
+ "pour_qui": "Le voyageur curieux de mémoire et de nature tranquille, qui préfère flâner entre musées, jardins et belvédères plutôt que suivre un programme serré.",
+ "date": "2026-12-18T22:08:48Z",
+ "modele": "claude-haiku-5-5"
+}

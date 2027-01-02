@@ -1,0 +1,43 @@
+{
+ "accroche": "Kinel, ville de l'oblast de Samara, doit son développement au chemin de fer : sa gare a été construite en 1877 et la ville est devenue un carrefour ferroviaire en 1888. Entre parcs au bord de lacs, mémoriaux et cafés, elle se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Une histoire liée au rail : la gare date de 1877, et le statut de carrefour ferroviaire remonte à 1888.",
+  "Des espaces verts au bord de l'eau, comme le parc sur le lac Krymskoye et le square du lac Ladnoye.",
+  "Une concentration de mémoriaux, consacrés à la Seconde Guerre mondiale et à Lénine, qui racontent l'histoire soviétique de la ville.",
+  "Une vie de café accessible : selon l'indice fourni, les prix se situent à environ 46 % du niveau français.",
+  "Une ville à taille humaine, qui comptait 35 321 habitants en 2017."
+ ],
+ "conseils": [
+  "Installez-vous près de la gare pour rayonner dans la ville, puisque c'est un point d'ancrage historique. Les données ne détaillent pas les transports locaux, renseignez-vous sur place avant de partir.",
+  "Les noms des sites et des établissements sont en cyrillique : notez-les en russe pour les retrouver facilement sur une carte ou auprès des habitants.",
+  "Kinel est le centre administratif du raïon : vous y trouverez les services de la région, utiles pour les démarches administratives.",
+  "Les mémoriaux se situent dans toute la ville ; prévoyez de les relier à pied dans une même promenade plutôt que de les visiter isolément.",
+  "Les parcs sont les lieux les plus agréables en belle saison. Le Parc de la Victoire et le Parc pour enfants peuvent constituer une pause en fin de journée.",
+  "Les horaires d'ouverture des cafés et bars ne figurent pas dans les données : vérifiez-les sur place, surtout en soirée.",
+  "Le budget se prête bien à une découverte gourmande : comptez sur des prix globalement plus bas qu'en France pour les repas et les boissons.",
+  "Le site appelé « Заброшка » désigne un bâtiment abandonné. Si vous le visitez, restez prudent et évitez les structures instables."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement chaud : en janvier, la température maximale moyenne atteint -9,7 °C.",
+  "Visiter le site abandonné sans précaution, en s'exposant à des structures dégradées.",
+  "Attendre une offre touristique très dense : la liste de sites fournie est centrée sur les parcs et les mémoriaux.",
+  "Négliger les parcs en été : juin, juillet et août sont les mois les plus chauds, avec des maximales moyennes entre 25 et 28 °C.",
+  "Oublier de noter les noms en russe, qui sont la seule référence disponible pour plusieurs lieux."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maximales moyennes d'environ 27 à 28 °C, idéaux pour les parcs et les lacs. Mai et septembre offrent des températures plus douces, autour de 20 °C. Juin est le mois le plus arrosé, avec 54 mm de pluie en moyenne, alors que février est le plus sec avec 31 mm.",
+ "un_jour": [
+  "Matin : promenade dans le parc sur le lac Krymskoye, puis découverte du square du lac Ladnoye.",
+  "Late morning : visite des mémoriaux consacrés aux soldats tombés pendant la Grande Guerre patriotique, notamment le « Памятник воинам ВОВ » et l'« Аллея памяти ».",
+  "Midi : pause déjeuner au café Polina ou au café Kokos.",
+  "Après-midi : détour par le Parc de la Victoire et le square Lénine, puis le mémorial « В. И. Ленину ».",
+  "Soir : verre au Bar Zigzag ou à la Hmelnaya Bochka, pour clore la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée par le train et découverte du centre, avec la gare, le monument à Lénine et le square Lénine, puis dîner au café La Strada.",
+  "Jour 2 : journée dans les parcs, du parc sur le lac Krymskoye au Parc de la Victoire, en passant par le Parc pour enfants, avec une pause au café Alye Parusa.",
+  "Jour 3 : tour des mémoriaux, dont le « Паровоз Л № 1521 », la « Памятная доска » et le « Здание памятное », puis fin de séjour au restaurant Mercury ou au bar Alkobar."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire ferroviaire et soviétique, qui apprécie les petites villes calmes, les promenades dans les parcs et la découverte des cafés locaux.",
+ "date": "2026-12-09T16:21:02Z",
+ "modele": "claude-haiku-5-5"
+}

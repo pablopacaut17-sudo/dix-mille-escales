@@ -1,0 +1,42 @@
+{
+ "accroche": "Aga est une ville égyptienne d'environ 47 000 habitants, où la vie suit le rythme du climat : chaleur écrasante en été, air beaucoup plus doux en hiver. Les informations disponibles sont sobres, mais elles suffisent à préparer un séjour simple, bien organisé et peu coûteux.",
+ "pourquoi": [
+  "Aga est une ville à taille humaine, avec environ 47 000 habitants, qui offre un cadre de séjour plus calme qu'une grande agglomération.",
+  "Les adresses de restauration citées, comme ابو احمد للمشويات والمندي, proposent des grillades et du mandi, deux spécialités qui disent beaucoup de la table locale.",
+  "Le niveau des prix est d'environ un cinquième de celui de la France, ce qui rend le séjour très accessible.",
+  "De mars à avril et d'octobre à décembre, les températures maximales restent modérées et les pluies sont faibles, ce qui permet de marcher dans la journée.",
+  "Le climat est très sec de mai à septembre, avec presque aucune pluie, ce qui rend le temps prévisible."
+ ],
+ "conseils": [
+  "Les fiches disponibles sur Aga restent limitées : vérifiez horaires et adresses des restaurants avant de vous déplacer, car ces données peuvent changer.",
+  "Les noms des établissements sont donnés en arabe ; montrez-les écrits en arabe à un taxi ou à un passant pour vous faire guider.",
+  "Prévoyez un budget de repas modeste, car les prix pratiqués sont environ cinq fois inférieurs à ceux de la France.",
+  "De mai à septembre, sortez tôt le matin ou en fin de journée, quand les maximales dépassent 33 °C et atteignent 38 °C en juillet.",
+  "Emportez de l'eau, un chapeau et des lunettes de soleil pour les déplacements en plein air.",
+  "Comptez sur de légères averses possibles de novembre à avril, avec 7 à 14 mm par mois : un imperméable léger suffit.",
+  "Adoptez une tenue couvrante et sobre, qui sera mieux accueillie dans une ville de cette taille.",
+  "Gardez une part de souplesse dans votre programme, car les fiches ne citent pas de monuments : ajoutez vos visites après vérification sur place."
+ ],
+ "a_eviter": [
+  "Sortir en plein après-midi pendant l'été, alors que les maximales moyennes de juin à septembre sont comprises entre 35 et 38 °C.",
+  "Partir sans plan pour les repas, car seuls quatre restaurants figurent dans les informations disponibles.",
+  "Se fier à des horaires ou à des adresses sans les vérifier sur place.",
+  "Prévoir un séjour uniquement autour des repas : sans autres repères, l'organisation de la journée demande de l'anticipation."
+ ],
+ "quand_partir": "Les mois les plus confortables sont mars-avril et octobre-novembre, avec des maximales entre 25 et 31 °C et peu de pluie. De décembre à février, les températures maximales restent entre 19 et 21 °C, idéales pour marcher. De mai à septembre, la chaleur dépasse 33 °C et il ne pleut presque pas, ce qui impose de organiser ses sorties tôt le matin ou en soirée.",
+ "un_jour": [
+  "Matin, tôt : promenade à pied dans la ville, avant que la chaleur ne s'installe.",
+  "Midi : déjeuner au restaurant ابو احمد للمشويات والمندي (Abu Ahmad), pour ses grillades et son mandi.",
+  "Après-midi : pause à l'ombre pendant les heures les plus chaudes, surtout de juin à septembre.",
+  "Fin d'après-midi : retour vers le restaurant ميدان المحطة (Midan al-Mahatta), dans un cadre plus animé.",
+  "Soir : dîner au restaurant الفخراني (Al-Fakhrani) ou au restaurant البغل (Al-Baghl)."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et promenade à pied en fin de journée, puis dîner au restaurant البغل (Al-Baghl).",
+  "Jour 2 : sorties tôt le matin, déjeuner au restaurant ابو احمد للمشويات والمندي (Abu Ahmad), pause à l'ombre l'après-midi.",
+  "Jour 3 : matinée libre pour vos propres visites, dîner au restaurant الفخراني (Al-Fakhrani) avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne égyptienne, qui apprécie les tables simples, un rythme calme et qui accepte de préparer lui-même son programme.",
+ "date": "2026-12-09T14:25:35Z",
+ "modele": "claude-haiku-5-5"
+}

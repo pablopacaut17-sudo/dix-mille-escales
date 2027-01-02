@@ -1,0 +1,42 @@
+{
+ "accroche": "Yuzhnyy est une petite ville russe d'environ 19 500 habitants, où l'on peut combiner un lieu de mémoire, un jardin botanique et une réserve naturelle. Le séjour se prête à une découverte calme, loin des circuits habituels.",
+ "pourquoi": [
+  "Le Mémorial aux personnes mortes dans les guerres locales rend hommage à une mémoire collective encore présente dans la ville.",
+  "Le Jardin botanique offre un espace de promenade végétal, adapté à une visite tranquille.",
+  "La Réserve naturelle du Jardin botanique sud-sibérien de l'Université d'État de l'Altaï prolonge la visite vers un cadre plus sauvage et scientifique.",
+  "Avec une population d'environ 19 500 habitants, la ville se parcourt sans effort et laisse le temps de la flânerie.",
+  "Les adresses de restauration rapide, dont une pizzeria à l'italienne et des kebabs, permettent de se restaurer simplement entre deux visites."
+ ],
+ "conseils": [
+  "Les informations disponibles sur la ville sont limitées : vérifiez les horaires, les tarifs et les conditions d'accès des lieux avant de partir, car ils ne figurent pas dans les données de ce guide.",
+  "Prévoyez de regrouper les visites du Mémorial et du Jardin botanique sur une même demi-journée, puisqu'ils se situent dans une ville de taille modeste.",
+  "Pour la réserve naturelle, renseignez-vous sur les modalités de visite auprès du gestionnaire avant de vous y rendre.",
+  "Le Jardin botanique et la réserve sont tous deux liés à des plantes : prévoyez des chaussures confortables pour la marche.",
+  "Les établissements de restauration rapide sont adaptés aux repas courts ; si vous cherchez un café pour une pause, l'adresse « У Григорича » est répertoriée comme café.",
+  "Emportez de l'argent liquide par précaution, les moyens de paiement acceptés dans les petites adresses n'étant pas précisés dans les données disponibles.",
+  "Un court moment de recueillement au Mémorial se prête à être placé en début ou en fin de journée, pour respecter le lieu.",
+  "Dans une ville de cette taille, demandez votre chemin aux habitants : c'est souvent la façon la plus simple de trouver une adresse."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir vérifié les horaires d'ouverture des lieux, ces informations manquant dans les données du guide.",
+  "Ne pas confondre les deux espaces végétaux : le Jardin botanique et la Réserve naturelle sont listés séparément et demandent des visites distinctes.",
+  "Ne pas compter sur une offre de restauration très étendue : les adresses recensées relèvent surtout de la restauration rapide et du café.",
+  "Ne pas arriver sans plan de transport : les déplacements entre les lieux ne sont pas décrits dans les faits disponibles."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Yuzhnyy, il n'est donc pas possible de recommander une saison en se fondant sur elles. Consultez des sources météorologiques officielles pour la période envisagée, et prévoyez des vêtements adaptés aux variations de températures.",
+ "un_jour": [
+  "Matin : visite du Mémorial aux personnes mortes dans les guerres locales, pour un temps de recueillement.",
+  "Fin de matinée : promenade au Jardin botanique.",
+  "Midi : pause déjeuner à Grill#1, qui propose de la restauration rapide, de la pizza à l'italienne et des kebabs.",
+  "Après-midi : découverte de la Réserve naturelle du Jardin botanique sud-sibérien de l'Université d'État de l'Altaï.",
+  "Fin de journée : pause café au restaurant « У Григорича », avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Mémorial aux personnes mortes dans les guerres locales, puis déjeuner à Грильница (restauration rapide).",
+  "Jour 2 : journée consacrée au Jardin botanique, avec une pause au café « У Григорича ».",
+  "Jour 3 : découverte de la Réserve naturelle du Jardin botanique sud-sibérien de l'Université d'État de l'Altaï, puis dîner chez Гриль#1 avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de petites villes et de lieux de mémoire, qui apprécient les promenades botaniques et une découverte lente, sans attente de grande offre touristique.",
+ "date": "2026-12-18T23:03:58Z",
+ "modele": "claude-haiku-5-5"
+}

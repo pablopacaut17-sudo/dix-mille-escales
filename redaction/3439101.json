@@ -1,0 +1,41 @@
+{
+ "accroche": "Ciudad del Este, ville paraguayenne de plus de 300 000 habitants, se découvre à pied, de place en place et de parc en parc. Entre cafés, glaciers et restaurants aux cuisines variées, elle se prête à des journées tranquilles et sans programme trop serré.",
+ "pourquoi": [
+  "Le réseau de places et de parcs est dense, du Parque Natural Che la Reina au Parque Lineal Itaipu, ce qui permet des promenades variées.",
+  "Le Museo mensú offre une porte d'entrée sur un pan de l'histoire locale.",
+  "Le Monumento al Generalísimo Chiang Kai-Shek et le Parque Memorial Chiang Kai Shek constituent deux lieux de mémoire à visiter.",
+  "L'offre gastronomique couvre des styles très différents : pizzerias italiennes, cuisine coréenne, chinoise, arabe ou régionale.",
+  "Les cafés et les glaciers sont nombreux, ce qui rend les pauses faciles à placer dans la journée."
+ ],
+ "conseils": [
+  "Préparez une carte avant de partir : les fiches ne donnent pas d'adresses, et plusieurs lieux portent simplement le nom générique de « Plaza ».",
+  "Vérifiez l'orthographe des noms voisins, comme Parque Salto del Guaira et Parque Salto del Guairá, avant de demander votre chemin.",
+  "Pour un café le matin, Teko cafeteria, María Fide Coffee Brunch, UM Coffee Co et Deux Centro figurent parmi les adresses citées.",
+  "Pour une cuisine régionale, La Nieta de Ña Morocha et El Cafecito sont à essayer.",
+  "Pour un dîner italien, Ravello Ristorante propose pizzas et plats italiens et français.",
+  "Les glaciers Heladería Gelé, Gelé Helados Artesanales et Firenze sont de bons points de départ pour une pause sucrée.",
+  "Les horaires ne figurent pas dans les données disponibles : vérifiez-les sur place ou par téléphone avant de vous déplacer.",
+  "Plusieurs terrains de sport, comme Cancha Tarzan, Cancha Milano ou Cancha Sintetica Don Laku, complètent l'offre d'espaces ouverts."
+ ],
+ "a_eviter": [
+  "Organiser une visite autour d'un horaire précis sans l'avoir vérifié, faute d'information fiable dans les fiches.",
+  "Confondre les lieux aux noms proches ou se fier à un « Plaza » sans nom précis.",
+  "Vous attendre à une offre muséale étendue : les données ne signalent qu'un musée, le Museo mensú.",
+  "Partir sans carte, les fiches ne fournissant pas d'adresse exacte."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Ciudad del Este, je ne peux donc pas recommander une saison à partir de celles-ci. Avant de fixer vos dates, consultez des relevés météo récents de la région, car la visite des places et des parcs dépend beaucoup de la chaleur et des pluies.",
+ "un_jour": [
+  "Matin : visite du Museo mensú, puis passage au Reloj.",
+  "Midi : déjeuner à La Nieta de Ña Morocha, cuisine régionale.",
+  "Après-midi : promenade au Parque Natural Che la Reina.",
+  "Fin de journée : visite du Monumento al Generalísimo Chiang Kai-Shek, suivie d'une glace à la Heladería Gelé."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le Museo mensú, le Reloj et la Plaza del Circo, puis café à Teko cafeteria.",
+  "Jour 2 : journée de parcs avec le Parque Amambay, le Parque Centinela, le Parque Lineal Itaipu et le Parque Mbrasakue, avec une pause à UM Coffee Co.",
+  "Jour 3 : visite du Monumento al Generalísimo Chiang Kai-Shek et du Parque Memorial Chiang Kai Shek, puis dîner à Ravello Ristorante ou CiberPizza, et pause au Maktub arguile Lounge."
+ ],
+ "pour_qui": "Ce guide conviendra surtout au voyageur qui aime flâner de places en parcs, s'arrêter dans les cafés et goûter une cuisine variée, plutôt qu'à celui qui recherche une offre muséale ou monumentale étendue.",
+ "date": "2026-12-18T20:16:13Z",
+ "modele": "claude-haiku-5-5"
+}

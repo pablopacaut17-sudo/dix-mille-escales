@@ -1,0 +1,40 @@
+{
+ "accroche": "Az Zaynīyah Qiblī est une ville égyptienne d'environ 20 000 habitants, où le soleil domine presque toute l'année. Les voyageurs y trouveront surtout des espaces verts, très peu d'adresses de restauration référencées et des prix bien plus bas qu'en France.",
+ "pourquoi": [
+  "Le niveau général des prix atteint environ 20 % de celui de la France, ce qui rend le séjour très abordable.",
+  "La ville compte vingt-sept parcs référencés, qui offrent des pauses à l'ombre loin de l'agitation.",
+  "Entre novembre et mars, les températures maximales restent autour de 21 à 29 °C, un climat nettement plus confortable que l'été.",
+  "Avec 20 000 habitants, la ville reste à taille humaine, loin de l'affluence des grandes métropoles."
+ ],
+ "conseils": [
+  "Privilégiez l'hiver : de novembre à mars, les maximales restent entre 21 et 29 °C environ, ce qui permet de marcher en journée.",
+  "En été, sortez tôt le matin ou en fin de journée, car les maximales dépassent 38 °C de mai à septembre.",
+  "L'air est très sec et les pluies quasi inexistantes : emportez de l'eau en quantité et hydratez-vous régulièrement.",
+  "Les parcs sont désignés par des codes (008-1, 0013-3, LX_NW_P011_GREEN001…) plutôt que par des noms : notez-les ou repérez-les sur une carte avant de partir.",
+  "Gerda's Garden est le seul restaurant référencé : renseignez-vous sur ses horaires avant de vous y rendre.",
+  "Le budget reste modeste, puisque le niveau de prix est d'environ 20 % de celui de la France.",
+  "Comme les informations pratiques sont limitées dans nos sources, vérifiez transports et horaires directement sur place.",
+  "Prévoyez collations et provisions pour vos balades dans les parcs, loin des autres options de restauration."
+ ],
+ "a_eviter": [
+  "Sortir en milieu de journée en été, quand les maximales atteignent 38 à 41 °C de mai à septembre.",
+  "Compter sur une offre de restauration variée : un seul restaurant figure dans nos données.",
+  "Partir sans eau ni protection solaire, dans un climat très sec et très ensoleillé.",
+  "Se fier aux seuls codes des parcs sans préparer son itinéraire, puisque aucune description n'est disponible."
+ ],
+ "quand_partir": "Les mois de novembre à mars sont les plus agréables, avec des maximales de 21 à 29 °C et des précipitations quasi nulles. De mai à septembre, les maximales moyennes dépassent 38 °C, ce qui rend les sorties en journée très éprouvantes. Avril et octobre restent chauds, avec des maximales autour de 34 °C.",
+ "un_jour": [
+  "Matin : commencez par le parc 008-1, en sortant tôt pour profiter de la fraîcheur relative.",
+  "Fin de matinée : poursuivez par le parc 0019-1, puis le parc 0019-2 si vous souhaitez prolonger la balade.",
+  "Déjeuner : arrêtez-vous à Gerda's Garden, seul restaurant référencé, après avoir vérifié ses horaires.",
+  "Après-midi : faites une pause à l'ombre, puis rejoignez le parc 0033-1 en fin de journée, quand la chaleur baisse."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs 008-1 à 008-6, en partant tôt le matin et en faisant une pause à l'ombre pendant les heures les plus chaudes.",
+  "Jour 2 : parcs 0013-1 à 0013-7, déjeuner à Gerda's Garden, puis promenade dans le parc 0015-1 en fin de journée.",
+  "Jour 3 : parcs 009-1, 009-2 et 0019-1 à 0019-5, avant un dernier arrêt au parc 0076-1 avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux et autonomes, à l'aise avec une ville peu documentée, qui apprécieront les balades calmes dans les espaces verts et le faible coût de la vie.",
+ "date": "2026-12-09T23:59:30Z",
+ "modele": "claude-haiku-5-5"
+}

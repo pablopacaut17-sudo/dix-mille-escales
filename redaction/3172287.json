@@ -1,0 +1,41 @@
+{
+ "accroche": "Nettuno est une station balnéaire du Latium, posée sur la côte tyrrhénienne au sud du Tibre, où l'on croise la Rome antique d'Antium, des fortifications de la Renaissance et les traces du débarquement allié de 1944. Entre mer, histoire et table de poisson, elle se découvre sans hâte.",
+ "pourquoi": [
+  "Le Forte Sangallo, construit en 1501 pour le pape Alexandre VI, est un exemple très précoce de fortification moderne, à voir à l'extérieur des murs médiévaux.",
+  "La ville hérite de l'ancienne Antium, dont le Teatro Romano et le Museo Civico Archeologico gardent la mémoire, du temps des Volsques jusqu'à l'époque romaine.",
+  "Nettuno a été le site du débarquement allié de l'Opération Shingle, suivi de quatre mois de combats : les mémoriaux et les musées consacrés à cette période donnent une lecture concrète de la Seconde Guerre mondiale.",
+  "La Pineta Mazza et le Paradiso sur Mare offrent un cadre littoral agréable, à l'image d'une station balnéaire très fréquentée.",
+  "Les prix y sont légèrement plus bas qu'en France (indice d'environ 0,90 par rapport à la France), ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Prévoyez de séparer la visite en deux parties : la vieille ville, une partie à l'intérieur des murs médiévaux, et le Forte Sangallo, situé à l'extérieur.",
+  "Ne confondez pas Nettuno avec Anzio : les deux villes sont voisines, et une partie du territoire de l'ancienne Antium se trouve aujourd'hui du côté d'Anzio.",
+  "Le Museo dello sbarco di Anzio est le lieu à privilégier si vous voulez comprendre l'Opération Shingle avant de parcourir les mémoriaux de la ville.",
+  "Pour le vin, demandez le Cacchione, le vin local de la région.",
+  "Les restaurants de poisson et de fruits de mer sont nombreux : Zero Miglia, Il Grecale, Krill ou da Vittorio al Porto sont cités parmi les adresses à considérer.",
+  "Pour un repas plus simple, la Pizzeria La Marciaronda ou le Toastamore répondent à des envies différentes, de la pizza au snack.",
+  "Les nombreux petits parcs et places de la ville (Piazza Sant'Anna, Largo Bruno Buozzi, Giardini Bruno Zevi) se prêtent à des pauses entre deux visites.",
+  "Les mémoriaux sont répartis dans toute la ville : le Monumento ai Caduti, la Statua di Paolo Segneri ou la Targa in memoria di Alberto Bragaglia se découvrent facilement lors d'une promenade."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur : août affiche une température maximale moyenne d'environ 28 °C, et c'est aussi la saison de la plus forte affluence balnéaire.",
+  "Ignorer le contexte de la guerre : sans le Museo dello sbarco ou les mémoriaux, la ville perd une grande partie de son sens.",
+  "Confondre les lieux antiques : le Teatro Romano et l'Antiquarium Comunale ne doivent pas être pris pour des vestiges du Forte Sangallo, qui est une construction de la Renaissance.",
+  "Partir en novembre sans imperméable : c'est le mois le plus arrosé, avec environ 135 mm de pluie."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 12,5 °C en janvier à 28,1 °C en août, et les mois de juillet et août sont les plus chauds. Les pluies sont les plus faibles en juillet (25 mm) et les plus abondantes en novembre (135 mm), si bien que le printemps et le début de l'été offrent un bon compromis entre douceur et temps sec.",
+ "un_jour": [
+  "Commencez au Forte Sangallo (1501), à l'extérieur des murs médiévaux, pour comprendre la place de la ville dans l'histoire militaire.",
+  "Rejoignez le Museo Civico Archeologico, puis le Teatro Romano, pour évoquer l'Antium latine et volsque.",
+  "Passez par la Piazza Sant'Anna et les mémoriaux du centre, comme la Statua di Paolo Segneri.",
+  "Terminez à la Pineta Mazza ou au Paradiso sul Mare - Casino di Anzio, avant un dîner de poisson à Zero Miglia ou Il Grecale."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de l'Antiquité et de la Renaissance, avec le Museo Civico Archeologico, le Teatro Romano et le Forte Sangallo, puis une pause au Parco Comunale Giovanni Palatucci.",
+  "jour 2 : parcours mémoriel, avec le Museo dello sbarco di Anzio, l'Antiquarium Comunale, le Monumento ai Caduti et la Targa in memoria di Alberto Bragaglia, suivi d'un repas à Trattoria Da Francesco e Teresa.",
+  "jour 3 : journée au bord de la mer, à la Pineta Mazza, au Parco San Giacomo ou au Paradiso sul Mare, avec un dîner à Krill ou da Vittorio al Porto."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire antique et de la Seconde Guerre mondiale, qui aime alterner visites de musées, promenades dans les parcs et repas de poisson sur la côte.",
+ "date": "2026-12-09T12:31:33Z",
+ "modele": "claude-haiku-5-5"
+}

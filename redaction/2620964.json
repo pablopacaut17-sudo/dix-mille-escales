@@ -1,0 +1,42 @@
+{
+ "accroche": "Haderslev est une petite ville danoise d'environ 22 000 habitants, où l'on peut passer de la cathédrale aux parcs et au fjord en quelques minutes à pied. Entre musées, églises et mémoriaux, elle se découvre tranquillement, au rythme d'une ville de taille modeste.",
+ "pourquoi": [
+  "Plusieurs musées se succèdent dans un périmètre réduit, dont le Haderslev Bymuseum, l'Ehlers Samlingen et le Haderslev Museum, ce qui permet de retracer l'histoire locale sans longs déplacements.",
+  "La ville compte plusieurs églises à visiter, dont la Cathédrale d'Haderslev, la Hertug Hans Kirke et la Sankt Marie Kirke.",
+  "Les mémoriaux répartis dans la ville, comme le Dambådskatastrofen ou le Genforeningssten, invitent à une lecture attentive de son passé.",
+  "Les parcs, dont le Kløften, le Damparken et le Hertug Hans Parken, offrent des pauses agréables entre deux visites.",
+  "La réserve naturelle du Haderslev Fjord Vildtreservat ouvre la ville sur le paysage du fjord."
+ ],
+ "conseils": [
+  "Commencez par la place du Domkirkepladsen, proche de la cathédrale, qui sert de point de repère idéal pour organiser votre journée.",
+  "Vérifiez les horaires d'ouverture des musées et des églises avant de partir, car les faits fournis ne les mentionnent pas.",
+  "Les mémoriaux se visitent facilement en flânant : prévoyez de les intégrer à votre parcours plutôt que d'en faire une visite séparée.",
+  "Pour une pause déjeuner typiquement danoise, le RAS propose des smørrebrød, ces tartines garnies que l'on goûte volontiers sur place.",
+  "Si vous cherchez une pause plus légère, le Cafe MAD et le S'annewich servent des tapas et des sandwichs.",
+  "Le Haderslev Fjord Vildtreservat se prête à une promenade calme, à privilégier si vous aimez les paysages ouverts.",
+  "Les places Gravene et Møllepladsen sont de bonnes haltes pour se reposer entre deux visites.",
+  "Pour une soirée, les bars Tappo, Danvie et Bar de Ville offrent des options différentes dans le centre."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas une visite trop chargée : la ville est modeste et ses principaux lieux sont proches, ce qui permet de prendre le temps.",
+  "Ne partez pas sans vérifier les horaires des musées et des églises, qui peuvent limiter les créneaux de visite.",
+  "Ne vous contentez pas des restaurations rapides si vous souhaitez goûter la cuisine locale : la RAS propose des spécialités danoises.",
+  "Ne survolez pas les mémoriaux : prenez le temps de lire les inscriptions sur place pour en comprendre le sens."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits disponibles pour cette ville, je ne peux donc pas recommander une saison en particulier. Il est conseillé de consulter des données météorologiques fiables avant de fixer vos dates, en particulier si vous souhaitez profiter des parcs ou de la réserve naturelle.",
+ "un_jour": [
+  "Matin : visite de la Cathédrale d'Haderslev, puis de la Hertug Hans Kirke.",
+  "Midi : déjeuner au RAS, autour de smørrebrød.",
+  "Après-midi : visite du Haderslev Bymuseum et de l'Ehlers Samlingen.",
+  "Fin d'après-midi : promenade au Kløften ou au Damparken, puis pause sur la place Gravene.",
+  "Soirée : verre au Tappo ou au Danvie."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre historique, avec la Cathédrale d'Haderslev, la Hertug Hans Kirke, la Sankt Marie Kirke et la place du Domkirkepladsen, puis déjeuner au RAS.",
+  "jour 2 : visites des musées, Haderslev Bymuseum, Haderslev Museum et Ehlers Samlingen, complétées par les mémoriaux de la ville, puis dîner au Ristorante Fratelli.",
+  "jour 3 : promenade dans les parcs, Kløften, Damparken et Hertug Hans Parken, suivie d'une découverte de la réserve naturelle du Haderslev Fjord Vildtreservat, avant un dernier café à la Schaumanns Cafe & Galleri."
+ ],
+ "pour_qui": "Ce guide conviendra surtout aux voyageurs curieux d'histoire locale et de patrimoine, qui apprécieront une ville calme où musées, églises et parcs se visitent sans hâte.",
+ "date": "2026-12-18T22:46:44Z",
+ "modele": "claude-haiku-5-5"
+}

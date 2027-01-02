@@ -1,0 +1,43 @@
+{
+ "accroche": "Au nord des marais qui séparent le Tigre de l'Euphrate, Al-'Amâra est une ville de commerce entourée de terres agricoles, où l'on travaille encore le tissage et l'argenterie. Ses rives du Tigre, ses souks et ses cafés offrent une immersion dans le quotidien d'une capitale de province du sud-est irakien.",
+ "pourquoi": [
+  "La ville est la capitale administrative de la province de Maysan, et son activité tourne autour du commerce, ce qui donne une animation de marché que l'on ne retrouve pas dans les zones purement rurales.",
+  "Elle est connue pour ses produits tissés et son argenterie, deux savoir-faire que l'on peut observer et acheter dans les souks.",
+  "Située sur le Tigre, au nord de la zone des marais, elle permet de découvrir un paysage fluvial et agricole rarement visité par les voyageurs.",
+  "Les prix y sont nettement plus bas qu'en France : selon l'indice disponible, le niveau général est d'environ la moitié de celui de la France.",
+  "Les lieux de rencontre sont nombreux, entre cafés, restaurants de quartier et parcs, ce qui facilite les échanges avec les habitants."
+ ],
+ "conseils": [
+  "Préparez-vous à lire les noms en arabe : les sites, les restaurants et les parcs n'ont souvent pas d'équivalent latin fiable, il est donc utile de noter leurs noms en caractères arabes pour les montrer aux habitants.",
+  "Ménagez vos sorties extérieures : entre juin et septembre, les maximales moyennes dépassent 42 °C, et les activités en plein air se concentrent sur les premières heures et la fin de journée.",
+  "Privilégiez l'automne et le printemps pour la plupart de vos visites : en mars, la maximale moyenne est de 26 °C, et en novembre de 25 °C.",
+  "Prévoyez des vêtements couvrants et discrets, la ville étant principalement chiite et les usages locaux étant respectés dans la rue comme dans les lieux de culte.",
+  "Profitez des cafés : la liste de la ville en compte plusieurs, dont le Café Abu Shama et le Café de la Perle, pour des pauses entre deux visites.",
+  "Pour déjeuner à petit prix, la cuisine locale est bien représentée, avec des adresses comme le restaurant Jaafar pour les falafels ou Kubba Abu Haydar, réputée pour ses kubbas.",
+  "Le climat détermine l'organisation de la journée : le sud-est de l'Irak connaît des étés très chauds, donc prévoyez de l'eau et une protection solaire même en hiver, quand la douceur reste agréable.",
+  "Pour un moment de fraîcheur et de promenade, les parcs de la ville, comme le Parc des palmiers ou le Parc de la Dolphin, sont des endroits où l'on se pose volontiers."
+ ],
+ "a_eviter": [
+  "Venir en plein été : en juillet et août, les maximales moyennes atteignent 47 °C, ce qui rend toute activité extérieure difficile.",
+  "Programmer des visites de sites en plein milieu de journée durant la saison chaude, quand la chaleur est la plus forte.",
+  "Compter sur la pluie pour organiser votre séjour : elle se concentre surtout de novembre à février, avec des moyennes mensuelles de 27 à 36 mm.",
+  "Vous fier uniquement aux noms translittérés : une même adresse peut apparaître sous plusieurs formes ou catégories, comme le Rasif al-Ma'rifa, listé à la fois comme site et comme parc.",
+  "Négliger le marché : c'est un centre de commerce important, et les souks comme celui des menuisiers offrent une vraie part de l'intérêt de la ville."
+ ],
+ "quand_partir": "Les mois les plus confortables sont ceux de la transition, avec des maximales moyennes de 24 à 26 °C en novembre et en mars, et autour de 20 °C en février. Les mois de juin à septembre dépassent 42 °C en moyenne et sont à éviter pour une visite à pied. La pluie reste faible hors de l'hiver.",
+ "un_jour": [
+  "Matin : longez la corniche du Tigre (كورنيش العمارة, site à voir) et prenez le temps d'observer le fleuve.",
+  "Matinée : rejoignez le second pont (الجسر الثاني, site à voir), qui offre un point de vue sur la ville.",
+  "Midi : déjeunez au restaurant Jaafar pour les falafels (مطعم جعفر للفلافل) ou à Kubba Abu Haydar (كبة ابو حيدر الشهيره), réputée pour ses kubbas.",
+  "Après-midi : explorez le souk des menuisiers (سوق النجارين, site à voir) puis faites une pause au café.",
+  "Fin de journée : détendez-vous au parc des palmiers (متنزه النخيل, parc)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre-ville, avec le bâtiment du gouvernorat de Maysan (مبنى محافظة ميسان, mémorial), le monument du Coran (نصب القرآن الكريم) et la statue du martyr pilote Marwan al-Saadi (تمثال الشهيد الطيار مروان الساعدي), puis une halte dans un café comme Abu Shama (ابو شامه).",
+  "Jour 2 : journée artisanale et commerciale, avec le souk des menuisiers (سوق النجارين), le quartier al-Fatimiyya (الفاطمية) et les nouveaux immeubles (العمارات الجديدة), avant un déjeuner au restaurant Al-Kadhimayn (مطعم الكاظمين).",
+  "Jour 3 : excursion dans les ruines et les espaces verts, avec la tour de Sajjad al-Bazouni (برج سجاد البزوني, ruines) et le parc Sindbad (حديقة سندباد), puis le resort Arous al-Bahr (منتجع عروس البحر السياحي, belvédère) pour une fin de séjour au bord de l'eau."
+ ],
+ "pour_qui": "Ce voyage s'adresse aux voyageurs curieux, qui aiment flâner dans les souks, observer la vie d'une ville de commerce et apprécier une cuisine simple à petit prix, de préférence en automne ou au printemps.",
+ "date": "2026-12-19T02:37:26Z",
+ "modele": "claude-haiku-5-5"
+}

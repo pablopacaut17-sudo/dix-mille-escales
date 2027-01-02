@@ -1,0 +1,40 @@
+{
+ "accroche": "Phổ Yên est une ville de niveau district de la province de Thái Nguyên, dans le nord-est du Viêt Nam, peuplée d'environ 231 000 habitants. Elle se découvre surtout au fil de ses cafés et de ses lieux de sortie, dans le quotidien d'une ville de taille moyenne.",
+ "pourquoi": [
+  "Située dans la province de Thái Nguyên, elle sert de point d'ancrage pour découvrir le nord-est du Viêt Nam.",
+  "Avec environ 231 000 habitants, c'est une ville vivante, loin de l'image d'une étape purement de passage.",
+  "Les prix y sont nettement plus bas qu'en France : l'indice fourni place le niveau des prix à environ 38 % de celui de la France.",
+  "Ses cafés et bars, comme Jiboo Coffee ou Cà Phê Dung, offrent une bonne entrée dans les habitudes locales."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent aucun monument ni site touristique : prévoyez votre visite autour de la vie locale, des cafés et des sorties, et renseignez-vous sur place pour le reste.",
+  "Consultez la météo avant de partir, car la saison des pluies, de mai à octobre, est nettement plus arrosée que le reste de l'année.",
+  "Prenez un imperméable ou un parapluie si vous venez entre juin et septembre, période où les précipitations mensuelles dépassent 300 mm.",
+  "Décembre et janvier sont les mois les plus secs, avec respectivement 18 mm et 43 mm de pluie, ce qui facilite les déplacements à pied.",
+  "Les étés sont chauds, avec des maxima moyens d'environ 33 °C en juin et juillet : sortez tôt le matin ou en fin de journée.",
+  "Au regard de l'indice de prix, votre budget restaurants et cafés sera nettement plus léger qu'en France.",
+  "Cà Phê Dung est référencé comme café, Jiboo Coffee comme bar, café et thé : deux adresses adaptées à une pause dans l'après-midi.",
+  "Le karaoké Hoa Sinh Ton est classé comme bar : c'est un lieu pour la soirée, plutôt qu'un lieu de visite."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de pause à l'ombre : les maxima moyens dépassent 30 °C de mai à septembre.",
+  "Partir en août ou en septembre sans plan B pour la pluie, ces deux mois affichant plus de 370 mm de précipitations.",
+  "Espérer trouver une liste de monuments à visiter : les faits disponibles n'en mentionnent aucun.",
+  "Supposer que les horaires des établissements sont connus à l'avance : ils ne figurent pas dans les données, vérifiez-les sur place."
+ ],
+ "quand_partir": "Décembre et janvier sont les mois les plus secs, avec des maxima autour de 21 à 22 °C. De juin à septembre, les pluies sont très abondantes (de 318 à 385 mm par mois) et les maxima dépassent 30 °C. Mars, avril et novembre offrent des conditions plus modérées.",
+ "un_jour": [
+  "Matin : pause café à Cà Phê Dung pour commencer la journée au rythme local.",
+  "Midi : déjeuner puis retour à l'ombre pendant les heures les plus chaudes, les maxima pouvant dépasser 30 °C en saison.",
+  "Après-midi : pause à Jiboo Coffee, bar, café et thé, pour une halte plus calme.",
+  "Soir : sortie au karaoké Hoa Sinh Ton pour terminer la journée en compagnie."
+ ],
+ "trois_jours": [
+  "jour 1 : Arrivée à Phổ Yên, installation, puis première pause au café Cà Phê Dung pour prendre la mesure de la ville.",
+  "jour 2 : Flânerie à pied dans la ville, pause l'après-midi à Jiboo Coffee, et soirée au karaoké Hoa Sinh Ton.",
+  "jour 3 : Excursion dans la province de Thái Nguyên, dont Phổ Yên fait partie, en vous renseignant sur place sur les lieux à visiter."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie locale hors des circuits touristiques, qui aime les cafés et les soirées conviviales et accepte de se renseigner sur place.",
+ "date": "2026-12-19T02:53:42Z",
+ "modele": "claude-haiku-5-5"
+}

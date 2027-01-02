@@ -1,0 +1,42 @@
+{
+ "accroche": "Jining est une ville indienne d'environ 20 700 habitants, à l'échelle humaine, loin des grands circuits touristiques. Ses données climatiques dessinent un calendrier marqué par la mousson, et un niveau de prix nettement plus bas qu'en France.",
+ "pourquoi": [
+  "Une ville de taille modeste, où l'on peut se déplacer sans la pression des grandes métropoles.",
+  "Un budget contenu : le niveau des prix représente environ 30 % de celui de la France, selon les données disponibles.",
+  "Des températures maximales moyennes comprises entre 18 et 30 °C tout au long de l'année, sans froid extrême ni chaleur écrasante en moyenne.",
+  "Une saison sèche bien délimitée, de novembre à février, avec des cumuls de pluie mensuels faibles, entre 8 et 44 mm."
+ ],
+ "conseils": [
+  "Les normales donnent une tendance générale, mais pas le temps d'un jour précis : vérifiez les prévisions quelques jours avant le départ.",
+  "De juin à septembre, emportez un vêtement imperméable et un parapluie, car les cumuls mensuels vont de 379 à 582 mm.",
+  "Prévoyez des espèces pour les petites dépenses du quotidien, les données ne précisant pas les moyens de paiement acceptés localement.",
+  "Le niveau de prix moyen est bas, mais les tarifs varient selon le service : demandez le prix avant de commencer une prestation.",
+  "Dès mars, les maximales dépassent 24 °C : une protection solaire et des vêtements légers sont utiles.",
+  "De mai à septembre, les maximales dépassent 28 °C : privilégiez les sorties tôt le matin ou en fin d'après-midi.",
+  "En avril, mai et octobre, les pluies sont irrégulières et importantes : adoptez une tenue en couches pour passer d'un temps à l'autre.",
+  "Dans une petite localité, les services spécialisés peuvent être limités : préparez en amont vos médicaments et vos besoins de santé.",
+  "Les horaires et disponibilités des transports ne figurent pas dans les faits : renseignez-vous auprès de sources locales à jour avant de partir."
+ ],
+ "a_eviter": [
+  "Voyager en pleine mousson sans équipement adapté, alors que juin à septembre concentrent l'essentiel des pluies.",
+  "Sortir en milieu de journée pendant l'été, quand les maximales dépassent 28 °C de mai à septembre.",
+  "Se fier uniquement aux moyennes climatiques pour organiser chaque journée.",
+  "Supposer que les tarifs seront ceux d'une grande ville, ou accepter un prix sans l'avoir demandé à l'avance."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus secs, avec des cumuls de 8 à 44 mm par mois, et des maximales moyennes douces, entre 18 et 23 °C. Mars, avril et octobre constituent une période intermédiaire, mais les pluies augmentent rapidement dès avril. De juin à septembre, la mousson concentre les plus fortes précipitations, avec des cumuls mensuels de 379 à 582 mm.",
+ "un_jour": [
+  "Matinée : marche tranquille dans le centre, à l'heure où la température reste la plus douce.",
+  "Milieu de matinée : observation de la vie locale dans les rues et sur les marchés, en prenant le temps de s'arrêter.",
+  "Mi-journée : pause à l'ombre et repas simple, avant que la chaleur ne devienne plus forte.",
+  "Fin d'après-midi : retour à pied ou en transport local, en profitant de la lumière et de températures plus clémentes.",
+  "Note : les faits fournis ne citent aucun lieu précis, ce programme reste donc générique et est à compléter sur place."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre, en repérant les axes principaux et les moyens de transport disponibles.",
+  "Jour 2 : journée consacrée à la vie quotidienne locale, avec une sortie tôt le matin pour éviter la chaleur de l'après-midi, puis une pause en fin de journée.",
+  "Jour 3 : temps libre pour revisiter un quartier apprécié, achats de petites choses sur place et préparation du départ."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux de la vie locale, à l'aise avec des infrastructures modestes et qui souhaite un budget maîtrisé.",
+ "date": "2026-12-09T23:39:49Z",
+ "modele": "claude-haiku-5-5"
+}

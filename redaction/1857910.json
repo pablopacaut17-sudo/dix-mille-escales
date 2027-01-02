@@ -1,0 +1,42 @@
+{
+ "accroche": "Kyoto compte 1 463 723 habitants et une multitude de temples, sanctuaires et jardins qui se découvrent au fil des rues. Entre musées du manga, de l'ikebana et des trains, la ville offre aussi des adresses de café et de ramen à savourer entre deux visites.",
+ "pourquoi": [
+  "Une ville de 1 463 723 habitants où se côtoient temples, sanctuaires, jardins et musées.",
+  "Une grande variété de lieux de culte, du temple Kiyomizu au pavillon des trente-trois intervalles, en passant par Kinkaku-ji.",
+  "Des musées très différents, du Musée international du manga au Musée de l'Ikebana, en passant par le Musée ferroviaire de Kyoto.",
+  "Des jardins propices au calme, comme le jardin Shosei, Murin-an ou le jardin Haradani.",
+  "Une cuisine diversifiée, du ramen au lait de soja de Gion à l'italien, au libanais ou au népalais."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur plutôt que de les enchaîner au hasard, car la liste compte un grand nombre de temples et de sanctuaires.",
+  "Vérifiez les horaires d'ouverture et les jours de fermeture de chaque lieu avant de vous déplacer, ces informations ne figurant pas dans ce dossier.",
+  "Alternez temples et musées dans la même journée pour varier les ambiances, par exemple le Musée national de Kyoto après le temple Ninna.",
+  "Pour une pause au calme, les cafés Weekenders Coffee Tominokoji, Hashimoto Coffee ou Good Time Coffee sont de bonnes options.",
+  "Goûtez le ramen au lait de soja d'Uno Yukiko, à Gion, une spécialité qui se distingue des ramen classiques.",
+  "Pour un repas du soir différent, l'Osteria Italiana 7 EMBERS ou Kyoto Mo:Mo offrent des cuisines bien éloignées de la tradition japonaise.",
+  "Prévoyez une adresse de repas sans attendre la fin de la journée, les lieux de restauration rapide comme Motoso Karaage Honpo Horimaru ayant des horaires plus souples.",
+  "Pour les déplacements à pied entre les lieux de culte, portez des chaussures confortables, la plupart des sites se visitant à pied ou par étapes."
+ ],
+ "a_eviter": [
+  "Enchaîner trop de temples dans une même journée, au risque de les confondre ; mieux vaut en choisir quelques-uns par jour.",
+  "Partir sans avoir vérifié les horaires et les jours de fermeture des lieux listés.",
+  "Se limiter aux cafés de chaîne, comme la Starbucks de Shinkyōgoku, alors que la liste propose d'autres adresses comme Waku ou Blue Bottle Coffee.",
+  "Négliger la diversité culinaire en ne goûtant que du ramen, alors que la ville propose aussi de l'italien, du libanais ou du bagel."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis pour ce guide : il est donc préférable de les consulter avant de fixer vos dates. Les horaires peuvent aussi varier selon la saison pour les temples, sanctuaires et jardins, à vérifier sur place.",
+ "un_jour": [
+  "Matin : visite du temple Kiyomizu, puis du sanctuaire de Yasaka.",
+  "Midi : déjeuner au ramen au lait de soja d'Uno Yukiko, à Gion.",
+  "Après-midi : pause au jardin Shosei, puis visite du Musée national de Kyoto.",
+  "Fin d'après-midi : café à Weekenders Coffee Tominokoji.",
+  "Soir : dîner à l'Osteria Italiana 7 EMBERS."
+ ],
+ "trois_jours": [
+  "jour 1 : temple Kiyomizu, Musée national de Kyoto, Musée de l'Ikebana, dîner à l'Osteria Italiana 7 EMBERS.",
+  "jour 2 : Kinkaku-ji, temple Ninna, Pavillon des trente-trois intervalles, Musée international du manga, dîner à Gojo Paradiso.",
+  "jour 3 : sanctuaire Kamigamo, sanctuaire Shimogamo, sanctuaire Heian, jardin Haradani, Musée d'art Fukuda, pause à Blue Bottle Coffee."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine religieux, de jardins et de musées, qui aime alterner visites calmes et pauses dans des cafés variés.",
+ "date": "2026-12-18T20:03:46Z",
+ "modele": "claude-haiku-5-5"
+}

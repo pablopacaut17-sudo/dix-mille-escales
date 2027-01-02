@@ -1,0 +1,41 @@
+{
+ "accroche": "Crema compte un centre dense en monuments, entre le Torrazzo, le Duomo et le Palazzo del Comune. Ses nombreux parcs et ses villas invitent à alterner visites et pauses au calme.",
+ "pourquoi": [
+  "Le centre se parcourt à pied et réunit plusieurs édifices majeurs, dont le Torrazzo, le Duomo et le Palazzo del Comune.",
+  "Le Museo civico di Crema e del cremasco permet de compléter la visite de la ville par son histoire locale.",
+  "Les villas, comme Villa Benvenuti, Villa Rossi et Villa San Michele, offrent des contrastes entre architecture et jardins.",
+  "La ville compte une grande variété de parcs, du Parco Tre Ottobre aux Giardini Margherita Hack, pour des pauses tranquilles.",
+  "Les restaurants proposent une cuisine variée, de la piadina de La Piadineria aux plats locaux d'Al Dòmm."
+ ],
+ "conseils": [
+  "Commencez par le centre historique : le Torrazzo, le Duomo et le Palazzo del Comune sont proches les uns des autres et se visitent facilement dans la même matinée.",
+  "Les faits ne précisent pas les horaires d'ouverture des musées et des églises : renseignez-vous sur place ou auprès de l'office de tourisme avant de programmer vos visites.",
+  "Prévoyez une pause dans les parcs, notamment le Parco Tre Ottobre ou les Giardini pubblici di Porta Serio, pour souffler entre deux visites.",
+  "Pour la cuisine locale, Al Dòmm est cité comme restaurant de cuisine locale et italienne ; réservez si possible en soirée.",
+  "Goûtez une piadina à La Piadineria, une option simple pour un déjeuner rapide sans sortir du centre.",
+  "Gelateria GGlace et Ice Cream Zaniboni sont deux adresses pour une glace entre deux visites.",
+  "Les villas se trouvent un peu à l'écart du centre : prévoyez-y une demi-journée et un itinéraire à pied ou un moyen de transport.",
+  "Les faits ne donnent ni tarifs ni modalités de transport : vérifiez-les avant le départ."
+ ],
+ "a_eviter": [
+  "Planifier vos visites de musées ou d'églises sans avoir vérifié leurs horaires, qui ne figurent pas dans les informations disponibles.",
+  "Enchaîner tous les parcs dans une même journée : mieux vaut en choisir deux ou trois par jour pour profiter des villas et du centre.",
+  "Passer à côté des portes de ville, comme Porta Serio et Porta Ombriano, qui structurent l'organisation de Crema.",
+  "Vouloir tout voir en une seule journée : le centre et les villas méritent chacun leur temps."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, donc aucune période ne peut être recommandée sur cette base. Consultez des données météorologiques fiables pour la saison envisagée avant de fixer vos dates. Les visites en plein air, notamment dans les parcs et les villas, dépendront particulièrement de la météo.",
+ "un_jour": [
+  "Matin : visite du Duomo di Crema, puis du Torrazzo et du Palazzo del Comune dans le centre historique.",
+  "Milieu de matinée : entrée au Museo civico di Crema e del cremasco pour découvrir l'histoire locale.",
+  "Après-midi : promenade au Parco Tre Ottobre ou dans les Giardini Margherita Hack.",
+  "Soir : dîner à Al Dòmm, restaurant de cuisine locale, puis glace à la Gelateria GGlace."
+ ],
+ "trois_jours": [
+  "jour 1 : centre historique. Visitez le Duomo di Crema, le Torrazzo, le Palazzo del Comune et le Palazzo Pretorio, puis le Museo civico di Crema e del cremasco. Dînez à Al Dòmm ou à la Casa del Pellegrino.",
+  "jour 2 : villas et parcs. Découvrez Villa Benvenuti et son parc, Villa Rossi et Villa San Michele, puis détendez-vous au Parco Anna Magnani ou au Parco Bonaldi. Déjeuner simple à La Piadineria.",
+  "jour 3 : portes et lieux de culte. Passez par Porta Serio et Porta Ombriano, visitez le Santuario di Santa Maria della Croce et la Chiesa di San Bernardino degli Osservanti, puis terminez au Parco Vincenzo De Maestri ou aux Giardini pubblici di Porta Serio."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à qui aime flâner entre monuments, villas et jardins, et découvrir une ville italienne de taille moyenne à son rythme.",
+ "date": "2026-12-18T22:02:34Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Takarazuka, ville japonaise d'environ 226 000 habitants, réunit musées, parcs, sanctuaires et sommets boisés à portée de main. On y alterne facilement découverte urbaine et marche en nature, à un rythme tranquille.",
+ "pourquoi": [
+  "Une ville de taille moyenne, à l'échelle humaine, où les lieux se succèdent sans longs trajets.",
+  "Le 宝塚市立手塚治虫記念館, consacré à l'œuvre de Tezuka Osamu, est un point d'entrée naturel pour qui s'intéresse au manga.",
+  "Une belle variété de sanctuaires et temples, comme le 紫雲山 中山寺, le 健速神社 ou le 売布神社.",
+  "Des sommets accessibles, du 甲山 au 岩倉山 en passant par le 行者山, pour qui aime marcher.",
+  "Des parcs nombreux, comme le 西武庫公園, le 龍王広場 ou le 武庫元町緑地, où s'arrêter entre deux visites."
+ ],
+ "conseils": [
+  "Les noms des lieux ne sont fournis qu'en japonais : notez-les en caractères (kanji) sur votre téléphone ou une carte à montrer, cela facilite les demandes de direction.",
+  "Vérifiez les horaires et jours de fermeture du musée Tezuka et du 鉄斎美術館 avant de partir, les faits disponibles n'en donnent pas.",
+  "Le 武庫川コスモス園 est un jardin : renseignez-vous sur la période de floraison avant d'y consacrer une visite.",
+  "Regroupez vos visites par secteur : les trois sanctuaires 健速神社, 東天神社 et 売布神社 se prêtent à une même demi-journée.",
+  "Pour les sommets, prévoyez de bonnes chaussures et de l'eau, et partez tôt pour garder de la marge au retour.",
+  "Pour une pause café, le choix est large entre みやび珈琲, コメダ珈琲店, Rin et Yuri Cofee 百合珈琲, ce dernier servant petit-déjeuner et déjeuner.",
+  "Pour un repas typique, おでん屋たいたん propose de l'oden, et 太鼓亭 des plats de nouilles.",
+  "Attention aux noms trompeurs : la 伊丹市昆虫館 porte le nom d'une autre ville, Itami, et n'est pas à confondre avec un équipement municipal de Takarazuka."
+ ],
+ "a_eviter": [
+  "Entasser tous les sommets dans une seule journée : marcher d'un sommet à l'autre demande du temps et de l'énergie.",
+  "Se fier à cet inventaire pour les horaires d'ouverture : aucune information de ce type n'est disponible ici, il faut vérifier sur place ou en ligne.",
+  "Se repérer uniquement avec des noms en alphabet latin, car la plupart des lieux n'en ont pas dans les données.",
+  "Viser le jardin de cosmos sans avoir vérifié qu'il est en fleurs.",
+  "Confondre les catégories : plusieurs sommets et lieux sont classés comme mémoriaux, il vaut mieux lire les fiches avant de choisir."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Takarazuka, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez des relevés météorologiques officiels avant de fixer vos dates, surtout si vous prévoyez les sommets ou le jardin de cosmos.",
+ "un_jour": [
+  "Matin : visite du 宝塚市立手塚治虫記念館, puis du 鉄斎美術館.",
+  "Midi : pause au Yuri Cofee 百合珈琲 ou dans un autre café de la liste, comme みやび珈琲.",
+  "Début d'après-midi : promenade au 西武庫公園, puis au 武庫元町緑地.",
+  "Fin d'après-midi : visite du 紫雲山 中山寺, lieu de culte, à un rythme posé.",
+  "Soir : dîner à おでん屋たいたん."
+ ],
+ "trois_jours": [
+  "Jour 1 : ville et culture. Matin au 宝塚市立手塚治虫記念館, puis 鉄斎美術館 et 小浜宿資料館 dans l'après-midi, avec un passage au 龍王広場 pour finir.",
+  "Jour 2 : nature et sommets. Départ tôt pour le 甲山, puis 行者山, 樫ヶ峰 ou 岩倉山 selon votre forme, avant une étape au 北山ダム et dans la 北山国有林 si le temps le permet.",
+  "Jour 3 : temples et parcs. Matinée au 紫雲山 中山寺, puis 大本山中谷山寺 ou 大本山山中寺, 健速神社, 売布神社, et fin de journée au 武庫川コスモス園 si la floraison est au rendez-vous, ou à あいあいパーク."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner musées, sanctuaires et marches en collines, et qui accepte de préparer lui-même ses horaires et ses repères en japonais.",
+ "date": "2026-12-18T20:20:51Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Diatkovo est une petite ville de l'oblast de Briansk, centre administratif du raïon qui porte son nom, dont l'histoire de guerre est encore visible dans ses mémoriaux. Ses monuments, son musée du cristal et ses parcs en font une étape discrète, loin des circuits habituels.",
+ "pourquoi": [
+  "Son histoire tient en peu de dates : l'origine remonte à 1626, la ville accède au statut de commune urbaine en 1925, puis à celui de ville en 1938.",
+  "Elle est un lieu de mémoire de la Seconde Guerre mondiale : reprise par les partisans soviétiques en février 1942, elle retombe aux mains des forces d'occupation en juin, avant d'être définitivement libérée le 15 septembre 1943.",
+  "Les monuments sont nombreux pour une ville de cette taille, avec notamment un mémorial doté d'un char IS-3, un canon et un monument aux prisonniers de guerre hongrois.",
+  "Vous y trouverez une ville hors des circuits touristiques, où l'on découvre la vie quotidienne, entre parcs, squares et cafés.",
+  "Les prix y sont nettement plus bas qu'en France : l'indicateur fourni se situe à 0,462 du niveau français."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en russe, avec leur traduction française : notez-les en cyrillique pour les montrer à un chauffeur ou à un passant.",
+  "Le Musée du cristal est le seul musée de la liste ; c'est donc le lieu à privilégier pour comprendre la ville, en vérifiant ses horaires sur place.",
+  "Les mémoriaux sont très présents : prévoyez de les enchaîner, en alternant avec les parcs pour faire une pause.",
+  "La restauration recensée est surtout composée de cafés et de restauration rapide ; pour un repas plus complet, Ресторан « Встреча » et le Суши-бар « Леон » offrent une autre formule.",
+  "Pour une option rapide, Chicken Pizza, СушиХит ou le café Агат conviennent bien au déjeuner entre deux visites.",
+  "Pour un verre en soirée, le pub Алёнка et le bar Валерия font partie des adresses recensées.",
+  "Le niveau de prix, environ 46 % du niveau français selon l'indicateur fourni, permet de manger et de boire sans compter outre mesure.",
+  "Prévoyez des vêtements en couches : les écarts saisonniers sont marqués, de -6,1 °C en janvier à 24,9 °C en juillet en température maximale moyenne."
+ ],
+ "a_eviter": [
+  "Venir en hiver pour un programme de plein air, janvier affichant une température maximale moyenne de -6,1 °C.",
+  "Prévoir juillet sans parapluie : c'est le mois le plus arrosé, avec 88 mm de pluie en moyenne.",
+  "Confondre les mémoriaux avec le musée : seul le Musée du cristal figure comme musée dans la liste.",
+  "Compter sur une offre de restauration très étoffée : la liste est surtout composée de cafés et de restauration rapide.",
+  "Partir sans avoir noté les noms en russe des lieux, ce qui complique les recherches et les déplacements."
+ ],
+ "quand_partir": "Les normales climatiques indiquent que mai, juin et septembre offrent des températures maximales agréables, respectivement de 19,0 °C, 22,2 °C et 18,0 °C. Juillet est le mois le plus chaud (24,9 °C) mais aussi le plus pluvieux, avec 88 mm, tandis que septembre n'en reçoit que 52 mm.",
+ "un_jour": [
+  "Commencez par le Музей хрусталя (Musée du cristal), le seul musée recensé, pour situer la ville.",
+  "Poursuivez par le Мемориал ВОВ « Танк ИС-3 » (mémorial avec char IS-3), puis le Мемориал Пушка (mémorial au canon).",
+  "Faites une pause au Городской Парк (parc municipal), entre deux mémoriaux.",
+  "Terminez au café Тортоффский ou au pub Алёнка, selon l'envie de déjeuner ou de boire un verre."
+ ],
+ "trois_jours": [
+  "jour 1 : Musée du cristal (Музей хрусталя), pause au Городской Парк, dîner au café Агат, puis verre au bar Валерия.",
+  "jour 2 : mémoriaux du passé de guerre, avec le Мемориал Пушка, le Мемориал ВОВ « Танк ИС-3 », le Памятник венгерским военнопленным (monument aux prisonniers de guerre hongrois) et la statue de V.I. Lénine, en prenant le temps de visiter les autres mémoriaux ВОВ de la liste.",
+  "jour 3 : Сквер « Венчальный » (square Venchalny), puis déjeuner au Суши-бар « Леон » ou au Ресторан « Встреча », et dîner ou verre au pub Алёнка avant de repartir."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire de la Seconde Guerre mondiale, qui aime les mémoriaux et les petites villes peu fréquentées, et qui se contente volontiers d'une restauration simple.",
+ "date": "2026-12-09T21:52:42Z",
+ "modele": "claude-haiku-5-5"
+}

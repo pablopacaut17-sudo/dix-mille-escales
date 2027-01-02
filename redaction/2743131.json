@@ -1,0 +1,42 @@
+{
+ "accroche": "Aldoar est une freguesia de Porto qui réunit une grande variété de musées, de jardins et d'adresses de restauration. Elle permet de découvrir la ville au-delà de son centre, entre architecture, design, cinéma et parcs.",
+ "pourquoi": [
+  "La diversité des musées surprend : architecture, design, pharmacie, cinéma, papier-monnaie, mémoire de l'Holocauste ou encore biodiversité.",
+  "Les grands espaces verts offrent de belles pauses, avec le Parque de Serralves, le Parque da Cidade et le Jardim Botânico do Porto.",
+  "La scène gourmande est variée, des pâtisseries et cafés portugais aux sushis, à la cuisine indienne ou brésilienne.",
+  "Le lien avec la mer est présent, avec l'aquarium Sea Life Porto et le Titã do Molhe Sul do Porto de Leixões.",
+  "Selon l'indice disponible, les prix sont environ 21 % inférieurs à ceux de la France, ce qui rend le séjour plus accessible."
+ ],
+ "conseils": [
+  "Les horaires et tarifs ne figurent pas dans ces informations : vérifiez-les directement auprès de chaque lieu avant de organiser votre journée.",
+  "Le Parque de Serralves, le musée d'art contemporain et la Casa de Serralves se visitent idéalement dans la même demi-journée.",
+  "Plusieurs lieux portent le nom de Matosinhos (Museu da Memória de Matosinhos, Galeria Municipal de Matosinhos, Museu do Bom Jesus de Matosinhos) : prévoyez le trajet et ne les enchaînez pas sans marge.",
+  "Les pâtisseries Tavi existent en deux adresses distinctes, Confeitaria da Foz et Padaria da Foz, l'une plus orientée café et pâtisserie, l'autre boulangerie et petit-déjeuner.",
+  "Les enseignes de burgers sont nombreuses dans la liste ; les restaurants régionaux comme Tourigalo ou Palato offrent une cuisine plus typique.",
+  "En hiver, les pluies sont fréquentes : privilégiez les musées et les cafés le jour où le temps est couvert et réservez les activités en plein air pour les journées sèches.",
+  "Le Porto Bridge Climb est une activité en extérieur : renseignez-vous sur ses conditions avant de venir.",
+  "Les mémoriaux et statues sont dispersés ; une promenade d'une heure suffit pour en voir plusieurs, si vous les intégrez à un trajet vers un parc."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement contre la pluie, alors que janvier, octobre et décembre dépassent les 200 mm de précipitations.",
+  "Planifier Serralves et les lieux de Matosinhos le même après-midi sans vérifier la durée du trajet.",
+  "Compter sur des horaires supposés : certains musées et lieux peuvent fermer certains jours ou à certaines heures.",
+  "Se limiter aux enseignes de restauration rapide alors que la liste propose des tables plus locales.",
+  "Oublier que plusieurs visites culturelles s'enchaînent bien avec une pause dans un parc, plutôt que de les empiler sans respiration."
+ ],
+ "quand_partir": "Juillet et août sont les mois les plus chauds, avec des maximales autour de 24,6 °C, et août est le plus sec, avec 8 mm de pluie sur 2 jours. Juin et septembre offrent aussi des conditions favorables, avec des températures autour de 22 °C et des pluies encore modérées. Les mois d'octobre à décembre, avec plus de 200 mm de pluie en octobre, novembre, décembre et janvier, conviennent davantage aux visites de musées.",
+ "un_jour": [
+  "Matin : promenade au Parque de Serralves, puis visite du Museu de Arte Contemporânea de Serralves.",
+  "Midi : déjeuner à Tourigalo ou Palato, selon votre envie de cuisine portugaise ou de fruits de mer.",
+  "Après-midi : visite du Jardin botanique (Jardim Botânico do Porto) ou du Museu do Holocausto do Porto.",
+  "Fin de journée : café et pâtisserie à NATA ou Milagre."
+ ],
+ "trois_jours": [
+  "Jour 1 : journée consacrée à Serralves, avec le Parque de Serralves, le musée d'art contemporain et la Casa de Serralves, puis dîner à Tourigalo.",
+  "Jour 2 : visites des musées, avec le Museu do Holocausto do Porto, la Casa do Cinema Manoel de Oliveira, le Museu da Farmácia et la Casa do Design ; déjeuner chez Tavi, à la Confeitaria da Foz.",
+  "Jour 3 : journée tournée vers la mer et les espaces verts, avec le Sea Life Porto, le Planetário do Porto et le Parque da Cidade ; fin de séjour au Concha Douro ou à la Pizzaria Luzzo."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux de musées variés et de jardins, qui aime alterner visites culturelles, pauses dans les parcs et tables simples à budget modéré.",
+ "date": "2026-12-09T17:37:43Z",
+ "modele": "claude-haiku-5-5"
+}

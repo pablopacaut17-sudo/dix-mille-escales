@@ -1,0 +1,43 @@
+{
+ "accroche": "Le Vieux-Longueuil est le plus peuplé des arrondissements de Longueuil, sur la rive sud du Québec, face à Montréal. Il rassemble des parcs nombreux, des églises anciennes et une vie de quartier qui se prête bien à la promenade.",
+ "pourquoi": [
+  "Le quartier est issu de l'ancienne ville de Longueuil et de LeMoyne, ce qui donne à l'arrondissement une histoire municipale riche, visible dans son nom et dans celui du secteur Le Moyne.",
+  "Les parcs y sont très nombreux, du Parc Jacques-Blanchet au Parc Charles-S.-Campbell, en passant par le Parc Bellerive ou le Parc Morgan, pour une flânerie d'un parc à l'autre.",
+  "Les églises anciennes, comme la Cocathédrale Saint-Antoine-de-Padoue ou l'Église Sainte-Brigide de Kildare, offrent des haltes patrimoniales à qui aime l'architecture religieuse.",
+  "Le Pont Jacques Cartier et la Tour de Lévis offrent des points de vue à découvrir, et la Galerie MËL ou la Biosphère complètent une journée culturelle.",
+  "Le choix de restaurants y est varié, des cafés et brunchs aux tables bistro et aux adresses thaïes, japonaises ou chinoises."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou en vélo entre les parcs : ils sont répartis sur tout le territoire, et la promenade fait partie du plaisir de ce quartier.",
+  "Pour un petit-déjeuner ou un brunch, le Café la Ligne Verte et L'Oeufrier sont des valeurs sûres selon la liste des adresses retenues.",
+  "Pour un repas plus soigné, Bagatelle Bistro et État Major proposent une cuisine classée « fine dining », à réserver de préférence à l'avance.",
+  "Si vous cherchez une table bistro ou une cuisine française, Madame Smithe, Bidon Taverne Culinaire et le Restaurant Les Cabotins répondent à cette envie.",
+  "Le Jardin Agriculture urbaine et la Ruelle CLAN sont des endroits plus discrets, à intégrer dans une marche sans itinéraire trop serré.",
+  "Pensez aux églises en semaine si vous souhaitez les visiter calmement, et vérifiez leurs horaires sur place, ceux-ci n'étant pas connus ici.",
+  "Le niveau des prix est estimé à environ 9 % au-dessus de celui de la France : prévoyez un budget légèrement supérieur à celui de Paris ou de Lyon pour les repas et les déplacements.",
+  "Habillez-vous en couches : les écarts saisonniers sont marqués, et l'hiver peut être très froid."
+ ],
+ "a_eviter": [
+  "Ne prévoir la visite qu'en hiver : les températures moyennes de janvier et février sont négatives, ce qui limite fortement la découverte des parcs.",
+  "Ne pas partir sans parapluie en été : juin à août sont les mois les plus arrosés, avec 124 à 130 mm de pluie et 13 à 14 jours de pluie par mois.",
+  "Ne pas compter uniquement sur les restaurants à table : plusieurs adresses sont des cafés ou des restaurations rapides, utiles pour un repas simple.",
+  "Ne pas enchaîner tous les parcs dans une seule journée : ils sont nombreux et dispersés, mieux vaut en choisir quelques-uns par jour.",
+  "Ne pas supposer que les lieux de culte sont ouverts à toute heure : vérifiez les horaires avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes de 18 à 25 °C, idéaux pour les parcs. Septembre se distingue par moins de jours de pluie (8 en moyenne) et une température encore agréable d'environ 20 °C. En revanche, janvier et février affichent des maximales moyennes négatives, à réserver aux visiteurs qui acceptent le froid.",
+ "un_jour": [
+  "Commencez au Pont Jacques Cartier, belvédère à découvrir pour une première vue sur le secteur.",
+  "Poursuivez par une marche dans le Parc Jacques-Blanchet, puis dans le Parc Charles-S.-Campbell.",
+  "Déjeunez au Café la Ligne Verte ou à L'Oeufrier, selon votre envie de brunch ou de repas plus léger.",
+  "Visitez la Cocathédrale Saint-Antoine-de-Padoue et l'Église Sainte-Brigide de Kildare, puis prenez le temps de la Galerie MËL.",
+  "Terminez la journée par un dîner à Bidon Taverne Culinaire ou à Madame Smithe, deux tables bistro du quartier."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du patrimoine religieux, avec la Cocathédrale Saint-Antoine-de-Padoue, l'Église du Très-Saint-Nom-de-Jésu et l'Église Nativité-de-la-Sainte-Vierge-d’Hochelaga, suivie d'un dîner au Restaurant Les Cabotins.",
+  "Jour 2 : journée dans les parcs, avec le Village au Pied-du-Courant, le Parc Bellerive, le Parc Lalancette et le Parc Morgan, puis un repas à Bagatelle Bistro.",
+  "Jour 3 : culture et points de vue, avec la Biosphère, la Tour de Lévis, le Jardin Agriculture urbaine et la Ruelle CLAN, avant de finir au Pont Jacques Cartier."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment flâner dans les parcs, découvrir le patrimoine religieux et explorer une vie de quartier loin des circuits touristiques.",
+ "date": "2026-12-19T03:33:13Z",
+ "modele": "claude-haiku-5-5"
+}

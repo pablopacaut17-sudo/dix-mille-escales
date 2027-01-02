@@ -1,0 +1,39 @@
+{
+ "accroche": "Akademgorodok, petite ville scientifique de Sibérie d'environ 50 000 habitants, se découvre à pied, de musée en mémorial et de banc en banc. Ses parcs, ses lacs et ses cafés en font une halte calme, loin des itinéraires habituels.",
+ "pourquoi": [
+  "Les musées y sont nombreux et variés, de la technique informatique à la géologie, en passant par l'histoire des peuples de Sibérie et de l'Extrême-Orient russe.",
+  "Les mémoriaux rendent hommage à des scientifiques et à des personnalités locales, ce qui donne à la promenade un fil conducteur.",
+  "Les sites en plein air, comme le Утиное озеро (lac aux canards), la Заячья горка (colline du Lièvre) ou l'Альпинарий (alpinarium), invitent à flâner.",
+  "Les bancs à thème, comme la Скамейка любви (banc de l'amour) ou la Скамейка из шишек (banc en pommes de pin), rendent la ville ludique et photogénique."
+ ],
+ "conseils": [
+  "Prévoyez de la marche : les lieux à voir sont répartis sur un territoire assez étendu, et les mémoriaux se trouvent souvent le long des allées.",
+  "Beaucoup de noms sont écrits en russe. Notez les intitulés en cyrillique ou en translittération avant de partir, ou demandez-les sur place pour vous orienter.",
+  "Les musées et les expositions sont à privilégier dans la journée ; vérifiez toutefois leurs horaires avant de vous déplacer, car les faits disponibles ne les précisent pas.",
+  "Pour une pause déjeuner, les établissements de cuisine régionale comme Солянка ou Хан-буз sont de bons choix pour goûter une cuisine locale.",
+  "Les cafés sont nombreux et variés : Teahupoo Coffee, Skuratov Coffee ou Чашка кофе conviennent bien pour une pause entre deux visites.",
+  "Pour une soirée plus animée, le DoubleDog BrewPub, le Clever Irish Pub ou le bar Sparks offrent des options différentes.",
+  "Le Заячья горка est classé comme sommet : c'est un bon endroit pour prendre de la hauteur et voir la ville depuis le haut."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville compte beaucoup de lieux, et les mémoriaux demandent du temps pour être appréciés.",
+  "Partir sans noter les noms en cyrillique : sans eux, il est difficile de repérer les lieux ou de demander son chemin.",
+  "Ne pas vérifier les horaires des musées avant de se déplacer, ces informations n'étant pas disponibles dans les faits.",
+  "Compter uniquement sur les restaurants : plusieurs adresses sont des cafés, il vaut donc mieux prévoir un choix plus large pour les repas."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Akademgorodok, il est donc impossible de recommander une saison à partir de ces données. Consultez des relevés météo fiables avant de partir, en particulier si vous prévoyez de visiter les sites en plein air.",
+ "un_jour": [
+  "Matin : visite du Музей вычислительной техники Дмитрия Бачило, puis du Музей СО РАН.",
+  "Midi : déjeuner à Солянка ou Хан-буз, deux adresses de cuisine régionale.",
+  "Après-midi : promenade au Утиное озеро, puis découverte de la Берёзовое Сердце et de l'Альпинарий.",
+  "Fin de journée : détour par la Скамейка любви et le Заячья горка pour profiter de la vue, avant une pause à Teahupoo Coffee."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Музей вычислительной техники Дмитрия Бачило et au Центральный Сибирский геологический музей, après-midi au Музей истории и культуры народов Сибири и Дальнего Востока, puis un café à Skuratov Coffee.",
+  "jour 2 : parcours des mémoriaux, de la Аллея ветеранов au Памятник академику Д.Беляеву с лисой, avec des arrêts aux bancs du Скамейка-шпаргалка et du Скамейка из шишек, déjeuner à Анаит (cuisine arménienne).",
+  "jour 3 : journée nature au Утиное озеро, au Альпинарий et au Заячья горка, avec un dîner au DoubleDog BrewPub ou au Clever Irish Pub."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux d'histoire des sciences et de musées techniques, qui aiment marcher et découvrir une ville calme loin des circuits touristiques classiques.",
+ "date": "2026-12-18T21:21:29Z",
+ "modele": "claude-haiku-5-5"
+}

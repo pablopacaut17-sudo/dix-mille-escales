@@ -1,0 +1,38 @@
+{
+ "accroche": "Voorburg compte environ 38 000 habitants, aux Pays-Bas, et offre le rythme calme d'une ville à taille humaine. Les informations disponibles étant peu nombreuses, ces conseils restent volontairement généraux.",
+ "pourquoi": [
+  "Avec environ 38 000 habitants, Voorburg a une échelle humaine, plus calme qu'une grande métropole.",
+  "Elle permet de découvrir la vie néerlandaise en dehors des grands centres.",
+  "Pour qui veut sortir des itinéraires habituels, une petite ville change du rythme des capitales."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des commerces et des services directement auprès des établissements, car ils ne figurent pas dans les informations disponibles.",
+  "Renseignez-vous auprès de la mairie ou de l'office de tourisme local pour connaître les visites et événements en cours.",
+  "Dans une ville de cette taille, les options de transport peuvent être moins nombreuses qu'en métropole : prévoyez des marges de temps pour vos déplacements.",
+  "Quelques mots de néerlandais sont appréciés dans une petite ville, même si un bonjour et un merci suffisent pour créer un bon contact.",
+  "Vérifiez la météo le jour du départ et prévoyez des vêtements qui se superposent.",
+  "Si votre séjour tombe en période d'affluence, réservez votre hébergement à l'avance et confirmez la disponibilité auprès de l'établissement.",
+  "Gardez du temps libre dans votre programme : sans liste de sites à cocher, la ville se découvre en flânant."
+ ],
+ "a_eviter": [
+  "Attendre une offre touristique dense, comme dans une grande capitale.",
+  "Vous fier à des horaires ou à des tarifs trouvés en ligne sans les confirmer sur place ou auprès de l'établissement.",
+  "Partir sans avoir prévu votre trajet de retour.",
+  "Négliger la langue locale : prévoyez au minimum quelques formules de politesse."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Voorburg, je ne peux donc pas indiquer de période idéale. Consultez les normales et prévisions de la région avant de réserver, et adaptez vos dates à vos activités en extérieur.",
+ "un_jour": [
+  "Matin : commencer par une promenade sans itinéraire fixe dans le centre, pour repérer les rues et les commerces.",
+  "Midi : déjeuner dans un établissement local, choisi au fil des rues ou sur le conseil de l'office de tourisme.",
+  "Après-midi : consacrer du temps à une visite ou à un lieu culturel repéré sur place ou auprès de la mairie.",
+  "Fin de journée : profiter du calme d'une ville d'environ 38 000 habitants, sans programme chargé."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement, puis première promenade libre pour prendre la mesure de la ville.",
+  "jour 2 : journée consacrée aux visites et lieux culturels repérés auprès de la mairie ou de l'office de tourisme, avec un temps libre en fin d'après-midi.",
+  "jour 3 : matinée de flânerie dans les rues et les commerces, puis préparation du retour en vérifiant les horaires de transport."
+ ],
+ "pour_qui": "Voyageurs curieux qui apprécient les petites villes calmes et sont prêts à construire eux-mêmes leur programme.",
+ "date": "2026-12-18T21:43:17Z",
+ "modele": "claude-haiku-5-5"
+}

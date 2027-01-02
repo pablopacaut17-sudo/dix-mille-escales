@@ -1,0 +1,41 @@
+{
+ "accroche": "Kyurdarmir est une ville azerbaïdjanaise d'environ 19 100 habitants, à taille humaine et loin des grands axes touristiques. Elle se découvre au fil de ses musées, de ses parcs et de ses nombreux cafés.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec près de 19 100 habitants, où l'on peut prendre le temps de flâner.",
+  "Deux musées, le Tarix Muzeyi et le Heydər Əliyev Muzeyi, permettent de découvrir l'histoire locale et la figure de Heydər Əliyev.",
+  "Plusieurs parcs, dont le Heydər Əliyev Parkı, le 1941-1945 Parkı et le Dəmiryol Bağı, offrent des pauses agréables entre deux visites.",
+  "Une offre de cafés et de restaurants relativement dense au regard de la taille de la ville, avec 18 adresses répertoriées, pour tous les budgets et tous les moments de la journée."
+ ],
+ "conseils": [
+  "Commencez par le Tarix Muzeyi : c'est un bon point de départ pour comprendre la ville avant de poursuivre la visite.",
+  "Vérifiez les horaires des musées et des parcs avant de partir, car nos données ne les précisent pas.",
+  "Les cafés sont nombreux et conviennent bien aux pauses entre deux visites, comme le Durna kafe ou le Yeni Dad Kafe.",
+  "Pour un repas simple et rapide, le Kəbab, classé en restauration rapide, est une option pratique.",
+  "Plusieurs adresses sont des salles de fêtes (Şadlıq Sarayı) : renseignez-vous avant de venir en groupe ou pour un repas important.",
+  "Renseignez-vous sur les moyens de paiement acceptés avant de partir, car ce point ne figure pas dans nos données.",
+  "Quelques mots d'azerbaïdjanais sont appréciés, comme « Təşəkkür edirəm » pour dire merci.",
+  "Le Dəmiryol Bağı, parc situé près de la voie ferrée, se prête bien à une promenade en fin de journée."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée alors qu'on peut prendre plus de temps pour les parcs et les cafés.",
+  "Arriver un jour de fermeture sans avoir vérifié les horaires des musées.",
+  "Se fier à des informations anciennes sur les horaires ou les adresses de restaurants, qui peuvent évoluer.",
+  "Arriver en groupe sans réserver dans une salle de fêtes ou un restaurant de grande capacité.",
+  "Négliger les parcs, qui constituent une part importante de la vie quotidienne de la ville."
+ ],
+ "quand_partir": "Les normales climatiques n'étant pas fournies dans les données dont nous disposons, aucune période ne peut être recommandée avec certitude. Consultez des données météorologiques de référence avant de fixer vos dates, en particulier pour les déplacements à pied entre les parcs et les musées.",
+ "un_jour": [
+  "Matinée au Tarix Muzeyi pour comprendre l'histoire de la ville.",
+  "Visite du Heydər Əliyev Muzeyi, consacré à la figure de Heydər Əliyev.",
+  "Promenade au Heydər Əliyev Parkı, puis déjeuner au Vağzal Restoran.",
+  "Fin d'après-midi au Dəmiryol Bağı, avant un dernier café au Yeni Dad Kafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Tarix Muzeyi et du Heydər Əliyev Muzeyi dans la matinée, puis promenade au Heydər Əliyev Parkı l'après-midi, avec une pause au Durna kafe.",
+  "Jour 2 : découverte des parcs 1941-1945 Parkı et Heydərçilər Parkı, déjeuner au Günəş Restoran, puis fin d'après-midi au Dəmiryol Bağı.",
+  "Jour 3 : visite du Şəhidlər Xiyabanı, puis dernier repas au Karvan Restoran ou au Nicat Restoran avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de vie locale, qui aime prendre son temps dans des villes peu fréquentées et découvrir les cafés et les parcs au rythme des habitants.",
+ "date": "2026-12-18T23:07:23Z",
+ "modele": "claude-haiku-5-5"
+}

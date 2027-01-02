@@ -1,0 +1,42 @@
+{
+ "accroche": "Lumiar est une freguesia de Lisbonne où l'on peut enchaîner quatre musées, une pause dans un grand parc et des tables allant de la pâtisserie portugaise à la cuisine japonaise. C'est un quartier à parcourir à votre rythme, loin de l'agitation des itinéraires habituels.",
+ "pourquoi": [
+  "Quatre musées se trouvent dans le secteur : le Museu de Lisboa - Palácio Pimenta, le Museu Nacional do Traje e da Moda, le Museu Bordalo Pinheiro et le Museu Nacional do Teatro e da Dança.",
+  "Le Parque da Quinta das Conchas e dos Lilases offre un espace vert où marquer une pause entre deux visites.",
+  "La sélection de restaurants et de cafés est variée, avec des adresses portugaises, italiennes, japonaises ou méditerranéennes.",
+  "Les prix y sont plus bas qu'en France : selon l'indice disponible, le niveau est d'environ 79 % de celui de la France.",
+  "Lumiar fait partie de Lisbonne, ce qui permet de rejoindre facilement le reste de la ville pour compléter un séjour."
+ ],
+ "conseils": [
+  "Regroupez les musées par secteur pour éviter de multiplier les trajets dans la même journée.",
+  "Commencez la journée à la Padaria Portuguesa, une adresse de café, de sandwichs et de petit-déjeuner à la portugaise.",
+  "Pour un déjeuner ou un dîner plus complet, la Cervejaria Vá-Vá propose une cuisine portugaise et européenne, avec une large place au poisson.",
+  "La Taberna Londrina sert une cuisine régionale portugaise, un bon choix pour goûter les plats du pays.",
+  "Si vous aimez les grillades, le Prego da Peixaria est à retenir ; pour une cuisine méditerranéenne, essayez l'Escolha Natura.",
+  "Pour une pause sucrée, le café O Trenó propose pâtisseries et plats régionaux.",
+  "Les horaires des musées et des restaurants ne figurent pas dans nos relevés : vérifiez-les sur place ou avant de sortir.",
+  "Dans les restaurants de type japonais, le Sakura (Entrecampos) est référencé pour ses sushis, tandis que le Richard's Garden combine cuisines japonaise, portugaise et italienne."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans prévoir la pluie : en décembre, on relève 110 mm de pluie sur 11 jours.",
+  "Visiter le parc et les musées en plein mois d'août sans protection contre la chaleur, avec des températures maximales moyennes de 29,1 °C.",
+  "Limiter son repas aux enseignes de restauration rapide, alors que les adresses locales offrent davantage de choix.",
+  "Compter sur des horaires d'ouverture sans les vérifier, surtout pour les musées.",
+  "Organiser une visite trop chargée : les trajets entre les lieux demandent du temps, et mieux vaut moins de sites bien vus."
+ ],
+ "quand_partir": "Mai et juin sont les mois les plus agréables, avec des maximales moyennes de 23,4 °C puis 25,9 °C et peu de pluie (18 mm et 22 mm). Septembre reste doux (25,8 °C), mais octobre est plus humide avec 91 mm. De novembre à mars, les températures restent autour de 15 à 18 °C et les jours de pluie sont fréquents.",
+ "un_jour": [
+  "Matin : visite du Museu Nacional do Traje e da Moda, puis du Museu Nacional do Teatro e da Dança.",
+  "Déjeuner à la Cervejaria Vá-Vá ou à la Taberna Londrina, selon l'envie de poisson ou de cuisine régionale.",
+  "Après-midi : visite du Museu de Lisboa - Palácio Pimenta, puis du Museu Bordalo Pinheiro.",
+  "Fin de journée : détente au Parque da Quinta das Conchas e dos Lilases, suivie d'une pause pâtisserie au café O Trenó."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des quatre musées, en les regroupant par demi-journée : Museu de Lisboa - Palácio Pimenta, Museu Nacional do Traje e da Moda, Museu Bordalo Pinheiro et Museu Nacional do Teatro e da Dança. Déjeuner à la Taberna Londrina.",
+  "Jour 2 : petit-déjeuner à la Padaria Portuguesa, puis matinée au Parque da Quinta das Conchas e dos Lilases. Déjeuner à la Cervejaria Vá-Vá et dîner à l'Escolha Natura.",
+  "Jour 3 : grillades au Prego da Peixaria, puis sushis au Sakura (Entrecampos). Pour finir, pause au Richard's Garden ou au Tatu avant de quitter le quartier."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et de vie de quartier, qui apprécie de manger local à petit prix et de prendre le temps de flâner.",
+ "date": "2026-12-09T14:29:57Z",
+ "modele": "claude-haiku-5-5"
+}

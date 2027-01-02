@@ -1,0 +1,40 @@
+{
+ "accroche": "Kamigyō-ku, quartier de Kyōto au Japon, réunit une grande densité de sanctuaires, de temples, de musées et de jardins. On y passe facilement d'un palais impérial à un atelier d'art ou à une bonne table de ramen.",
+ "pourquoi": [
+  "Le Palais impérial de Kyōto et les sanctuaires de Yasaka, Heian et Shimogamo offrent un aperçu varié du patrimoine religieux et politique de la ville.",
+  "Les musées sont nombreux et très différents les uns des autres, du Musée international du manga de Kyōto au Musée de l'Ikebana en passant par le Centre artistique de Kyoto.",
+  "Les jardins, comme Murin-an, sont l'occasion de moments plus calmes entre deux visites.",
+  "L'offre de cafés et de restaurants est large, avec des adresses de ramen, de cuisine japonaise, d'italien et de bagels, ce qui permet de varier les repas au fil des jours."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les jours de fermeture de chaque lieu avant de partir, car ces informations ne figurent pas dans notre sélection et peuvent changer.",
+  "Regroupez les visites par secteur : les sanctuaires de Yasaka, Heian et Mikane se prêtent à une même demi-journée.",
+  "Pour les sanctuaires et temples, prévoyez une tenue discrète et des chaussures faciles à enlever, les règles d'accès pouvant varier d'un lieu à l'autre.",
+  "Réservez une journée pour les musées les plus spécialisés, comme le Musée international du manga ou le Musée de l'Ikebana, afin de ne pas les survoler.",
+  "Essayez le ramen au lait de soja d'Uno Yukiko à Gion, une adresse listée parmi les restaurants de la zone.",
+  "Gardez une pause café dans la journée : la liste compte plusieurs cafés de spécialité, dont Hashimoto Coffee et Weekenders Coffee Tominokoji.",
+  "Pour un repas rapide, la Restauration rapide Ponzu... pardon, la cuisine de poulet frit de Motoso Karaage Honpo Horimaru peut dépanner entre deux visites.",
+  "Le Kyoto Ramen Craze et Mugyu Vol.1 sont deux adresses de ramen à comparer si vous aimez ce plat."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la densité de lieux impose de faire des choix.",
+  "Arriver sans avoir vérifié les horaires, en particulier pour les musées et les jardins.",
+  "Ignorer les codes des lieux de culte, comme la discrétion et le respect des zones réservées.",
+  "Enchaîner les visites sans pause, alors que les cafés et les jardins offrent des respirations naturelles."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies dans les faits vérifiés, donc aucune recommandation saisonnière précise ne peut être formulée ici. Consultez les données météorologiques officielles de Kyōto avant de fixer vos dates, notamment si vous prévoyez de visiter les jardins et les sites extérieurs.",
+ "un_jour": [
+  "Matin : visite du Palais impérial de Kyōto.",
+  "Late morning : sanctuaire de Yasaka et Sanctuaire Mikane.",
+  "Déjeuner : ramen au lait de soja chez Uno Yukiko à Gion.",
+  "Après-midi : Musée international du manga de Kyōto, puis pause au Blue Bottle Coffee ou au Hashimoto Coffee."
+ ],
+ "trois_jours": [
+  "Jour 1 : Palais impérial de Kyōto, sanctuaire de Yasaka, dîner au Osteria Italiana 7 EMBERS.",
+  "Jour 2 : Sanctuaire Shimogamo, Musée de l'Ikebana, jardin Murin-an, pause au Weekenders Coffee Tominokoji.",
+  "Jour 3 : Musée international du manga de Kyōto, Centre artistique de Kyoto, dîner au Kyoto Ramen Craze."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de patrimoine religieux, de musées et de jardins, qui aiment alterner visites culturelles et pauses dans des cafés.",
+ "date": "2026-12-18T20:50:17Z",
+ "modele": "claude-haiku-5-5"
+}

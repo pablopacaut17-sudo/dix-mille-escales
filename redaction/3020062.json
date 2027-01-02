@@ -1,0 +1,40 @@
+{
+ "accroche": "Épernay est une ville française d'environ 27 000 habitants, à découvrir à son rythme. Ce guide se limite aux informations vérifiées dont nous disposons, et ne cite que des repères généraux.",
+ "pourquoi": [
+  "Épernay offre une échelle humaine, qui permet de se déplacer à pied et de flâner sans itinéraire précis.",
+  "Une ville de taille moyenne donne souvent un contact plus direct avec ses habitants que les grandes agglomérations.",
+  "Pour un séjour court, c'est une étape qui change du rythme des métropoles.",
+  "Son statut de ville française la rend simple à organiser, sans démarches particulières pour un voyageur européen."
+ ],
+ "conseils": [
+  "Renseignez-vous auprès de l'office de tourisme local dès votre arrivée : c'est la source la plus fiable pour les horaires et les visites en cours.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer, car les commerces et les lieux culturels d'une ville de cette taille ne fonctionnent pas toujours en continu.",
+  "Prévoyez de la marche : le plus simple pour découvrir une ville de cette taille reste de la parcourir à pied.",
+  "Consultez les transports en commun ou les modes de location disponibles sur place avant votre voyage, pour éviter les mauvaises surprises.",
+  "Réservez votre hébergement à l'avance si votre séjour tombe pendant une période de forte fréquentation.",
+  "Emportez de l'argent liquide en plus de votre carte bancaire, par précaution, et vérifiez les modes de paiement acceptés.",
+  "Gardez un peu de temps libre sans programme fixe : les meilleures découvertes se font souvent au hasard des rues.",
+  "Demandez conseil aux commerçants et aux habitants, qui connaissent les bonnes adresses mieux que n'importe quel guide."
+ ],
+ "a_eviter": [
+  "Organiser votre journée sans vérifier les horaires, ce qui peut vous faire arriver devant des lieux fermés.",
+  "Compter sur des transports fréquents sans les avoir consultés à l'avance.",
+  "Arriver sans réservation pendant une période d'affluence.",
+  "Négliger la préparation : les informations pratiques sont à confirmer sur place, pas à supposer."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés dont nous disposons, et nous ne pouvons donc pas recommander une saison en nous appuyant sur des données. Consultez les relevés météorologiques de référence avant de fixer vos dates, et adaptez vos bagages au climat de la période choisie.",
+ "un_jour": [
+  "Matin : arrivez en début de journée et commencez par le centre-ville à pied, en repérant les axes principaux.",
+  "Mi-journée : passez à l'office de tourisme pour demander les lieux ouverts et les visites disponibles ce jour-là.",
+  "Après-midi : flânez dans les rues et entrez dans les lieux qui vous attirent, en vérifiant leurs horaires sur place.",
+  "Fin de journée : prenez un repas dans un établissement de votre choix, après avoir demandé une recommandation locale."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à pied, arrivée, repérage des axes et premiers contacts avec l'office de tourisme.",
+  "jour 2 : visites des lieux accessibles selon les horaires confirmés sur place, avec une pause libre en milieu de journée.",
+  "jour 3 : temps plus libre pour revenir sur les endroits appréciés, puis départ en tenant compte de vos horaires de transport."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux qui aime flâner dans une ville à taille humaine et préparer son programme sur place.",
+ "date": "2026-12-18T22:19:22Z",
+ "modele": "claude-haiku-5-5"
+}

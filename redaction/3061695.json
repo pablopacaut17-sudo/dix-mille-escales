@@ -1,0 +1,42 @@
+{
+ "accroche": "Žďár nad Sázavou est une ville tchèque d'environ vingt mille habitants, où le château, ses jardins et plusieurs lieux de culte se découvrent à pied. Entre musées, mémoriaux et pauses dans les cafés du centre, on y trouve un rythme calme et une vie locale bien ancrée.",
+ "pourquoi": [
+  "Le château (Zámek Žďár nad Sázavou) et ses jardins (Zámecké zahrady) forment le cœur patrimonial de la visite.",
+  "Les musées sont nombreux pour une ville de cette taille : le Musée régional (Regionální muzeum města Žďáru nad Sázavou), l'Ancienne mairie (Stará radnice) et le Muzeum nové generace Žďár.",
+  "Les églises et lieux de pèlerinage, dont l'église Saint-Jean-Népomucène à Zelená Hora, permettent de sortir de la ville vers les collines.",
+  "Les espaces de nature sont accessibles, avec le parc « U Ivana », le récréatif Pilák et le sentier pédagogique autour de l'étang Konvent.",
+  "Les cafés et restaurants, du bistro asiatique aux pizzerias en passant par les bières artisanales de Revolta, offrent une belle variété pour les pauses."
+ ],
+ "conseils": [
+  "Commencez par le château et les jardins, qui se visitent facilement en une demi-matinée avant de rayonner vers le reste de la ville.",
+  "Prévoyez une halte au Musée régional, qui permet de situer l'histoire locale avant de parcourir les mémoriaux de la ville.",
+  "Les mémoriaux sont nombreux et répartis dans toute la ville ; un simple itinéraire à pied permet d'en voir une bonne partie sans détour.",
+  "Pour une pause gourmande, la Cukrárna U tří hvězd est une pâtisserie-salon de thé à intégrer à votre parcours de café.",
+  "Si vous aimez les bières, le Revolta Beer & Cafe et le Number Two offrent un bon cadre pour une fin de journée.",
+  "Pour un déjeuner plus local, l'Originál restaurace Ingot 1869 et la Restaurace U Pily Žďár proposent une cuisine régionale.",
+  "Le sentier pédagogique autour de l'étang Konvent et le parc « U Ivana » conviennent bien à une promenade tranquille entre deux visites.",
+  "Pour rejoindre Zelená Hora, prévoyez du temps supplémentaire : le lieu de pèlerinage se situe à l'écart du centre."
+ ],
+ "a_eviter": [
+  "Ne pas planifier la visite sans vérifier les horaires sur place : les données disponibles ne les précisent pas pour les musées, églises et mémoriaux.",
+  "Ne pas réduire la ville à son centre : le château, les espaces naturels et Zelená Hora méritent chacun une demi-journée ou plus.",
+  "Ne pas confondre les nombreux mémoriaux, souvent dédiés à des personnes ou des événements différents ; lire les inscriptions aide à comprendre chacun d'eux.",
+  "Ne pas supposer que tous les cafés et restaurants sont ouverts aux mêmes heures ; certains sont des pubs, d'autres des cafés de quartier."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies dans les faits vérifiés, je ne peux donc pas recommander une saison précise. Les activités de plein air (parc, Pilák, sentier de l'étang Konvent) dépendront naturellement de la météo le jour de votre visite, à vérifier avant de partir.",
+ "un_jour": [
+  "Matin : visite du château de Žďár nad Sázavou et de ses jardins.",
+  "Midi : déjeuner à l'Originál restaurace Ingot 1869 ou à la Restaurace U Pily Žďár.",
+  "Début d'après-midi : visite du Regionální muzeum města Žďáru nad Sázavou, puis de l'Ancienne mairie (Stará radnice).",
+  "Fin d'après-midi : promenade au parc « U Ivana » et halte à la Cukrárna U tří hvězd.",
+  "Soirée : dîner au Tom vaří bistro ou à la Pizzerie u Michala, puis verre au Revolta Beer & Cafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre historique avec le château et ses jardins, le Regionální muzeum, la Stará radnice et le Muzeum nové generace Žďár, puis dîner à la Restaurace u Pošty.",
+  "Jour 2 : excursion vers Zelená Hora pour l'église Saint-Jean-Népomucène, suivie d'une promenade dans les espaces naturels protégés de la région et d'un repas à la Restaurace Na Farských.",
+  "Jour 3 : balade au sentier pédagogique autour de l'étang Konvent et au Rekreační areál Pilák, puis parcours des mémoriaux de la ville avant une dernière pause au Kávavan Za Humny."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux d'histoire et de patrimoine local, qui aiment flâner entre musées, églises et cafés sans chercher l'agitation d'une grande ville.",
+ "date": "2026-12-18T22:57:56Z",
+ "modele": "claude-haiku-5-5"
+}

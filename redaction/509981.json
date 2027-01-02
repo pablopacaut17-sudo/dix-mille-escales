@@ -1,0 +1,42 @@
+{
+ "accroche": "Petrovskaya est une ville russe d'environ 30 000 habitants, où l'on vient surtout pour ses mémoriaux et une offre de restauration étonnamment variée. Les prix y sont nettement plus bas qu'en France, ce qui rend les repas et les pauses faciles à multiplier.",
+ "pourquoi": [
+  "Les deux mémoriaux de la ville, dédiés à V. I. Lénine et aux victimes de la Grande Guerre patriotique, permettent de prendre le pouls de l'histoire locale en quelques heures.",
+  "La liste des adresses de restauration couvre des registres très différents, des restaurants aux cafés, en passant par les burgers, les sushis, la pizza et les bars.",
+  "Selon l'indice fourni, le niveau des prix est d'environ 46 % de celui de la France, ce qui rend le séjour accessible à petit budget.",
+  "La ville se parcourt facilement à pied entre ses lieux de mémoire et ses adresses de restauration, sans demander de long déplacement.",
+  "Le voyage hors saison froide reste possible grâce à des étés doux et à des printemps et automnes aux températures modérées."
+ ],
+ "conseils": [
+  "Commencez par les deux mémoriaux, car ce sont les seuls lieux touristiques clairement identifiés dans les données disponibles.",
+  "Pour un déjeuner sur le pouce, les adresses de restauration rapide sont nombreuses : burgers, sushis, pizza, shawarma ou donuts.",
+  "Pour un repas plus posé, le restaurant Метрополь Холл propose une cuisine à la fois locale, russe et internationale, avec du barbecue et une table plus raffinée.",
+  "Si vous cherchez un café pour faire une pause, SkyPort et Клюква sont référencés comme cafés.",
+  "Vérifiez les horaires d'ouverture sur place ou en direct, car ils ne figurent pas dans les informations dont nous disposons.",
+  "Prévoyez des vêtements chauds de novembre à mars, quand les températures maximales restent proches de zéro ou négatives.",
+  "Gardez un parapluie pour l'été et l'automne, les mois de juillet et d'octobre étant parmi les plus pluvieux.",
+  "Pour les soirées, les bars Бармен et Алкомаркет 40 градусов figurent dans la liste, à associer à un repas plus tôt dans la soirée."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver pour visiter les mémoriaux à la journée sans protection : les maximales de janvier et février restent autour de -4 °C.",
+  "Compter uniquement sur la pluie ou la neige pour fixer votre programme : le nombre de jours de pluie reste élevé de novembre à janvier.",
+  "Vous limiter à un seul type d'établissement : la restauration rapide est très présente, mais les restaurants et cafés offrent un autre rythme.",
+  "Supposer que tous les établissements sont ouverts en continu ; faute d'horaires fiables, vérifiez avant de vous déplacer.",
+  "Négliger les vérifications pratiques avant de partir, car les informations disponibles sur les transports et l'hébergement sont limitées."
+ ],
+ "quand_partir": "Les mois de mai à septembre offrent des températures maximales agréables, de 17 °C en mai à près de 26 °C en juillet. Septembre se distingue avec environ 17 °C et seulement 40 mm de pluie répartis sur 8 jours, ce qui en fait probablement la période la plus confortable. Juillet, le mois le plus chaud, est aussi le plus arrosé.",
+ "un_jour": [
+  "Matin : visite du mémorial dédié à V. I. Lénine, puis du Памятник погибшим в Великой Отечественной войне.",
+  "Midi : déjeuner au restaurant Метрополь Холл, pour goûter à la cuisine locale et russe.",
+  "Après-midi : pause café à SkyPort ou Клюква.",
+  "Fin de journée : dîner au restaurant Коробово, à l'ambiance plus européenne, puis verre dans un des bars de la liste."
+ ],
+ "trois_jours": [
+  "jour 1 : visite des deux mémoriaux, Памятник погибшим в Великой Отечественной войне et В. И. Ленину, et déjeuner au Метрополь Холл.",
+  "jour 2 : tour gourmand dans les établissements de restauration rapide, comme Up Sushi, Додо Пицца, Бистро 24, Магбургер ou Помпончик, pour comparer les saveurs à petit prix.",
+  "jour 3 : journée plus tranquille avec café à SkyPort ou Клюква, dîner au Столовая ou au Сушисет и Пицца, et soirée au bar Бармен."
+ ],
+ "pour_qui": "Ce séjour convient surtout à un voyageur curieux d'histoire qui voyage à petit budget, qui aime découvrir la vie locale à travers ses cafés et ses tables variées, et qui accepte une offre touristique encore modeste.",
+ "date": "2026-12-09T17:21:49Z",
+ "modele": "claude-haiku-5-5"
+}

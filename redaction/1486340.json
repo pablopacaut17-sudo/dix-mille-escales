@@ -1,0 +1,43 @@
+{
+ "accroche": "Yarovoye compte un peu plus de 21 000 habitants et se découvre à pied, entre mémoriaux, parc municipal et falaise. C'est une étape simple et sans prétention, qui se prête bien à une visite prise à son rythme.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 21 000 habitants, où l'on peut tout parcourir à pied.",
+  "Plusieurs mémoriaux qui témoignent de la mémoire militaire locale, de la Grande Guerre patriotique aux opérations plus récentes.",
+  "Un parc municipal et une falaise, qui offrent des pauses en plein air loin de l'agitation.",
+  "Une offre de cafés et de restaurants variée, des tables plus posées aux adresses de restauration rapide.",
+  "Un musée de la ville, pour replacer le lieu dans son histoire avant de partir à la découverte du reste."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en russe sur place : préparez-vous à l'alphabet cyrillique ou téléchargez une application de traduction utilisable hors ligne.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place ou auprès de l'établissement la veille, notamment pour le musée.",
+  "Les mémoriaux se visitent sans difficulté en une matinée ; regroupez-les dans un même parcours pour éviter les allers-retours.",
+  "Le parc municipal est un bon point de repère pour organiser votre journée, entre deux visites ou avant un repas.",
+  "Pour une pause rapide, la shawarma figure parmi les options de restauration rapide proposées dans la ville.",
+  "Pour un déjeuner plus posé, plusieurs cafés de la liste sont là, comme Турандот ou Дача, à vérifier sur place.",
+  "Les mémoriaux demandent du calme : adoptez une attitude respectueuse, surtout lors des cérémonies éventuelles.",
+  "La falaise, présentée comme un ravin dans nos données, se parcourt à pied : prévoyez des chaussures confortables."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les lieux sont nombreux et répartis dans la ville, mieux vaut ralentir.",
+  "Arriver sans avoir vérifié les horaires du musée et des mémoriaux, qui ne sont pas précisés ici.",
+  "Négliger le parc et la falaise en se contentant du centre : ce sont les espaces les plus aérés de la visite.",
+  "Limiter tous ses repas à un seul type d'établissement, alors que la liste propose cafés, restaurants, bar et restauration rapide.",
+  "Traverser les mémoriaux sans prendre le temps de les regarder : ce sont des lieux de recueillement."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, nous ne pouvons donc pas recommander une saison précise. Consultez des sources météorologiques locales avant le départ pour choisir une période adaptée aux promenades dans le parc et jusqu'à la falaise.",
+ "un_jour": [
+  "Matinée au Musée de la ville pour découvrir l'histoire locale.",
+  "Parcours des mémoriaux : d'abord le mémorial aux morts de la Grande Guerre patriotique, puis celui dédié aux gardes-frontières et celui consacré aux morts de l'opération militaire spéciale.",
+  "Déjeuner dans l'un des cafés de la liste, par exemple Русь ou Дача.",
+  "Après-midi au Городской Парк, puis marche jusqu'à la falaise (ravin).",
+  "Dîner au Причал 22 ou au Chin-Chin, selon votre envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Музей города, puis du mémorial à V. I. Lénine et du mémorial à G.S. Vereshchagin, avec un déjeuner au café Под клёнами.",
+  "Jour 2 : parcours des mémoriaux aux morts de la Grande Guerre patriotique, de l'opération militaire spéciale et aux gardes-frontières, puis déjeuner au Турандот et après-midi au Городской Парк.",
+  "Jour 3 : marche jusqu'à la falaise (ravin), déjeuner à la столовая, puis fin de journée au Мохито ou à l'Узбечка, avec un verre au Рейс."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de mémoire locale, qui apprécie les villes à taille humaine et les promenades tranquilles.",
+ "date": "2026-12-18T22:51:37Z",
+ "modele": "claude-haiku-5-5"
+}

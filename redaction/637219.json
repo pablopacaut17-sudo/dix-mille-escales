@@ -1,0 +1,42 @@
+{
+ "accroche": "Seinäjoki est une ville finlandaise de l'Ostrobotnie du Sud, capitale régionale, située à la lisière est des grandes plaines d'Ostrobotnie. Sa vie tourne autour de ses nombreux parcs, de ses musées et de ses lieux de mémoire, dans une ville au développement récent.",
+ "pourquoi": [
+  "La ville compte une grande densité de parcs, dont Keskuspuisto, Tangopuisto, Mannerheimin puisto ou Lakeudenpuisto, qui invitent à flâner.",
+  "Les lieux de mémoire, comme le mémorial aux victimes des bombardements de la guerre d'Hiver ou le monument Tuolta se tulloo, offrent une lecture concrète de l'histoire militaire et civile du pays.",
+  "Le musée de la Garde civile et de la Lotta Svärd et le musée de l'hôpital permettent de comprendre l'histoire locale au XXe siècle.",
+  "Le sommet Jouppilan vuori, le belvédère Periskooppi et la baie de Puutosenlahti donnent des points de vue sur le paysage environnant.",
+  "Ville de taille moyenne, Seinäjoki se parcourt à pied et permet de voir plusieurs lieux dans une même journée."
+ ],
+ "conseils": [
+  "Commencez par le centre et les parcs proches les uns des autres, ce qui évite les déplacements inutiles dans une ville de cette taille.",
+  "Prévoyez des vêtements de pluie en été : juillet est le mois le plus arrosé, avec environ 90 mm de précipitations en moyenne.",
+  "Les mémoriaux sont souvent de petites plaques ou stèles dispersées dans les parcs ; repérez-les à l'avance sur une carte pour ne pas les manquer.",
+  "Pour manger à midi, les cafés et les buffets sont nombreux : le Valkoinen puu pour un dessert ou une pizza, le Lounaskahvila Hilla pour une cuisine régionale.",
+  "Pour une cuisine différente, The Olive Lounge propose des plats méditerranéens et turcs, et Pancho Villa une cuisine mexicaine.",
+  "En soirée, les pubs comme le Wilson Pub ou le Taphouse 60100 sont des options simples pour une sortie sans programme formel.",
+  "Gardez en tête que les prix sont environ 11 % plus élevés qu'en France selon l'indice disponible : un budget calé sur la France sera un peu juste.",
+  "Les parcs se prêtent bien à un pique-nique en saison chaude, lorsque les températures dépassent régulièrement 13 °C à partir de mai."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : de novembre à mars, les températures maximales moyennes restent négatives ou proches de zéro.",
+  "Partir en juillet sans protection contre la pluie, le mois le plus humide de l'année.",
+  "Compter sur les prix français pour votre budget, la ville étant environ 11 % plus chère selon l'indice fourni.",
+  "Chercher les mémoriaux sans plan : nombre d'entre eux sont discrets et disséminés dans les parcs."
+ ],
+ "quand_partir": "Les mois les plus agréables vont de mai à septembre, avec des maximales moyennes de 13,7 °C à 21,1 °C et un pic en juillet. Juin et août offrent un bon compromis entre températures douces et journées longues pour explorer les parcs. Pendant l'hiver, de décembre à février, les maximales moyennes descendent entre -2,9 °C et -5,5 °C.",
+ "un_jour": [
+  "Matin : promenade au parc Keskuspuisto, puis visite du parc Tangopuisto à proximité.",
+  "Midi : déjeuner au Lounaskahvila Hilla, cuisine régionale.",
+  "Après-midi : visite du musée de la Garde civile et de la Lotta Svärd, puis du musée de l'hôpital.",
+  "Fin d'après-midi : marche jusqu'au sommet Jouppilan vuori, avec vue sur la ville et ses environs.",
+  "Soirée : dîner au Olive Lounge ou un verre au Wilson Pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre et des parcs (Keskuspuisto, Tangopuisto, Mannerheimin puisto, Lakeudenpuisto), déjeuner au Valkoinen puu, soirée au Wilson Pub.",
+  "Jour 2 : musées et mémoire, avec le musée de la Garde civile et de la Lotta Svärd, le musée de l'hôpital, le monument Tuolta se tulloo et le mémorial aux victimes des bombardements de la guerre d'Hiver ; dîner au Pancho Villa.",
+  "Jour 3 : nature et points de vue, avec le sommet Jouppilan vuori, le belvédère Periskooppi, la baie de Puutosenlahti et la réserve naturelle Ruutipuiston luonnonsuojelualue ; déjeuner au Marttilan Talli avant de partir."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime flâner dans les parcs, s'intéresser à l'histoire militaire et civile de la Finlande et découvrir une ville régionale sans affluence touristique.",
+ "date": "2026-12-09T11:06:36Z",
+ "modele": "claude-haiku-5-5"
+}

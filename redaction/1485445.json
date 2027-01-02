@@ -1,0 +1,42 @@
+{
+ "accroche": "Zarechnyy, dans l'oblast de Sverdlovsk, est une ville née de la construction de la centrale nucléaire de Beloïarsk, dont elle dépend encore aujourd'hui. Entre musées, baies et cafés, elle se découvre à un rythme tranquille, à la rencontre d'une histoire industrielle singulière.",
+ "pourquoi": [
+  "Son histoire est liée à un seul grand chantier : la ville est née dans le cadre de la construction de la centrale nucléaire de Beloïarsk, ce qui donne à sa visite une dimension industrielle et historique rare.",
+  "Le musée de minéralogie, de glyptique et d'art joaillier (Музей минералогии, камнерезного и ювелирного искусства) offre un détour original pour qui s'intéresse aux pierres et à l'artisanat.",
+  "Les deux baies, la Baie Tiède (Залив Тёплый) et la Baie des Sauveteurs (Залив Спасателей), permettent de s'éloigner du centre pendant la belle saison.",
+  "Le niveau des prix y est nettement inférieur à celui de la France, avec un indice de 0,46 par rapport à la France, ce qui rend les repas et les cafés accessibles.",
+  "La variété des adresses de restauration, des cafés aux sushis en passant par la cuisine régionale, donne de quoi composer des pauses agréables sans programme figé."
+ ],
+ "conseils": [
+  "Repérez en arrivant la correspondance entre les noms en cyrillique et leur traduction : la plupart des sites et des adresses sont signalés uniquement en russe.",
+  "Le Musée régional (Краеведческий музей) est un bon point de départ pour comprendre la ville avant de la parcourir à pied.",
+  "Le Mémorial de la Flamme éternelle (Вечный огонь) et celui consacré à Pierre et Fevronia (Петру и Февронье) se visitent facilement dans la même journée que le centre.",
+  "Prévoyez des vêtements chauds si vous venez en hiver : les températures maximales de janvier et décembre tournent autour de -12 °C à -14 °C.",
+  "Pour les baies, réservez une journée dégagée et emportez de quoi vous abriter, les précipitations sont régulières d'avril à octobre.",
+  "Le café Шоколад et le café Ностальжи sont des adresses simples pour une pause entre deux visites.",
+  "Pour un déjeuner sur le pouce, la restauration rapide ЧебурекМи convient bien ; pour un repas plus complet, la Столовая №2 propose une cuisine régionale.",
+  "Le pub Jawsspot peut servir de lieu de fin de soirée, si vous souhaitez prolonger la journée autour d'un verre."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans préparer une tenue adaptée : les mois de novembre à mars sont très froids et les sorties en extérieur deviennent vite pénibles.",
+  "Oublier que la ville vit au rythme de la centrale nucléaire : l'économie locale en dépend, et l'accès à certains sites industriels n'est pas une visite touristique ordinaire.",
+  "Partir en juillet sans protection contre la pluie : c'est le mois le plus arrosé, avec 86 mm de précipitations en moyenne.",
+  "Compter sur une offre de services très étendue : la liste des lieux à voir reste modeste, mieux vaut la combiner avec des pauses dans les cafés et restaurants.",
+  "Supposer que les noms sont traduits sur les panneaux : beaucoup de lieux sont désignés en cyrillique, et il est utile de les noter à l'avance."
+ ],
+ "quand_partir": "Les mois de mai à septembre offrent les températures les plus agréables, avec des maximales de 14,5 °C à 23,6 °C selon les normales. Juillet est le mois le plus pluvieux (86 mm), tandis que mai et septembre conjuguent températures douces et précipitations plus modérées. Les mois d'hiver, avec des maximales négatives, conviennent surtout à un séjour centré sur les musées et les cafés.",
+ "un_jour": [
+  "Commencez la matinée au Musée de minéralogie, de glyptique et d'art joaillier (Музей минералогии, камнерезного и ювелирного искусства), puis passez au Musée régional (Краеведческий музей).",
+  "Déjeunez à la Столовая №2, qui propose une cuisine régionale.",
+  "Dans l'après-midi, rendez-vous au Mémorial de la Flamme éternelle (Вечный огонь) puis au Mémorial de Pierre et Fevronia (Петру и Февронье).",
+  "Terminez la journée au Monument aux amoureux (Памятник влюблённым), puis prenez un verre au café Ностальжи ou au pub Jawsspot."
+ ],
+ "trois_jours": [
+  "jour 1 : visite des musées, à commencer par le Musée de minéralogie, de glyptique et d'art joaillier (Музей минералогии, камнерезного и ювелирного искусства) et le Musée régional (Краеведческий музей), suivies d'un déjeuner à la Столовая №2 et d'une fin d'après-midi au café Шоколад.",
+  "jour 2 : journée de détente aux baies, la Baie Tiède (Залив Тёплый) et la Baie des Sauveteurs (Залив Спасателей), avec une pause au café Curanderos ou au café Каракум pour se restaurer.",
+  "jour 3 : découverte des sites contemporains, l'Atom (Атом) et la Rotonde (Ротонда), puis les mémoriaux de la Flamme éternelle et de Pierre et Fevronia, et un dîner au restaurant Жи-ши суши ou au restaurant зодиак."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire industrielle et de villes récentes, qui apprécie les musées, les lieux discrets et une vie locale sans grand tourisme.",
+ "date": "2026-12-09T17:59:11Z",
+ "modele": "claude-haiku-5-5"
+}

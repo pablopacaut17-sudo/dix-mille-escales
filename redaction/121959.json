@@ -1,0 +1,40 @@
+{
+ "accroche": "Nowshahr est une ville portuaire de 40 000 habitants, située sur la côte sud de la mer Caspienne, dans la province de Mazandéran. On la découvre au fil de ses parcs, de ses jardins et de ses cafés, au rythme de la vie d'une ville iranienne de taille moyenne.",
+ "pourquoi": [
+  "Nowshahr est une ville portuaire de la côte sud de la mer Caspienne, chef-lieu du comté et du district qui portent son nom.",
+  "Avec ses 40 000 habitants, c'est une ville à taille humaine, où l'on peut flâner sans programme trop chargé.",
+  "Plusieurs parcs et jardins jalonnent la ville, dont le Jardin botanique du nord du pays (باغ گیاهشناسی شمال کشور) et le parc Navid (بوستان نوید).",
+  "Les cafés et restaurants sont nombreux, des cafés de quartier comme Café 13 (کافی شاپ ۱۳) aux restaurants comme Kabab Bakhtiari (کباب بختیاری)."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés ici en persan : montrez-les écrits en caractères persans à vos interlocuteurs ou à un chauffeur, plutôt que de compter sur une translittération.",
+  "Les horaires et les tarifs des lieux ne figurent pas dans nos données : renseignez-vous sur place avant de vous déplacer.",
+  "Le Jalous Kharti (جالوس خرطی), présenté comme belvédère, mérite une place dans votre balade pour la vue sur la ville.",
+  "Pour une pause café ou thé, Café Estekan (کافه استکان) et Café Navah (کافه نواه) figurent parmi les adresses à retenir.",
+  "Pour un repas rapide, les fast-foods Kabak (فست فود کاباک), qui proposent pizzas et burgers, et Di To Di (دی تودی) sont sur la liste.",
+  "Les parcs Velayat (بوستان ولایت) et Salamat (بوستان سلامت) se prêtent à une pause au milieu de la journée.",
+  "De mai à septembre, les maxima dépassent 20 °C : privilégiez les sorties tôt le matin ou en fin de journée pour les jardins et les promenades.",
+  "En hiver, prévoyez des vêtements chauds, les maxima tombant à 3,5 °C en janvier et à 5 °C en février."
+ ],
+ "a_eviter": [
+  "Partir en octobre ou novembre sans protection contre la pluie : ce sont les mois les plus arrosés, avec 143 mm en octobre et 130 mm en novembre.",
+  "Se fier uniquement aux informations de ce guide pour les horaires : elles ne figurent pas dans nos données et peuvent avoir changé.",
+  "Chercher une offre balnéaire organisée : les éléments disponibles décrivent surtout une ville portuaire et ses espaces verts.",
+  "Transcrire les noms de lieux de mémoire : une même enseigne peut s'écrire différemment en alphabet latin, d'où l'intérêt de montrer le nom en persan."
+ ],
+ "quand_partir": "Mai et juin offrent les températures les plus douces (20 à 24 °C en maximum) avec peu de pluie, environ 20 mm par mois. Juillet et août sont plus chauds, autour de 26 °C, avec des pluies modérées. Octobre et novembre sont les mois les plus pluvieux de l'année.",
+ "un_jour": [
+  "Matin : visite du Jardin botanique du nord du pays (باغ گیاهشناسی شمال کشور).",
+  "Midi : déjeuner au Kabab Bakhtiari (کباب بختیاری) ou au Gilaneh (گیلانه).",
+  "Après-midi : promenade dans le parc Navid (بوستان نوید), puis le jardin Shahr Pasht (شهر پشت).",
+  "Fin de journée : montée au Jalous Kharti (جالوس خرطی), belvédère, puis pause au Café Navah (کافه نواه)."
+ ],
+ "trois_jours": [
+  "Jour 1 : Jardin botanique du nord du pays (باغ گیاهشناسی شمال کشور), parc Navid (بوستان نوید), pause au Café 13 (کافی شاپ ۱۳).",
+  "Jour 2 : Chashmeh Gerdoo (چشمه گردو), parc Velayat (بوستان ولایت), dîner au Restaurant Bandar (رستوران بندر).",
+  "Jour 3 : jardin Shahr Pasht (شهر پشت), parc Salamat (بوستان سلامت), Jalous Kharti (جالوس خرطی) en belvédère, déjeuner au Restaurant Kiyvano (رستوران کیوانو) et café au Café RM (کافه RM)."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne d'une ville iranienne de taille moyenne, qui aime flâner dans les parcs, les jardins et les cafés.",
+ "date": "2026-12-09T15:21:07Z",
+ "modele": "claude-haiku-5-5"
+}

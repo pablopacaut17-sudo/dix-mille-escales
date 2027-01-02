@@ -1,0 +1,40 @@
+{
+ "accroche": "Yelizavetinskaya est une stanitsa du Kouban fondée en 1821, où l'on vient pour une vie de bourg à taille humaine, avec ses collines, ses parcs et ses cafés. Ici, le rythme est tranquille et les prix restent bas.",
+ "pourquoi": [
+  "Le sommet Майская гора (Mayskaya gora) offre un point de vue sur la localité et ses environs, et c'est le lieu le plus souvent cité pour une première balade.",
+  "Les parcs de la ville, dont le parc de la Victoire (парк Победы) et le parc Mayskie gory, permettent de voir la vie locale en dehors du centre.",
+  "Le Lesopark Prirechny est un espace naturel protégé qui change du bâti et convient à une promenade plus paisible.",
+  "Le niveau des prix est nettement inférieur à celui de la France (indice d'environ 0,46 par rapport à la France), ce qui rend les repas et les cafés très abordables.",
+  "La ville compte une grande variété d'adresses pour manger, des restaurants de sushis aux cafés géorgiens, en passant par la pizza et le street food."
+ ],
+ "conseils": [
+  "Les noms de la plupart des lieux sont écrits en cyrillique : recopiez-les dans l'alphabet cyrillique sur votre téléphone avant de partir pour les montrer à quelqu'un ou les chercher.",
+  "Le sommet Майская гора est le meilleur point de départ pour vous orienter : prenez le temps d'y monter avant de choisir vos autres étapes.",
+  "Pour les repas, les établissements se répartissent entre restauration rapide (pizza, burgers, shawarma), cafés et restaurants de sushis : variez selon l'heure et l'envie.",
+  "Le café géorgien Сикварули (Sikvarouli) et les cafés Пражка (Prajka) et Дачный дворик (Dachny dvorik) sont des adresses idéales pour une pause l'après-midi.",
+  "Si vous aimez les ambiances de soirée, le pub Раковая у Влада (Rakovaya u Vlada) et le bar РуптуР (RuptuR) figurent parmi les options listées.",
+  "Les parcs sont plus agréables tôt le matin ou en fin de journée, surtout en plein été, quand les températures maximales dépassent souvent 30 °C de juin à août.",
+  "Les tarifs étant bas, prévoyez de tester plusieurs cafés et restaurants plutôt que de vous limiter à un seul."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir de protection : de juillet à août, les maximales moyennes atteignent environ 32 à 33 °C.",
+  "Se fier uniquement à l'alphabet latin pour se repérer : la quasi-totalité des noms de lieux et d'adresses sont en cyrillique.",
+  "Oublier que le sommet et les parcs se visitent en plein air : prévoyez des vêtements adaptés à la météo de la saison choisie.",
+  "Partir en hiver sans équipement chaud : en janvier et février, les maximales moyennes restent autour de 4 à 6 °C."
+ ],
+ "quand_partir": "Les mois de mai et de septembre offrent des températures maximales moyennes agréables, autour de 23 °C en mai et 26 °C en septembre, pour des balades sans chaleur écrasante. Juin à août sont les mois les plus chauds, avec des maximales de 28 à 33 °C, et août est le mois le moins pluvieux avec 34 mm de précipitations en moyenne. De novembre à février, les températures restent basses, autour de 4 à 11 °C, et décembre est le mois où il pleut le plus (76 mm).",
+ "un_jour": [
+  "Matinée : montez au sommet Майская гора (Mayskaya gora) pour découvrir la localité et ses environs depuis le haut.",
+  "Milieu de journée : promenez-vous dans le parc de la Victoire (парк Победы), un espace vert très fréquenté par les habitants.",
+  "Après-midi : continuez vers le Lesopark Prirechny, espace naturel protégé, pour une marche plus calme au milieu de la nature.",
+  "Soirée : terminez par une pause au café Пражка (Prajka), puis dînez dans l'un des restaurants de la ville selon votre envie."
+ ],
+ "trois_jours": [
+  "jour 1 : Montez au sommet Майская гора (Mayskaya gora) le matin, puis explorez le parc Mayskie gory de la ville, avant de terminer la journée au café Дачный дворик (Dachny dvorik).",
+  "jour 2 : Consacrez la matinée au parc de la Victoire (парк Победы), puis l'après-midi au Lesopark Prirechny, espace naturel protégé, et dînez au café Сикварули (Sikvarouli).",
+  "jour 3 : Journée tranquille dédiée à la découverte culinaire : petit-déjeuner au café Пражка холл (Prajka Hall), déjeuner dans un restaurant de sushis comme Суши Даром (Sushi Darom), puis soirée au pub Раковая у Влада (Rakovaya u Vlada)."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de la vie de province russe, qui aiment les balades en plein air, les petites adresses de cafés et les budgets modérés.",
+ "date": "2026-12-10T00:21:41Z",
+ "modele": "claude-haiku-5-5"
+}

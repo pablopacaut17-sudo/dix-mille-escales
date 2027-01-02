@@ -1,0 +1,42 @@
+{
+ "accroche": "Cyangugu occupe la pointe sud du lac Kivu, au sud-ouest du Rwanda, face à Bukavu de l'autre côté de la frontière congolaise. Ancienne capitale de province, elle garde une vie de ville frontalière, au bord de l'eau.",
+ "pourquoi": [
+  "Vous êtes à la pointe sud du lac Kivu, dans une ville qui vit à la frontière avec la République démocratique du Congo.",
+  "La ville est voisine de Bukavu, ce qui en fait un point de départ pour découvrir la frontière de près.",
+  "Selon l'indicateur fourni, le niveau de prix atteint environ 35 % de celui de la France, ce qui laisse un budget confortable.",
+  "La carte des tables est variée, de la cuisine régionale et les grillades aux burgers, en passant par les cafés.",
+  "Le climat est doux toute l'année, avec des températures maximales moyennes comprises entre 22 et 23,2 °C."
+ ],
+ "conseils": [
+  "Avant tout passage de frontière vers Bukavu, renseignez-vous sur les formalités d'entrée et de retour : elles ne figurent pas dans mes sources, il faut donc les vérifier auprès d'une source officielle.",
+  "Les températures bougent peu d'un mois à l'autre ; ce sont surtout les pluies qui doivent guider votre valise et votre planning.",
+  "Avec des prix bas par rapport à la France, prévoyez un budget modéré, mais demandez toujours les tarifs avant de commander.",
+  "Coco Lodge réunit poulet, pizzas, grillades, cuisine régionale, poisson et sandwichs : une bonne option si les goûts du groupe divergent.",
+  "Pour une pause café, Karisma Coffee & Restaurant et le café du MONUSCO SK HQ sont les deux adresses de mes sources.",
+  "Pour un repas rapide, Wendy's propose des burgers et Come Again des brochettes spéciales.",
+  "Les horaires et jours de fermeture ne figurent pas dans mes sources : appelez ou renseignez-vous sur place avant de vous déplacer.",
+  "Si vous voulez sortir le soir, Chez Tresor Bar & Resto est cité comme restaurant-bar dans mes sources."
+ ],
+ "a_eviter": [
+  "Traverser la frontière sans avoir vérifié les conditions d'entrée et de retour en RDC.",
+  "Partir en novembre ou en mars sans prévoir de jours de pluie, puisque ce sont les mois les plus arrosés de l'année.",
+  "Considérer le café du MONUSCO SK HQ comme un lieu ouvert à tous sans confirmation préalable.",
+  "Confondre la ville avec l'ancienne capitale de province : depuis la réforme de 2006, elle est intégrée à la province de l'Ouest, et les informations administratives doivent être lues en conséquence.",
+  "Comparer les prix à ceux d'une grande capitale : ici, le niveau des prix est nettement plus bas qu'en France."
+ ],
+ "quand_partir": "Les mois de juin, juillet et août sont les plus secs, avec respectivement 52, 31 et 73 mm de pluie en moyenne. Les pluies sont plus marquées de janvier à avril et en octobre-novembre, novembre étant le mois le plus arrosé avec 265 mm. Les maxima oscillent toujours entre 22 et 23,2 °C, donc la saison se choisit surtout en fonction de la pluie.",
+ "un_jour": [
+  "Matin : un café à Karisma Coffee & Restaurant.",
+  "Midi : déjeuner à Coco Lodge, dont la carte est assez variée, ou brochettes chez Come Again.",
+  "Après-midi : promenade au bord du lac Kivu, à sa pointe sud.",
+  "Soir : dîner chez Patmos ou au Restaurant Vitamino."
+ ],
+ "trois_jours": [
+  "Jour 1 : installation, café chez Karisma Coffee & Restaurant, déjeuner à Coco Lodge, puis promenade au bord du lac Kivu, à sa pointe sud. Dîner au Restaurant Vitamino.",
+  "Jour 2 : matinée consacrée à la frontière avec Bukavu, observée depuis le côté rwandais, une fois les formalités vérifiées. Déjeuner rapide chez Wendy's, puis soirée au Chez Tresor Bar & Resto.",
+  "Jour 3 : matinée au café du MONUSCO SK HQ si l'accès est confirmé, déjeuner aux brochettes de Come Again, flânerie dans le centre pour sentir l'héritage d'ancienne capitale de province, et dîner d'adieu chez Patmos."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux des villes frontalières et moins touristiques, qui aime flâner au bord de l'eau et goûter une cuisine variée à petit budget.",
+ "date": "2026-12-09T14:48:02Z",
+ "modele": "claude-haiku-5-5"
+}

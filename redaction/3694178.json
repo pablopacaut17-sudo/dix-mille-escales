@@ -1,0 +1,42 @@
+{
+ "accroche": "Pacasmayo est une petite ville péruvienne de près de 30 000 habitants, tournée vers la côte, où l'on flâne entre un phare, des parcs et une belle ambiance de cuisine de bord de mer. Elle se visite à un rythme tranquille, sans programme trop serré.",
+ "pourquoi": [
+  "Le Point El Faro offre un site à voir qui invite à regarder la côte depuis un lieu emblématique de la ville.",
+  "Le Mémorial Coronel Francisco Bolognesi permet de compléter la visite par une étape historique.",
+  "Le Mirador del Cristo Redentor donne un point de vue à part sur la ville et ses environs.",
+  "Les nombreux parcs, dont le Parque Ecologico, le Parque Jerusalen et le Parque San Agustin, offrent des pauses agréables entre deux visites.",
+  "La variété de la restauration, des cevicherías aux restaurants mexicains, italiens ou chifa, permet de goûter à plusieurs saveurs en quelques jours."
+ ],
+ "conseils": [
+  "Pour un premier repas typiquement local, la Cevichería La Perla et la Marisquería El Eden II sont deux adresses qui correspondent bien à l'esprit de la côte.",
+  "Si vous cherchez une halte légère, la Crep ou le Café Café conviennent pour une pause en journée.",
+  "Pour un repas rapide sans se priver, Combi now propose burgers et restauration rapide.",
+  "Le Restaurante El Charro et El Chapo Miguel offrent une cuisine mexicaine, idéale si vous changez de registre entre deux repas de poisson.",
+  "Le Parque Infantil Benjamin Kauffmann est un bon endroit pour une pause avec des enfants.",
+  "Le Casa de la Cultura se visite facilement à pied pendant une promenade dans le centre.",
+  "Pour un dîner plus animé, le Búfalo Restobar peut servir de point de départ à une soirée.",
+  "Avant de partir, vérifiez les horaires d'ouverture des sites et des restaurants sur place, les informations disponibles ne les précisant pas."
+ ],
+ "a_eviter": [
+  "Ne pas planifier la visite en comptant sur des horaires précis sans les avoir vérifiés sur place.",
+  "Ne pas limiter son séjour aux seuls sites : les parcs et les restaurants méritent leur place dans l'itinéraire.",
+  "Ne pas négliger la cuisine de la côte en choisissant uniquement des restaurants de type international.",
+  "Ne pas partir pour une simple excursion d'une heure : la ville se découvre mieux en prenant son temps."
+ ],
+ "quand_partir": "Les données climatiques ne figuraient pas dans les faits fournis, il n'est donc pas possible de recommander une période précise à partir de normales. Avant de réserver, consultez des relevés météo récents pour la côte nord du Pérou afin de choisir le moment qui vous convient.",
+ "un_jour": [
+  "Matin : commencer par le Point El Faro pour profiter de la vue sur la côte.",
+  "Late morning : visiter le Coronel Francisco Bolognesi (Mémorial), puis le Casa de la Cultura.",
+  "Midi : déjeuner à la Cevichería La Perla ou à la Marisquería El Eden II.",
+  "Après-midi : flâner dans le Parque Ecologico ou le Parque San Agustin.",
+  "Fin de journée : monter au Mirador del Cristo Redentor, puis dîner au Búfalo Restobar."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre avec le Point El Faro, le Casa de la Cultura et le Mémorial Coronel Francisco Bolognesi, suivie d'un déjeuner à la Cevichería La Perla.",
+  "jour 2 : temps de parc avec le Parque Ecologico, le Parque Jerusalen, le Parque San Agustin et le Parque Infantil Benjamin Kauffmann, avec des pauses au Café Café ou à la Crep.",
+  "jour 3 : dernière étape avec le Mirador del Cristo Redentor, puis un dîner d'adieu au Restaurante El Charro ou chez Mamma Mia's Trattoria, avant de quitter la ville."
+ ],
+ "pour_qui": "Pacasmayo conviendra surtout aux voyageurs qui aiment flâner, goûter la cuisine de bord de mer et découvrir une petite ville péruvienne loin des circuits les plus fréquentés.",
+ "date": "2026-12-18T22:11:19Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Tianwei est une petite ville taïwanaise d'environ 26 000 habitants, où temples, parcs et tables variées composent un parcours simple et agréable. On y vient pour flâner à un rythme local, entre lieux de culte populaires et pauses gourmandes.",
+ "pourquoi": [
+  "Les lieux de culte, comme le 奠安宮 et le 永靖五福宮, donnent un aperçu de la vie religieuse de la ville.",
+  "Une quinzaine de parcs, du 玄璣公園 au 好田森林 en passant par le 北斗河濱公園, permettent de varier les promenades selon l'humeur.",
+  "La carte des restaurants est variée : cuisine chinoise, japonaise, végétarienne, pizzas, dumplings et cafés.",
+  "Le 花與樹博物館 et le 北斗郡守官舍 (musée) offrent un complément culturel à la visite des rues et des temples.",
+  "Le 貝林古堡菲尼克斯教堂 figure parmi les sites à voir et ajoute une halte très différente du reste du parcours."
+ ],
+ "conseils": [
+  "Plusieurs lieux portent le nom 北斗 ou 好田 : repérez les noms exacts en chinois avant de partir et vérifiez-les sur votre application de navigation.",
+  "Beaucoup de noms n'étant donnés qu'en chinois, notez-les ou photographiez-les pour pouvoir les montrer sur place.",
+  "Le 好田森林 et le 好田餐廳 partagent le même nom : vous pouvez les combiner dans une seule sortie.",
+  "Pour un repas végétarien, le 快樂屋素食工坊 et le 寶香素食自助餐 sont deux options listées.",
+  "Pour une pause café, le 鹿熊咖啡 et le 勾叄珈琲 sont tous deux référencés dans la ville.",
+  "Les chaînes comme le PIZZA HUT ou le 達美樂 sont des repères faciles à trouver si vous voulez un repas simple.",
+  "Dans les lieux de culte, adoptez une tenue sobre et observez le comportement des fidèles avant de photographier.",
+  "Les horaires et tarifs ne figurent pas dans nos données : vérifiez-les avant votre déplacement, notamment pour les musées."
+ ],
+ "a_eviter": [
+  "Tenter de tout voir en une seule journée : les parcs et les temples se visitent plus agréablement en plusieurs étapes.",
+  "Partir sans les noms en chinois des lieux, ce qui complique les déplacements et les demandes sur place.",
+  "Supposer que les horaires des musées et des temples sont identiques : ils ne sont pas fournis, il faut les vérifier.",
+  "Confondre les nombreux établissements qui portent le nom 北斗 : indiquez toujours l'adresse ou le nom complet."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Tianwei, et ce guide ne peut donc pas recommander une saison en s'appuyant sur des chiffres. Avant de fixer vos dates, consultez des relevés climatiques à jour pour la région. Prévoyez une solution de repli pour les visites en plein air si la météo l'exige.",
+ "un_jour": [
+  "Matin : promenade au 玄璣公園 (Parc), puis visite du 奠安宮 (lieu de culte).",
+  "Fin de matinée : passage au 北斗普度公壇 (lieu de culte) pour découvrir un autre lieu de culte de la ville.",
+  "Déjeuner : au 鼎味炭火薑母鴨 ou au 阿婆米糕, selon votre envie.",
+  "Après-midi : visite du 花與樹博物館 (Musée), puis détente au 北斗河濱公園 (Parc).",
+  "Soir : dîner au 萬八熱炒 ou au 木木川定食.鍋物 (Restaurant, japonaise)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le 奠安宮, le 永靖五福宮 et le 北斗普度公壇, puis déjeuner au 阿芳扁食麵 et promenade au 扶輪公園.",
+  "Jour 2 : journée plus verte avec le 貝林古堡菲尼克斯教堂, le 傳世園 (Jardin), le 好田森林 (Parc) et le 永靖鄉園藝景觀產業園區, en prenant un repas au 好田餐廳.",
+  "Jour 3 : musées et pauses avec le 北斗郡守官舍 (Musée), le 花與樹博物館, le 思恩公園 et le 怡心園, puis café au 勾叄珈琲 ou au 鹿熊咖啡 et dîner au 志瑩香積館."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, qui aime flâner dans les parcs, entrer dans les temples et varier les plaisirs de la table à un rythme tranquille.",
+ "date": "2026-12-18T22:23:52Z",
+ "modele": "claude-haiku-5-5"
+}

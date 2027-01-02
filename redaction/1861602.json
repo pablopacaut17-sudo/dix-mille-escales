@@ -1,0 +1,38 @@
+{
+ "accroche": "Inazawa est une ville japonaise d'environ 135 000 habitants, à découvrir loin des circuits les plus fréquentés. Les seules informations vérifiées dont nous disposons sont sa population et son pays, si bien que ces conseils restent volontairement généraux.",
+ "pourquoi": [
+  "Une ville de taille moyenne offre une vie urbaine à échelle humaine, plus facile à parcourir à pied qu'une grande métropole.",
+  "On y observe plus aisément le quotidien d'une ville japonaise ordinaire que l'animation d'une destination très visitée.",
+  "Un séjour hors des sentiers battus demande de la curiosité, et récompense ceux qui prennent le temps de flâner et d'observer."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez vous-même les transports, les horaires et l'ouverture des commerces auprès de sources récentes, car ces informations n'ont pas été vérifiées ici.",
+  "Préparez votre itinéraire de transport à l'avance et enregistrez hors ligne les cartes et adresses utiles, la couverture réseau pouvant varier selon les quartiers.",
+  "Au Japon, le respect des codes de conduite compte beaucoup : discrétion dans les transports, files d'attente et propreté des espaces publics.",
+  "Emportez de l'argent liquide, car tous les commerces et services n'acceptent pas forcément les cartes bancaires.",
+  "Apprenez quelques formules de politesse de base, comme « sumimasen » et « arigatō gozaimasu », qui sont appréciées même lorsqu'on parle peu la langue.",
+  "Dans les petites structures, un geste simple comme pointer l'article du doigt ou montrer une phrase écrite peut suffire à se faire comprendre.",
+  "Si vous souhaitez visiter les environs, renseignez-vous sur les liaisons ferroviaires et de bus, qui peuvent être moins fréquentes en dehors des heures de pointe."
+ ],
+ "a_eviter": [
+  "Arriver sans plan de transport ni connexion internet de secours, ce qui complique les déplacements dans une ville qu'on ne connaît pas encore.",
+  "Compter sur l'anglais dans tous les services : prévoyez des outils de traduction ou des phrases écrites.",
+  "Se fier à des horaires ou tarifs anciens trouvés en ligne sans les confirmer auprès de la source officielle.",
+  "Ignorer les usages locaux, notamment le silence dans les transports en commun et la séparation des déchets."
+ ],
+ "quand_partir": "Aucune donnée de normales climatiques n'ayant été fournie pour Inazawa, ce guide ne peut recommander de période précise. Consultez les relevés météorologiques officiels pour les mois envisagés et prévoyez des vêtements adaptables, les écarts saisonniers pouvant être marqués au Japon.",
+ "un_jour": [
+  "Matin : marcher dans les quartiers centraux pour repérer les principaux axes et les lieux de transport en commun.",
+  "Midi : déjeuner dans un établissement fréquenté par les habitants, en observant le fonctionnement du service et les usages de la clientèle.",
+  "Après-midi : flâner dans les rues commerçantes et les petites artères, en prenant le temps de regarder l'architecture et la vie de quartier.",
+  "Fin de journée : revenir vers le centre à pied ou en transport en commun, en profitant de l'animation des heures de sortie du travail."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre à pied, repérage des transports et premiers repas dans des établissements de quartier.",
+  "jour 2 : exploration des quartiers résidentiels et des espaces verts, à un rythme lent pour observer la vie locale.",
+  "jour 3 : excursion vers une ville voisine si les liaisons sont adaptées à votre emploi du temps, puis retour pour une dernière flânerie."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime découvrir une ville à son rythme, sans itinéraire balisé, et qui accepte de préparer lui-même ses déplacements.",
+ "date": "2026-12-18T20:32:01Z",
+ "modele": "claude-haiku-5-5"
+}

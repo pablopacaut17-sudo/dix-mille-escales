@@ -1,0 +1,42 @@
+{
+ "accroche": "La Mirada est une ville résidentielle du comté de Los Angeles, en Californie, où les parcs occupent une place importante. Elle convient surtout à une halte calme, avec de nombreux espaces verts à découvrir à votre rythme.",
+ "pourquoi": [
+  "La ville compte une vingtaine de parcs, jardins et espaces commémoratifs répartis sur son territoire, ce qui permet de passer une journée en plein air sans longs trajets.",
+  "Le Parnell Storybook Zoo est un zoo de petite taille, adapté à une visite en famille avec de jeunes enfants.",
+  "La La Mirada Community Regional Park et le Leffingwell Ranch Park offrent des espaces de promenade variés, dans un cadre résidentiel.",
+  "Les jardins communautaires, comme le Upper Campus Community Garden et le 5th Grade Garden, donnent un aperçu de la vie locale au-delà des circuits touristiques.",
+  "Les amateurs de découverte historique peuvent suivre les repères du Valley View Farms History Tour Marker, qui rappelle le passé agricole du secteur."
+ ],
+ "conseils": [
+  "La Mirada est une ville de taille modeste et dispersée : prévoyez une voiture pour relier les parcs entre eux plutôt que de compter sur la marche.",
+  "Les repas se trouvent surtout dans la restauration rapide, avec de nombreuses enseignes de burgers, sandwichs et tex-mex. Pour une table plus posée, le Mr. V's Bar and Grill propose une cuisine américaine et des grillades.",
+  "Pour un café, le FoamLabs Coffee et le Dotoree Coffee Roaster sont des options indépendantes, à côté des enseignes Starbucks et Jamba.",
+  "Pour goûter une cuisine différente, le Jang Mo Restaurant propose une cuisine coréenne.",
+  "Le niveau des prix est environ 1,3 fois celui de la France : tenez-en compte dans votre budget pour les repas et les dépenses courantes.",
+  "Vérifiez les horaires d'ouverture du zoo, des jardins et des restaurants avant de vous déplacer, car ces informations ne figurent pas dans notre dossier.",
+  "Les parcs sont de bons endroits pour une pause ou un pique-nique si vous privilégiez le calme, à condition de consulter au préalable les règles d'accès en vigueur.",
+  "Au printemps et en automne, les températures sont douces pour marcher entre les parcs ; évitez de sortir aux heures les plus chaudes de l'été."
+ ],
+ "a_eviter": [
+  "Ne pas louer ou prévoir de véhicule et tenter de rejoindre les parcs à pied depuis un autre point de la ville : les distances sont trop importantes pour une visite confortable.",
+  "Ne pas planifier une visite en plein été sans protection solaire et sans eau, les mois de juillet et août dépassant en moyenne 29 °C.",
+  "Ne pas partir sans vérifier les horaires des lieux, notamment celui du zoo et des jardins communautaires.",
+  "Ne pas s'attendre à des prix alignés sur ceux de la France : ils sont sensiblement plus élevés.",
+  "Ne pas oublier que la ville est avant tout résidentielle : l'animation est limitée en dehors des zones de restauration."
+ ],
+ "quand_partir": "Les mois les plus agréables sont ceux du printemps (avril et mai) et de l'automne (octobre et novembre), avec des températures maximales comprises entre 20 et 25 °C environ. L'été est sec mais très chaud, avec des maximales dépassant 29 °C de juillet à septembre. Les mois de décembre à février sont les plus pluvieux, avec jusqu'à 75 mm de pluie en février.",
+ "un_jour": [
+  "Matin : promenade au La Mirada Community Regional Park, pour un premier tour dans les espaces verts de la ville.",
+  "Midi : déjeuner au Mr. V's Bar and Grill, pour une cuisine américaine et des grillades.",
+  "Après-midi : visite du Parnell Storybook Zoo, puis temps libre au Parnell Park.",
+  "Fin de journée : passage au Upper Campus Community Garden pour découvrir un jardin communautaire, avant un café au FoamLabs Coffee."
+ ],
+ "trois_jours": [
+  "jour 1 : parcourez les parcs de la ville, dont le La Mirada Community Regional Park, le Leffingwell Ranch Park, le Oak Creek Park et le Frontier Park, en prenant le temps de vous arrêter dans chacun.",
+  "jour 2 : consacrez la matinée aux jardins et aux espaces commémoratifs, notamment le 5th Grade Garden, le Upper Campus Community Garden et le Valley View Farms History Tour Marker, puis déjeunez au Jang Mo Restaurant pour une cuisine coréenne.",
+  "jour 3 : visitez le Parnell Storybook Zoo, complétez la journée par une pause au Dotoree Coffee Roaster et une dernière promenade au Behringer Park avant de repartir."
+ ],
+ "pour_qui": "Ce sera surtout apprécié par les familles avec de jeunes enfants, qui trouveront le zoo et les nombreux parcs adaptés, ainsi que par les voyageurs qui recherchent une ville calme et verte plutôt qu'une destination animée.",
+ "date": "2026-12-09T12:33:30Z",
+ "modele": "claude-haiku-5-5"
+}

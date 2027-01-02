@@ -1,0 +1,42 @@
+{
+ "accroche": "Vushtrri, ville d'un peu plus de 30 000 habitants au Kosovo, se découvre au fil de ses parcs, de ses deux ponts de pierre et de ses cafés. Ses mémoriaux et sa place dédiée à l'UÇK rappellent son histoire récente.",
+ "pourquoi": [
+  "Une ville de taille modeste, où une vingtaine de lieux sont recensés, dont des parcs, des monuments et un château.",
+  "Un patrimoine religieux varié, avec la mosquée Karamanli et l'église Crkva Svetog Ilije parmi les lieux de culte signalés.",
+  "Des mémoriaux qui témoignent de la période récente, dont plusieurs honorent des combattants de l'UÇK.",
+  "Deux ponts (Ura e Gurit et Ura e Vjetër e Gurit) et deux anciens hammams offrent un parcours de visite cohérent.",
+  "Une vie de café animée, avec une vingtaine d'adresses allant des bars aux restaurants de cuisine régionale."
+ ],
+ "conseils": [
+  "Les fiches ne donnent ni horaires, ni tarifs, ni jours de fermeture : renseignez-vous sur place ou auprès des établissements avant de vous rendre au musée, au château ou dans un café.",
+  "Le nom de certains cafés irlandais apparaît sous plusieurs graphies (Irish bub, IrishPUB, Irish Pub) : vérifiez l'adresse exacte avant de partir.",
+  "Plusieurs lieux sont des mémoriaux : prenez le temps de vous informer sur les personnes qu'ils honorent avant de les visiter.",
+  "Le Parku i Xhamisë figure deux fois dans la liste de visite : il s'agit du même parc, inutile de le chercher deux fois.",
+  "Pour une pause, Cajtore est signalé pour son thé turc, et Bamboo Lounge, Golden Bar et MADOX pour leurs cafés.",
+  "Pour manger vite et à petit prix, As Food & Drink propose un large choix allant de la pizza au kebab, en passant par la cuisine régionale.",
+  "Pour un dîner plus posé, Sueno et SoCo Lounge proposent de la cuisine régionale.",
+  "Dans les lieux de culte, adaptez votre tenue et restez discret, comme dans toute mosquée ou église en activité."
+ ],
+ "a_eviter": [
+  "Visiter le musée, le château ou les lieux de culte sans avoir vérifié leurs horaires.",
+  "Traiter les mémoriaux comme de simples décors pour photographies, sans en comprendre le sens.",
+  "Se fier au nom seul d'un café irlandais sans vérifier l'adresse, car plusieurs établissements portent des noms très proches.",
+  "Compter sur les fiches pour organiser précisément vos journées : elles ne précisent ni durées de visite ni distances."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune donnée climatique, je ne peux donc pas indiquer de mois idéal sans l'inventer. Consultez les normales de température et de précipitations auprès d'un service météorologique officiel avant de fixer vos dates, en choisissant la saison qui convient à votre envie de parcs et de terrasses.",
+ "un_jour": [
+  "Matin : flânerie au Parku i Qytetit, puis passage par les Ura e Gurit et Ura e Vjetër e Gurit, les deux ponts de la ville.",
+  "Visite des deux hammams, le Hamami i Vjetër et le Hamami i Vushtrrise (rue ou numéro 16 selon la fiche), puis découverte du Sheshi i UÇK-së.",
+  "Déjeuner à As Food & Drink ou à Sueno, selon l'envie de rapidité ou de cuisine régionale.",
+  "Après-midi : le Muzeu i Vushtrrise, puis le Kalaja e Vushtrrise, le château.",
+  "Soirée : un verre au Charlie Lounge ou au Golden Bar, en fin de journée sur la place."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et mémoire récente. Sheshi i UÇK-së, puis les mémoriaux Mehdi Haziri, Adem Jashari, Ahmet Krasniqi et Blerim H. Zuçaku, et le Mémorial UCK Hamdi Ferati.",
+  "jour 2 : lieux de culte et patrimoine. Xhamia Karamanli, Crkva Svetog Ilije, Teqja, les deux hammams, les deux ponts et le Parku i Vakufit.",
+  "jour 3 : musée, château et tables. Muzeu i Vushtrrise, Kalaja e Vushtrrise, Parku i Xhamisë, puis dîner à Friends Lounge, Room Caffe ou Pizza Passion."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire contemporaine, qui aime flâner entre monuments, parcs et cafés dans une ville de taille modeste.",
+ "date": "2026-12-18T22:05:17Z",
+ "modele": "claude-haiku-5-5"
+}

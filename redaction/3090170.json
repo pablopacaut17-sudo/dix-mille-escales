@@ -1,0 +1,39 @@
+{
+ "accroche": "Oleśnica est une ville polonaise d'environ 37 000 habitants, à découvrir à un rythme calme et à taille humaine. Les informations disponibles sur elle sont peu nombreuses, donc ce guide reste volontairement sobre et ne propose que des conseils généraux.",
+ "pourquoi": [
+  "Une ville d'environ 37 000 habitants, à taille humaine, où l'on se repère assez vite à pied.",
+  "Une occasion de découvrir la Pologne hors des grandes métropoles, en prenant le temps d'observer la vie locale.",
+  "Un bon point d'appui pour organiser une découverte progressive du pays, en privilégiant les déplacements simples."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des musées, commerces et services avant de vous déplacer, car ils peuvent changer.",
+  "Renseignez-vous auprès de l'office de tourisme local dès votre arrivée pour obtenir les adresses et plans à jour.",
+  "Apprenez quelques formules de politesse en polonais, comme bonjour et merci : l'effort est apprécié dans les villes de taille moyenne.",
+  "Vérifiez à l'avance la monnaie utilisée et les moyens de paiement acceptés, notamment la carte bancaire.",
+  "Consultez les transports disponibles depuis la gare ou l'arrêt le plus proche avant de planifier vos trajets.",
+  "Gardez une marge de temps dans votre programme, car les déplacements et les démarches prennent souvent plus de temps qu'attendu.",
+  "Emportez une copie de vos réservations d'hébergement, même si elles sont numériques, pour éviter les soucis à l'arrivée."
+ ],
+ "a_eviter": [
+  "Vous fier à des horaires ou adresses anciens trouvés en ligne sans les confirmer sur place.",
+  "Arriver sans hébergement réservé, surtout si votre séjour tombe pendant une période de forte affluence.",
+  "Négliger de vérifier les conditions de transport avant votre départ, en particulier le dimanche ou les jours fériés.",
+  "Partir sans préparer une liste de questions à poser à l'office de tourisme ou à votre hébergement."
+ ],
+ "quand_partir": "Les normales climatiques de la ville n'ont pas été fournies : je ne peux donc pas recommander une saison en m'appuyant sur des données vérifiées. Consultez des relevés météo récents avant de fixer vos dates, et adaptez votre équipement à la saison choisie.",
+ "un_jour": [
+  "Matin : commencez par une promenade à pied dans le centre-ville pour repérer les axes principaux et les lieux de services.",
+  "Mi-journée : arrêtez-vous dans un café ou restaurant local pour goûter la cuisine régionale et observer le quotidien des habitants.",
+  "Début d'après-midi : visitez le ou les sites patrimoniaux signalés par l'office de tourisme, en vérifiant préalablement leurs horaires.",
+  "Fin d'après-midi : prenez le temps de flâner dans les rues calmes, sans programme strict.",
+  "Soirée : terminez par un dîner simple, en privilégiant les établissements recommandés sur place."
+ ],
+ "trois_jours": [
+  "jour 1 : installation à l'hébergement, repérage du centre-ville à pied et première rencontre avec l'office de tourisme pour préparer le reste du séjour.",
+  "jour 2 : visite des sites patrimoniaux et des musées retenus, en gardant du temps pour les pauses et les échanges avec les habitants.",
+  "jour 3 : excursion ou découverte des quartiers plus résidentiels, puis préparation du départ en vérifiant les horaires de transport."
+ ],
+ "pour_qui": "Le voyageur curieux qui apprécie les villes à taille humaine, les découvertes hors des sentiers battus et qui aime préparer son séjour avec soin.",
+ "date": "2026-12-18T21:46:14Z",
+ "modele": "claude-haiku-5-5"
+}

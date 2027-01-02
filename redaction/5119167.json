@@ -1,0 +1,40 @@
+{
+ "accroche": "Gravesend, ville de 112 229 habitants aux États-Unis, se découvre surtout à travers son aquarium et une offre de restauration variée, des cafés aux restaurants japonais. Les informations vérifiées sur la ville sont peu nombreuses, et ce guide se limite donc à ce qui a pu être confirmé.",
+ "pourquoi": [
+  "Le New York Aquarium est le lieu de visite recensé dans les données sur la ville.",
+  "L'offre de restauration est dominée par la restauration rapide et les cafés, ce qui facilite les arrêts courts.",
+  "Les amateurs de cuisine japonaise peuvent se rendre chez Hayashi Sushi, adresse recensée.",
+  "Les amateurs de petit-déjeuner trouveront IHOP et plusieurs enseignes de donuts et de cafés."
+ ],
+ "conseils": [
+  "Le New York Aquarium est la seule attraction recensée : prévoyez-y une bonne partie de votre visite.",
+  "Les données ne donnent ni horaires ni tarifs ni adresses précises : vérifiez-les auprès des enseignes avant de vous déplacer.",
+  "Dunkin', Starbucks et Popeyes apparaissent plusieurs fois dans la liste, sans précision d'emplacement pour chacun : repérez l'établissement le plus proche de votre hébergement.",
+  "Pour un petit-déjeuner, IHOP (pancakes et petit-déjeuner) figure parmi les adresses recensées.",
+  "Pour un café, Starbucks, Wildberry et Dunkin' sont recensés.",
+  "Pour des burgers sur le pouce, Five Guys, McDonald's et Tex's Chicken & Burgers sont recensés.",
+  "Pour du poulet, Popeyes et Hangry Joe's Hot Chicken and Wings sont recensés.",
+  "Pour un repas plus posé, Hayashi Sushi propose une cuisine japonaise."
+ ],
+ "a_eviter": [
+  "Espérer une offre culturelle étendue : les données ne recensent qu'un seul lieu de visite.",
+  "Chercher un restaurant sans vérifier son adresse, absente des données.",
+  "Planifier sa journée sur la base d'horaires ou de tarifs, qui ne figurent pas dans les informations disponibles.",
+  "Confondre les enseignes répétées : Dunkin', Starbucks et Popeyes sont listés à plusieurs reprises."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Gravesend : il n'est donc pas possible de recommander une saison à partir des données disponibles. Consultez une source météorologique fiable avant de fixer vos dates, surtout si vous prévoyez de passer beaucoup de temps en extérieur.",
+ "un_jour": [
+  "Matin : visite du New York Aquarium, en prévoyant du temps, puisqu'il s'agit du principal lieu recensé.",
+  "Midi : déjeuner rapide chez Five Guys ou Chipotle, ou plus posé chez Hayashi Sushi.",
+  "Après-midi : pause café chez Starbucks ou Wildberry.",
+  "Fin de journée : dîner chez Popeyes ou Tex's Chicken & Burgers."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du New York Aquarium, puis dîner chez Hayashi Sushi.",
+  "jour 2 : petit-déjeuner chez IHOP ou Dunkin', puis journée libre, les données ne recensant pas d'autres lieux à visiter.",
+  "jour 3 : pause café chez Starbucks ou Wildberry, puis déjeuner chez Chipotle ou Popeyes avant le départ."
+ ],
+ "pour_qui": "Le voyageur pragmatique, en séjour court ou en transit, qui apprécie les adresses de restauration simples et les visites d'aquarium.",
+ "date": "2026-12-18T20:37:41Z",
+ "modele": "claude-haiku-5-5"
+}

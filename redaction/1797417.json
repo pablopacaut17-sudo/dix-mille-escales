@@ -1,0 +1,38 @@
+{
+ "accroche": "Wuxi offre une petite ville calme, avec deux parcs urbains à découvrir à pied et un site paysager consacré à la forêt de stèles (浯溪碑林). Les sources disponibles sont peu nombreuses, donc ce guide reste sobre et se limite à ce qui est vérifié.",
+ "pourquoi": [
+  "Le parc 陶铸广场 offre un espace ouvert pour une promenade tranquille au cœur de la ville.",
+  "Le parc 陶铸公园 permet de passer du temps en plein air, à un rythme local.",
+  "Le site 浯溪碑林风景名胜区 réunit un ensemble paysager et épigraphique, qui demande un peu de temps pour être apprécié.",
+  "La taille modeste de la localité (environ 66 000 habitants selon les données fournies) facilite les déplacements à pied entre les lieux."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en chinois : notez-les en caractères pour les montrer à un taxi ou à une personne que vous croiserez.",
+  "Une application de traduction avec reconnaissance d'écriture sera utile pour lire les panneaux et les menus.",
+  "Les deux parcs se visitent facilement à pied ou en taxi si vous logez en centre-ville ; pensez à vérifier l'itinéraire avant de partir.",
+  "Le site de la forêt de stèles est classé comme site paysager : prévoyez de la marche et des chaussures confortables.",
+  "Renseignez-vous sur place ou auprès de votre hébergement sur les horaires d'ouverture avant de vous déplacer, car ces informations ne sont pas connues ici.",
+  "Si vous cherchez une pause rapide, le seul établissement de restauration cité est un McDonald's, avec des burgers et des plats à emporter.",
+  "Emportez de l'eau et prévoyez une protection solaire si vous visitez les espaces extérieurs en journée."
+ ],
+ "a_eviter": [
+  "Ne pas noter les noms en chinois : sans eux, il est difficile de demander son chemin ou de se faire comprendre.",
+  "Ne pas planifier la visite en comptant sur des horaires supposés : vérifiez-les sur place.",
+  "Ne pas réduire la visite aux parcs seuls : le site de la forêt de stèles mérite une demi-journée."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits vérifiés, je ne peux donc pas indiquer de mois précis. Consultez les normales climatiques de la région avant de réserver et prévoyez des vêtements adaptés à la saison choisie.",
+ "un_jour": [
+  "Matin : promenade au parc 陶铸广场 pour un premier contact avec la ville.",
+  "Milieu de journée : pause déjeuner, par exemple au McDonald's si vous cherchez une option simple et rapide.",
+  "Après-midi : visite du parc 陶铸公园 à votre rythme.",
+  "Fin de journée : retour vers votre hébergement en profitant de la promenade."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du parc 陶铸广场 et promenade dans le quartier voisin, en prenant le temps d'observer la vie locale.",
+  "jour 2 : visite du parc 陶铸公园, puis déplacement vers le site 浯溪碑林风景名胜区 pour une visite complète à pied.",
+  "jour 3 : retour sur les lieux préférés, pause au McDonald's si besoin, et temps libre pour flâner avant de repartir."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux, qui aime les petites villes calmes, les promenades en parc et la découverte d'un site paysager à son rythme.",
+ "date": "2026-12-18T21:01:43Z",
+ "modele": "claude-haiku-5-5"
+}

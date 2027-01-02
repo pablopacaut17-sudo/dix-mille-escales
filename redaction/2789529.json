@@ -1,0 +1,44 @@
+{
+ "accroche": "Oudenaarde, ville belge d'un peu plus de 31 000 habitants, se découvre à pied entre béguinage, églises et site archéologique d'Ename. Elle réserve aussi des balades dans les réserves naturelles et sur les sommets des environs.",
+ "pourquoi": [
+  "Le site archéologique d'Ename et la motte castrale permettent de remonter loin dans le passé local.",
+  "Le Begijnhof Oudenaarde, le Kasteel Moregem et le Liedtskasteel offrent une lecture variée du patrimoine de la ville.",
+  "Les nombreuses églises, dont la Sint-Walburgakerk, la Sint-Pieterskerk et la Sint-Martinuskerk, méritent qu'on s'y arrête.",
+  "Les réserves naturelles de Bos t'Ename, 't Spei et Langemeersen, ainsi que le Liedtspark, offrent des promenades loin des rues.",
+  "Les collines de Wolvenberg, Kattenberg, Achterberg, Edelareberg et Volkegemberg invitent à marcher hors de la ville."
+ ],
+ "conseils": [
+  "Ne cherchez pas à tout voir : entre églises, musées, réserves et sommets, la liste est longue, mieux vaut choisir deux ou trois axes par journée.",
+  "Vérifiez les horaires d'ouverture et les jours de fermeture de chaque musée, château et site avant de vous déplacer, car ces informations ne figurent pas dans nos relevés.",
+  "Le site archéologique d'Ename et la réserve Bos t'Ename se prêtent bien à une même demi-journée, en alternant visite et promenade.",
+  "Pour les sommets, emportez une carte ou une application de randonnée, les itinéraires ne sont pas détaillés ici.",
+  "Les bateaux à pédales sont une activité légère à glisser dans un après-midi sans programme serré.",
+  "Le Begijnhof est un lieu paisible : gardez le silence et respectez les habitants qui y vivent.",
+  "Pour un dîner soigné, renseignez-vous sur la nécessité de réserver chez Odnar ou au Rubin, les restaurants les plus élaborés de la liste.",
+  "Certains lieux apparaissent deux fois dans la liste, comme 't Spei, Volkegembos ou la Sint-Martinuskerk : vérifiez l'adresse exacte avant de programmer votre visite.",
+  "Pour un repas rapide entre deux visites, la Friterie Pauline ou Panos font office de solutions simples."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner églises, musées et sommets en une seule journée, ce qui fatigue vite et réduit le plaisir de chaque visite.",
+  "Partir sans vérifier les horaires des sites, qui ne sont pas indiqués dans nos relevés.",
+  "Se limiter aux options de livraison comme Pizza Hut Delivery ou Domino's, alors que la ville compte aussi des restaurants à table.",
+  "Partir en promenade dans les réserves ou sur les sommets sans chaussures de marche ni vêtements adaptés à la météo du moment.",
+  "Programmer deux fois le même lieu sans s'en rendre compte, les doublons de la liste pouvant prêter à confusion."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés, il n'est donc pas possible de recommander une saison précise à partir de ces seules données. Plusieurs lieux se visitent en plein air, comme les réserves naturelles, les sommets, le parc ou les bateaux à pédales, il est donc prudent de consulter les prévisions quelques jours avant le départ.",
+ "un_jour": [
+  "Commencer par le Begijnhof Oudenaarde, puis visiter une ou deux églises, par exemple la Sint-Walburgakerk ou la Sint-Pieterskerk.",
+  "Déjeuner simplement à la Friterie Pauline ou chez Panos.",
+  "Après-midi au Kasteel Moregem ou au Liedtskasteel, puis promenade au Liedtspark.",
+  "Visite du Centrum Ronde Van Vlaanderen ou du PAM Ename selon vos centres d'intérêt.",
+  "Dîner chez Odnar ou à la Da Romeo, deux adresses de la liste à table."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte archéologique avec le Archeologische site Ename, la réserve Bos t'Ename et le PAM Ename, puis dîner chez Nestor.",
+  "Jour 2 : nature et sommets, avec les collines de Wolvenberg, Kattenberg, Achterberg, Edelareberg et Volkegemberg, complétées par les réserves 't Spei et Langemeersen.",
+  "Jour 3 : patrimoine urbain, avec la Sint-Amanduskerk, la Sint-Vedastuskerk, le Liedtskasteel, la galerie Jan-Van-Gent, puis les bateaux à pédales et un dîner chez Tong ou Sushi City."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire et de nature, qui aiment flâner au rythme d'une petite ville et alterner visites de patrimoine et balades en plein air.",
+ "date": "2026-12-18T22:01:27Z",
+ "modele": "claude-haiku-5-5"
+}

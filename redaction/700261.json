@@ -1,0 +1,43 @@
+{
+ "accroche": "Netichyn est une petite ville de l'oblast de Khmelnytskyï, née d'un village attesté dès 1542 et façonnée dans les années 1980 par la centrale nucléaire voisine. On y vient pour sa taille humaine, ses parcs, ses réserves naturelles et ses cafés, loin des circuits habituels.",
+ "pourquoi": [
+  "La ville a une histoire courte et singulière : simple village connu depuis 1542, elle est devenue la cité des travailleurs de la centrale nucléaire de Khmelnitski dans les années 1980 et a le statut de ville depuis 1984.",
+  "Les espaces verts sont variés, du parc Taras Chevtchenko aux réserves naturelles du Praliss et de Vilchyna.",
+  "Les mémoriaux rappellent la catastrophe de Tchernobyl et la famine du Holodomor, deux pans importants de l'histoire de l'Ukraine.",
+  "La vie de café et de restauration est très diversifiée, avec de la cuisine ukrainienne, italienne, japonaise, des pizzas et des kebabs.",
+  "Les prix sont nettement plus bas qu'en France, avec un niveau d'environ 40 % de celui de l'Hexagone selon l'indice disponible."
+ ],
+ "conseils": [
+  "Votre budget ira loin : l'indice de prix disponible situe la ville à environ 40 % du niveau français.",
+  "Les noms des lieux sont en ukrainien. Notez-les en cyrillique et préparez une application de traduction utilisable hors connexion pour lire les menus et les panneaux.",
+  "La centrale nucléaire se trouve à 3 km au sud de la ville : c'est un repère utile pour vous orienter.",
+  "Les réserves naturelles du Praliss et de Vilchyna se parcourent mieux avec de bonnes chaussures et des vêtements adaptés à la météo du jour.",
+  "En hiver, les maximales moyennes restent négatives de décembre à février : prévoyez une tenue très chaude.",
+  "Les pluies sont les plus abondantes en juin et juillet (84 et 88 mm en moyenne) : gardez un imperméable dans votre sac.",
+  "Pour une pause rapide, les adresses de type restauration rapide, comme Hamster kebab, Burgeek ou Сам, sont pratiques entre deux visites.",
+  "Avant de partir, consultez la situation sécuritaire et les recommandations officielles de votre pays concernant l'Ukraine."
+ ],
+ "a_eviter": [
+  "Venir en janvier ou en février sans équipement adapté, les températures moyennes maximales étant alors négatives.",
+  "Organiser toutes vos sorties en plein air en juin ou juillet sans plan B, ces mois étant les plus pluvieux.",
+  "Supposer que les horaires d'ouverture des musées, mémoriaux ou cafés sont ceux d'une ville française : renseignez-vous sur place, les faits ne les précisent pas.",
+  "Considérer la centrale nucléaire comme un site ouvert à la visite : rien dans les informations disponibles ne permet de l'affirmer.",
+  "Partir sans vérifier la situation sécuritaire actuelle, surtout dans le contexte que traverse l'Ukraine."
+ ],
+ "quand_partir": "Les mois les plus doux sont mai-juin et septembre : en septembre, la maximale moyenne est de 20,2 °C pour 52 mm de pluie. Juillet et août sont les plus chauds, avec 25,7 °C en moyenne, mais aussi parmi les mois les plus arrosés. De décembre à février, les températures restent négatives en moyenne le jour.",
+ "un_jour": [
+  "Matin : visite du musée d'histoire locale (Міський краєзнавчий музей).",
+  "Midi : déjeuner au café Хуторок, qui propose de la cuisine ukrainienne.",
+  "Après-midi : promenade dans le parc Taras Chevtchenko (Парк Тараса Шевченка).",
+  "Fin d'après-midi : visite de la cathédrale de l'Icône de la Mère de Dieu « Buisson ardent » (Собор Ікони Божої Матері « Неопалима Купина »).",
+  "Soir : dîner au restaurant Katana, qui sert sushis, pizzas et cuisine japonaise, ou chez Craft Pizza."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre et de la mémoire. Matin au musée d'histoire locale, puis visite de la cathédrale « Неопалима Купина ». Après-midi au mémorial des victimes de la catastrophe de Tchernobyl (Жертвам чорнобильської катастрофи), puis au mémorial des victimes du Holodomor (Пам'ятник жертвам голодомору). Dîner à La famiglia, restaurant italien.",
+  "Jour 2 : journée nature. Matin dans le parc Taras Chevtchenko, puis en balade dans la réserve naturelle du Praliss (Праліс). L'après-midi, prenez le temps de découvrir la réserve de Vilchyna (Вільшина) et le parc municipal. Pause café au Баркас « Рижий » ou au Баркас « Рожевий ».",
+  "Jour 3 : vie locale et cafés. Commencez par un café chez Беліссімо ou Діалог, puis déjeunez chez Дрова (pizza) ou Самурай (japonaise). L'après-midi, faites une pause à Шиша ou à Сулі Гулі. Terminez la soirée au restaurant Katana ou chez Craft Pizza, selon votre envie."
+ ],
+ "pour_qui": "Ce voyageur curieux d'histoire contemporaine, attiré par les lieux peu touristiques, qui aime flâner dans les parcs, goûter une cuisine de quartier variée et découvrir une ville ukrainienne à taille humaine.",
+ "date": "2026-12-09T15:55:48Z",
+ "modele": "claude-haiku-5-5"
+}

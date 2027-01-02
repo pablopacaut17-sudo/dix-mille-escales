@@ -1,0 +1,40 @@
+{
+ "accroche": "Ouled Slama Fouaga, ville algérienne d'un peu plus de 27 500 habitants, se découvre au fil de ses parcs, de ses jardins et de ses cafés, où la vie locale s'organise au quotidien. C'est une étape pour qui préfère observer une ville de taille moyenne plutôt que de suivre un parcours de grands sites.",
+ "pourquoi": [
+  "Les espaces verts y tiennent une place visible : le Parc APC, le Triangle et deux jardins publics portant le nom d'Abdelkader.",
+  "La vie de café occupe une place centrale, avec plusieurs établissements recensés, dont le Café cheratti, le Café ESSALEM et le Café ferroukhi.",
+  "La restauration y est variée, de la restauration rapide d'Abdessattar aux restaurants comme la salle des fêtes Farah ou le CONTINE de l'école.",
+  "La ville offre une immersion simple dans le quotidien d'une ville algérienne, loin d'un cadre pensé pour les visiteurs."
+ ],
+ "conseils": [
+  "Notez le nom exact de chaque lieu avant de partir, et demandez-le tel quel aux habitants, car les noms et catégories ne sont pas toujours courants.",
+  "Deux jardins publics portent le nom d'Abdelkader : précisez toujours le nom complet, HAMMAD ou DJAGHLOUL, pour ne pas vous tromper de destination.",
+  "Les cafés Cheratti, ESSALEM et Ferroukhi sont de bons points de pause au fil de la journée, en alternance avec les promenades.",
+  "Pour un repas rapide, la restauration rapide d'Abdessattar figure dans les adresses recensées ; pour un repas assis, les restaurants listés sont le bon choix.",
+  "La salle des fêtes Farah est répertoriée comme restaurant : renseignez-vous sur place avant de vous y rendre, car ses horaires ne figurent pas dans ces données.",
+  "Les horaires, tarifs et jours d'ouverture ne sont pas connus à partir de ces informations : vérifiez-les directement sur place.",
+  "Le Parc APC et le Triangle se prêtent à une promenade courte, facile à intercaler entre deux haltes.",
+  "Ces données ne donnent ni adresses ni coordonnées : munissez-vous d'un plan à jour pour localiser chaque établissement."
+ ],
+ "a_eviter": [
+  "Supposer que tous les établissements sont ouverts en permanence : aucun horaire n'est disponible dans les données.",
+  "Confondre les deux jardins Abdelkader en les désignant par le seul prénom.",
+  "Organiser une journée trop rigide : sans horaires confirmés, gardez de la souplesse dans l'emploi du temps.",
+  "Attendre une offre touristique structurée : les informations disponibles recensent surtout des parcs, des cafés et des restaurants."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, et aucune saison ne peut donc être recommandée à partir de ces données. Avant le départ, consultez les données météorologiques officielles de la région et adaptez le programme des parcs et des jardins aux conditions attendues.",
+ "un_jour": [
+  "Matin : promenade au Parc APC, puis détour par le Triangle.",
+  "Midi : déjeuner à la salle des fêtes Farah ou au CONTINE de l'école, selon ce qui est ouvert au moment de votre visite.",
+  "Après-midi : marche dans le Jardin Public HAMMAD Abdelkader, puis dans le Jardin Public DJAGHLOUL Abdelkader.",
+  "Fin de journée : pause au Café ESSALEM ou au Café ferroukhi."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des espaces verts, avec le Parc APC et le Triangle, suivis d'une pause au Café cheratti.",
+  "jour 2 : visite des deux jardins publics, Jardin Public HAMMAD Abdelkader et Jardin Public DJAGHLOUL Abdelkader, avec un déjeuner rapide chez Abdessattar.",
+  "jour 3 : journée consacrée aux tables et aux cafés, avec le CONTINE de l'école, la salle des fêtes Farah, le Café ESSALEM et le Café ferroukhi, à répartir selon vos horaires."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime flâner dans les parcs et les cafés et observer la vie locale d'une ville algérienne de taille moyenne, sans attendre de grands sites.",
+ "date": "2026-12-18T22:17:18Z",
+ "modele": "claude-haiku-5-5"
+}

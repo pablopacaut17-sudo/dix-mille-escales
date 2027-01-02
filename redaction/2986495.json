@@ -1,0 +1,42 @@
+{
+ "accroche": "Poitiers, ville d'environ 86 000 habitants, se découvre à pied entre baptistère, cathédrale, musées et jardins. Les lieux à voir sont variés, et les adresses pour manger couvrent aussi bien la cuisine de comptoir que les cuisines italienne et libanaise.",
+ "pourquoi": [
+  "Un patrimoine varié, du Baptistère Saint-Jean aux Arènes de Poitiers, en passant par la Cathédrale Saint-Pierre et Saint-Paul.",
+  "Une offre muséale diversifiée, avec le Musée Sainte-Croix, le Musée Rupert de Chièvres et l'Espace Mendès-France.",
+  "Des parcs et jardins à parcourir à pied, comme le Parc de Blossac, le Parc Floral La Roseraie et le Jardin des Plantes.",
+  "Une cuisine variée, de Casa Giovanni (italienne) à Beyrouth (libanaise), en passant par Kokken pour une pause thé.",
+  "Un lieu de mémoire, la Butte des Fusillés de Biard, à intégrer à la visite."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et jours d'ouverture ne figurent pas dans nos données : vérifiez-les auprès de chaque lieu avant de partir.",
+  "Pour un petit-déjeuner ou un gâteau, Chaone café propose ces deux formules.",
+  "Pour une pause thé, Kokken et Le Bonheur Est Dans Le Thé sont deux adresses à retenir.",
+  "Pour un déjeuner rapide, Pizza Bellejouanne, Pokawa (poke) et La cuisine de comptoir (rôtisserie) sont bien placés dans la liste.",
+  "Pour un repas assis à la française, La Gazette, Le Moulin de la Norée et Le Flonflon Épatant figurent parmi les options.",
+  "En fin de journée, L'Envers du Bocal (bar-café, cuisine régionale) ou le Cluricaume BEOIR BrùPub (pub) font une bonne étape.",
+  "Le Jardin des Plantes et le Jardin Simone Veil se prêtent à une pause entre deux visites.",
+  "Le Square du Bon Pasteur et l'Îlot Tison sont des espaces verts à intercaler si vous manquez de temps pour les grands parcs."
+ ],
+ "a_eviter": [
+  "Se fier à la catégorie « Zoo » donnée pour « Parc et jardin de Blossac » : ce lieu est à vérifier sur place, car il semble doublonner avec le Parc de Blossac.",
+  "Partir sans avoir vérifié les horaires d'ouverture des musées et lieux de culte, qui ne figurent pas dans nos données.",
+  "Vouloir tout voir en une journée : la liste compte 18 lieux, dont plusieurs parcs qui demandent du temps.",
+  "Choisir uniquement des restaurations rapides (Burger King, Pizza Hut) si vous voulez goûter à la cuisine locale."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Poitiers, nous ne pouvons donc pas recommander une saison précise. Consultez les prévisions avant le départ, car les parcs et jardins (Blossac, Roseraie, Jardin des Plantes) se profitent davantage par beau temps.",
+ "un_jour": [
+  "Matin : Baptistère Saint-Jean, puis Cathédrale Saint-Pierre et Saint-Paul.",
+  "Mi-journée : déjeuner à Pizza Bellejouanne ou à La cuisine de comptoir.",
+  "Après-midi : Musée Sainte-Croix, puis Musée Rupert de Chièvres.",
+  "Fin d'après-midi : promenade au Parc de Blossac.",
+  "Soir : verre ou dîner à L'Envers du Bocal."
+ ],
+ "trois_jours": [
+  "Jour 1 : patrimoine religieux et civil, avec le Baptistère Saint-Jean, la Cathédrale Saint-Pierre et Saint-Paul, le Temple, l'Église Sainte-Radégonde, l'Hôtel des Postes et les Arènes de Poitiers.",
+  "Jour 2 : musées et art, avec le Musée Sainte-Croix, le Musée Rupert de Chièvres, l'Espace Mendès-France et l'Espace Baldassare.",
+  "Jour 3 : jardins et mémoire, avec le Parc de Blossac, le Parc Floral La Roseraie, le Jardin des Plantes, le Jardin Simone Veil, la Butte des Fusillés de Biard, puis dîner à Casa Giovanni ou à Beyrouth."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner entre églises, musées et jardins, sans programme serré, et qui apprécie une cuisine variée.",
+ "date": "2026-12-18T20:48:57Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Poprad est une ville slovaque d'environ 49 000 habitants, posée au pied des Hautes Tatras, dont les églises, les mémoriaux et les musées racontent une histoire plurielle. Elle se visite à pied, avec le panorama des montagnes pour horizon.",
+ "pourquoi": [
+  "Le patrimoine religieux y est dense, avec de nombreuses églises, dont la Concathédrale Notre-Dame aux Sept Douleurs et le Kostol sv. Juraja.",
+  "Les mémoriaux, nombreux et variés, invitent à découvrir l'histoire locale, du souvenir des soldats tombés à la mémoire des victimes de la déportation des Juifs de Slovaquie.",
+  "Le Podtatranské múzeum, le musée de la région sous-tatrique, offre une introduction utile à la région avant de partir en montagne.",
+  "La vue sur les Tatras se mérite depuis des points hauts, comme la tour-belvédère d'une église ou le sommet de Kalion.",
+  "Spišská Sobota, avec sa réserve urbaine historique, se rejoint facilement et complète la visite du centre."
+ ],
+ "conseils": [
+  "Commencez par le centre et prévoyez de la marche : la plupart des lieux listés sont rapprochés les uns des autres, et la visite se fait sans voiture.",
+  "Montez à la tour-belvédère d'une église pour voir les Tatras depuis le centre, puis profitez de la vue dite « Panoráma Tatier cez okno » depuis une fenêtre aménagée pour le même effet.",
+  "Réservez une demi-journée pour Spišská Sobota : la réserve urbaine historique et la section du Podtatranské múzeum qui s'y trouve se visitent ensemble.",
+  "Pour une pause sucrée, la Cukráreň Domenico et le Sladký sen proposent glaces et gâteaux, tandis que Brunchic et le Stop Cafe conviennent aux petits-déjeuners et aux pauses plus légères.",
+  "Pour un repas typique, Velická Izba, Salaš Veľký Slavkov et Kaštieľ Matejovce servent une cuisine régionale ; Reduta celebration correspond à une table plus soignée.",
+  "Dans le parc Dávida Husza, puis dans le parc situé devant le tribunal de district, vous trouverez des endroits calmes pour une pause entre deux visites.",
+  "Pour la vie nocturne, le Rock Fabric est un bar ; pour dîner rapidement, la Pizza Collective et les kebabs de la ville offrent des options simples.",
+  "Vérifiez les horaires des musées et des églises avant de partir, car ces informations ne figurent pas dans les données dont je dispose."
+ ],
+ "a_eviter": [
+  "Ne pas se fier aux doublons de la liste : plusieurs entrées portent le même nom (Evanjelický kostol, Mariánsky stĺp), il faut donc vérifier sur place à quel lieu précis chacune correspond.",
+  "Ne pas confondre Poprad et Spišská Sobota : ce sont deux secteurs distincts, qu'il vaut mieux prévoir comme deux temps de visite.",
+  "Ne pas planifier une visite de musée sans contrôler les horaires, faute de données fiables sur ce point.",
+  "Ne pas réserver tous ses repas dans les mêmes adresses : l'offre va du café au fine dining, et il est agréable de varier selon l'heure.",
+  "Ne pas aborder les mémoriaux comme de simples monuments : beaucoup rappellent des personnes et des événements précis, et méritent un temps de lecture."
+ ],
+ "quand_partir": "Je n'ai pas reçu de normales climatiques pour Poprad, donc je ne peux pas fonder de recommandation saisonnière précise. Consultez les données météorologiques officielles de la région avant de choisir vos dates, en particulier si vous comptez monter sur les sommets ou profiter des vues dégagées.",
+ "un_jour": [
+  "Matin : visite du centre historique et de la Concathédrale Notre-Dame aux Sept Douleurs, puis du Kostol sv. Juraja.",
+  "Late morning : arrêt au Podtatranské múzeum pour comprendre la région avant de parcourir les mémoriaux du centre, comme le Pamätník padlých et le Pamätník obetiam prvej deportácie Židov zo Slovenska.",
+  "Midi : déjeuner à Velická Izba ou au Salaš Veľký Slavkov, selon l'envie de cuisine régionale.",
+  "Après-midi : montée à la tour-belvédère d'une église pour la vue sur les Tatras, puis pause dans le parc Dávida Husza.",
+  "Fin de journée : dîner à la Pizza Collective ou au Cafe Razy, avant une soirée au Rock Fabric."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre de Poprad, avec la Concathédrale Notre-Dame aux Sept Douleurs, le Kostol sv. Juraja, le Kostol sv. Cyrila a Metoda et le Podtatranské múzeum, puis pause au parc Dávida Husza et dîner au Borsalino pizza ou au Cafe Razy.",
+  "Jour 2 : journée consacrée à Spišská Sobota, avec sa réserve urbaine historique et la section du Podtatranské múzeum qui s'y trouve, suivie d'un déjeuner au Kaštieľ Matejovce et d'un retour par le centre pour voir le Pamätník 1. československému armádnemu zboru et la Galéria Igora Pančuka.",
+  "Jour 3 : temps plus libre pour les hauteurs, avec la tour-belvédère d'une église et la vue « Panoráma Tatier cez okno », puis une montée vers le Slavkovský vrch ou le Kalion selon votre niveau, et une dernière pause au Sladký sen ou à la Cukráreň Domenico."
+ ],
+ "pour_qui": "Poprad conviendra surtout aux voyageurs curieux d'histoire et de patrimoine religieux, qui aiment flâner à pied et associer une ville à une découverte de la montagne.",
+ "date": "2026-12-18T21:22:50Z",
+ "modele": "claude-haiku-5-5"
+}

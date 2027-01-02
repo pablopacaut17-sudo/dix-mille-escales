@@ -1,0 +1,42 @@
+{
+ "accroche": "Roshanpura compte environ 57 000 habitants et réunit, sur un espace restreint, des sites archéologiques, des parcs et une belle variété d'adresses où manger. Le plaisir de la visite tient surtout à la promenade d'un lieu à l'autre et aux pauses gourmandes entre deux monuments.",
+ "pourquoi": [
+  "La ville offre une douzaine de lieux à voir, entre sites archéologiques et parcs, ce qui permet de construire une visite à pied sans longs déplacements.",
+  "Les vestiges comme la Delhi Gate, la Gateway ou le Octagonal Well donnent un aperçu concret du patrimoine local.",
+  "Les mosquées, dont la Jami Mosque, et le lieu de culte de Dada Rana Nath Peer ji témoignent de la vie religieuse du quartier.",
+  "Les parcs, comme le Children's Park, le GGSIPU Grounds ou le Paprawat Gaon Park, offrent des pauses agréables entre deux visites.",
+  "La diversité des adresses, des cafés aux restaurants indiens en passant par les pâtisseries, permet de goûter à la cuisine locale sous plusieurs formes."
+ ],
+ "conseils": [
+  "Les noms des lieux apparaissent parfois en hindi ; repérez l'écriture en caractères devanagari pour ne pas manquer le lieu de culte de Dada Rana Nath Peer ji.",
+  "Plusieurs lieux figurent deux fois dans les données (Children's Park et Children Park), il s'agit probablement du même parc : ne vous étonnez pas si la liste semble répétitive.",
+  "Les noms de pâtisseries se ressemblent (Bikaner Sweets, Bikaner, Agarwal Sweet Corner, Aggarwal Sweets) : vérifiez l'adresse exacte avant de vous y rendre.",
+  "Commencez la journée par les parcs, plus agréables avant la chaleur de la mi-journée si les conditions le permettent.",
+  "Pour les sites archéologiques, prévoyez de la marge pour des visites plus lentes et des arrêts photo.",
+  "Renseignez-vous sur les horaires d'ouverture sur place, car les informations disponibles ici ne les détaillent pas.",
+  "Les restaurants indiens et les pâtisseries sont au cœur de l'offre ; goûtez aux sucreries en fin de visite plutôt qu'en début de matinée.",
+  "Un café comme celui d'Amul Parlour fait une bonne pause entre deux étapes."
+ ],
+ "a_eviter": [
+  "Planifier une visite trop chargée : les lieux sont nombreux mais variés, et chaque site demande du temps.",
+  "Se fier uniquement aux noms pour choisir une adresse, car plusieurs établissements portent des noms très proches.",
+  "Oublier de vérifier les horaires des sites religieux et archéologiques avant de partir.",
+  "Négliger les pauses : les parcs sont un bon moyen de souffler entre deux monuments."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Roshanpura, je ne peux donc pas fonder de conseil saisonnier. Consultez des données météorologiques récentes pour la période envisagée et adaptez votre programme en conséquence, en particulier pour les visites en plein air.",
+ "un_jour": [
+  "Matin : promenade au Children's Park pour commencer tranquillement.",
+  "Fin de matinée : visite de la Delhi Gate, puis de la Gateway.",
+  "Midi : déjeuner au Bikaner Sweets ou chez Tyagi Restaurant.",
+  "Après-midi : découverte de la Jami Mosque, puis de l'Octagonal Well.",
+  "Fin de journée : détente au GGSIPU Grounds ou au Paprawat Gaon Park, avec une pause au Amul Parlour."
+ ],
+ "trois_jours": [
+  "Jour 1 : Children's Park, Delhi Gate, Gateway et déjeuner au Bikaner Sweets ; l'après-midi, Jami Mosque et dîner chez Tyagi Restaurant.",
+  "Jour 2 : Octagonal Well, 1920 s House, Dharamshala et Mosque, avec la visite du lieu de culte de Dada Rana Nath Peer ji ; pause au Canteen ou chez Aggarwal Sweets.",
+  "Jour 3 : GGSIPU Grounds et Paprawat Gaon Park, en alternant avec des haltes chez The Burger Company, Amul Parlour et Agarwal Sweet Corner, puis retour libre selon vos envies."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout au voyageur curieux de patrimoine et de vie de quartier, qui aime flâner entre monuments, parcs et petites adresses gourmandes.",
+ "date": "2026-12-18T21:12:06Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Khovrino, district municipal du nord de Moscou, reste à l'écart des itinéraires touristiques classiques. On y trouve des musées consacrés à la marine, à la monnaie et aux chars, un parc de l'Amitié et une belle variété de cafés et de restaurants. C'est un quartier à découvrir à pied, à votre rythme.",
+ "pourquoi": [
+  "Le district compte quatre musées aux thèmes très différents : l'histoire de la marine russe, la monnaie, et les chars et leurs constructeurs.",
+  "Le Parc de l'Amitié offre un espace de promenade loin de l'agitation du centre de Moscou.",
+  "La carte des restaurants est variée, des cafés de quartier aux adresses ouzbèkes, italiennes et de cuisine régionale russe.",
+  "Les prix y sont nettement plus bas qu'en France : d'après l'indicateur fourni, ils atteignent un peu moins de la moitié du niveau français.",
+  "Le quartier permet de voir une facette résidentielle et quotidienne de Moscou, rarement montrée aux visiteurs de passage."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées ne figurent pas dans nos données : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Prévoyez deux musées au maximum dans une même demi-journée, surtout si vous combinez visite et promenade au parc.",
+  "Pour un café du matin, Surf Coffee, ЭкоДом с Котом et Правда Кофе sont des adresses bien identifiées dans le quartier.",
+  "Si vous aimez la cuisine d'Asie centrale, Тапчан et Старая Арба proposent des plats ouzbeks ; l'une comme l'autre sont des restaurants simples pour un dîner sans cérémonie.",
+  "Mansard, restaurant au menu très large (international, grillades, cuisine russe, cuisine régionale, desserts), convient bien à un groupe aux goûts différents.",
+  "Pour une pause rapide, Domino Pizza, Алло Пицца ou Наф-Наф répondent à la demande sans attendre un service long.",
+  "Le Parc de l'Amitié se prête aux longues marches ; habillez-vous en fonction de la saison, car les écarts de température sont importants au fil de l'année.",
+  "Les noms des établissements sont en russe ; ayez leur translittération sous la main, ou demandez à votre hôtel de les noter en cyrillique pour les chauffeurs de taxi."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : janvier et février affichent des températures maximales autour de -4 °C.",
+  "Arriver au Musée des chars ou au Musée de la monnaie sans avoir vérifié les jours et horaires d'ouverture.",
+  "Vouloir tout voir en une seule journée : les quatre musées et le parc demandent du temps.",
+  "Compter uniquement sur les cafés pour un repas complet ; plusieurs adresses sont surtout des lieux de boissons ou de desserts.",
+  "Partir sans parapluie en automne ou en hiver : octobre, novembre et décembre sont les mois où il pleut le plus souvent, avec 12 à 15 jours de pluie."
+ ],
+ "quand_partir": "Les mois les plus doux sont juin, juillet et août, avec des maximales comprises entre 23 et 26 °C, même si juillet est aussi le mois le plus pluvieux (74 mm). Le printemps, de mai à juin, offre des températures agréables pour marcher. Entre décembre et février, les maximales restent négatives, ce qui réduit l'intérêt des promenades prolongées en extérieur.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Surf Coffee ou à Правда Кофе, puis visite du Музейно-мемориальный комплекс истории Военно-морского флота России.",
+  "Milieu de journée : déjeuner à Mansard, qui propose un menu varié.",
+  "Début d'après-midi : visite du Музей танкистов и танкостроителей.",
+  "Fin d'après-midi : promenade dans le Парк Дружбы.",
+  "Soirée : dîner à Тапчан ou Старая Арба pour la cuisine ouzbèke, ou verre au Mercury."
+ ],
+ "trois_jours": [
+  "Jour 1 : Matinée au Музейно-мемориальный комплекс истории Военно-морского флота России, déjeuner à Via Романо, après-midi au Музей денег.",
+  "Jour 2 : Matinée au Музей танкистов и танкостроителей, déjeuner chez Mansard, après-midi de promenade au Парк Дружбы, dîner à Molto Bello.",
+  "Jour 3 : Journée plus libre : café à ЭкоДом с Котом ou Лиза pour une cuisine régionale, pause pizza chez Виват Пицца ou Domino Pizza, dessert chez Понички ou Лакомка.рф, et retour sur les lieux préférés."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire militaire et de vie locale, qui acceptent de sortir des circuits touristiques et apprécient la marche, les musées thématiques et la cuisine de cafés.",
+ "date": "2026-12-09T12:30:15Z",
+ "modele": "claude-haiku-5-5"
+}

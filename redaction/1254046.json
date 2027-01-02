@@ -1,0 +1,41 @@
+{
+ "accroche": "Tura est une ville indienne d'environ 75 000 habitants, où le voyage se fait au rythme de la vie locale. Les prix y sont nettement plus bas qu'en France, et les adresses de restauration recensées permettent de composer des repas variés.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 75 000 habitants, qui se prête à une découverte tranquille du quotidien.",
+  "Des prix très accessibles : le niveau général est d'environ 30 % de celui de la France.",
+  "Une offre de restauration variée, entre restaurants, bars et restauration rapide, avec sept adresses recensées.",
+  "Un climat chaud toute l'année, plus doux de novembre à février, qui permet de sortir facilement en journée."
+ ],
+ "conseils": [
+  "Les données disponibles ne recensent ni monuments ni sites touristiques : renseignez-vous sur place, auprès de votre hébergement ou des habitants, pour construire vos visites.",
+  "Le budget est léger, avec un niveau de prix d'environ 30 % de celui de la France, ce qui rend les repas et les sorties très abordables.",
+  "Pour un repas soigné, le Biryani and Rolls et le M. L. Restaurant sont à tester ; pour une pause rapide, Darjeeling Vibes et Attampang Fast Food sont listés en restauration rapide.",
+  "Deux établissements sont classés comme bars, dont le National Skill Training Institute for women, dont le nom évoque plutôt un institut de formation : vérifiez la nature de l'endroit avant de vous y rendre.",
+  "Emportez de l'eau et protégez-vous de la chaleur : les températures maximales moyennes dépassent 30 °C de mars à septembre.",
+  "De juin à septembre, la mousson apporte plus de 300 mm de pluie chaque mois : prévoyez une protection contre la pluie et gardez de la souplesse dans vos journées.",
+  "Les horaires d'ouverture et les adresses précises ne figurant pas dans les données, demandez-les à votre hébergement avant de sortir.",
+  "Gardez le nom exact de chaque établissement sur votre téléphone pour le montrer ou le retrouver plus facilement."
+ ],
+ "a_eviter": [
+  "Partir en pleine mousson sans plan de repli : de juin à septembre, les pluies sont très abondantes.",
+  "Organiser chaque journée autour de visites fixes : les sources ne listent pas de sites, mieux vaut rester souple.",
+  "Se fier aux catégories sans vérifier : certains établissements classés comme bars ont un nom qui laisse penser à autre chose.",
+  "Sous-estimer la chaleur en saison sèche : en avril, la température maximale moyenne atteint 34,5 °C.",
+  "Supposer que tous les établissements ouvrent aux mêmes heures : les horaires ne sont pas connus ici."
+ ],
+ "quand_partir": "Les mois de novembre à février sont les plus agréables : les températures maximales moyennes restent d'environ 23 à 27 °C et les pluies sont faibles, de 6 à 16 mm par mois. Mars et octobre restent possibles, mais mars est déjà plus chaud, avec une moyenne maximale de 32,3 °C. De juin à septembre, la mousson apporte plus de 300 mm de pluie par mois.",
+ "un_jour": [
+  "Matin : premier repas au Food Park Restaurent, puis premiers repères à travers la ville pour observer le quotidien local.",
+  "Midi : déjeuner au M. L. Restaurant.",
+  "Après-midi : pause rapide chez Darjeeling Vibes ou à l'Attampang Fast Food.",
+  "Soir : dîner au Biryani and Rolls, puis verre au GARRY'S BAR."
+ ],
+ "trois_jours": [
+  "Jour 1 : premiers repères en ville, déjeuner au Food Park Restaurent et dîner au M. L. Restaurant.",
+  "Jour 2 : journée plus légère, avec un repas rapide à l'Attampang Fast Food, une pause chez Darjeeling Vibes, puis dîner au Biryani and Rolls.",
+  "Jour 3 : matinée libre pour vous renseigner sur les sites auprès de votre hébergement, puis verre en fin de journée au GARRY'S BAR ou au National Skill Training Institute for women (classé bar, à vérifier)."
+ ],
+ "pour_qui": "Le voyageur curieux du quotidien local, à l'aise dans une ville peu documentée, qui aime construire son programme sur place et apprécie les prix bas.",
+ "date": "2026-12-09T10:40:15Z",
+ "modele": "claude-haiku-5-5"
+}

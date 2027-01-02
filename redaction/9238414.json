@@ -1,0 +1,41 @@
+{
+ "accroche": "Le quartier de Kröpeliner-Tor-Vorstadt, qui compte environ 19 500 habitants, réunit musées, jardins et une grande variété de tables, de la cuisine allemande aux sushis en passant par la cuisine indienne. On peut y enchaîner visites culturelles, pauses en terrasse et repas sans trop s'éloigner.",
+ "pourquoi": [
+  "Le Kulturhistorisches Museum Rostock et la Zoologische Sammlung der Universität Rostock offrent deux visites culturelles très différentes, l'une centrée sur l'histoire, l'autre sur la zoologie.",
+  "Le Botanischer Garten der Universität Rostock permet une pause verte au cœur de la ville, à condition d'aimer les jardins de recherche.",
+  "Le Zoologischer Garten Rostock constitue une sortie idéale si vous voyagez avec des enfants.",
+  "La Dokumentations- und Gedenkstätte in der ehemaligen Untersuchungshaft der Staatssicherheit Rostock rappelle une page sombre de l'histoire de la RDA, dans un lieu de mémoire.",
+  "La diversité culinaire est large : cuisine allemande chez Kellergeister ou Trotzenburg, poisson au Hafenrestaurant Borwin, cuisines asiatiques chez Lemongrass ou Sushicaro, indienne chez Arjun ou Jyoti."
+ ],
+ "conseils": [
+  "Regroupez vos visites de musées dans la même demi-journée : le Kröpeliner Tor, le Kulturhistorisches Museum et la Zoologische Sammlung sont listés dans le même quartier.",
+  "Gardez une partie de votre journée pour le jardin botanique, qui se prête bien à une promenade calme entre deux visites.",
+  "Pour le déjeuner, les cafés comme Jan & Mitch Café Bar, Café Central ou Bäckerei u. Konditorei Nowak font de bonnes haltes légères avec gâteaux et sandwichs.",
+  "Si vous cherchez une cuisine allemande plus traditionnelle, Kellergeister et Trotzenburg sont les adresses à privilégier.",
+  "Pour un repas de poisson, réservez votre intérêt pour le Hafenrestaurant Borwin, qui figure parmi les tables spécialisées de la liste.",
+  "Les restaurants indiens sont nombreux (Arjun, Jyoti, Tamarinde, Café Lom) : comparez-les avant de choisir selon l'ambiance recherchée.",
+  "Pensez à vérifier les horaires d'ouverture de chaque lieu avant de partir, car ils ne figurent pas dans les informations dont nous disposons.",
+  "Pour la Gedenkstätte, prévoyez une visite calme et attentive, dans l'esprit d'un lieu de mémoire."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires avant de vous déplacer, notamment pour les musées et le zoo.",
+  "Vouloir tout visiter en une seule journée : musées, jardin et zoo demandent chacun du temps.",
+  "Aborder la Gedenkstätte à la légère : il s'agit d'un lieu de mémoire lié à la détention politique sous la Stasi.",
+  "Limiter vos repas aux fast-foods, alors que le quartier propose une offre bien plus variée."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne comprennent pas de normales climatiques pour ce quartier, et ce guide ne peut donc pas indiquer la meilleure saison. Consultez une source météo fiable avant de partir, surtout si vous prévoyez des visites en plein air comme le jardin botanique ou le zoo.",
+ "un_jour": [
+  "Matin : visite du Kulturhistorisches Museum Rostock pour une approche de l'histoire régionale.",
+  "Midi : déjeuner léger dans un café, par exemple Café Central ou Jan & Mitch Café Bar.",
+  "Début d'après-midi : promenade au Botanischer Garten der Universität Rostock.",
+  "Fin d'après-midi : passage par la Zoologische Sammlung der Universität Rostock, puis dîner chez Kellergeister pour la cuisine allemande."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Kröpeliner Tor (musée), du Kulturhistorisches Museum Rostock, puis dîner au Hafenrestaurant Borwin.",
+  "jour 2 : matinée au Botanischer Garten der Universität Rostock, après-midi au Zoologischer Garten Rostock, dîner chez Lemongrass ou Sushicaro.",
+  "jour 3 : visite de la Zoologische Sammlung der Universität Rostock et de la Dokumentations- und Gedenkstätte in der ehemaligen Untersuchungshaft der Staatssicherheit Rostock, pause gourmande au Café Central ou chez Giovanni L."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et d'histoire, aux amateurs de jardins et de nature, ainsi qu'aux gourmands qui apprécient la diversité des cuisines.",
+ "date": "2026-12-18T23:03:47Z",
+ "modele": "claude-haiku-5-5"
+}

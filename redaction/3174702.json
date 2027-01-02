@@ -1,0 +1,42 @@
+{
+ "accroche": "Lingotto offre un ensemble de musées très varié, des automobiles de MAUTO aux collections d'anatomie et de physique, complété par une belle sélection de pizzerias et de restaurants. On y vient aussi bien pour une journée culturelle que pour une pause gourmande entre deux visites.",
+ "pourquoi": [
+  "Le MAUTO, Museo Nazionale dell'Automobile, est le point d'entrée naturel pour qui s'intéresse à l'histoire de l'automobile.",
+  "La Pinacoteca Agnelli et la Fondazione Merz permettent de compléter la visite par l'art contemporain et la peinture.",
+  "Les musées scientifiques, comme le Museo di Fisica et le Museo di Anatomia Umana « Luigi Rolando », rendent la ville intéressante pour des visiteurs curieux de sciences.",
+  "Le Parco Rignon et le PAV Parco Arte Vivente offrent des espaces verts où l'on peut souffler entre deux visites.",
+  "La liste des restaurants couvre des cuisines variées, de la pizza napolitaine à la cuisine japonaise, indienne ou caribéenne."
+ ],
+ "conseils": [
+  "Réservez votre matinée pour le MAUTO, qui demande en général le plus de temps, et gardez l'après-midi pour les musées plus petits.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, car ils peuvent varier d'un lieu à l'autre et d'un jour à l'autre.",
+  "Regroupez les musées par thème : sciences (Museo di Fisica, Museo di Anatomia Umana, Museo di antropologia criminale Cesare Lombroso) d'un côté, art et design (Pinacoteca Agnelli, Fondazione Merz, PAV) de l'autre.",
+  "Pour les pizzas, les adresses napolitaines comme Cos 'e Pazz, Fujienn e Magnann ou Pizzeria Personaggio conviennent bien à un déjeuner rapide entre deux visites.",
+  "Si vous aimez les pâtisseries et le chocolat, le Museo del cioccolato e del gianduja et Luna'sTorta forment une étape gourmande cohérente.",
+  "Pour une pause plus calme, Tiratisù et l'alveare bar città sont des cafés adaptés à un arrêt sans précipitation.",
+  "Le Museo delle marionette e dei burattini et le Museo della frutta sont des visites courtes, idéales avec des enfants.",
+  "Pour un dîner plus soigné, Ostu et Duca Centodue figurent parmi les restaurants de cuisine italienne de la sélection."
+ ],
+ "a_eviter": [
+  "Tenter d'enchaîner tous les musées en une seule journée : la liste est longue et la fatigue gâche vite la visite.",
+  "Se présenter sans avoir vérifié les jours et horaires d'ouverture, notamment pour les petits musées spécialisés.",
+  "Négliger les espaces verts : le Parco Rignon et le PAV méritent un vrai temps de pause plutôt qu'un simple passage.",
+  "Choisir uniquement des pizzerias par habitude, alors que la sélection propose aussi des restaurants japonais, indiens ou caribéens."
+ ],
+ "quand_partir": "Aucune donnée de normales climatiques n'a été fournie pour cette ville, je ne peux donc pas proposer de période précise fondée sur le climat. Avant de réserver, consultez des relevés météorologiques locaux, car le choix entre intérieur et extérieur (parcs, PAV) dépendra beaucoup de la saison.",
+ "un_jour": [
+  "Matinée au MAUTO Museo Nazionale dell'Automobile, consacrée aux collections automobiles.",
+  "Déjeuner au Il Picchio, réputé pour le poisson, les fruits de mer et la pizza.",
+  "Après-midi à la Pinacoteca Agnelli, puis à la Fondazione Merz pour l'art contemporain.",
+  "Pause dans le Parc Rignon avant de rejoindre le PAV Parco Arte Vivente.",
+  "Dîner au Ostu, restaurant de cuisine italienne."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du MAUTO le matin, déjeuner à Il Picchio, puis Centro Storico Fiat et une pause au Parco Rignon.",
+  "jour 2 : Museo di Fisica, Museo di Anatomia Umana « Luigi Rolando » et Museo di antropologia criminale Cesare Lombroso, avec déjeuner à Cos 'e Pazz - Pizza e Fritti Napoletani, puis Museo del cioccolato e del gianduja et un café à Tiratisù.",
+  "jour 3 : Pinacoteca Agnelli, Fondazione Merz et PAV Parco Arte Vivente, suivis de Museo delle marionette e dei burattini et du Museo della frutta, avec un dîner au Duca Centodue."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de musées variés, qu'ils aiment l'automobile, les sciences, l'art contemporain ou la gastronomie, et qui apprécient de prendre leur temps.",
+ "date": "2026-12-18T21:21:59Z",
+ "modele": "claude-haiku-5-5"
+}

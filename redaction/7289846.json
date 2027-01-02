@@ -1,0 +1,42 @@
+{
+ "accroche": "Ba Đình est un district urbain de Hanoï, où se concentrent musées, galeries d'art et parcs. On y passe d'un lieu de mémoire à une pause café, entre pagodes anciennes et façades de galeries contemporaines.",
+ "pourquoi": [
+  "Une forte concentration de musées, du Musée Ho Chi Minh au Musée d'Ethnologie du Vietnam en passant par le Musée des beaux-arts du Viêt Nam.",
+  "Des lieux de mémoire comme la Prison Hoa Lo et le Mausolée de Hô Chi Minh, qui permettent de mieux comprendre l'histoire du pays.",
+  "Une scène de galeries variée, avec la Nguyen Art Gallery, la Blue Gallery, la Vĩnh Long Gallery ou la Lunet Art Galerie.",
+  "Des pagodes et temples au cœur de la ville, comme la Pagode Môt Côt, le Temple Ngoc Son ou la Chùa Trấn Quốc.",
+  "Des adresses de tous types, de la soupe Phở Gia Truyền au buffet de King BBQ, à des prix qui restent bas : l'indice de niveau des prix est de 0,378 par rapport à la France."
+ ],
+ "conseils": [
+  "Les horaires et jours de fermeture ne figurent pas dans les données disponibles : vérifiez-les sur place avant de programmer les musées, le Mausolée ou le zoo.",
+  "Réservez une demi-journée pour le Mausolée et les musées voisins, car ces lieux demandent du temps et un certain recueillement.",
+  "Le Lotte Skywalk offre un point de vue en hauteur sur la ville ; c'est une bonne étape pour finir la journée.",
+  "Pour un déjeuner rapide et local, Phở Gia Truyền est classé en restauration rapide et propose cuisine vietnamienne et régionale.",
+  "Bún Chả Ta est un restaurant de cuisine régionale hanoïenne, à intégrer à une visite des musées du centre.",
+  "Pour une tablée en groupe, le Nhà Hàng King BBQ combine grill, hotpot, buffet et plusieurs cuisines.",
+  "Entre deux musées, les parcs Vườn hoa Lý Tự Trọng, Vườn hoa Tao Đàn et Công viên Võ Thị Sáu offrent des pauses à l'ombre.",
+  "Pour une halte sucrée, la Cà Phê Cốt Dừa Cô Hạnh propose café et glaces, et la Cà Phê Goethe est classée cuisine allemande.",
+  "Prévoyez un imperméable entre mai et octobre, période où les précipitations sont les plus fortes."
+ ],
+ "a_eviter": [
+  "Planifier les grands sites en pleine saison des pluies : de juin à septembre, chaque mois dépasse 300 mm de pluie.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, car ils ne sont pas fournis dans les données.",
+  "Se limiter aux musées en oubliant les galeries et les parcs, qui méritent une place dans l'itinéraire.",
+  "Négliger la pause café : plusieurs adresses, comme Highlands Coffee ou Là Việt Coffee, sont des étapes pratiques entre deux visites."
+ ],
+ "quand_partir": "Les mois les plus secs sont décembre (18 mm, 5 jours de pluie), janvier (43 mm) et novembre (57 mm), avec des maxima autour de 21 à 26 °C. Février à avril restent relativement doux, avec des maxima de 22 à 30 °C. De mai à septembre, les températures montent jusqu'à 33 °C et les pluies deviennent abondantes, jusqu'à 385 mm en septembre.",
+ "un_jour": [
+  "Matin : Musée Ho Chi Minh, puis Mausolée de Hô Chi Minh.",
+  "Midi : déjeuner à Bún Chả Ta, restaurant de cuisine régionale.",
+  "Après-midi : Prison Hoa Lo, puis pause au parc Vườn hoa Lý Tự Trọng.",
+  "Fin d'après-midi : Musée des beaux-arts du Viêt Nam ou Lunet Art Galerie, puis café au Highlands Coffee."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et mémoire. Musée national d'histoire vietnamienne, Musée Ho Chi Minh, Prison Hoa Lo et Mausolée de Hô Chi Minh, avec un dîner à Phở Gia Truyền.",
+  "Jour 2 : art et nature. Musée d'Ethnologie du Vietnam, Musée des beaux-arts du Viêt Nam, Nguyen Art Gallery et Blue Gallery, puis l'après-midi à la vallée de fleurs du Lac Ouest (Thung lũng hoa Hồ Tây) et un dîner au Nhà Hàng King BBQ.",
+  "Jour 3 : pagodes et parcs. Pagode Môt Côt, Temple Ngoc Son, Chùa Trấn Quốc, Đền Bạch Mã, puis les jardins Vườn hoa Tao Đàn et Đầm Đông, avec une pause à la Cà Phê Goethe et une visite du Lotte Skywalk en fin de journée."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et d'art, qui aime alterner visites de musées, promenades dans les parcs et pauses café, sans chercher un budget élevé.",
+ "date": "2026-12-19T02:56:12Z",
+ "modele": "claude-haiku-5-5"
+}

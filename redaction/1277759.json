@@ -1,0 +1,40 @@
+{
+ "accroche": "Byndoor est un village indien d'environ 20 000 habitants, où le rythme se règle davantage sur les saisons que sur une liste de visites. Les faits disponibles dessinent surtout un séjour à faible budget, à organiser autour de la saison sèche.",
+ "pourquoi": [
+  "Un village à l'échelle humaine, avec environ 20 000 habitants, pour qui préfère la vie locale à une liste de sites.",
+  "Un niveau de prix bas : selon l'indice fourni, les prix y sont environ 30 % de ceux de la France.",
+  "Des températures stables toute l'année, avec des maximales mensuelles comprises entre 26,8 °C et 30,4 °C.",
+  "Une saison sèche bien marquée : de décembre à mars, les pluies restent inférieures à 13 mm par mois."
+ ],
+ "conseils": [
+  "Privilégiez la période de décembre à avril, où les pluies sont les plus faibles de l'année.",
+  "Évitez le cœur de la mousson : de juin à septembre, les cumuls mensuels dépassent 400 mm, avec un pic de 1 011 mm en juillet.",
+  "Prévoyez des vêtements légers et respirants, les maximales restant proches de 27 à 30 °C tout au long de l'année.",
+  "Gardez un imperméable léger pour octobre, mois où la pluie moyenne atteint encore 229 mm.",
+  "Un budget établi en euros se transpose ici plus confortablement qu'en France, puisque le niveau de prix est nettement plus bas.",
+  "Les faits disponibles ne citent ni hébergement, ni transport, ni site précis : renseignez-vous sur place ou auprès d'un contact local avant le départ.",
+  "Pour la chaleur de la journée, réservez les déplacements à pied aux heures les plus fraîches, tôt le matin ou en fin de journée.",
+  "Traitez octobre et novembre comme une période de transition, avec des pluies encore présentes (229 mm puis 58 mm en moyenne)."
+ ],
+ "a_eviter": [
+  "Voyager en pleine mousson, de juin à août, quand les cumuls mensuels dépassent 790 mm.",
+  "Partir sans avoir cherché d'informations pratiques sur place, car les données disponibles ne décrivent ni hébergement ni transport.",
+  "Négliger les vêtements légers : les températures moyennes ne descendent pas sous 26,8 °C.",
+  "Ignorer octobre, mois où la pluie reste abondante, avec une moyenne de 229 mm."
+ ],
+ "quand_partir": "Les normales placent la saison la plus sèche de décembre à avril, avec moins de 31 mm de pluie par mois et seulement 1 mm en janvier. Les maximales moyennes restent entre 28 et 30 °C environ toute l'année, si bien que le choix se joue surtout sur la pluie. La mousson, de juin à septembre, concentre l'essentiel des précipitations.",
+ "un_jour": [
+  "Tôt le matin : promenade à pied dans le village, avant la chaleur de la journée.",
+  "Milieu de journée : pause à l'ombre pendant les heures les plus chaudes, où les maximales avoisinent 30 °C.",
+  "Début d'après-midi : échanges avec les habitants et découverte de la vie quotidienne du village.",
+  "Fin de journée : retour à pied à l'heure la plus fraîche, pour profiter de la lumière du soir."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis première promenade à pied dans le village en fin de journée.",
+  "jour 2 : journée consacrée à la vie locale, avec des déplacements tôt le matin et une pause à l'ombre en milieu de journée.",
+  "jour 3 : matinée de flânerie libre, puis temps de préparation du départ en tenant compte de la saison observée."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, à l'aise avec l'imprévu, qui cherche la vie d'un village plutôt qu'une liste de monuments à cocher.",
+ "date": "2026-12-09T23:49:36Z",
+ "modele": "claude-haiku-5-5"
+}

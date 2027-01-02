@@ -1,0 +1,42 @@
+{
+ "accroche": "IJmuiden est une ville portuaire néerlandaise de taille modeste, où l'on passe du bord de mer aux réserves naturelles et aux musées consacrés à l'industrie et à la mer. Elle se visite à un rythme tranquille, entre dunes, parcs et tables de poisson.",
+ "pourquoi": [
+  "Les réserves naturelles de la ville, comme Duin en Kruidberg, Heerenduinen et Midden-Herenduin, offrent des paysages de dunes à quelques pas de la vie urbaine.",
+  "Le passé industriel et maritime y est bien représenté, avec le Hoogovens Museum, l'IJmuider Zee- en Havenmuseum et le Bunker Museum.",
+  "Le Fort bij IJmuiden et les bunkers rappellent le rôle défensif du littoral, et le Bunker Museum IJmuiden permet de le découvrir de l'intérieur.",
+  "La ville compte de nombreux parcs, dont le Duinpark, le Park Vondelkwartier, le Stadspark Noord et le Stadspark Zuid, pour des promenades sans itinéraire imposé.",
+  "La cuisine locale fait une large place au poisson et aux fruits de mer, par exemple à De Dolfijn ou chez Gerard van Es."
+ ],
+ "conseils": [
+  "Plusieurs lieux portent le nom Velserbeek (zoo, parc et site à voir) : repérez à l'avance celui qui vous intéresse, pour ne pas vous tromper de destination.",
+  "Les dunes de Duin en Kruidberg, Heerenduinen et Midden-Herenduin sont des réserves naturelles : restez sur les sentiers balisés pour préserver la végétation et la faune.",
+  "Pour les belvédères et sommets comme De Moriaan, Koepelberg ou De Sparrenberg, prévoyez de bonnes chaussures, car le relief des dunes peut être irrégulier.",
+  "Le Hoogovens Museum et l'IJmuider Zee- en Havenmuseum se complètent bien : visitez l'un le matin et l'autre l'après-midi, en gardant en tête le lien entre sidérurgie et port.",
+  "Pour le déjeuner, les snackbars et la restauration rapide (Snackbar Rocky, Döner Abi, Wok-vers) sont pratiques entre deux visites.",
+  "Si vous aimez les glaces, IJscuypje et Bunch ijsje sont deux adresses à noter pour une pause en flânant.",
+  "Le Muziektent et le Sportpark Zeewijk - SVIJ se trouvent dans des quartiers plus animés que les réserves, idéaux pour une fin de journée sans voiture.",
+  "Vérifiez les horaires et les jours d'ouverture des musées, des zoos et des restaurants avant de partir, car ces informations peuvent changer."
+ ],
+ "a_eviter": [
+  "Ne pas confondre les deux Engelmunduskerk présentes dans la liste : vérifiez de quelle église il s'agit avant de planifier votre visite.",
+  "Ne pas partir en fin de journée vers les réserves naturelles sans lampe ni repères, les sentiers y sont moins évidents à la tombée de la nuit.",
+  "Ne pas compter sur tous les lieux un même jour : entre musées, réserves et parcs, mieux vaut regrouper les visites par secteur.",
+  "Ne pas oublier de réserver ou de vérifier la disponibilité pour les restaurants les plus fréquentés, comme Spijkers IJmuiden, avant un repas en soirée.",
+  "Ne pas supposer que tous les lieux sont accessibles à tout moment : certains sites (fort, bunkers, belvédères) peuvent avoir des conditions de visite spécifiques."
+ ],
+ "quand_partir": "Les données climatiques disponibles pour IJmuiden ne figurent pas dans les faits vérifiés, je ne peux donc pas recommander une saison en m'appuyant sur des normales. Les réserves de dunes et les parcs se prêtent à la promenade toute l'année, mais il est prudent de consulter les prévisions météo avant de partir pour les sommets et les belvédères.",
+ "un_jour": [
+  "Matin : visite de l'IJmuider Zee- en Havenmuseum, puis du Hoogovens Museum pour compléter le récit industriel et maritime de la ville.",
+  "Midi : déjeuner à De Dolfijn (poisson) ou chez Gerard van Es (fruits de mer).",
+  "Après-midi : promenade dans Duin en Kruidberg, puis découverte du Fort bij IJmuiden et du Bunker Museum IJmuiden.",
+  "Fin de journée : détente au Duinpark ou au Park Vondelkwartier, avant une glace chez IJscuypje."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées de la ville, à savoir le Bunker Museum IJmuiden, le Hoogovens Museum, l'IJmuider Zee- en Havenmuseum et le Pieter Vermeulen Museum, avec un déjeuner à Spijkers IJmuiden et une fin de journée au Muziektent.",
+  "Jour 2 : nature et littoral, avec Duin en Kruidberg, Heerenduinen, Midden-Herenduin, le Bosje van Broekens et le Waterland, complétés par le Fort bij IJmuiden et un dîner chez Rhodos ou Kota Radja.",
+  "Jour 3 : belvédères et parcs, avec De Moriaan, Koepelberg, De Sparrenberg, le Stadspark Noord, le Stadspark Zuid et le Alan Turingpark, puis une visite de Villa Beeckzangh et de Beeckestijn, et un repas au Grand Café Staal ou chez Sea You."
+ ],
+ "pour_qui": "IJmuiden convient surtout aux voyageurs curieux d'histoire industrielle et maritime, qui aiment alterner musées, promenades dans les dunes et bonne cuisine de poisson.",
+ "date": "2026-12-18T22:01:03Z",
+ "modele": "claude-haiku-5-5"
+}

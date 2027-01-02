@@ -1,0 +1,42 @@
+{
+ "accroche": "Hemer, dans le sud-est de Dortmund, en Rhénanie-du-Nord-Westphalie, réunit en peu d'espace des réserves naturelles, des grottes, des belvédères et des sites d'histoire. C'est une ville où l'on passe ses journées dehors, entre rochers et sommets, avant de revenir manger une glace ou une pizza.",
+ "pourquoi": [
+  "Le Felsenmeer, classé en réserve naturelle, offre des paysages de rochers qui se découvrent à pied.",
+  "Les grottes (Heinrichshöhle, Prinzenhöhle, Bärenhöhle, Alte Höhle) permettent de varier les plaisirs au fil d'une même journée.",
+  "Le réseau de belvédères, dont le Jübergturm et l'Aussichtspunkt Helle, donne des vues sur le paysage environnant.",
+  "La ville garde la trace de son passé : le Stalag VI-A y fut installé pendant la Seconde Guerre mondiale, et plusieurs mémoriaux en témoignent.",
+  "Les amateurs d'archéologie trouveront la Turmhöhenburg Brelen et la hochmittelalterliche Turmburg, deux sites archéologiques à visiter."
+ ],
+ "conseils": [
+  "Hemer compte environ 37 500 habitants : prévoyez de vous déplacer à pied ou en voiture entre les sites, car ils sont répartis sur un territoire assez étendu.",
+  "Commencez par le Felsenmeermuseum ou le Stadtarchiv Hemer si vous voulez comprendre l'histoire locale avant de partir en randonnée.",
+  "Pour le Felsenmeer, prévoyez des chaussures de marche : le terrain rocheux se parcourt difficilement en tenue légère.",
+  "Les grottes sont des lieux frais, même en été ; prenez une petite veste, surtout pour la Heinrichshöhle et la Bärenhöhle.",
+  "Le Sauerlandpark et le Park der Sinne se prêtent bien à une pause en famille ou à une promenade plus calme entre deux visites.",
+  "Le Gedenkstätte STALAG VIA et le Gedenkstein STALAG VIA sont des lieux de mémoire : une visite recueillie y est de mise.",
+  "Les prix sont un peu plus élevés qu'en France, d'après l'indice disponible (environ 5 % de plus) ; comptez en conséquence pour vos repas et vos achats.",
+  "Les noms des sites sont en allemand : quelques mots de vocabulaire (Höhle pour grotte, Turm pour tour, Aussicht pour vue) aident à s'orienter sur place."
+ ],
+ "a_eviter": [
+  "Visiter les grottes sans prévoir une tenue chaude : l'intérieur reste frais, quelle que soit la saison.",
+  "Sous-estimer les distances entre les sites et tenter de tout voir en une seule demi-journée.",
+  "Partir pour les randonnées par temps humide sans équipement adapté : les pluies sont fréquentes toute l'année, avec 50 à 92 mm par mois selon les normales.",
+  "Traiter les mémoriaux comme de simples étapes touristiques, alors qu'ils rappellent l'histoire du Stalag VI-A."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures maximales autour de 17 à 21 °C en mai-juin et 19 °C en septembre, pour des pluies plus modérées qu'en hiver. Juillet et août sont les mois les plus chauds (environ 23 à 24 °C), mais aussi parmi les plus pluvieux, avec près de 85 mm. Décembre à février, avec des maximales autour de 3 °C et des pluies de 70 à 92 mm, conviennent surtout aux visites de musées et aux sorties courtes.",
+ "un_jour": [
+  "Matin : visite du Felsenmeermuseum, puis découverte du Felsenmeer, réserve naturelle à parcourir à pied.",
+  "Midi : déjeuner au Schubens fine cuisine (restaurant français) ou à la Pizzeria L'Italiano.",
+  "Début d'après-midi : visite de la Heinrichshöhle, puis de la Prinzenhöhle.",
+  "Fin d'après-midi : montée jusqu'au Jübergturm pour la vue sur la région.",
+  "Soir : une glace au Eiscafé Venezia ou au Eiswerk avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : Stadtarchiv Hemer et Felsenmeermuseum le matin, puis Gedenkstätte STALAG VIA et Gedenkstein STALAG VIA l'après-midi, avec un dîner à la Trattoria da Rocco.",
+  "Jour 2 : Heinrichshöhle, Prinzenhöhle et Bärenhöhle dans la journée, suivies de la montée vers le Jübergturm et de l'Aussichtspunkt Helle, puis un passage par le Bäckerei Konditorei Poggel.",
+  "Jour 3 : Sauerlandpark et Park der Sinne le matin, Hans-Prinzhorn-Irrgarten et Friedenspark l'après-midi, avec la Turmhöhenburg Brelen et la Vituskirche en fin de journée, avant un dernier repas au Hotel Restaurant Akropolis."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux randonneurs, aux amateurs de grottes et de paysages naturels, ainsi qu'à ceux qui s'intéressent à l'histoire de la Seconde Guerre mondiale.",
+ "date": "2026-12-09T15:45:29Z",
+ "modele": "claude-haiku-5-5"
+}

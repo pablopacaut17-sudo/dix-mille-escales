@@ -1,0 +1,41 @@
+{
+ "accroche": "Sakiet ez Zit, ville tunisienne d'environ 100 000 habitants, se découvre surtout à pied, entre un parc public et une vingtaine d'adresses où l'on prend un café. Les données disponibles décrivent une ville de quartier plutôt qu'une ville de monuments, à aborder avec curiosité.",
+ "pourquoi": [
+  "Une ville d'environ 100 000 habitants, où la vie locale se lit au quotidien dans les rues et sur les terrasses.",
+  "Un parc public, nommé « حديقة عمومية » dans les données, qui offre une halte calme pour une promenade sans programme précis.",
+  "Le Club Karim, classé parmi les parcs, propose un second espace de détente à associer à la balade.",
+  "Une vraie place du café : près de vingt adresses recensées, des cafés de quartier aux salons de thé, qui permettent de rythmer la journée.",
+  "Une ville à taille humaine, où l'on peut tout voir sans se presser, ce qui laisse de la place à l'improvisation."
+ ],
+ "conseils": [
+  "Commencez par le parc public pour prendre la mesure de la ville avant de choisir vos adresses.",
+  "Le café tient une place centrale sur place : la plupart des adresses recensées en sont, ce qui en fait de bons points de repère pour se retrouver.",
+  "Pour un repas assis plutôt qu'un café, visez le Bermuda Restaurant ou l'une des pizzerias, La Riviera ou Tempo.",
+  "Pour manger sur le pouce, Hsouna+ figure dans les données comme restauration rapide.",
+  "Le Café Karim et le Club Karim sont deux adresses distinctes : précisez le nom exact si vous demandez votre chemin.",
+  "Le Salon de Thé Météor offre une alternative aux cafés classiques si vous voulez changer d'ambiance.",
+  "Certaines adresses apparaissent en double dans les données, comme Infinity : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Les horaires et les tarifs ne figurent pas dans les informations disponibles : renseignez-vous directement auprès des établissements avant de sortir."
+ ],
+ "a_eviter": [
+  "Compter sur un circuit de monuments : les données ne recensent aucun site historique ou culturel.",
+  "Considérer la liste comme exhaustive : il s'agit d'une sélection, et certaines entrées sont en double.",
+  "Vouloir enchaîner les repas dans les cafés : la majorité des adresses sont des cafés, prévoyez les restaurants et pizzerias pour un repas complet.",
+  "Partir sans vérifier les horaires d'ouverture, qui ne figurent pas dans les informations disponibles."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Sakiet ez Zit, je ne peux donc pas recommander une saison à partir des faits. Avant de réserver, consultez des relevés météo récents et vérifiez l'ouverture des parcs et des établissements, qui ne figure pas dans les données.",
+ "un_jour": [
+  "Matin : promenade dans le parc public (« حديقة عمومية ») pour découvrir la ville à votre rythme.",
+  "Midi : déjeuner au Bermuda Restaurant, ou dans une pizzeria, La Riviera ou Tempo.",
+  "Après-midi : détente au Club Karim, second espace vert recensé.",
+  "Fin de journée : café au Salon de thé Météor ou au Café Stadium."
+ ],
+ "trois_jours": [
+  "Jour 1 : le parc public et le Club Karim, pour prendre le rythme de la ville et vous installer dans les espaces verts.",
+  "Jour 2 : une tournée des cafés, entre Zio Café, Coffee Lab, Milos Coffee House, Café Mircas et Café La Rosa.",
+  "Jour 3 : déjeuner à Hsouna+ ou dans une pizzeria (La Riviera, Tempo), puis un dernier café au Café Rosalina avant de partir."
+ ],
+ "pour_qui": "Ce voyageur qui aime flâner dans une ville de quartier, passer du temps aux terrasses et se contenter de peu de sites à visiter, sans attendre un programme de monuments.",
+ "date": "2026-12-18T20:41:56Z",
+ "modele": "claude-haiku-5-5"
+}

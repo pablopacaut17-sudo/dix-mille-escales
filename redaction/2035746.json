@@ -1,0 +1,40 @@
+{
+ "accroche": "Mishan compte 87 257 habitants et offre deux mémoriaux à visiter, dont celui dit « 1945 » et celui dit « 1949 ». Entre deux visites, la ville se découvre à table, entre dumplings, kebabs et bubble tea.",
+ "pourquoi": [
+  "Pour visiter deux mémoriaux, l'un dit « 1945 » et l'autre « 1949 », qui structurent une visite de ville à pied.",
+  "Pour goûter une cuisine de rue variée, des dumplings aux brochettes, en passant par le malatang.",
+  "Pour se poser dans les cafés locaux, où les boissons glacées et le bubble tea tiennent une place importante.",
+  "Pour une ville à taille humaine, à l'écart des itinéraires les plus fréquentés, selon ce que disent les faits disponibles."
+ ],
+ "conseils": [
+  "Les deux mémoriaux sont les seuls lieux de visite référencés : prévoyez-les en priorité, puis laissez du temps pour la table.",
+  "Repérez à l'avance les restaurants que vous voulez essayer, car les faits ne donnent ni horaires ni adresses précises.",
+  "Pour un repas rapide et peu coûteux, les enseignes de restauration rapide et les cafés de chaîne sont nombreux dans la liste.",
+  "Le restaurant 家乐水饺 est spécialisé dans les dumplings, un bon choix pour un premier repas typiquement chinois.",
+  "Pour un plat plus relevé, le restaurant 张亮麻辣烫 propose du malatang, une cuisine de rue chinoise à base de brochettes mijotées dans un bouillon épicé.",
+  "Les cafés 瑞幸咖啡 et 蜜雪冰城 reviennent plusieurs fois dans la liste : ils sont bien implantés dans la ville et pratiques pour une pause.",
+  "Pour un café plus soigné, M Coffee Bar est indiqué comme bar, à tester en fin de journée.",
+  "Les établissements affichés en russe, comme Маша ou Новое Шаокао, signalent une offre bilingue ou une clientèle diverse : n'hésitez pas à les essayer."
+ ],
+ "a_eviter": [
+  "Vouloir remplir une journée entière de visites culturelles : la liste de lieux à voir ne compte que deux mémoriaux.",
+  "Compter sur des horaires ou des prix précis : les faits disponibles n'en fournissent aucun, vérifiez sur place.",
+  "Choisir uniquement les enseignes de chaîne par facilité, au risque de passer à côté des restaurants indépendants comme 家乐水饺 ou 张亮麻辣烫."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Mishan, donc aucune période ne peut être recommandée en s'appuyant sur ces seules données. Consultez une source météorologique récente avant de fixer vos dates, en particulier si vous prévoyez de longues marches entre les lieux.",
+ "un_jour": [
+  "Matin : visite du mémorial dit « 1945 ».",
+  "Midi : déjeuner de dumplings chez 家乐水饺.",
+  "Après-midi : visite du mémorial dit « 1949 ».",
+  "Fin d'après-midi : pause café chez 瑞幸咖啡 ou 蜜雪冰城.",
+  "Soir : dîner au 张亮麻辣烫 ou chez Шашлычная Цао-Цао."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du mémorial « 1945 », puis dîner au restaurant Саможар с трубой et pause à M Coffee Bar.",
+  "Jour 2 : visite du mémorial « 1949 », déjeuner chez 家乐水饺, puis café chez 茶百道 ou 霸王茶姬.",
+  "Jour 3 : journée libre pour revenir sur les restaurants préférés, notamment 张亮麻辣烫 et Новое Шаокао, avec un passage chez 肯德基 ou 华莱士 si l'on cherche un repas simple."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur autonome, curieux de lieux de mémoire et de cuisine de rue, qui accepte une offre de visites documentée de façon limitée.",
+ "date": "2026-12-18T20:47:51Z",
+ "modele": "claude-haiku-5-5"
+}

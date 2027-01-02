@@ -1,0 +1,42 @@
+{
+ "accroche": "Ribeirão est une ville brésilienne d'environ 33 500 habitants, à taille humaine. Les données disponibles sont peu détaillées, mais un climat chaud et des prix nettement inférieurs à ceux de la France en font une étape à préparer avec soin.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 33 500 habitants, où l'on peut se repérer à pied sans la densité d'une grande agglomération.",
+  "Des températures maximales moyennes qui restent entre 25 et 32 °C toute l'année, avec un léger creux en juillet.",
+  "Un niveau de prix d'environ 60 % de celui de la France selon l'indicateur disponible, ce qui laisse une marge confortable pour le budget.",
+  "Une période relativement sèche de octobre à décembre, favorable aux journées passées dehors.",
+  "Un séjour adapté à qui souhaite découvrir le quotidien local plutôt que de suivre des circuits très balisés."
+ ],
+ "conseils": [
+  "Les données dont nous disposons ne décrivent ni sites ni adresses : avant de partir, consultez un plan récent et les informations de l'office de tourisme local.",
+  "De novembre à avril, les maxima moyens dépassent 30 °C : prévoyez chapeau, crème solaire et une bouteille d'eau pour toutes vos sorties.",
+  "D'avril à juillet, les précipitations moyennes dépassent 120 mm par mois : un imperméable léger ou un parapluie vous évitera bien des contretemps.",
+  "Le niveau des prix étant environ 40 % inférieur à celui de la France, votre budget se gère facilement, mais comparez tout de même les tarifs avant un achat important.",
+  "Le portugais est la langue officielle du Brésil : quelques formules de base facilitent nettement les échanges au quotidien.",
+  "Aux mois les plus chauds, réservez les activités physiques au petit matin ou en fin d'après-midi, et gardez le milieu de journée pour une pause à l'ombre.",
+  "Les horaires des commerces et des services n'étant pas vérifiés ici, renseignez-vous sur place ou auprès de votre hébergement avant de programmer une visite.",
+  "Demandez à votre hébergement quels quartiers et quels trajets il conseille, notamment pour rentrer le soir."
+ ],
+ "a_eviter": [
+  "Planifier des sorties en plein après-midi pendant les mois où les maxima dépassent 30 °C.",
+  "Partir sans itinéraire préparé, faute de données précises sur les lieux à visiter.",
+  "Voyager en avril, mai, juin ou juillet sans prévoir la pluie, ces mois étant les plus arrosés.",
+  "Se fier uniquement aux prix français pour établir son budget, sans tenir compte de l'écart mesuré.",
+  "Ne pas anticiper la barrière de la langue : peu d'informations en français sont disponibles ici sur la ville."
+ ],
+ "quand_partir": "Les mois les plus secs sont octobre à décembre, avec entre 22 et 36 mm de pluie et des maxima moyens de 29,6 à 31,8 °C. Juin est le mois le plus arrosé (208 mm) et juillet le plus frais (25,4 °C de maximum moyen), ce qui rend la période de mai à juillet plus humide. Septembre et novembre offrent un compromis raisonnable entre chaleur et pluie.",
+ "un_jour": [
+  "Matin : parcourir le centre à pied, tôt, avant la chaleur, en s'appuyant sur un plan à jour.",
+  "Fin de matinée : faire une pause dans un café ou un lieu ombragé pour observer la vie locale.",
+  "Après-midi : explorer à votre rythme les rues et quartiers repérés le matin, en gardant du temps libre.",
+  "Fin d'après-midi : profiter de la fraîcheur relative pour une dernière balade avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement, puis premier repérage à pied du centre en fin de journée, pour se familiariser avec la ville.",
+  "jour 2 : sorties à pied le matin et en fin d'après-midi, avec une pause à l'ombre pendant les heures les plus chaudes.",
+  "jour 3 : journée plus libre pour approfondir les quartiers qui vous ont plu, puis préparation du départ en tenant compte des horaires de transport à vérifier sur place."
+ ],
+ "pour_qui": "Un voyageur curieux, à l'aise avec l'imprévu et la chaleur, qui souhaite découvrir une ville de taille modeste au rythme local.",
+ "date": "2026-12-09T16:32:08Z",
+ "modele": "claude-haiku-5-5"
+}

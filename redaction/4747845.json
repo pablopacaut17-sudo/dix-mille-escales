@@ -1,0 +1,42 @@
+{
+ "accroche": "Blacksburg est une ville des États-Unis d'environ 44 000 habitants, assez modeste pour se parcourir à pied et se découvrir à son rythme. Les informations vérifiées sur elle sont peu nombreuses, c'est pourquoi ce guide reste volontairement prudent et concentré sur des conseils pratiques.",
+ "pourquoi": [
+  "Une taille humaine : avec environ 44 000 habitants, la ville se découvre sans précipitation ni longs trajets.",
+  "Un terrain propice à la flânerie, où l'on peut laisser le hasard guider ses pas sans programme trop serré.",
+  "Une étape simple à intégrer dans un itinéraire aux États-Unis, sans logistique lourde.",
+  "Une immersion dans la vie quotidienne d'une communauté de taille modeste, loin de l'agitation des grandes métropoles."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des lieux que vous souhaitez voir, car nos données ne les mentionnent pas.",
+  "Renseignez-vous sur place auprès de l'office de tourisme ou de l'accueil de votre hébergement pour obtenir les adresses et les événements en cours.",
+  "Dans une ville de cette taille, certains commerces ferment plus tôt que dans une grande métropole : prévoyez vos courses et vos repas à l'avance.",
+  "Comparez la marche et les autres moyens de déplacement selon la distance et la météo du jour, en particulier si vous logez à l'écart du centre.",
+  "Prévoyez quelques espèces en plus de votre carte bancaire pour les petites dépenses, et vérifiez en amont les modes de paiement acceptés.",
+  "Consultez les prévisions météo avant votre départ et habillez-vous en couches pour vous adapter aux variations de température.",
+  "Gardez une marge de temps entre deux visites pour ne pas courir d'un point à l'autre.",
+  "Notez hors ligne les coordonnées de votre hébergement et les numéros utiles, au cas où la connexion serait défaillante."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires et jours d'ouverture : dans une ville moyenne, certains lieux ferment plus tôt que dans une grande ville.",
+  "Compter uniquement sur une carte bancaire, sans espèces pour les petits achats.",
+  "Sous-estimer les distances : deux points qui semblent proches sur une carte peuvent demander un long trajet à pied.",
+  "Ignorer la météo et partir sans vêtements adaptés aux changements de temps.",
+  "Arriver sans réservation d'hébergement, surtout si une manifestation locale attire du monde pendant votre séjour."
+ ],
+ "quand_partir": "Les faits dont nous disposons ne comportent aucune normale climatique pour Blacksburg, nous ne pouvons donc pas recommander une période précise. Consultez un service météorologique officiel et le calendrier des événements locaux avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : commencez par un café ou un petit-déjeuner dans un établissement repéré à l'avance sur une carte.",
+  "Fin de matinée : promenez-vous à pied dans le centre-ville pour repérer les rues, les commerces et les points de repère.",
+  "Midi : déjeunez sur place et notez les horaires d'ouverture des lieux que vous voulez visiter l'après-midi.",
+  "Après-midi : consacrez-vous à une visite choisie selon les informations fournies par l'office de tourisme.",
+  "Soir : terminez la journée par un dîner tranquille, en gardant une marge suffisante pour rentrer à votre hébergement."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première découverte du centre-ville à pied, en repérant les services utiles (banque, pharmacie, transports).",
+  "jour 2 : journée consacrée à une ou deux visites choisies à l'avance, en gardant du temps libre pour observer la vie locale.",
+  "jour 3 : approfondissement d'une activité qui vous a plu, suivi d'une dernière promenade avant le départ, en prévoyant large pour les déplacements."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment les villes à taille humaine et préfèrent flâner plutôt que cocher une liste de sites à visiter.",
+ "date": "2026-12-18T21:30:47Z",
+ "modele": "claude-haiku-5-5"
+}

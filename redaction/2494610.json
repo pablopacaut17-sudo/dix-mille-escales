@@ -1,0 +1,39 @@
+{
+ "accroche": "Hamma Bouziane est une ville algérienne d'environ 83 600 habitants. Les informations disponibles la décrivent surtout par ses cafés et ses restaurants, un bon point de départ pour découvrir la vie locale au fil des pauses.",
+ "pourquoi": [
+  "Une ville d'environ 83 600 habitants, où la vie quotidienne se lit davantage que dans un lieu conçu pour les visiteurs.",
+  "Une offre variée de lieux pour se restaurer, du restaurant à la restauration rapide en passant par les cafés.",
+  "Plusieurs cafés identifiés, comme le Café de la Couronne ou l'Opéra, pour faire une pause entre deux déplacements.",
+  "Les données disponibles ne citent pas de monuments : le séjour se prête à la flânerie et aux rencontres plutôt qu'à la visite de sites."
+ ],
+ "conseils": [
+  "Les adresses et les horaires ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Distinguez les types d'établissements, café, restaurant ou restauration rapide, pour choisir selon le moment de la journée.",
+  "Pour un repas assis, les restaurants MEHARZI et BRIHMAT sont les adresses à essayer en priorité.",
+  "Pour un repas rapide, l'adresse Hadj est la seule citée dans cette catégorie.",
+  "Pour une pause café, El Khalidj, BADADI, le Café de la Couronne et l'Opéra offrent des options à comparer.",
+  "Les entrées « Cafétéria » et « Cafeteria » apparaissent toutes deux : il peut s'agir d'un doublon, à confirmer avant de vous y rendre.",
+  "Renseignez-vous sur les prix avant de commander, car aucune information tarifaire n'est disponible pour ces lieux."
+ ],
+ "a_eviter": [
+  "Vous fier à une liste d'adresses comme si elle était exhaustive : elle ne compte que neuf entrées.",
+  "Confondre café et restaurant, ce qui peut conduire à chercher un repas complet là où l'on ne sert qu'un café.",
+  "Partir sans vérifier horaires et disponibilité : ces informations manquent dans nos données.",
+  "Organiser votre visite sans prévoir la saison, faute de données climatiques pour la ville."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, ce guide ne peut donc pas recommander une saison précise. Consultez des données météorologiques récentes pour la région avant de réserver ou de programmer vos déplacements.",
+ "un_jour": [
+  "Commencez par une halte-café au Café de la Couronne ou à l'Opéra.",
+  "Continuez vers le restaurant MEHARZI ou BRIHMAT pour un repas assis.",
+  "Si vous êtes pressé, faites une pause rapide chez Hadj.",
+  "Terminez la journée dans un café, El Khalidj ou BADADI, pour prolonger la discussion."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des cafés, Café de la Couronne, Opéra, puis El Khalidj pour une première impression de la ville.",
+  "jour 2 : repas au restaurant MEHARZI le midi, puis BRIHMAT le soir pour comparer les deux adresses.",
+  "jour 3 : repas rapide chez Hadj, puis retour dans les cafés de votre choix, BADADI ou la Cafétéria, à confirmer."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de la vie quotidienne et des adresses locales, qui préfère flâner de café en restaurant plutôt que suivre une liste de sites célèbres.",
+ "date": "2026-12-18T20:50:09Z",
+ "modele": "claude-haiku-5-5"
+}

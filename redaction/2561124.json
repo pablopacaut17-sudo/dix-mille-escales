@@ -1,0 +1,38 @@
+{
+ "accroche": "Ahfir est une ville marocaine d'environ 21 400 habitants, dont les données disponibles ne décrivent pas encore les sites ni le quotidien. Quatre adresses de cafés, de restaurants et de restauration rapide permettent néanmoins d'en goûter l'ambiance locale.",
+ "pourquoi": [
+  "Ahfir compte environ 21 400 habitants, une taille à échelle humaine pour prendre le temps de flâner.",
+  "La ville offre une vie locale visible à travers ses cafés, qui forment la majorité des adresses recensées.",
+  "Quatre adresses de restauration sont répertoriées, du café au restaurant en passant par le snack rapide, ce qui permet de varier les pauses."
+ ],
+ "conseils": [
+  "Les cafés forment l'essentiel de l'offre recensée : ce sont de bons points d'entrée pour une pause et une conversation avec les habitants.",
+  "Pour un repas assis, privilégiez le Restaurant OUAHMED A/Hafid, seule adresse de restauration classique de la liste.",
+  "Pour une pause rapide, TIB Snaq est répertorié comme restauration rapide.",
+  "Ne confondez pas la Cafétéria CHA3BI et la Cafétéria OUAHMED : ce sont deux établissements distincts.",
+  "Vérifiez les horaires d'ouverture sur place, car les données disponibles ne les précisent pas.",
+  "Munissez-vous d'une carte à jour ou d'une application de navigation, les adresses ci-dessus n'étant pas localisées dans les faits.",
+  "Renseignez-vous sur place au sujet des transports, qui ne figurent pas dans les informations disponibles."
+ ],
+ "a_eviter": [
+  "Espérer trouver une liste de sites à visiter : aucun lieu de visite n'est recensé dans les données disponibles.",
+  "Partir sans avoir confirmé les horaires des établissements, non renseignés ici.",
+  "Confondre les deux cafétérias, CHA3BI et OUAHMED, en cherchant votre adresse.",
+  "Se fier à ce guide pour les prix ou les dates : aucune donnée de ce type n'a été fournie."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies, aucune recommandation saisonnière fondée ne peut donc être formulée ici. Consultez les prévisions météo récentes avant de fixer vos dates.",
+ "un_jour": [
+  "Commencez par une pause à la Cafétéria CHA3BI.",
+  "Déjeunez au Restaurant OUAHMED A/Hafid.",
+  "Faites une pause rapide à TIB Snaq.",
+  "Terminez la journée par un café à la Cafétéria OUAHMED, en observant la vie de la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : prendre ses repères autour des cafés, en commençant par la Cafétéria CHA3BI puis la Cafétéria OUAHMED, pour observer le rythme local.",
+  "Jour 2 : déjeuner au Restaurant OUAHMED A/Hafid, puis consacrer l'après-midi à une promenade à pied dans la ville, en vérifiant sur place les lieux d'intérêt.",
+  "Jour 3 : faire une pause rapide à TIB Snaq avant de revenir à l'une des cafétérias pour un dernier café, en prenant le temps de discuter avec les habitants."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes marocaines, prêt à explorer sans liste de sites touristiques et à se renseigner sur place pour les informations pratiques.",
+ "date": "2026-12-18T22:50:07Z",
+ "modele": "claude-haiku-5-5"
+}

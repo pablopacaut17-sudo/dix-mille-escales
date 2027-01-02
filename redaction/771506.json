@@ -1,0 +1,43 @@
+{
+ "accroche": "Grajewo est une ville polonaise d'environ 23 000 habitants, où l'on peut combiner musée local, églises, parcs et tradition laitière. C'est une étape tranquille pour qui aime découvrir une petite ville à son rythme.",
+ "pourquoi": [
+  "Le Musée de la Ville (Grajewska Izba Historyczna) permet de comprendre l'histoire locale avant de partir à pied.",
+  "Le Centrum Tradycji Mleczarstwa - Muzeum Mleka raconte la tradition laitière de la région, un sujet rare à visiter.",
+  "Quatre églises différentes (Matki Bożej Nieustającej Pomocy, Trójcy Przenajświętszej, Świętego Pio z Pietrelciny et Świętego Jana Pawła II) donnent un aperçu de la vie religieuse locale.",
+  "Le Park Wolności et le Park Solidarności offrent deux espaces verts où flâner entre deux visites.",
+  "La variété de la restauration, des pizzerias aux restaurants de cuisine régionale, permet de goûter à plusieurs ambiances en un seul séjour."
+ ],
+ "conseils": [
+  "Commencez par le musée : il sert de bonne introduction à l'histoire de Grajewo avant de voir le reste de la ville.",
+  "Les horaires d'ouverture du musée, des églises et du centre de la tradition laitière ne figurent pas dans nos informations : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Dans les églises, adoptez une tenue correcte et restez discret, surtout si une célébration est en cours.",
+  "Le Napis #GRAJEWO, l'inscription monumentale de la ville, se prête bien à une photo rapide au cours d'une promenade.",
+  "Les deux parcs se situent dans la ville : prévoyez-les dans un même itinéraire pour gagner du temps.",
+  "Pour le déjeuner, Bar Bingo propose une cuisine régionale, tandis que Pizzeria 4 You et Da Grasso sont des adresses pour une pizza simple.",
+  "Pour une pause sucrée, deux glaciers sont cités : Kraina Lodów et Lodziarnia u Włodka.",
+  "Le cimetière paroissial peut se visiter en fin de parcours, en gardant une attitude calme et respectueuse.",
+  "Si vous prévoyez de venir en train, notez que la gare Dworzec PKP Grajewo est indiquée comme « niecz. » (nieczynny, c'est-à-dire hors service) dans nos informations : renseignez-vous sur les liaisons avant de compter dessus."
+ ],
+ "a_eviter": [
+  "Compter sur la gare ferroviaire pour arriver ou repartir sans vérifier au préalable son statut, puisqu'elle est signalée comme hors service.",
+  "Venir sans réserver ni vérifier les horaires des musées et des restaurants, dont les informations ne sont pas disponibles ici.",
+  "Visiter les églises en tenue trop légère ou en faisant du bruit pendant un office.",
+  "Ne voir que le centre sans prendre le temps de visiter les parcs et le cimetière, qui complètent le paysage urbain."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Grajewo, il n'est donc pas possible de recommander une saison sur cette base. Consultez une source météorologique fiable pour la période prévue avant de préparer votre valise.",
+ "un_jour": [
+  "Matin : visite de la Grajewska Izba Historyczna (Musée) pour découvrir l'histoire locale.",
+  "Late morning : passage devant les églises Kościół pw. Matki Bożej Nieustającej Pomocy et Kościół pw. Świętego Jana Pawła II, puis le Napis #GRAJEWO.",
+  "Midi : déjeuner à Bar Bingo, pour goûter à la cuisine régionale.",
+  "Après-midi : promenade au Park Wolności, puis visite du Centrum Tradycji Mleczarstwa - Muzeum Mleka.",
+  "Fin de journée : pause glacée à Lodziarnia u Włodka, avant de finir au Piwnica, pub de la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du musée Grajewska Izba Historyczna, puis des églises Kościół pw. Matki Bożej Nieustającej Pomocy et Kościół pw. Trójcy Przenajświętszej, et déjeuner à Bar Bingo.",
+  "jour 2 : découverte du Centrum Tradycji Mleczarstwa - Muzeum Mleka, promenade au Park Solidarności et au Park Wolności, avec une pause à Kraina Lodów, puis dîner à Folkowa.",
+  "jour 3 : visite des Czołgi et du Napis #GRAJEWO, passage par l'Kościół pw. Świętego Pio z Pietrelciny et l'Kościół pw. Świętego Jana Pawła II, visite du Cmentarz parafialny, et dernier verre au Piwnica."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire locale et de petites villes, qui apprécient les musées, les églises et les promenades tranquilles.",
+ "date": "2026-12-18T22:41:42Z",
+ "modele": "claude-haiku-5-5"
+}

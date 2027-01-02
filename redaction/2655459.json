@@ -1,0 +1,37 @@
+{
+ "accroche": "Blackpool est une ville du Royaume-Uni d'environ 145 000 habitants. Les informations vérifiées dont nous disposons sur elle sont limitées, si bien que ces conseils restent généraux et doivent être complétés sur place.",
+ "pourquoi": [
+  "Avec environ 145 000 habitants, Blackpool est une ville de taille moyenne, plus facile à parcourir en quelques jours qu'une grande métropole.",
+  "Située au Royaume-Uni, elle peut s'intégrer à un itinéraire plus large à travers le pays.",
+  "Une ville de cette taille permet de voir la vie quotidienne britannique en dehors des grands axes touristiques."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture et les tarifs directement auprès de chaque lieu avant de vous déplacer, car nous ne disposons pas de ces informations.",
+  "Renseignez-vous à l'office de tourisme local dès votre arrivée pour obtenir les dernières recommandations de visites.",
+  "Consultez les horaires des transports en commun avant votre départ et prévoyez une marge pour vos trajets.",
+  "La monnaie est la livre sterling ; vérifiez en amont les modes de paiement acceptés.",
+  "Emportez des vêtements adaptés à la météo changeante, en privilégiant les couches superposables.",
+  "Si vous voyagez pendant une période d'affluence, réservez votre hébergement à l'avance.",
+  "Marchez dans le centre-ville pour repérer les quartiers qui vous intéressent avant de planifier vos visites."
+ ],
+ "a_eviter": [
+  "Planifier votre journée sans avoir vérifié les horaires d'ouverture actuels.",
+  "Supposer que les tarifs ou conditions indiqués dans une ancienne source sont toujours valables.",
+  "Compter uniquement sur un déplacement en voiture sans avoir vérifié les options de stationnement sur place."
+ ],
+ "quand_partir": "Les normales climatiques de Blackpool n'ayant pas été fournies, ce guide ne peut pas indiquer de période idéale. Consultez un service météorologique officiel avant de fixer vos dates, puis adaptez votre programme aux prévisions les plus récentes.",
+ "un_jour": [
+  "Étape 1 : à votre arrivée, passez par l'office de tourisme pour vous renseigner sur les visites du jour.",
+  "Étape 2 : en matinée, parcourez le centre-ville à pied pour repérer les lieux qui vous intéressent.",
+  "Étape 3 : après le déjeuner, choisissez une ou deux visites parmi celles recommandées sur place, en vérifiant leurs horaires.",
+  "Étape 4 : en fin de journée, revenez dans le centre pour profiter de l'ambiance de la ville."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement, premier repérage à pied du centre-ville et passage à l'office de tourisme.",
+  "jour 2 : visites choisies selon les recommandations locales, en vérifiant les horaires et tarifs la veille.",
+  "jour 3 : temps libre pour revisiter un quartier apprécié, puis départ en tenant compte des horaires de transport."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime découvrir une ville britannique de taille moyenne à son rythme et s'informer sur place.",
+ "date": "2026-12-18T20:30:02Z",
+ "modele": "claude-haiku-5-5"
+}

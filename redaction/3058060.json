@@ -1,0 +1,43 @@
+{
+ "accroche": "Považská Bystrica, ville slovaque d'environ 37 500 habitants, se découvre à pied entre églises, parcs et treize sommets qui entourent la cité. Ce n'est pas une destination de carte postale, mais une étape où l'on prend le temps de regarder de près.",
+ "pourquoi": [
+  "Une ville de taille humaine, avec environ 37 500 habitants, facile à parcourir sans programme chargé.",
+  "Treize sommets répertoriés, de Kalvária à Hradište, pour qui aime marcher et prendre de la hauteur.",
+  "Des lieux de mémoire, dont le Pamätník SNP et les mémoriaux consacrés à la Vierge et à Imro Weiner-Kráľ, qui donnent une lecture historique du lieu.",
+  "Une vie de quartier animée par des cafés, des pubs et des restaurants variés, du kebab à la cuisine péruvienne.",
+  "Un patrimoine religieux et un château, le Kaštieľ Orlové, à découvrir sans se presser."
+ ],
+ "conseils": [
+  "Commencez par les parcs (Park NsP, Park SNP, Park mládeže) pour vous orienter avant d'attaquer les hauteurs.",
+  "Pour les sommets, choisissez-en un ou deux par demi-journée plutôt que de tous les enchaîner, car ils sont dispersés autour de la ville.",
+  "Le Vlastivedné múzeum est le bon point de départ pour comprendre l'histoire locale avant une randonnée.",
+  "Pour un repas rapide, Občerstvenie pri kruháči ou Burger Corner font l'affaire ; pour un repas plus posé, Olympia propose une cuisine régionale.",
+  "Les cafés (Kaviareň Koridor, Garage Cafe, PB Cafe, WORSHIP + COFFEE) sont de bonnes haltes entre deux visites.",
+  "Pour la pizza, comparez Mama's pizza, Kaviareň Tropic et La Primavera.",
+  "Pour une soirée, les pubs Tatran Pub, Piváreň Centrum, B2 et Carmi offrent des ambiances différentes.",
+  "Pensez à vérifier sur place les horaires des églises, du musée et du château, car ils ne figurent pas dans les éléments dont je dispose.",
+  "Si vous montez vers les sommets, prévoyez des chaussures de marche adaptées."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner les treize sommets en une seule journée : ils sont répartis autour de la ville.",
+  "Partir du principe que tous les lieux sont ouverts à toute heure, sans vérifier auparavant.",
+  "Limiter vos repas à la restauration rapide, alors que la liste propose aussi des restaurants régionaux, des cafés et des pubs.",
+  "Traverser la ville sans passer par les parcs, qui sont les espaces les plus simples pour souffler."
+ ],
+ "quand_partir": "Les éléments dont je dispose ne contiennent pas de normales climatiques, je ne peux donc pas indiquer la meilleure saison. Avant de fixer vos dates, consultez des données météo actualisées, surtout si vous prévoyez de marcher jusqu'aux sommets.",
+ "un_jour": [
+  "Matin : visite de l'église Kostol sv. Heleny puis de Kostol Navštívenia Panny Márie.",
+  "Late morning : découverte du Vlastivedné múzeum pour l'histoire locale.",
+  "Déjeuner à Olympia, pour goûter la cuisine régionale.",
+  "Après-midi : recueillement au Pamätník SNP, puis promenade dans le Park SNP.",
+  "Fin de journée : un verre au Piváreň Centrum ou au Riverside."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et mémoire. Pamätník SNP, Park SNP, mémorial d'Imro Weiner-Kráľ, puis Kaštieľ Orlové, et une soirée au Tatran Pub.",
+  "Jour 2 : les sommets. Kalvária, Dubovec et Hôrka le matin, Stavná et Žiar l'après-midi, avec une pause au Garage Cafe et un dîner à Terno.",
+  "Jour 3 : patrimoine et détente. Kaplnka sv. Márie Magdalény, les deux églises Kostol sv. Heleny et Kostol Navštívenia Panny Márie, le Park mládeže, un café à Kaviareň Koridor et un dîner à Banco del Peru."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime alterner marche, petites visites historiques et vie de quartier, sans chercher l'effet spectacle.",
+ "date": "2026-12-18T21:44:49Z",
+ "modele": "claude-haiku-5-5"
+}

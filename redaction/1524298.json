@@ -1,0 +1,41 @@
+{
+ "accroche": "Aksou, ville de près de 45 000 habitants fondée en 1899 dans l'oblys de Pavlodar, se découvre à pied, d'un monument à l'autre. Ses sites mêlent mémoriaux, monuments commémoratifs et sculptures d'animaux.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec près de 45 000 habitants, où l'on peut voir l'essentiel sans se presser.",
+  "Une concentration de mémoriaux et de monuments, dont un monument aux victimes des répressions politiques et un mémorial consacré à la Grande Guerre patriotique (ВОВ).",
+  "Une série de sculptures d'animaux, du cygne à l'argali en passant par le cerf, qui donne un fil conducteur original à la promenade.",
+  "Un coût de la vie nettement inférieur à la France : selon l'indice fourni, les prix atteignent environ 43 % du niveau français."
+ ],
+ "conseils": [
+  "Les sites recensés étant surtout des monuments et des sculptures, prévoyez une visite à pied. L'allée Léninskaïa (Ленинская алея) est le seul axe nommé dans nos données, c'est un bon point de départ.",
+  "Les intitulés des sites sont en cyrillique. Recopiez-les avant de partir ou montrez-les à quelqu'un sur place pour les retrouver facilement.",
+  "Les sculptures d'animaux (Два лебедя, Аист, Чайка, Медведи, Архар, Ослик, Олень) servent de repères pratiques pour circuler sans carte.",
+  "Pour manger simplement, trois adresses sont recensées : Хот пицца pour la restauration rapide, Amour pour un pub et Адам pour un café.",
+  "Les prix sont nettement plus bas qu'en France, mais nos données ne donnent aucun tarif précis : vérifiez les montants sur place.",
+  "Les horaires d'ouverture des sites ne figurent pas dans nos données. Renseignez-vous avant de vous déplacer, notamment pour les mémoriaux.",
+  "Les mémoriaux sont dédiés aux victimes et aux combattants : adoptez une attitude de recueillement, en particulier lors des commémorations.",
+  "Habillez-vous selon la saison : l'hiver est très froid, avec une température maximale moyenne d'environ -14 °C en janvier, et l'été est chaud."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : de décembre à février, les maximales moyennes restent sous -10 °C.",
+  "Choisir juillet sans prévoir d'eau et d'ombre : c'est le mois le plus chaud (28,2 °C) et le plus arrosé (48 mm) de l'année.",
+  "Vouloir tout voir en une seule journée : les 16 lieux recensés demandent plusieurs heures de marche, sans compter les pauses.",
+  "Partir sans avoir vérifié horaires et tarifs, absents de nos données, en comptant sur une disponibilité permanente des sites."
+ ],
+ "quand_partir": "Les normales favorisent la mi-saison : mai (maximales moyennes de 21,9 °C, 25 mm de pluie) et septembre (18,9 °C, 21 mm) offrent des températures douces et des précipitations modérées. Juin à août sont les mois les plus chauds, avec un pic de pluie en juillet, tandis que décembre à février restent très froids.",
+ "un_jour": [
+  "Matin : commencez par l'allée Léninskaïa (Ленинская алея), puis rejoignez le monument aux victimes des répressions politiques.",
+  "Matinée : poursuivez vers le mémorial ВОВ et le mémorial Афганцам, dédié aux combattants de la guerre d'Afghanistan.",
+  "Midi : déjeunez au café Адам ou à la restauration rapide Хот пицца.",
+  "Après-midi : parcourez les sculptures Мячик, Два лебедя, Аист et Чайка à votre rythme.",
+  "Fin de journée : terminez par le monument Сатпаев К.И., puis prenez un verre au pub Amour."
+ ],
+ "trois_jours": [
+  "Jour 1 : consacrez la journée aux monuments de la ville, en commençant par l'allée Léninskaïa (Ленинская алея), puis le monument aux victimes des répressions politiques, Сатпаев К.И., Царёв С.И. et Донентаев С.",
+  "Jour 2 : parcourez les mémoriaux Шанырак, Афганцам et ВОВ, puis dînez au pub Amour.",
+  "Jour 3 : profitez des sculptures d'animaux Мячик, Два лебедя, Аист, Чайка, Медведи, Архар, Ослик et Олень, et terminez au café Адам."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire contemporaine et de petites villes, prêt à flâner entre mémoriaux et sculptures sans attendre une offre touristique structurée.",
+ "date": "2026-12-09T14:40:26Z",
+ "modele": "claude-haiku-5-5"
+}

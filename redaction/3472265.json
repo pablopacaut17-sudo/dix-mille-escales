@@ -1,0 +1,43 @@
+{
+ "accroche": "Andirá, municipalité d'environ 20 000 habitants dans l'État du Paraná, au Brésil, se découvre au fil de ses nombreuses places et de ses parcs. C'est une ville à taille humaine, où l'on prend le temps de marcher, de s'asseoir et d'observer.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec près de 20 000 habitants, qui se parcourt facilement à pied.",
+  "Un réseau dense de places et de parcs : la liste des lieux à voir en compte plus de trente, presque tous de type espace vert ou place publique.",
+  "Deux musées pour comprendre le lieu : la Casa da Memória Roberto Simoni, consacrée à la mémoire locale, et le Museu de História Natural.",
+  "Un coût de la vie nettement plus bas qu'en France, le niveau général des prix étant d'environ 60 % de celui de la France.",
+  "Une restauration simple et conviviale, entre lanchonete, bars de quartier et un restaurant de cuisine mineira."
+ ],
+ "conseils": [
+  "Commencez par la Praça do Relógio et la Praça da Rodoviária (la place de la gare routière), qui permettent de repérer rapidement le fonctionnement de la ville.",
+  "Les noms de places sont nombreux et parfois proches les uns des autres : indiquez toujours le nom complet de la place que vous cherchez plutôt qu'une simple description.",
+  "Les horaires des musées ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer.",
+  "Le Parque Municipal Mário Bonacin se prête bien à une promenade en matinée, avant la chaleur de la journée.",
+  "Pour un repas rapide, la Lanchonete Do Juninho propose burgers, pizzas et poulet ; pour un repas assis, le Restaurante Comida Mineira est l'adresse à retenir.",
+  "Les bars de quartier, comme le Bar do Geraldo, le Bar do Mineiro ou le Bar academia, sont une bonne occasion de découvrir la vie locale en fin de journée.",
+  "Prévoyez des moyens de paiement adaptés dans les petites structures : les informations disponibles ne précisent pas les modes de paiement acceptés.",
+  "Entre octobre et décembre, sortez tôt le matin ou en fin d'après-midi, les températures moyennes maximales dépassant 30 °C."
+ ],
+ "a_eviter": [
+  "Visiter en janvier sans prévoir d'alternative : c'est le mois le plus arrosé, avec en moyenne 216 mm de pluie.",
+  "Venir en pleine saison chaude sans s'organiser : d'octobre à décembre, les maximales moyennes restent autour de 30 à 31 °C.",
+  "Compter sur des horaires précis pour les musées sans les vérifier au préalable, les informations disponibles ne les donnant pas.",
+  "Supposer que la ville se résume à son centre : la plupart des lieux recensés sont des places et des parcs répartis dans les différents quartiers.",
+  "Chercher une offre de restauration très étendue : la liste ne compte que six adresses, entre restauration rapide, bars et un restaurant."
+ ],
+ "quand_partir": "Les maximales moyennes sont les plus élevées d'octobre à décembre (autour de 30,6 à 30,7 °C) et les plus basses en juin (24,2 °C) et juillet (24,5 °C). Les mois les plus secs sont août (52 mm) et juillet (61 mm), tandis que janvier est le plus pluvieux (216 mm). Juin à août offre donc les températures les plus douces et les pluies les plus faibles.",
+ "un_jour": [
+  "Matin : promenade au Parque Municipal Mário Bonacin, avant la chaleur.",
+  "Fin de matinée : visite de la Casa da Memória Roberto Simoni, puis du Museu de História Natural (vérifiez les horaires).",
+  "Début d'après-midi : la Praça do Relógio, puis la Praça da Rodoviária.",
+  "Fin d'après-midi : la Praça da igreja et le Pátio da igreja, à proximité de l'église.",
+  "Dîner : Lanchonete Do Juninho pour un repas rapide, ou Restaurante Comida Mineira pour un repas assis."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre à pied, avec la Praça do Relógio, la Praça da Rodoviária, la Praça da igreja, le Pátio da igreja et la Praça Albano dos Santos, puis un verre dans l'un des bars de quartier.",
+  "Jour 2 : musées et grands espaces verts, avec la Casa da Memória Roberto Simoni, le Museu de História Natural, le Parque Municipal Mário Bonacin et le Park da Nova Andirá. Déjeuner à la Lanchonete Do Juninho ou au Restaurante Comida Mineira.",
+  "Jour 3 : détente dans les quartiers, avec le Clube de campo de Andirá, le Parque de Exposição de Andirá F.A.C.I.A, la Praça do Timburi 1 e 2, la Praça Dr Derly et la Praça Harou. Terminez la journée au Bar do Geraldo ou au Bar do Mineiro."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes brésiliennes, qui aime flâner de place en place, découvrir la vie d'une ville à taille humaine et s'intéresser à l'histoire locale.",
+ "date": "2026-12-10T00:04:56Z",
+ "modele": "claude-haiku-5-5"
+}

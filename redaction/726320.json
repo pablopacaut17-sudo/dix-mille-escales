@@ -1,0 +1,42 @@
+{
+ "accroche": "Troyan, ville du centre de la Bulgarie, s'étend sur 900 km² le long de la rivière Osam, à 160 km de Sofia. On y trouve des cascades protégées, des parcs urbains et des musées qui racontent la vie locale.",
+ "pourquoi": [
+  "Les cascades des environs, Водопад бановски скок et Водопад Бръмбар скок, sont classées comme espace naturel protégé et réserve naturelle, ce qui permet une sortie en pleine nature.",
+  "Le patrimoine local est bien représenté, avec le musée Музей на народните художествени занаяти и приложните изкуства - Троян, l'exposition permanente « Възраждане » et le complexe ethnographique « Нунките ».",
+  "Les espaces verts en ville, comme la Градска градина, le Парк „Троянка“ et le Парк Лъгът, offrent des pauses agréables entre deux visites.",
+  "Le coût de la vie est bas : selon l'indicateur disponible, le niveau de prix atteint environ 30 % de celui de la France.",
+  "L'offre de cafés, bars et restaurants est variée, entre cuisine balkanique, pizzas et burgers."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en cyrillique. Recopiez-les en cyrillique ou gardez-les en capture d'écran pour les montrer aux habitants et aux chauffeurs.",
+  "Les horaires, jours de fermeture et tarifs des musées et des sites ne figurent pas dans nos données. Vérifiez-les sur place avant de vous déplacer.",
+  "Certains noms apparaissent deux fois dans la liste, comme Иван Хаджийски, et deux établissements ont des noms très proches : Стара къща et Старата къща. Vérifiez l'adresse exacte avant de vous y rendre.",
+  "L'aéroport le plus proche est celui de Gorna Oryahovitsa, à 105 km de Troyan. Prévoyez le transfert à l'avance.",
+  "La rivière Osam traverse la ville. Ses abords offrent un repère simple pour vous orienter dans la cité.",
+  "Pour une pause café, Орион, Максима et Нанси sont répertoriés comme cafés. Pour une fin de soirée, Библиотеката et Art sont listés comme bars.",
+  "Pour un déjeuner en cuisine balkanique, При братята et ресторант Диана sont listés comme restaurants. Dreams propose à la fois pizzas et plats balkaniques.",
+  "Pour un repas rapide, Веселият дюнер et Българска скара sont répertoriés comme restauration rapide."
+ ],
+ "a_eviter": [
+  "Venir en mai ou en juin sans prévoir la pluie : ce sont les mois les plus arrosés, avec 86 mm de précipitations en moyenne chaque mois.",
+  "Partir sans vérifier les horaires : ils ne figurent pas dans les données disponibles.",
+  "Confondre les lieux aux noms identiques ou proches, comme les deux entrées Иван Хаджийски ou Стара къща et Старата къща.",
+  "Sous-estimer l'hiver : en janvier, la température maximale moyenne n'est que de 2,6 °C.",
+  "Sous-estimer les distances : 105 km depuis l'aéroport de Gorna Oryahovitsa, 160 km depuis Sofia."
+ ],
+ "quand_partir": "Les mois de mai et juin sont les plus arrosés, avec 86 mm de pluie en moyenne chacun, tandis que juillet et août sont les plus chauds, avec des maxima moyens de 28,5 °C et 29 °C. Septembre et octobre, avec des maxima moyens de 23,6 °C puis 17 °C et des pluies modérées (57 mm et 56 mm), offrent des conditions douces pour visiter la ville et ses environs.",
+ "un_jour": [
+  "Matin : rejoindre la cascade Водопад бановски скок, espace naturel protégé.",
+  "Midi : déjeuner au restaurant При братята, cuisine balkanique.",
+  "Après-midi : visiter le musée Музей на народните художествени занаяти и приложните изкуства - Троян, puis l'exposition permanente « Възраждане ».",
+  "Fin de journée : flâner dans la Градска градина, puis prendre un verre au café Орион."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte de la ville. Visiter le musée Музей на народните художествени занаяти и приложните изкуства - Троян, l'exposition « Възраждане », la Галерия СУ « Св. Климент Охридски » et la Серякова къща. Déjeuner à Dreams, puis soirée au Cafe & Bar Zulu.",
+  "Jour 2 : Nature. Se rendre à la cascade Водопад Бръмбар скок (réserve naturelle), puis au Драгойчев камък (réserve naturelle) et à la cascade Водопад бановски скок. Déjeuner au Веселият дюнер ou au Българска скара pour un repas rapide.",
+  "Jour 3 : Patrimoine et parcs. Visiter le complexe ethnographique « Нунките », l'AIR, puis profiter du Парк „Троянка“ et de la Градинка при НУПИ. Terminer par le belvédère A view of Troyan et un dîner au restaurant Витраж ou Фамозо."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine local, de nature et de vie quotidienne, qui apprécie les séjours calmes et peu coûteux.",
+ "date": "2026-12-09T23:26:33Z",
+ "modele": "claude-haiku-5-5"
+}

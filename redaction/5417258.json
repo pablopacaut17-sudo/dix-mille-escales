@@ -1,0 +1,42 @@
+{
+ "accroche": "Clifton est une localité du comté de Mesa, au Colorado, où les parcs se succèdent entre quelques sites historiques et une offre de restauration variée. C'est une halte calme, à glisser dans un itinéraire plutôt qu'une destination en soi.",
+ "pourquoi": [
+  "Sept lieux de visite sont recensés, dont six parcs et un site historique, ce qui permet de rythmer une journée sans se presser.",
+  "Les parcs, répartis dans toute la localité, offrent des pauses simples pour se dégourdir les jambes entre deux trajets.",
+  "Le Cross Orchards Historic Site, classé comme musée dans les données disponibles, ajoute une visite culturelle à la journée.",
+  "Avec environ 20 000 habitants, Clifton est une petite ville où l'on peut flâner sans la foule des grands centres.",
+  "La restauration couvre des goûts très différents, des burgers aux plats mexicains, chinois ou au barbecue."
+ ],
+ "conseils": [
+  "La majorité des adresses de restauration recensées sont des enseignes de restauration rapide. Pour un repas plus posé, Dos Hombres, Chin Chin et Dickey's Barbecue Pit figurent parmi les options.",
+  "Prévoyez un budget supérieur à celui de la France : l'indice de prix fourni est d'environ 1,3, soit près de 30 % de plus.",
+  "Les parcs étant nombreux, regroupez-les par secteur selon votre itinéraire plutôt que de les viser un à un.",
+  "Pour un café du matin, Starbucks et The Human Bean sont tous deux présents dans la liste.",
+  "En été, les températures maximales moyennes dépassent 30 °C de juin à août : emportez de l'eau et une protection solaire pour les heures de promenade.",
+  "Les précipitations sont réparties sur toute l'année, avec un pic en septembre ; un coupe-vent léger reste utile.",
+  "Les horaires d'ouverture ne figurent pas dans les données disponibles : vérifiez-les avant de vous déplacer, en particulier pour les lieux historiques.",
+  "Le 357 Reloaded est le seul bar recensé : c'est l'option à retenir si vous cherchez une sortie en soirée."
+ ],
+ "a_eviter": [
+  "Chercher une vie nocturne ou culturelle dense : les données ne mentionnent qu'un seul bar et un seul site historique.",
+  "Attendre une cuisine gastronomique : la liste de restauration est dominée par la restauration rapide.",
+  "Venir en plein été sans prévoir la chaleur, les maximales moyennes de juillet atteignant environ 33 °C.",
+  "Sous-estimer le budget repas et courses, les prix étant plus élevés qu'en France selon l'indice fourni.",
+  "Se présenter sans avoir vérifié les horaires des lieux et des restaurants."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent des températures plus clémentes, avec des maximales moyennes entre 21 et 30 °C. Juin est le mois le moins arrosé, avec environ 15 mm de pluie. Les mois d'hiver sont nettement plus frais, avec des maximales moyennes proches de 2 °C.",
+ "un_jour": [
+  "Matin : visite du Cross Orchards Historic Site, le lieu historique le plus notable des données disponibles.",
+  "Midi : déjeuner chez Dos Hombres (cuisine mexicaine) ou chez Dickey's Barbecue Pit (barbecue).",
+  "Après-midi : promenade à Coronado Park, puis au Long Family Memorial Park.",
+  "Fin de journée : dîner de pizza chez Smokin' Oak, ou verre au 357 Reloaded."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Cross Orchards Historic Site, déjeuner chez Dos Hombres, après-midi au Coronado Park et soirée au 357 Reloaded.",
+  "jour 2 : petit-déjeuner au Starbucks, matinée au Long Family Memorial Park, déjeuner chez Dickey's Barbecue Pit, après-midi à l'Applewood Park puis au Candlewood Community Park.",
+  "jour 3 : matinée au Rocky Mountain Elementary Park et au Kimwood Park, déjeuner chez Chin Chin, dîner de pizza chez Smokin' Oak avant le départ."
+ ],
+ "pour_qui": "Le voyageur en itinéraire routier qui cherche une halte tranquille et sans prétention, avec des parcs pour se dégourdir les jambes.",
+ "date": "2026-12-10T00:04:35Z",
+ "modele": "claude-haiku-5-5"
+}

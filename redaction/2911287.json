@@ -1,0 +1,39 @@
+{
+ "accroche": "Les faits fournis donnent Marienthal comme une ville d'Allemagne d'environ 287 000 habitants. Ils ne décrivent ni ses quartiers, ni ses monuments, ni ses activités, si bien que ces conseils restent volontairement généraux.",
+ "pourquoi": [
+  "Les données disponibles ne décrivent ni sites, ni quartiers, ni activités : aucune raison spécifique à la ville ne peut être établie à partir de ces seuls faits.",
+  "Un séjour peut néanmoins se construire sur place, à partir des informations actualisées que vous recueillerez auprès des acteurs locaux.",
+  "Une ville de taille moyenne, telle que la population indiquée le suggère, offre en général une vie quotidienne plus simple à observer qu'une grande métropole."
+ ],
+ "conseils": [
+  "Confirmez d'abord la localité visée : plusieurs lieux portent le nom de Marienthal en Allemagne, et le chiffre de population fourni (287 101) ne correspond pas à ce que l'on attend d'une petite localité de ce nom.",
+  "Consultez l'office de tourisme de la ville retenue pour obtenir une liste de sites et des horaires à jour.",
+  "Vérifiez les horaires d'ouverture des commerces et des musées avant de vous déplacer, car les jours fériés allemands peuvent modifier l'ouverture.",
+  "Renseignez-vous sur les transports en commun auprès de l'opérateur régional avant de décider si une voiture de location est nécessaire.",
+  "Si votre séjour coïncide avec un événement local, réservez votre hébergement plus tôt que d'habitude.",
+  "Vérifiez les formalités d'entrée applicables à votre nationalité avant le départ.",
+  "Gardez sur vous les coordonnées de votre hébergement, rédigées en allemand, pour les échanges avec les habitants ou les chauffeurs."
+ ],
+ "a_eviter": [
+  "Partir sans avoir confirmé quelle localité nommée Marienthal est visée.",
+  "Planifier son séjour sur la seule base de ce guide, qui ne contient ni adresse ni horaire.",
+  "Ne pas vérifier la météo locale, les normales climatiques n'ayant pas été fournies pour cette ville.",
+  "Supposer que les commerces seront ouverts un jour férié sans vérification préalable."
+ ],
+ "quand_partir": "Les normales climatiques de cette ville n'ont pas été fournies, donc aucune saison ne peut être recommandée sur cette base. Consultez un service météorologique allemand pour la localité précise avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : passez à l'office de tourisme local pour repérer les sites ouverts ce jour-là.",
+  "Fin de matinée : parcourez à pied le centre-ville, en notant les lieux que vous souhaitez visiter.",
+  "Midi : déjeunez dans un lieu indiqué par les habitants ou par l'office de tourisme.",
+  "Après-midi : visitez les sites retenus, en vérifiant les horaires sur place.",
+  "Soirée : rentrez à votre hébergement en empruntant les transports en commun dont vous aurez relevé les horaires."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation à l'hébergement et repérage du centre-ville ainsi que des transports en commun.",
+  "jour 2 : visite des sites confirmés auprès de l'office de tourisme, avec vérification des horaires la veille.",
+  "jour 3 : journée libre pour découvrir un quartier ou une activité choisie sur place, puis départ."
+ ],
+ "pour_qui": "Le voyageur autonome, qui aime préparer lui-même son itinéraire et vérifier les informations avant de partir.",
+ "date": "2026-12-18T20:17:05Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Dublin, capitale de l'Irlande, compte plus d'un million d'habitants : une ville assez grande pour offrir une vie urbaine variée, et assez dense pour se parcourir en grande partie à pied. Les faits disponibles ne décrivant ni lieux ni horaires, ce guide se limite volontairement à des repères généraux et à des conseils de préparation.",
+ "pourquoi": [
+  "Avec plus d'un million d'habitants, la ville offre une vie urbaine large, avec sorties, commerces et quartiers aux ambiances variées.",
+  "Dublin est la capitale du pays, ce qui en fait un point de départ logique pour découvrir l'Irlande.",
+  "Sa taille permet de combiner visites culturelles, flâneries et temps libres sans longs trajets quotidiens.",
+  "Elle se prête bien à un séjour de plusieurs jours, où l'on peut revenir sur les quartiers qui plaisent le plus."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des lieux qui vous intéressent juste avant de partir : ils ne sont pas fournis ici et peuvent changer.",
+  "Renseignez-vous sur les transports en commun auprès de sources officielles avant votre arrivée, pour éviter les mauvaises surprises.",
+  "Choisissez un hébergement proche de votre centre d'intérêt principal afin de limiter les trajets.",
+  "Réservez à l'avance les activités très demandées, surtout si votre séjour tombe en haute saison.",
+  "Prévoyez des vêtements en couches, faciles à ajouter ou retirer au fil de la journée.",
+  "Gardez une marge de temps entre deux visites pour absorber les imprévus et les files d'attente.",
+  "Téléchargez une carte de la ville hors ligne avant le départ, utile lorsque la connexion est faible.",
+  "Consultez des avis récents avant de choisir un restaurant ou une visite, les établissements évoluant vite.",
+  "Prenez le temps de marcher dans les quartiers sans itinéraire précis : c'est souvent là que l'on saisit le rythme local."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée dans une ville de plus d'un million d'habitants.",
+  "Se fier à des horaires anciens ou non vérifiés : contrôlez-les sur place ou en ligne.",
+  "Réserver un hébergement très éloigné du centre sans avoir évalué le coût et la durée des trajets quotidiens.",
+  "Partir sans protection contre les intempéries, quelle que soit la saison."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies dans les faits vérifiés, je ne peux donc pas recommander de mois précis. Consultez des données météorologiques récentes pour la période envisagée avant de fixer vos dates, puis adaptez votre programme en conséquence.",
+ "un_jour": [
+  "Matin : parcourez à pied un quartier central pour vous repérer et prendre vos marques.",
+  "Midi : déjeunez dans un établissement choisi d'après des avis récents.",
+  "Après-midi : visitez un lieu culturel dont vous aurez préalablement vérifié les horaires.",
+  "Fin de journée : flânez dans un secteur animé, puis dînez sur place."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre à pied, avec repérage des transports et des quartiers principaux.",
+  "jour 2 : visites culturelles, en réservant à l'avance les créneaux très demandés.",
+  "jour 3 : exploration de quartiers plus éloignés du centre, à pied ou en transports en commun, avec une pause en fin de journée."
+ ],
+ "pour_qui": "Le voyageur urbain curieux, qui aime marcher, explorer des quartiers variés et combiner découvertes culturelles et moments de flânerie.",
+ "date": "2026-12-18T20:03:53Z",
+ "modele": "claude-haiku-5-5"
+}

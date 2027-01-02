@@ -1,0 +1,43 @@
+{
+ "accroche": "Ranot est une petite ville thaïlandaise d'environ 20 000 habitants, fondée le 17 septembre 1955, où l'on prend le temps de flâner à l'échelle humaine. Son niveau de prix, proche de 40 % de celui de la France, permet de voyager longtemps sans compter chaque dépense.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui compte environ 19 780 habitants et ne ressemble pas à une grande métropole.",
+  "Un coût de la vie nettement inférieur à celui de la France, le niveau des prix s'établissant à environ 40 % du niveau français.",
+  "Une ville relativement jeune, fondée en 1955, dont on peut découvrir l'histoire récente en se promenant sans itinéraire imposé.",
+  "Des températures maximales chaudes toute l'année, entre 27,6 °C et 30,2 °C en moyenne, qui conviennent à qui aime la chaleur.",
+  "Une saison sèche bien marquée, avec seulement 36 mm de pluie en février, ce qui facilite les sorties à pied."
+ ],
+ "conseils": [
+  "Emportez des vêtements légers et respirants, car les maximales moyennes restent au-dessus de 27 °C tout au long de l'année.",
+  "Si vous venez entre octobre et décembre, prévoyez un imperméable ou un parapluie, ces mois étant les plus arrosés (466 mm en novembre, 374 mm en décembre).",
+  "Gardez de l'argent liquide sur vous, car une ville de cette taille n'accepte pas forcément partout la carte bancaire.",
+  "Sortez tôt le matin ou en fin de journée pour marcher, la chaleur étant constante et soutenue en milieu de journée.",
+  "Les horaires d'ouverture des commerces et des sites ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Demandez à votre hébergement ou aux habitants leurs adresses préférées pour manger et sortir, c'est souvent la meilleure façon de découvrir la ville.",
+  "Comptez sur votre budget : avec des prix à environ 40 % de ceux de France, un repas local reste très abordable.",
+  "Apprenez quelques formules de politesse en thaï, qui seront appréciées dans une ville de taille modeste.",
+  "Prévoyez une marge de temps pour les déplacements, les distances et les moyens de transport n'étant pas détaillés dans nos données."
+ ],
+ "a_eviter": [
+  "Planifier des activités en plein après-midi, aux heures les plus chaudes de la journée.",
+  "Venir en novembre ou en décembre sans prévoir de pluie, ces mois concentrant les plus fortes précipitations.",
+  "Partir sans réserve d'espèces, la carte bancaire n'étant pas forcément acceptée partout.",
+  "Supposer que tous les services seront disponibles à toute heure sans avoir vérifié les horaires sur place.",
+  "Sous-estimer la chaleur en saison sèche : même en février, la température maximale moyenne dépasse 28 °C."
+ ],
+ "quand_partir": "Février est le mois le plus sec de l'année, avec 36 mm de pluie en moyenne, suivi de mars et avril (110 mm et 105 mm), qui restent des périodes favorables. Novembre et décembre sont au contraire les mois les plus arrosés, avec 466 mm et 374 mm, tandis que les températures maximales restent proches de 28 à 30 °C toute l'année.",
+ "un_jour": [
+  "Matin : partez tôt à pied dans les quartiers qui vous attirent, la fraîcheur relative du matin permettant de marcher plus confortablement.",
+  "Mi-journée : faites une pause à l'ombre, les températures moyennes autour de 29 °C rendant les activités intenses peu agréables.",
+  "Après-midi : explorez à votre rythme la ville et ses environs, en demandant conseil aux habitants sur les lieux à ne pas manquer.",
+  "Fin de journée : dînez dans un établissement local, les prix étant environ 40 % de ceux pratiqués en France."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis découverte à pied des quartiers proches de votre hébergement en fin de journée, pour prendre vos repères.",
+  "Jour 2 : exploration plus large de la ville et de ses environs, en privilégiant les matinées et les fins de journée, à l'abri de la chaleur de midi.",
+  "Jour 3 : matinée libre pour revenir sur un lieu coup de cœur ou un marché repéré la veille, puis départ en fonction de vos horaires de transport."
+ ],
+ "pour_qui": "Ce voyageur au budget modéré, qui aime découvrir une ville de taille humaine à son rythme, sans programme chargé, et qui ne craint pas la chaleur.",
+ "date": "2026-12-10T00:08:19Z",
+ "modele": "claude-haiku-5-5"
+}

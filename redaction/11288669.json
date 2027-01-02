@@ -1,0 +1,42 @@
+{
+ "accroche": "Filadelfia réunit des musées aux univers très différents, du musée de l'automobile au musée des marionnettes, en passant par une galerie d'art et un espace d'art contemporain. La ville offre aussi une carte de restaurants variée, où la pizza napolitaine côtoie la cuisine régionale, le poisson et les sushis.",
+ "pourquoi": [
+  "Le MAUTO, Museo Nazionale dell'Automobile, est un musée consacré à l'histoire de l'automobile, un thème rare à réunir avec des marionnettes dans une même visite.",
+  "Le Museo delle marionette e dei burattini permet de découvrir une tradition de spectacle de marionnettes et de burattini, à rapprocher des autres lieux culturels de la ville.",
+  "La Pinacoteca Agnelli ajoute une halte artistique à l'itinéraire, et le PAV Parco Arte Vivente propose une approche plus contemporaine de l'art.",
+  "Le Parco Rignon offre une pause verte entre deux visites, utile pour respirer au milieu d'une journée de musées.",
+  "La liste de restaurants est assez large pour varier les repas sur plusieurs jours, entre pizzerias, bistrots, cuisine régionale et restauration rapide."
+ ],
+ "conseils": [
+  "Répartissez les musées sur des demi-journées distinctes : le MAUTO, le musée des marionnettes et la Pinacoteca Agnelli demandent chacun du temps et gagnent à ne pas être enchaînés.",
+  "Vérifiez les horaires d'ouverture de chaque lieu avant de partir, car les faits disponibles ne les précisent pas.",
+  "Pour la pizza napolitaine, Fujienn e Magnann by Totò Pizza e sfizi napoletani et Cos 'e Pazz - Pizza e Fritti Napoletani sont des adresses à noter, avec Cammafà et Pizzeria Porcaloca comme alternatives.",
+  "Pour goûter la cuisine régionale, Alle Lavagne et Cos 'e Pazz figurent parmi les adresses proposées, tandis que l'alveare bar città convient à un café ou un repas plus simple.",
+  "Pour le poisson, le Ristorante Blu Marino est la référence de la liste ; pour les sushis et les fruits de mer, ExMahalo Santa Rita et Kaisen sont à considérer.",
+  "Pour un repas rapide entre deux visites, Muurgheria (burgers) et Kebab - Pizzeria Osha (kebab) répondent à ce besoin.",
+  "Le PAV Parco Arte Vivente et le Parco Rignon se prêtent bien à une même demi-journée, mêlant visite et promenade.",
+  "Deux adresses portent le nom Pecchia, « Pizzeria da Pecchia » et « Da Pecchia » : renseignez-vous avant de choisir pour éviter la confusion.",
+  "Le John Lennon's Pub est une option pour finir la soirée autour d'un verre."
+ ],
+ "a_eviter": [
+  "Ne pas consulter les horaires avant de partir : un musée fermé au moment prévu peut bouleverser toute une journée.",
+  "Ne pas enchaîner tous les musées le même jour, car ils ont des thèmes très éloignés et demandent chacun de la concentration.",
+  "Ne pas supposer que toutes les pizzerias se valent : la liste en compte une dizaine, aux styles et ambiances différents.",
+  "Ne pas choisir un restaurant uniquement sur son nom, la liste mêlant restaurants, cafés, pubs et restauration rapide."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une saison en m'appuyant sur des données. Avant de réserver, consultez les normales mensuelles de la localité et vérifiez les horaires des lieux de visite, qui peuvent varier selon la période.",
+ "un_jour": [
+  "Matin : visite du MAUTO Museo Nazionale dell'Automobile.",
+  "Midi : déjeuner à Alle Lavagne, adresse de cuisine régionale.",
+  "Début d'après-midi : visite du Museo delle marionette e dei burattini.",
+  "Fin d'après-midi : promenade au Parco Rignon, puis dîner à Cammafà ou Pizzeria Porcaloca."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au MAUTO Museo Nazionale dell'Automobile, après-midi au Museo delle marionette e dei burattini, dîner à Cos 'e Pazz - Pizza e Fritti Napoletani.",
+  "jour 2 : visite de la Pinacoteca Agnelli et de l'Heritage Hub, déjeuner au Paolo Bistrot, après-midi au PAV Parco Arte Vivente, verre au John Lennon's Pub.",
+  "jour 3 : promenade au Parco Rignon, déjeuner au Ristorante Blu Marino pour le poisson, dîner à Kaisen ou ExMahalo Santa Rita selon l'envie."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux de musées très variés, qui aiment alterner visites, promenades dans un parc et tables simples.",
+ "date": "2026-12-18T21:28:50Z",
+ "modele": "claude-haiku-5-5"
+}

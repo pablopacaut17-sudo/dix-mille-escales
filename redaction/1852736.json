@@ -1,0 +1,43 @@
+{
+ "accroche": "Satsumasendai, dans la préfecture de Kagoshima, n'est pas la Sendai de la préfecture de Miyagi : c'est une ville d'environ 92 400 habitants où les parcs, les musées et un sommet font partie du quotidien. Elle convient à qui préfère découvrir la vie locale plutôt que les circuits touristiques.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on se déplace sans la densité des grandes métropoles japonaises.",
+  "De nombreux parcs de quartier, comme le 川内川宮里公園 ou le 八坂公園, offrent des pauses agréables entre deux visites.",
+  "Un passé visible sur place, avec les vestiges du 薩摩国分寺史跡 et le 薩摩川内市川内歴史資料館.",
+  "Une littérature et une mémoire locales mises en valeur par le 川内まごころ文学館 et plusieurs mémoriaux.",
+  "Des prix plus doux qu'en France : l'indice fourni est d'environ 0,85 par rapport à la France, soit environ 15 % de moins."
+ ],
+ "conseils": [
+  "Les noms de lieux et de restaurants sont écrits en japonais : notez-les en caractères ou montrez-les à votre hébergement ou à un chauffeur de taxi.",
+  "Les enseignes Joyful, Gasto, McDonald's et はま寿司 sont des repères faciles à reconnaître si vous ne lisez pas le japonais.",
+  "Pour un repas plus local, essayez ふく福, 金龍, 寿しまどか ou 焼肉なべしま, qui figurent parmi les adresses signalées.",
+  "Avant de partir, vérifiez les horaires d'ouverture des musées et des sites, car ils ne sont pas précisés dans les informations dont je dispose.",
+  "Prévoyez un parapluie en été, saison où les pluies sont les plus abondantes.",
+  "Le 猫岳 est signalé comme sommet : prévoyez de bonnes chaussures si vous souhaitez l'approcher à pied.",
+  "Les mémoriaux comme le 大水害救援之塔 sont des lieux de recueillement : une visite calme et respectueuse y est de mise.",
+  "Les parcs se prêtent bien aux pauses déjeuner en plein air, surtout hors des mois les plus chauds."
+ ],
+ "a_eviter": [
+  "Venir en juin ou juillet sans prévoir la pluie, ces mois étant les plus arrosés de l'année.",
+  "Confondre Satsumasendai avec Sendai (Miyagi) lors de la réservation des transports et de l'hébergement.",
+  "Compter sur l'anglais partout et ne pas préparer les noms de lieux en japonais.",
+  "Programmer de longues marches en plein mois d'août, avec une moyenne des maximales autour de 29 °C.",
+  "Se limiter aux chaînes de restauration rapide et passer à côté des adresses locales."
+ ],
+ "quand_partir": "Octobre et novembre offrent des températures maximales moyennes d'environ 23 °C puis 19 °C, avec une pluviométrie modérée d'environ 106 à 112 mm par mois. Mars, avril et mai sont également doux, avec des maximales de 15 à 22 °C, mais les pluies s'intensifient en avril et mai. Juin et juillet, avec plus de 300 mm de pluie, et août, avec une moyenne des maximales de 29 °C, sont les périodes les moins confortables.",
+ "un_jour": [
+  "Matin : visite du 川内まごころ文学館 (Musée).",
+  "Midi : déjeuner à ふく福 (Restaurant) ou au 寿しまどか (Restaurant).",
+  "Après-midi : promenade au 川内川宮里公園 (Parc), puis visite des 薩摩国分寺史跡 (Parc).",
+  "Fin d'après-midi : passage au 薩摩川内市川内歴史資料館 (Musée).",
+  "Soir : dîner à 焼肉なべしま (Restaurant) ou au 金龍 (Restaurant)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du 川内まごころ文学館 (Musée), promenade au 川内川宮里公園 (Parc), dîner à 金龍 (Restaurant).",
+  "Jour 2 : ascension du 猫岳 (Sommet), recueillement au 大水害救援之塔 (Mémorial), pause au 八坂公園 (Parc), dîner à ラーメン 福の神 (Restaurant).",
+  "Jour 3 : visite des 薩摩国分寺史跡 (Parc) et du 薩摩川内市川内歴史資料館 (Musée), détente au 野間島公園 (Parc), dernier repas à 焼肉なべしま (Restaurant)."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie locale, qui aime les parcs, les musées de quartier et les adresses modestes, et qui accepte de se débrouiller un peu en japonais.",
+ "date": "2026-12-09T09:56:36Z",
+ "modele": "claude-haiku-5-5"
+}

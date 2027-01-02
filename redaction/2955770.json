@@ -1,0 +1,44 @@
+{
+ "accroche": "Apolda, ville allemande d'environ 25 000 habitants, se découvre à pied entre églises, parcs et mémoriaux. Son musée consacré aux cloches, ses promenades et sa tour Bismarck en font une étape discrète et agréable.",
+ "pourquoi": [
+  "Une ville à taille humaine, dont une grande partie des lieux cités se parcourt à pied.",
+  "Un patrimoine religieux varié, avec la Lutherkirche, la Pfarrkirche St. Bonifatius, la Martinskirche, St. Marien et plusieurs églises de villages voisins.",
+  "Des parcs et promenades qui se succèdent, comme le Paulinenpark, la Schötener Promenade et la Herressener Promenade, prolongés par l'espace naturel protégé du Schötener Grund.",
+  "Une mémoire lisible à travers ses monuments, du Friedensdenkmal au Mahnmal für die Opfer des Faschismus, en passant par le Sowjetischer Ehrenhain.",
+  "Une offre de restauration variée, de la cuisine allemande aux restaurants asiatiques et italiens, avec des cafés pour une pause."
+ ],
+ "conseils": [
+  "Commencez par le GlockenStadtMuseum : son nom, qui signifie musée de la ville des cloches, donne une clé de lecture pour comprendre Apolda.",
+  "La Bismarckturm, classée parmi les belvédères, et le Bretzelhügel, répertorié comme sommet, complètent bien une visite du centre par les hauteurs.",
+  "La tour Bismarck apparaît deux fois dans les listes, sous deux intitulés proches : il s'agit probablement du même édifice, à vérifier sur place.",
+  "Les faits ne précisent pas les horaires des églises, musées et sites : renseignez-vous avant chaque visite.",
+  "Pour déjeuner à l'allemande, Parkidyll, Alter Fritz, No.1 et Zum Schlachthof sont cités comme restaurants allemands ; pour une pause rapide, Döner King et Pizzeria Avanti sont listés.",
+  "Le Café Ella et l'Eis Cafe La Gondola conviennent à une pause entre deux visites.",
+  "Les conditions de visite des châteaux et manoirs (Schloss Apolda, Wasserburg Niederroßla, Mühlengut Vent) ne figurent pas dans les faits : renseignez-vous avant de vous déplacer.",
+  "Les sites de Niederroßla et Herressen figurent à part dans la liste : vérifiez le trajet depuis le centre avant de partir.",
+  "Les pubs Zur Insel, Marktstübl et Rempel's offrent une ambiance plus locale en fin de journée."
+ ],
+ "a_eviter": [
+  "Ne comptez pas sur des horaires que les faits ne donnent pas : vérifiez-les avant de vous présenter à une église ou un musée fermé.",
+  "Ne confondez pas les entrées en double du GlockenStadtMuseum et de la tour Bismarck, qui ne sont vraisemblablement qu'un seul lieu chacune.",
+  "Ne traitez pas les mémoriaux comme de simples décors : le Mahnmal, le Sowjetischer Ehrenhain et le Christian-Zimmermann-Denkmal demandent un peu de recueillement.",
+  "Ne vous limitez pas au centre : une partie des sites, comme la Wasserburg Niederroßla ou la Kirche Herressen, est dispersée dans les environs.",
+  "Ne vous contentez pas des enseignes de restauration rapide si vous souhaitez goûter à la cuisine locale : plusieurs restaurants allemands sont cités."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Apolda, et il n'est donc pas possible de désigner ici une saison plus favorable sur la base de données. Plusieurs sites étant des parcs, des promenades et des sommets, il est raisonnable de consulter les prévisions avant de partir, en particulier pour le Bretzelhügel et le Schötener Grund.",
+ "un_jour": [
+  "Matin : visite du GlockenStadtMuseum pour découvrir l'histoire des cloches qui a donné son nom à la ville.",
+  "Fin de matinée : Lutherkirche Apolda, puis Pfarrkirche St. Bonifatius et St. Marien.",
+  "Midi : déjeuner au Parkidyll ou au Zum Schlachthof.",
+  "Après-midi : Paulinenpark, puis Bismarckturm et Bretzelhügel pour le point de vue.",
+  "Fin de journée : pause au Café Ella ou à l'Eis Cafe La Gondola."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et art. Kunsthaus Apolda Avantgarde, GlockenStadtMuseum, Martinskirche, MA Martinskirche Apolda, Schloss Apolda et Goethebrunnen.",
+  "Jour 2 : parcs et nature. Paulinenpark, Schötener Promenade, Schötener Grund, Herressener Promenade, Platz der Kameraden et Weidenpavillon.",
+  "Jour 3 : hauteurs et mémoire. Bretzelhügel, Bismarckturm, Friedensdenkmal, Sängerstein, Dobermann-Denkmal, Christian-Zimmermann-Denkmal, Mahnmal für die Opfer des Faschismus et Sowjetischer Ehrenhain, avec un détour possible par Niederroßla (Wasserburg et Dorfkirche)."
+ ],
+ "pour_qui": "Un voyageur curieux de patrimoine religieux et de mémoire, qui aime les promenades tranquilles et les étapes hors des grands circuits.",
+ "date": "2026-12-18T22:30:59Z",
+ "modele": "claude-haiku-5-5"
+}

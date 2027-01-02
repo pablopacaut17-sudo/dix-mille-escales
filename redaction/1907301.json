@@ -1,0 +1,42 @@
+{
+ "accroche": "Shimotoda est une localité japonaise d'environ 141 000 habitants, avec une sélection modeste de lieux à visiter. Entre un musée des sciences, un sanctuaire et un parc, elle convient à une halte tranquille où l'on mange bien à petit prix.",
+ "pourquoi": [
+  "Le Kawaguchi Science Museum, musée des sciences, s'adresse aux curieux de sciences comme aux familles avec enfants.",
+  "Le sanctuaire 川口神社 (Kawaguchi-jinja) offre une visite plus calme, à l'écart de l'agitation des grandes gares.",
+  "Le parc かじやさくら緑地 permet une pause en plein air entre deux visites.",
+  "La cuisine est variée et abordable : gyoza, currys indiens et népalais, sushis, bols de bœuf et chaînes de restauration rapide.",
+  "Le niveau des prix est estimé à environ 85 % de celui de la France, ce qui rend le séjour plus économique."
+ ],
+ "conseils": [
+  "Les mois de printemps et d'automne sont les plus doux pour marcher et visiter les parcs, avec des maximales autour de 17 à 23 °C en avril-mai et octobre-novembre.",
+  "Pour un repas rapide, plusieurs enseignes sont présentes dans la ville : Gyoza no Ohsho pour les gyozas, Sushiro et Kura Sushi pour les sushis, Matsuya, Yoshinoya et Marugame Seimen pour les bols et nouilles.",
+  "Pour un curry indien ou népalais, le restaurant GARLIC est cité parmi les adresses de la ville.",
+  "Pour une pause café, Tully's Coffee (magasin de Toda) et Starbucks figurent dans les adresses relevées.",
+  "En été, prévoyez des vêtements légers et de l'eau : les maximales moyennes dépassent 31 °C en juillet et août.",
+  "Emportez un parapluie de juin à septembre, car les précipitations sont fréquentes, avec 202 mm en septembre sur 14 jours de pluie.",
+  "Les faits ne fournissant ni adresses détaillées ni horaires, vérifiez les jours et heures d'ouverture avant de vous déplacer.",
+  "Notez les noms en japonais (川口, 戸田, 蕨) pour les montrer ou les rechercher sur place, car les panneaux ne sont pas toujours en alphabet latin."
+ ],
+ "a_eviter": [
+  "Venir en plein août sans protection contre la chaleur, les maximales moyennes atteignant 32,6 °C.",
+  "Prévoir des sorties en plein air en septembre sans plan B, le mois le plus arrosé de l'année.",
+  "Espérer une longue liste d'attractions : les faits n'en citent que quatre, dont un musée d'annexe et un sanctuaire.",
+  "Partir sans avoir vérifié horaires et adresses, faute d'informations fiables dans les données disponibles.",
+  "Se limiter à la restauration rapide sans prévoir au moins un repas plus posé, par exemple au restaurant indien ou au sushi-bar."
+ ],
+ "quand_partir": "Les mois les plus agréables sont avril-mai et octobre-novembre, avec des maximales moyennes entre 17 et 23 °C. Janvier et décembre sont frais (9,4 °C et 11,8 °C en maxima) mais secs, tandis que juillet et août sont les plus chauds (31,9 et 32,6 °C) et que les pluies sont fréquentes de juin à septembre.",
+ "un_jour": [
+  "Matin : visite du Kawaguchi Science Museum (川口市立科学館), musée des sciences.",
+  "Midi : déjeuner au restaurant de gyoza 餃子の王将 ou au restaurant indien et népalais GARLIC.",
+  "Après-midi : visite du sanctuaire 川口神社 (Kawaguchi-jinja).",
+  "Fin de journée : promenade dans le parc かじやさくら緑地, puis pause café à Tully's Coffee (戸田店) ou Starbucks."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Kawaguchi Science Museum, déjeuner de gyoza chez 餃子の王将, après-midi libre pour flâner dans la ville.",
+  "Jour 2 : visite de l'annexe 蕨市立歴史民俗資料館分館 (musée de Warabi), dîner de sushis chez Sushiro ou Kura Sushi.",
+  "Jour 3 : visite du sanctuaire 川口神社, promenade dans le parc かじやさくら緑地, et pause café avant le départ. Les faits ne citant que quatre lieux, ce dernier jour laisse place à la détente."
+ ],
+ "pour_qui": "Le voyageur indépendant qui séjourne calmement, curieux de sciences et de cuisine populaire, et qui ne cherche pas une liste de monuments à cocher.",
+ "date": "2026-12-19T03:29:01Z",
+ "modele": "claude-haiku-5-5"
+}

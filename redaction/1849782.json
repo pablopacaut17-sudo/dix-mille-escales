@@ -1,0 +1,43 @@
+{
+ "accroche": "Tsubata est un bourg paisible du district de Kahoku, dans la préfecture d'Ishikawa, où la vie s'organise autour de parcs, de forêts et de collines. C'est une halte idéale pour qui veut découvrir le quotidien d'une petite ville japonaise.",
+ "pourquoi": [
+  "Avec près de 37 700 habitants, Tsubata reste à taille humaine, et l'on s'y déplace sans précipitation.",
+  "Les parcs y sont nombreux : une dizaine d'espaces verts sont recensés, dont le parc d'où l'on aperçoit le Shinkansen, la 新幹線の見える丘公園.",
+  "Le zoo forestier, 森林動物園, offre une sortie agréable en famille, dans un cadre boisé.",
+  "Le site archéologique de Kamo, 加茂遺跡, et le mémorial 帰厚碑 rappellent l'histoire locale.",
+  "Le niveau des prix est d'environ 85 % de celui de la France, selon l'indice disponible, ce qui allège le budget."
+ ],
+ "conseils": [
+  "Notez en japonais (en caractères) le nom des lieux que vous souhaitez visiter, par exemple 森林動物園 ou 加茂遺跡 : c'est le moyen le plus sûr de les montrer à un passant ou à un chauffeur.",
+  "Tsubata se parcourt plus aisément avec un moyen de transport personnel ; renseignez-vous sur les liaisons avant votre départ, car les distances entre les parcs peuvent être longues à pied.",
+  "Pour un repas en forêt, le 森のレストラン est une option simple, complétée par des enseignes de restauration rapide comme McDonald's et カルビ大将津幡店.",
+  "Les horaires des parcs, du zoo et du belvédère peuvent varier ; vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer.",
+  "Prévoyez de l'argent liquide pour les petites dépenses, et contrôlez à l'avance si l'établissement que vous choisissez accepte les cartes.",
+  "Le 森のつみき小屋, belvédère situé dans le cadre forestier, est une bonne étape pour souffler entre deux visites.",
+  "Les mémoriaux comme le 帰厚碑 se visitent dans le calme : prenez le temps de lire les inscriptions et de respecter les lieux.",
+  "Réservez les sorties en plein air pour les jours sans pluie et gardez les visites du zoo ou les pauses au restaurant pour les journées humides."
+ ],
+ "a_eviter": [
+  "Vouloir enchaîner une dizaine de parcs en une seule journée : mieux vaut choisir quelques lieux et leur accorder du temps.",
+  "Venir en plein été sans prévoir la chaleur, les maxima moyens de juillet et août dépassant 27 °C.",
+  "Sous-estimer la pluie : juillet (242 mm) et décembre (227 mm) sont parmi les mois les plus arrosés.",
+  "Arriver en hiver sans vêtements chauds, janvier affichant des maxima moyens de 1,8 °C.",
+  "Se fier uniquement aux noms en français : les noms japonais restent les plus fiables pour se repérer sur place."
+ ],
+ "quand_partir": "Mai, avec des maxima moyens de 19,9 °C et 118 mm de pluie, est l'un des mois les plus équilibrés, et octobre (18 °C de maxima) reste très agréable. Juillet et août sont les mois les plus chauds, avec 27 à 28 °C en moyenne, et juillet est le plus arrosé. Janvier et février sont les plus froids, avec des maxima moyens de 1,8 °C et 2,8 °C.",
+ "un_jour": [
+  "Matinée au 森林動物園, le zoo forestier, dans son cadre boisé.",
+  "Pause au 森のつみき小屋, belvédère en forêt, avant de reprendre la route.",
+  "Visite du site archéologique de 加茂遺跡, puis du mémorial 帰厚碑.",
+  "Déjeuner au 森のレストラン.",
+  "Fin d'après-midi à la 新幹線の見える丘公園, d'où l'on aperçoit le Shinkansen."
+ ],
+ "trois_jours": [
+  "jour 1 : Commencez par le 森林動物園 et le belvédère 森のつみき小屋, puis déjeunez au 森のレストラン. Dans l'après-midi, flânez dans la nature environnante et terminez la journée par un dîner à カルビ大将津幡店 ou chez McDonald's, selon votre envie.",
+  "jour 2 : Consacrez la matinée au site archéologique de 加茂遺跡 et au mémorial 帰厚碑, à visiter tranquillement. Passez l'après-midi au 新幹線の見える丘公園 et au なかよし公園.",
+  "jour 3 : Explorez les parcs du centre, comme la 津端中央公園, l'あがた公園, la 住吉公園 et la はなまる公園. Ce dernier jour se prête à une lecture de la vie quotidienne du bourg, entre promenades et pauses dans les parcs."
+ ],
+ "pour_qui": "Tsubata conviendra surtout aux familles et aux voyageurs curieux de vie locale, qui apprécient les parcs, la nature et les escapades tranquilles loin des grandes villes.",
+ "date": "2026-12-09T15:43:25Z",
+ "modele": "claude-haiku-5-5"
+}

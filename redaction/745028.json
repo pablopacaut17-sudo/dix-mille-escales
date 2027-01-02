@@ -1,0 +1,41 @@
+{
+ "accroche": "İzmit porte le nom moderne de Nicomédie, capitale du royaume de Bithynie puis résidence de Dioclétien et de Constantin. Derrière une ville aujourd'hui tournée vers ses parcs, ses cafés et ses musées, l'histoire antique reste présente.",
+ "pourquoi": [
+  "Son passé est riche : fondée en 264 av. J.-C. sur le site d'Olbia, aussi appelée Astacos, la cité devint la capitale de la province romaine de Bithynie.",
+  "Elle fut un lieu de pouvoir à la fin de l'Antiquité, puisque Dioclétien y installa sa résidence et que Constantin y séjourna fréquemment.",
+  "Le parc Kültür Tepesi, les parcs Çamlık et Sabri Yalım ou encore le MARS AVLU offrent des espaces verts où flâner entre deux visites.",
+  "Les musées sont variés : musée du papier, musée de la navigation, palais Kasr-ı Hümayun, musée consacré aux séismes et maison-musée Thököly İmre.",
+  "Le niveau des prix est nettement plus bas qu'en France, avec un indice de 0,536 par rapport à la France, ce qui rend le séjour plus économique."
+ ],
+ "conseils": [
+  "Prenez le temps de comprendre l'histoire de la ville : la fondation de Nicomédie, l'incendie de 111 apr. J.-C. et la requête de Pline le Jeune à Trajan sont des anecdotes qui donnent du relief aux lieux.",
+  "Repérez la Saat Kulesi, la tour de l'horloge, comme point de repère central pour vous orienter dans la ville.",
+  "Le café est une habitude locale bien ancrée : les nombreuses adresses, de Kahve Dünyası à Starbucks en passant par Ruby Coffee Company, offrent de bons endroits pour une pause.",
+  "Pour un déjeuner sur le pouce ou un repas plus copieux, la Köfteci Yusuf propose de la cuisine turque, et le Karaca Lokantası fonctionne en buffet.",
+  "Si vous voulez goûter à la viande, l'Özler Lezzet Pazarı est indiqué comme restaurant de spécialités carnées.",
+  "Happymoon's Cafe propose une carte très variée, de la cuisine régionale aux pizzas, kebabs et plats asiatiques : idéal si votre groupe n'a pas les mêmes envies.",
+  "Le 45'lik Plak Kafe mélange café, sandwichs, kebab et cuisine locale dans une même adresse, pratique pour une halte décontractée.",
+  "Vérifiez les horaires des musées sur place avant de partir, car les faits fournis ne les mentionnent pas."
+ ],
+ "a_eviter": [
+  "Ne venez pas en attendant de grands vestiges antiques à visiter : les faits ne citent aucun site romain ou byzantin accessible, et les séismes de 358 et 363 ont fortement endommagé la ville.",
+  "Évitez de prévoir vos visites en plein après-midi de juillet ou d'août, quand les températures moyennes maximales atteignent environ 29 °C.",
+  "Ne partez pas sans parapluie en hiver : décembre est le mois le plus pluvieux avec environ 92 mm de pluie en moyenne.",
+  "Ne comptez pas sur une organisation fixe des horaires : les informations sur les jours et heures d'ouverture ne figurent pas dans les faits, il faut donc les vérifier avant de se déplacer."
+ ],
+ "quand_partir": "Les mois les plus doux se situent en mai, septembre et octobre, avec des maximales moyennes autour de 21 à 25 °C en mai et septembre, et de 20 °C en octobre. Juillet et août sont les plus chauds, avec près de 29 à 30 °C en moyenne, tandis que janvier et décembre sont les plus froids, avec environ 8 °C de maximale moyenne, et décembre est aussi le plus arrosé.",
+ "un_jour": [
+  "Commencez par la Saat Kulesi, la tour de l'horloge, puis rejoignez le parc Kültür Tepesi.",
+  "Visitez le Kasr-ı Hümayun Saray Müzesi, le palais devenu musée, puis le musée du papier Seka Mehmet Ali Kağıtçı.",
+  "Faites une pause au parc Sabri Yalım ou au parc Çamlık, puis observez la Yeni Cuma Camii et le Santa Barbara Kutsal alanı.",
+  "Terminez la journée par un café au Ruby Coffee Company ou un dîner à Happymoon's Cafe."
+ ],
+ "trois_jours": [
+  "jour 1 : Découvrez le centre autour de la Saat Kulesi, du monument Atatürk Anıtı et de la fontaine Mehmet Bey Çeşmesi, puis visitez le Kasr-ı Hümayun Saray Müzesi. Dînez à la Köfteci Yusuf.",
+  "jour 2 : Consacrez la matinée aux musées : le musée de la navigation Gayret Gemi Müzesi, la maison-musée Thököly İmre Anı Evi et le musée consacré aux séismes İzmit Deprem Anma ve Farkındalık Müzesi. Détendez-vous l'après-midi au parc Yahya Kaptan ou au MARS AVLU.",
+  "jour 3 : Explorez les lieux de mémoire et de culte : la fontaine-mémorial Canfeda Hatun Çeşmesi, le Santa Barbara Kutsal alanı et la Yeni Cuma Camii. Finissez la visite par une pause au Espressivo ou au Sommario, ou un dîner au Karaca Lokantası."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux d'histoire et de musées, qui aime alterner visites tranquilles, parcs et pauses café, et qui apprécie un budget modéré.",
+ "date": "2026-12-19T03:03:49Z",
+ "modele": "claude-haiku-5-5"
+}

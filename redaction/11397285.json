@@ -1,0 +1,43 @@
+{
+ "accroche": "Ukiha est une ville d'environ 28 000 habitants dans la préfecture de Fukuoka, sur l'île de Kyūshū. On y vient pour flâner dans une ville à taille humaine, entre stèles commémoratives, parcs et tables simples.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec 27 981 habitants, on s'y déplace facilement et l'on y découvre la vie quotidienne locale.",
+  "Une mémoire locale visible : plusieurs stèles, dont la 大水害記念之碑, portent le mot 水害 (inondation) et rappellent l'histoire de la ville.",
+  "Des parcs pour une pause : 水車公園, くじらの森 et 高橋児童遊園 offrent des espaces de détente.",
+  "Une cuisine variée : ramen, anguille grillée (うなぎ), cuisine chinoise et poulet frit à la japonaise.",
+  "Des prix mesurés : le niveau de prix est d'environ 85 % de celui de la France."
+ ],
+ "conseils": [
+  "Les noms de lieux sont en japonais : note les caractères (水車公園, くじらの森) pour les montrer à un passant ou à un chauffeur de taxi.",
+  "Plusieurs mémoriaux ont des noms proches : repère les caractères avant de visiter pour ne pas les confondre.",
+  "Pour une anguille, cherche les enseignes qui portent le mot うなぎ dans leur nom, comme 筑後川 うなぎの里 立花荘 ou うなぎの千年屋.",
+  "Pour un déjeuner rapide, 天下一品 et ペルー軒 sont des adresses de ramen, et 大分からあげ propose du poulet frit.",
+  "Pour une pause entre deux visites, le café 林檎の樹と葡萄の樹 figure dans les adresses retenues.",
+  "Le restaurant つしま海道 n'est pas précisé par type de cuisine : demande la carte ou regarde les plats servis avant d'entrer.",
+  "Pour dîner de manière différente, まぁぼや propose de la cuisine chinoise, à alterner avec les restaurants japonais.",
+  "Si tu veux un repas sur le pouce, McDonald's est présent dans les adresses retenues."
+ ],
+ "a_eviter": [
+  "Partir en juin ou juillet sans parapluie : ce sont les mois les plus pluvieux, avec 383 mm en juin et 394 mm en juillet.",
+  "Sous-estimer la chaleur d'été : en août, la température maximale moyenne atteint 30,2 °C.",
+  "Passer devant les stèles sans les lire : plusieurs rappellent des inondations passées.",
+  "Compter sur des informations en français : les noms et les panneaux sont en japonais.",
+  "Supposer qu'un restaurant est ouvert à toute heure : les horaires ne sont pas précisés ici, vérifie-les sur place."
+ ],
+ "quand_partir": "Le printemps (avril à mai, de 18,6 à 23,2 °C de maximales moyennes) et l'automne (octobre à novembre, de 16,2 à 21,7 °C) offrent des températures douces pour marcher entre les lieux. L'hiver est plus frais (8,2 °C en janvier), mais c'est la saison la moins arrosée, avec 69 mm de pluie en janvier. Juin et juillet, avec leurs plus fortes pluies, sont à éviter si tu veux profiter des parcs.",
+ "un_jour": [
+  "Matin : commence par la 大水害記念之碑, puis observe la 水害復興碑 pour comparer les stèles.",
+  "Midi : déjeune à 筑後川 うなぎの里 立花荘 ou au ramen 天下一品.",
+  "Après-midi : visite le 塚堂古墳, site archéologique, puis la 浮羽島 (Mémorial).",
+  "Fin d'après-midi : promenade au 水車公園, suivie d'une pause au café 林檎の樹と葡萄の樹.",
+  "Soir : dîne à まぁぼや (cuisine chinoise) ou à ペルー軒 (ramen)."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcours des mémoriaux 大水害記念之碑, 水害復興碑, 儲穀の碑, 山潮記念碑 et 大村復興碑, avec un déjeuner à CoCo Kara.",
+  "Jour 2 : 浮羽島 (Mémorial), 塚堂古墳 et le parc うきは市船越運動公園, puis un dîner à うなぎの千年屋.",
+  "Jour 3 : détente dans les parcs 水車公园 (水車公園), くじらの森 et 高橋児童遊園, avec un café à 林檎の樹と葡萄の樹, un déjeuner à マクドナルド ou 大分からあげ, et un dîner à つしま海道."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de vie de quartier, qui aime flâner, manger simplement et se débrouiller avec quelques mots de japonais.",
+ "date": "2026-12-09T17:56:09Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Zhuhai se découvre au rythme des saisons, avec des étés chauds et pluvieux et des hivers doux et secs. Ce guide ne s'appuie que sur les données climatiques et de prix disponibles, et laisse de côté ce que nous ne pouvons pas vérifier.",
+ "pourquoi": [
+  "Le climat est très contrasté d'une saison à l'autre, ce qui permet de choisir sa période selon ce que l'on recherche : la chaleur de l'été ou la fraîcheur de l'hiver.",
+  "Les mois de mars, avril, octobre et novembre offrent des températures maximales agréables, comprises entre environ 18 et 25 °C.",
+  "Les hivers sont doux et peu pluvieux, avec des maximales d'environ 11 à 14 °C en janvier et février.",
+  "Le niveau des prix est d'environ 62 % du niveau français, ce qui rend le voyage plus accessible."
+ ],
+ "conseils": [
+  "Les pluies se concentrent de mai à septembre, avec un pic en juin (186 mm) : prévoyez un imperméable ou un parapluie pendant cette période.",
+  "En juillet et août, les maximales dépassent 32 °C : sortez tôt le matin ou en fin d'après-midi, et ménagez des pauses à l'ombre.",
+  "Emportez chapeau, crème solaire et bouteille d'eau de juin à août, lorsque les températures maximales restent au-dessus de 30 °C.",
+  "Janvier et décembre restent frais, avec des maximales proches de 11 à 12 °C : une veste chaude suffit.",
+  "Mars, octobre et novembre combinent températures douces et pluviométrie plus modérée (46 mm, 85 mm et 39 mm), ce qui en fait de bons moments pour visiter.",
+  "Votre budget peut être plus léger qu'en France, mais vérifiez les prix sur place avant de les fixer.",
+  "Les faits disponibles ne citent aucun lieu, adresse ou horaire précis : vérifiez ces informations avant chaque visite.",
+  "Gardez une journée de réserve dans votre planning, car les fortes pluies de l'été peuvent perturber les activités en extérieur."
+ ],
+ "a_eviter": [
+  "Venir en juin ou juillet sans protection contre la chaleur et la pluie, puisque ce sont les mois les plus arrosés et parmi les plus chauds.",
+  "Programmer les visites extérieures en plein après-midi d'été, aux heures les plus chaudes.",
+  "Préparer une garde-robe unique : l'écart entre juillet (32,6 °C) et janvier (maximales de 10,9 °C) impose de pouvoir s'adapter.",
+  "Partir sans avoir vérifié les horaires et les modalités d'accès aux sites que vous souhaitez voir."
+ ],
+ "quand_partir": "Novembre et mars sont les mois les plus équilibrés, avec des maximales de 17,6 °C en novembre et de 19,7 °C en mars, pour des pluies modérées de 39 et 46 mm. Décembre à février sont frais mais secs, avec une vingtaine de millimètres de pluie par mois. De juin à septembre, la ville est la plus chaude et la plus arrosée.",
+ "un_jour": [
+  "Matin : sortez tôt pour profiter de la fraîcheur relative et explorez à pied un quartier de votre choix.",
+  "Midi : faites une pause à l'ombre pour déjeuner, en gardant de l'eau à portée de main.",
+  "Après-midi : consacrez-la à une visite en intérieur ou à un lieu couvert, après avoir vérifié ses horaires d'ouverture.",
+  "Fin de journée : ressortez lorsque la température baisse pour une promenade tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis découverte à pied d'un quartier le matin, en évitant les heures les plus chaudes.",
+  "Jour 2 : journée consacrée aux visites en intérieur et aux pauses, avec une sortie en fin de journée.",
+  "Jour 3 : journée flexible à organiser selon la météo, en gardant une marge en cas de forte pluie."
+ ],
+ "pour_qui": "Le voyageur qui aime découvrir une ville au rythme de la météo, qui apprécie les prix modérés et accepte de planifier son séjour en fonction des saisons.",
+ "date": "2026-12-09T14:59:16Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Sagae est une ville moyenne de la préfecture de Yamagata, dans le nord de Honshū, où se mêlent parcs de rivière, vestiges de châteaux et tumulus anciens. Elle se découvre à pied et à vélo, à un rythme calme.",
+ "pourquoi": [
+  "Le parc Mogami-gawa Furusato, grand espace de détente au bord de la rivière Mogami, offre un cadre paisible pour commencer la visite.",
+  "Les sites historiques sont nombreux pour une ville de cette taille : ruines du château de Sagae, tumulus de Takase-yama, sites archéologiques comme Ochiba Chōja Yashiki ato ou Takamatsu Tate ato.",
+  "Le belvédère du champ de bataille de Nagaoka-yama permet de relier l'histoire locale au paysage environnant.",
+  "Le musée de la brasserie Furusawa Shuzō offre un aperçu concret de l'histoire locale du saké.",
+  "Avec un niveau de prix d'environ 0,85 fois celui de la France, la ville se prête à un séjour économique."
+ ],
+ "conseils": [
+  "Le parc Mogami-gawa Furusato est le plus vaste espace vert répertorié : prévoyez-y une bonne partie de la matinée pour le parcourir sans précipitation.",
+  "Les sites archéologiques (tumulus, anciennes fortifications, tertres) sont souvent de simples espaces dégagés : une carte ou une application de visite permet de mieux comprendre ce qu'on regarde.",
+  "Les nombreux petits parcs de quartier, comme Nishine, Nobe ou Sagae-kōen, sont agréables pour une pause entre deux visites ; leur fréquentation semble modeste.",
+  "Pour déjeuner, la ville propose une large palette : ramen (Ajimi-dō, Butasuke, Sara-ya Shokudō), soba (Gen-en-an), yakitori (Sarâya, Okura), sushis (Sushi-chō) ou cuisine indienne et népalaise (Agra).",
+  "Le café Bravo, répertorié comme café, peut servir de pause entre deux visites.",
+  "En juillet, la pluviométrie moyenne est la plus élevée de l'année (207 mm) : prévoyez un parapluie et une option d'intérieur, comme le musée ou un restaurant.",
+  "En hiver, les températures moyennes de janvier et février restent proches de 0 °C : emportez des vêtements chauds pour les sites en plein air.",
+  "Les salles de loisirs listées (Dynam, Vegas Vegas, Marhan, Parlor Aurora Jumbo) figurent parmi les sites recensés : elles peuvent servir d'alternative les jours de pluie."
+ ],
+ "a_eviter": [
+  "Venir en attendant des sites spectaculaires au sens touristique : la plupart des lieux recensés sont des parcs, des vestiges et des sites archéologiques, à aborder avec curiosité plutôt qu'avec attente.",
+  "Visiter en plein été sans prévoir de pause : juillet et août sont les mois les plus chauds, avec des maximales moyennes autour de 26 à 27 °C.",
+  "Sous-estimer la pluie en juillet, qui peut perturber les visites en extérieur.",
+  "Planifier toute la visite en hiver sans tenir compte des températures moyennes proches de 0 °C en janvier.",
+  "Compter uniquement sur des restaurants de ville : plusieurs adresses sont des chaînes de restauration rapide, à considérer selon ses préférences."
+ ],
+ "quand_partir": "Avril-mai et octobre-novembre offrent des températures douces (de 9,6 °C à 18,2 °C en moyenne) et des pluies plus modérées, autour de 90 à 150 mm par mois. Les étés sont chauds (25,9 °C en juillet et 27,3 °C en août) mais juillet est le mois le plus arrosé avec 207 mm. Janvier, avec -0,3 °C en moyenne et 137 mm de pluie, est le mois le plus froid.",
+ "un_jour": [
+  "Matinée : parcourir le parc Mogami-gawa Furusato (最上川ふるさと総合公園), le plus grand espace vert répertorié.",
+  "Fin de matinée : découvrir le musée de la brasserie Furusawa Shuzō (古澤酒造資料館).",
+  "Déjeuner : ramen à Ajimi-dō (ラーメン味来道) ou soba au Gen-en-an (弦円庵).",
+  "Début d'après-midi : visiter les ruines du château de Sagae (寒河江城跡).",
+  "Fin d'après-midi : monter au belvédère du champ de bataille de Nagaoka-yama (長岡山古戦場) pour la vue sur les environs."
+ ],
+ "trois_jours": [
+  "Jour 1 : parc Mogami-gawa Furusato, musée de la brasserie Furusawa Shuzō, ruines du château de Sagae, belvédère de Nagaoka-yama, dîner aux yakitori Sarâya (やきとり さらや).",
+  "Jour 2 : tumulus de Takase-yama (高瀬山古墳), tertre funéraire de Takase-yama (高瀬山経塚跡), sites archéologiques de Ochiba Chōja Yashiki ato (落衣長者屋敷跡), Takamatsu Tate ato (高松楯跡) et Shibahashi Tate ato (柴橋楯跡), mémorial Kizuna no Kane (絆の鐘), déjeuner au Sushi-chō (すし長).",
+  "Jour 3 : promenade dans les parcs Nishine (西根公園), Ni no se Shinsui (二の堰親水公園) et Sagae-kōen (寒河江公園), parc Konomore (こもれび公園), parc Hanasaki (はなさき公園), pause au café Bravo (コーヒーブラボ) avant de terminer par le parc Gulliver Sagae (グリバーさがえ)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et d'archéologie, qui aime flâner dans des villes moyennes peu touristiques et découvrir une cuisine simple, sans attentes de grands monuments.",
+ "date": "2026-12-09T14:50:41Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Mouzaïa est une ville algérienne d'environ 28 500 habitants, où l'on découvre la vie locale autour des tables et des cafés. Pour qui aime flâner à son rythme et goûter une cuisine régionale, c'est une étape qui mérite le détour.",
+ "pourquoi": [
+  "Sa taille humaine permet de circuler à pied et de se repérer sans effort.",
+  "Le Restaurant geurmit propose une cuisine régionale, une bonne façon de goûter les saveurs du lieu.",
+  "Le Café des jeunes offre un aperçu de la vie quotidienne et des rencontres locales.",
+  "Les adresses gourmandes sont variées, du restaurant au glacier, pour composer une journée à votre goût.",
+  "Le Restaurant Meziane complète l'éventail des tables de la ville pour un dîner différent."
+ ],
+ "conseils": [
+  "Privilégiez le Restaurant geurmit pour un repas de cuisine régionale, qui donne le meilleur aperçu de la table locale.",
+  "Pour un moment plus détendu, installez-vous au Café des jeunes, où l'on sent le rythme de la ville.",
+  "Terminez une promenade par un arrêt à la Crème glacée, une halte simple et agréable.",
+  "Vérifiez les horaires d'ouverture sur place avant de vous déplacer, car ils ne sont pas précisés ici.",
+  "Alternez les adresses entre midi et soir pour goûter à plusieurs ambiances dans la même journée.",
+  "Adoptez un rythme calme : la taille de la ville se parcourt facilement à pied.",
+  "Demandez conseil aux habitants pour trouver un plat du jour ou une spécialité de saison."
+ ],
+ "a_eviter": [
+  "Ne pas planifier un repas sans vérifier qu'il est ouvert ce jour-là.",
+  "Ne pas tout concentrer sur un seul établissement : la ville offre plusieurs tables à comparer.",
+  "Ne pas arriver en pleine heure de repas sans réserver ou sans prévoir un temps d'attente, si l'établissement est très fréquenté."
+ ],
+ "quand_partir": "Les conditions climatiques de Mouzaïa ne sont pas détaillées ici, il est donc prudent de consulter les prévisions récentes avant de fixer vos dates. Adaptez votre programme (promenades ou pauses en intérieur) à la météo du moment.",
+ "un_jour": [
+  "Déjeuner au Restaurant geurmit pour découvrir la cuisine régionale.",
+  "Faire une pause au Café des jeunes pour observer la vie locale.",
+  "Marcher dans la ville à votre rythme, en profitant de sa taille humaine.",
+  "Se rafraîchir à la Crème glacée.",
+  "Dîner au Restaurant Meziane pour clore la journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : déjeuner au Restaurant geurmit pour goûter la cuisine régionale, puis promenade à pied dans la ville.",
+  "Jour 2 : pause au Café des jeunes le matin, glace à la Crème glacée l'après-midi, en prenant le temps d'observer la vie locale.",
+  "Jour 3 : dîner au Restaurant Meziane, après une dernière flânerie pour revoir les lieux qui vous ont plu."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime la cuisine locale, les cafés animés et la découverte d'une petite ville à pied, sans programme trop chargé.",
+ "date": "2026-12-18T22:13:15Z",
+ "modele": "claude-haiku-5-5"
+}

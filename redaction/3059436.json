@@ -1,0 +1,42 @@
+{
+ "accroche": "Komárno, ville slovaque d'un peu plus de 32 000 habitants, se découvre à pied entre forteresses, églises et mémoriaux où les noms slovaques et hongrois se croisent. Entre deux visites, les cafés, les pizzerias et le lángos de rue offrent des haltes simples et agréables.",
+ "pourquoi": [
+  "Les trois forteresses (Protiturecká pevnosť, Nová pevnosť et Csillagerőd) donnent à la ville une silhouette militaire à voir de près.",
+  "La quantité de mémoriaux, de Béla Bartók à Franz Lehár en passant par Hans Selye, fait de la promenade un parcours riche en figures très variées.",
+  "Les musées, du Rímske Lapidárium à la Galéria Limes en passant par le Podunajské múzeum, couvrent l'archéologie et l'histoire locale.",
+  "Les églises, de la basilique saint-André à l'église sainte-Rosalie, racontent la pluralité religieuse de la ville, avec des lieux catholiques, évangéliques et réformés.",
+  "La restauration est variée, du lángos de Langoš korzo à la cuisine régionale de Bástya Csárda ou de Hubert Varga."
+ ],
+ "conseils": [
+  "Plusieurs mémoriaux sont dispersés dans la ville : munissez-vous d'un plan et enchaînez-les à pied plutôt que de les viser au hasard.",
+  "Les horaires d'ouverture et les tarifs des musées, églises et forteresses ne figurent pas dans mes données : vérifiez-les sur place ou auprès de chaque lieu avant de partir.",
+  "Les noms des sites existent souvent en slovaque et en hongrois (Csillagerőd, Monostori Erőd) : lisez les deux pour vous repérer sur les plaques et les cartes.",
+  "Pour une pause rapide dans la rue, le lángos de Langoš korzo est une option simple et typique.",
+  "Pour un café, Kávy sveta et Fresh Corner sont deux adresses répertoriées.",
+  "Pour un dîner de cuisine régionale, Hubert Varga, Bástya Csárda ou Csárda Szekeres sont à considérer.",
+  "Pour une soirée plus animée, Harry's et Kamarum sont deux pubs à votre disposition.",
+  "Dans les lieux de culte, adoptez une tenue sobre et restez discret pendant les offices."
+ ],
+ "a_eviter": [
+  "Vouloir voir tous les mémoriaux en une seule journée, ce qui rendrait la visite fastidieuse.",
+  "Partir sans avoir confirmé les horaires des musées et des églises, puisque ces informations manquent ici.",
+  "Confondre les noms slovaques et hongrois des lieux, ce qui complique les repérages sur place.",
+  "Se limiter aux pizzerias sans goûter à la cuisine régionale proposée par Klapka ou Csárda Szekeres."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Komárno, je ne peux donc pas recommander une saison sur des bases vérifiées. Avant de fixer vos dates, consultez des relevés météo récents ou les normales de la région, et choisissez vos activités extérieures (forteresses, mémoriaux, promenade) en fonction des conditions prévues.",
+ "un_jour": [
+  "Matin : visite de la Protiturecká pevnosť (Château), puis de la Nová pevnosť (Château).",
+  "Fin de matinée : découverte du Rímske Lapidárium et de la Galéria Limes.",
+  "Déjeuner : cuisine régionale à Bástya Csárda ou chez Hubert Varga.",
+  "Après-midi : visite de la Bazilika svätého Ondreja, puis du Podunajské múzeum v Komárne.",
+  "Soirée : pause lángos à Langoš korzo, ou dîner à Klapka."
+ ],
+ "trois_jours": [
+  "Jour 1 : les forteresses. Protiturecká pevnosť (Château), Nová pevnosť (Château), Csillagerőd (Musée) et les ruines du Régi sánc.",
+  "Jour 2 : églises et musées. Bazilika svätého Ondreja, Chrám Obetovania Panny Márie, Kaplnka sv. Anny, Podunajské múzeum v Komárne et Duna, Hajők, mesterségek kiállítás.",
+  "Jour 3 : mémoriaux et tables. Mémoriaux Béla Bartók, Franz Lehár et Mór Jókai, Pamätník holokaustu, puis Halfüstölő, avec un dîner à Klapka et un café à Kávy sveta."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de patrimoine militaire, qui aime flâner entre forts, églises et mémoriaux et goûter une cuisine simple.",
+ "date": "2026-12-18T21:59:51Z",
+ "modele": "claude-haiku-5-5"
+}

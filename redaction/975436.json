@@ -1,0 +1,41 @@
+{
+ "accroche": "Mmabatho est un bourg sud-africain d'environ 77 000 habitants, où l'on vient pour une escale calme plutôt que pour une liste de monuments. Entre un musée local et une offre de restauration variée, on y passe volontiers une journée tranquille.",
+ "pourquoi": [
+  "Le Mahikeng Museum offre un premier contact avec l'histoire et la culture locales.",
+  "La ville est de taille modeste, ce qui permet de la parcourir sans précipitation.",
+  "L'offre de restauration est variée, des chaînes de restauration rapide aux grillades et aux cafés.",
+  "Le niveau des prix est nettement inférieur à celui de la France, à environ 0,54 fois le niveau français selon les données disponibles.",
+  "Le climat est doux en hiver austral, avec des maximales autour de 19 °C en juin et juillet, et peu de pluie à ce moment-là."
+ ],
+ "conseils": [
+  "Prévoyez peu de sites à visiter : la ville se parcourt davantage au rythme d'une escale qu'au rythme d'un circuit de monuments.",
+  "Vérifiez les horaires d'ouverture du musée avant de vous déplacer, car ils ne figurent pas dans les données dont nous disposons.",
+  "Pour déjeuner, les grillades du Arrow Creek Spur et les plats du Slachosha Meat sont des options sérieuses si vous voulez manger sur place plutôt qu'en restauration rapide.",
+  "Si vous cherchez un café pour une pause, Urban Studio est la seule adresse de ce type que nous puissions citer.",
+  "Les enseignes de restauration rapide (Wimpy, KFC, Steers, Debonairs Pizza, McDonald's) sont présentes en nombre, ce qui facilite les repas rapides.",
+  "Le Nando's propose une cuisine portugaise au poulet, une alternative différente des grillades locales.",
+  "Avec des prix bien inférieurs à ceux de France, votre budget repas peut rester modeste, en particulier dans les établissements de restauration rapide.",
+  "Pour les jours de forte chaleur, les températures dépassent 30 °C de novembre à février : planifiez vos visites en extérieur tôt le matin ou en fin de journée."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies : décembre, janvier et février cumulent les précipitations les plus fortes, entre 82 et 89 mm par mois.",
+  "Organiser un voyage autour de la seule visite du musée : l'offre de sites recensée est très limitée.",
+  "Partir avec une garde-robe uniquement estivale en juin ou juillet, quand les maximales descendent autour de 19 °C.",
+  "Compter sur des horaires d'ouverture de dernière minute : vérifiez-les à l'avance pour éviter de vous retrouver devant une porte fermée."
+ ],
+ "quand_partir": "Les normales climatiques indiquent une saison sèche de mai à septembre, avec moins de 12 mm de pluie par mois, et des maximales d'environ 19 à 23 °C. Les mois de novembre à février sont les plus chauds et les plus arrosés, avec des maximales supérieures à 30 °C. Les mois de transition, comme avril et octobre, offrent un entre-deux plus modéré.",
+ "un_jour": [
+  "Matin : visite du Mahikeng Museum, la principale étape culturelle recensée dans la ville.",
+  "Midi : déjeuner aux grillades du Arrow Creek Spur ou au Slachosha Meat.",
+  "Après-midi : pause café à l'Urban Studio.",
+  "Fin de journée : dîner au Nando's pour goûter au poulet portugais, ou détente dans une chaîne de restauration rapide si vous préférez."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Mahikeng Museum, puis déjeuner au Arrow Creek Spur et pause café à l'Urban Studio.",
+  "jour 2 : journée libre pour découvrir la ville à pied et tester les restaurants Festivals et Slachosha Meat.",
+  "jour 3 : dîner au Nando's avant de quitter la ville, en profitant d'un dernier temps calme sur place."
+ ],
+ "pour_qui": "Ce bourg conviendra surtout au voyageur curieux de la vie locale et des escales hors des circuits touristiques, qui apprécie le calme et les prix modérés.",
+ "date": "2026-12-09T10:34:37Z",
+ "modele": "claude-haiku-5-5"
+}

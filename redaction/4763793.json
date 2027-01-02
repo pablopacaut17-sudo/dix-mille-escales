@@ -1,0 +1,36 @@
+{
+ "accroche": "Herndon est une ville des États-Unis d'environ 24 500 habitants. Les faits vérifiés dont nous disposons sont trop peu nombreux pour en dresser un portrait fiable, et ce guide préfère le dire plutôt que d'inventer.",
+ "pourquoi": [
+  "Les faits vérifiés se limitent au nom de la ville, au pays et à la population : aucun lieu, aucune activité et aucun patrimoine n'y sont documentés ici.",
+  "Une localité de cette taille peut offrir un rythme plus calme qu'une grande métropole, mais cela reste à confirmer sur place.",
+  "Pour bâtir un projet de voyage précis, il faudra compléter ces informations par des sources locales à jour."
+ ],
+ "conseils": [
+  "Avant de partir, consultez l'office de tourisme local ou le site officiel de la ville pour obtenir la liste actualisée des lieux à visiter.",
+  "Vérifiez les horaires d'ouverture directement auprès des établissements, car ces informations ne figurent pas dans les faits disponibles.",
+  "Dans une ville d'environ 24 500 habitants, l'offre de services peut être plus réduite que dans une grande agglomération : anticipez transports et hébergement.",
+  "Renseignez-vous sur les moyens de déplacement disponibles sur place avant de réserver, surtout si vous ne conduisez pas.",
+  "Prévoyez un itinéraire souple, que vous ajusterez selon ce que vous trouverez sur place.",
+  "Gardez à portée de main les coordonnées de votre hébergement et les numéros utiles du lieu."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les lieux et les horaires à jour, faute de données fiables dans ce guide.",
+  "Supposer qu'une ville de cette taille dispose des mêmes services qu'une métropole.",
+  "Vous fier à des informations anciennes sur les tarifs, les horaires ou les accès."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie pour Herndon, ce guide ne peut donc recommander de période précise. Consultez les données météorologiques officielles de la région avant de fixer vos dates.",
+ "un_jour": [
+  "Étape 1 : Passez en début de journée par l'office de tourisme local pour obtenir la liste actualisée des lieux ouverts ce jour-là.",
+  "Étape 2 : Sélectionnez deux ou trois lieux proposés sur place et vérifiez leurs horaires avant de vous déplacer.",
+  "Étape 3 : Organisez vos trajets en fonction des moyens de transport disponibles localement.",
+  "Étape 4 : Gardez une marge de temps en fin de journée pour vous adapter aux imprévus."
+ ],
+ "trois_jours": [
+  "jour 1 : Découvrez la ville auprès de l'office de tourisme local et établissez la liste des lieux ouverts pendant votre séjour.",
+  "jour 2 : Consacrez la journée aux lieux retenus, en vérifiant horaires et accès à l'avance.",
+  "jour 3 : Gardez la journée libre pour les découvertes faites sur place et pour le retour."
+ ],
+ "pour_qui": "Le voyageur prêt à vérifier lui-même ses informations sur place et à préparer son séjour en amont, faute de données détaillées dans ce guide.",
+ "date": "2026-12-18T22:31:52Z",
+ "modele": "claude-haiku-5-5"
+}

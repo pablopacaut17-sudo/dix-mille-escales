@@ -1,0 +1,40 @@
+{
+ "accroche": "Ahmed Bel Hadj est une commune algérienne d'environ 30 000 habitants, à taille humaine. Les informations disponibles sont succinctes, mais elles suffisent à repérer plusieurs cafés où faire halte au fil d'une journée.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec près de 30 000 habitants, pour une découverte à rythme calme.",
+  "Une vie de café bien présente, avec plusieurs établissements recensés dans les sources.",
+  "Des adresses simples, comme le Café Badri ou le Café NOUN, pour une halte sans préparation particulière.",
+  "Une occasion de voir une ville algérienne de l'intérieur, en dehors des circuits les plus fréquentés."
+ ],
+ "conseils": [
+  "Les sources ne recensent que des cafés et cafétérias : renseignez-vous sur place pour trouver des restaurants ou d'autres adresses.",
+  "La « Cafétéria Toufik El Gouba » figure deux fois dans la liste, il s'agit probablement d'un doublon à confirmer sur place.",
+  "Aucun horaire d'ouverture n'est connu : demandez directement aux établissements à quelle heure ils ouvrent avant de vous déplacer.",
+  "Aucun tarif n'est renseigné : prévoyez de la monnaie locale pour les petites consommations.",
+  "La « Fruits et légumes Rafik Ennahla » est classée parmi les cafés : c'est un commerce à vocation mixte, à vérifier avant d'y entrer.",
+  "Les sources ne donnent pas d'adresses précises ni de plan : demandez votre chemin aux habitants, qui connaissent mieux les rues que n'importe quelle carte.",
+  "Avant le départ, consultez les conseils aux voyageurs de votre pays de résidence concernant l'Algérie, qui peuvent évoluer.",
+  "Comparez deux adresses dans la même journée, par exemple le Café Badri et le Café NOUN, pour voir laquelle vous préférez."
+ ],
+ "a_eviter": [
+  "Compter sur ce guide pour connaître les horaires d'ouverture : ces informations manquent dans les faits disponibles.",
+  "Considérer la liste comme exhaustive : elle ne donne qu'un aperçu limité de la ville.",
+  "Compter deux fois la même adresse en repérant les doublons de la liste, notamment la Cafétéria Toufik El Gouba.",
+  "Partir sans itinéraire ni contact sur place, faute d'adresses précises et de plan dans les sources."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, et je ne peux donc pas recommander une saison en m'appuyant sur elles. Consultez des données météorologiques pour la région avant de fixer vos dates.",
+ "un_jour": [
+  "Commencer la journée au Café Badri.",
+  "Poursuivre vers la Cafétéria Boucheour.",
+  "Faire une pause à la Cafétéria Toufik El Gouba.",
+  "Terminer au Café NOUN pour une dernière halte."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des cafés Badri et Boucheour, pour prendre le rythme de la ville.",
+  "jour 2 : pause à la Cafétéria Toufik El Gouba, puis passage à la Fruits et légumes Rafik Ennahla et au Café NOUN.",
+  "jour 3 : retour à la Cafétéria Dominos ou à votre adresse préférée, et exploration libre, les sources ne décrivant pas d'autres lieux à visiter."
+ ],
+ "pour_qui": "Un voyageur curieux de petites villes algériennes, qui apprécie les pauses simples en café et qui aime s'organiser sur place.",
+ "date": "2026-12-18T22:09:07Z",
+ "modele": "claude-haiku-5-5"
+}

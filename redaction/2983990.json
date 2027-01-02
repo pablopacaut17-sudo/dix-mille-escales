@@ -1,0 +1,41 @@
+{
+ "accroche": "Rennes est une ville française de plus de 227 000 habitants, assez grande pour offrir une vie urbaine animée et assez compacte pour se découvrir à pied. Ce guide reste volontairement sobre, faute d'informations détaillées sur les lieux.",
+ "pourquoi": [
+  "Rennes compte environ 227 830 habitants, ce qui en fait une ville dont la vie quotidienne est suffisamment dense pour qu'on sente son rythme au fil des rues.",
+  "C'est une ville française, facile à rejoindre et à explorer sans démarches particulières pour un voyageur de l'espace francophone.",
+  "La taille de la ville permet de passer d'un quartier à l'autre sans grande difficulté, en marchant ou en utilisant les transports en commun.",
+  "Pour un séjour court, elle offre une alternative sereine aux grandes métropoles, avec une échelle plus humaine."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des lieux que vous voulez visiter, car ils changent selon les saisons et les jours de la semaine.",
+  "Consultez un plan de la ville et repérez les quartiers qui vous intéressent pour organiser vos journées par zones plutôt qu'au hasard.",
+  "Renseignez-vous sur les transports en commun locaux et sur leurs titres de transport avant votre arrivée, pour éviter les achats de dernière minute.",
+  "Réservez à l'avance les hébergements et les activités qui demandent une inscription, surtout si votre séjour tombe pendant une période de forte affluence.",
+  "Prévoyez des chaussures confortables : la ville se découvre surtout à pied.",
+  "Gardez de la place dans votre emploi du temps pour flâner, sans programme trop chargé, afin de profiter du rythme local.",
+  "Pensez à vérifier les moyens de paiement acceptés avant de sortir, notamment pour les petits commerces.",
+  "Consultez une source d'information locale à jour (office de tourisme, site officiel de la ville) pour les événements et les fermetures ponctuelles."
+ ],
+ "a_eviter": [
+  "Organiser une journée trop serrée : mieux vaut peu de visites bien choisies que beaucoup de lieux expédiés.",
+  "Partir sans vérifier les horaires d'ouverture, ce qui peut faire perdre une demi-journée devant des portes closes.",
+  "Négliger la réservation pour un séjour en haute saison ou lors d'un événement, au risque de trouver peu d'options.",
+  "Se fier uniquement à un plan papier ancien sans vérifier les itinéraires de transport actuels."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Rennes, donc ce guide ne peut pas en tirer de conclusion fiable. Consultez des données météorologiques récentes avant de fixer vos dates, et privilégiez une période qui correspond à vos envies.",
+ "un_jour": [
+  "Matin : commencez par une promenade à pied dans le centre de la ville pour prendre la mesure de son échelle et de son rythme.",
+  "Fin de matinée : rendez-vous dans un lieu culturel ou un musée dont vous aurez vérifié les horaires la veille.",
+  "Midi : prenez le temps de déjeuner dans un petit commerce ou une adresse repérée à l'avance.",
+  "Après-midi : explorez un autre quartier à pied, en alternant les rues commerçantes et les espaces plus calmes.",
+  "Fin de journée : terminez par une pause tranquille, en gardant de la marge pour la soirée."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis découverte à pied du centre-ville et de ses rues principales, sans programme trop chargé.",
+  "jour 2 : visite approfondie de deux ou trois lieux choisis à l'avance selon vos centres d'intérêt, en vérifiant leurs horaires la veille.",
+  "jour 3 : quartier moins fréquenté par les visiteurs, temps libre pour les achats ou une dernière promenade, puis départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout à un voyageur qui aime découvrir une ville à son rythme, à pied, sans chercher l'effervescence d'une très grande métropole.",
+ "date": "2026-12-18T20:20:30Z",
+ "modele": "claude-haiku-5-5"
+}

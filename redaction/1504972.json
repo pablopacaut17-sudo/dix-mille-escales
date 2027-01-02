@@ -1,0 +1,41 @@
+{
+ "accroche": "Kaltan, ville russe d'environ 26 000 habitants, se découvre à pied, entre ses mémoriaux, son musée d'exposition et son parc. C'est une escale calme, où l'on prend le temps dans les cafés et les petites adresses de restauration rapide.",
+ "pourquoi": [
+  "Le Musée d'exposition (Выставочный Музей) permet de commencer la visite par une étape culturelle au cœur de la ville.",
+  "Les mémoriaux forment un parcours cohérent : le monument, le mémorial consacré à Lénine (В.И. Ленин), celui des Défenseurs de la patrie (Защитники отечества) et le BMP-1.",
+  "Le parc (Парк) offre un espace de promenade pour se détendre entre deux visites.",
+  "Les cafés et bars de la ville, comme Айвенго, Аспект ou Орион, donnent une idée du quotidien local.",
+  "La taille modeste de la ville permet de tout voir sans se presser."
+ ],
+ "conseils": [
+  "Les noms de lieux sont en cyrillique : notez-les dans l'alphabet russe pour les montrer à un passant ou à un chauffeur.",
+  "Regroupez les mémoriaux dans un même après-midi, car ils se situent dans une même logique de parcours.",
+  "Vérifiez les horaires d'ouverture du musée sur place avant de vous déplacer, afin de ne pas perdre une demi-journée.",
+  "Pour une pause rapide, les établissements de restauration rapide comme BIV Шаурма, Дёнер ou Smile Pizza sont pratiques entre deux visites.",
+  "Si vous aimez le café, Айвенго et Аспект sont des adresses où s'asseoir plus longtemps.",
+  "Gardez de la souplesse dans votre emploi du temps : la ville se parcourt facilement mais se visite à un rythme tranquille.",
+  "Pour les repas plus posés, le restaurant СушиСелл propose des sushis, à privilégier si vous voulez changer des plats locaux."
+ ],
+ "a_eviter": [
+  "Prévoir une visite du musée en fin de journée sans avoir vérifié ses horaires.",
+  "Ne pas tenir compte du cyrillique : beaucoup de noms de lieux et d'enseignes ne sont lisibles que dans cet alphabet.",
+  "Vouloir enchaîner les lieux sans pause : la ville se visite mieux à un rythme posé.",
+  "Compter uniquement sur la restauration rapide : les cafés et le restaurant offrent des alternatives plus variées."
+ ],
+ "quand_partir": "Consultez les prévisions météo quelques jours avant votre départ, car la plupart des lieux à voir, parc et mémoriaux, se visitent en extérieur. Habillez-vous en fonction de la saison choisie, avec des couches superposées qui se retirent facilement pendant les visites.",
+ "un_jour": [
+  "Matin : visite du Musée d'exposition (Выставочный Музей).",
+  "Midi : pause au café Аспект, puis repas léger au BIV Шаурма ou chez Дёнер.",
+  "Début d'après-midi : parcours des mémoriaux, avec le Mémorial Lénine (В.И. Ленин), le Mémorial des Défenseurs de la patrie (Защитники отечества) et le BMP-1.",
+  "Fin d'après-midi : promenade au Parc (Парк), puis le Monument (Памятник).",
+  "Soir : verre au bar Орион, ou dîner au restaurant СушиСелл."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte du centre avec le Musée d'exposition (Выставочный Музей), le Monument (Памятник) et une pause au café Айвенго.",
+  "Jour 2 : Parcours des mémoriaux, avec le Mémorial Lénine (В.И. Ленин), celui des Défenseurs de la patrie (Защитники отечества) et le BMP-1, suivi d'un déjeuner chez Smile Pizza ou Дёнер.",
+  "Jour 3 : Temps libre au Parc (Парк), dîner au restaurant СушиСелл et dernier verre au bar Орион."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire et de mémoire, qui aiment flâner, observer la vie locale et prendre le temps dans les cafés.",
+ "date": "2026-12-18T22:24:29Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,38 @@
+{
+ "accroche": "Foso est une ville ghanéenne d'environ 20 000 habitants, dont les données disponibles restent peu détaillées. Pour un voyageur qui aime découvrir une ville à petite échelle, elle offre au moins deux adresses où s'arrêter pour manger ou boire.",
+ "pourquoi": [
+  "Avec une population d'environ 20 000 habitants, Foso est une ville à taille humaine, où l'on peut se déplacer sans difficulté.",
+  "Le bar Veromays propose une cuisine africaine, une bonne occasion de goûter la table locale.",
+  "Vero's Drinking Parlour offre une adresse pour un moment détendu en fin de journée.",
+  "Peu de lieux étant recensés, la ville se prête à une découverte lente, en prenant le temps d'échanger avec les habitants."
+ ],
+ "conseils": [
+  "Les seules adresses vérifiées sont Veromays et Vero's Drinking Parlour : commencez par elles, puis demandez sur place d'autres bonnes tables.",
+  "Avant de vous déplacer, confirmez les horaires d'ouverture directement auprès des établissements, ces informations ne figurant pas dans nos sources.",
+  "Renseignez-vous auprès de votre hébergement sur les transports vers Foso et sur les déplacements à l'intérieur de la ville.",
+  "Prévoyez de l'argent liquide pour vos repas et consommations, en vérifiant au préalable si les établissements acceptent les cartes.",
+  "Pour choisir le meilleur moment de la journée à Foso, interrogez les commerçants ou votre hôte : nos sources ne donnent pas d'indications précises.",
+  "Gardez une marge de temps dans votre itinéraire, car les données disponibles sur la ville sont limitées et les imprévus sont plus probables."
+ ],
+ "a_eviter": [
+  "Construire un programme trop chargé : les lieux recensés sont peu nombreux, et vouloir tout voir en une journée serait une erreur.",
+  "Partir sans avoir vérifié les horaires des établissements, ceux-ci pouvant fermer tôt ou ne pas ouvrir chaque jour.",
+  "Compter sur les cartes bancaires sans avoir confirmé leur acceptation sur place.",
+  "Se fier uniquement à ce guide : des informations plus récentes et plus complètes sont à obtenir sur le terrain."
+ ],
+ "quand_partir": "Les normales climatiques de Foso ne figurent pas dans les faits vérifiés dont nous disposons, et nous ne pouvons donc pas recommander une période précise. Avant de réserver, consultez des sources météorologiques fiables pour la région concernée.",
+ "un_jour": [
+  "Matin : prenez le temps de flâner dans la ville à votre rythme, en vous laissant guider par les rencontres.",
+  "Midi : déjeunez à Veromays, bar proposant une cuisine africaine.",
+  "Après-midi : promenez-vous librement et profitez des échanges avec les habitants pour repérer d'autres lieux.",
+  "Fin de journée : prenez un verre à Vero's Drinking Parlour pour clore votre journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : installation, premier tour de la ville à pied et dîner à Veromays pour goûter la cuisine africaine.",
+  "Jour 2 : journée libre pour explorer à votre rythme, en demandant sur place les lieux qui ne figurent pas dans nos sources, puis soirée à Vero's Drinking Parlour.",
+  "Jour 3 : temps calme pour revenir sur les adresses appréciées et prendre le temps de partir sereinement, en ayant vérifié à l'avance vos horaires de transport."
+ ],
+ "pour_qui": "Ce voyageur curieux, qui aime les petites villes peu documentées, les rencontres spontanées et la cuisine locale, et qui accepte de préparer son séjour lui-même.",
+ "date": "2026-12-18T22:59:10Z",
+ "modele": "claude-haiku-5-5"
+}

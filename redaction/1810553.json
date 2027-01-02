@@ -1,0 +1,40 @@
+{
+ "accroche": "Gaogou est une ville chinoise d'environ 56 000 habitants, qui se découvre à pied et à un rythme tranquille. Les informations dont nous disposons portent sur le climat, le coût de la vie et l'organisation du séjour, non sur ses monuments ou ses musées.",
+ "pourquoi": [
+  "Une ville d'environ 56 000 habitants, plus facile à parcourir à pied qu'une grande métropole.",
+  "Un coût de la vie inférieur à celui de la France : le niveau général des prix atteint environ 0,62 fois celui observé en France.",
+  "Des saisons nettement contrastées, avec des hivers frais et secs et des étés chauds et très pluvieux.",
+  "Des intersaisons agréables : en avril-mai et en octobre, les températures maximales moyennes vont de 21,8 à 27,7 °C pour des pluies modérées."
+ ],
+ "conseils": [
+  "Les écarts saisonniers sont importants : les maximales moyennes vont de 5,2 °C en janvier à 31,5 °C en juillet, donc emportez des vêtements adaptés à la saison choisie.",
+  "Juin, juillet et août concentrent les pluies (121, 234 et 179 mm). Un vêtement imperméable et un parapluie sont indispensables à cette période.",
+  "En hiver, les maximales restent autour de 5 à 8 °C de décembre à février : prévoyez des couches chaudes plutôt qu'une seule veste légère.",
+  "Le budget se prépare aisément, les prix étant en moyenne plus bas qu'en France ; gardez tout de même une marge pour les imprévus.",
+  "Les horaires d'ouverture et les modes de paiement ne sont pas détaillés dans nos données : vérifiez-les avant de partir plutôt que de vous fier à des suppositions.",
+  "Téléchargez une carte hors ligne de la ville et une application de traduction avant le départ, car elles restent utiles quand la connexion faiblit.",
+  "Ne surchargez pas votre programme : une ville de cette taille se comprend en flânant d'un quartier à l'autre.",
+  "Si vous voyagez en été, prévoyez un plan B pour les journées pluvieuses, par exemple une demi-journée à l'intérieur ou un déplacement reporté."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans parapluie : juillet et août sont les mois les plus arrosés de l'année.",
+  "Sous-estimer le froid de l'hiver en ne prévoyant que des vêtements légers, les maximales restant proches de 5 à 8 °C.",
+  "Planifier une visite au jour près sans avoir vérifié les horaires sur place, ces informations n'étant pas fiables dans nos données.",
+  "Arriver sans carte hors ligne ni application de traduction, ce qui complique les déplacements et les échanges."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps et l'automne : en avril-mai et en octobre, les maximales moyennes vont de 21,8 à 27,7 °C pour des pluies comprises entre 42 et 72 mm par mois. Juin à août sont chauds, avec des maximales dépassant 30 °C en moyenne, mais très arrosés, juillet atteignant 234 mm. Les hivers, de décembre à février, sont frais et secs, avec des maximales entre 5 et 8 °C.",
+ "un_jour": [
+  "Matin : parcourir à pied les quartiers du centre pour prendre la mesure de la ville et repérer les lieux qui vous attirent.",
+  "Midi : déjeuner dans une adresse choisie sur place, en demandant conseil à la personne qui vous accueille.",
+  "Après-midi : visiter un lieu de votre choix parmi ceux repérés le matin, en vérifiant au préalable ses horaires.",
+  "Fin de journée : passer la soirée dans une rue animée pour observer la vie locale."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis première promenade à pied dans le centre pour repérer les quartiers et les lieux à visiter.",
+  "Jour 2 : exploration approfondie d'un ou deux quartiers, avec pauses déjeuner et temps libre pour s'arrêter là où l'on se sent bien.",
+  "Jour 3 : retour sur un quartier apprécié, achats éventuels et préparation du départ, en gardant un parapluie à portée de main si vous voyagez en juillet ou août."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime découvrir une ville hors des circuits habituels, se déplace volontiers à pied et accepte de préparer lui-même son séjour.",
+ "date": "2026-12-09T11:54:27Z",
+ "modele": "claude-haiku-5-5"
+}

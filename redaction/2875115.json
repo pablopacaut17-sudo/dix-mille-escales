@@ -1,0 +1,39 @@
+{
+ "accroche": "Lüneburg est une ville allemande d'environ 71 000 habitants. Les seules données vérifiées dont nous disposons ne permettent pas de décrire ses lieux, et ce guide se limite donc à ce qui peut être affirmé avec certitude.",
+ "pourquoi": [
+  "Sa taille, d'environ 71 260 habitants, en fait une ville de dimension moyenne, dont le centre peut se parcourir plus facilement qu'une grande métropole.",
+  "Située en Allemagne, elle peut s'intégrer à un séjour plus large dans le pays.",
+  "Les faits disponibles ne décrivent ni son patrimoine ni ses activités : les raisons précises d'y aller sont à vérifier auprès de sources récentes avant le départ."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des lieux que vous souhaitez visiter, car aucune information de ce type n'est disponible dans les données de ce guide.",
+  "À votre arrivée, passez à l'office de tourisme local pour obtenir un plan de la ville et des informations à jour.",
+  "Pour une ville de cette taille, la marche est probablement le moyen le plus simple d'explorer le centre, à confirmer sur place.",
+  "L'allemand est la langue de communication du pays ; quelques formules de politesse de base faciliteront les échanges.",
+  "Consultez le calendrier des événements locaux pour savoir si votre séjour coïncide avec une manifestation.",
+  "Vérifiez les liaisons de transport depuis votre point de départ et leurs horaires avant de réserver.",
+  "Privilégiez les sources datées de l'année en cours, car les informations pratiques changent souvent.",
+  "Prévoyez une marge de temps dans votre programme pour les imprévus."
+ ],
+ "a_eviter": [
+  "Se fier à un programme sans vérifier les horaires d'ouverture sur place.",
+  "Prévoir un itinéraire trop chargé dans une ville que l'on ne connaît pas encore.",
+  "Partir sans consulter de plan ou d'information locale à jour.",
+  "Décider des dates de voyage sans avoir vérifié les conditions climatiques de la période visée."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie : ce guide ne peut donc pas recommander de période précise sur la base de données chiffrées. Consultez les normales publiées par le service météorologique allemand (DWD) avant de fixer vos dates, en comparant plusieurs mois de l'année.",
+ "un_jour": [
+  "Étape 1 : à l'office de tourisme, demander quels lieux sont ouverts le jour choisi.",
+  "Étape 2 : sélectionner deux ou trois lieux parmi ceux recommandés localement, en tenant compte des horaires.",
+  "Étape 3 : explorer le centre à pied, en laissant du temps libre pour les imprévus.",
+  "Étape 4 : terminer la journée par un moment libre, en fonction des services ouverts ce soir-là."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis découverte du centre à pied avec le plan de l'office de tourisme ; les lieux précis restent à confirmer sur place.",
+  "Jour 2 : visite de deux ou trois lieux choisis selon leurs horaires d'ouverture, avec une pause libre au milieu de la journée.",
+  "Jour 3 : temps libre pour revisiter un lieu apprécié, puis départ en tenant compte des horaires de transport vérifiés à l'avance."
+ ],
+ "pour_qui": "Le voyageur autonome, qui aime découvrir une ville de taille moyenne à son rythme et accepte de compléter lui-même les informations pratiques.",
+ "date": "2026-12-18T20:57:48Z",
+ "modele": "claude-haiku-5-5"
+}

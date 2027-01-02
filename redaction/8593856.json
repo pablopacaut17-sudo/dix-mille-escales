@@ -1,0 +1,42 @@
+{
+ "accroche": "Neustadt-Süd est l'un des quartiers de Cologne, sur la rive gauche du Rhin, où l'on peut combiner musées, cuisine allemande et restaurants venus d'ailleurs. Avec une ville qui compte près de 38 000 habitants dans ce quartier, on y circule facilement à pied.",
+ "pourquoi": [
+  "Le quartier concentre une grande variété de musées, du sport à l'art asiatique en passant par le chocolat et la moutarde.",
+  "La cathédrale de Cologne se trouve parmi les lieux à voir de la ville, et elle complète bien une journée de visite des musées.",
+  "L'offre de restauration est très variée : brasseries allemandes, pub irlandais, restaurants italiens, mexicains, japonais ou français.",
+  "Les prix sont proches de ceux de la France, avec un indice d'environ 5 % supérieur selon les données disponibles, ce qui en fait une destination accessible.",
+  "Le quartier se prête à une visite sans programme trop chargé, avec des étapes courtes entre musées et tables."
+ ],
+ "conseils": [
+  "Prévoyez plusieurs musées dans la même journée en choisissant deux ou trois établissements au maximum, sinon la fatigue vous fera perdre le fil.",
+  "Le Musée romain-germanique et la cathédrale se visitent bien ensemble, puisque l'histoire de la ville y est racontée à deux échelles.",
+  "Pour une pause déjeuner typiquement allemande, les brasseries Peters, Brauhaus Johann Schäfer ou Ludwig im Museum offrent une cuisine locale sans sortir du quartier.",
+  "Si vous voulez manger sur le pouce ou à petit budget, Curry 23 et Supasalad proposent des formules simples et rapides.",
+  "Le Cafe Extrablatt convient bien pour une pause café entre deux visites.",
+  "Pour une soirée différente, le Jameson Distillery Pub apporte une ambiance irlandaise au cœur de la ville.",
+  "Les amateurs de cuisine asiatique trouveront Sushi de Lux et Sushiou, tandis que les amateurs de tacos ont le choix entre Los Carnales Taqueria et Cafe Especial.",
+  "Le Pottkind est le restaurant français de la liste, utile si vous souhaitez une cuisine plus familière après quelques jours de cuisine locale."
+ ],
+ "a_eviter": [
+  "Vouloir visiter tous les musées en une seule journée : leur nombre est trop important pour être apprécié correctement dans le même temps.",
+  "Ne choisir que des chaînes de restauration rapide : la ville offre bien mieux, notamment en brasseries et en restaurants de cuisine locale.",
+  "Sous-estimer le froid et la pluie en hiver : janvier et décembre sont les mois les plus frais, avec des températures maximales autour de 4 à 5 °C et des précipitations élevées.",
+  "Partir sans vêtements imperméables en été : août est le mois le plus arrosé de l'année, avec environ 79 mm de pluie en moyenne.",
+  "Tenir pour acquis qu'une visite est possible à tout moment : vérifiez les horaires d'ouverture de chaque musée avant de construire votre journée."
+ ],
+ "quand_partir": "Les mois de mai à septembre offrent les températures les plus agréables, avec des maximales moyennes de 18,7 °C en mai et de 24 à 25 °C en juillet et août. Avril et octobre restent doux, avec environ 15 °C en moyenne, et sont idéaux pour visiter les musées à l'abri de la chaleur. Attention toutefois aux précipitations : elles sont présentes toute l'année, et août est le mois le plus pluvieux.",
+ "un_jour": [
+  "Matin : visite de la cathédrale de Cologne, puis du Musée romain-germanique tout proche pour compléter avec l'histoire de la ville.",
+  "Midi : déjeuner à la brasserie Peters am Hahnentor ou au Brauhaus Johann Schäfer, pour goûter la cuisine allemande.",
+  "Après-midi : visite d'un musée plus thématique, comme le Musée du chocolat ou le Kölner Senfmuseum, selon vos centres d'intérêt.",
+  "Fin de journée : pause au Cafe Extrablatt, puis dîner au Jameson Distillery Pub pour une soirée plus animée."
+ ],
+ "trois_jours": [
+  "jour 1 : cathédrale de Cologne et Musée romain-germanique le matin, déjeuner au Brauhaus Johann Schäfer, puis après-midi au Museum Schnütgen et dîner chez Peters Brauhaus.",
+  "jour 2 : matinée au Musée Ludwig et au Wallraf-Richartz-Museum & Fondation Corboud, déjeuner léger chez Supasalad, puis après-midi au Käthe Kollwitz Museum et soirée au Lokal Alte Feuerwache.",
+  "jour 3 : visite du Deutsches Sport- und Olympiamuseum et du Museum für Ostasiatische Kunst, déjeuner chez Sushi de Lux, puis pause au Musée du chocolat ou au Kölner Senfmuseum avant un dernier dîner à Ristorante Sant' Angelo."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et de cuisine variée, qui apprécient les visites à leur rythme et les soirées en brasserie ou en pub.",
+ "date": "2026-12-09T15:40:30Z",
+ "modele": "claude-haiku-5-5"
+}

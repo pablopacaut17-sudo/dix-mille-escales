@@ -1,0 +1,44 @@
+{
+ "accroche": "Manouba, ville tunisienne d'environ 32 000 habitants, se découvre à un rythme tranquille, entre palais, jardins et cafés de quartier. C'est une escale simple et agréable pour qui aime observer la vie locale.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 32 000 habitants, qui se parcourt sans se presser.",
+  "Une série de parcs et jardins, du Parc Municipal d'Ettadhamen au parc Al Nassim, pour des pauses en plein air.",
+  "Des palais à visiter, dont le Palais Kobbet Ennhas, appelé Château dans nos relevés, et le Palais Ksar Saïd.",
+  "Le Musée National Militaire du Palais al Warda, pour un détour par l'histoire militaire.",
+  "Une vie de café dense : une vingtaine d'adresses de cafés et de restauration rapide sont recensées, entre cafés de quartier et sandwicheries."
+ ],
+ "conseils": [
+  "Les cafés forment le cœur de l'offre locale : prévoyez-en un ou deux comme étapes à part entière de votre journée plutôt que comme simples arrêts.",
+  "Horaires, tarifs et jours de fermeture ne figurent pas dans nos relevés : renseignez-vous sur place avant de vous déplacer, notamment pour les palais et le musée.",
+  "Le Palais Ksar Saïd apparaît deux fois dans nos données, comme musée et comme jardin : vérifiez sur place ce qui est réellement accessible.",
+  "Pour un déjeuner rapide, les sandwicheries et la restauration rapide sont les options les plus simples, avec par exemple Baguette & Baguette pour les burgers.",
+  "Boston Pizza est la seule adresse de pizza recensée, à retenir si vous en cherchez une précisément.",
+  "Plusieurs enseignes portent des noms en arabe, comme celle intitulée « أقوى ملاوي في تونس » : notez le nom en arabe et montrez-le à un passant pour vous orienter.",
+  "Les parcs se prêtent bien à une pause : le Parc Municipal d'Ettadhamen, le Park Cité El Yosr et le jardin du Complexe des Jeunes Cité Ettadhamen sont de bons points de repos.",
+  "Plusieurs lieux portent des noms voisins, comme Ettadhamen et Cité El Yosr : précisez le quartier avant de demander votre chemin.",
+  "Notre liste de cafés contient des doublons, notamment deux entrées « Coffee » : vérifiez le nom et l'emplacement avant de vous y rendre."
+ ],
+ "a_eviter": [
+  "Partir sans avoir confirmé les horaires : aucun horaire n'est connu ici, et les palais comme le musée peuvent être fermés à certains moments.",
+  "Compter uniquement sur les restaurants : la plupart des adresses relevées sont des cafés ou de la restauration rapide.",
+  "Se fier aveuglément à un nom : le Palais Ksar Saïd est référencé à la fois comme musée et comme jardin.",
+  "Chercher une grande offre de restaurants gastronomiques : la liste ne comporte que quelques restaurants, dont un classé en cuisine internationale.",
+  "Confondre les lieux du quartier d'Ettadhamen : plusieurs parcs et jardins portent des noms proches."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés dont nous disposons, et nous ne pouvons donc pas recommander une saison en nous appuyant sur elles. Consultez une source météorologique fiable pour la période envisagée, car le confort des parcs et des pauses en plein air dépendra fortement du temps.",
+ "un_jour": [
+  "Matin : un café dans l'un des cafés de la ville, par exemple le Café pyramid ou Zitouna bardo.",
+  "Matinée : visite du Palais Kobbet Ennhas, appelé Château dans nos relevés.",
+  "Midi : déjeuner rapide chez Baguette & Baguette ou dans une sandwicherie de votre choix.",
+  "Après-midi : promenade au Parc Al Nassim ou au Parc Municipal d'Ettadhamen.",
+  "Fin de journée : visite du Musée National Militaire du Palais al Warda, puis un café au Mosaiqua ou au Le Chateau."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Palais Kobbet Ennhas, visite du Palais Ksar Saïd (musée ou jardin, à confirmer sur place), pause au café La joie.",
+  "jour 2 : visite de l'Hippodrome de Ksar Saïd, puis du Musée National Militaire du Palais al Warda, déjeuner à Boston Pizza.",
+  "jour 3 : promenade au Park Cité El Yosr et au jardin du Complexe des Jeunes Cité Ettadhamen, puis retour au parc al nassim et café au el baghla ou au cafe galool."
+ ],
+ "pour_qui": "Ce voyage convient surtout au voyageur curieux qui aime les cafés de quartier, les jardins et les visites tranquilles, plutôt qu'aux amateurs de grandes tables gastronomiques.",
+ "date": "2026-12-18T22:00:51Z",
+ "modele": "claude-haiku-5-5"
+}

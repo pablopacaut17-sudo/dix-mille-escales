@@ -1,0 +1,42 @@
+{
+ "accroche": "Nukui est une localité japonaise d'environ 20 000 habitants, où l'on peut combiner quelques musées, deux parcs et une grande variété de tables, des chaînes de restauration rapide aux restaurants de tsukemen et de sushis. Les prix y sont un peu plus bas qu'en France, ce qui permet d'enchaîner cafés et repas sans compter.",
+ "pourquoi": [
+  "Une offre muséale concentrée : six lieux culturels et de nature sont recensés, dont plusieurs musées d'art comme le 練馬区立美術館 ou l'ちひろ美術館・東京.",
+  "Deux parcs pour souffler entre deux visites : le 豊玉公園 et le 白鷺ふれあい公園 offrent des espaces de verdure pour une pause tranquille.",
+  "Une cuisine du quotidien accessible : cafés, burgers, sushis, curry japonais, cuisine chinoise et tsukemen figurent parmi les adresses listées.",
+  "Un coût de la vie plus léger qu'en France : l'indice de prix est de 0,847 par rapport à la France, soit environ 15 % de moins.",
+  "Une localité à taille humaine, qui se prête à une visite calme, loin du rythme des grandes métropoles."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer, surtout pour les musées, qui peuvent fermer à des jours précis.",
+  "Prévoyez une demi-journée pour les musées et une autre pour les parcs, en gardant du temps pour un repas entre les deux.",
+  "Pour manger sur le pouce, les enseignes Mos Burger (モスバーガー), McDonald's, Kentucky Fried Chicken, Sushiro (スシロー) et Fresh Ness Burger (フレッシュネスバーガー) sont bien représentées.",
+  "Pour un café, Doutor (ドトールコーヒーショップ) revient cinq fois dans la liste, ce qui laisse penser qu'elle est bien implantée dans la ville ; Starbucks et Tully's (タリーズコーヒー) sont aussi présentes.",
+  "Pour un repas plus posé, le Last boss (tsukemen), le 祥龍房 (cuisine chinoise), le 寿司龍 (sushis) et CoCo壱番屋 (curry japonais) offrent des alternatives aux chaînes.",
+  "Le climat varie beaucoup d'une saison à l'autre : en hiver, les maxima moyens tournent autour de 10 °C, et en été ils dépassent 30 °C, donc adaptez vos vêtements en conséquence.",
+  "Emportez un parapluie en septembre, le mois le plus arrosé des normales (202 mm en moyenne).",
+  "Les informations disponibles ne décrivent pas les transports : renseignez-vous sur les liaisons avant le départ."
+ ],
+ "a_eviter": [
+  "Ne pas vérifier les horaires : un musée fermé le jour de votre visite peut écourter votre programme.",
+  "Venir en plein été sans prévoir la chaleur : en août, la température maximale moyenne atteint 32,6 °C, et juillet n'est guère plus clément avec 31,9 °C.",
+  "Partir en automne sans parapluie : septembre et octobre cumulent en moyenne plus de 140 mm de pluie chacun.",
+  "Limiter ses repas aux chaînes : la liste combine enseignes nationales et quelques restaurants de spécialité, qu'il vaut la peine de tester."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des hivers doux et secs, avec 9,4 °C en janvier pour les maxima moyens et 35 mm de pluie seulement. Juillet et août sont les mois les plus chauds et les plus exigeants pour les visites en extérieur, tandis que les intersaisons, avril et novembre notamment, offrent des températures plus confortables. Mai et septembre sont en revanche les mois les plus pluvieux, avec respectivement 15 et 14 jours de pluie en moyenne.",
+ "un_jour": [
+  "Matin : visite du 練馬区立美術館, puis de l'ちひろ美術館・東京.",
+  "Midi : déjeuner au Last boss pour un tsukemen, ou chez Sushiro ou au 寿司龍 selon l'envie.",
+  "Début d'après-midi : promenade au 豊玉公園 ou au 白鷺ふれあい公園.",
+  "Fin d'après-midi : visite du 光が丘美術館 ou du 唐澤博物館, selon les horaires d'ouverture à vérifier.",
+  "Soir : dîner au 祥龍房 ou chez CoCo壱番屋, puis café chez Doutor ou Starbucks."
+ ],
+ "trois_jours": [
+  "Jour 1 : consacrez la journée aux trois musées d'art, le 練馬区立美術館, l'ちひろ美術館・東京 et le 光が丘美術館, en ménageant des pauses repas entre chaque visite.",
+  "Jour 2 : visitez le 唐澤博物館, puis flânez dans les deux parcs, le 豊玉公園 et le 白鷺ふれあい公園, et testez une enseigne de burgers ou de sushis pour le dîner.",
+  "Jour 3 : journée souple pour revenir sur vos lieux préférés, avec un dernier repas au 寿司龍 ou au The Giant Step et une pause café avant le départ."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux de vie de quartier, amateurs de musées de taille modeste et de repas simples à petit budget.",
+ "date": "2026-12-10T00:09:10Z",
+ "modele": "claude-haiku-5-5"
+}

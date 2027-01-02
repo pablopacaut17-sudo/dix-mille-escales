@@ -1,0 +1,37 @@
+{
+ "accroche": "Chīka est une ville indienne d'environ 39 000 habitants, où l'on peut prendre le temps de flâner dans ses deux parcs. Elle convient à qui préfère découvrir un lieu à son rythme plutôt que de suivre un programme chargé.",
+ "pourquoi": [
+  "Avec environ 39 000 habitants, Chīka est une ville de taille modeste, loin de l'agitation d'une grande métropole.",
+  "Deux espaces verts sont à découvrir : Industrial Area Park et Tau Devi lal Park.",
+  "Le rythme de visite est court et simple, ce qui laisse de la place à l'imprévu."
+ ],
+ "conseils": [
+  "Les informations disponibles sur Chīka sont peu nombreuses : avant de partir, renseignez-vous auprès de sources récentes sur les transports, l'hébergement et les services.",
+  "Vérifiez les horaires d'ouverture des parcs avant de vous déplacer, car ils ne figurent pas dans nos sources.",
+  "Prévoyez une visite à pied de vos deux lieux principaux, en gardant une marge de temps pour les déplacements entre eux.",
+  "Emportez de l'eau et une protection solaire pour les moments passés en plein air.",
+  "Notez le nom exact des parcs en anglais, pour pouvoir le montrer à quelqu'un si vous devez demander votre chemin.",
+  "Demandez toujours la permission avant de photographier des personnes, par simple respect.",
+  "Gardez un peu de monnaie sur vous pour les petites dépenses sur place."
+ ],
+ "a_eviter": [
+  "Préparer un programme chargé : la ville compte peu de lieux listés, mieux vaut laisser du temps libre.",
+  "Vous fier à des informations en ligne non vérifiées pour les horaires et les accès aux parcs.",
+  "Partir sans plan pour rejoindre votre hébergement et revenir au centre à la fin de la journée."
+ ],
+ "quand_partir": "Les normales climatiques de Chīka ne figuraient pas dans les faits fournis, je ne peux donc pas proposer une période précise. Consultez des données météorologiques récentes pour la région avant de fixer vos dates, et adaptez vos visites des parcs aux conditions observées sur place.",
+ "un_jour": [
+  "Matin : commencez par Industrial Area Park pour une première découverte de la ville à votre rythme.",
+  "Midi : faites une pause, puis reprenez votre promenade.",
+  "Après-midi : rejoignez Tau Devi lal Park et prenez le temps de vous y asseoir.",
+  "Fin de journée : revenez à votre point de départ par un chemin différent pour voir la ville autrement."
+ ],
+ "trois_jours": [
+  "jour 1 : visitez Industrial Area Park et Tau Devi lal Park, en vous limitant à une découverte à pied.",
+  "jour 2 : revenez à Industrial Area Park à un autre moment de la journée, pour le voir sous un autre éclairage, puis flânez dans les rues voisines.",
+  "jour 3 : réservez la matinée pour une dernière promenade dans les parcs, et gardez l'après-midi libre pour vos déplacements de retour, avec une marge de temps."
+ ],
+ "pour_qui": "Le voyageur qui aime flâner dans une ville de taille modeste, hors des circuits balisés, et qui accepte de préparer lui-même ses repères pratiques.",
+ "date": "2026-12-18T21:41:31Z",
+ "modele": "claude-haiku-5-5"
+}

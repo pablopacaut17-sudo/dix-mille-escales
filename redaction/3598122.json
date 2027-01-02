@@ -1,0 +1,43 @@
+{
+ "accroche": "Coatepeque, ville guatémaltèque d'environ 105 000 habitants, réunit parcs, galerie d'art, ruines et une réserve naturelle à Las Conchitas. Ce guide s'en tient aux lieux recensés et signale ce qui reste à vérifier sur place.",
+ "pourquoi": [
+  "Une ville de plus de 100 000 habitants, où l'on peut observer la vie urbaine guatémaltèque au quotidien.",
+  "La Casa de Bellas Arte, galerie d'art à découvrir au fil de la journée.",
+  "Les ruines de Santa Ilaria, inscrites parmi les lieux à voir.",
+  "Une série de parcs, dont le Parque Central, le Parque Ecológico et le Parque de los Enamorados.",
+  "La réserve naturelle de Las Conchitas, pour une sortie orientée nature."
+ ],
+ "conseils": [
+  "Les données ne fournissent ni horaires, ni tarifs, ni adresses précises : vérifiez-les sur place ou auprès d'une source locale avant de vous déplacer.",
+  "Le Parque Central de Coatepeque est un point de repère simple pour organiser vos journées.",
+  "Plusieurs entrées de la liste portent des noms de terrains (Terreno de Maíz, Terreno valdío, Terreno de la Usac, Campo de los Mosquitos) : elles ne correspondent pas forcément à des espaces aménagés.",
+  "Le nom « Santa Ilaria » figure dans les données avec une faute de frappe : confirmez l'orthographe et l'accès aux ruines avant de partir.",
+  "Pour un repas régional, La Cabaña de Los Compadres (barbecue, fruits de mer, grill) et ZS sont deux options citées.",
+  "Pour un ceviche, La Nave del Ceviche est mentionnée ; pour un café, Romax's cafe et La mixqueñita.",
+  "Pour un repas rapide, Pollo Campero et Taqueria bacon tacos figurent dans la liste, aux côtés de McDonald's et Domino's Pizza.",
+  "Las Conchitas étant une réserve naturelle, prévoyez un trajet dédié et renseignez-vous sur les conditions de visite."
+ ],
+ "a_eviter": [
+  "Organiser votre journée sans avoir vérifié les horaires d'ouverture, qui ne figurent pas dans les données.",
+  "Supposer que toutes les entrées classées « Parc » sont des espaces verts aménagés, car certaines désignent des terrains.",
+  "Vous fier à l'orthographe des noms de lieux, plusieurs comportant des fautes dans les données.",
+  "Planifier Las Conchitas à la légère, sans préparation sur l'accès et les conditions de visite.",
+  "Compter sur les Antigua Terminal ou area ferrocarril comme étapes touristiques : les données ne disent rien de leur intérêt ni de leur accessibilité."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Coatepeque, je ne peux donc pas recommander une saison à partir de ces données. Consultez un service météorologique national ou une source climatique à jour avant de fixer vos dates, surtout si vous prévoyez de passer du temps en plein air ou à Las Conchitas.",
+ "un_jour": [
+  "Matin : commencer au Parque Central de Coatepeque.",
+  "Fin de matinée : visite de la Casa de Bellas Arte, galerie d'art.",
+  "Déjeuner à La Cabaña de Los Compadres ou chez ZS, cuisine régionale.",
+  "Après-midi : promenade au Parque Ecológico ou au Parque de los Enamorados.",
+  "Fin de journée : pause café à La mixqueñita ou Romax's cafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville. Parque Central, puis Casa de Bellas Arte, déjeuner à La Nave del Ceviche, et café à Romax's cafe en fin de journée.",
+  "Jour 2 : les parcs. Parque Ecológico, Parque de los Enamorados et Parque Infantil, déjeuner chez Pollo Campero, pause à La mixqueñita.",
+  "Jour 3 : patrimoine et nature. Ruines de Santa Ilaria (après vérification de l'accès), puis une sortie à la réserve de Las Conchitas préparée à l'avance, et dîner à La Galera ou FANATICOS."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie urbaine guatémaltèque, qui aime les galeries, les parcs et la cuisine locale, et qui accepte de vérifier sur place les informations pratiques.",
+ "date": "2026-12-18T20:39:25Z",
+ "modele": "claude-haiku-5-5"
+}

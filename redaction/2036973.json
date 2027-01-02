@@ -1,0 +1,42 @@
+{
+ "accroche": "Heihe, ville chinoise d'environ 224 000 habitants, garde la trace de son passé frontalier : monuments russes, musées consacrés à l'histoire de la région et souvenir du traité d'Aigun. Ses lieux se visitent à pied et se mêlent à une vie de café et de rue très animée.",
+ "pourquoi": [
+  "Les monuments dédiés à Mouraviov-Amourski, au traité d'Aigun et à l'évêque Innocent racontent l'histoire de la région de l'Amour, un récit peu connu hors de Chine.",
+  "Les musées se répartissent entre plusieurs thèmes : la maison Kotelnikov, le musée régional de l'histoire locale, le musée des dinosaures et la maison de l'amitié sino-russe.",
+  "Les parcs et places, comme le parc Longbin, le parc Jiangtian ou la place du Siècle, offrent des pauses agréables entre deux visites.",
+  "La ville mêle héritage russe et réalité chinoise : noms en russe et en chinois, églises, cafés et restaurants de cuisine russe, chinoise ou occidentale.",
+  "La liste de lieux est dense sans être écrasante, ce qui permet de la parcourir en quelques jours sans précipitation."
+ ],
+ "conseils": [
+  "Beaucoup de lieux portent un double nom, en russe et en chinois. Notez les deux versions ou montrez les caractères chinois sur votre téléphone pour les demander sur place.",
+  "Certains monuments apparaissent deux fois dans les données, comme le monument à Lénine ou le musée de la Chambre de commerce historique. Ne les comptez pas comme des lieux distincts et vérifiez le nom exact avant de vous déplacer.",
+  "Préparez une application de traduction hors ligne : le chinois et le russe ne sont pas forcément parlés dans les musées et les cafés.",
+  "Les parcs se visitent facilement à pied ou en peu de temps. Gardez-les pour les pauses entre deux musées plutôt que comme but de journée.",
+  "Pour une halte rapide, les cafés sont nombreux : Do.Bro Coffee, Coffee Like, Кофейня №1 ou LINLEE pour le bubble tea.",
+  "Pour un repas plus complet, Romano propose de la cuisine italienne, le restaurant 列娜 mêle poulet, friture et plats russes et asiatiques, et Oslo... le restaurant 奥伦堡 sert de la cuisine russe.",
+  "Le Harat's pub et le bar Гараж sont des options pour le soir.",
+  "Les données ne précisent ni horaires ni tarifs des musées et des restaurants. Renseignez-vous sur place ou auprès de votre hébergement avant de vous rendre dans un lieu."
+ ],
+ "a_eviter": [
+  "Planifier une visite à heure fixe sans avoir vérifié les horaires, qui ne figurent pas dans les données disponibles.",
+  "Confondre les doublons de la liste et perdre du temps à chercher un second monument ou un second musée identique.",
+  "Compter uniquement sur l'anglais : la plupart des indications ici sont en russe ou en chinois.",
+  "Concentrer toutes les visites en une seule journée : la liste de musées et de monuments mérite au moins deux ou trois jours."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Heihe, je ne peux donc pas indiquer de saison précise. Consultez un service météorologique chinois ou un site de référence sur les normales avant de fixer vos dates. Les visites en extérieur (monuments, parcs, places) dépendront directement de la météo de votre séjour.",
+ "un_jour": [
+  "Commencez par la maison Kotelnikov (Дом Котельникова), puis le musée régional de l'histoire locale (Oblastnoi kraevedcheskiy muzei).",
+  "Rendez-vous au monument au traité d'Aigun (Памятник в честь подписания Айгуньского договора), puis au monument à Mouraviov-Amourski et à l'évêque Innocent.",
+  "Déjeunez au café Coffee Like ou au restaurant 列娜, qui propose cuisine chinoise et russe.",
+  "Dans l'après-midi, promenez-vous sur l'allée des fontaines (Аллея фонтанов) puis dans le parc Longbin (龙滨公园).",
+  "Terminez par la place du Siècle (世纪广场) et un dîner au restaurant Romano ou un verre au Harat's pub."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au musée régional de l'histoire locale et à la maison Kotelnikov ; après-midi au musée des dinosaures et à la maison de l'amitié sino-russe ; soirée au bar Гараж.",
+  "Jour 2 : monuments Mouraviov-Amourski, Innocent et traité d'Aigun ; monument au Lénine ; visite du musée de la Chambre de commerce historique ; déjeuner au café LINLEE ; après-midi au parc Jiangtian (江天广场) et au parc du Dragon (龙滨公园).",
+  "Jour 3 : musée Ai Hui d'histoire locale (爱辉历史陈列馆) et centre culturel de Ai Hui ; jardin botanique de la grande île (黑河市大岛植物园) ; parc Heilongjiang (黑龙江公园) ; dîner au restaurant 奥伦堡 avant de partir."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire et de musées, prêts à déchiffrer des noms en russe et en chinois et à flâner entre monuments, parcs et cafés.",
+ "date": "2026-12-18T20:21:05Z",
+ "modele": "claude-haiku-5-5"
+}

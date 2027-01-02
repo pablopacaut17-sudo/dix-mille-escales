@@ -1,0 +1,42 @@
+{
+ "accroche": "Panevėžys, capitale de la Haute Lituanie (Aukštaitija), est une ville à taille humaine où l'on découvre la mémoire du XXe siècle, des musées singuliers et de grands parcs. Ses cafés, pubs et pizzerias offrent une vie locale simple et abordable.",
+ "pourquoi": [
+  "Le musée de la bicyclette A. G. Audickų présente une collection de vélos qui surprendra les passionnés de mécanique et d'histoire des transports.",
+  "La ville conserve les traces de sa riche communauté juive d'avant-guerre, avec un ghetto, une yeshiva et plusieurs mémoriaux qui invitent à une visite recueillie.",
+  "Le Aukštaitijos siaurasis geležinkelis, chemin de fer à voie étroite, offre une parenthèse nostalgique loin des itinéraires habituels.",
+  "Les parcs, comme le Skaistakalnio parkas, le Marijonų parkas ou le Kultūros ir poilsio parkas, permettent de flâner à pied entre deux visites.",
+  "Les prix y sont en moyenne inférieurs d'environ un quart à ceux de la France, ce qui rend le séjour facile à budgéter."
+ ],
+ "conseils": [
+  "Prévoyez de commencer par le Panevėžio kraštotyros muziejus, qui donne un bon aperçu de l'histoire locale avant de visiter les autres sites.",
+  "Pour la mémoire de la Shoah, associez le ghetto juif, le mémorial de la yeshiva et le mémorial aux victimes des répressions soviétiques : ils se rejoignent dans le même récit de la ville.",
+  "Le Pasipriešinimo sovietinei okupacijai ir Sąjudžio muziejus éclaire la période de l'occupation soviétique et le mouvement de contestation qui a suivi ; prenez le temps de le lire en détail.",
+  "Les belvédères du lac Senvagė et de la Nevėžio regykla offrent de belles vues ; ils se prêtent à une pause en fin d'après-midi.",
+  "Le Raktų uosis, arbre remarquable, et le monument au grand-duc Alexandre Jagellon se visitent facilement à pied depuis le centre.",
+  "Dans le centre, le Laisvės aikštės skveras est un bon point de repère pour organiser vos déplacements.",
+  "Pour manger sur le pouce, les enseignes de restauration rapide et les pizzerias sont nombreuses ; pour un moment plus posé, les cafés comme Kavos dėžutė ou Caif Cafe font une bonne halte.",
+  "Les pubs Seklyčia prie uosio et Tauros loftas sont des adresses pratiques pour une soirée, notamment après une journée de visites."
+ ],
+ "a_eviter": [
+  "Ne traitez pas la visite des mémoriaux juifs comme un simple arrêt photo : les lieux rappellent des massacres de 1941 et demandent du recueillement.",
+  "Ne prévoyez pas une visite de la ville sans tenir compte des saisons : l'hiver est très froid et les journées sont courtes en décembre et janvier.",
+  "Ne comptez pas sur une ville touristique structurée : l'offre est modeste, il vaut mieux combiner musées, parcs et cafés plutôt que d'attendre une animation permanente.",
+  "Ne négligez pas la pluie en été : juillet est le mois le plus arrosé, avec près de 95 mm de précipitations en moyenne."
+ ],
+ "quand_partir": "Les normales climatiques montrent des hivers froids, avec des températures maximales proches de -3 °C en janvier. Les mois les plus agréables se situent entre mai et septembre, avec des maximales de 18 à 23 °C en moyenne. Juillet est le mois le plus chaud mais aussi le plus pluvieux, à prévoir avec un imperméable.",
+ "un_jour": [
+  "Matin : visite du Panevėžio kraštotyros muziejus pour situer la ville dans son histoire.",
+  "Midi : déjeuner simple dans un café ou une pizzeria du centre, par exemple Pizza di Napoli ou Charlie pizza.",
+  "Après-midi : parcours mémoriel avec le Žydų getas, le mémorial de la Yeshiva et le monument aux victimes des répressions soviétiques.",
+  "Fin d'après-midi : promenade au Skaistakalnio parkas ou au belvédère du lac Senvagė.",
+  "Soirée : verre au Tauros loftas ou au Seklyčia prie uosio."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Panevėžio kraštotyros muziejus et au musée Mato Grigonio littéraire, déjeuner au Čili Pica, après-midi au Pasipriešinimo sovietinei okupacijai ir Sąjudžio muziejus, soirée dans un pub.",
+  "jour 2 : visite du musée de la bicyclette A. G. Audickų, puis parcours mémoriel (ghetto juif, mémorial de la Yeshiva, mémorial des victimes des répressions soviétiques), après-midi dans les parcs Marijonų et Kniaudiškių.",
+  "jour 3 : promenade en train sur l'Aukštaitijos siaurasis geležinkelis, visite de la cathédrale du Christ-Roi, belvédère de la Nevėžio regykla, dernier repas dans un café comme Caif Cafe."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire et de mémoire, qui apprécient les musées de taille modeste, les promenades urbaines et les budgets maîtrisés.",
+ "date": "2026-12-09T10:10:57Z",
+ "modele": "claude-haiku-5-5"
+}

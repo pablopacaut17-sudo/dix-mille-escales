@@ -1,0 +1,42 @@
+{
+ "accroche": "Novi Pazar, ville serbe d'environ 86 000 habitants, se découvre entre forteresse, monastère et collines qui dominent la ville. Ses cafés et restaurants, des grills aux adresses régionales, offrent une vraie table locale.",
+ "pourquoi": [
+  "La forteresse de Novi Pazar et le site archéologique de Kula motrilja permettent de voir deux témoins différents du passé de la ville.",
+  "Le monastère Đurđevi Stupovi, avec son église et ses sommets alentour, est l'un des sites les plus complets du secteur.",
+  "Plusieurs sommets, dont Borovik et Šutenovačko brdo, complètent le parcours et ouvrent sur les environs.",
+  "Le mémorial de Hadžet invite au recueillement et mérite une place dans l'itinéraire.",
+  "L'offre de restauration est variée, des cafés aux restaurants de cuisine régionale, en passant par les grills et les kebabs."
+ ],
+ "conseils": [
+  "Les noms de nombreux lieux sont écrits en cyrillique : apprenez à les repérer sur les panneaux et les plans pour vous orienter sans difficulté.",
+  "Deux belvédères sont signalés comme inaccessibles : ne franchissez pas la clôture et ne vous engagez pas sur le sentier envahi par la végétation.",
+  "Pour le grill, Šadrvan - roštilj kod Jonuza et Roštilj kod Ensara sont cités comme spécialistes du barbecue.",
+  "Pour la cuisine régionale, Etno restoran Gaziya, Yeni et Žar figurent parmi les adresses à retenir.",
+  "Pour une pause sucrée ou un café, Druga Strana (dessert) et Naš Caffe sont des options simples à rejoindre.",
+  "Pour goûter une cuisine serbe traditionnelle, Kafana „Kod Ljutva” Plavi 5 est indiquée comme restaurant serbe.",
+  "Le jardin d'Ikovo imanje et le centre de loisirs offrent des pauses vertes entre deux visites.",
+  "Les horaires et tarifs ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de partir."
+ ],
+ "a_eviter": [
+  "Franchir la clôture d'un belvédère ou s'engager sur le sentier envahi, signalés comme interdits.",
+  "Partir sans avoir vérifié les horaires d'ouverture des sites, qui ne sont pas connus ici.",
+  "Se limiter à un seul restaurant alors que la ville propose une grande variété d'adresses.",
+  "Ignorer les noms en cyrillique, ce qui complique la lecture des panneaux et des plans."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Novi Pazar, et nous ne pouvons donc pas recommander une saison sur cette base. Avant le départ, consultez les prévisions météo et l'état des sentiers menant aux sommets et aux belvédères.",
+ "un_jour": [
+  "Matin : visite de la forteresse de Novi Pazar, puis du site archéologique Kula motrilja.",
+  "Midi : déjeuner à Etno restoran Gaziya ou à Šadrvan - roštilj kod Jonuza.",
+  "Après-midi : visite du monastère Đurđevi Stupovi, puis promenade au jardin d'Ikovo imanje.",
+  "Fin d'après-midi : pause au café Druga Strana ou Naš Caffe.",
+  "Soirée : dîner à Kafana „Kod Ljutva” Plavi 5 pour goûter la cuisine serbe."
+ ],
+ "trois_jours": [
+  "Jour 1 : forteresse de Novi Pazar, site archéologique Kula motrilja, déjeuner à Etno restoran Gaziya, puis monastère Đurđevi Stupovi et jardin d'Ikovo imanje.",
+  "Jour 2 : ascension des sommets Borovik, Šutenovačko brdo et Đurđevi Stupovi, en respectant l'interdiction de franchir les clôtures et le sentier envahi, puis dîner au Yeni ou au Žar.",
+  "Jour 3 : musée Ras, église des Saints-Apôtres-Pierre-et-Paul, mémorial de Hadžet, forteresse de Šanac, pause au centre de loisirs, et dîner au Kebab House ou à Brocat Restaurant."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine historique et religieux, qui aime marcher, goûter une cuisine locale et prendre le temps dans les cafés.",
+ "date": "2026-12-18T20:48:55Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,42 @@
+{
+ "accroche": "Hythe est une ville de 20 526 habitants où se succèdent parcs, réserves naturelles et lieux de culte anciens, à quelques pas du rivage. Elle convient à qui aime marcher, observer la nature et prendre son temps entre deux cafés.",
+ "pourquoi": [
+  "Les espaces verts y sont nombreux, du parc Ewart Recreation Ground au jardin Solent Green, ce qui permet de passer de l'un à l'autre à pied.",
+  "La réserve naturelle de Hythe Spartina Marsh offre une découverte des milieux de marais, tout comme l'espace naturel protégé de Dibden Bay.",
+  "Plusieurs sites archéologiques de tumulus rappellent une présence humaine ancienne sur ce territoire.",
+  "Le sommet de Hill Top offre un point de vue et une halte agréable pour qui aime les promenades en hauteur.",
+  "Les églises (St. Andrew's Church and Centre, St Johns Hythe, All Saints à Dibden, St Anne) invitent à une visite tranquille du patrimoine local."
+ ],
+ "conseils": [
+  "Commencez la journée par le sommet de Hill Top, puis redescendez vers les espaces verts et le rivage.",
+  "Les tumulus apparaissent plusieurs fois dans la liste des sites : prévoyez de les chercher sur une carte avant de partir, car les faits ne précisent pas leur emplacement exact.",
+  "Pour les marais et les réserves, prévoyez des chaussures adaptées et vérifiez le chemin d'accès à l'avance.",
+  "Les cafés se concentrent autour de The Coffee House, Black Wax Coffee and Records, Howley Coffee Co. et Costa, pratiques pour une pause entre deux visites.",
+  "Pour un repas sur le pouce, Marina Fish Bar et Chip 'N Tails proposent du fish and chips, tandis que Rocco's Pizza et Domino's servent des pizzas.",
+  "Pour un repas plus posé, The Thai Corner Restaurant, La Vista (italien) et Forest Spice sont parmi les adresses de restaurant citées.",
+  "Les pubs The Heath Hotel, The Forest Home, Seashells et The Lord Nelson constituent une option pour le soir.",
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer, notamment pour les sites et les restaurants."
+ ],
+ "a_eviter": [
+  "Partir sans carte : plusieurs lieux sont des espaces ouverts ou naturels dont l'accès n'est pas détaillé ici.",
+  "Compter sur des horaires précis sans les vérifier, ces informations n'étant pas disponibles.",
+  "Traiter les réserves naturelles comme de simples parcs : ce sont des espaces protégés, à visiter avec égards.",
+  "Penser que chaque entrée de tumulus désigne un site distinct sans vérification, la liste contenant des doublons."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent pas de normales climatiques pour Hythe, et il n'est donc pas possible de recommander une saison précise à partir de ces données. Consultez des sources météorologiques récentes avant de fixer vos dates, surtout si vous prévoyez des marches sur les hauteurs ou dans les marais.",
+ "un_jour": [
+  "Matin : montée au sommet de Hill Top pour le point de vue.",
+  "Fin de matinée : découverte des tumulus, puis passage par le parc Ewart Recreation Ground.",
+  "Midi : déjeuner à The Thai Corner Restaurant ou chez Marina Fish Bar.",
+  "Après-midi : promenade au jardin Solent Green, puis visite de la réserve Hythe Spartina Marsh Nature Reserve.",
+  "Fin de journée : verre au pub The Lord Nelson ou au Heath Hotel."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre et des parcs (Ewart Recreation Ground, Shore Road Recreation Ground, Langdown Lawn Open Space), avec un déjeuner à La Vista et une pause à The Coffee House.",
+  "Jour 2 : journée nature avec la réserve Hythe Spartina Marsh Nature Reserve, l'espace protégé de Dibden Bay et le jardin Solent Green, puis dîner à Forest Spice.",
+  "Jour 3 : visite du patrimoine avec les églises St. Andrew's, St Johns Hythe, All Saints à Dibden et St Anne, la montée à Hill Top et les sites archéologiques de tumulus, avant un dernier repas à The Forest Home."
+ ],
+ "pour_qui": "Hythe plaira surtout aux voyageurs calmes et curieux de nature et de patrimoine, qui aiment marcher, observer les paysages et découvrir une petite ville à leur rythme.",
+ "date": "2026-12-18T22:56:01Z",
+ "modele": "claude-haiku-5-5"
+}

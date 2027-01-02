@@ -1,0 +1,40 @@
+{
+ "accroche": "Ban Laongam est une ville laotienne d'environ 21 300 habitants, dont le rythme se lit surtout au fil des saisons. Les données disponibles sont limitées, mais le climat et le niveau des prix offrent déjà de bons repères pour préparer un séjour.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec environ 21 300 habitants, qui se découvre à pied et à votre rythme.",
+  "Un niveau de prix nettement inférieur à celui de la France, avec un indice de 0,29 par rapport à la France.",
+  "Une saison sèche bien marquée de décembre à mars, avec moins de 35 mm de pluie par mois, propice aux déplacements à pied.",
+  "Des températures maximales élevées toute l'année, entre 27,9 °C et 34,9 °C en moyenne, qui invitent à organiser ses journées autrement."
+ ],
+ "conseils": [
+  "Les normales climatiques donnent une tendance générale : vérifiez les conditions du jour auprès d'une source locale avant de sortir.",
+  "De décembre à mars, les pluies sont faibles, c'est la période la plus agréable pour marcher en ville.",
+  "De juin à octobre, les précipitations deviennent abondantes, avec un pic de 250 mm en août : prévoyez un imperméable léger et des chaussures qui sèchent vite.",
+  "De mars à mai, les maximales dépassent 32 °C : privilégiez les sorties tôt le matin ou en fin de journée.",
+  "Avec un indice de prix à 0,29 fois celui de la France, le budget quotidien devrait être contenu, mais les données ne donnent aucun tarif précis : renseignez-vous sur place.",
+  "Le Laongam Restaurant est la seule adresse de restauration référencée dans les données disponibles ; vérifiez ses horaires avant de vous y rendre, car ils ne sont pas connus ici.",
+  "Les informations pratiques (hébergement, transports, horaires des services) ne figurent pas dans les données disponibles : consultez des sources récentes avant de partir.",
+  "Pendant la saison des pluies, gardez une marge dans votre planning, car les déplacements peuvent être ralentis."
+ ],
+ "a_eviter": [
+  "Programmer des sorties en plein après-midi de mars à mai, quand les maximales dépassent 32 °C.",
+  "Négliger la saison des pluies de juin à octobre, avec des cumuls mensuels supérieurs à 130 mm et jusqu'à 250 mm en août.",
+  "Partir sans vérifier les horaires et les conditions d'accès, qui ne sont pas renseignés dans les données disponibles.",
+  "Se fier uniquement à l'indice de prix pour établir son budget : il ne remplace pas des tarifs réels."
+ ],
+ "quand_partir": "Les mois les plus favorables vont de décembre à mars, avec des précipitations mensuelles comprises entre 6 et 32 mm environ. Les températures maximales restent toutefois élevées, de 28,7 °C à 34,4 °C selon les mois, ce qui impose de sortir tôt le matin. La saison des pluies, de juin à octobre, atteint son pic en août avec 250 mm.",
+ "un_jour": [
+  "Matin : promenade à pied dans la ville, tôt, avant que la chaleur ne s'installe.",
+  "Midi : déjeuner au Laongam Restaurant, seule adresse de restauration référencée dans les données.",
+  "Après-midi : pause au calme pendant les heures les plus chaudes.",
+  "Fin de journée : reprise des visites extérieures lorsque la température baisse, puis retour en ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis première découverte à pied du centre en fin de journée. Repas au Laongam Restaurant.",
+  "Jour 2 : journée libre pour explorer la ville à votre rythme, en commençant tôt le matin ; prévoyez une marge pour les horaires des services sur place.",
+  "Jour 3 : matinée consacrée aux derniers repérages ou aux achats, puis départ. Si le séjour tombe entre juin et octobre, gardez un créneau souple en cas de pluie."
+ ],
+ "pour_qui": "Ce voyageur curieux et autonome, qui aime découvrir une ville de taille moyenne à son propre rythme et s'organiser sur place, avec un budget contenu.",
+ "date": "2026-12-09T23:23:01Z",
+ "modele": "claude-haiku-5-5"
+}

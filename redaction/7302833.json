@@ -1,0 +1,44 @@
+{
+ "accroche": "Gajuwaka se découvre surtout à pied et à table, entre cantines locales et quelques enseignes plus connues. Le Lanka Grounds, un parc, offre une pause au calme au milieu de la ville.",
+ "pourquoi": [
+  "Une cuisine de quartier bien représentée, avec des adresses comme Guntur Mess, Anna Canteen ou Saanvi Millet Tiffins.",
+  "Un niveau de prix nettement inférieur à la France : l'indice est de 0,299 par rapport à la France.",
+  "Le Lanka Grounds, un parc où prendre une pause loin de la rue.",
+  "Une période agréable de décembre à mars, avec des températures maximales entre 26 et 32 °C et peu de pluie.",
+  "Peu de lieux touristiques répertoriés, ce qui invite à flâner et à observer le quotidien local."
+ ],
+ "conseils": [
+  "Les fiches disponibles sont peu cohérentes : la description parle d'un village, mais la population indiquée est de 258 944 habitants. Renseignez-vous sur place pour savoir précisément ce que vous visitez.",
+  "Pour les repas locaux, privilégiez les cantines et petites adresses comme Anna Canteen, Eaters Stop ou Girija Parlour plutôt que les chaînes.",
+  "Hotel Arina figure deux fois dans les données, avec une carte très variée (cuisine régionale, indienne, chinoise, italienne, japonaise, etc.) : c'est une option pratique si le groupe ne s'accorde pas sur le menu.",
+  "Pour un café ou un thé, Tatibellam Coffee est la seule adresse café répertoriée.",
+  "Pour le tandoori, Friends Tandoori Point est une option listée.",
+  "Le Lanka Grounds est le seul parc répertorié : prévoyez la visite en fin de matinée ou en fin d'après-midi, plutôt qu'au cœur de la chaleur.",
+  "Avec un indice de prix à 0,299, les repas et courses coûtent bien moins cher qu'en France, ce qui permet de tester plusieurs adresses.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : demandez-les directement aux établissements avant de vous déplacer.",
+  "Entre juin et octobre, prévoyez un imperméable ou un parapluie, la saison des pluies étant bien installée."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies : de juin à octobre, les cumuls mensuels vont de 170 à 224 mm.",
+  "Marcher ou visiter le Lanka Grounds en milieu de journée en avril et mai, quand les maximales atteignent environ 33 °C.",
+  "Se fier à une seule fiche Hotel Arina pour choisir son repas : la même enseigne apparaît sous deux intitulés différents.",
+  "Ne manger que dans les chaînes internationales (KFC, Burger King, McDonald's, Domino's) : les adresses locales donnent une image plus fidèle de la ville.",
+  "Partir sans vérifier les horaires : aucun horaire n'est fourni dans les données disponibles."
+ ],
+ "quand_partir": "Les mois les plus confortables vont de décembre à mars : les maximales restent entre 26 et 32 °C et les pluies sont faibles, de 5 à 22 mm selon les mois. Avril et mai sont plus chauds, avec des maximales autour de 33 °C, et la pluie augmente nettement en mai (72 mm). La saison humide court de juin à octobre, avec des cumuls mensuels entre 170 et 224 mm.",
+ "un_jour": [
+  "Matin : commencez par un café ou un thé à Tatibellam Coffee, la seule adresse café répertoriée.",
+  "Fin de matinée : promenade au Lanka Grounds, avant que la chaleur ne monte.",
+  "Midi : déjeuner à Guntur Mess ou à Anna Canteen, deux adresses de restauration locale de la liste.",
+  "Après-midi : pause sucrée ou glacée à Hotel Arina, dont les données mentionnent aussi les glaces.",
+  "Soir : dîner au Friends Tandoori Point, pour une cuisine tandoori."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Lanka Grounds, déjeuner à Anna Canteen, dîner à Hotel Arina pour goûter à sa cuisine régionale et indienne.",
+  "jour 2 : café à Tatibellam Coffee le matin, repas dans les cantines Girija Parlour ou Saanvi Millet Tiffins, après-midi libre pour marcher dans le quartier, dîner à Ammamma Manavaralu's Kitchen.",
+  "jour 3 : repas simples à Eaters Stop ou au Venkata Sai Food Court, pizza ou burgers chez Domino's, Pizza Mania ou McDonald's selon l'envie, puis une dernière pause au Lanka Grounds avant le départ."
+ ],
+ "pour_qui": "Le voyageur curieux de cuisine locale, qui aime flâner hors des circuits touristiques et se repérer sans grands repères.",
+ "date": "2026-12-19T02:47:06Z",
+ "modele": "claude-haiku-5-5"
+}

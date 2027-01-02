@@ -1,0 +1,42 @@
+{
+ "accroche": "Vertou est une ville de 22 921 habitants où parcs, églises et anciennes demeures se succèdent sans effort. Elle se découvre au rythme d'une promenade, avec quelques tables soignées pour finir la journée.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux : la Base de loisir du Loiry, l'Espace Vert de la Picherie et le Parc de la Sèvre offrent de quoi marcher et respirer.",
+  "Le patrimoine religieux est riche, avec trois églises à visiter : Notre-Dame-des-Victoires, Sainte-Famille et Saint-Martin.",
+  "Les amateurs d'architecture trouveront deux châteaux, la Villa de la Bastière et le Château du Coing, ainsi que le Moulin du Chêne, une tour.",
+  "La ville propose une grande variété de tables, de la pizzeria italienne au bar à tapas, en passant par la crêperie et le restaurant indien.",
+  "Le lieu de mémoire dédié à Robert Mankel offre un temps de recueillement à intégrer à votre parcours."
+ ],
+ "conseils": [
+  "Commencez par le Parc de la Sèvre ou la Base de loisir du Loiry si vous voulez marcher longuement avant de visiter les édifices du centre.",
+  "Prévoyez une visite des trois églises dans la même demi-journée, elles sont réparties dans la ville et se parcourent facilement à pied ou en voiture.",
+  "Pour un déjeuner rapide sur le pouce, les enseignes de restauration rapide sont nombreuses, mais réservez un restaurant de cuisine française ou grillée pour le dîner.",
+  "Le Biniou propose des crêpes, une bonne option si vous cherchez une pause légère entre deux visites.",
+  "Le Monte Cristo et Da Peppe sont deux adresses italiennes à comparer selon l'envie : pizza d'un côté, pâtes de l'autre si vous voulez varier.",
+  "Pour un verre en fin de journée, Bières Et Chopes propose des tapas, un format convivial pour partager.",
+  "Les faits dont nous disposons ne mentionnent ni horaires ni tarifs : vérifiez-les directement auprès de chaque lieu avant de vous déplacer.",
+  "Le nom Subway figure deux fois dans notre liste : confirmez l'adresse exacte de l'établissement que vous choisirez."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir de visite à l'intérieur des églises ou des châteaux sans vérifier au préalable leurs conditions d'accès, qui ne figurent pas dans nos données.",
+  "Ne pas consacrer toute sa journée aux seuls fast-foods : la ville offre des tables plus variées qui méritent qu'on s'y arrête.",
+  "Ne pas se fier uniquement à cette liste pour organiser son trajet : certains lieux, comme les parcs, peuvent être plus faciles d'accès à pied ou en voiture selon votre point de départ.",
+  "Ne pas réserver un dîner sans vérifier l'horaire d'ouverture de l'établissement choisi."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Vertou, et nous ne pouvons donc pas recommander une saison en nous appuyant sur elles. Consultez les prévisions locales avant votre départ, car le choix entre parcs et visites intérieures dépendra fortement de la météo du jour.",
+ "un_jour": [
+  "Matinée : promenade à la Base de loisir du Loiry, puis à l'Espace Vert de la Picherie.",
+  "Midi : déjeuner au Biniou pour une crêpe, ou dans un restaurant de cuisine française comme L'écluse.",
+  "Début d'après-midi : visite de l'église Saint-Martin, puis de l'église Sainte-Famille.",
+  "Fin d'après-midi : découverte du Moulin du Chêne et de la Villa de la Bastière.",
+  "Soirée : dîner au Monte Cristo ou à Da Peppe, selon votre envie de pizza ou de pâtes."
+ ],
+ "trois_jours": [
+  "jour 1 : Matinée au Parc de la Sèvre, déjeuner au Biniou, puis visite de l'église Notre-Dame-des-Victoires et de l'église Sainte-Famille. Dîner au Monte Cristo.",
+  "jour 2 : Promenade à la Base de loisir du Loiry et à l'Espace Vert de la Picherie. Après-midi au Château du Coing et à la Villa de la Bastière, avec un détour par le Moulin du Chêne. Dîner au Memphis pour une cuisine américaine.",
+  "jour 3 : Matinée consacrée à l'église Saint-Martin et au lieu de mémoire dédié à Robert Mankel. Déjeuner à La Boucherie pour des grillades, puis verre à Bières Et Chopes en fin de journée."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment marcher dans les parcs, visiter les églises et les châteaux, et prendre le temps de dîner dans des restaurants variés.",
+ "date": "2026-12-18T22:40:49Z",
+ "modele": "claude-haiku-5-5"
+}

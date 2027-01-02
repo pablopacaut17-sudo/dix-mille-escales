@@ -1,0 +1,43 @@
+{
+ "accroche": "Malingshan, petite ville chinoise d'environ 52 700 habitants, réunit sommets, grottes, cascades et vestiges anciens dans un cadre de collines et de forêt. Elle se découvre à pied, au fil de sentiers et de sites peu fréquentés.",
+ "pourquoi": [
+  "Les sommets 奶奶山, 虎山, 五华顶 et 峰山 offrent des montées variées, à faire tôt le matin ou en fin de journée.",
+  "Les grottes sont nombreuses : 藏兵洞 (entrées est et ouest), 螃蟹仙洞 et 蛇仙洞 donnent un aperçu du paysage souterrain local.",
+  "Les vallées et cascades, comme 大龙瀑, 九龙涧 et 蛤蟆仙洞（彩虹瀑布）, rendent la randonnée plus agréable en été.",
+  "Les sites historiques, dont les ruines de 泉潮律院遗址 et de 小徐庄遗址 et le 宿北大战纪念碑, ajoutent une dimension culturelle à la visite.",
+  "Les prix sont modérés : le niveau général est d'environ 0,62 fois celui de la France."
+ ],
+ "conseils": [
+  "Les noms des lieux ne sont fournis qu'en chinois. Notez les caractères (奶奶山, 藏兵洞, 大龙瀑…) pour les montrer à un chauffeur ou à un habitant.",
+  "Pour les grottes, prenez une lampe frontale ou une lampe de poche et des chaussures qui tiennent bien sur un sol humide.",
+  "Les sommets 峰山 et 峰山公园 portent le même nom : vous pouvez les combiner dans une même demi-journée.",
+  "Le 游船码头 est un bon point de départ pour une pause calme au bord de l'eau ; prévoyez-y un créneau dans votre journée.",
+  "Pour un repas traditionnel, essayez le restaurant 窑湾船菜 ; pour un repas rapide, 德克士 est une option simple.",
+  "Pour une boisson fraîche ou un thé au lait, le café 沪上阿姨 est pratique entre deux visites.",
+  "La 马陵山茶文化博览园 permet de découvrir la culture du thé, un complément agréable à une randonnée.",
+  "Le 三仙文化园 est un parc à associer aux sites historiques si vous préférez les visites tranquilles."
+ ],
+ "a_eviter": [
+  "Venir en juillet, mois le plus pluvieux avec environ 230 mm de précipitations, rend les sentiers et les grottes glissants.",
+  "Partir en hiver sans vêtements chauds : les températures maximales de décembre et janvier tournent autour de 5 à 7 °C.",
+  "Se lancer dans les grottes sans éclairage suffisant.",
+  "Compter sur des explications ou des panneaux en français ou en anglais : préparez vos caractères chinois à l'avance.",
+  "Enchaîner les sommets sous le soleil de midi en été, alors que les maximales dépassent 30 °C de juin à août."
+ ],
+ "quand_partir": "Avril-mai et septembre-octobre offrent les conditions les plus favorables, avec des maximales entre 22 et 28 °C et des pluies modérées (45 et 71 mm en avril et mai, 40 mm en octobre). Juin à août sont chauds, avec des maximales autour de 31 °C et des pluies fortes, surtout en juillet. Les mois d'hiver sont frais, avec des maximales de 5 à 9 °C en décembre-février.",
+ "un_jour": [
+  "Matin : montée au 奶奶山 (sommet) tôt, avant la chaleur.",
+  "Fin de matinée : visite de la grotte 藏兵洞（东洞口）.",
+  "Midi : déjeuner au restaurant 窑湾船菜.",
+  "Après-midi : découverte de la cascade 大龙瀑 et de la 马陵山茶文化博览园.",
+  "Fin de journée : pause au café 沪上阿姨."
+ ],
+ "trois_jours": [
+  "Jour 1 : montée des sommets 奶奶山, 虎山 et 五华顶, en commençant tôt pour profiter de la fraîcheur du matin.",
+  "Jour 2 : vallées et eaux avec 大龙沟, 九龙涧, 大龙瀑, 蛤蟆仙洞（彩虹瀑布）, puis une pause au 游船码头.",
+  "Jour 3 : histoire et culture avec les ruines de 泉潮律院遗址 et 小徐庄遗址, le 宿北大战纪念碑, le 三仙文化园 et la 马陵山茶文化博览园."
+ ],
+ "pour_qui": "Ce voyage convient surtout aux randonneurs curieux de nature et d'histoire locale, qui apprécient les grottes, les cascades et les visites tranquilles hors des circuits touristiques classiques.",
+ "date": "2026-12-09T12:13:28Z",
+ "modele": "claude-haiku-5-5"
+}

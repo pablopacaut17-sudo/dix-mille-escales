@@ -1,0 +1,41 @@
+{
+ "accroche": "Bieńczyce, dont les lieux listés se concentrent autour de Nowa Huta et de Cracovie, mêle églises, musées d'aviation et de mémoire, parcs et cafés de quartier. Une ville qui se découvre à pied, au rythme des petites rues et des adresses locales.",
+ "pourquoi": [
+  "Les nombreuses églises recensées, du style moderne au style plus classique, permettent de comprendre la vie religieuse du quartier.",
+  "Le Musée de l'Aviation polonaise et le Lotniczy Park Kulturowy réunissent plusieurs appareils, dont le Jakowlew Jak-40, des PZL-Mielec TS-11 Iskra et un Mil Mi-8PS.",
+  "Le Podziemna Nowa Huta et le Fort 49 « Krzesławice » offrent des visites plus inhabituelles, entre histoire souterraine et patrimoine militaire.",
+  "Le Park Zalew Nowohucki et le Park Kieszonkowy - Ogród Relaksacyjny donnent des pauses nature bienvenues entre deux visites.",
+  "La variété des adresses pour manger, des cafés aux restaurants polonais, italiens, japonais ou népalais, permet de composer des repas très différents."
+ ],
+ "conseils": [
+  "Commencez par le Podziemna Nowa Huta, qui se visite en complément d'une matinée consacrée aux églises voisines.",
+  "Pour un trajet ludique, le Symulator tramwaju vaut le détour si vous aimez les expériences interactives.",
+  "Le Kraków Arcade Museum est un musée de jeux vidéo interactif, idéal avec des enfants ou des adolescents.",
+  "Pour un déjeuner typiquement local, le Bar Mleczny Szkolny propose une cuisine régionale à prix modestes.",
+  "Le PrzeKawka est adapté à une pause café, avec pâtisseries, sandwichs et petit-déjeuner.",
+  "Les glaciers Good Lood et LodyLody sont pratiques pour une pause sucrée entre deux visites.",
+  "Pour un repas plus soigné, Stylowa et Pod Złotym Liściem proposent une cuisine polonaise en restaurant.",
+  "Les horaires et jours d'ouverture ne figurent pas dans les éléments disponibles : vérifiez-les avant de vous déplacer, notamment pour les églises et les sites militaires."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir de temps suffisant pour les églises : elles sont nombreuses et la plupart méritent un arrêt sans précipitation.",
+  "Ne pas vérifier les horaires à l'avance pour les musées, le Fort 49 et le Schron pod budynkiem, dont les conditions d'accès ne sont pas détaillées ici.",
+  "Ne pas enchaîner tous les sites militaires et aéronautiques dans la même journée, au risque de saturer la visite.",
+  "Ne pas négliger les parcs pour les pauses : ils sont placés entre les visites et offrent un bon contraste avec les espaces intérieurs."
+ ],
+ "quand_partir": "Les éléments fournis ne comportent pas de normales climatiques, ce champ ne peut donc pas être documenté ici. Consultez une source météorologique fiable avant le départ, car une partie importante des visites (parcs, forts, lieux extérieurs) dépend nettement de la météo.",
+ "un_jour": [
+  "Matin : visite de la Bazylika Wniebowzięcia Najświętszej Maryi Panny i Świętego Wacława, puis de l'église Kościół pw. Najświętszej Maryi Panny Królowej Polski.",
+  "Midi : déjeuner au Bar Mleczny Szkolny pour une cuisine régionale.",
+  "Après-midi : Podziemna Nowa Huta, puis promenade au Park Zalew Nowohucki.",
+  "Fin d'après-midi : pause au PrzeKawka ou au Coffee Spot Palarnia Kawy Ja-Wa."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des églises du quartier, avec la Bazylika Wniebowzięcia Najświętszej Maryi Panny i Świętego Wacława, le Kościół pw. Matki Boskiej Częstochowskiej et le Kościół pw. Świętego Maksymiliana Marii Kolbego, suivie d'un dîner à Pod Złotym Liściem.",
+  "Jour 2 : visite du Musée de l'Aviation polonaise et du Lotniczy Park Kulturowy, puis du Park Kieszonkowy - Ogród Relaksacyjny, avec un déjeuner à Ginza Sushi ou Thulo Tirsana.",
+  "Jour 3 : Podziemna Nowa Huta, Fort 49 « Krzesławice » et Schron pod budynkiem, complétés par le Kraków Arcade Museum ou le Symulator tramwaju selon les envies, avec une pause glace chez LodyLody."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire, de patrimoine religieux et militaire, ainsi qu'aux amateurs d'aviation, qui apprécieront de circuler à pied entre sites et adresses locales.",
+ "date": "2026-12-18T21:33:50Z",
+ "modele": "claude-haiku-5-5"
+}

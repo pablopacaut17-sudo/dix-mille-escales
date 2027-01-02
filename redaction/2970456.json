@@ -1,0 +1,43 @@
+{
+ "accroche": "Vaulx-en-Velin, commune de l'Est lyonnais dont les habitants se nomment les Vaudais, se découvre à pied entre parcs, lieux de mémoire et une tour d'escalade hors normes. Une halte sans artifice, où l'histoire du village affleure sous les quartiers modernes.",
+ "pourquoi": [
+  "Une histoire longue, depuis les traces de présence humaine du Bronze final jusqu'à la première mention écrite de 1225 dans le cartulaire de Lyon.",
+  "La tour Patrick Berhault, avec ses 48 mètres, est le plus haut mur d'escalade artificiel extérieur de France.",
+  "L'ancienne usine Tase, inscrite au patrimoine du XXe siècle puis classée monument historique, témoigne du passé industriel de la commune.",
+  "Un réseau de parcs, squares et belvédères, du Mamelon au belvédère de la centrale hydroélectrique de Cusset.",
+  "Une cuisine variée, des pizzerias aux tables arméniennes, libanaises, tunisiennes et turques."
+ ],
+ "conseils": [
+  "Commencez par l'ancien village et l'église Notre-Dame-de-l'Assomption, construite en 1842 pour remplacer une église très délabrée : c'est le meilleur point de départ pour comprendre la commune.",
+  "Le château médiéval de Vaulx et le menhir de Montaberlet ou de Pierre-Fitte se visitent bien dans la même matinée ; renseignez-vous sur place pour les conditions d'accès, les horaires n'étant pas précisés ici.",
+  "Le planétarium, ouvert à tous les publics, accueille 150 personnes à la fois : renseignez-vous à l'avance sur les séances. EbulliScience, salle de découvertes scientifiques, est une bonne solution si le temps se gâte.",
+  "Les lieux de mémoire sont nombreux et méritent qu'on prenne le temps de lire les inscriptions, notamment autour du Monument à Missak Manouchian et du Square Manouchian.",
+  "Le Mémorial du génocide arménien se trouve à Décines-Charpieu, commune voisine ; il se combine naturellement avec un déjeuner au restaurant ARA, de cuisine arménienne.",
+  "Pour une pause entre deux visites, les parcs municipaux Elsa Triolet et François Mitterrand, ou le Jardin de la Paix et des Libertés, offrent des espaces calmes.",
+  "Les prix sont indiqués au niveau de la moyenne française (indice 1,0), sans surcoût particulier à anticiper.",
+  "Plusieurs adresses portent le nom de La Soie (Ninkasi, Fabioli Presto) : c'est une option pratique si vous cherchez une table sans longue recherche."
+ ],
+ "a_eviter": [
+  "Venir en attendant un centre-ville touristique : Vaulx-en-Velin est une commune de banlieue, et ses curiosités sont dispersées, ce qui suppose de prévoir des trajets.",
+  "Traverser les lieux de mémoire en vitesse : ils sont nombreux et leur sens se lit dans le détail des inscriptions.",
+  "Négliger la météo : octobre et novembre sont parmi les mois les plus arrosés, avec des jours de pluie fréquents. Gardez une option couverte, comme EbulliScience.",
+  "Arriver au planétarium sans vérifier les créneaux : sa capacité est limitée à 150 personnes.",
+  "Compter sur des horaires d'ouverture pour tous les sites : ce guide ne les mentionne pas, vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois les plus doux sont avril et mai, avec des maximales de 16,4 °C puis 20,8 °C, et septembre (23,2 °C), qui reste agréable avant l'automne pluvieux. Juillet et août sont les plus chauds, autour de 28 °C ; août est le mois le plus sec, avec 48 mm de pluie sur 6 jours. Janvier et décembre, avec des maximales voisines de 7 °C, sont les mois les plus frais.",
+ "un_jour": [
+  "Matin : l'église Notre-Dame-de-l'Assomption et le centre de l'ancien village.",
+  "Matinée : le menhir de Montaberlet ou de Pierre-Fitte, puis le château médiéval de Vaulx.",
+  "Midi : déjeuner au restaurant ARA (cuisine arménienne) ou à La perle du Liban (libanaise et grecque).",
+  "Après-midi : le Parc Municipal Elsa Triolet, puis le Mamelon pour le point de vue.",
+  "Fin de journée : la tour Patrick Berhault, à admirer depuis le pied du mur."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et patrimoine. Église Notre-Dame-de-l'Assomption, menhir de Montaberlet ou de Pierre-Fitte, château médiéval de Vaulx, puis l'ancienne usine Tase.",
+  "Jour 2 : mémoire et sciences. Monument à Missak Manouchian, Square Manouchian, Mémorial Hélène et Victor Basch, Monument des droits de l'homme, puis EbulliScience et le planétarium, selon leurs horaires.",
+  "Jour 3 : nature et cuisine. Parc de la Commune de Paris, Jardin des Mille Couleurs, belvédère de la centrale hydroélectrique de Cusset, tour Patrick Berhault, et dîner au restaurant Tataouine (tunisien) ou Istanbul (turc)."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, de mémoire ou de sciences, qui préfère découvrir une banlieue lyonnaise à pied plutôt qu'une ville-musée.",
+ "date": "2026-12-09T15:46:00Z",
+ "modele": "claude-haiku-5-5"
+}

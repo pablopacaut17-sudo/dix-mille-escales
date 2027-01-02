@@ -1,0 +1,28 @@
+{
+ "accroche": "Wandsbek est une localité d'Allemagne d'environ 411 422 habitants, mais les faits fournis ne décrivent ni son caractère ni ses lieux. Ce qui suit reste donc volontairement limité à ce qui est vérifiable.",
+ "pourquoi": [
+  "Les faits fournis ne contiennent aucun élément sur les attraits de la ville, donc aucune raison d'y aller ne peut être justifiée à partir de ces seules données.",
+  "Une recherche complémentaire (monuments, musées, quartiers, transports) est nécessaire avant de proposer un itinéraire fiable."
+ ],
+ "conseils": [
+  "Vérifiez le statut administratif exact de Wandsbek avant de réserver, car ce nom peut désigner une commune ou un arrondissement selon le contexte.",
+  "Contrôlez le chiffre de population auprès d'une source officielle allemande, les données fournies n'étant pas datées.",
+  "Consultez les horaires et les tarifs directement auprès des établissements ou des offices de transport sur place, les faits ne comportant aucun prix ni horaire."
+ ],
+ "a_eviter": [
+  "Se fier à un programme de visite sans l'avoir vérifié, faute de lieux identifiés dans les faits.",
+  "Planifier un déplacement sans avoir confirmé la localisation précise de la ville."
+ ],
+ "quand_partir": "Les faits fournis ne comportent aucune normale climatique, il n'est donc pas possible de recommander une saison. Consultez les données météorologiques officielles d'Allemagne du Nord avant de fixer vos dates.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu : aucun programme d'une journée ne peut être proposé en toute rigueur."
+ ],
+ "trois_jours": [
+  "jour 1 : aucun lieu n'étant cité dans les faits, le programme ne peut pas être rédigé.",
+  "jour 2 : même limite, les données disponibles ne permettent pas de proposer d'étapes.",
+  "jour 3 : même limite, à compléter avec des informations vérifiées."
+ ],
+ "pour_qui": "Les faits fournis ne permettent pas de déterminer le type de voyageur qui apprécierait le plus Wandsbek.",
+ "date": "2026-12-18T20:13:05Z",
+ "modele": "claude-haiku-5-5"
+}

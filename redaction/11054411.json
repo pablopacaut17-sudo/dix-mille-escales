@@ -1,0 +1,41 @@
+{
+ "accroche": "Bandar Sunway, ville fondée en 1988 et peuplée d'environ 200 000 habitants, se parcourt surtout à travers ses nombreux parcs, ses lieux de culte et ses cafés. C'est une étape tranquille et accessible, où l'on mange bien à petit prix.",
+ "pourquoi": [
+  "La ville compte une grande variété d'espaces verts, du Central Park aux parcs des quartiers USJ, pour des promenades à votre rythme.",
+  "Le patrimoine religieux y est représenté par plusieurs lieux de culte, dont la Masjid Al-Falah, la Masjid Nurul Ehsan et le Sri Sithi Vinayagar Temple.",
+  "La scène culinaire est riche et abordable, entre restaurants chinois, japonais, indiens et malaisiens, et cafés comme Tealive ou Richiamo Coffee.",
+  "Le niveau des prix est estimé à environ 0,41 fois celui de la France, ce qui rend les repas et les sorties particulièrement accessibles.",
+  "Les sites à vocation ludique, comme le Nickelodeon Lost Lagoon, le Water Park ou le Wildlife Park, s'adressent bien à un voyage en famille."
+ ],
+ "conseils": [
+  "Organisez vos visites par quartier plutôt que par lieu isolé : les parcs USJ, Bandar Kinrara et Subang se regroupent facilement et évitent les allers-retours inutiles.",
+  "Prévoyez un parapluie ou un imperméable toute l'année, car les pluies sont fréquentes, surtout de novembre à décembre.",
+  "Commencez les promenades en parc tôt le matin ou en fin d'après-midi, quand la chaleur, proche de 31 à 32 °C en moyenne, est moins pesante.",
+  "Pour une pause café, Tealive, Richiamo Coffee, Unfold Cafe ou Batter Be Belle Cake Shop à USJ 7 sont de bonnes options pour se poser.",
+  "Le Chicken Rice Shop et Old Fatt Kee permettent de goûter à une cuisine simple et populaire, idéale pour un déjeuner rapide.",
+  "Pour un dîner plus étoffé, Madam Kwan's NU Empire, Fujisawa Izakaya ou Noodle Mansion by Slow offrent des cartes variées.",
+  "Gardez un peu de temps pour le Core Design Gallery, qui se glisse bien entre deux visites de parcs.",
+  "Renseignez-vous sur les horaires de visite des lieux de culte avant de partir, et adoptez une tenue couvrante et respectueuse pour y entrer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte plusieurs dizaines de lieux, dispersés entre parcs, sites et quartiers.",
+  "Planifier vos sorties en pleine saison des pluies sans solution de repli, en particulier en novembre et décembre, les mois les plus arrosés.",
+  "Compter uniquement sur les parcs en milieu de journée, lorsque la chaleur est la plus forte.",
+  "Négliger la diversité culinaire en ne mangeant que dans les grandes chaînes, alors que les adresses locales sont nombreuses."
+ ],
+ "quand_partir": "Les mois les plus secs sont juillet (135 mm de pluie sur 17 jours) et février (156 mm sur 20 jours), qui sont donc les plus favorables aux sorties en plein air. Les températures maximales restent quasiment stables toute l'année, entre 30 et 32 °C. Décembre (402 mm) et novembre (354 mm) sont les mois les plus pluvieux.",
+ "un_jour": [
+  "Matinée au Central Park, puis un moment de détente à la Reflexology Zone at The Central Park.",
+  "Déjeuner au Chicken Rice Shop ou à Old Fatt Kee, en fonction de votre envie de plats simples ou de nouilles.",
+  "Après-midi au Core Design Gallery, puis une visite de la Masjid Al-Falah.",
+  "Pause café ou dessert à Batter Be Belle Cake Shop USJ 7, avant de terminer par un dîner à Madam Kwan's NU Empire."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourez les espaces verts, du Central Park au Sterling Park, puis les parcs USJ 1, USJ 4 et USJ 9, en alternant pauses café chez Tealive ou Richiamo Coffee.",
+  "Jour 2 : visitez les lieux de culte, la Masjid Nurul Ehsan, la Masjid Al-Falah et le Sri Sithi Vinayagar Temple, puis découvrez le Laman Comanwel et le Koridor Sejarah (musée), avant un dîner à Fujisawa Izakaya ou Noodle Mansion by Slow.",
+  "Jour 3 : consacrez la journée aux sites à vocation ludique, comme le Nickelodeon Lost Lagoon, le Water Park ou le Wildlife Park, puis rejoignez le Bukit Permatang Kumbang et le Grow Subang si le temps le permet, et terminez par une glace chez Baskin-Robbins."
+ ],
+ "pour_qui": "Ce sera un choix idéal pour les familles, qui trouveront plusieurs parcs et sites ludiques, ainsi que pour les amateurs de cafés, de cuisine asiatique variée et de promenades tranquilles.",
+ "date": "2026-12-19T03:02:24Z",
+ "modele": "claude-haiku-5-5"
+}

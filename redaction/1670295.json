@@ -1,0 +1,43 @@
+{
+ "accroche": "Budai est une petite ville taïwanaise d'un peu moins de 20 000 habitants, où le littoral, les marais salants et des sites étonnants se succèdent à un rythme tranquille. On y flâne entre parcs au bord de l'eau, restaurants de fruits de mer et cafés à bubble tea.",
+ "pourquoi": [
+  "Les marais salants et la montagne de sel (洲南鹽場, 布袋鹽山) offrent un paysage peu courant pour une ville de cette taille.",
+  "Le littoral est jalonné de parcs, du 海濱公園 au 布袋海景公園, qui invitent à une promenade lente au bord de l'eau.",
+  "L'église aux talons hauts (高跟鞋教堂) et le monument 貞愛親王殿下御上陸紀念之碑 donnent à la visite une dimension architecturale et historique singulière.",
+  "Les amateurs de fruits de mer trouvent plusieurs restaurants spécialisés, dont 黑皮海鮮餐廳, 尚品海鮮餐廳 et 龍彬海鮮餐廳.",
+  "La ville compte de nombreux cafés à bubble tea, idéaux pour une pause entre deux visites."
+ ],
+ "conseils": [
+  "Les sites sont répartis sur un territoire assez étendu : prévoyez un moyen de transport pour enchaîner les visites sans vous épuiser.",
+  "Les restaurants de fruits de mer sont nombreux, comme 阿秋海產, 康德海產 ou 龍彬海鮮餐廳 ; comparez leurs cartes avant de choisir.",
+  "Pour le petit-déjeuner, plusieurs adresses sont à votre disposition, dont 誼檳早餐店, 美而美早餐店 et 快樂堡早餐.",
+  "Les noms de lieux et de restaurants ne figurent qu'en chinois dans nos données : notez-les ou photographiez-les pour les montrer à un chauffeur ou à un serveur.",
+  "Les horaires d'ouverture ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer, surtout pour les sites et les lieux de culte.",
+  "Les cafés à bubble tea sont nombreux, comme 茶的魔手, 鮮茶道 ou 咕嚕咕嚕紅茶幫 : alternez-les avec les restaurants pour varier vos pauses.",
+  "Pour un dîner plus simple, 有志麵食館 propose des nouilles et 天然尚好石鍋 de la cuisine en pot chaud.",
+  "Les parcs en bord de mer s'apprécient mieux en fin de journée, mais pensez à vérifier leurs horaires avant de partir."
+ ],
+ "a_eviter": [
+  "Concentrer toute la visite sur le littoral en oubliant l'intérieur de la ville, avec des lieux comme le 茂林山公園 ou le 舊內田里民中心.",
+  "Partir sans vérifier les horaires des sites et des restaurants, qui ne figurent pas dans nos données.",
+  "Ne compter que sur les cafés : les restaurants de fruits de mer et les adresses de petit-déjeuner méritent aussi votre temps.",
+  "Se déplacer sans noter les noms en chinois des lieux, ce qui complique les échanges sur place.",
+  "Planifier une sortie en bord de mer sans se renseigner sur la météo du jour."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits qui nous ont été fournis, et nous ne pouvons donc pas recommander de période précise. Consultez une source météorologique fiable pour la saison de votre voyage avant de fixer vos dates, en particulier si vous prévoyez des visites en plein air.",
+ "un_jour": [
+  "Petit-déjeuner au 誼檳早餐店 ou au 早安美芝城.",
+  "Matinée dans les marais : 洲南鹽場, puis 布袋鹽山.",
+  "Déjeuner de fruits de mer au 龍彬海鮮餐廳 ou au 康德海產.",
+  "Après-midi au 高跟鞋教堂, puis promenade au 布袋海景公園.",
+  "Fin de journée au 布袋嘉應廟, avec une pause au 茶的魔手."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au 布袋溼地生態園區, puis 洲南鹽場 et 布袋鹽山 dans l'après-midi, avec un dîner au 天然尚好石鍋.",
+  "Jour 2 : visite du 白水湖壽島 (belvédère), du 壽島 et du site de la 海豚（竹編裝置藝術）, suivie d'une promenade au 海濱公園 et d'un dîner au 有志麵食館.",
+  "Jour 3 : découverte de l'église aux talons hauts (高跟鞋教堂), du 貞愛親王殿下御上陸紀念之碑 et du 布袋嘉應廟, puis des parcs 風華再現水環境公園二期, 子良紀念公園 et 東港山公園, avec déjeuner au 尚品海鮮餐廳 et pause au 鮮茶道."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux qui aime flâner au bord de l'eau, découvrir des sites atypiques et goûter une cuisine locale axée sur les fruits de mer, au rythme d'une petite ville.",
+ "date": "2026-12-18T23:05:58Z",
+ "modele": "claude-haiku-5-5"
+}

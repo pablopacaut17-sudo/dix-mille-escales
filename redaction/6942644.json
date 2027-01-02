@@ -1,0 +1,42 @@
+{
+ "accroche": "Hull, au Canada, rassemble musées, galeries et une vie de cafés assez dense pour occuper plusieurs journées sans se presser. Ses lieux se visitent facilement à pied, et l'on y mange aussi bien le matin qu'en fin de journée.",
+ "pourquoi": [
+  "Le Musée canadien de la guerre et le Musée de la Banque du Canada offrent deux visites très différentes dans une même ville.",
+  "Les galeries (Galerie d'art d'Ottawa, Musée des beaux-arts du Canada, Galerie 101) permettent de composer une après-midi culturelle sans longs déplacements.",
+  "La Monnaie royale canadienne et Laurier House ajoutent des sites à voir qui complètent les musées.",
+  "La diversité de la restauration, des cafés aux tables indiennes, coréennes ou régionales, rend les repas variés.",
+  "Avec un peu plus de 63 000 habitants, la ville reste à taille humaine, facile à parcourir."
+ ],
+ "conseils": [
+  "Commencez la journée par un petit-déjeuner: The SconeWitch, Cora ou Drip House Cafe sont des bons points de départ selon votre envie.",
+  "Regroupez vos visites de musées et galeries par secteur pour éviter les allers-retours inutiles.",
+  "Pour un repas rapide entre deux visites, O-Frango et Chungchun répondent à ce besoin.",
+  "Si vous cherchez une cuisine plus locale, Joey (cuisine régionale) figure parmi les adresses de la liste.",
+  "Pour une pause sucrée ou glacée, The Merry Dairy et Happy Potato Café sont à considérer.",
+  "Les cafés de la liste sont nombreux, dont plusieurs enseignes connues comme Starbucks, Second Cup ou Tim Hortons: si vous préférez une adresse indépendante, Bridgehead, Ideal Coffee ou Art House Café sont des options.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer, car les faits disponibles ne les précisent pas.",
+  "Gardez une marge de temps pour chaque musée, surtout si vous souhaitez lire les expositions en détail."
+ ],
+ "a_eviter": [
+  "Planifier une seule journée pour tout voir: la liste de lieux est assez longue pour justifier plusieurs jours.",
+  "Supposer que tous les établissements de restauration sont ouverts aux mêmes heures sans vérification préalable.",
+  "Choisir un repas au hasard sans consulter la liste: les styles vont de la restauration rapide à la cuisine indienne ou coréenne, et le choix dépend de votre envie.",
+  "Ignorer les musées en hiver ou en été sans vérifier leurs horaires de saison, qui ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "Les données dont je dispose ne contiennent pas de normales climatiques pour Hull, je ne peux donc pas recommander une saison précise en me fondant sur elles. Pour choisir vos dates, consultez les données météo officielles de la région et vérifiez les horaires des lieux que vous souhaitez visiter.",
+ "un_jour": [
+  "Matin : petit-déjeuner au The SconeWitch ou chez Cora.",
+  "Late morning : visite du Musée canadien de la guerre, puis du Musée de la Banque du Canada.",
+  "Midi : déjeuner rapide chez O-Frango ou Chungchun, ou plus posé chez Joey.",
+  "Après-midi : Galerie d'art d'Ottawa ou Musée des beaux-arts du Canada, puis Laurier House.",
+  "Fin de journée : pause glacée au The Merry Dairy."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner au Drip House Cafe, puis visite du Musée canadien de la guerre et du Musée de la Banque du Canada, et dîner chez Joey.",
+  "Jour 2 : matinée à la Galerie d'art d'Ottawa et au Musée des beaux-arts du Canada, déjeuner chez Dosa King, après-midi à la Galerie 101 et au Bytown Museum.",
+  "Jour 3 : visite de la Monnaie royale canadienne et de Laurier House, déjeuner chez Chungchun, et pause finale au Happy Potato Café avant de repartir."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux amateurs de musées et de galeries qui aiment alterner visites culturelles et pauses dans les cafés.",
+ "date": "2026-12-18T21:04:24Z",
+ "modele": "claude-haiku-5-5"
+}

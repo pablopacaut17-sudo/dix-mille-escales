@@ -1,0 +1,41 @@
+{
+ "accroche": "Maatmeur est une ville tunisienne d'un peu moins de 19 000 habitants, où l'on peut flâner entre parcs, monuments et cafés. Elle se découvre à pied, au rythme de la vie locale.",
+ "pourquoi": [
+  "Les parcs de la ville, dont le Parc Sidi Amer (منتزه سيدي عامر) et le Parc de la place Bdira (ساحة بديرة), offrent des espaces de détente au cœur de la localité.",
+  "Le Château de Meriem (Chateau de Meriem) et le monument du carrefour des cygnes aux Sahlin (مفترق البجعات بالساحلين) donnent des points de repère faciles à rejoindre à pied.",
+  "Le monument à la Terre (تمثال الكرة الأرضية), présenté comme mémorial, ajoute une étape courte et accessible.",
+  "La ville compte une grande variété de cafés, de la pâtisserie aux établissements de quartier, pour une pause entre deux visites.",
+  "Les options de restauration vont de la restauration rapide (kaskrout lablabi, tacos, kebab) à des tables tunisiennes et européennes, ce qui permet de manger à petit prix comme à table."
+ ],
+ "conseils": [
+  "Les faits disponibles ne donnent ni adresses précises ni horaires : renseignez-vous sur place ou auprès de votre hébergement avant de vous déplacer.",
+  "Plusieurs établissements figurent deux fois dans les références, comme Houda : vérifiez le bon lieu avant de vous y rendre.",
+  "Pour le déjeuner, le Kaskrout Lablabi chez Aferkouch est une option de restauration rapide, idéale si vous voulez manger vite entre deux visites.",
+  "Gardez les cafés comme points de repère : les Café La Fontaine, Café La Rosa, Havana Café et Café Tunis sont des étapes simples à intégrer dans une promenade.",
+  "Si vous cherchez un repas tunisien, la table Houda est la seule référence explicitement classée comme tunisienne et européenne dans les faits.",
+  "Les trajets se font aisément à pied entre les parcs, le château et le monument, mais prévoyez un déplacement pour les sites éloignés du centre.",
+  "Le Parc Sidi Amer et la place Bdira se prêtent bien à une pause en fin de journée, quand la ville est plus animée.",
+  "Pour varier les repas, alternez les cafés et les restaurants : la liste propose pizzas, sandwichs et burgers en plus des plats traditionnels."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir vérifié les horaires d'ouverture des parcs, du château et des restaurants, qui ne figurent pas dans les données.",
+  "Ne pas se fier aux doublons de la liste de restaurants et de cafés sans contrôle, car certains noms apparaissent plusieurs fois.",
+  "Ne pas organiser sa visite autour d'un calendrier fixe sans information fiable sur les événements locaux, qui ne sont pas renseignés.",
+  "Ne pas compter uniquement sur les restaurants rapides : la ville propose aussi des tables plus posées, à réserver ou à vérifier avant la visite."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Maatmeur, il n'est donc pas possible de recommander une saison en se fondant sur eux. Consultez des données météorologiques fiables avant de fixer vos dates, en particulier si vous souhaitez passer du temps dans les parcs.",
+ "un_jour": [
+  "Commencez par le Parc Sidi Amer (منتزه سيدي عامر) pour une promenade tranquille.",
+  "Poursuivez vers le monument du carrefour des cygnes aux Sahlin (مفترق البجعات بالساحلين), puis le monument à la Terre (تمثال الكرة الأرضية).",
+  "Prenez un café au Café La Fontaine ou au Havana Café, avant de rejoindre la place Bdira (ساحة بديرة) pour une pause dans un autre parc.",
+  "Visitez le Château de Meriem (Chateau de Meriem) pour clore la journée, puis dînez à la table Houda ou au Restaurant Flamant Rose."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre avec le Parc Sidi Amer, le parc de la place Bdira et un café de votre choix, comme le Café Tunis ou le Café La Rosa.",
+  "Jour 2 : visite des monuments, le carrefour des cygnes aux Sahlin et le monument à la Terre, suivie du Château de Meriem, puis un repas au Kaskrout Lablabi chez Aferkouch.",
+  "Jour 3 : temps libre pour tester les cafés et restaurants restants, comme Cafe shat'a, Bdira-food ou le Restaurant Flamant Rose, selon vos envies."
+ ],
+ "pour_qui": "Ce guide conviendra surtout aux voyageurs curieux qui aiment flâner à pied entre parcs, monuments et cafés, et qui préfèrent découvrir une ville tunisienne à leur rythme.",
+ "date": "2026-12-18T23:07:54Z",
+ "modele": "claude-haiku-5-5"
+}

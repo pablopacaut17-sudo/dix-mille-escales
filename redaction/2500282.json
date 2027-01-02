@@ -1,0 +1,37 @@
+{
+ "accroche": "Djamaa est une petite ville algérienne d'environ 35 000 habitants, loin des grands circuits touristiques. Les informations disponibles sont limitées, mais elles suffisent à composer une escale simple, autour d'un parc et de quelques cafés.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 34 920 habitants, où l'on peut découvrir la vie locale sans foule.",
+  "Un parc, « placete », figure parmi les lieux à voir, pour une pause en plein air.",
+  "Des cafés où s'arrêter, dont Abdelkader Abassi, qui sert du thé, et Cyber Tiger."
+ ],
+ "conseils": [
+  "Le parc « placete » est le seul lieu de visite recensé : intégrez-le à votre itinéraire plutôt que de prévoir une journée entière autour de lui.",
+  "Au café Abdelkader Abassi, on sert du thé : c'est une bonne occasion de faire une pause et de discuter avec les habitants.",
+  "Les horaires, les jours d'ouverture et les tarifs ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Les adresses précises ne sont pas fournies : demandez votre chemin aux habitants, qui sauront vous orienter.",
+  "Le nom du parc est mentionné de façon générique dans nos sources : renseignez-vous localement pour le désigner exactement.",
+  "Le Cyber Tiger est un café : prévoyez-le comme étape de détente entre deux visites.",
+  "Notre liste de lieux n'est pas exhaustive : n'hésitez pas à demander aux habitants les endroits qu'ils fréquentent."
+ ],
+ "a_eviter": [
+  "Ne pas compter sur une liste riche de sites : les données ne recensent qu'un seul lieu de visite.",
+  "Ne pas supposer les horaires d'ouverture des cafés ou du parc : ils ne sont pas renseignés.",
+  "Ne pas planifier un long séjour sur la seule base de ce guide : les informations sont trop limitées pour occuper plusieurs jours."
+ ],
+ "quand_partir": "Les normales climatiques n'ont pas été fournies pour Djamaa, nous ne pouvons donc pas recommander de période précise. Renseignez-vous sur les conditions météo locales avant de partir, afin d'adapter votre programme en plein air.",
+ "un_jour": [
+  "Commencer la visite par le parc « placete », seul lieu de visite recensé.",
+  "Faire une pause thé au café Abdelkader Abassi.",
+  "Flâner ensuite dans la ville à pied, à votre rythme, en demandant votre chemin aux habitants.",
+  "Terminer l'après-midi par une pause au Cyber Tiger."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du parc « placete », puis pause thé au café Abdelkader Abassi.",
+  "jour 2 : balade à pied dans la ville, avec une halte au Cyber Tiger pour se reposer.",
+  "jour 3 : journée libre pour découvrir d'autres lieux, que les habitants pourront vous indiquer, la liste de nos sources étant incomplète."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux, qui aime les escales tranquilles, les pauses café et la découverte de petites villes hors des circuits habituels.",
+ "date": "2026-12-18T21:51:33Z",
+ "modele": "claude-haiku-5-5"
+}

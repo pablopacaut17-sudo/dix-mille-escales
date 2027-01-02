@@ -1,0 +1,41 @@
+{
+ "accroche": "Batu Anam est une petite ville malaisienne d'environ 22 000 habitants, où la chaleur reste stable toute l'année et où la vie se découvre à pied, au rythme des habitants. Les informations sur la ville sont rares, ce qui invite à flâner et à demander conseil sur place.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 22 000 habitants, loin de l'agitation des grandes agglomérations.",
+  "Un coût de la vie nettement inférieur à celui de la France, avec un niveau de prix d'environ 41 % de celui de l'Hexagone.",
+  "Des températures maximales stables, comprises entre 28 °C et 30 °C environ tout au long de l'année.",
+  "Une adresse gourmande à découvrir : le restaurant Kampung Paya Lang Rojak."
+ ],
+ "conseils": [
+  "Les données disponibles sur la ville sont peu nombreuses : vérifiez les horaires, l'adresse et l'accessibilité de chaque lieu auprès de sources récentes avant de vous déplacer.",
+  "Prévoyez des vêtements légers et respirants, les températures maximales ne descendant guère sous 28 °C.",
+  "Gardez un parapluie ou un imperméable léger dans votre sac, car les pluies sont abondantes presque toute l'année.",
+  "Avec un niveau de prix d'environ 41 % de celui de la France, votre budget se répartit confortablement, mais comparez tout de même les tarifs avant de payer.",
+  "Renseignez-vous sur les moyens de transport disponibles avant d'arriver, les informations en votre possession n'en détaillant pas les options.",
+  "Dans une ville de cette taille, demander son chemin ou une recommandation à un habitant reste souvent la meilleure source d'information.",
+  "Protégez-vous du soleil en milieu de journée, la chaleur étant constante toute l'année.",
+  "Ménagez des plages de temps libre dans votre programme pour absorber les averses et les imprévus."
+ ],
+ "a_eviter": [
+  "Venir en espérant une offre touristique dense : les éléments connus ne décrivent qu'un seul lieu précis.",
+  "Partir sans parapluie en novembre ou décembre, les mois les plus pluvieux de l'année.",
+  "Se fier à une adresse sans la vérifier, les informations sur les lieux devant être confirmées sur place.",
+  "Sous-estimer la chaleur de l'après-midi, les maximales tournant autour de 29 à 30 °C une bonne partie de l'année.",
+  "Organiser une journée trop chargée sans marge : la pluie peut rapidement modifier vos projets."
+ ],
+ "quand_partir": "Février est le mois le moins arrosé, avec environ 104 mm de pluie en moyenne, suivi de janvier (154 mm) et de mars (159 mm). Octobre, novembre et décembre sont les mois les plus pluvieux, avec jusqu'à 260 mm en novembre. Les températures maximales varient peu, de 28,5 °C en décembre à 30,3 °C en avril, de sorte que le choix de la période se fera surtout en fonction de la pluie.",
+ "un_jour": [
+  "Matin : commencez tôt, avant que la chaleur ne s'installe, et partez à pied à la découverte des rues de la ville.",
+  "Midi : déjeunez au restaurant Kampung Paya Lang Rojak.",
+  "Après-midi : poursuivez votre balade en surveillant le ciel, les averses étant fréquentes à cette période de l'année.",
+  "Fin de journée : prenez le temps de discuter avec les habitants pour obtenir d'autres adresses et recommandations."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, puis première balade à pied pour prendre la mesure de la ville et de son rythme.",
+  "Jour 2 : matinée de flânerie dans les rues, déjeuner au restaurant Kampung Paya Lang Rojak, après-midi libre pour un repos à l'abri de la chaleur ou d'une averse.",
+  "Jour 3 : journée consacrée aux rencontres avec les habitants, en sollicitant leurs conseils sur les lieux à découvrir, avant le départ."
+ ],
+ "pour_qui": "Ce voyageur curieux, à l'aise avec l'imprévu, qui recherche une immersion dans la vie quotidienne d'une petite ville malaisienne plutôt qu'une liste de sites à cocher.",
+ "date": "2026-12-09T23:07:54Z",
+ "modele": "claude-haiku-5-5"
+}

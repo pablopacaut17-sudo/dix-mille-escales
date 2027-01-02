@@ -1,0 +1,40 @@
+{
+ "accroche": "Khenchela, ville algérienne d'environ 114 000 habitants, se découvre surtout à travers ses deux musées et sa vie de café. Ce guide s'en tient aux adresses vérifiées et ne décrit que ce qui est documenté.",
+ "pourquoi": [
+  "Deux musées permettent d'approcher l'histoire locale : le Musée des moudjahidines et le Musée public national frères martyrs Bouaziz.",
+  "Le café tient une place importante dans la ville, avec une vingtaine d'adresses recensées, du café simple au sandwich ou au poisson.",
+  "Les options de restauration sont variées, des burgers de King Burger aux fruits de mer et grillades recensés dans la restauration rapide.",
+  "Khenchela est une ville de taille moyenne, d'environ 114 000 habitants, qui se visite à un rythme posé."
+ ],
+ "conseils": [
+  "Les horaires des deux musées ne figurent pas dans les données disponibles : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Ce guide ne donne aucune adresse précise : notez les noms exacts des établissements pour vous repérer localement.",
+  "Le Café ilyas boughgal combine poisson, sandwichs, crêpes, bagels et pancakes, ce qui en fait une adresse pratique pour un repas léger.",
+  "Le Café el klasicou propose poisson, glaces, fish and chips et gâteaux, utile pour une pause plus gourmande en fin de journée.",
+  "King Burger est l'option la plus directe si vous cherchez un repas rapide entre deux visites.",
+  "Plusieurs adresses ne sont répertoriées que comme cafés, sans autre précision : demandez sur place ce qui y est servi.",
+  "Les moyens de paiement acceptés ne sont pas précisés ici : renseignez-vous avant de commander.",
+  "Prévoyez de confirmer les jours de fermeture des établissements, qui ne figurent pas non plus dans ces données."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires des musées, puisqu'aucun horaire n'est fourni ici.",
+  "Compter sur une adresse précise sans la confirmer localement, faute d'adresses détaillées dans les données.",
+  "Se limiter aux cafés alors que la liste inclut aussi de la restauration rapide et des plats de poisson ou de grillades.",
+  "Ignorer la météo avant le départ, car aucune donnée climatique n'est disponible pour la ville."
+ ],
+ "quand_partir": "Les données disponibles ne contiennent aucune normale climatique pour Khenchela, il n'est donc pas possible de recommander une saison en s'appuyant sur des chiffres. Consultez avant le départ des relevés météorologiques récents pour la ville, puis choisissez des dates qui vous conviennent.",
+ "un_jour": [
+  "Matin : visite du Musée des moudjahidines.",
+  "Déjeuner au Café ilyas boughgal, où l'on trouve poisson, sandwichs et crêpes.",
+  "Après-midi : visite du Musée public national frères martyrs Bouaziz, dont vous aurez vérifié les horaires à l'avance.",
+  "Fin de journée : pause au Café el klasicou pour une glace ou un gâteau."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Musée des moudjahidines, puis déjeuner au Café ilyas boughgal.",
+  "Jour 2 : visite du Musée public national frères martyrs Bouaziz, suivie d'une pause au Café el klasicou, et d'un repas rapide chez King Burger si l'envie vous en prend.",
+  "Jour 3 : journée libre pour explorer d'autres cafés de la liste, comme le Café Khaled ou le Café Ibrahim, selon vos envies."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de vie de quartier, qui apprécie les pauses café et prend le temps de se renseigner sur place.",
+ "date": "2026-12-18T20:37:17Z",
+ "modele": "claude-haiku-5-5"
+}

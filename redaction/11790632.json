@@ -1,0 +1,41 @@
+{
+ "accroche": "Bunkyo est un arrondissement peuplé d'environ 240 000 habitants, où les saisons se distinguent nettement, des hivers frais aux étés chauds et humides. Le niveau des prix y est inférieur d'environ 15 % à celui de la France, ce qui laisse de la marge dans le budget.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec une vie de quartier réelle plutôt qu'un décor pensé pour les visiteurs.",
+  "Des écarts de température marqués d'une saison à l'autre, qui permettent de choisir son moment selon ce qu'on recherche : fraîcheur ou chaleur.",
+  "Un coût de la vie nettement plus bas qu'en France, selon l'indice de prix fourni, qui facilite les séjours longs.",
+  "Des printemps et des automnes relativement doux, avec des mois de mai et de novembre à la pluie plus modérée."
+ ],
+ "conseils": [
+  "Prévoyez des vêtements en couches : l'écart entre les mois les plus frais et les mois les plus chauds est important.",
+  "Emportez un parapluie quel que soit le mois, surtout en septembre et en octobre, où les précipitations sont les plus abondantes.",
+  "Comparez vos dépenses à la moyenne française avant de partir : avec un indice d'environ 0,85, un budget habituel peut être réduit d'un sixième environ.",
+  "Si vous visez la douceur, privilégiez avril et mai, avec des maximales autour de 17 à 22 °C.",
+  "Pour éviter la chaleur, évitez juillet et août, où les maximales dépassent 28 °C et où il pleut souvent.",
+  "Ne sous-estimez pas le froid de janvier et de février, avec des maximales autour de 7 à 8 °C.",
+  "Pour les déplacements à pied, pensez à des chaussures souples et imperméables, adaptées aux journées de pluie comme aux trottoirs mouillés.",
+  "Gardez une journée libre au milieu de votre séjour pour absorber un éventuel changement de programme lié à la météo."
+ ],
+ "a_eviter": [
+  "Venir en septembre ou en octobre sans prévoir de plan B pour les jours de pluie, car ce sont les mois les plus arrosés.",
+  "Partir en plein été en comptant sur des journées fraîches : les maximales dépassent couramment 28 °C en juillet et août.",
+  "Supposer que l'arrondissement est bon marché au même point que tout le pays : l'indice fourni ne donne qu'une moyenne comparée à la France.",
+  "Planifier des visites en plein air sans marge en hiver, quand les maximales restent autour de 7 à 8 °C."
+ ],
+ "quand_partir": "Les mois d'avril et de mai offrent les températures les plus agréables, autour de 17 à 22 °C, avec des pluies modérées. Novembre reste une option intéressante, avec environ 15 °C et 97 mm de pluie, contre plus de 200 mm en septembre et en octobre. Juillet et août sont les mois les plus chauds, avec des maximales proches de 30 °C.",
+ "un_jour": [
+  "Matin : commencez par une promenade dans un quartier résidentiel, pour sentir le rythme de la vie locale avant l'agitation de la journée.",
+  "Milieu de matinée : rendez-vous dans un café ou une pâtisserie de quartier, puis prenez le temps d'observer les habitants.",
+  "Midi : déjeunez dans un restaurant de proximité, où les prix sont plus modérés qu'en France.",
+  "Après-midi : explorez à pied les rues commerçantes et les petites places, en gardant un parapluie à portée de main selon la saison.",
+  "Fin de journée : terminez par une balade tranquille, en profitant de la lumière de fin de journée."
+ ],
+ "trois_jours": [
+  "jour 1 : installez-vous dans le quartier et prenez vos repères à pied, en repérant les transports et les commerces de proximité.",
+  "jour 2 : consacrez la journée à la découverte des rues et des espaces verts, en adaptant vos horaires à la température du moment.",
+  "jour 3 : offrez-vous une matinée flânerie, un déjeuner tranquille, puis un temps libre pour les achats ou les dernières balades avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux de la vie de quartier, qui apprécient les budgets maîtrisés et les itinéraires à pied sans programme trop chargé.",
+ "date": "2026-12-19T02:51:08Z",
+ "modele": "claude-haiku-5-5"
+}

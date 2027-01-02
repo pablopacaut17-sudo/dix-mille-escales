@@ -1,0 +1,42 @@
+{
+ "accroche": "Bornem, petite ville flamande d'environ 20 000 habitants, rassemble châteaux, forts, églises et espaces naturels protégés le long de l'ancienne Escaut. C'est une étape idéale pour qui préfère les promenades tranquilles et les visites à son rythme.",
+ "pourquoi": [
+  "La ville compte un grand nombre de châteaux et de domaines, dont le château d'Ursel, le château Dulft et le Hof ter Rest, qui permettent de lire le paysage seigneurial local.",
+  "Le Provinciaal Groendomein d'Ursel offre un parc où l'on peut joindre la promenade à la visite du château d'Ursel.",
+  "Les réserves naturelles d'Orchis et de Spierbroek, ainsi que le paysage de la Vieille Escaut entre Bornem et Weert, conviennent à qui aime la marche et l'observation de la nature.",
+  "Les sites archéologiques de la Motte den Dulft et de l'Eendenkooi, ainsi que plusieurs forts, invitent à s'intéresser à l'histoire militaire et défensive de la région.",
+  "Le Barelhoeve, qui abrite un zoo, et les mémoriaux de Hingene et du Boerenkrijgmonument complètent une offre variée pour un séjour en famille ou une halte de quelques heures."
+ ],
+ "conseils": [
+  "Les intitulés des lieux sont souvent en néerlandais : quelques mots comme « kasteel » (château), « kerk » (église) ou « kapel » (chapelle) aident à s'orienter sur les panneaux et sur les cartes.",
+  "Certaines entrées de la liste portent le mot « château » sans être nécessairement des lieux à visiter, comme le Gemeentehuis (hôtel de ville) : vérifiez avant de vous déplacer.",
+  "Le château Marnix de Sainte-Aldegonde apparaît à la fois sous l'intitulé « Bezoekerscentrum » (centre d'accueil, musée) et sous celui de « Château » : renseignez-vous sur place pour savoir s'il s'agit d'un même site.",
+  "Les églises de la ville sont nombreuses (Saint-Léodegar, Saint-Étienne, Sainte-Rochus, Luipegem…) ; les combiner avec une visite des châteaux donne un parcours cohérent du patrimoine local.",
+  "Pour un déjeuner simple, la friture d'Ursel et les pizzerias de la ville sont les options les plus courantes dans la liste ; pour une cuisine plus régionale, le Breeven Sportkafee et Bij de Moemoe sont cités.",
+  "Les pubs et cafés (TC Criterium, Cultuurcafé Ter Dilft, Het Wiel, De Notelaer, De Dijkgraaf, De Waterlander) permettent de faire une pause en fin de journée dans un cadre local.",
+  "Les pistes et réserves naturelles sont des espaces protégés : restez sur les sentiers et respectez les consignes de chaque site.",
+  "Pour les sites archéologiques et les mémoriaux, prévoyez quelques minutes de lecture sur place, car leur contexte n'est pas toujours évident à l'œil nu."
+ ],
+ "a_eviter": [
+  "Ne pas considérer la liste des lieux comme un programme complet d'horaires : les jours et heures d'ouverture ne sont pas connus ici, il faut les vérifier avant de partir.",
+  "Ne pas se fier uniquement aux intitulés : tous les « châteaux » ne sont pas des monuments visitables, et certains bâtiments sont en réalité des services communaux.",
+  "Ne pas confondre les deux mentions du château Marnix de Sainte-Aldegonde et perdre du temps à chercher deux sites distincts.",
+  "Ne pas prévoir uniquement la ville pour la journée sans tenir compte des distances entre le centre et les espaces naturels, que les faits ne précisent pas.",
+  "Ne pas quitter les sentiers dans les réserves naturelles (Orchis, Spierbroek) et les espaces protégés de l'Escaut et de Hingene."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Bornem, je ne peux donc pas indiquer la meilleure saison sur des bases vérifiées. Les visites les plus exposées au plein air (parc d'Ursel, réserves, sites archéologiques, zoo) seront plus agréables par temps sec, ce qui reste à confirmer avec une prévision météo au moment du départ.",
+ "un_jour": [
+  "Commencer par le Provinciaal Groendomein d'Ursel, un parc à parcourir à pied avant la visite du Kasteel d'Ursel (musée).",
+  "Poursuivre avec le Kasteel Dulft et le den Dulft (jardin), puis la Motte den Dulft (site archéologique) qui se trouve dans le même secteur.",
+  "Faire une pause au Breeven Sportkafee ou à Bij de Moemoe, deux restaurants de cuisine régionale.",
+  "Terminer par l'église Onze-Lieve-Vrouw-en-Sint-Leodegariuskerk, lieu de culte du centre de Bornem."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourir le patrimoine seigneurial, avec le Kasteel d'Ursel (musée), le Kasteel Dulft, le Hof ter Rest et le Bezoekerscentrum Kasteel Marnix de Sint Aldegonde, puis l'église Onze-Lieve-Vrouw-en-Sint-Leodegariuskerk.",
+  "Jour 2 : consacrer la journée à la nature, avec le paysage de la Vieille Escaut entre Bornem et Weert, les réserves d'Orchis et de Spierbroek, le polder et le domaine de Hingene, puis le den Dulft et la Motte den Dulft.",
+  "Jour 3 : explorer l'histoire militaire et la mémoire locale, avec le Fort van Bornem, le Sint-Pietersburcht, l'Eendenkooi (site archéologique), les mémoriaux de Hingene et du Boerenkrijgmonument, et une visite du Barelhoeve (zoo) si l'on souhaite une pause familiale."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux de patrimoine, de forts et de paysages fluviaux, qui aiment marcher et prendre leur temps plutôt qu'enchaîner les visites.",
+ "date": "2026-12-18T23:00:25Z",
+ "modele": "claude-haiku-5-5"
+}

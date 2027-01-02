@@ -1,0 +1,42 @@
+{
+ "accroche": "Rostock, ville allemande d'un peu moins de 200 000 habitants, se découvre à pied entre musées, jardins et tables variées. Elle convient à qui aime alterner visites culturelles, pauses gourmandes et lieux de mémoire.",
+ "pourquoi": [
+  "La ville compte plusieurs musées aux thèmes différents, de la zoologie à l'histoire culturelle, ce qui permet de composer une journée riche sans se disperser.",
+  "La Dokumentations- und Gedenkstätte installée dans l'ancienne prison d'instruction de la Staatssicherheit offre un regard documenté sur l'histoire récente de la région.",
+  "Le Botanischer Garten de l'université et le zoo offrent des espaces verts où l'on peut souffler entre deux visites.",
+  "L'offre gastronomique est très variée, avec cuisine allemande, indienne, asiatique, méditerranéenne et italienne.",
+  "Les cafés et pâtisseries de quartier, comme la Bäckerei u. Konditorei Nowak ou le Café Central, permettent de faire de vraies pauses entre deux visites."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture de chaque musée, du zoo et du jardin botanique avant de partir, car ils ne figurent pas dans les informations dont je dispose.",
+  "Prévoyez davantage de temps pour la Dokumentations- und Gedenkstätte : c'est un lieu qui demande de la concentration, mieux vaut ne pas l'enchaîner avec une autre visite exigeante.",
+  "Pour une pause sucrée, la Bäckerei u. Konditorei Nowak, Giovanni L. et le Café Central proposent gâteaux et sandwichs.",
+  "Si vous aimez la cuisine indienne, comparez Arjun, Jyoti, Tamarinde et Café Lom pour trouver votre adresse préférée.",
+  "Pour manger du poisson, le Hafenrestaurant Borwin est l'option la plus directement liée à cette spécialité dans la liste.",
+  "Pour un déjeuner rapide, dean&david propose salades et sandwichs, une solution simple entre deux visites.",
+  "Les amateurs de cuisine asiatique trouveront chez Lemongrass une carte qui couvre chinois, thaï et sushis.",
+  "Pour un dîner allemand, Kellergeister et Trotzenburg sont deux restaurants de cuisine traditionnelle à considérer."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires supposés : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Traiter la Gedenkstätte comme une simple étape parmi d'autres : le lieu appelle une visite attentive et un temps de réflexion.",
+  "Limiter vos repas aux enseignes de restauration rapide comme Domino's ou Peter Pane, alors que la ville offre bien plus de choix.",
+  "Partir sans vérifier les conditions d'accès aux espaces verts et aux bâtiments universitaires, dont les modalités ne figurent pas dans les faits disponibles."
+ ],
+ "quand_partir": "Les faits dont je dispose ne contiennent aucune donnée climatique, je ne peux donc pas recommander de saison à partir de normales vérifiées. Consultez un service météorologique allemand avant de fixer vos dates, en particulier si vous prévoyez de passer une grande partie de la journée dans le jardin botanique ou au zoo.",
+ "un_jour": [
+  "Matinée : visite du Kulturhistorisches Museum Rostock, qui offre une première approche de l'histoire locale.",
+  "Midi : pause au Café Central ou à la Bäckerei Nowak pour un repas simple et rapide.",
+  "Début d'après-midi : promenade jusqu'au Kröpeliner Tor, puis visite de la Zoologische Sammlung der Universität Rostock.",
+  "Fin d'après-midi : temps libre au Botanischer Garten de l'université.",
+  "Soirée : dîner au Kellergeister pour goûter la cuisine allemande, ou au Lemongrass pour un repas asiatique."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des musées, avec le Kulturhistorisches Museum Rostock, la Zoologische Sammlung der Universität Rostock et le Kröpeliner Tor, puis dîner au Piazza San Marco.",
+  "Jour 2 : visite de la Dokumentations- und Gedenkstätte in der ehemaligen Untersuchungshaft der Staatssicherheit Rostock, suivie d'une après-midi au Botanischer Garten der Universität Rostock et d'un dîner au Hafenrestaurant Borwin.",
+  "Jour 3 : journée au Zoologischer Garten Rostock, pause gourmande chez Giovanni L. ou Jan & Mitch Café Bar, et dîner indien chez Jyoti ou Tamarinde pour clore le séjour."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire et de musées, qui apprécient aussi les jardins et une cuisine variée sans recherche de grand spectacle.",
+ "date": "2026-12-18T20:23:29Z",
+ "modele": "claude-haiku-5-5"
+}

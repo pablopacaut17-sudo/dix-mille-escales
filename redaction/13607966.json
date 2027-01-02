@@ -1,0 +1,41 @@
+{
+ "accroche": "Cette ville de la Circoiscrizione II réunit une quinzaine de musées, du Musée égyptien à la Fondation Merz, en passant par un musée de l'automobile et un centre consacré à l'histoire Fiat. Ses tables vont de la pizzeria napolitaine au bistrot italien, en passant par une cuisine turque et des cafés.",
+ "pourquoi": [
+  "La diversité des musées est remarquable : sciences avec le Museo di Fisica, histoire de la Résistance avec le Museo Diffuso della Resistenza, art contemporain avec la Fondazione Merz, et objets plus insolites comme le Museo delle marionette e dei burattini.",
+  "Le Museo Egizio et le MAUTO Museo Nazionale dell'Automobile peuvent occuper une journée entière à eux deux, si vous aimez les collections d'objets anciens ou les véhicules d'époque.",
+  "Les amateurs d'histoire industrielle trouveront un intérêt au Centro Storico Fiat, qui permet de relier la ville à l'un de ses grands fils industriels.",
+  "La carte des restaurants est large : pizzerias napolitaines, bistrots, sushis, kebabs, cuisine turque et cafés, ce qui permet de manger à tous les budgets et à toutes les heures.",
+  "Plusieurs musées au profil original, comme le Museo di antropologia criminale Cesare Lombroso ou le Museo della frutta, offrent des visites inhabituelles qui sortent des parcours classiques."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur : plusieurs musées sont proches les uns des autres, ce qui évite les allers-retours inutiles et vous fait gagner du temps.",
+  "Pour les musées de sciences et d'histoire, prévoyez plus d'une heure par établissement si vous lisez les panneaux ; le Museo di Fisica et le Museo Pietro Micca se visitent plus vite si vous n'êtes pas spécialiste.",
+  "Réservez votre déjeuner dans un lieu proche de votre visite du matin : Paolo Bistrot, Bistrot Carlo e Camillo ou Ristorante Carignano sont de bonnes options pour une pause entre deux musées.",
+  "Si vous cherchez une pizza à partager, Il Convivio del Queendici, Cos 'e Pazz ou Fujienn e Magnann by Totò Pizza e sfizi napoletani proposent des pizzas et des fritures napolitaines.",
+  "Pour une pause rapide entre deux visites, MACHA CAFÈ, Tiratisù ou Luna'sTorta offrent des cafés et des douceurs à grignoter.",
+  "Gardez une soirée pour la cuisine régionale : Il Barbabuc et Augusto - Ristorante Pizzeria proposent des plats de tradition locale.",
+  "Vérifiez les horaires et les jours de fermeture de chaque musée directement auprès de l'établissement avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Pour les lieux de restauration rapide, comme Flower Burger ou Da Demir, privilégiez-les en fin de journée si vous voulez éviter la file aux heures de pointe."
+ ],
+ "a_eviter": [
+  "Ne planifiez pas trois grands musées dans la même journée : l'attention s'essouffle vite, et le Museo Egizio ou le MAUTO méritent d'être vus à loisir.",
+  "Ne supposez pas que tous les établissements ouvrent les mêmes jours : vérifiez chaque horaire avant de partir, en particulier pour les lieux plus spécialisés.",
+  "Évitez de vous contenter de la restauration rapide, alors que la ville offre des pizzerias, des bistrots et des restaurants régionaux qui valent le détour.",
+  "N'organisez pas votre visite des lieux liés à la Résistance ou à la guerre sans prévoir un temps de recueillement, car ces parcours demandent de la disponibilité."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour cette ville, je ne peux donc pas indiquer de saison idéale à partir de ces informations. Avant de réserver, consultez les températures moyennes mensuelles auprès d'une source météo fiable, et prévoyez des vêtements adaptés aux intersaisons.",
+ "un_jour": [
+  "Matin : commencez par le Museo Egizio, puis prolongez la visite par le Museo di Fisica pour un contraste avec l'histoire.",
+  "Midi : déjeunez au Bistrot Carlo e Camillo ou à Paolo Bistrot, selon votre envie de cuisine méditerranéenne ou italienne plus simple.",
+  "Après-midi : rendez-vous au MAUTO Museo Nazionale dell'Automobile, puis au Centro Storico Fiat pour compléter le volet industriel.",
+  "Soir : terminez à Il Convivio del Queendici ou Cos 'e Pazz - Pizza e Fritti Napoletani pour une pizza au retour."
+ ],
+ "trois_jours": [
+  "jour 1 : visitez le Museo Egizio et le Museo di Fisica le matin, déjeunez à Paolo Bistrot, puis consacrez l'après-midi au Museo delle marionette e dei burattini, et dînez à Il Picchio pour les fruits de mer ou la pizza.",
+  "jour 2 : consacrez la matinée au MAUTO Museo Nazionale dell'Automobile et au Centro Storico Fiat, déjeunez à Ristorante Carignano, puis visitez le Museo Pietro Micca l'après-midi, et dînez au Il Barbabuc pour la cuisine régionale.",
+  "jour 3 : prenez le temps de la Fondazione Merz et du Museo Diffuso della Resistenza, della Deportazione, della Guerra, dei Diritti e della Libertà, avant de finir par un café à Tiratisù ou MACHA CAFÈ et un dîner à Augusto - Ristorante Pizzeria."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux d'histoire, de sciences et de musées insolites, qui aiment alterner visites culturelles et tables de quartier variées.",
+ "date": "2026-12-18T20:30:52Z",
+ "modele": "claude-haiku-5-5"
+}

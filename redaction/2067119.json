@@ -1,0 +1,41 @@
+{
+ "accroche": "Mandurah, ville de plus de 107 000 habitants en Australie, offre une succession de belvédères, de baies et de parcs à parcourir à pied ou en famille. On y passe autant de temps à observer les oiseaux et l'eau qu'à goûter une cuisine très variée.",
+ "pourquoi": [
+  "Les belvédères, comme le Bird Watching Platform et le Pavilion Jetty, permettent de regarder le paysage et les oiseaux sans programme trop chargé.",
+  "Les baies (Comet Bay, Mandjar Bay, Soldiers Cove, Blue Bay, Mariners Cove) se visitent les unes après les autres et composent une journée de promenade variée.",
+  "Le Childs Play Park et le Pirate Ship Mandurah conviennent bien à un voyage avec des enfants.",
+  "Les nombreux parcs et réserves, comme le Mary Cooper Reserve ou le Hall Park, offrent des pauses tranquilles entre deux visites.",
+  "La carte des restaurants va de la cuisine coréenne aux sushis, en passant par les fruits de mer et les noodles, ce qui laisse un vrai choix au déjeuner comme au dîner."
+ ],
+ "conseils": [
+  "Commencez par les belvédères : le Bird Watching Platform et le Stingray Wharf sont faciles à rejoindre et donnent une bonne idée de la ville.",
+  "Prévoyez deux demi-journées pour les baies, car elles sont nombreuses et se succèdent sans logique évidente d'une à l'autre.",
+  "Pour un repas plus posé que la restauration rapide, Flics Kitchen (fruits de mer), Catch 22 (cuisine régionale) ou Nori (sushis) sont les adresses les plus différentes de la liste.",
+  "Si vous aimez les noodles, comparez le Magic Noodle Bar et la Mandurah Noodle House.",
+  "Pour une pause sucrée ou un café, Simmos Ice Cream, Chocolate San Churros, Cool Eats ou DPM répondent à des envies différentes.",
+  "Le Childs Play Park se trouve dans la liste deux fois : vérifiez son emplacement exact avant de vous y rendre.",
+  "Certaines entrées sont en double dans les données (Osprey Nest, Bird Hide), ce qui signifie peut-être deux sites distincts ou une seule adresse notée deux fois ; renseignez-vous sur place.",
+  "Les horaires d'ouverture et les tarifs ne figurent pas dans les données disponibles : consultez-les avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre belvédères, baies et parcs, la liste est dense et mérite plusieurs jours.",
+  "Ne se nourrir que de restauration rapide, alors que la ville propose aussi des tables plus variées.",
+  "Confondre les types de lieux : un belvédère, une baie, un parc et un site à voir n'offrent pas la même expérience et ne se planifient pas de la même façon.",
+  "Partir sans vérifier les horaires et les conditions d'accès, qui ne sont pas indiqués dans les informations disponibles."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Mandurah, je ne peux donc pas recommander une période précise. Consultez des données climatiques officielles pour l'Australie-Occidentale avant de fixer vos dates, en tenant compte du type de visite que vous prévoyez (promenades sur les belvédères, journées en plein air dans les parcs).",
+ "un_jour": [
+  "Commencez au Bird Watching Platform, puis rejoignez le Pavilion Jetty pour profiter de la vue sur l'eau.",
+  "Poursuivez vers le Stingray Wharf, un point de départ naturel pour une marche le long du rivage.",
+  "Déjeunez à Flics Kitchen, adresse spécialisée en fruits de mer, ou à Nori pour des sushis.",
+  "Terminez l'après-midi au Childs Play Park, qui se prête à une pause tranquille."
+ ],
+ "trois_jours": [
+  "jour 1 : Parcourez les belvédères, dont le Bird Watching Platform, le Pavilion Jetty, le Lookout Point et le Stingray Wharf. Déjeunez chez Flics Kitchen et terminez la journée par une glace chez Simmos Ice Cream.",
+  "jour 2 : Visitez les baies, en commençant par Comet Bay et Mandjar Bay, puis Soldiers Cove, Blue Bay et Mariners Cove. Passez par l'Osprey Nest pour observer les oiseaux, et dînez à Catch 22 pour la cuisine régionale.",
+  "jour 3 : Consacrez la journée aux parcs : Childs Play Park, Mary Cooper Reserve, Hall Park, Bortolo Park et Duck Pond Park. Visitez le Pirate Ship Mandurah et finissez par un repas au Magic Noodle Bar ou au Mandurah Noodle House."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux familles avec enfants et aux voyageurs qui aiment les promenades tranquilles, l'observation des oiseaux et les paysages d'eau.",
+ "date": "2026-12-18T20:38:53Z",
+ "modele": "claude-haiku-5-5"
+}

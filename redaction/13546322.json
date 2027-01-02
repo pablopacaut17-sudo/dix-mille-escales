@@ -1,0 +1,40 @@
+{
+ "accroche": "Au nord-est de Montréal, l'arrondissement Rivière-des-Prairies–Pointe-aux-Trembles est le plus vaste de la ville, avec 42,3 km² de quartiers qui mêlent berges, parcs et vie de quartier. On y vient pour marcher, se poser dans un parc et goûter une cuisine simple, loin du centre-ville.",
+ "pourquoi": [
+  "Le territoire est le plus grand arrondissement de Montréal, et il se découvre au fil des parcs plutôt qu'à partir d'un seul centre.",
+  "Les parcs y sont nombreux et variés, du Parc Moulin-du-Rapide au Parc d'Anjou-sur-le-Lac, en passant par le Parc des Botanistes.",
+  "L'arrondissement regroupe deux quartiers distincts, Rivière-des-Prairies et Pointe-aux-Trembles, ce qui permet de comparer deux ambiances dans une même journée.",
+  "Les adresses de restauration sont variées, des pizzerias aux cafés et aux glaciers, à des prix qui restent proches de ceux de la France."
+ ],
+ "conseils": [
+  "Commencez par le Parc Moulin-du-Rapide ou le Parc bord l'eau pour prendre la mesure du territoire avant de rayonner vers les autres parcs.",
+  "Les parcs sont nombreux et dispersés : choisissez-en quelques-uns à l'avance plutôt que de tenter de tous les voir en une fois.",
+  "Pour un déjeuner sur le pouce, les cafés comme le cafe QG ou l'Espresso Shop font une pause agréable entre deux parcs.",
+  "Pour un repas plus posé, Prima Luna, Pizzarata ou Da Peppino's permettent de s'asseoir sans se presser.",
+  "Les glaciers Le château des enfants et Banane Royale Arc-En-Ciel conviennent bien à une pause gourmande en fin de promenade.",
+  "Les prix sont, selon les données disponibles, légèrement supérieurs à ceux pratiqués en France (indice 1,09) : prévoyez un budget en conséquence.",
+  "Si vous aimez la cuisine japonaise, Kazoku Sushi et Le poke station sont deux options à considérer pour un repas léger.",
+  "Habillez-vous par couches : les écarts de température entre saisons sont importants, et les mois d'été restent les plus agréables pour les sorties en plein air."
+ ],
+ "a_eviter": [
+  "Vouloir visiter les quarante-cinq parcs en une seule journée : la dispersion du territoire rend cet itinéraire épuisant.",
+  "Se limiter aux enseignes de restauration rapide, nombreuses dans la liste, au détriment des adresses indépendantes.",
+  "Partir en hiver sans prévoir de quoi vous protéger du froid, les températures moyennes de janvier étant de -5,9 °C au maximum.",
+  "Planifier une sortie au mois d'août sans prévoir de solution de repli : c'est le mois où il pleut le plus (130 mm en moyenne sur 13 jours)."
+ ],
+ "quand_partir": "Les mois de juin à septembre sont les plus favorables aux sorties en plein air, avec des maximales moyennes de 23 à 25 °C en juin, juillet et août. Août est toutefois le mois le plus pluvieux de l'année, avec 130 mm de précipitations en moyenne, tandis que septembre, avec 70 mm sur 8 jours de pluie, offre souvent des conditions plus stables. L'hiver est très froid, avec une maximale moyenne de -5,9 °C en janvier.",
+ "un_jour": [
+  "Matin : commencez par une promenade au Parc Moulin-du-Rapide, puis rejoignez le Parc bord l'eau.",
+  "Midi : déjeunez au cafe QG ou à l'Espresso Shop, deux adresses simples pour une pause rapide.",
+  "Après-midi : rendez-vous au Parc d'Anjou-sur-le-Lac, puis au Parc des Botanistes pour une seconde ambiance de parc.",
+  "Soir : dînez chez Prima Luna ou Pizzarata, avant de finir par un glacier comme Banane Royale Arc-En-Ciel."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du secteur Rivière-des-Prairies, avec le Parc Moulin-du-Rapide, le Parc bord l'eau et le Parc Gouin, suivis d'un repas à Da Peppino's.",
+  "Jour 2 : journée consacrée à Pointe-aux-Trembles, entre le Parc Armand-Bombardier, le Parc Hans-Selye et le Parc du Cheval-Blanc, avec une pause au cafe QG.",
+  "Jour 3 : sorties plus tranquilles autour du Parc d'Anjou-sur-le-Lac et du Parc Pehr-Kalm, puis dîner chez Kazoku Sushi et glace au Château des enfants pour clore le séjour."
+ ],
+ "pour_qui": "Ce secteur conviendra surtout aux voyageurs curieux de quartiers peu touristiques, qui aiment marcher de parc en parc et découvrir une vie locale loin du centre de Montréal.",
+ "date": "2026-12-19T03:52:10Z",
+ "modele": "claude-haiku-5-5"
+}

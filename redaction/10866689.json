@@ -1,0 +1,42 @@
+{
+ "accroche": "Yoyogi est un quartier de Tokyo situé à quelques centaines de mètres de la station de Shinjuku, avec une vie de quartier discrète et de nombreuses adresses pour boire un café ou manger un ramen à petit prix. Les faits disponibles ne décrivent pas de monuments : c'est un quartier à arpenter pour ses tables, pas pour ses visites.",
+ "pourquoi": [
+  "Le quartier se trouve à quelques centaines de mètres de la station de Shinjuku, ce qui facilite les déplacements vers le reste de la ville.",
+  "La densité de cafés y est notable, avec plusieurs enseignes comme Starbucks, Tully's, Doutor et The Roastery by Nozy Coffee.",
+  "On y trouve une grande variété de cuisines à petit budget, du ramen à la cuisine chinoise du Sichuan en passant par les grillades.",
+  "Le niveau des prix est un peu inférieur à celui de la France (indice de 0,847), ce qui rend les repas quotidiens plus abordables.",
+  "C'est un bon point de départ pour une soirée animée, avec des bars à tapas et à vin près de Dogenzaka."
+ ],
+ "conseils": [
+  "Repérez d'abord les sorties de la gare : la sortie nord de la gare de Yoyogi est mentionnée dans le nom de plusieurs adresses, ce qui peut servir de repère.",
+  "Pour un café posé, privilégiez les enseignes les plus connues, dont les établissements sont nombreux dans le quartier et faciles à trouver.",
+  "Les chaînes de restauration rapide comme Matsuya, McDonald's ou Mos Burger offrent des repas rapides et simples si vous êtes pressé.",
+  "Pour un ramen, Ramen Jiro, AFURI et Mougoutanmen Nakamoto sont trois styles très différents : goûtez-les sur plusieurs jours plutôt que de tout tenter d'un coup.",
+  "Si vous aimez le piquant, Mala Tang HOMURA propose des plats chinois aux nouilles, une bonne alternative aux bols japonais.",
+  "Pour un dîner plus soigné, le yakitori de Morimoto et les grillades d'Ocean good table sont des options à réserver le soir.",
+  "Dogenzaka, où se trouve l'adresse de tapas HANARE, est un secteur à découvrir après la tombée de la nuit.",
+  "Les faits disponibles ne précisent ni horaires ni tarifs : vérifiez-les sur place ou sur les sites des établissements avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Ne venez pas attendre des monuments ou des sites touristiques majeurs : les informations disponibles n'en mentionnent pas, et le quartier est avant tout résidentiel et commerçant.",
+  "Ne vous limitez pas aux cafés : le quartier offre une diversité de restaurants qui mérite d'être explorée.",
+  "Ne planifiez pas un dîner sans vérifier les horaires, qui ne figurent pas dans les faits disponibles.",
+  "Évitez de sous-estimer les distances à pied : la station de Shinjuku est proche, mais Dogenzaka se trouve à une distance différente du quartier de Yoyogi."
+ ],
+ "quand_partir": "Le printemps et l'automne sont les périodes les plus agréables, avec des températures maximales comprises entre environ 15 et 23 °C d'avril à mai puis d'octobre à novembre. Les mois de juin à octobre sont plus chauds et plus pluvieux, avec des maximales dépassant 27 °C et jusqu'à 32,6 °C en août, et septembre est le mois le plus arrosé (202 mm). L'hiver est doux et sec, avec des maximales autour de 10 à 12 °C en janvier, février et décembre.",
+ "un_jour": [
+  "Matin : prenez un café à la station de Yoyogi, côté nord, dans l'une des enseignes présentes dans le quartier, comme Tully's ou Doutor.",
+  "Midi : déjeunez d'un ramen chez Ramen Jiro, AFURI ou Mougoutanmen Nakamoto, selon votre envie de style.",
+  "Après-midi : rejoignez la station de Nishi-Shinjuku et dégustez un café à Tully's Nishi-Shinjuku ekimae.",
+  "Soir : rendez-vous à Dogenzaka pour dîner aux tapas et au vin chez HANARE.",
+  "Nuit : terminez par un yakitori chez Morimoto, si vous avez réservé ou que la table est disponible."
+ ],
+ "trois_jours": [
+  "Jour 1 : installez-vous au quartier, promenez-vous autour de la gare de Yoyogi et prenez un café chez The Roastery by Nozy Coffee, puis dînez chez Mala Tang HOMURA.",
+  "Jour 2 : déjeunez à Matsuya ou Mos Burger pour un repas rapide, passez l'après-midi à la station de Shinjuku toute proche, puis essayez le ramen d'AFURI le soir.",
+  "Jour 3 : commencez par un café à The local coffee stand, puis rejoignez Dogenzaka pour un dîner de tapas chez HANARE et terminez par des grillades chez Ocean good table."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs qui aiment flâner dans des quartiers de vie, goûter une grande variété de cafés et de restaurants à petit prix, et qui ne cherchent pas de monuments.",
+ "date": "2026-12-09T22:12:25Z",
+ "modele": "claude-haiku-5-5"
+}

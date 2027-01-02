@@ -1,0 +1,42 @@
+{
+ "accroche": "Sobue est une ville japonaise d'environ 23 000 habitants, à taille humaine. Les informations vérifiées sur elle sont peu nombreuses, c'est pourquoi ces conseils restent volontairement généraux et sobres.",
+ "pourquoi": [
+  "Une ville à taille humaine : avec environ 23 000 habitants, elle se parcourt facilement à pied et se prête à la flânerie.",
+  "Un contraste avec les grandes métropoles japonaises, où le rythme est souvent plus soutenu.",
+  "Une bonne occasion d'observer la vie quotidienne d'une ville moyenne japonaise.",
+  "La possibilité de pratiquer quelques mots de japonais dans un cadre plus calme qu'au cœur des grandes villes."
+ ],
+ "conseils": [
+  "Apprenez quelques formules de base en japonais, comme merci, s'il vous plaît et excusez-moi : elles sont appréciées partout, surtout hors des grands centres.",
+  "Téléchargez une carte hors ligne avant de partir, la couverture du réseau mobile pouvant varier selon les secteurs.",
+  "Prévoyez de l'argent liquide, car certains petits commerces et restaurants n'acceptent pas toujours les cartes bancaires.",
+  "Vérifiez les horaires des transports et des commerces auprès de sources officielles avant votre départ, car ces informations évoluent et ne figurent pas dans ce guide.",
+  "Dans les transports en commun, restez discret et évitez de téléphoner à voix haute.",
+  "Prévoyez des chaussures faciles à enlever, car il est courant de se déchausser dans certains lieux intérieurs.",
+  "Demandez l'autorisation avant de photographier des personnes, par simple politesse.",
+  "Renseignez-vous auprès de l'office de tourisme local une fois sur place : c'est souvent la meilleure source pour les dernières informations pratiques."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires ou à des tarifs anciens sans les avoir revérifiés.",
+  "Compter uniquement sur sa carte bancaire pour tous ses achats.",
+  "Arriver sans avoir prévu ses déplacements, les liaisons pouvant être moins fréquentes que dans les grandes villes.",
+  "Entrer dans un lieu intérieur sans observer si l'on doit se déchausser.",
+  "Photographier des personnes sans leur demander la permission."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies dans les informations vérifiées, ce guide ne peut pas recommander de période précise. Consultez les données météorologiques officielles pour la saison envisagée, puis adaptez vos vêtements et votre programme en conséquence.",
+ "un_jour": [
+  "Matin : traverser le centre à pied pour repérer les axes principaux et les commerces de proximité.",
+  "Fin de matinée : faire une pause dans un café ou une petite boutique pour observer la vie locale.",
+  "Midi : déjeuner dans un restaurant de quartier, en vous fiant à la carte affichée à l'extérieur.",
+  "Après-midi : marcher vers les espaces verts ou les lieux de culte repérés sur votre carte.",
+  "Fin de journée : rentrer en transports en commun, après avoir vérifié l'heure de la dernière liaison."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et orientation, avec une première promenade dans le centre pour prendre ses repères et vérifier les transports.",
+  "Jour 2 : exploration à pied des différents quartiers, en prenant le temps de s'arrêter dans les commerces et les lieux publics.",
+  "Jour 3 : excursion vers une ville voisine, à choisir selon les informations de transport vérifiées avant le départ."
+ ],
+ "pour_qui": "Le voyageur qui recherche une immersion calme dans le quotidien japonais et qui accepte de préparer lui-même son itinéraire.",
+ "date": "2026-12-18T22:37:57Z",
+ "modele": "claude-haiku-5-5"
+}

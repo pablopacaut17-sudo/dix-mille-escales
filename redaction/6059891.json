@@ -1,0 +1,43 @@
+{
+ "accroche": "Longueuil se trouve sur la rive sud du Saint-Laurent, en face de Montréal, et forme le cœur urbain de la Montérégie. Entre parcs nombreux, cocathédrale, restaurants variés et jardins, c'est une ville qu'on découvre à son rythme.",
+ "pourquoi": [
+  "Longueuil compte un grand nombre de parcs, du Parc Victorin au Parc de la Gare, ce qui permet de passer du temps en plein air dans des quartiers très différents.",
+  "La ville est située sur la rive sud du fleuve Saint-Laurent, directement face à Montréal, ce qui en fait une base pratique pour explorer la région.",
+  "La Cocathédrale Saint-Antoine-de-Padoue offre une étape patrimoniale au cœur de la ville.",
+  "Les Jardins des Floralies et le Parc de la Voie maritime complètent une visite tournée vers la nature et les espaces verts.",
+  "Avec ses restaurants allant du bistro français aux sushis, en passant par la cuisine grecque, italienne ou vietnamienne, Longueuil propose une table variée."
+ ],
+ "conseils": [
+  "Pour bien comprendre la ville, commencez par son histoire : le village a été créé en 1848, est devenu une ville en 1873, puis a connu plusieurs fusions, dont celle de 2002 qui a rassemblé plusieurs municipalités de la couronne sud.",
+  "La ville compte beaucoup de petits parcs de quartier. Plutôt que de tous les viser, choisissez-en quelques-uns par secteur et prenez le temps de flâner entre eux.",
+  "Si vous logez à Longueuil pour visiter Montréal, gardez en tête que la ville est sur la rive sud : c'est une bonne option pour qui cherche un cadre plus calme que le centre montréalais.",
+  "Pour une pause rapide, les cafés sont nombreux : Café Passion, Chichi Café, Newland Cafe ou encore Tim Hortons, selon ce qui vous tente.",
+  "Pour un repas plus soigné, Bidon Taverne Culinaire propose une cuisine française de type bistro, tandis que Magia est une option italienne.",
+  "Les amateurs de sushis ont le choix entre Les Frères Sushi et Printemps et Kev.",
+  "Pour un déjeuner copieux, Cora est référencée pour ses petits-déjeuners, et Frites Alors pour la friture.",
+  "Les prix sont, selon les données disponibles, environ 9 % plus élevés qu'en France : prévoyez un budget en conséquence, notamment pour les restaurants."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : en janvier, la température maximale moyenne tombe à -5,9 °C.",
+  "Sous-estimer la pluie en été : août est le mois le plus arrosé avec 130 mm en moyenne, et juin et juillet ne sont pas loin derrière.",
+  "Vouloir tout voir en une journée : la ville compte une quarantaine de parcs et d'espaces référencés, mieux vaut en choisir quelques-uns.",
+  "Se limiter aux enseignes de restauration rapide : la ville offre aussi des tables de bistro, de cuisine grecque ou italienne qui valent le détour.",
+  "Oublier de vérifier les horaires avant de partir : les informations d'ouverture ne figurent pas dans les données dont nous disposons, il faut donc les confirmer sur place ou auprès des établissements."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales moyennes de 18,4 °C en mai à 25,1 °C en juillet. Septembre est particulièrement intéressant : 20,4 °C en moyenne et seulement 8 jours de pluie, contre 13 à 14 jours pour les mois d'été. Les mois d'hiver, de décembre à mars, sont nettement plus froids, avec des maximales moyennes sous zéro en janvier et février.",
+ "un_jour": [
+  "Matin : commencez par la Cocathédrale Saint-Antoine-de-Padoue pour découvrir le patrimoine religieux du centre de la ville.",
+  "Milieu de matinée : prenez un café à Café Passion ou au Chichi Café avant de poursuivre.",
+  "Après-midi : promenez-vous dans le Parc de la Voie maritime, puis rendez-vous aux Jardins des Floralies.",
+  "Fin d'après-midi : faites une pause au Parc Victorin ou au Parc de la Gare, deux espaces verts pour se détendre.",
+  "Soirée : dînez à Bidon Taverne Culinaire pour une cuisine française de bistro, ou à Magia pour une option italienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : Visitez la Cocathédrale Saint-Antoine-de-Padoue, puis le Parc Victorin et le Parc Perras. Déjeunez à Cora pour un repas simple, puis dînez à Bidon Taverne Culinaire.",
+  "Jour 2 : Consacrez la matinée au Parc de la Voie maritime et aux Jardins des Floralies. L'après-midi, explorez les parcs du secteur Gentilly, comme le Parc Gentilly Ouest et le Parc Gentilly Est. Pour le dîner, optez pour Les Frères Sushi ou Printemps et Kev.",
+  "Jour 3 : Passez la journée à découvrir les Studios éphémères et les parcs du quartier, comme le Parc Daniel-Johnson et le Parc Berthelet. Terminez par une pause au Café Passion ou à Newland Cafe, et un dernier repas chez Votre Maison pour la cuisine grecque."
+ ],
+ "pour_qui": "Longueuil plaira surtout aux voyageurs qui aiment les parcs, la flânerie et les quartiers résidentiels, ainsi qu'à ceux qui souhaitent séjourner sur la rive sud pour rayonner vers Montréal.",
+ "date": "2026-12-19T02:54:03Z",
+ "modele": "claude-haiku-5-5"
+}

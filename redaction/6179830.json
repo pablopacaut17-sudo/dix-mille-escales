@@ -1,0 +1,44 @@
+{
+ "accroche": "Whalley, au Canada, compte 102 555 habitants et offre un réseau de parcs très dense, de la forêt urbaine de Green Timbers aux petites aires de jeux de quartier. Entre galerie d'art, lieux de culte, mémoriaux et une cuisine variée, c'est une ville qui se découvre au fil des rues.",
+ "pourquoi": [
+  "Le réseau de parcs est dense, avec plus de vingt espaces listés, des grands parcs aux simples aires de jeux.",
+  "Green Timbers Urban Forest est une forêt urbaine qui se prête à une longue marche au calme.",
+  "Le patrimoine et la mémoire ont leur place, avec le Red Cedar Stump, les ruines, le Snake Hill et le mémorial BCTF 100.",
+  "La Surrey Art Gallery offre une halte culturelle au milieu des espaces verts.",
+  "La cuisine est variée, avec des restaurants japonais, africains, thaïs, indiens, des pizzerias, des burgers et de nombreux cafés."
+ ],
+ "conseils": [
+  "Prévoyez de la marche, car les parcs sont nombreux et répartis dans la ville ; un plan à pied vous permettra de les relier simplement.",
+  "Commencez par Green Timbers Urban Forest, puis enchaînez sur les parcs plus petits selon votre envie.",
+  "Intégrez le SkyBridge à votre parcours, il figure parmi les lieux à voir et se prête à une pause photo.",
+  "Pour la cuisine indienne, Tandoori Flame, Maharaja Catering et Shagun Sweets font partie des adresses recensées.",
+  "Pour une pause café, Waves Coffee House et Trees Organic sont des options à côté des enseignes plus connues comme Starbucks ou Tim Hortons.",
+  "Renseignez-vous sur les conditions d'accès au Gurdwara Sahib Brookside et à St. Helen's Anglican Church avant de vous y rendre, car ces informations ne figurent pas dans nos données.",
+  "Les horaires, tarifs et conditions d'ouverture ne sont pas disponibles dans nos faits : vérifiez-les directement auprès des lieux avant votre visite.",
+  "Bear Creek Park et Bear Creek Gardens se combinent facilement dans une même matinée ou un même après-midi.",
+  "Les amateurs de jardins peuvent ajouter la Queen Elizabeth Meadows Community Garden à leur parcours."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, car la liste des lieux est longue et les parcs demandent du temps.",
+  "Partir sans vérifier les horaires des lieux de culte et de la galerie, dont les informations ne figurent pas dans nos faits.",
+  "Confondre les petits espaces comme les Tot-Lots ou les bassins de rétention numérotés avec des destinations majeures : ce sont avant tout des espaces de quartier.",
+  "Se limiter aux enseignes de restauration rapide, alors que la liste propose aussi des restaurants et des cafés plus locaux.",
+  "Partir sans consulter la météo du jour, puisque la plupart des visites se font à pied et en plein air."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Whalley, je ne peux donc pas indiquer de mois idéal sans l'inventer. Les parcs et la forêt urbaine se visitent surtout à pied, ce qui rend la météo déterminante pour votre programme. Consultez les prévisions à l'approche de votre départ.",
+ "un_jour": [
+  "Matin : marche dans Green Timbers Urban Forest, pour profiter de la forêt urbaine.",
+  "Midi : pause au Trees Organic ou au Waves Coffee House, ou déjeuner chez Taste of Africa.",
+  "Après-midi : visite de la Surrey Art Gallery.",
+  "Fin d'après-midi : promenade à Bear Creek Park, puis à Bear Creek Gardens.",
+  "Soir : dîner chez Tandoori Flame ou Thai by Thai."
+ ],
+ "trois_jours": [
+  "jour 1 : Green Timbers Urban Forest le matin, Bear Creek Park et Bear Creek Gardens l'après-midi, dîner chez Sushi King George.",
+  "jour 2 : Surrey Art Gallery, puis Gurdwara Sahib Brookside et St. Helen's Anglican Church, avant le Snake Hill, le mémorial BCTF 100 et le Red Cedar Stump.",
+  "jour 3 : parcs de quartier comme Annieville Lions Park, West Village Park, Holland Park, Hellings Park, Queen Mary Park et Peter Pan Park, avec la Queen Elizabeth Meadows Community Garden et le SkyBridge, et déjeuner chez Croffle Co."
+ ],
+ "pour_qui": "Le voyageur qui aime marcher dans les espaces verts, découvrir des lieux de mémoire et des cuisines de quartier, et qui préfère une ville à explorer sans programme serré.",
+ "date": "2026-12-18T20:40:35Z",
+ "modele": "claude-haiku-5-5"
+}

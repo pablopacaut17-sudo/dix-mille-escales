@@ -1,0 +1,41 @@
+{
+ "accroche": "Dúbravka rassemble mémoriaux, églises, musées et sommets accessibles à pied depuis la ville, dans un paysage de collines qui se découvre au fil des sorties. C'est une étape tranquille pour qui veut combiner histoire locale et marche en plein air.",
+ "pourquoi": [
+  "Les mémoriaux sont nombreux et variés, des monuments aux soldats tombés lors de la bataille de Lamač aux hommages aux héros du SNP, ce qui permet de suivre l'histoire militaire de la région de ville en ville.",
+  "Les sommets et belvédères, comme Devínska Kobyla ou Hrubá pleš, offrent des points de vue et des itinéraires de randonnée à la mesure d'une demi-journée.",
+  "Le Dúbravské múzeum et la Stála výstava dejín výpočtovej techniky na Slovensku donnent un aperçu concret de la vie locale et de l'histoire de l'informatique en Slovaquie.",
+  "Les églises et lieux de culte, comme la Kaplnka svätej Rozálie ou le Kostol Ducha Svätého, se visitent facilement entre deux autres étapes.",
+  "Les parcs, comme le Park Družby et la Partizánska lúka, permettent une pause calme au cœur de la ville."
+ ],
+ "conseils": [
+  "Regroupez vos visites par secteur : les mémoriaux et les églises sont relativement proches les uns des autres, ce qui évite des allers-retours inutiles.",
+  "Pour les sommets, prévoyez des chaussures de marche et de l'eau, car les sentiers mènent à des points comme Hrubá pleš, Klanec ou Zečák.",
+  "La Vyhliadková veža Devínska Kobyla est le meilleur endroit pour avoir une vue d'ensemble avant de partir marcher sur les crêtes.",
+  "Ne confondez pas la tour d'observation et le sommet : Devínska Kobyla figure à la fois comme belvédère et comme sommet dans les sources, et les deux se rejoignent dans la même zone.",
+  "Le Biele skaly et le Lantisov hrad se prêtent bien à une sortie de demi-journée, combinée avec une visite au Dúbravské múzeum.",
+  "Pour les pauses, la ville offre des options variées : restaurants de cuisine régionale comme Dobrý Deň, Len tak ou Trojka, cafés comme Café Eva ou Bomba barista, et des pubs comme la Pivotéka MorePiva.",
+  "Si vous aimez la cuisine asiatique, le Shugetsu Ramen & Tsukemen et l'Ázijská reštaurácia Hanoi sont deux adresses à essayer.",
+  "Pour les amateurs d'art, l'Atelier keramiky, výtvarného umenia a tvorby - Katy, galerie et atelier, mérite un arrêt, à condition de vérifier son ouverture sur place."
+ ],
+ "a_eviter": [
+  "Partir en randonnée vers les sommets sans vérifier la météo du jour, les sentiers n'étant pas décrits en détail dans les informations disponibles.",
+  "Prévoir votre journée autour de visites à des horaires précis sans les vérifier : les horaires d'ouverture des musées, églises et galeries ne sont pas connus ici.",
+  "Croire que tous les mémoriaux portant le même intitulé sont identiques : le monument aux soldats tombés à la bataille de Lamač est répertorié à plusieurs reprises, il est donc utile de repérer sa localisation précise avant de partir.",
+  "Négliger les repas et pauses entre deux visites : prévoyez une halte dans l'un des restaurants ou cafés listés, notamment si vous enchaînez plusieurs sommets."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Dúbravka, il n'est donc pas possible d'indiquer une saison plus favorable à partir de ces seules données. Pour les sorties vers les sommets et belvédères, vérifiez les conditions météo quelques jours avant votre départ.",
+ "un_jour": [
+  "Commencez au Dúbravské múzeum pour découvrir l'histoire locale, puis visitez la Stála výstava dejín výpočtovej techniky na Slovensku.",
+  "Déjeunez au Dobrý Deň ou au Len tak, deux restaurants de cuisine régionale.",
+  "Après le repas, rendez-vous au Park Družby puis à la Partizánska lúka pour une marche tranquille.",
+  "Terminez par le Kostol sv. Kozmu a Damiána et la Kaplnka svätej Rozálie, avant de rejoindre un café comme Café Eva."
+ ],
+ "trois_jours": [
+  "Jour 1 : Matinée au Dúbravské múzeum et à la Stála výstava dejín výpočtovej techniky na Slovensku. Déjeuner au Dobrý Deň. Après-midi au Park Družby, à la Partizánska lúka et à l'église sv. Kozmu a Damiána.",
+  "Jour 2 : Randonnée vers Devínska Kobyla, avec arrêt à la Vyhliadková veža Devínska Kobyla pour la vue. Descente par Hrubá pleš ou Zečák selon votre forme. Dîner au Gregory Pizza & Restaurant ou au Belavery.",
+  "Jour 3 : Visite du Lantisov hrad et du Biele skaly, puis halte à l'Atelier Katy. Soirée à la Pivotéka MorePiva ou au Eagle's PUB pour clore le séjour."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à ceux qui aiment marcher, s'intéressent à l'histoire militaire et aux mémoriaux, et apprécient les visites calmes de musées, églises et galeries.",
+ "date": "2026-12-18T21:50:00Z",
+ "modele": "claude-haiku-5-5"
+}

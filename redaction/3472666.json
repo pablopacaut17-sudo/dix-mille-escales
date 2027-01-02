@@ -1,0 +1,43 @@
+{
+ "accroche": "Alegre, municipalité de l'État d'Espírito Santo fondée en 1890, compte un peu moins de 30 000 habitants et se découvre à pied, de place en place. Une ville à taille humaine, où la vie coûte nettement moins cher qu'en France.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec environ 29 000 habitants, où l'on peut se déplacer facilement à pied entre les places.",
+  "Un réseau de praças et de parcs qui rythme la journée, de la Praça Seis de Janeiro au Parque Getúlio Vargas.",
+  "Une offre de restauration variée, des cuisines régionales aux pizzas, sushis et burgers.",
+  "Des prix inférieurs à ceux de la France : l'indice fourni les situe à environ 60 % du niveau français.",
+  "Une ville qui se prête à la flânerie plutôt qu'à un programme chargé de visites."
+ ],
+ "conseils": [
+  "Les places sont le cœur de la visite : prenez le temps de les parcourir au fil de la journée plutôt que de les enchaîner.",
+  "Les données disponibles ne donnent ni adresses précises ni horaires : vérifiez l'emplacement de chaque lieu sur une carte à jour avant de partir.",
+  "Certains noms apparaissent plusieurs fois dans les listes, comme la Praça Seis de Janeiro : assurez-vous de viser le bon lieu.",
+  "Pour une cuisine régionale, Comida e Companhia et Restaurante Casa Velha sont les adresses à essayer en priorité.",
+  "Avec un niveau de prix proche de 60 % du niveau français, les repas au restaurant restent accessibles et se multiplient sans peser lourd sur le budget.",
+  "Pour un repas rapide entre deux étapes, les lanchonetes comme Lanchonete Big, Kimel ou Lanchonete Maná répondent bien au besoin.",
+  "Pour une pause fraîche, Frutos de Goiás, indiqué comme glacier, convient bien en milieu de journée.",
+  "Pour prendre un verre, Bar do Betim, Café Bar Canto Caparaó et Bar e Lanchonete Verdinho offrent des options pour la fin de journée.",
+  "Prévoyez protection solaire et eau : les maximales moyennes dépassent 26 °C toute l'année et frôlent 30 °C en janvier et février."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans plan B : novembre, décembre, janvier et mars sont parmi les mois les plus arrosés, avec 221 mm en décembre.",
+  "Compter sur des horaires ou des adresses non vérifiés, les données disponibles ne les fournissant pas.",
+  "Se fier à la liste brute des lieux sans la contrôler, car certaines places y figurent en double.",
+  "Sortir en milieu de journée en plein été austral sans protection, alors que les températures maximales moyennes avoisinent 30 °C en janvier et février.",
+  "Vouloir tout voir en une seule journée : la ville se parcourt mieux sur deux ou trois jours."
+ ],
+ "quand_partir": "Juin, juillet et août sont les mois les plus secs, avec 25 à 29 mm de pluie par mois et des maximales moyennes autour de 26 °C, les plus doux de l'année. La saison des pluies s'étend de novembre à mars, avec un pic en décembre, tandis que janvier et février sont les mois les plus chauds, avec des maximales proches de 30 °C. Avril, mai et septembre offrent un compromis, avec des pluies plus modérées.",
+ "un_jour": [
+  "Matin : promenade dans la Praça Seis de Janeiro, puis découverte du Parque Getúlio Vargas.",
+  "Midi : déjeuner à Comida e Companhia ou au Restaurante Casa Velha, pour la cuisine régionale.",
+  "Après-midi : détour par la Praça Elias Simão puis la Praça Nelson Simão.",
+  "Fin de journée : glace chez Frutos de Goiás, puis verre au Bar do Betim."
+ ],
+ "trois_jours": [
+  "Jour 1 : places principales (Praça Seis de Janeiro, Praça Rui Barbosa, Praça Bernardino Monteiro), déjeuner à Comida e Companhia.",
+  "Jour 2 : parcs (Parque Getúlio Vargas, Parque de Exposições Geraldo Santos), dîner au Restaurante Casa Velha ou à la Drago Pizzeria.",
+  "Jour 3 : places de quartier (Praça Antônio Correia Monteiro, Praça Sebastião Nogueira da Gama, Praça Maria Júlia Soares, Praça Nelson Simão), pause glacée chez Frutos de Goiás et verre au Café Bar Canto Caparaó."
+ ],
+ "pour_qui": "Le voyageur curieux qui préfère flâner sur les places, goûter la cuisine locale et dépenser avec mesure.",
+ "date": "2026-12-09T17:36:20Z",
+ "modele": "claude-haiku-5-5"
+}

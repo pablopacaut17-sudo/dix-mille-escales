@@ -1,0 +1,43 @@
+{
+ "accroche": "Ekibastouz doit son nom à deux blocs de sel qu'un prospecteur kazakh a marqués au XIXe siècle, puis à un charbon qui a façonné toute son histoire. Entre mines à ciel ouvert, mémoire du Goulag et parcs où l'on se promène, c'est une ville qui se découvre lentement.",
+ "pourquoi": [
+  "Une ville née d'une ressource : la découverte du charbon a conduit à la fondation du village en 1899, puis au premier chargement de charbon par train en décembre 1954.",
+  "Une mémoire difficile : entre les années 1920 et 1950, la ville fut un gigantesque camp du Goulag soviétique, où Alexandre Soljénitsyne fut interné parmi beaucoup d'autres, et un monument aux victimes des répressions politiques en témoigne.",
+  "Une vie religieuse variée, avec une mosquée (Мешіті) et la cathédrale Серафимо-Иверский собор, qui donnent à voir deux traditions présentes dans la ville.",
+  "Une table abordable : selon les données disponibles, le niveau des prix représente environ 43 % de celui de la France.",
+  "Une cuisine variée, des cafés et restaurants géorgiens, ouzbeks ou de plov, comme le Центр плова, aux pubs et restaurants de style plus européen."
+ ],
+ "conseils": [
+  "Commencez par le musée d'histoire locale (Историко-краеведческий музей) : c'est le meilleur endroit pour replacer dans le temps la fondation de la ville, l'exploitation du charbon et le passé du camp.",
+  "Enchaînez avec le monument aux victimes des répressions politiques (Памятник жертвам политических репрессий), qui prolonge la visite du musée et donne une dimension plus personnelle à l'histoire de la ville.",
+  "Pour un repas rapide, les enseignes de restauration rapide Lanzhou sont une option simple ; pour un repas plus posé, le restaurant géorgien Шеки fait partie des adresses listées.",
+  "Les noms de lieux sont en russe ou en kazakh : notez-les en cyrillique sur votre téléphone pour les montrer aux chauffeurs de taxi ou au personnel.",
+  "Le parc Байтерек, le Сквер et la zone de parc (Парковая зона) se prêtent à une promenade tranquille entre deux visites, surtout hors des heures les plus froides.",
+  "La roue panoramique (Колесо обозрения) est un repère facile à trouver et un bon point de vue pour se repérer dans la ville.",
+  "Pendant la saison froide, prévoyez de quoi tenir une coupure d'électricité : en novembre et décembre 2022, la ville a été privée de courant plusieurs jours alors que la température descendait à -30 °C.",
+  "Dans les lieux de culte, adoptez une tenue sobre et couvrez-vous les épaules, par simple respect des fidèles."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement adapté : de décembre à février, les maximales moyennes restent entre -13 et -10 °C environ.",
+  "Compter sur un réseau électrique stable en plein hiver, au vu de la coupure prolongée de novembre-décembre 2022.",
+  "Passer à côté du patrimoine historique en ne visitant que les parcs : le musée et le monument donnent le sens de la ville.",
+  "Arriver sans noms de lieux écrits en cyrillique, alors que la plupart des enseignes et des sites n'ont pas de version française.",
+  "Aborder la ville comme une destination touristique classique : c'est avant tout une ville minière, et l'offre de visites est modeste."
+ ],
+ "quand_partir": "Les normales indiquent des hivers très froids, avec des maximales moyennes d'environ -10 à -13 °C de décembre à février, à éviter si vous n'êtes pas préparé. Les mois les plus chauds, juin à août, atteignent autour de 27 °C de maximale moyenne, mais juillet est aussi le mois le plus pluvieux (56 mm). Mai, avec 21,7 °C, et septembre, avec 18,8 °C, offrent des températures plus douces.",
+ "un_jour": [
+  "Matin : visite du musée d'histoire local (Историко-краеведческий музей) pour comprendre la fondation de la ville et son histoire minière.",
+  "Fin de matinée : recueillement au monument aux victimes des répressions politiques (Памятник жертвам политических репрессий).",
+  "Déjeuner dans un restaurant géorgien, Шеки, ou au Центр плова pour un plov.",
+  "Après-midi : promenade dans le parc Шахтер, puis dans le parc Байтерек.",
+  "Fin de journée : tour de la roue panoramique (Колесо обозрения) pour voir la ville depuis le haut."
+ ],
+ "trois_jours": [
+  "Jour 1 : histoire et mémoire. Visite du musée d'histoire local (Историко-краеведческий музей), puis du monument aux victimes des répressions politiques (Памятник жертвам политических репрессий). Déjeuner à Шеки, cuisine géorgienne.",
+  "Jour 2 : lieux de culte et patrimoine récent. Visite de la mosquée (Мешіті) et de la cathédrale Серафимо-Иверский собор, puis passage au mémorial dédié aux participants à la liquidation des conséquences de la catastrophe de Tchernobyl et au Сквер.",
+  "Jour 3 : parcs et détente. Journée consacrée aux parcs Шахтер, Байтерек et à la zone de parc (Парковая зона), avec un déjeuner dans une adresse de restauration rapide comme Lanzhou et une roue panoramique en fin de journée."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire soviétique et industrielle, qui accepte une ville minière plutôt qu'une destination touristique classique.",
+ "date": "2026-12-19T03:44:23Z",
+ "modele": "claude-haiku-5-5"
+}

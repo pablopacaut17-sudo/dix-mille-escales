@@ -1,0 +1,42 @@
+{
+ "accroche": "Shonai est un bourg du district de Higashitagawa, dans la préfecture de Yamagata, au nord de Honshū. On y vient pour une halte calme, loin des circuits touristiques, avec quelques musées, des parcs et une vie de bourg bien réelle.",
+ "pourquoi": [
+  "Shonai compte environ 20 940 habitants, ce qui en fait une étape à taille humaine, où l'on se déplace à pied et où l'on croise plus facilement les gens du lieu que les touristes.",
+  "Le bourg réunit des musées de tailles différentes, dont le 内藤秀因水彩画記念館, consacré à la peinture à l'aquarelle, et le 石井梅蔵記念館.",
+  "Le 羽越本線列車事故慰霊碑 rappelle un accident ferroviaire de la ligne Uetsu. C'est un lieu de recueillement sobre qui donne une part d'histoire locale à la visite.",
+  "Les parcs 八幡公園 et 八幡スポーツ公園 offrent des espaces de promenade et de détente, avec une végétation plus marquée selon la saison.",
+  "Le niveau de prix est d'environ 0,85 fois celui de la France, ce qui rend les repas et les sorties accessibles."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou en vélo entre les lieux du centre, les distances restant modestes pour un bourg de cette taille.",
+  "Les restaurants de ramen, comme 一幸食堂 et かなめ食堂, sont une bonne entrée en matière pour un déjeuner rapide et simple.",
+  "Pour un repas plus soigné, 和牛料理はんだ et 手打ちうどん鶴 proposent des spécialités différentes, le premier autour du bœuf wagyū, le second autour des udon faits main.",
+  "Le soir, les izakayas et bars comme 居酒屋港余香, しょうじ ou かあちゃん permettent de goûter à la vie de bourg. Certains établissements sont de petite taille, il vaut mieux arriver sans trop d'attente.",
+  "Le café パストラール peut servir de pause entre deux visites.",
+  "Pour un repas sur le pouce, ほっともっと et フレッシュジュース＆インナービューティーBAR couvrent les besoins rapides.",
+  "Consultez les horaires d'ouverture des musées et des restaurants avant de partir, ces informations n'étant pas précisées dans les éléments dont je dispose.",
+  "Pour les déplacements vers et depuis la région, la ligne Uetsu est celle que rappelle le mémorial ferroviaire du site."
+ ],
+ "a_eviter": [
+  "Ne pas se fier au seul nom des adresses : 斎藤美容院 figure dans la liste des restaurants, alors que son nom évoque un salon de coiffure. Vérifiez sur place avant de vous y rendre.",
+  "Ne pas tout planifier pour le même jour : les musées et les parcs se visitent facilement en demi-journée, il est inutile de les enchaîner à la hâte.",
+  "Ne pas compter sur la carte pour trouver des adresses précises : les noms en japonais sont à reconnaître sur les enseignes, une application de traduction peut aider.",
+  "Ne pas négliger la saison des pluies : les mois de juillet, août, novembre et décembre sont les plus arrosés, avec plus de 170 mm de précipitations en moyenne."
+ ],
+ "quand_partir": "Les températures maximales moyennes vont d'environ 1 °C en janvier à près de 27 °C en août, ce qui fait de la fin du printemps et du début de l'automne les périodes les plus confortables pour marcher dans les parcs. Les précipitations sont les plus fortes en juillet, avec 211 mm en moyenne, et restent élevées en novembre et décembre. Avril et mai sont les mois les moins arrosés, avec environ 100 à 103 mm.",
+ "un_jour": [
+  "Matin : visite du 内藤秀因水彩画記念館, puis du 石井梅蔵記念館, qui se trouvent tous deux dans le bourg.",
+  "Midi : déjeuner aux ramen de 一幸食堂 ou de かなめ食堂, ou au restaurant 和牛料理はんだ si vous souhaitez un repas plus soigné.",
+  "Après-midi : promenade au 八幡公園, puis au 八幡スポーツ公园 pour voir les espaces de sport et de détente.",
+  "Fin d'après-midi : arrêt au 羽越本線列車事故慰霊碑, lieu de recueillement qui rappelle un accident de la ligne Uetsu.",
+  "Soir : dîner dans un izakaya comme 居酒屋港余香 ou かあちゃん."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et découverte du centre. Visite du 内藤秀因水彩画記念館 et du 石井梅蔵記念館, puis dîner au restaurant 手打ちうどん鶴 ou 末廣.",
+  "jour 2 : journée dans les parcs. Matinée au 八幡公園, après-midi au 八幡スポーツ公園, avec un café à パストラール. Le soir, sortie dans un bar comme しょうじ ou dans le pub スナック スワン.",
+  "jour 3 : visite au 羽越本線列車事故慰霊碑, puis temps libre pour découvrir les autres restaurants du bourg, par exemple 焼肉・ホルモン NIKU THE KURA pour un dîner de grillades, avant le départ."
+ ],
+ "pour_qui": "Ce bourg conviendra surtout au voyageur curieux de la vie quotidienne japonaise, qui aime flâner, visiter des musées modestes et goûter une cuisine de quartier, sans rechercher les grandes attractions.",
+ "date": "2026-12-09T23:32:29Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,34 @@
+{
+ "accroche": "Les faits fournis sur Lower West Side se limitent au nom, au pays (États-Unis) et à une population de 34 410 habitants, ce qui est trop peu pour rédiger un guide fiable. Ce qui suit signale donc les lacunes plutôt que d'inventer des attraits.",
+ "pourquoi": [
+  "Les faits fournis ne citent aucun lieu, aucune activité ni aucun événement, donc aucune raison précise d'y aller ne peut être justifiée ici.",
+  "Une population de 34 410 habitants suggère une localité de taille moyenne, mais ce chiffre seul ne dit rien de son caractère ni de ce qu'on peut y voir.",
+  "Pour rédiger de vraies recommandations, il faudrait des faits vérifiés sur les quartiers, les sites, les transports ou l'hébergement."
+ ],
+ "conseils": [
+  "Vérifiez d'abord de quelle localité il s'agit : « Lower West Side » désigne couramment un quartier de New York (Manhattan) et il existe d'autres quartiers portant ce nom, ce qui rend l'identification incertaine.",
+  "Avant de réserver, contrôlez la fiche avec une source officielle (office de tourisme, mairie ou site de l'État) pour confirmer la population et la localisation.",
+  "Renseignez-vous sur le mode de déplacement le plus adapté à la zone (voiture, transports en commun ou marche) une fois la localisation confirmée.",
+  "Consultez les horaires et l'ouverture des commerces et des sites directement auprès des gestionnaires, car aucune information de ce type n'est disponible ici.",
+  "Demandez aux habitants ou à un office de tourisme local les adresses utiles, plutôt que de vous fier à une liste générique."
+ ],
+ "a_eviter": [
+  "Se fier à une fiche sans source : le nom et le chiffre de population fournis ne suffisent pas à organiser un séjour.",
+  "Confondre les homonymes et réserver au mauvais endroit, en particulier avec le quartier new-yorkais du même nom.",
+  "Partir sans vérifier les conditions locales sur place, faute de données climatiques ou pratiques dans les faits disponibles."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour cette localité, donc aucune période recommandée ne peut être établie à partir de ces données. Il convient de consulter les relevés météorologiques de la zone exacte avant de fixer les dates.",
+ "un_jour": [
+  "Étape 1 : confirmer la localisation exacte de Lower West Side auprès d'une source officielle (les faits ne fournissent aucun lieu précis).",
+  "Étape 2 : demander à l'office de tourisme ou à la mairie la liste des sites à visiter (non disponible dans les faits fournis).",
+  "Étape 3 : vérifier les horaires d'ouverture des sites retenus avant le départ (non disponibles dans les faits fournis)."
+ ],
+ "trois_jours": [
+  "Jour 1 : vérification de l'identité et de la localisation de la localité, puis recherche de sources locales fiables.",
+  "Jour 2 : repérage des sites, hébergements et moyens de transport auprès d'interlocuteurs locaux, faute de données dans les faits.",
+  "Jour 3 : confirmation des horaires, des tarifs et des conditions de visite auprès des gestionnaires avant de finaliser le séjour."
+ ],
+ "pour_qui": "Ce guide ne peut pas désigner de profil de voyageur à partir des seuls faits fournis ; il faudrait des informations sur la localité pour répondre à cette question.",
+ "date": "2026-12-18T21:52:40Z",
+ "modele": "claude-haiku-5-5"
+}

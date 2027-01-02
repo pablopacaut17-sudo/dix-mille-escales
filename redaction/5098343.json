@@ -1,0 +1,40 @@
+{
+ "accroche": "Garfield, ville américaine d'environ 31 800 habitants, se découvre à pied, de parc en parc, entre des églises de traditions variées et des mémorials. C'est une étape calme, où l'on prend le temps de flâner.",
+ "pourquoi": [
+  "Le réseau de parcs est dense : Main Memorial Park, Weasel Brook Park, Nash Park, Hird Park, Lakeview Park et bien d'autres offrent de nombreux espaces où faire une pause.",
+  "Les églises reflètent une diversité de confessions : une cathédrale russe orthodoxe, une église orthodoxe Saint-Jean-Baptiste, une église polonaise Saints-Pierre-et-Paul, ainsi que plusieurs paroisses catholiques et luthériennes.",
+  "Les mémorials, comme le War Memorial Tank ou le Victory Memorial, permettent de s'arrêter sur des lieux de mémoire, à pied et sans itinéraire compliqué.",
+  "Pour des pauses simples, l'offre comprend des cafés et des restaurants à table, dont Starbucks, Friendly's et Fratelli's Pizza & Pasta."
+ ],
+ "conseils": [
+  "Les faits ne précisent ni horaires ni tarifs : vérifiez-les sur place ou auprès de chaque lieu avant de planifier votre visite.",
+  "Pour les églises, renseignez-vous sur les heures d'ouverture au public ; un office peut limiter la visite.",
+  "Commencez par Main Memorial Park, un bon point de départ pour explorer les parcs.",
+  "Regroupez vos visites par secteur de parcs pour limiter les allers-retours à pied.",
+  "Dunkin' est l'enseigne la plus fréquente de la liste de restauration : pratique pour un café ou un donut rapide le matin.",
+  "Si vous cherchez un repas assis, Friendly's et Fratelli's Pizza & Pasta sont les restaurants à table cités.",
+  "Certains lieux apparaissent deux fois dans la liste (Belmont Hill Park, Dundee Island Park) : vérifiez qu'il s'agit bien de deux espaces distincts avant de les inscrire à votre itinéraire."
+ ],
+ "a_eviter": [
+  "Planifier sans vérifier les horaires des églises : ils ne figurent pas dans les faits, et les offices peuvent empêcher une visite.",
+  "Compter uniquement sur la liste de restauration : elle est courte, dominée par les enseignes rapides, et ne reflète peut-être pas toute l'offre de la ville.",
+  "Supposer que les deux occurrences de Belmont Hill Park et de Dundee Island Park désignent deux lieux différents sans vérification.",
+  "Négliger les mémorials en ne prévoyant que des parcs : le War Memorial Tank et le Victory Memorial se combinent bien avec une promenade."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Garfield : il n'est donc pas possible de recommander une saison à partir de données vérifiées. Avant de partir, consultez les normales de température et de précipitations de la région, et privilégiez les périodes où la promenade d'un parc à l'autre sera la plus agréable.",
+ "un_jour": [
+  "Matin : café ou donut chez Dunkin', puis première promenade à Main Memorial Park.",
+  "Continuez vers Weasel Brook Park ou Nash Park, selon votre envie de marcher.",
+  "Passez par le War Memorial Tank et le Victory Memorial, deux mémorials à découvrir à pied.",
+  "Déjeuner à Fratelli's Pizza & Pasta, restaurant à table cité dans les faits.",
+  "Fin d'après-midi au Plaza Garibaldi, puis détente à Saint Mother Teresa Park."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte des parcs Main Memorial, Main Mall et Main Ave, avec une pause café chez Starbucks.",
+  "jour 2 : églises Saint John the Baptist Orthodox Church, Saint Peter's and Saint Paul's Russian Orthodox Cathedral, Saints Peter and Paul Polish Church et Saint Michael the Archangel Church, à programmer selon les offices.",
+  "jour 3 : parcs Weasel Brook, Lakeview et Dahnert's Lake County, puis Garfield Police Monument, et repas chez Friendly's."
+ ],
+ "pour_qui": "Ce séjour convient surtout au voyageur curieux de patrimoine religieux et d'espaces verts de quartier, qui aime marcher et prendre son temps plutôt qu'enchaîner les grands sites.",
+ "date": "2026-12-18T22:01:44Z",
+ "modele": "claude-haiku-5-5"
+}

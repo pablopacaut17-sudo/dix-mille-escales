@@ -1,0 +1,43 @@
+{
+ "accroche": "Dlhé diely, ville slovaque d'environ 30 000 habitants, se découvre à pied, entre parcs, sites naturels et sommets qui dominent le paysage. C'est une étape calme, où l'on prend le temps de marcher et de manger simplement.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui se parcourt facilement à pied entre ses parcs et ses sites.",
+  "Des espaces verts variés, du Park Družby à la Partizánska lúka, en passant par le Vodárenský park.",
+  "Une succession de sommets, de Kráľov vrch à Hrubý breh, pour qui aime la marche en hauteur.",
+  "Un patrimoine religieux et mémoriel réparti sur un territoire restreint, avec églises, mémoriaux et la grotte de Medzivrstvová.",
+  "Une offre de restauration qui va de la cuisine régionale au pub, en passant par la pizzeria et la pâtisserie."
+ ],
+ "conseils": [
+  "Pour une matinée sans programme, le Park Družby et la Partizánska lúka se prêtent bien à une promenade tranquille.",
+  "Le Náučný chodník Sitina est un sentier d'interprétation : combinez-le avec le sommet Nad Sitinou si vous voulez marcher davantage.",
+  "Les faits ne précisent pas comment les sommets sont reliés entre eux : préparez votre itinéraire sur une carte avant de partir.",
+  "Pour déjeuner dans la cuisine régionale, Mlynská Koliba et le Patrónsky pivovar sont les adresses à retenir ; pour l'international, Lunch break et Olive You.",
+  "Pour une pause sucrée, la Cukráreň u Babičky propose des glaces et des pâtisseries, et Le Patio des pancakes.",
+  "Les pizzerias et pubs sont nombreux, notamment Belavery, Nul Nul, Amélia Restaurant et Eagle's PUB.",
+  "Plusieurs mémoriaux jalonnent la ville, comme la Pamiatka Reformácie ou celui consacré aux victimes de la Seconde Guerre mondiale : prenez le temps de les voir.",
+  "Les horaires et tarifs ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer, notamment pour le Zoo et les musées.",
+  "Le musée Stála výstava dejín výpočtovej techniky na Slovensku est consacré à l'histoire de l'informatique en Slovaquie, un choix original pour une demi-journée de pluie."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans avoir vérifié les horaires d'ouverture des musées, du zoo et des lieux de culte, qui ne figurent pas dans les informations disponibles.",
+  "Ne pas s'engager sur les sommets sans carte ni application de navigation, faute d'itinéraire précisé dans les faits.",
+  "Ne pas limiter ses repas aux restaurations rapides : la ville propose aussi des tables régionales et internationales.",
+  "Ne pas négliger les espaces naturels protégés comme le Pečniansky les, qui demandent de respecter les lieux.",
+  "Ne pas programmer une journée trop chargée : les sites sont nombreux, mais répartis entre parcs, collines et petits musées."
+ ],
+ "quand_partir": "Aucune normale climatique n'ayant été fournie, je ne peux pas proposer de saison fondée sur des données chiffrées. Une part importante de la visite se faisant en extérieur, sur les sommets, les sentiers et dans les parcs, il est prudent de consulter les prévisions avant chaque sortie et de garder en réserve des alternatives couvertes, comme les musées et les églises.",
+ "un_jour": [
+  "Matin : promenade au Park Družby, puis à la Partizánska lúka.",
+  "Midi : déjeuner à la Mlynská Koliba ou au Patrónsky pivovar pour la cuisine régionale.",
+  "Après-midi : montée vers le sommet Nad Sitinou, puis parcours du Náučný chodník Sitina.",
+  "Fin de journée : pause glace à la Cukráreň u Babičky, puis dîner à Olive You."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Zoo, de la Botanická záhrada et du Park Družby, puis dîner à l'Eagle's PUB.",
+  "jour 2 : randonnée sur les sommets Kráľov vrch, Starý grunt I et II, et Tôňava, avec une pause à la grotte de Medzivrstvová si le temps le permet.",
+  "jour 3 : visites du Vodárenské múzeum et du musée de l'histoire de l'informatique, des églises Kostol svätého Františka z Assisi et Kostol Narodenia Panny Márie, puis promenade au Pečniansky les."
+ ],
+ "pour_qui": "Ce guide conviendra surtout au voyageur qui aime marcher, alterner nature et petits musées, et qui apprécie les tables simples et sans prétention.",
+ "date": "2026-12-18T22:07:53Z",
+ "modele": "claude-haiku-5-5"
+}

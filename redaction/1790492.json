@@ -1,0 +1,41 @@
+{
+ "accroche": "Xiangtan, ville de Chine d'environ 959 000 habitants, se découvre à pied, entre parcs, lieux de mémoire et tables locales. Elle convient à ceux qui préfèrent les villes moins fréquentées par les circuits touristiques.",
+ "pourquoi": [
+  "Une ville de taille moyenne, où la vie quotidienne se voit davantage que dans les grandes métropoles.",
+  "Plusieurs lieux de mémoire rassemblés, dont la statue en bronze de Mao Zedong (毛主席铜像) et le Mémorial aux soldats tombés contre le Japon (抗日阵亡将士纪念碑).",
+  "Des musées à taille humaine, comme le Musée Qi Baishi (齐白石纪念馆) et le Musée de l'histoire de l'établissement (校史馆).",
+  "Une cuisine variée, des cafés de bubble tea aux plats du Hunan, en passant par les soupes de nouilles et les restaurants de hotpot.",
+  "Des espaces verts nombreux, comme le parc 和平公园 ou le parc 湖湘公园, idéaux pour une pause entre deux visites."
+ ],
+ "conseils": [
+  "Notez les noms en caractères chinois sur votre téléphone ou une carte, et montrez-les à votre chauffeur ou aux passants, car c'est le moyen le plus sûr de vous faire comprendre.",
+  "Vérifiez les horaires de chaque lieu avant de vous déplacer : les faits disponibles ne les indiquent pas, et ils peuvent varier.",
+  "Certaines entrées de la liste sont mal classées : 湘潭市下摄司养老中心 est un centre pour personnes âgées, 顺心不锈钢铝合金 et 赛维干洗店 sont des commerces. Ne les intégrez pas à votre itinéraire sans confirmation.",
+  "Pour un repas copieux et local, 盛香煲仔饭 propose des plats en casserole, et 聚茗楼 sert du dim sum.",
+  "Si vous aimez les plats relevés, 重庆冷锅鱼 et 重庆旮旮老火锅 sont deux adresses de hotpot à considérer.",
+  "Pour des nouilles rapides, 周师傅鸭霸王手工面馆, 壹福记面馆 et 嗦一碗粉铺 sont cités dans la sélection.",
+  "Le cœur de la ville se visite bien à pied : prévoyez des chaussures confortables et une marge de temps entre les lieux."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à la catégorie « Parc » : plusieurs entrées ne désignent que des terrains (草地, 荒地, 灌木) ou des commerces.",
+  "Partir sans nom en caractères chinois, ce qui complique les déplacements et les commandes.",
+  "Visiter les lieux de mémoire ou les musées sans avoir vérifié leurs horaires.",
+  "Limiter ses repas aux chaînes comme 肯德基 ou 正新鸡排, alors que la sélection propose de nombreuses tables locales."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Xiangtan, je ne peux donc pas recommander une saison en particulier. Avant de réserver, consultez des données météo récentes pour la ville afin d'adapter vos visites aux parcs et aux déplacements à pied.",
+ "un_jour": [
+  "Matin : promenade au parc 和平公园, puis visite du Mémorial aux soldats tombés contre le Japon (抗日阵亡将士纪念碑).",
+  "Midi : déjeuner à 好口福湘菜馆 pour goûter la cuisine du Hunan.",
+  "Après-midi : statue en bronze de Mao Zedong (毛主席铜像), puis l'ancienne demeure de Qiu Jin (秋瑾故居).",
+  "Fin d'après-midi : détente au parc 湖湘公园.",
+  "Soir : dîner à 盛香煲仔饭 ou 聚茗楼."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville. Matin au parc 和平公园, puis la statue de Mao Zedong (毛主席铜像) et le Mémorial aux soldats tombés contre le Japon (抗日阵亡将士纪念碑). Déjeuner à 花溪牛肉粉, puis visite des vestiges de la gare routière 谭宝汽车站遗址.",
+  "jour 2 : musées et mémoire. Visite du Musée Qi Baishi (齐白石纪念馆), du Musée de l'histoire de l'établissement (校史馆) et de l'ancienne demeure de Qiu Jin (秋瑾故居). Dîner à 周师傅鸭霸王手工面馆 ou 壹福记面馆.",
+  "jour 3 : nature et détente. Ascension du sommet 唐家山, puis temps libre dans les parcs 白石公园 et 菊花塘公园. Dîner de hotpot à 重庆旮旮老火锅 ou 重庆冷锅鱼."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie chinoise hors des grands axes, qui aime marcher, visiter des lieux de mémoire et manger local sans programme trop serré.",
+ "date": "2026-12-18T20:08:07Z",
+ "modele": "claude-haiku-5-5"
+}

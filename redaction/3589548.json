@@ -1,0 +1,43 @@
+{
+ "accroche": "San Sebastián est une petite ville guatémaltèque d'environ 29 000 habitants, à découvrir au rythme de son parc et de ses adresses populaires. Plus de quinze tables, cafés et bars vous attendent, entre pizzas, poulet et cuisine de comedor.",
+ "pourquoi": [
+  "Vous y trouverez une ville à taille humaine, loin des itinéraires de visite classiques, avec une vie locale visible au fil des rues.",
+  "Le parque Ocosito offre un espace de promenade pour commencer ou terminer la journée.",
+  "Le Turicentro Villas Aracely, répertorié comme site à voir, complète la visite par un lieu plus particulier.",
+  "La variété des adresses, des comedores aux cafés en passant par les bars, permet de goûter le quotidien de la ville.",
+  "Les spécialités de poulet y sont bien représentées, avec plusieurs adresses aux approches différentes."
+ ],
+ "conseils": [
+  "Les faits ne donnent pas d'horaires : vérifiez-les sur place avant de vous déplacer, notamment pour le Turicentro et les restaurants.",
+  "Pour un repas simple et local, le Comedor Thelma est une bonne entrée en matière.",
+  "Si vous aimez le poulet, comparez La Casa Del Pollo, Pollolondia et Pollo A La Lena, trois adresses différentes pour un même plat.",
+  "Pour une pause café, Cibernet Danielito et Tortas Mexicanas Santa Lucía sont répertoriés comme cafés.",
+  "Mario's Pizza constitue une option simple si vous voulez changer de cuisine.",
+  "Les bars Cervecería La Orientana et Cerviceria San Francisco se prêtent à une fin de journée tranquille.",
+  "Prévoyez un peu de monnaie pour les petites adresses, où le paiement par carte n'est pas forcément accepté.",
+  "Demandez votre chemin aux habitants : les adresses et points de repère ne figurent pas dans nos faits, et les noms des lieux suffisent souvent à se repérer."
+ ],
+ "a_eviter": [
+  "Ne vous fiez pas à une adresse sans avoir vérifié ses horaires, les informations disponibles étant incomplètes.",
+  "Ne réduisez pas votre séjour à un seul lieu : le parc et le Turicentro sont les deux sites à voir répertoriés, mieux vaut alterner avec les tables de la ville.",
+  "Ne jugez pas une adresse sur son seul nom ou sa catégorie : un bar ou un café peut aussi servir des repas.",
+  "Ne partez pas sans projet pour le repas du midi, plusieurs adresses sont des restaurants simples qui peuvent fermer à des heures variables.",
+  "Ne négligez pas la préparation : la ville est petite, et les informations pratiques doivent être confirmées sur place."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour San Sebastián, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez avant de partir des sources météorologiques locales, et prévoyez une marge pour les moments passés en extérieur, au parc comme au Turicentro.",
+ "un_jour": [
+  "Matin : promenade au parque Ocosito.",
+  "Midi : déjeuner au Comedor Thelma ou au Restaurante Costa Azul.",
+  "Après-midi : visite du Turicentro Villas Aracely.",
+  "Pause : café chez Cibernet Danielito ou Tortas Mexicanas Santa Lucía.",
+  "Soir : verre à la Cervecería La Orientana."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Turicentro Villas Aracely, déjeuner au Comedor Thelma, dîner chez Mario's Pizza.",
+  "jour 2 : promenade au parque Ocosito, pause café chez Cibernet Danielito, dîner au Restaurante Costa Azul.",
+  "jour 3 : journée plus libre, poulet à La Casa Del Pollo ou Pollolondia, puis verre au bar Cerviceria San Francisco."
+ ],
+ "pour_qui": "Le voyageur curieux qui apprécie les adresses simples et populaires, et qui aime flâner dans une petite ville sans programme trop chargé.",
+ "date": "2026-12-18T22:11:24Z",
+ "modele": "claude-haiku-5-5"
+}

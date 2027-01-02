@@ -1,0 +1,39 @@
+{
+ "accroche": "Werdau est une ville allemande d'environ 20 500 habitants, à taille humaine, loin des grands centres touristiques. Les informations vérifiées sur elle sont peu nombreuses, donc ce guide se limite à des conseils généraux et à ce qui peut être affirmé avec certitude.",
+ "pourquoi": [
+  "Sa taille modeste permet de se déplacer à pied et de prendre le temps d'observer la vie locale.",
+  "Elle offre une découverte de l'Allemagne hors des métropoles, dans une ville de taille moyenne à petite.",
+  "Elle convient à qui préfère une ambiance calme et des rues peu fréquentées à l'effervescence des grandes villes."
+ ],
+ "conseils": [
+  "Avant le départ, consultez l'office de tourisme ou le site officiel de la ville pour obtenir un plan et des informations à jour.",
+  "Téléchargez une carte hors ligne sur votre téléphone, utile si le réseau est faible ou si vous n'avez pas de forfait data.",
+  "Vérifiez les horaires d'ouverture des commerces, restaurants et lieux visités, qui peuvent varier d'un jour à l'autre.",
+  "Dans une ville de cette taille, l'offre de services est souvent plus limitée que dans les métropoles : anticipez vos repas et vos trajets.",
+  "Prévoyez de la monnaie, car certains petits établissements n'acceptent pas toujours la carte bancaire.",
+  "Apprenez quelques formules de politesse en allemand ; l'anglais n'est pas forcément parlé partout.",
+  "Renseignez-vous sur les liaisons de transport vers la ville et sur leurs horaires avant de réserver votre hébergement."
+ ],
+ "a_eviter": [
+  "Se fier à des adresses ou horaires anciens trouvés en ligne sans les vérifier sur place ou auprès de la source officielle.",
+  "Arriver sans plan de transport : vérifiez à l'avance les moyens de rejoindre la ville et d'en repartir.",
+  "Supposer que tout le monde parle anglais ; quelques mots d'allemand facilitent nettement les échanges.",
+  "Planifier une journée trop chargée : dans une ville de cette taille, il est plus agréable de flâner que de courir d'un lieu à l'autre."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, aucune recommandation saisonnière fondée ne peut être formulée ici. Consultez les données météorologiques officielles pour la période envisagée et adaptez vos vêtements en conséquence.",
+ "un_jour": [
+  "Matin : arrivée et première promenade à pied pour repérer le centre et les axes principaux, à partir d'un plan récupéré à l'office de tourisme.",
+  "Midi : pause dans un établissement de restauration choisi sur place, en vérifiant au préalable ses horaires d'ouverture.",
+  "Début d'après-midi : visite des lieux publics qui vous intéressent, à identifier sur place et à confirmer auprès de l'office de tourisme.",
+  "Fin d'après-midi : flânerie dans les rues calmes, au rythme de la ville, pour observer la vie locale.",
+  "Soirée : dîner simple et retour à l'hébergement, en ayant prévu votre trajet de retour à l'avance."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première découverte à pied du centre, avec retrait de plan et d'informations à l'office de tourisme.",
+  "jour 2 : visite à votre rythme des lieux publics identifiés sur place, avec une pause déjeuner dans un établissement vérifié à l'avance.",
+  "jour 3 : temps libre pour revenir sur les endroits appréciés, faire quelques achats de proximité et préparer le départ en vérifiant les horaires de transport."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime les villes à taille humaine, qui prépare son séjour en amont et qui apprécie d'explorer à son propre rythme.",
+ "date": "2026-12-18T22:56:04Z",
+ "modele": "claude-haiku-5-5"
+}

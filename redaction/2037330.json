@@ -1,0 +1,41 @@
+{
+ "accroche": "Fuyuan est une petite ville de 30 000 habitants, où l'on flâne entre parcs au bord de l'eau, sommet panoramique et cafés. Son offre est modeste, mais elle se découvre tranquillement, au rythme local.",
+ "pourquoi": [
+  "Le sommet Nanshan (南山) offre une montée simple vers un point de vue sur la ville et ses environs.",
+  "Les quatre parcs (Xishan, Xiangyang, Yanjiang et Binjiang) permettent de profiter d'espaces verts répartis dans la ville, dont certains longent le fleuve.",
+  "Le monument dédié aux héros soviétiques de la marine rappelle une page d'histoire liée à la région et mérite un arrêt.",
+  "Le pavillon Dongming (东明阁) complète la visite par un site architectural à découvrir à pied.",
+  "La ville compte de nombreux cafés et restaurants variés, où l'on peut goûter à la fois des glaces, des plats chinois et des spécialités proposées dans les enseignes en russe."
+ ],
+ "conseils": [
+  "Les enseignes sont majoritairement en chinois, et certaines en russe : prévoyez une application de traduction ou des photos de vos plats favoris pour commander.",
+  "Les noms de lieux figurent en chinois, avec parfois une traduction russe : notez-les dans les deux langues pour les montrer à un taxi ou à un passant.",
+  "Le parc Binjiang et le parc Yanjiang longent le fleuve : privilégiez-les pour une promenade en fin de journée.",
+  "Commencez la journée par le sommet Nanshan, afin de profiter de la vue avant que la ville ne s'active.",
+  "Le glacier « Снежный ледяной городок » est une étape idéale par temps froid ou pour une pause fraîche ; vérifiez qu'il est ouvert avant de vous y rendre.",
+  "Pour une pause rapide, les cafés de glaces et de bubble tea sont nombreux ; l'enseigne 蜜雪冰城 apparaît deux fois dans les adresses retenues, ce qui en fait un repère pratique.",
+  "Pour un repas plus consistant, le café Pelmeni (Пельмени) et le restaurant Roma (Рома) sont des options à essayer.",
+  "Avant de partir, notez les horaires d'ouverture de chaque lieu : les faits disponibles ne les précisent pas."
+ ],
+ "a_eviter": [
+  "Ne partez pas du principe que le personnel parle français ou anglais ; préparez quelques mots ou une appli de traduction.",
+  "Ne vous fiez pas à une seule source d'information pour les horaires : vérifiez-les sur place ou auprès de votre hébergement avant chaque visite.",
+  "Ne planifiez pas toutes les visites dans la même journée : les parcs et le sommet demandent du temps, et la ville est petite.",
+  "N'oubliez pas de consulter la météo de la région avant de partir pour les sorties en plein air."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis : je ne peux donc pas recommander une saison à partir de données chiffrées. Avant de fixer vos dates, consultez des prévisions ou des données météorologiques récentes pour la région, notamment si vous prévoyez la montée au sommet ou des heures dans les parcs.",
+ "un_jour": [
+  "Matin : montée au sommet Nanshan (南山) pour le point de vue sur la ville.",
+  "Milieu de journée : déjeuner au restaurant Roma (Рома) ou à Miша дружба (Миша дружба), selon l'envie.",
+  "Après-midi : visite du pavillon Dongming (东明阁), puis promenade dans le parc Xishan (西山公园).",
+  "Fin de journée : détente le long du fleuve au parc Binjiang (滨江公园), avec une pause glace ou bubble tea dans une enseigne 蜜雪冰城."
+ ],
+ "trois_jours": [
+  "Jour 1 : montée au sommet Nanshan (南山) le matin, puis déjeuner au restaurant Roma (Рома) et après-midi au parc Xishan (西山公园) pour une promenade tranquille.",
+  "Jour 2 : visite du pavillon Dongming (东明阁) et du monument dédié aux héros soviétiques de la marine, suivies d'un dîner au café Pelmeni (Пельмени). Prévoyez une pause au glacier « Снежный ледяной городок » si le temps le permet.",
+  "Jour 3 : parcours des parcs Xiangyang (向阳公园), Yanjiang (沿江公园) et Binjiang (滨江公园), en longeant le fleuve, avec une pause dans un café comme Malatan (Malatan) ou Кофейня самая хорошая (Кофейня самая хорошая) avant de rentrer."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux, qui aiment flâner dans des villes calmes, découvrir des parcs en bord de fleuve et goûter aux cafés locaux, sans attendre de grands sites touristiques.",
+ "date": "2026-12-18T22:07:31Z",
+ "modele": "claude-haiku-5-5"
+}

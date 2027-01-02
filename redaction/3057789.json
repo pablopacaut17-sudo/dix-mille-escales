@@ -1,0 +1,41 @@
+{
+ "accroche": "Ružomberok, ville slovaque de 26 671 habitants, réunit églises, musées et mémoriaux au pied de sommets et de rochers percés de grottes. Ses belvédères offrent des vues sur la ville, et ses cafés et restaurants permettent de faire une pause entre deux visites.",
+ "pourquoi": [
+  "Le patrimoine religieux est varié, avec l'église Saint-Martin, l'église Saint-André, l'église évangélique, la synagogue et le château Sainte-Sophie.",
+  "Les belvédères comme la Veľká skala et la Skalka offrent des points de vue sur la ville.",
+  "Les sommets (Predný Čebrať, Priechod, Mních) et les nombreuses grottes attirent les marcheurs et les amateurs de nature.",
+  "Les musées, dont le Liptovské múzeum et la Galéria Ľudovíta Fullu, complètent la visite de la ville.",
+  "Plusieurs mémoriaux, comme le canon symbolique du SNP ou le monument aux victimes des deux guerres mondiales, rappellent l'histoire du XXe siècle."
+ ],
+ "conseils": [
+  "Les noms des lieux sont en slovaque : apprenez quelques mots utiles comme múzeum (musée), kostol (église), skala (rocher) et pamätník (mémorial) pour vous repérer sur les panneaux.",
+  "Les horaires des musées et des églises ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Pour les grottes et les sommets, prévoyez des chaussures de marche et renseignez-vous sur l'accessibilité de chaque site avant de partir.",
+  "Pour la cuisine régionale, la Koliba Likavka, la Chata pod Brdom, le Biely dom et la Motajka Grill & Bar sont cités dans les adresses utiles.",
+  "Pour une pizza ou un repas plus simple, le Ristorante Camino, la Reštaurácia Italiana et le Concordia Pub 1906 font partie des options proposées.",
+  "Le Café Bistro Rínok propose une cuisine française et des sandwichs, une bonne option pour une pause en journée.",
+  "Combinez les musées du centre avec les belvédères : les deux se visitent facilement dans une même journée."
+ ],
+ "a_eviter": [
+  "Partir vers les grottes ou les sommets sans équipement adapté ni information sur le parcours.",
+  "Limiter votre visite au centre et renoncer aux belvédères et aux sommets, qui constituent une part importante de ce qu'offre la ville.",
+  "Croire que tous les restaurants proposent la même cuisine : certains sont des pizzerias, d'autres des adresses régionales ou des pubs.",
+  "Passer devant les mémoriaux sans s'arrêter : ils rappellent des pans de l'histoire locale.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, puisque les informations disponibles ne les mentionnent pas."
+ ],
+ "quand_partir": "Les données de normales climatiques ne figurent pas dans les informations disponibles, je ne peux donc pas indiquer la meilleure saison en m'appuyant dessus. Avant de fixer vos dates, consultez des relevés météo fiables, car la praticabilité des sommets et des grottes dépend directement des conditions du moment.",
+ "un_jour": [
+  "Matin : visite de la Galéria Ľudovíta Fullu, puis du Liptovské múzeum.",
+  "Midi : déjeuner à la Koliba Likavka ou à la Chata pod Brdom, pour la cuisine régionale.",
+  "Après-midi : découverte de l'église Saint-Martin, de la synagogue et du Mestký palác Štefana Rakovského.",
+  "Fin de journée : montée jusqu'au belvédère Veľká skala pour voir la ville."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre-ville et églises. Visite de l'église de Tous-les-Saints, de l'église Saint-André, de l'église de l'Exaltation-de-la-Sainte-Croix, de l'église évangélique, de l'église Saint-Martin et du château Sainte-Sophie. Dîner au Concordia Pub 1906.",
+  "Jour 2 : musées et mémoriaux. Visite du musée scout Václav Rubeš, du Liptovské múzeum, de la Galéria Ľudovíta Fullu, du canon symbolique du SNP, du monument aux victimes de la Seconde Guerre mondiale, de la Partizánska matka et de la locomotive à vapeur Korytnička, avec une pause au Café Bistro Rínok.",
+  "Jour 3 : nature. Randonnée vers les belvédères Veľká skala et Skalka, puis vers les sommets Predný Čebrať, Priechod et Mních, avec arrêt à la grotte Vlčí zub. Déjeuner à la Motajka Grill & Bar."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine et de nature, qui aime alterner visites d'églises et de musées avec des marches vers les belvédères, les sommets et les grottes.",
+ "date": "2026-12-18T22:21:11Z",
+ "modele": "claude-haiku-5-5"
+}

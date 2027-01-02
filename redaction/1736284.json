@@ -1,0 +1,40 @@
+{
+ "accroche": "Changloon est une petite ville de Malaisie d'environ 19 000 habitants, à l'échelle humaine. Les chiffres disponibles en font une destination abordable, à condition de bien choisir sa saison.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 19 000 habitants, qui se découvre sans précipitation.",
+  "Un niveau de prix d'environ 41 % de celui de la France, qui permet de voyager à petit budget.",
+  "Des températures maximales stables toute l'année, entre 28 et 32 °C, sans grand contraste saisonnier.",
+  "Une période relativement sèche en début d'année, surtout en février et en mars, où les cumuls de pluie sont les plus faibles."
+ ],
+ "conseils": [
+  "Viser février ou mars, les deux mois les moins arrosés selon les normales (39 mm en février, 95 mm en mars).",
+  "Prévoir un imperméable léger ou un parapluie d'octobre à janvier, période où les cumuls mensuels dépassent 280 mm.",
+  "Éviter de bâtir un programme rigide en novembre, le mois le plus pluvieux (355 mm), et garder des activités de repli.",
+  "Opter pour des vêtements légers et respirants : les maxima restent autour de 28 à 32 °C tout au long de l'année.",
+  "Dans une ville de cette taille, vérifier à l'avance l'hébergement et les moyens de transport plutôt que de compter sur une offre abondante sur place.",
+  "Profiter du niveau de prix modéré pour les repas et les dépenses courantes, en gardant une marge pour les imprévus.",
+  "Consulter les horaires et tarifs en vigueur juste avant le départ, car ces informations ne peuvent pas être garanties à distance.",
+  "Commencer ses journées tôt lorsque la chaleur est la plus forte en milieu de journée, les maxima étant élevés même en saison fraîche."
+ ],
+ "a_eviter": [
+  "Venir en novembre sans prévoir de journées de repli, puisque c'est le mois le plus humide de l'année.",
+  "Prendre le rapport de prix avec la France pour un tarif précis : c'est un indicateur global, non un prix d'achat.",
+  "S'attendre à une grande variété de services dans une ville de moins de 19 000 habitants.",
+  "Chercher un contraste de températures entre les saisons : l'écart entre le mois le plus chaud et le plus frais reste faible."
+ ],
+ "quand_partir": "Les normales placent la saison la moins pluvieuse entre février (39 mm) et mars (95 mm), avec des maxima proches de 30 à 31 °C. D'octobre à décembre, les cumuls mensuels dépassent 280 mm, avec un pic en novembre (355 mm). Les températures restent proches toute l'année, si bien que le choix de la période dépend surtout de la pluie.",
+ "un_jour": [
+  "Matin : promenade à pied dans la ville, en profitant des heures les plus fraîches avant que la chaleur ne monte.",
+  "Milieu de journée : déjeuner dans un établissement local, où les prix restent nettement inférieurs à ceux de la France.",
+  "Après-midi : déambulation libre dans les rues de la ville, à votre rythme, en gardant une pause pour les heures les plus chaudes.",
+  "Fin de journée : retour tranquille à l'hébergement, en veillant à rentrer avant d'éventuelles averses si la saison y est sujette."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première découverte à pied du centre-ville, pour prendre la mesure de la taille et du rythme de la ville.",
+  "Jour 2 : journée consacrée aux quartiers et aux lieux qui vous intéressent le plus, avec une pause en milieu de journée à cause de la chaleur.",
+  "Jour 3 : matinée libre pour revenir sur les endroits appréciés, puis départ en gardant une marge de temps pour les transports."
+ ],
+ "pour_qui": "Le voyageur qui aime les villes modestes et à taille humaine, qui cherche un budget maîtrisé et qui peut voyager de préférence en saison sèche.",
+ "date": "2026-12-10T00:35:17Z",
+ "modele": "claude-haiku-5-5"
+}

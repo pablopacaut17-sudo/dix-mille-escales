@@ -1,0 +1,43 @@
+{
+ "accroche": "Jangheung est un district de la province du Jeolla du Sud, en Corée du Sud, peuplé d'environ 34 500 habitants. Entre sommets accessibles, parc au bord du Tamjin, musées et tables de fruits de mer, c'est une étape simple à construire autour de quelques lieux bien identifiés.",
+ "pourquoi": [
+  "Quatre sommets sont répertoriés sur place (북민산, 갈비봉, 세일봉, 당뫼산), ce qui en fait une bonne base pour une marche en hauteur.",
+  "Le district compte plusieurs musées, dont le 정남진천문과학관 et le 귀족호도박물관, pour compléter une journée de visite.",
+  "Le parc 탐진강둔치공원, au bord de la rivière Tamjin, offre un espace pour une pause en plein air.",
+  "La liste des restaurants est variée : cuisine coréenne, poisson et fruits de mer, bœuf, et même un restaurant de blowfish (신라복집).",
+  "Le niveau de prix est d'environ 0,75 par rapport à la France selon l'indicateur disponible, ce qui rend les repas et la visite plutôt abordables."
+ ],
+ "conseils": [
+  "Beaucoup de noms de lieux ne sont indiqués qu'en coréen : notez-les en hangeul ou montrez-les à votre hébergement pour vous orienter sans difficulté.",
+  "Pour les fruits de mer, 탐진해물탕, 일번지회센터 et 구루메 sont signalés comme restaurants de poisson, tandis que 신라복집 est spécialisé dans le blowfish.",
+  "Si vous aimez la viande, 장흥천관한우식당 est répertorié comme restaurant de bœuf.",
+  "Le sommet 갈비봉 et les autres monts sont des points de départ de marche : prévoyez des chaussures adaptées et de l'eau.",
+  "Vérifiez les horaires des musées avant de vous déplacer, car les fiches disponibles ne les détaillent pas.",
+  "Le parc 탐진강둔치공원 se prête bien à une fin de journée, en complément des visites du matin.",
+  "Avec un niveau de prix inférieur à celui de la France, un budget repas simple reste confortable même en testant plusieurs adresses.",
+  "Prévoyez un rythme souple : entre deux sommets, deux musées et plusieurs restaurants, une demi-journée par type d'activité suffit."
+ ],
+ "a_eviter": [
+  "Monter aux sommets en plein hiver sans équipement : la température maximale moyenne de janvier n'est que de 5,5 °C.",
+  "Venir en juillet ou août sans prévoir la pluie, avec des cumuls moyens de 284 mm en juillet et 259 mm en août.",
+  "Supposer que tous les lieux et restaurants sont indiqués en français ou en anglais : la plupart des noms sont en coréen.",
+  "Vouloir tout voir en une seule journée, en enchaînant sommets, musées et restaurants.",
+  "Compter sur des horaires ou tarifs précis : ces informations ne figurent pas dans les données disponibles et doivent être vérifiées sur place."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des températures maximales moyennes de 20 à 24 °C d'avril à juin et de septembre à octobre, avec des pluies plus modérées en octobre (75 mm) qu'en juillet (284 mm). Octobre semble le mois le plus équilibré, avec une température maximale moyenne de 19,8 °C et des pluies relativement contenues. Juillet et août sont plus chauds (26 à 28 °C) mais ont les cumuls de pluie les plus élevés.",
+ "un_jour": [
+  "Matin : monter à l'un des sommets, 북민산 ou 갈비봉, selon votre niveau et la météo.",
+  "Midi : déjeuner au 신라복집 pour goûter le blowfish, ou au 탐진해물탕 pour des fruits de mer.",
+  "Début d'après-midi : visite du 정남진천문과학관.",
+  "Fin d'après-midi : promenade au 탐진강둔치공원, au bord de la rivière Tamjin.",
+  "Soir : dîner au 장흥천관한우식당 si vous souhaitez manger du bœuf."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du 정남진천문과학관 puis du 귀족호도박물관, et dîner au 탐진해물탕.",
+  "Jour 2 : marche vers les sommets 세일봉 puis 당뫼산 le matin, et après-midi au 탐진강둔치공원.",
+  "Jour 3 : découverte du 장흥우드랜드 et du 장흥동학농민혁명기념관, avec déjeuner au 맷돌 ou au 미청."
+ ],
+ "pour_qui": "Un voyageur curieux qui aime alterner marche en montagne, visites de musées locaux et bonne table de fruits de mer, et qui préfère une étape posée à un programme chargé.",
+ "date": "2026-12-09T16:18:05Z",
+ "modele": "claude-haiku-5-5"
+}

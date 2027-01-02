@@ -1,0 +1,40 @@
+{
+ "accroche": "Lucas est une petite ville brésilienne d'environ 27 700 habitants, où les prix sont nettement plus bas qu'en France. La chaleur y est présente toute l'année, avec une saison sèche bien marquée qui guide le choix des dates.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 27 700 habitants, qui se parcourt facilement et laisse de la place à des échanges simples.",
+  "Un coût de la vie inférieur à celui de la France : le niveau des prix est d'environ 60 % du niveau français.",
+  "Une saison sèche nette de juin à août, pendant laquelle les précipitations restent très faibles (9 à 16 mm par mois).",
+  "Un séjour à découvrir au rythme local, en prenant le temps de s'adapter au climat chaud."
+ ],
+ "conseils": [
+  "Les températures maximales dépassent 30 °C presque toute l'année : organisez vos sorties extérieures tôt le matin et en fin de journée.",
+  "Emportez chapeau, crème solaire et une bouteille d'eau dès le départ, car le soleil est fort toute la journée.",
+  "Si vous venez de novembre à mars, prévoyez un imperméable ou un parapluie : les pluies y sont abondantes, de 170 à 224 mm par mois.",
+  "Avec un niveau de prix proche de 60 % du niveau français, votre budget sera plus léger, mais cet indice ne détaille pas le coût des transports ou de l'hébergement.",
+  "Gardez de la monnaie et de petites coupures sur vous pour les achats du quotidien.",
+  "Les horaires des commerces et des services ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de planifier vos journées.",
+  "Pendant la saison sèche, prévoyez tout de même de l'eau à emporter pour vos déplacements à pied, car la chaleur reste élevée."
+ ],
+ "a_eviter": [
+  "Viser la saison des pluies (de décembre à mars) sans prévoir d'imperméable ni de plan de repli pour les journées humides.",
+  "Sortir en milieu de journée, surtout en septembre, le mois le plus chaud avec 38,1 °C de température maximale moyenne.",
+  "Sous-estimer la chaleur de juin à août : les pluies sont faibles, mais les maximales restent entre 32 et 36,5 °C.",
+  "Se fier uniquement à l'indice de prix pour établir un budget, car il ne donne pas le détail de chaque poste de dépense.",
+  "Partir sans rien vérifier sur place : les informations pratiques disponibles sur la ville sont limitées."
+ ],
+ "quand_partir": "Les mois les plus secs sont juin, juillet et août, avec 9 à 16 mm de pluie, mais les températures maximales y atteignent 32 à 36,5 °C. Mai offre la température maximale la plus basse de l'année (30,8 °C) pour une pluviosité encore modérée (45 mm). Septembre est le mois le plus chaud (38,1 °C) : il vaut mieux l'éviter si la chaleur vous pèse.",
+ "un_jour": [
+  "Tôt le matin : profitez de la fraîcheur relative pour marcher et visiter les rues avant que la chaleur ne s'installe.",
+  "Milieu de journée : faites une pause à l'ombre et buvez régulièrement, les maximales dépassant souvent 30 °C.",
+  "Fin d'après-midi : reprenez les activités en extérieur, quand la température baisse un peu.",
+  "Soir : dînez à un prix modéré, le niveau des prix étant environ 60 % de celui de la France."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation, et premier tour à pied de la ville tôt le matin, avant la chaleur de midi.",
+  "Jour 2 : journée à rythme matinal, avec sorties extérieures concentrées avant 11 h et après 16 h, et repos à l'ombre aux heures chaudes.",
+  "Jour 3 : matinée de découverte à votre rythme, puis temps libre pour les derniers achats avant le départ, en prévoyant de l'eau et de la monnaie."
+ ],
+ "pour_qui": "Voyageur autonome et tolérant à la chaleur, qui souhaite un séjour économique dans une petite ville et accepte un rythme simple.",
+ "date": "2026-12-09T18:01:16Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "avertissement_donnees": "Les faits fournis contiennent des incohérences : la population indiquée (20 000 habitants) ne correspond pas à Campinas, et plusieurs noms de lieux et de restaurants (Floripa, Morro da Serraria, Praia do Meio, Rancho Açoriano, São José) évoquent plutôt l'île de Santa Catarina. Vérifiez l'emplacement exact de chaque lieu avant de partir.",
+ "accroche": "Campinas se découvre à pied, de place en place, entre petits parcs ombragés et mémoriaux discrets. La ville offre aussi des tables variées, de la pizzeria au rodízio de churrasco, à des prix sensiblement inférieurs à ceux de la France.",
+ "pourquoi": [
+  "Le nombre de places et de petits parcs permet de flâner d'un quartier à l'autre, avec de nombreux lieux de repos à l'ombre.",
+  "Le Museu do Presépio et la Fundação Hassis offrent deux visites de musée à intégrer à une journée tranquille.",
+  "Le Mirante et le Morro da Serraria permettent de prendre de la hauteur et d'observer la ville depuis les points de vue.",
+  "Les restaurants proposent une cuisine variée, des pizzas aux burgers, en passant par les churrascarias et les fruits de mer.",
+  "Le niveau des prix est d'environ 60 % de celui de la France, selon l'indice fourni, ce qui rend les repas et les sorties abordables."
+ ],
+ "conseils": [
+  "Prévoyez de la monnaie et des moyens de paiement adaptés pour les petites boutiques et les restaurants de quartier.",
+  "Réservez votre première sortie tôt le matin ou en fin d'après-midi : les températures moyennes de janvier et février dépassent 28 °C.",
+  "Emportez de l'eau, un chapeau et une crème solaire pour les déambulations dans les parcs et sur les hauteurs.",
+  "Les pizzerias sont nombreuses : l'offre de restauration rapide est dense et pratique pour un déjeuner rapide entre deux visites.",
+  "Pour un repas plus copieux, les churrascarias comme Meu Cantinho ou Entre Cortes permettent de goûter la viande grillée à la brésilienne.",
+  "Une pause açaí ou café est facile à trouver, par exemple à l'Açaí Concept São José ou au Big Pan.",
+  "Les itinéraires entre les places peuvent être longs à pied : utilisez un plan ou une application de navigation pour grouper les visites par secteur.",
+  "Vérifiez les horaires d'ouverture des musées et des mémoriaux sur place, les informations de cette fiche n'en comportant pas."
+ ],
+ "a_eviter": [
+  "Visiter les hauteurs et les parcs en pleine chaleur de l'après-midi, surtout entre janvier et mars où les températures sont les plus élevées.",
+  "Partir en pleine saison des pluies sans prévoir de plan B : janvier (189 mm) et décembre (153 mm) sont les mois les plus arrosés.",
+  "Supposer que tous les restaurants acceptent les cartes bancaires : mieux vaut avoir du liquide sur soi.",
+  "Faire la liste de toutes les places en une seule journée : elles sont nombreuses et dispersées, mieux vaut en choisir quelques-unes par jour.",
+  "Se fier uniquement à cette fiche pour les horaires et l'emplacement exact des lieux, certaines informations étant incertaines."
+ ],
+ "quand_partir": "Juin à août sont les mois les plus frais (environ 20 °C) et les moins arrosés (96 à 103 mm de pluie). Avril et mai restent agréables, avec des températures autour de 22 à 25 °C et des pluies modérées.",
+ "un_jour": [
+  "Matin : visite du Museu do Presépio, puis promenade dans la Praça das Orquídeas.",
+  "Midi : déjeuner à la Pizzaria Juca Pato ou à la Bella Pizza.",
+  "Après-midi : visite de la Fundação Hassis, puis flânerie dans la Praça Gilberto Pedro Hoffmann Nahas.",
+  "Fin de journée : pause café au Big Pan, avant de terminer au Bosque Pedro Medeiros."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musées et centre-ville. Visite du Museu do Presépio et de la Fundação Hassis, puis flânerie dans les places Praça Jacques Schweidson et Praça do Canto. Dîner au Heróis da Pizza ou à la Bendita Cucina Italiana.",
+  "Jour 2 : Points de vue et mémoriaux. Montée au Morro da Serraria et au Mirante, puis visite du Marco da Praia do Meio et des mémoriaux Memorial Jair Vieira et Senador Renato Ramos da Silva. Déjeuner au Boka's Delivery ou à l'Elliu's Restaurante.",
+  "Jour 3 : Parcs et dernier repas. Matinée au Parque Aventuras Maria Inês Tournier Rodrigues, puis Praça Eugênio Raulino Koerich et Praça das Orquídeas. Dîner au Rancho Açoriano ou au Divino Gastroclub."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux qui aiment flâner de place en place, visiter quelques musées et découvrir la cuisine locale sans budget élevé.",
+ "date": "2026-12-09T23:59:15Z",
+ "modele": "claude-haiku-5-5"
+}

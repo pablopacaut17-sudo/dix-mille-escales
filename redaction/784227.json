@@ -1,0 +1,43 @@
+{
+ "accroche": "Vranje réunit dans un même périmètre plusieurs musées, une série de bustes et monuments, et une vie de cafés et de restaurants où s'arrêter. Avec environ 56 000 habitants, c'est une ville à taille humaine, qui se découvre sans précipitation.",
+ "pourquoi": [
+  "Les musées y sont nombreux : la maison-musée Музеј кућа Боре Станковића, le Народни музеј, l'Историјски архив, ainsi que les musées Селамлук, Харемлук et le Хамам.",
+  "Les bustes et monuments, dont ceux de Фрања Копша, Стана Аврамовић Караминга, Јован Хаџивасиљевић, Јустин Поповић et Ђорђе Тасић, ainsi que le monument de Бакија Бакић, invitent à une promenade à travers la mémoire locale.",
+  "Plusieurs sites de plein air complètent la visite : Казанђол, le sommet Борино брдо et le Бели мост.",
+  "L'offre de restauration est variée, des cafés aux pizzerias, en passant par les restaurants régionaux.",
+  "La ville est assez petite pour se parcourir à pied d'un lieu à l'autre."
+ ],
+ "conseils": [
+  "Les noms de lieux et d'établissements sont donnés en cyrillique : notez-les dans cette écriture avant de partir pour pouvoir les montrer ou les rechercher sur une carte.",
+  "Plusieurs lieux sont des musées. Mieux vaut en choisir deux ou trois qui vous intéressent que d'essayer de tous les enchaîner en une seule journée.",
+  "Les bustes et monuments se prêtent à une promenade libre : repérez-les sur une carte et enchaînez-les selon votre itinéraire.",
+  "Pour un repas régional, le Чаршија, le Два другара, le Стари бунар et la Крчма Аватар sont les adresses de restaurants listées.",
+  "Pour manger vite, le Роштиљ код дуде et le Giros kod Teču proposent des kebabs, la Брза храна Жаба des burgers, et la Pizza Giardino ainsi que le Здравковић des pizzas.",
+  "Les cafés sont nombreux (Simple, Alesandro, Belino, Pierre, Bard, Old Falcon, Tweens, Kafana Lovac, Kafana DUKAT, Caffe caffe, Highbery) : ils se prêtent bien aux pauses entre deux visites.",
+  "Gardez le sommet Борино брдо pour la fin de l'après-midi, afin de terminer la journée en hauteur.",
+  "Ne vous fiez pas à ce guide pour les horaires et les tarifs, qui ne figurent pas dans les informations disponibles : vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les musées et les monuments demandent du temps et risquent de se confondre.",
+  "Partir sans noter les noms en cyrillique, ce qui complique la recherche des lieux et des établissements.",
+  "Confondre cafés et restaurants : plusieurs établissements listés sont des cafés, pas des lieux pour un repas complet.",
+  "Prévoir ses visites en fonction d'horaires supposés, sans les avoir vérifiés sur place.",
+  "Négliger les sites de plein air, comme Казанђол, Борино брдо ou le Бели мост, en ne visitant que les musées."
+ ],
+ "quand_partir": "Les informations disponibles ne comportent pas de normales climatiques pour Vranje, je ne peux donc pas recommander de saison à partir de données vérifiées. Avant de fixer vos dates, consultez les normales mensuelles d'un service météorologique officiel, en particulier si vous comptez visiter les sites de plein air comme Казанђол, Борино брдо et le Бели мост.",
+ "un_jour": [
+  "Matin : visite du Народни музеј et de l'Историјски архив.",
+  "Midi : déjeuner régional au Чаршија ou au Два другара.",
+  "Après-midi : maison-musée Музеј кућа Боре Станковића, puis les musées Селамлук, Харемлук et le Хамам.",
+  "Fin d'après-midi : Казанђол, puis le sommet Борино брдо.",
+  "Soirée : verre au Kafana Lovac ou au Kafana DUKAT."
+ ],
+ "trois_jours": [
+  "Jour 1 : les musées, avec le Народни музеј, l'Историјски архив et la maison-musée Музеј кућа Боре Станковића, complétés par les musées Селамлук, Харемлук et le Хамам.",
+  "Jour 2 : les sites de plein air et les monuments, avec le Казанђол, le Бели мост, le Борино брдо, ainsi que les bustes de Фрања Копша, Јустин Поповић et Ђорђе Тасић, et le monument de Бакија Бакић.",
+  "Jour 3 : le mémorial Сима Погачаревић, le monument Борисаву Станковићу et les bustes de Стана Аврамовић Караминга et Јован Хаџивасиљевић, avec des pauses dans les cafés et restaurants de votre choix, comme le Simple, le Pierre ou le Чаршија."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de musées, qui aime flâner entre monuments et cafés sans programme serré.",
+ "date": "2026-12-18T21:13:19Z",
+ "modele": "claude-haiku-5-5"
+}

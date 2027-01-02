@@ -1,0 +1,43 @@
+{
+ "accroche": "Amiens, qui compte 143 086 habitants, se découvre à pied, entre musées, parcs et tables variées. C'est une ville à taille humaine où l'on peut enchaîner les visites sans se presser.",
+ "pourquoi": [
+  "Le Musée de Picardie et la Maison Jules Verne offrent une belle variété de visites, de l'art à la littérature.",
+  "Le Musée des Hortillonnages et l'Auberge des Hortillonnages permettent de découvrir un autre visage de la ville, à travers ce site singulier.",
+  "Les parcs Jean Rostand et de la Petite Hotoie, ce dernier avec son parc zoologique, conviennent bien aux promenades en famille.",
+  "La liste des restaurants est très diversifiée : pizza, crêpes, cuisine japonaise, libanaise, asiatique ou brunch.",
+  "La Chapelle Saint-Vincent-de-Paul apporte une pause plus calme au milieu des visites."
+ ],
+ "conseils": [
+  "Commencez par le Musée de Picardie pour prendre la mesure de la ville avant de partir explorer les autres sites.",
+  "Consacrez une demi-journée aux Hortillonnages, en associant le Musée des Hortillonnages à un déjeuner à l'Auberge des Hortillonnages.",
+  "Si vous aimez Jules Verne, la Maison Jules Verne mérite une place dans votre programme.",
+  "Pour un déjeuner rapide, Tout Chaud, Subway ou Pasha Snack répondent aux besoins sans longue attente.",
+  "Pour un repas assis et plus soigné, Le Quai (cuisine régionale), L'Édito ou Ô Jardin sont de bonnes options.",
+  "Yolanda propose un brunch, idéal pour un début de matinée sans précipitation.",
+  "Les amateurs de cuisine japonaise trouveront leur bonheur chez Sushi Arata et chez Yuzu.",
+  "Avec des enfants, alternez visites culturelles et temps au Parc Jean Rostand ou au parc zoologique de la Petite Hotoie.",
+  "Vérifiez les horaires et jours d'ouverture avant de partir, car ce guide ne les détaille pas."
+ ],
+ "a_eviter": [
+  "Vous contenter des fast-foods : la ville propose une offre de restaurants bien plus large.",
+  "Enchaîner les visites sans pause : les parcs et la chapelle offrent des respirations bienvenues.",
+  "Partir sans vérifier les horaires des musées et du zoo, ce qui pourrait vous faire perdre une visite.",
+  "Oublier les Hortillonnages dans votre programme, car ce site est l'un des éléments les plus distinctifs de la ville."
+ ],
+ "quand_partir": "Les faits disponibles ne comportent pas de normales climatiques pour Amiens, cette rubrique ne peut donc pas s'appuyer sur des données de température ou de pluviométrie. Avant de fixer vos dates, consultez une source météo récente. Si le temps est incertain, privilégiez un programme mêlant musées et lieux couverts avec des promenades dans les parcs.",
+ "un_jour": [
+  "Matin : visite du Musée de Picardie.",
+  "Midi : déjeuner au Quai, pour goûter à la cuisine régionale.",
+  "Après-midi : découverte des Hortillonnages au Musée des Hortillonnages.",
+  "Fin d'après-midi : pause à la Chapelle Saint-Vincent-de-Paul.",
+  "Soir : verre au Couleur Café."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musée de Picardie, Chapelle Saint-Vincent-de-Paul, puis dîner au Quai.",
+  "Jour 2 : brunch chez Yolanda, Maison Jules Verne, promenade au Parc Jean Rostand.",
+  "Jour 3 : Musée des Hortillonnages, déjeuner à l'Auberge des Hortillonnages, Parc zoologique de la Petite Hotoie, et dîner chez Yuzu ou Sushi Arata."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux visiteurs curieux de musées et de littérature, aux familles et aux amateurs de bonne table variée qui aiment flâner à pied.",
+ "date": "2026-12-18T20:30:29Z",
+ "modele": "claude-haiku-5-5"
+}

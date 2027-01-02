@@ -1,0 +1,42 @@
+{
+ "accroche": "Kunkujang est une ville gambienne d'environ 20 000 habitants, à découvrir à un rythme tranquille. La réserve naturelle d'Abuko et la ferme MyFarm en sont les deux étapes à retenir.",
+ "pourquoi": [
+  "La réserve naturelle d'Abuko offre une sortie dans la nature à proximité de la ville.",
+  "La ferme MyFarm complète la visite avec un autre site à découvrir.",
+  "La ville reste de taille modeste, ce qui permet de circuler sans se perdre dans une grande agglomération.",
+  "Les options de restauration sont variées, entre restaurants et adresses de restauration rapide.",
+  "Avec seulement deux sites répertoriés, le séjour se prête à une visite posée plutôt qu'à un programme chargé."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture de la réserve d'Abuko et de MyFarm avant de partir, car les faits disponibles ne les mentionnent pas.",
+  "Deux établissements portent le nom « timeless restaurant Abuko » : l'un est classé restaurant, l'autre restauration rapide. Précisez à qui vous vous adressez avant de vous déplacer.",
+  "Le Tabokoto restaurant est classé en restauration rapide : prévoyez-y un repas simple plutôt qu'un déjeuner long.",
+  "Pour la réserve comme pour la ferme, demandez sur place s'il faut un guide ou une participation particulière, les informations à ce sujet manquent.",
+  "Groupez vos visites : Abuko et MyFarm sont deux sites distincts, et l'organisation de la journée dépendra de leurs horaires réels.",
+  "Gardez de l'eau et des vêtements adaptés pour la marche en plein air, surtout si vous visitez la réserve naturelle.",
+  "Dans une ville de cette taille, demandez votre chemin aux habitants : c'est souvent le moyen le plus fiable de trouver une adresse.",
+  "Si vous voulez une liste plus complète des adresses, complétez ce guide par des sources locales récentes."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des sites : les informations disponibles ne permettent pas de savoir quand ils ouvrent.",
+  "Confondre les deux « timeless restaurant Abuko », qui n'ont pas la même catégorie.",
+  "Attendre d'un établissement de restauration rapide un repas assis et prolongé.",
+  "Organiser la journée autour d'un seul site sans prévoir de solution de repli, faute de données sur la fréquentation ou les accès.",
+  "Vous fier uniquement à ce guide pour les prix et les réservations, qui ne sont pas renseignés."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits disponibles, je ne peux donc pas recommander une saison en m'appuyant sur elles. Consultez des données météorologiques récentes pour Kunkujang avant de fixer vos dates, en particulier si vous projetez une sortie de plein air à la réserve d'Abuko ou à MyFarm.",
+ "un_jour": [
+  "Matin : visite de la réserve naturelle d'Abuko Nature Reserve, en prenant le temps de suivre les sentiers.",
+  "Midi : déjeuner au timeless restaurant abuko (restaurant), pour un repas assis après la marche.",
+  "Après-midi : découverte de MyFarm, le second site à voir de la ville.",
+  "Fin de journée : pause au Tabokoto restaurant (restauration rapide) si vous souhaitez un en-cas simple avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : visite de la réserve naturelle d'Abuko Nature Reserve, suivie d'un déjeuner au timeless restaurant abuko (restaurant).",
+  "jour 2 : journée consacrée à MyFarm, avec un repas au Tabokoto restaurant (restauration rapide) ou au timeless restaurant Abuko (restauration rapide) selon votre envie.",
+  "jour 3 : temps libre pour flâner dans la ville et revenir sur l'un des restaurants appréciés, en vérifiant au préalable les horaires des sites."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux qui aime les petites villes, les sorties nature et les découvertes sans programme serré.",
+ "date": "2026-12-18T23:00:14Z",
+ "modele": "claude-haiku-5-5"
+}

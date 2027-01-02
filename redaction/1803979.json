@@ -1,0 +1,40 @@
+{
+ "accroche": "Liangshui est une petite ville chinoise d'environ 27 000 habitants, loin des grands circuits touristiques. Elle convient à qui veut voir un quotidien chinois sans la foule des métropoles.",
+ "pourquoi": [
+  "Avec 27 281 habitants, c'est une ville de taille modeste, où l'on se sent rarement perdu dans l'anonymat d'une mégapole.",
+  "Le niveau des prix est d'environ 0,62 par rapport à la France (indice fourni), ce qui rend le séjour globalement moins coûteux que chez nous.",
+  "Les saisons sont marquées : hivers froids et secs, étés chauds et pluvieux, printemps et débuts d'automne plus doux, ce qui donne des contrastes nets selon la période choisie.",
+  "Une ville de cette taille permet de découvrir le rythme de la vie locale au quotidien, à condition d'accepter de sortir des itinéraires balisés."
+ ],
+ "conseils": [
+  "Les informations dont nous disposons ne détaillent ni sites, ni adresses, ni horaires : renseignez-vous avant de partir auprès de votre hébergement ou d'une source locale récente.",
+  "Prévoyez un budget plus léger qu'en France, les prix étant en moyenne nettement inférieurs, mais gardez une marge pour les imprévus.",
+  "Vérifiez la météo des jours précis de votre séjour, car les moyennes mensuelles masquent les variations d'un jour à l'autre.",
+  "En hiver, les températures moyennes maximales restent autour de 1 à 5 °C : des vêtements chauds sont indispensables, même si les précipitations sont faibles.",
+  "En été, emportez un vêtement léger et un imperméable : juillet est le mois le plus arrosé, avec une moyenne d'environ 110 mm de pluie.",
+  "Pour vous déplacer, privilégiez la marche dans le centre, qui reste à l'échelle d'une petite ville ; prévoyez toutefois de demander l'itinéraire à votre hébergement avant de partir.",
+  "Apprenez quelques mots de chinois ou gardez une application de traduction à portée de main, l'anglais n'étant pas forcément parlé dans une petite ville.",
+  "Emportez de l'argent liquide en petites coupures et renseignez-vous sur les moyens de paiement acceptés, car les habitudes peuvent différer de celles de la France."
+ ],
+ "a_eviter": [
+  "Venir en plein été en pensant trouver des conditions sèches : juillet et août sont les mois les plus pluvieux.",
+  "Sous-estimer le froid de janvier et février, où les températures maximales moyennes restent proches de 1 à 5 °C.",
+  "Arriver sans traduction ou sans quelques notions de chinois, ce qui peut compliquer les échanges au quotidien.",
+  "Partir sans avoir noté l'adresse de son hébergement en caractères chinois, utile pour les taxis et les itinéraires."
+ ],
+ "quand_partir": "Avril et mai offrent des températures douces, de 16,6 à 20,5 °C en moyenne maximale, avec des pluies encore modérées. Les mois de juillet et août sont les plus chauds mais aussi les plus arrosés, avec 95 à 110 mm de pluie mensuelle. L'hiver est très froid mais sec, avec des précipitations inférieures à 7 mm par mois.",
+ "un_jour": [
+  "Matin : commencer par une marche dans le centre-ville pour prendre le rythme local et repérer les axes principaux.",
+  "Midi : déjeuner dans une petite adresse fréquentée par les habitants, en demandant conseil à votre hébergement pour le choix du lieu.",
+  "Après-midi : poursuivre la découverte à pied, en observant le quotidien des marchés et des rues commerçantes.",
+  "Fin de journée : rentrer tôt si la saison est pluvieuse ou froide, et profiter du calme de la ville le soir."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première promenade à pied dans le centre pour vous orienter et comprendre la taille de la ville.",
+  "Jour 2 : journée consacrée à la vie quotidienne locale, entre marchés, commerces et échanges avec les habitants, en prenant le temps de discuter avec votre hébergement des environs.",
+  "Jour 3 : matinée de flânerie et d'achats de souvenirs, puis départ en tenant compte des horaires de transport à vérifier sur place."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne chinoise, qui accepte une ville peu touristique, peu d'informations écrites et une certaine autonomie linguistique.",
+ "date": "2026-12-09T18:07:53Z",
+ "modele": "claude-haiku-5-5"
+}

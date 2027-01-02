@@ -1,0 +1,39 @@
+{
+ "accroche": "El Bauga est une petite ville soudanaise d'environ 19 000 habitants, où la chaleur dicte le rythme des journées. Elle se visite surtout hors des mois les plus torrides, en prenant le temps d'observer la vie locale.",
+ "pourquoi": [
+  "Une ville de taille humaine, d'environ 19 000 habitants, où l'on peut se déplacer à pied et découvrir son quotidien sans précipitation.",
+  "Un voyage hors des circuits habituels, qui demande curiosité et adaptation plutôt que la liste de sites à cocher.",
+  "Des hivers nettement plus doux, avec des maximales moyennes de 27,9 à 31 °C de décembre à février, propices à la marche.",
+  "Une immersion dans un climat très sec, où les cumuls de pluie sont quasiment inexistants toute l'année."
+ ],
+ "conseils": [
+  "Visez la période de novembre à mars : les maximales moyennes restent alors sous 35 °C, alors qu'elles dépassent 38 °C d'avril à octobre.",
+  "De mai à septembre, les maximales atteignent 41 à 43 °C : sortez tôt le matin et en fin d'après-midi, et gardez le milieu de journée pour l'ombre.",
+  "Emportez de quoi vous protéger du soleil, comme un chapeau, des lunettes et des vêtements longs et couvrants, ainsi qu'une bonne réserve d'eau.",
+  "Inutile de prévoir un équipement imperméable : les cumuls mensuels sont très faibles, les plus élevés ne dépassant pas 7 mm en août.",
+  "L'indice de niveau des prix fourni (2,8, la France servant de référence) invite à ne pas juger les tarifs à l'aune de vos repères habituels : vérifiez sur place avant tout achat.",
+  "Renseignez-vous avant le départ sur les usages locaux et la tenue attendue dans l'espace public, et adoptez une attitude discrète et respectueuse.",
+  "Prévoyez des journées peu chargées : avec une ville de cette taille, le plaisir vient surtout des rencontres et des moments de flânerie."
+ ],
+ "a_eviter": [
+  "Visiter en plein été, entre mai et septembre, lorsque les maximales dépassent régulièrement 41 °C.",
+  "Sortir en milieu de journée sans protection solaire ni réserve d'eau.",
+  "Compter sur la pluie pour rafraîchir l'air : les normales ne relèvent que 0 à 7 mm par mois.",
+  "Se fier à ses repères de prix européens sans vérifier sur place."
+ ],
+ "quand_partir": "Les normales désignent novembre à février comme la période la plus agréable, avec des maximales moyennes entre 27,9 et 33,3 °C et presque aucune pluie. Mars reste chaud (34,7 °C), puis d'avril à octobre les maximales dépassent 38 °C, avec un pic de 43,2 °C en juin. Les pluies, très rares, ne deviennent perceptibles qu'en juillet et août.",
+ "un_jour": [
+  "Matin : flânerie à pied dans la ville, avant que la chaleur ne monte, pour repérer son rythme et ses quartiers.",
+  "Fin de matinée : pause à l'ombre dans un lieu fréquenté, pour boire un thé et observer la circulation.",
+  "Après-midi : reprise de la visite une fois la chaleur retombée, en profitant des échanges avec les habitants.",
+  "Soirée : retour en fin de journée, lorsque la température baisse, pour voir la ville s'animer."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée et première découverte à pied, le matin, pour prendre la mesure de la ville et de son rythme ; après la mi-journée, repos à l'ombre.",
+  "Jour 2 : journée de flânerie dans les rues, en commençant tôt, puis rencontres et discussions avec les habitants en fin d'après-midi.",
+  "Jour 3 : dernière matinée consacrée aux lieux qui vous ont le plus marqué, avant de quitter la ville aux heures les plus fraîches."
+ ],
+ "pour_qui": "Le voyageur curieux, patient et à l'aise avec la chaleur, qui cherche une immersion simple et authentique plutôt que des sites à cocher.",
+ "date": "2026-12-10T00:27:05Z",
+ "modele": "claude-haiku-5-5"
+}

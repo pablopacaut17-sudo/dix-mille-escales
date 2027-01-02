@@ -1,0 +1,40 @@
+{
+ "accroche": "Belalcázar est une ville colombienne d'environ 37 000 habitants, où le Parque Principal Belalcázar Páez sert de point de départ naturel. Les informations disponibles sur la ville restent succinctes, mais elles suffisent pour une escapade simple et sans programme chargé.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 37 000 habitants, qui se parcourt sans précipitation.",
+  "Le Parque Principal Belalcázar Páez, lieu identifié à voir et point de repère pour organiser sa journée.",
+  "Deux adresses pour les repas, Pollo broaster et Edith, pour se restaurer sans quitter le centre de la visite.",
+  "Un rythme de séjour lent, adapté à qui préfère flâner plutôt qu'enchaîner les visites."
+ ],
+ "conseils": [
+  "Les fiches disponibles ne précisent ni horaires ni adresses exactes : vérifiez l'ouverture de chaque lieu avant de vous déplacer.",
+  "Commencez votre visite par le parc, puis rejoignez vos adresses de repas à pied ou selon le moyen de transport que vous aurez choisi.",
+  "Renseignez-vous sur place pour les transports et les hébergements, qui ne figurent pas dans les informations disponibles.",
+  "Gardez un peu d'argent liquide sur vous et demandez si la carte bancaire est acceptée avant de commander.",
+  "Notez les noms des restaurants avant de partir, puisque aucune localisation précise n'est indiquée ici.",
+  "Ne planifiez pas une journée chargée : une seule étape majeure est recensée, le reste du temps se gagne en flânant.",
+  "Prévoyez une pièce d'identité sur vous, comme dans toute ville que l'on découvre.",
+  "Demandez aux habitants leurs recommandations de sorties, qui seront plus fiables que des fiches incomplètes."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à ce guide pour les horaires ou les prix, car aucune de ces informations n'a été fournie.",
+  "Arriver sans plan de repas ni de transport, faute d'adresses précises pour les restaurants.",
+  "Réduire la visite à un simple passage au parc : c'est le lieu identifié à voir, et il mérite un temps dédié.",
+  "Supposer qu'un restaurant est ouvert à toute heure sans l'avoir vérifié sur place."
+ ],
+ "quand_partir": "Aucune donnée de normales climatiques n'ayant été fournie, je ne peux recommander de période précise en toute certitude. Renseignez-vous sur les conditions locales avant de fixer vos dates, surtout si vous projetez de passer beaucoup de temps en extérieur.",
+ "un_jour": [
+  "Matin : découverte du Parque Principal Belalcázar Páez, à pied, à votre rythme.",
+  "Midi : déjeuner au Pollo broaster.",
+  "Après-midi : retour flâner dans le parc ou temps libre selon votre envie.",
+  "Soir : dîner chez Edith."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et installation, premier tour du Parque Principal Belalcázar Páez, dîner chez Edith.",
+  "jour 2 : journée libre pour explorer la ville à pied, déjeuner au Pollo broaster, retour au parc en fin de journée.",
+  "jour 3 : matinée calme au parc, déjeuner dans l'un des deux restaurants selon votre envie, puis départ."
+ ],
+ "pour_qui": "Un voyageur qui aime les petites villes tranquilles, sans programme chargé, et qui accepte de préparer lui-même ses horaires et ses adresses.",
+ "date": "2026-12-18T21:46:08Z",
+ "modele": "claude-haiku-5-5"
+}

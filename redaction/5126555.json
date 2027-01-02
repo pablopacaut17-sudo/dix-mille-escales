@@ -1,0 +1,40 @@
+{
+ "accroche": "Melville compte 18 985 habitants et se déploie autour de collines, de parcs et de réserves naturelles. C'est une étape verte et tranquille, où l'on peut alterner sommets, promenades et repas simples.",
+ "pourquoi": [
+  "Le réseau de parcs est dense, avec notamment le Manetto Hills Park, le William Kessler Park, le Middle Earth Park et le Sweet Hollow Park.",
+  "Les sommets de West Hills et de Jayne's Hill permettent de prendre de la hauteur et de voir le paysage alentour.",
+  "Le Walt Whitman Birthplace State Historic Site, classé site historique d'État, est consacré au lieu de naissance de Walt Whitman.",
+  "Le zoo White Post Farms peut compléter une journée en plein air, notamment avec des enfants.",
+  "La cuisine est variée, du bagel au restaurant japonais en passant par les grillades."
+ ],
+ "conseils": [
+  "Vérifiez la nature de chaque site avant de partir : la liste mélange parcs, réserves, sommets et mémoriaux, et certains intitulés, comme Peace and Plenty Inn ou Mountain Mist Spring, sont classés en mémorial.",
+  "Plusieurs entrées reviennent deux fois, comme West Hills County Park, Manetto Hills Park, Starbucks et Dunkin'. Ne les comptez pas comme des lieux distincts dans votre programme.",
+  "Les sites portant le nom West Hills (West Hills County Park, West Hills Nature Preserve, sommets de West Hills) se prêtent à une même matinée de promenade. Confirmez leur emplacement sur une carte avant de partir.",
+  "Pour un petit-déjeuner, IHOP, Panera Bread et 110 Bagel Market & Bistro figurent dans la liste.",
+  "Pour un déjeuner rapide, Melville Deli et Gemini Deli proposent des sandwichs, tandis que La Focaccia propose des pizzas.",
+  "Pour un repas plus posé, Blackstone Steakhouse pour les grillades et Aiko Asian Bistro pour la cuisine japonaise sont les options les plus marquées de la liste.",
+  "Shah's Halal Food est indiqué dans la liste comme restauration rapide de cuisine moyen-orientale, utile si vous cherchez un repas halal."
+ ],
+ "a_eviter": [
+  "Partir sans carte ni application, car les noms de parcs se répètent et les intitulés ne précisent pas toujours l'emplacement.",
+  "Supposer que tous les restaurants sont ouverts aux mêmes heures : les horaires ne figurent pas dans les informations disponibles.",
+  "Vous attendre à un monument restauré au Shattuck Estate, indiqué comme ruines.",
+  "Limiter votre séjour aux enseignes de restauration rapide, alors que la liste propose aussi des restaurants plus posés."
+ ],
+ "quand_partir": "Les informations disponibles ne contiennent aucune normale climatique pour Melville, il n'est donc pas possible de dire quelle saison est la plus agréable. Avant de fixer vos dates, consultez des données météo fiables, surtout si votre programme comprend des randonnées sur les sommets et dans les réserves naturelles.",
+ "un_jour": [
+  "Matin : West Hills Nature Preserve, puis les sommets de West Hills.",
+  "Midi : déjeuner à La Focaccia ou à Aiko Asian Bistro.",
+  "Après-midi : Jayne's Hill, puis Manetto Hills Park.",
+  "Fin de journée : dîner au Blackstone Steakhouse."
+ ],
+ "trois_jours": [
+  "Jour 1 : matinée au Walt Whitman Birthplace State Historic Site, puis Whitman Park. Dîner au Blackstone Steakhouse.",
+  "Jour 2 : journée nature avec West Hills County Park, West Hills Nature Preserve et Jayne's Hill. Déjeuner à Shah's Halal Food, puis fin d'après-midi au Pineridge Park.",
+  "Jour 3 : zoo White Post Farms le matin, puis Middle Earth Park et Sweet Hollow Park l'après-midi. Petit-déjeuner à IHOP ou au 110 Bagel Market & Bistro."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux randonneurs et aux amateurs de nature qui apprécient de alterner promenades en parc et repas simples, ainsi qu'aux familles avec enfants.",
+ "date": "2026-12-18T23:08:05Z",
+ "modele": "claude-haiku-5-5"
+}

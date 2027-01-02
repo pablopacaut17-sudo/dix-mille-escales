@@ -1,0 +1,41 @@
+{
+ "accroche": "Pittsburgh réunit une grande variété de musées, des cathédrales et des parcs qui se visitent facilement dans une même semaine. La ville se découvre au fil des quartiers, entre galeries d'art, lieux de culte et restaurants de toutes origines.",
+ "pourquoi": [
+  "Les musées y sont variés : le Carnegie Museum of Art, le Carnegie Museum of Natural History, The Andy Warhol Museum ou encore le Senator John Heinz History Center couvrent l'art, la nature et l'histoire locale.",
+  "Les amateurs d'architecture religieuse trouveront plusieurs édifices à découvrir, comme le Cathedral of Learning, la Heinz Memorial Chapel ou la Trinity Episcopal Cathedral.",
+  "Les familles ont de quoi occuper les enfants avec le Children's Museum of Pittsburgh, le Kamin Science Center et la National Aviary.",
+  "Les parcs offrent des pauses agréables entre deux visites, de Point State Park à Schenley Plaza en passant par Mellon Square.",
+  "La cuisine est diversifiée, avec des adresses vietnamiennes, thaïlandaises, chinoises, mexicaines et italiennes, ainsi que de nombreux cafés."
+ ],
+ "conseils": [
+  "Prévoyez au moins une demi-journée pour le Carnegie Museum of Natural History ou le Carnegie Museum of Art, qui méritent chacun un temps réel de visite.",
+  "Pour un déjeuner rapide près des musées, Szechuan Express propose de la restauration rapide chinoise, tandis que Ineffable Cà Phê sert des sandwichs vietnamiens.",
+  "Pour un repas plus posé, Thai Cuisine et Noodle House (ramen) sont des options à considérer selon vos envies.",
+  "Caliente Pizza & Drafthouse regroupe pizzas, burgers et sandwichs, ce qui convient bien à un groupe aux goûts différents.",
+  "Pour un petit-déjeuner, COLOMBINO Coffee propose café, petit-déjeuner, jus et thé, tandis que Yinz Coffee et Gasoline Street Coffee Company sont des cafés indépendants à essayer.",
+  "Dave and Andy's est une adresse de glaces à garder pour la fin d'une journée de visite.",
+  "Les parcs se prêtent bien aux pauses : Mellon Square, Agnes R. Katz Plaza et le 9th & Penn Parklet se trouvent dans le centre.",
+  "Vérifiez les horaires d'ouverture de chaque musée et lieu de culte avant de partir, car ils ne sont pas précisés ici."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste des musées est longue, et les grands musées demandent du temps.",
+  "Ignorer les lieux de culte, qui sont nombreux et variés, de la Saint Paul Cathedral Parish à la St Nicholas Greek Orthodox Cathedral.",
+  "Se limiter aux chaînes de cafés alors que plusieurs cafés indépendants sont cités, comme Espresso A Mano ou Yinz Coffee.",
+  "Planifier une visite sans vérifier les horaires, qui ne figurent pas dans les informations disponibles pour ce guide."
+ ],
+ "quand_partir": "Les normales climatiques n'étaient pas fournies pour Pittsburgh, je ne peux donc pas recommander une saison en m'appuyant sur des données. Consultez les moyennes mensuelles de température et de précipitations avant de fixer vos dates, et prévoyez les visites d'extérieur selon ces informations.",
+ "un_jour": [
+  "Matin : visite du Carnegie Museum of Natural History.",
+  "Midi : déjeuner à Caliente Pizza & Drafthouse.",
+  "Après-midi : visite de The Andy Warhol Museum.",
+  "Fin de journée : pause au Schenley Plaza, puis glace chez Dave and Andy's."
+ ],
+ "trois_jours": [
+  "jour 1 : musées d'art et d'histoire, avec le Carnegie Museum of Art, The Andy Warhol Museum et le Senator John Heinz History Center.",
+  "jour 2 : sciences et nature, avec le Kamin Science Center, le Children's Museum of Pittsburgh, la National Aviary et Point State Park.",
+  "jour 3 : architecture religieuse et quartiers, avec le Cathedral of Learning, la Heinz Memorial Chapel, la Trinity Episcopal Cathedral, Mellon Square et Randyland."
+ ],
+ "pour_qui": "Ce voyage conviendra particulièrement aux amateurs de musées et d'architecture religieuse qui aiment alterner visites culturelles, pauses dans les parcs et découvertes culinaires variées.",
+ "date": "2026-12-18T20:16:05Z",
+ "modele": "claude-haiku-5-5"
+}

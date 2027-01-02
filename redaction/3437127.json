@@ -1,0 +1,41 @@
+{
+ "accroche": "San Antonio compte un peu plus de 55 000 habitants et s'explore à un rythme tranquille, entre places ombragées, monuments et adresses de restauration simples. Les faits disponibles ne permettent pas de décrire chaque lieu en détail, mais la liste de ses places et de ses parcs suffit à dessiner une ville faite pour la flânerie.",
+ "pourquoi": [
+  "Une ville à taille humaine, avec ses 55 754 habitants, où l'on peut circuler sans se presser.",
+  "Une concentration de places et de parcs, de la Plaza Teniente Rivas à la Plaza La Amistad, pour alterner pauses et promenades.",
+  "Le Cerro Ñemby, sommet à découvrir pour qui recherche un point de vue sur la ville et ses environs.",
+  "Des lieux culturels comme la Casa de la Cultura et le Museo de Ypané, pour compléter la visite par une étape d'histoire ou d'art.",
+  "Une offre variée de restauration, des empanadas aux grillades en passant par la cuisine de poisson, à petits prix estimés à partir de simples formules de restauration rapide."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées, jardins et parcs ne figurent pas dans nos informations : renseignez-vous sur place ou auprès de l'office de tourisme avant de programmer vos visites.",
+  "Le nom « Amandau » apparaît plusieurs fois dans la liste des glaciers, ce qui laisse supposer plusieurs adresses ; vérifiez laquelle est la plus proche de votre itinéraire.",
+  "Les plazas sont nombreuses et souvent proches les unes des autres au centre : une bonne façon de visiter consiste à les enchaîner à pied plutôt qu'à les traiter une à une comme des monuments.",
+  "Pour le Cerro Ñemby, prévoyez de vous renseigner sur les conditions d'accès et sur le moyen de transport jusqu'au sommet, ces détails n'étant pas précisés dans nos faits.",
+  "Pour déjeuner sur le pouce, la liste compte de nombreuses adresses de restauration rapide (burgers, poulet, empanadas) ; pour un repas assis, privilégiez le Comedor Ña Corvina pour le poisson ou El fogón pour les grillades.",
+  "Le Jardin de Orquideas y Rosas est une halte agréable à intégrer entre deux visites du centre, si vous aimez les espaces fleuris.",
+  "Gardez un peu de temps libre en fin de journée pour vous attarder dans un parc : la vie de quartier s'y observe bien."
+ ],
+ "a_eviter": [
+  "Planifier toute la journée sur la seule base de cette liste sans vérifier les horaires, qui ne sont pas connus à partir de nos faits.",
+  "Supposer que toutes les adresses sont ouvertes en même temps : certaines sont des restaurants, d'autres des glaciers ou des musées, aux rythmes différents.",
+  "Confondre les nombreuses « plazas » entre elles : chacune porte un nom distinct et certaines sont à visiter pour elles-mêmes, d'autres surtout comme lieux de passage.",
+  "Négliger la préparation du sommet Cerro Ñemby : renseignez-vous sur l'accès et sur la météo du jour avant de partir."
+ ],
+ "quand_partir": "Les données climatiques fournies pour San Antonio ne comprennent pas de normales de températures ou de précipitations, si bien qu'aucune période de l'année ne peut être recommandée à partir de ces seules informations. Avant de partir, consultez les données météorologiques officielles du Paraguay, notamment pour la sortie au Cerro Ñemby et les visites en plein air.",
+ "un_jour": [
+  "Matin : commencez par la Plaza Teniente Rivas, puis rejoignez le Monument Batalla de Ytororó pour une première découverte du centre.",
+  "Fin de matinée : visitez la Casa de la Cultura, située parmi les lieux culturels de la ville.",
+  "Déjeuner : installez-vous au Comedor Ña Corvina pour le poisson, ou au El fogón pour les grillades.",
+  "Après-midi : montez au Cerro Ñemby, en prenant vos renseignements d'accès avant le départ.",
+  "Fin de journée : terminez par une glace chez Amandau, puis une halte dans la Plaza de los Héroes."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcourez le centre à pied, de la Plaza Teniente Rivas à la Plaza de los Héroes, en passant par la Plaza Fulgencio Yegros et la Plaza 6 de enero, puis dînez au Blas Burger ou au Tío Edgar.",
+  "Jour 2 : consacrez la journée aux lieux culturels et aux jardins, avec la Casa de la Cultura, le Museo de Ypané et le Jardin de Orquideas y Rosas, et déjeunez au Pizzas Al Tatakua.",
+  "Jour 3 : explorez les parcs, dont le Parque Cerrito et le Parque Cerrito 2, puis consacrez l'après-midi au Cerro Ñemby et terminez par une glace chez El Heladero."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux et patient, qui aime flâner dans les places et parcs d'une ville tranquille, découvrir la cuisine locale et s'organiser sur place.",
+ "date": "2026-12-18T21:13:42Z",
+ "modele": "claude-haiku-5-5"
+}

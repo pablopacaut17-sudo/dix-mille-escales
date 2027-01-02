@@ -1,0 +1,42 @@
+{
+ "accroche": "Sakata est une ville moyenne du nord de Honshū, à la fois portuaire et ancrée dans son histoire marchande, qui se découvre à pied entre ses musées, ses parcs et ses restaurants de fruits de mer. Elle se visite sans hâte, au rythme d'une ville de cent mille habitants.",
+ "pourquoi": [
+  "Le centre historique se parcourt à pied, avec des demeures et des musées qui racontent la vie de la ville, comme la résidence Honma ou la maison Hirata-style Kagamiya.",
+  "Les amateurs de musées trouveront plusieurs adresses aux thèmes variés, du musée des beaux-arts Honma à la maison-musée Sōma-rō.",
+  "La cuisine locale est riche en fruits de mer, avec des restaurants où les produits sont frais, mais aussi en ramen et en tonkatsu.",
+  "Les parcs de la ville, comme Shirasagi Park, offrent des pauses agréables entre deux visites.",
+  "Les prix sont sensiblement plus bas qu'en France, avec un niveau environ 15 % inférieur, ce qui rend les repas et les cafés accessibles."
+ ],
+ "conseils": [
+  "Commencez par la résidence Honma (本間家本邸) et le musée Honma (本間美術館), qui se trouvent parmi les sites les plus représentatifs de la ville.",
+  "Les noms des établissements sont en japonais : notez-les en kanji ou montrez-les sur votre téléphone pour éviter les malentendus.",
+  "Pour les restaurants de fruits de mer, comparez 鮮活喰で!!, イカ恋食堂, 板前工房 よしだ, 炭かへ et しんしん, qui offrent des cartes voisines.",
+  "Le ramen se déguste à 麺屋酒田本店, らあめん轍 ou 中華そば 雲ノ糸 酒田店, selon l'envie de bouillon plus ou moins riche.",
+  "Pour un déjeuner rapide et sans attente excessive, とんかつ茂兵ェ offre un tonkatsu classique.",
+  "Une visite de l'オランダせんべいFACTORY工場見学 permet de voir la fabrication de biscuits locaux, idéale en famille.",
+  "Les cafés comme sweets&coffee CHOCO's ou ペンギンカフェ 酒田 conviennent aux pauses entre deux musées.",
+  "Vérifiez les horaires et jours de fermeture de chaque site avant de partir, ces informations n'étant pas toutes disponibles ici."
+ ],
+ "a_eviter": [
+  "Visiter la ville en juillet ou en août, quand les précipitations sont les plus fortes et les températures les plus élevées.",
+  "Compter sur des horaires identiques pour tous les musées et parcs : vérifiez chaque lieu séparément.",
+  "Se limiter aux restaurants de chaînes comme McDonald's ou Mos Burger alors que la ville propose des tables locales.",
+  "Partir sans noter les noms en japonais des adresses, ce qui complique les demandes aux passants et aux serveurs.",
+  "Sous-estimer la pluie en hiver : décembre et janvier sont aussi très arrosés, avec près de 200 mm."
+ ],
+ "quand_partir": "Les mois de mai et juin sont les plus doux, avec des maximales de 17,6 °C en mai et 22 °C en juin, et des précipitations modérées autour de 100 à 116 mm. Septembre et octobre offrent aussi des températures agréables, autour de 23 °C puis 16,7 °C, mais la pluie reste notable. Juillet et août, avec des pluies pouvant atteindre 211 mm, sont les mois les moins favorables.",
+ "un_jour": [
+  "Matin : visite de la résidence Honma (本間家本邸) puis du musée Honma (本間美術館).",
+  "Mi-journée : déjeuner au tonkatsu de とんかつ茂兵ェ ou au ramen de 麺屋酒田本店.",
+  "Début d'après-midi : découverte de la maison 旧鐙屋 et du musée 相馬樓.",
+  "Fin d'après-midi : promenade au parc Shirasagi Park, puis pause café chez ペンギンカフェ 酒田."
+ ],
+ "trois_jours": [
+  "Jour 1 : Centre historique avec la résidence Honma (本間家本邸), le musée Honma (本間美術館), 旧鐙屋, 相馬樓 et la Ville de Sakata Museum (酒田市立資料館), puis dîner de ramen chez らあめん轍.",
+  "Jour 2 : Visite de l'オランダせんべいFACTORY工場見学 et du site 千石船, déjeuner de fruits de mer chez 鮮活喰で!! ou イカ恋食堂, et pause glace chez sweets&coffee CHOCO's.",
+  "Jour 3 : Parcs de la ville, dont Shirasagi Park, 大宮北公園, 高見台1丁目公園 et 高見台二丁目公园, avec la visite du 山王くらぶ（料亭跡）, du studio NK Agent et un dîner à ステーキ宮 ou au restaurant ル・ポットフー."
+ ],
+ "pour_qui": "Ce voyageur curieux de patrimoine local, de musées de demeures et de cuisine de bord de mer, qui aime flâner en ville sans programme serré et apprécie les prix modérés.",
+ "date": "2026-12-09T09:41:38Z",
+ "modele": "claude-haiku-5-5"
+}

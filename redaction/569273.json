@@ -1,0 +1,43 @@
+{
+ "accroche": "Cherëmushki est une station du tramway de Moscou, plus une étape qu'une destination en soi, mais elle mérite qu'on s'y arrête. Musées, cafés et tables venues de plusieurs horizons permettent d'y passer une journée bien remplie.",
+ "pourquoi": [
+  "Le musée d'État Darwin offre une visite sérieuse à qui s'intéresse aux sciences naturelles.",
+  "La galerie Beliaevo et le musée des Héros complètent une journée culturelle.",
+  "La carte des tables est variée : cuisine indienne, japonaise, géorgienne, ouzbèke, belge ou internationale.",
+  "Selon l'indice fourni, le niveau des prix atteint environ 46 % de celui de la France, ce qui rend les repas et les cafés abordables.",
+  "Les cafés sont nombreux, ce qui facilite une pause entre deux visites."
+ ],
+ "conseils": [
+  "Réservez votre matinée pour le musée d'État Darwin, la visite la plus substantielle parmi les lieux cités.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer : les informations dont nous disposons ne les précisent pas.",
+  "Pour un déjeuner rapide, les enseignes de pizza, burgers, crêpes et hot-dogs sont nombreuses, notamment Додо Пицца, Теремок et Stardogs.",
+  "Pour une cuisine plus typée, la Vasilchuki Chaihona №1 propose de l'ouzbèke, Швили de la géorgienne et Такэ de la japonaise.",
+  "Pekarnya u dyadi Mishi propose des spécialités régionales, idéal pour une pause simple et locale.",
+  "Si vous visitez entre novembre et mars, prévoyez des vêtements chauds : les maxima moyens sont négatifs en janvier, février et décembre.",
+  "Emportez un parapluie ou un imperméable : octobre et décembre comptent en moyenne 14 et 15 jours de pluie.",
+  "Pour un café en matinée, SeDelice et Surf Coffee sont des adresses à essayer.",
+  "Comme Cherëmushki est une station de tramway, le transport en commun est la façon la plus directe d'y arriver."
+ ],
+ "a_eviter": [
+  "Ne pas venir en hiver sans équipement adapté, car les températures moyennes maximales restent sous zéro en janvier et février.",
+  "Ne pas planifier de sorties en plein air en octobre et décembre, mois les plus pluvieux en nombre de jours.",
+  "Ne pas se présenter dans un café ou une petite adresse sans avoir vérifié qu'il est ouvert.",
+  "Ne pas enchaîner les visites sans pause, la journée étant plus agréable à rythme modéré."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maxima moyens de 17 à 25,7 °C, juillet étant le mois le plus chaud. Septembre est le mois le moins arrosé de la saison intermédiaire, avec 40 mm de pluie en moyenne. L'hiver, de décembre à février, est nettement plus froid, avec des maxima moyens négatifs.",
+ "un_jour": [
+  "Matinée au musée d'État Darwin.",
+  "Déjeuner à la Vasilchuki Chaihona №1 pour une cuisine ouzbèke, ou à Sivarus pour la cuisine indienne.",
+  "Après-midi à la galerie Beliaevo, puis visite du musée des Héros.",
+  "Pause café chez Surf Coffee ou SeDelice.",
+  "Dîner chez Такэ (japonaise) ou à la Brasserie Lambic (belge)."
+ ],
+ "trois_jours": [
+  "Jour 1 : musée d'État Darwin le matin, déjeuner à la Vasilchuki Chaihona №1, puis pause café chez SeDelice.",
+  "Jour 2 : galerie Beliaevo et musée des Héros, avec un déjeuner rapide chez Теремок ou Stardogs, et un dîner à Швили.",
+  "Jour 3 : temps libre pour revenir sur une visite appréciée, avec une halte à la Pekarnya u dyadi Mishi et un dernier dîner chez Sivarus ou à la Brasserie Lambic."
+ ],
+ "pour_qui": "Le voyageur curieux de musées d'histoire naturelle et de cuisine variée, qui voyage à rythme posé et apprécie les étapes urbaines à petit budget.",
+ "date": "2026-12-09T09:30:53Z",
+ "modele": "claude-haiku-5-5"
+}

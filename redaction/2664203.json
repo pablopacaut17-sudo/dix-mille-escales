@@ -1,0 +1,42 @@
+{
+ "accroche": "Västervik est une petite ville suédoise, chef-lieu de la commune du même nom dans le comté de Kalmar. Entre baies, parcs, réserves naturelles et ruines de Stegeholm, elle se découvre à pied et à son rythme.",
+ "pourquoi": [
+  "Les baies de Kanalviken, Grantorpsviken et Skeppsbrofjärden se rejoignent facilement à pied ou en flânant au fil de l'eau.",
+  "Les réserves naturelles de Ljungåsen et de Tändsticksberget offrent des promenades loin de l'agitation urbaine.",
+  "Stadsparken, Lysingsbadet, Trålen et peruparken donnent à la ville un visage verdoyant et tranquille.",
+  "Deux musées, le Västerviks museum et le VKV museum, permettent de compléter la découverte de la ville.",
+  "Les ruines de Stegeholm slott offrent une visite inattendue à l'écart du centre."
+ ],
+ "conseils": [
+  "Les horaires et tarifs des musées, parcs et restaurants ne figurent pas dans nos données : vérifiez-les avant de vous déplacer.",
+  "Les lieux à voir sont dispersés entre parcs, baies et réserves : regroupez-les par thème plutôt que de les enchaîner au hasard.",
+  "Pour un repas rapide, plusieurs enseignes de burgers et de pizzas sont recensées, dont Max, Burger Shack, Åhmans et Pizzeria Victoria.",
+  "Pour un repas plus soigné, Brasseri Ava et Guldkant, qui propose une cuisine régionale, sont de bonnes options.",
+  "Les amateurs de cuisine asiatique peuvent choisir entre Restaurang Thai Hoa, Asiatisk superbufee et China.",
+  "Pour une pause sucrée, Bosses glassbar propose des glaces et Espresso House ou Tant Grön conviennent pour un café.",
+  "Les amateurs de fruits de mer trouveront Våran krog dans la liste des restaurants recensés.",
+  "Selon les données, les prix sont environ 14 % plus élevés qu'en France : prévoyez votre budget en conséquence."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans équipement chaud : la température maximale moyenne tombe à environ 1 °C en janvier.",
+  "Sous-estimer la pluie d'été : juillet et août sont les mois les plus arrosés, avec 75 et 77 mm en moyenne.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, car ils ne figurent pas dans nos données.",
+  "Partir visiter les ruines de Stegeholm sans repérer leur emplacement, faute d'adresse précise dans nos données.",
+  "Sous-estimer le coût des repas, les prix étant plus élevés qu'en France."
+ ],
+ "quand_partir": "De juin à août, les températures maximales moyennes vont de 17,6 à 20,7 °C, ce qui fait de l'été la saison la plus douce. Juillet et août sont toutefois les mois les plus arrosés, alors qu'avril est le plus sec avec 35 mm. De décembre à mars, les maximales moyennes restent entre 1 et 3,5 °C.",
+ "un_jour": [
+  "Matin : promenade au Stadsparken, puis visite du Västerviks museum.",
+  "Midi : déjeuner à Guldkant pour goûter une cuisine régionale.",
+  "Après-midi : balade le long des baies de Kanalviken et de Grantorpsviken.",
+  "Fin de journée : pause glace à Bosses glassbar, puis passage devant la Sankt Petri kyrka."
+ ],
+ "trois_jours": [
+  "jour 1 : centre et musées, avec le Västerviks museum, le VKV museum et la Sankt Petri kyrka.",
+  "jour 2 : nature, avec les réserves de Ljungåsen et de Tändsticksberget, puis une pause au parc Trålen.",
+  "jour 3 : eau et ruines, avec les baies de Skeppsbrofjärden et de Grantorpsviken, le parc Lysingsbadet et les ruines de Stegeholm slottsruin."
+ ],
+ "pour_qui": "Le voyageur qui aime les promenades en nature, les baies et les petites villes calmes, et qui accepte des prix un peu supérieurs à ceux de France.",
+ "date": "2026-12-09T23:25:58Z",
+ "modele": "claude-haiku-5-5"
+}

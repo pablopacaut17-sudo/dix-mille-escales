@@ -1,0 +1,42 @@
+{
+ "accroche": "Holosiyiv est un quartier historique de Kiev où l'on peut passer d'un zoo à un musée en plein air de maisons paysannes venues de toute l'Ukraine. Le fil conducteur, c'est l'histoire et la vie rurale, racontées à travers des bâtisses authentiques.",
+ "pourquoi": [
+  "Le musée en plein air rassemble des maisons et bâtiments paysans transférés de nombreux villages, depuis les régions de Tcherkassy, Kiev, Poltava ou Khmelnytskyï jusqu'à Volhynie et Odessa.",
+  "La plus ancienne construction du musée est une maison du village de Samary (Volhynie), datée de 1587.",
+  "Le quartier abrite un zoo, le Zviropolis, ce qui en fait une étape agréable pour une journée en famille.",
+  "Un fragment du métro stalinien sous le Dniepr, avec un tunnel de drainage, offre un patrimoine souterrain peu courant.",
+  "Les prix y sont nettement plus bas qu'en France : le niveau général est d'environ 40 % de celui de la France, ce qui permet de voyager sans dépenser beaucoup."
+ ],
+ "conseils": [
+  "Prévoyez une demi-journée au moins pour le musée en plein air : les maisons sont nombreuses et il faut du temps pour les regarder une à une.",
+  "Repérez les maisons par région d'origine : les étiquettes et les intitulés indiquent d'où vient chaque bâtiment, ce qui aide à comparer les styles entre Podolie, Polissia et Tcherkassy.",
+  "Les espaces intitulés Polissia, Podolie, Carpates, Bucovine ou Slobojanchtchyna permettent de prolonger la visite par une lecture géographique du pays.",
+  "Pour un déjeuner dans le style local, le restaurant Galera (cuisine régionale) et le Chynok, une auberge de village, sont deux adresses qui vont dans ce sens.",
+  "Pour une pause plus légère, les cafés sont nombreux dans le quartier, dont le Gold Coffe, le t&t et le Kafe pid horoju (« café sous la colline »).",
+  "En été, le glacier Lakomka est une bonne façon de se rafraîchir entre deux visites.",
+  "Les horaires et conditions d'accès au fragment du métro sous le Dniepr peuvent changer : vérifiez-les sur place avant de vous y rendre.",
+  "Le belvédère du Golosiyivskyi Proval et la vue sur la route de Stolychne offrent des points de vue à intégrer en fin de journée."
+ ],
+ "a_eviter": [
+  "Partir en hiver sans prévoir un vrai équipement : les températures maximales moyennes sont négatives de décembre à février.",
+  "Sous-estimer la pluie de juin, le mois le plus arrosé avec 73 mm en moyenne, suivi de mai et juillet.",
+  "Vouloir tout voir en une seule journée : le musée en plein air et les sites régionaux demandent du temps.",
+  "Arriver sans vérifier les horaires des lieux de visite, en particulier pour le métro souterrain.",
+  "Traiter les mémoriaux (Maria Borovychenko, Hryhoriy Matiash) comme de simples décors, alors qu'ils méritent une lecture attentive."
+ ],
+ "quand_partir": "La période la plus agréable va de mai à septembre, avec des maximales moyennes entre 21 °C en mai et 27 °C en juillet. Juin est le mois le plus pluvieux, avec 73 mm, donc prévoyez un parapluie. Les mois d'hiver, de décembre à février, sont nettement plus froids, avec des maximales moyennes sous 0 °C.",
+ "un_jour": [
+  "Matin : visite du zoo Zviropolis.",
+  "Midi : déjeuner à Galera, restaurant de cuisine régionale.",
+  "Après-midi : parcours du musée en plein air, en commençant par la maison de 1587 et en comparant les bâtiments venus de différentes régions.",
+  "Fin de journée : pause au Kafe pid horoju, puis vue depuis le belvédère du Golosiyivskyi Proval."
+ ],
+ "trois_jours": [
+  "Jour 1 : zoo Zviropolis le matin, puis le musée en plein air l'après-midi, avec les maisons de Tcherkassy, Poltava et Khmelnytskyï, et un dîner au Fabius (cuisine italienne).",
+  "Jour 2 : découverte des espaces régionaux (Polissia, Podolie, Carpates, Bucovine, Slobojanchtchyna), puis visite du site archéologique du Chêne de Perun et du Lieu de mémoire de Maria Borovychenko, suivi de celui d'Hryhoriy Matiash.",
+  "Jour 3 : fragment du métro stalinien sous le Dniepr (sous réserve des conditions d'accès), vue sur la route de Stolychne depuis le belvédère, puis fin de séjour au pub Lucky beer ou au bar P'yana zhaba."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout au voyageur curieux d'ethnographie, d'histoire et de patrimoine, qui aime prendre son temps et qui cherche un séjour à budget modéré.",
+ "date": "2026-12-09T11:25:33Z",
+ "modele": "claude-haiku-5-5"
+}

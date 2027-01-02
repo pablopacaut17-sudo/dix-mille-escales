@@ -1,0 +1,43 @@
+{
+ "accroche": "Saint-Michel est à la fois un quartier et une station, terminus est de la ligne bleue du métro de Montréal. Au fil des parcs, de la galerie et des cafés qui l'entourent, on découvre une banlieue montréalaise vivante, loin des circuits habituels.",
+ "pourquoi": [
+  "La station a une particularité rare : ses quais de 102 mètres sont les seuls du réseau, plus courts que les 150 mètres des autres stations.",
+  "Le quartier compte une vingtaine de parcs, dont le Parc Henri-Julien, le Parc Villeray et le Parc Beaubien, idéaux pour une pause entre deux visites.",
+  "Les amateurs d'histoire locale trouveront deux musées de caractère : le Musée du Sault-au-Récollet et le Musée de l'imprimerie du Québec.",
+  "La cuisine est variée, des cafés de quartier comme le Paquebot Café aux restaurants portugais (Bairrada), péruvien (Pat'e Palo) ou indien (Makkah).",
+  "Le quartier se visite à pied et en transport en commun, sans longs trajets entre les lieux."
+ ],
+ "conseils": [
+  "Prévoyez de la marche : les lieux à voir sont des parcs et des équipements de quartier, plus dispersés qu'un centre-ville compact.",
+  "Pour un déjeuner rapide, les cafés comme le Café des Habitudes ou le Café Velours sont des bonnes options pour se poser entre deux visites.",
+  "Si vous voulez goûter une poutine, La Boulette est cité parmi les adresses où on la sert.",
+  "Les prix sont environ 9 % plus élevés qu'en France selon l'indice disponible : gardez-le en tête pour votre budget repas.",
+  "Le Restaurant Québec Déli propose un choix très large, pratique si votre groupe a des goûts différents.",
+  "Vérifiez l'état de la station avant de partir : la STM a annoncé le 9 mars 2024 une rénovation, qui peut occasionner des perturbations.",
+  "Habillez-vous en couches : les températures varient fortement d'une saison à l'autre, et les étés peuvent être pluvieux.",
+  "Gardez une journée souple pour les musées, qui se prêtent bien aux pluies d'été ou aux journées fraîches."
+ ],
+ "a_eviter": [
+  "Venir en attendant un centre-ville touristique : Saint-Michel est un quartier résidentiel, avec une vie de quartier plutôt qu'un patrimoine concentré.",
+  "Visiter en hiver sans prévoir de vêtements chauds : en janvier, la température maximale moyenne est de -5,9 °C.",
+  "Ignorer la pluie estivale : juin, juillet et août comptent entre 13 et 14 jours de pluie chacun, avec plus de 118 mm par mois.",
+  "Supposer que la station est une destination en soi : son intérêt tient surtout à son architecture de quais et au quartier qui l'entoure.",
+  "Planifier des visites sans vérifier les horaires des musées et galeries avant de partir, car ces informations ne sont pas dans nos données."
+ ],
+ "quand_partir": "Les meilleures périodes sont mai-juin et septembre : la température maximale moyenne y est de 18,4 °C en mai et de 20,4 °C en septembre, avec seulement 8 jours de pluie en septembre. Juillet et août sont les mois les plus chauds (25,1 °C et 24,3 °C), mais aussi parmi les plus pluvieux. De décembre à mars, les maximales restent négatives ou proches de zéro.",
+ "un_jour": [
+  "Commencez par la Gallerie Roussil pour une première approche culturelle du quartier.",
+  "Déjeunez au Paquebot Café ou au Café Larue.",
+  "Traversez le Parc Henri-Julien puis le Parc Villeray pour profiter des espaces verts.",
+  "Visitez le Musée du Sault-au-Récollet, puis dînez à Bairrada ou Chez Roger.",
+  "Terminez par une balade au Parc Beaubien avant de reprendre le métro à la station Saint-Michel."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du quartier à pied, avec la Gallerie Roussil, le Parc Henri-Julien et le Parc Villeray, puis dîner au Café Velours.",
+  "Jour 2 : journée consacrée aux musées, avec le Musée du Sault-au-Récollet le matin et le Musée de l'imprimerie du Québec l'après-midi, puis dîner à Mitch Deli ou à Nickels.",
+  "Jour 3 : tour des parcs, du Parc Beaubien au Parc Saint-Alphonse en passant par le Parc Jean-Martucci et le Parc Pie-XII, avec un dîner au Pat'e Palo ou à Makkah pour finir."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de vie de quartier, aux amateurs de petits musées et aux marcheurs qui aiment les parcs et les tables peu touristiques.",
+ "date": "2026-12-09T11:53:21Z",
+ "modele": "claude-haiku-5-5"
+}

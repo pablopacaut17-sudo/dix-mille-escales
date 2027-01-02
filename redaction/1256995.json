@@ -1,0 +1,40 @@
+{
+ "accroche": "Sattur est une ville indienne d'environ 32 000 habitants, mais nos sources ne décrivent ni ses sites ni ses quartiers. Ce guide se limite donc aux données climatiques et tarifaires vérifiées, ainsi qu'à des conseils pour préparer votre séjour sur place.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 31 856 habitants, où le quotidien se laisse observer plus facilement que dans les grandes métropoles.",
+  "Un niveau de prix nettement inférieur à celui de la France : selon nos données, il représente environ 30 % du niveau français.",
+  "Des mois de janvier et février particulièrement peu arrosés, avec environ 11 et 14 mm de précipitations moyennes.",
+  "Un séjour envisageable toute l'année, à condition d'adapter son programme aux fortes chaleurs de la fin de printemps."
+ ],
+ "conseils": [
+  "Les faits dont nous disposons ne citent aucun site, musée ou quartier précis : renseignez-vous auprès d'un office de tourisme ou de votre hébergement avant le départ.",
+  "Réservez votre hébergement et vos transports à l'avance, car nos sources ne permettent pas de juger de l'offre locale.",
+  "Prévoyez votre budget en roupies : avec un niveau de prix d'environ 30 % de celui de la France, les dépenses courantes restent modérées.",
+  "Emportez protection solaire, chapeau et bouteille d'eau, surtout de mars à mai, lorsque les maxima moyens dépassent 34 °C.",
+  "Pendant les mois chauds, sortez tôt le matin ou en fin de journée pour marcher plus confortablement.",
+  "Prévoyez un imperméable ou un parapluie d'octobre à novembre, les deux mois les plus pluvieux avec 220 mm et 202 mm de précipitations moyennes.",
+  "Gardez à l'esprit que les données climatiques sont des moyennes mensuelles : des écarts d'un jour à l'autre restent possibles.",
+  "Apprenez quelques formules de politesse dans la langue locale, qui faciliteront les échanges au quotidien."
+ ],
+ "a_eviter": [
+  "Visiter la ville en milieu de journée entre mars et mai, quand les températures moyennes maximales avoisinent 36 °C.",
+  "Planifier un séjour en octobre ou novembre sans prévoir de la pluie, ces mois étant les plus arrosés de l'année.",
+  "Partir sans réservation confirmée, faute d'informations fiables sur l'offre d'hébergement dans nos sources.",
+  "Se fier uniquement à ce guide pour organiser ses visites, puisqu'il ne contient aucun lieu vérifié."
+ ],
+ "quand_partir": "Janvier et février sont les mois les moins pluvieux, avec environ 11 et 14 mm de précipitations moyennes, et des maxima autour de 31 à 34 °C. De mars à mai, il fait nettement plus chaud, jusqu'à 36,5 °C en mars, tandis qu'octobre et novembre concentrent les plus fortes pluies sans que les températures ne descendent sous 29 °C.",
+ "un_jour": [
+  "Matin : repérez à pied le centre-ville et ses principales rues, en partant tôt pour profiter de la fraîcheur relative.",
+  "Midi : faites une pause à l'ombre et déjeunez dans un établissement local, en demandant conseil à votre hébergeur.",
+  "Après-midi : visitez les sites que vous aurez identifiés avec l'office de tourisme ou votre hébergement, de préférence avant 16 h.",
+  "Fin de journée : rentrez vers le centre au moment où la température baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et première marche de repérage en matinée, en évitant la chaleur de l'après-midi.",
+  "jour 2 : journée consacrée aux sites identifiés avec votre hébergement ou l'office de tourisme, avec un départ tôt le matin.",
+  "jour 3 : découverte libre des quartiers les plus animés selon vos repérages, puis départ."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise pour s'informer sur place et organiser lui-même ses visites, qui cherche un séjour économique hors des itinéraires habituels.",
+ "date": "2026-12-09T16:54:56Z",
+ "modele": "claude-haiku-5-5"
+}

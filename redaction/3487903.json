@@ -1,0 +1,42 @@
+{
+ "accroche": "Alto Barinas occupe les quartiers ouest et sud de la ville de Barinas, capitale de l'État du même nom. Entre belvédère, places, paseos et musées, c'est une ville à parcourir à pied, sans itinéraire trop serré.",
+ "pourquoi": [
+  "Le belvédère d'El Mortero offre un premier point de vue sur la ville et aide à situer les quartiers.",
+  "Les paseos Bolivar y Martí et Los Trujillanos se prêtent à une promenade à pied entre deux visites.",
+  "Plusieurs musées, dont le Museo de los Llanos et le Museo Alberto Arvelo Torrealba, permettent de prolonger la visite à l'intérieur.",
+  "Monuments et maisons anciennes, comme la Casa La Pulideña, jalonnent les rues.",
+  "L'offre de restauration est variée, des restaurants de poulet aux pizzerias, en passant par la cuisine régionale."
+ ],
+ "conseils": [
+  "Commencez par El Mortero : le belvédère permet de repérer les quartiers avant de marcher.",
+  "Les parcs sont nombreux et répartis dans la ville ; enchaînez-les à pied plutôt qu'en voiture, de préférence tôt le matin.",
+  "Les places Zamora, Páez et Francisco de Miranda se prêtent à une pause entre deux visites.",
+  "Pour un repas régional, El Estribo, La Villa Restaurant ou La Casa del Llano sont répertoriés comme tels.",
+  "Pour un café ou une pause sucrée, El Papá de Las Tortas est répertorié comme café.",
+  "Les restaurants ne sont connus ici que par leur type de cuisine : adresses et horaires sont à confirmer sur place.",
+  "Prévoyez de vérifier les horaires des musées avant de vous déplacer, car ils ne figurent pas dans les informations disponibles.",
+  "Réservez l'Area Parque Jimmy Flores, espace naturel protégé, pour la matinée, avant la chaleur de l'après-midi."
+ ],
+ "a_eviter": [
+  "Visiter les sites en milieu de journée : les températures maximales restent autour de 30 °C presque toute l'année.",
+  "Partir en juin ou juillet sans prévoir la pluie, qui est alors la plus forte de l'année.",
+  "Se fier uniquement à une carte pour choisir un restaurant : plusieurs enseignes ont des noms proches, comme les nombreux « Pollo ».",
+  "Supposer que tous les lieux sont ouverts : sans horaires confirmés, mieux vaut demander sur place.",
+  "Ne voir que les monuments en oubliant les paseos et les places, qui font la vie de la ville."
+ ],
+ "quand_partir": "Les températures maximales varient peu, entre 29 et 35 °C selon le mois. Les pluies sont très faibles de décembre à février (15 à 16 mm en janvier et février), puis augmentent nettement de mai à octobre, avec un pic de 187 mm en juin. Les mois de décembre à février sont donc les plus favorables pour marcher et visiter.",
+ "un_jour": [
+  "Matin : El Mortero, pour un premier point de vue sur la ville.",
+  "Puis Plaza Páez et Plaza Zamora, pour une halte sur les places.",
+  "Déjeuner à La Casa del Llano ou à El Estribo, deux adresses de cuisine locale.",
+  "Après-midi : Museo de los Llanos, puis Paseo Los Trujillanos pour la promenade de fin de journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : El Mortero, Casa La Pulideña et Plaza El Estudiante, puis déjeuner au Restaurant La Casa del Llano.",
+  "Jour 2 : Museo de los Llanos, Museo Alberto Arvelo Torrealba, Museo Henry Alizo et Palacio del Marqués.",
+  "Jour 3 : Area Parque Jimmy Flores le matin, puis Paseo Bolivar y Martí, Parque La Carolina et Parque Coromoto, avec un dîner à Il Cavallino ou aux Pizzas Flamingo."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime flâner à pied entre places, parcs et petits musées, et qui accepte de vérifier sur place les informations pratiques.",
+ "date": "2026-12-19T02:42:36Z",
+ "modele": "claude-haiku-5-5"
+}

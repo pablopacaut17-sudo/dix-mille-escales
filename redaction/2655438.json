@@ -1,0 +1,37 @@
+{
+ "accroche": "Blackwall est une ville britannique d'environ 19 500 habitants, à taille humaine. Les seuls faits vérifiés dont nous disposons sont sa population et son pays, si bien que ces conseils restent volontairement généraux.",
+ "pourquoi": [
+  "Une ville de cette taille se parcourt à pied, sans longs trajets entre les quartiers.",
+  "Un séjour dans une localité de moins de 20 000 habitants change du rythme des grandes métropoles.",
+  "On y observe davantage le quotidien d'une communauté locale qu'un parcours d'attractions."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des commerces, musées et services avant de partir, car nous ne pouvons pas les confirmer ici.",
+  "À votre arrivée, passez à l'office de tourisme ou à l'accueil de votre hébergement pour connaître les activités du moment.",
+  "Dans une petite ville, les transports peuvent être moins fréquents qu'ailleurs : consultez les horaires avant de planifier vos déplacements.",
+  "La monnaie locale est la livre sterling ; vérifiez à l'avance les moyens de paiement acceptés.",
+  "Consultez la météo locale au moment de votre départ, et emportez des vêtements adaptés à la pluie.",
+  "Si vous logez près du centre, vous limiterez vos déplacements et serez à pied de la plupart des services.",
+  "N'hésitez pas à demander aux habitants leurs adresses préférées : ce sont souvent les meilleures recommandations."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires anciens sans les avoir vérifiés sur place.",
+  "Planifier une journée chargée sans marge, en comptant sur des transports fréquents.",
+  "Supposer que tous les services seront ouverts le dimanche ou les jours fériés."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés dont nous disposons, nous ne pouvons donc pas recommander une saison en nous appuyant sur des données. Consultez les relevés météo officiels de la région avant de fixer vos dates, en gardant à l'esprit que le temps peut changer rapidement au Royaume-Uni.",
+ "un_jour": [
+  "Le matin, renseignez-vous auprès de l'office de tourisme ou de votre hébergement sur les lieux ouverts ce jour-là.",
+  "En milieu de journée, parcourez le centre à pied pour prendre la mesure de la ville.",
+  "L'après-midi, choisissez un lieu d'intérêt suggéré par les habitants ou par l'office de tourisme.",
+  "En soirée, dînez dans un établissement recommandé localement."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et découverte à pied du centre, avec les informations pratiques prises à l'accueil.",
+  "jour 2 : visites choisies selon les recommandations locales, en gardant une pause au milieu de la journée.",
+  "jour 3 : flânerie libre ou excursion au gré des suggestions reçues, puis départ en ayant vérifié à l'avance les horaires de transport."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur qui aime les petites villes, la découverte spontanée et les échanges avec les habitants, plutôt qu'aux amateurs de grands monuments.",
+ "date": "2026-12-18T23:04:25Z",
+ "modele": "claude-haiku-5-5"
+}

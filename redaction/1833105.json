@@ -1,0 +1,42 @@
+{
+ "accroche": "Wŏnju, la ville la plus peuplée de la province du Gangwon, mêle musées d'histoire, mémoriaux et jardins entourés de collines. Elle se découvre plus facilement à pied et à un rythme lent.",
+ "pourquoi": [
+  "Les musées y sont nombreux et variés, du musée consacré à l'histoire locale (원주감영사료관) au musée de la culture bouddhiste (황제불교전시관).",
+  "Les sites liés à l'histoire moderne, comme la gare avec son château d'eau (원주역 급수탑) ou l'ancienne banque (조선식산은행 원주지점), offrent un regard sur le passé de la ville.",
+  "Les mémoriaux consacrés à la guerre de Corée (6.25참전용사기념비) et au mouvement démocratique de juin 1987 (6.10 민주항쟁기념) permettent de réfléchir à l'histoire contemporaine du pays.",
+  "Les jardins, dont le parc aux roses (장미공원), le jardin 원주수목원 et le jardin 부흥수목원, invitent à des promenades calmes.",
+  "Les nombreux sommets qui entourent la ville, comme 옥녀봉 ou 봉화산, se prêtent à des randonnées en périphérie urbaine."
+ ],
+ "conseils": [
+  "Les noms de la plupart des lieux sont donnés en coréen ; notez ou montrez leur écriture en hangeul pour vous repérer et demander votre chemin.",
+  "Le niveau des prix est estimé à environ 0,75 fois celui de la France, ce qui rend les repas et les cafés abordables.",
+  "Pour un déjeuner simple et local, le restaurant de poisson d'eau douce 자연민물장어 et le restaurant 고기선생 단계점 figurent parmi les adresses à considérer.",
+  "Les cafés sont nombreux : 봉산동 꽃이야기, Sulbing ou 와플킹 상지대점 conviennent à une pause dans l'après-midi.",
+  "Les musées et mémoriaux se visitent aisément en une demi-journée chacun ; regroupez-les par quartier pour limiter les déplacements.",
+  "Plusieurs noms de sommets reviennent dans la liste, notamment 매봉산 ; vérifiez le lieu exact avant de planifier une randonnée.",
+  "Prévoyez un vêtement de pluie en été : juillet et août concentrent la plus grande part des précipitations.",
+  "Comme pour toute visite de sites de mémoire, renseignez-vous sur place sur les horaires d'ouverture, qui peuvent varier."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir d'équipement contre la pluie, alors que juillet reçoit environ 358 mm de précipitations.",
+  "Planifier une randonnée en montagne en hiver, lorsque les températures moyennes de janvier tournent autour de -2 °C.",
+  "Compter sur des horaires ou des tarifs précis sans les avoir vérifiés, car ces informations ne figurent pas dans les données disponibles.",
+  "Enchaîner trop de visites dans une même journée : les musées et mémoriaux demandent du temps pour être appréciés.",
+  "Supposer que tous les noms de sommets désignent des sites distincts, plusieurs noms étant répétés dans la liste."
+ ],
+ "quand_partir": "Le printemps (avril et mai, avec des maxima d'environ 14 °C puis 21 °C et environ 80 mm de pluie chaque mois) et l'automne (octobre, 16 °C pour 63 mm) offrent les conditions les plus agréables pour marcher. Les mois de juillet et août sont les plus chauds et les plus pluvieux, avec des maxima proches de 26 °C. Janvier et décembre sont froids, avec des températures moyennes maximales proches de 0 °C.",
+ "un_jour": [
+  "Matin : visite du musée 원주감영사료관, puis du 원주문화원.",
+  "Midi : déjeuner au restaurant 자연민물장어.",
+  "Après-midi : visite du 황제불교전시관 et de la gare avec le château d'eau 원주역 급수탑.",
+  "Fin de journée : pause café au 봉산동 꽃이야기."
+ ],
+ "trois_jours": [
+  "jour 1 : musées et histoire locale, avec 원주감영사료관, 원주문화원, 황제불교전시관 et 반곡역사관, puis un dîner au restaurant 고기선생 단계점.",
+  "jour 2 : mémoire et architecture, avec le mémorial 6.25참전용사기념비, le mémorial 6.10 민주항쟁기념, la gare 원주역 급수탑, la banque 조선식산은행 원주지점 et l'ancien site 옛 만종 역사, avec une pause au café Sulbing.",
+  "jour 3 : nature et jardins, avec le parc 장미공원, les jardins 원주수목원 et 부흥수목원, puis une montée vers le sommet 옥녀봉 ou 봉화산 si le temps le permet."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire et de musées, qui apprécie les promenades tranquilles dans des jardins et sur les collines, et qui voyage à un rythme lent.",
+ "date": "2026-12-19T02:36:16Z",
+ "modele": "claude-haiku-5-5"
+}

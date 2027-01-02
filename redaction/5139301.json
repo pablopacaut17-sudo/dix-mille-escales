@@ -1,0 +1,42 @@
+{
+ "accroche": "Spring Valley compte un peu plus de 32 000 habitants et se découvre au fil de ses parcs de quartier et de ses adresses de restauration simple. C'est une étape sans prétention, où l'on prend le temps entre un café, un sandwich et une promenade.",
+ "pourquoi": [
+  "La ville compte six parcs, de Harry Reiss Park à Spring Valley Memorial Park, pour des pauses calmes au fil de la journée.",
+  "La réserve naturelle de Monsey Glen Park offre un cadre plus naturel que les parcs urbains.",
+  "Saint Paul's Episcopal Church figure parmi les lieux à voir de la commune.",
+  "L'offre de restauration est variée, des cafés et donuts aux restaurants colombiens et au barbecue.",
+  "Walton Gould Children's Park est un parc pensé pour les enfants, ce qui en fait une étape adaptée aux familles."
+ ],
+ "conseils": [
+  "Pour un petit-déjeuner sur place, Hava Java (café, sandwichs, donuts, cuisine américaine) et IHOP (petit-déjeuner, pancakes) répondent aux envies sucrées comme salées.",
+  "Pour un café, Starbucks et Dunkin' figurent dans la liste ; Dunkin' apparaît trois fois dans les relevés sans adresse précisée, donc vérifiez laquelle vous visitez.",
+  "Pour un repas plus local, Noches de Colombia propose une cuisine colombienne et Monsey BBQ une cuisine de barbecue.",
+  "Si vous voyagez avec de jeunes enfants, Walton Gould Children's Park leur est destiné, comme son nom l'indique.",
+  "Pour une pause fraîche et légère, Playa Bowls propose des bols d'açaí.",
+  "Pour un repas rapide, Popeyes et Chick'n Chuck servent du poulet, et Buffalo Wild Wings des wings.",
+  "Les données disponibles ne donnent ni adresses ni horaires : confirmez-les avant de vous déplacer, notamment pour Saint Paul's Episcopal Church.",
+  "Monsey Glen Park, réserve naturelle, se prête à une pause loin de l'agitation urbaine."
+ ],
+ "a_eviter": [
+  "Compter sur une offre gastronomique : la liste relevée est surtout composée de restauration rapide, de cafés et de donuts.",
+  "Partir sans avoir vérifié les horaires des lieux, qui ne figurent pas dans les données disponibles.",
+  "Croire que chaque entrée correspond à un lieu distinct : Dunkin' apparaît trois fois sans précision d'adresse.",
+  "Se fier à la seule liste de restaurants sans confirmer leur emplacement."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Spring Valley, si bien qu'aucune saison ne peut être recommandée à partir de ces seules données. Consultez les moyennes mensuelles d'une source météorologique officielle avant de fixer vos dates, surtout si vous comptez passer beaucoup de temps dans les parcs ou à Monsey Glen Park.",
+ "un_jour": [
+  "Matin : petit-déjeuner à Hava Java ou chez IHOP.",
+  "Matinée : promenade à Harry Reiss Park, puis à Manny Weldler Park.",
+  "Midi : déjeuner chez Monsey BBQ ou à Noches de Colombia.",
+  "Après-midi : visite de Saint Paul's Episcopal Church, puis pause à Tennyson Park.",
+  "Fin de journée : dernière halte à Monsey Glen Park, réserve naturelle, ou à Spring Valley Memorial Park."
+ ],
+ "trois_jours": [
+  "jour 1 : premier tour des lieux de culte et des parcs, avec Saint Paul's Episcopal Church et Spring Valley Memorial Park, puis dîner chez Noches de Colombia.",
+  "jour 2 : parcs de quartier, Tennyson Park, Tigers Den Park et Walton Gould Children's Park, avec petit-déjeuner chez IHOP et déjeuner chez Popeyes.",
+  "jour 3 : nature et détente à Monsey Glen Park, pause à Playa Bowls, puis dernier repas chez Monsey BBQ."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs qui aiment les parcs tranquilles et la restauration simple, et particulièrement aux familles avec jeunes enfants, plutôt qu'à ceux qui cherchent une offre culturelle ou gastronomique dense.",
+ "date": "2026-12-18T21:59:00Z",
+ "modele": "claude-haiku-5-5"
+}

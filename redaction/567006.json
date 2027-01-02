@@ -1,0 +1,42 @@
+{
+ "accroche": "Davlekanovo est une ville de la république de Bachkirie, née d'un village du XVIIIe siècle nommé Itkoulovo, dont l'origine reste inconnue. Son destin a basculé avec la découverte de gisements de cuivre et de zinc en 1939, puis la construction d'une usine de préparation du minerai en 1955.",
+ "pourquoi": [
+  "Pour découvrir une ville russe de taille modeste, dont l'histoire est liée à l'exploitation minière des environs.",
+  "Pour suivre la trajectoire de la localité, passée de village à commune urbaine en 1928, puis au statut de ville en 1942.",
+  "Pour le Mémorial du Soldat inconnu et le parc Solnechny, deux lieux faciles à relier à pied dans la journée.",
+  "Pour une vie de café simple et abordable : selon l'indicateur fourni, le niveau des prix atteint environ 46 % de celui de la France.",
+  "Pour voir la Bachkirie hors des circuits habituels, Davlekanovo étant le centre administratif du raïon qui porte son nom."
+ ],
+ "conseils": [
+  "Notez les noms en cyrillique (Давлеканово) : les panneaux et la plupart des cartes en ligne sont en russe, et les noms des cafés se repèrent plus facilement ainsi.",
+  "Préparez quelques phrases en russe ou une application de traduction hors ligne, l'anglais ne va pas de soi dans une ville de cette taille.",
+  "Pour manger, les adresses citées par les faits sont des cafés : Batyr (Батыр), Aslyk-koul (Аслы-куль), Kounakhana (Кунакхана) et Traktir (Трактир), et pour la restauration rapide Djey San (Джей Сан).",
+  "Gardez un budget souple : les prix sont nettement inférieurs au niveau français, ce qui permet de multiplier les pauses café sans compter.",
+  "La liste des lieux à voir est courte : prévoyez un rythme calme et faites des cafés des étapes à part entière.",
+  "En hiver, les températures maximales moyennes descendent à -11,5 °C en janvier : emportez des vêtements en couches et une tenue chaude.",
+  "En été, prévoyez un imperméable léger : juin est le mois le plus arrosé des normales fournies, avec 65 mm de pluie.",
+  "Les jours ouvrables et les horaires des cafés ne figurant pas dans les faits, vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté, alors que les maximales restent négatives de décembre à mars.",
+  "Chercher une offre culturelle dense : les faits ne mentionnent que deux lieux à visiter.",
+  "Se fier uniquement à l'alphabet latin pour lire les noms de rues, de cafés ou de sites.",
+  "Partir en juin sans parapluie, mois le plus pluvieux des normales fournies.",
+  "Compter sur un programme chargé : la ville se parcourt sans difficulté, mais sans grande densité de sites."
+ ],
+ "quand_partir": "Les normales favorisent la fin du printemps, l'été et le début de l'automne, avec des maximales supérieures à 17 °C de mai à septembre et un pic de 25,7 °C en juillet. Juin est le mois le plus arrosé (65 mm), tandis que février est le plus sec (33 mm). De décembre à mars, les maximales restent négatives, ce qui rend les visites moins agréables.",
+ "un_jour": [
+  "Commencez par le Mémorial du Soldat inconnu (Неизвестный солдат), le lieu le plus marquant de la liste des faits.",
+  "Rejoignez le parc Solnechny (Солнечный) pour une promenade au calme.",
+  "Déjeunez au café Batyr (Батыр) ou au Traktir (Трактир), deux adresses proches de l'esprit des cafés locaux.",
+  "Dans l'après-midi, faites une pause au Kounakhana (Кунакхана) avant de revenir à votre point de départ."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du Mémorial du Soldat inconnu (Неизвестный солдат), puis déjeuner au Batyr (Батыр) et lecture de l'histoire locale avant de flâner dans le centre.",
+  "jour 2 : promenade au parc Solnechny (Солнечный), puis pause au Aslyk-koul (Аслы-куль) et temps libre pour observer la vie quotidienne de la ville.",
+  "jour 3 : repas rapide au Djey San (Джей Сан) si vous êtes pressé, puis dernier café au Kounakhana (Кунакхана) et départ en fin de journée, sans programme imposé."
+ ],
+ "pour_qui": "Le voyageur curieux de la Russie hors des grands axes, qui aime les petites villes, les cafés de quartier et les séjours sans programme chargé.",
+ "date": "2026-12-09T22:17:21Z",
+ "modele": "claude-haiku-5-5"
+}

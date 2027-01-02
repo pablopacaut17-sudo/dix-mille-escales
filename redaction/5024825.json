@@ -1,0 +1,43 @@
+{
+ "accroche": "Eagan, ville d'environ 67 000 habitants dans le comté de Dakota, dans le Minnesota, se découvre au fil de ses nombreux parcs, de ses réserves naturelles et de ses petites tables variées. C'est une étape idéale pour qui veut marcher, prendre l'air et flâner sans pression.",
+ "pourquoi": [
+  "Le réseau de parcs est dense, avec une trentaine d'espaces verts recensés, de Thomas Lake Park à Northview Park.",
+  "Lebanon Hills Regional Park, classée réserve naturelle, offre le plus grand espace de nature de la ville.",
+  "Sky Hill Park Overlook, un sommet, permet de prendre de la hauteur et de regarder les alentours.",
+  "Les amateurs d'art trouveront leur compte avec la galerie Art Works et Caponi Art Park.",
+  "La table est variée : pub irlandais, sushis, ramen, cuisine vietnamienne ou mexicaine figurent parmi les adresses recensées."
+ ],
+ "conseils": [
+  "Organisez votre journée autour de deux ou trois parcs voisins plutôt que de tenter de tous les voir.",
+  "Pour un café le matin, Dunn Brothers Coffee est recensé ; pour un bubble tea, TBaar.",
+  "Prévoyez un budget plus élevé qu'en France : l'indice local est de 1,306 par rapport au niveau français, soit environ 30 % de plus.",
+  "Les enseignes de restauration rapide sont nombreuses dans la liste ; pour un repas assis, privilégiez Mason Jar Kitchen & Bar, Italian Pie Shoppe ou Classic Saigon.",
+  "Thomas Lake Park est recensé avec une entrée ouest distincte : repérez laquelle correspond à votre itinéraire avant de partir.",
+  "Carlson Lake Park et Fish Lake Park portent le nom d'un lac, ce qui en fait de bons repères pour une balade au bord de l'eau.",
+  "Les données disponibles ne donnent aucun horaire : vérifiez-les avant de vous déplacer.",
+  "Habillez-vous en fonction de la saison, les hivers étant très froids et les étés chauds."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans tenue adaptée, janvier affichant une température maximale moyenne de -5,7 °C.",
+  "Ignorer la pluie de juin, mois le plus arrosé avec 130 mm en moyenne.",
+  "Se limiter aux enseignes rapides : la liste en compte beaucoup, alors que d'autres adresses offrent un vrai repas assis.",
+  "Oublier que Burger King figure deux fois dans la liste : vérifiez l'adresse exacte avant de vous déplacer.",
+  "Sous-estimer le budget, les prix étant environ 30 % plus élevés qu'en France selon l'indice fourni."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales moyennes dépassent 20 °C, avec un pic à 28,7 °C en juillet, ce qui rend les parcs particulièrement agréables. Juin est le mois le plus pluvieux (130 mm), alors que janvier et février, avec des maximales négatives, demandent un équipement chaud.",
+ "un_jour": [
+  "Commencez par Sky Hill Park Overlook, le sommet, puis flânez à Sky Hill Park.",
+  "Déjeunez au Mason Jar Kitchen & Bar ou au Classic Saigon.",
+  "Dans l'après-midi, rejoignez Lebanon Hills Regional Park, la réserve naturelle de la ville.",
+  "Passez par la galerie Art Works si le temps vous reste.",
+  "Terminez la journée à l'Eagan Arms, pub irlandais."
+ ],
+ "trois_jours": [
+  "jour 1 : Commencez par un café chez Dunn Brothers Coffee, puis promenez-vous à Thomas Lake Park. Déjeunez au Potbelly et terminez l'après-midi à Sky Hill Park Overlook.",
+  "jour 2 : Consacrez la matinée à Lebanon Hills Regional Park, puis rejoignez Mueller Farm Park. Dînez à l'Italian Pie Shoppe.",
+  "jour 3 : Visitez la galerie Art Works et Caponi Art Park, puis Trapp Farm Park. Finissez par un dîner chez Kyoto Sushi and Hibachi."
+ ],
+ "pour_qui": "Le voyageur qui aime la nature, les balades tranquilles et les adresses simples, et qui préfère le plein air aux centres-villes animés.",
+ "date": "2026-12-09T11:08:57Z",
+ "modele": "claude-haiku-5-5"
+}

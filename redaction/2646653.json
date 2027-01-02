@@ -1,0 +1,41 @@
+{
+ "accroche": "Hook est une petite localité britannique d'environ 19 000 habitants, où la vie s'organise autour de ses parcs, de ses réserves naturelles et de ses marchés. On y vient pour flâner entre espaces verts et villages voisins, et pour goûter à une cuisine d'une grande variété.",
+ "pourquoi": [
+  "Les espaces verts sont nombreux, des grands parcs comme Victoria Park ou Hook Leisure Gardens aux réserves naturelles de Horton Country Park et Claygate Common.",
+  "Le Thames Ditton farmers market est un site à voir pour qui aime les marchés locaux et l'ambiance d'une petite ville.",
+  "Telegraph Hill offre un sommet à gravir pour découvrir les environs à pied.",
+  "Hobbledown, un zoo, permet une sortie en famille ou avec des enfants.",
+  "La liste des restaurants couvre des cuisines très variées, du népalais à la libanaise, en passant par l'indienne, la chinoise, l'italienne et les pubs traditionnels."
+ ],
+ "conseils": [
+  "Commencez par les réserves naturelles : Castle Hill, Bonesgate Open Space, Horton Country Park et Claygate Common sont autant de promenades qui se font à pied depuis la ville.",
+  "Pour une halte en famille, Hobbledown est le principal lieu d'attraction cité dans les faits ; pensez à prévoir la journée entière pour en profiter.",
+  "Le Thames Ditton farmers market se visite le matin pour profiter de l'offre fraîche et de l'ambiance locale ; vérifiez toutefois ses jours et horaires avant de vous déplacer.",
+  "Pour déjeuner sur le pouce, The Deli et Costa sont deux cafés proposés ; The Deli constitue une bonne option pour une pause entre deux visites.",
+  "Si vous aimez le fish and chips, le George and Dragon est présenté comme une adresse spécialisée dans ce plat, à associer à une soirée au calme.",
+  "Pour un repas du soir varié, Dastaan, Oottupura et Curry Master proposent de la cuisine indienne, tandis que The Ferry Gurkha Kitchen propose une spécialité népalaise.",
+  "Les églises de la ville, comme St Mary's Church à Long Ditton ou Holy Trinity Church, peuvent se visiter en complément d'une promenade dans les quartiers.",
+  "Pour un dîner libanais, Zeitoun Claygate est l'adresse à retenir, et elle se combine bien avec une visite de Claygate Common."
+ ],
+ "a_eviter": [
+  "Ne partez pas sans vérifier les horaires des lieux à visiter, en particulier pour le marché, le zoo et les restaurants, car ces informations ne figurent pas dans les faits disponibles.",
+  "Ne planifiez pas toute votre journée en extérieur sans solution de repli : les parcs et réserves naturelles sont plus agréables par temps sec.",
+  "Évitez de réduire Hook aux seuls restaurants : les parcs et réserves forment une part essentielle de l'intérêt de la ville.",
+  "Ne comptez pas sur une offre de restauration uniquement britannique : une partie de la liste est composée de restaurants indiens, chinois et autres cuisines étrangères."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Hook, et aucune saison ne peut donc être recommandée sur cette base. Consultez des données météorologiques fiables pour la période envisagée, notamment pour organiser les promenades dans les parcs et réserves naturelles.",
+ "un_jour": [
+  "Matinée : visite du Thames Ditton farmers market, à l'ouverture pour profiter de l'ambiance.",
+  "Midi : déjeuner au The Deli ou au Costa.",
+  "Après-midi : journée à Hobbledown, le zoo de la région.",
+  "Fin de journée : dîner au George and Dragon pour un fish and chips, ou au Dastaan pour une cuisine indienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : Thames Ditton farmers market le matin, puis Hobbledown l'après-midi, avec un dîner au The Ferry Gurkha Kitchen pour goûter la cuisine népalaise.",
+  "Jour 2 : journée nature avec Horton Country Park, Claygate Common, Castle Hill Local Nature Reserve et Bonesgate Open Space, avec une pause au Costa et un dîner au Zeitoun Claygate.",
+  "Jour 3 : promenade vers Telegraph Hill, puis Victoria Park, Hook Leisure Gardens et Merritt Gardens Park, avec la visite de Holy Trinity Church et de St Mary's Church à Long Ditton, et un dîner au The Limping Fox."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime la marche, la nature et les marchés locaux, et qui apprécie de découvrir une petite ville britannique au rythme tranquille.",
+ "date": "2026-12-18T23:08:10Z",
+ "modele": "claude-haiku-5-5"
+}

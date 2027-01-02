@@ -1,0 +1,41 @@
+{
+ "accroche": "Uthai Thani est une petite ville du nord de la Thaïlande, posée sur la Sakae Krang juste avant sa confluence avec la Chao Phraya. On y flâne au rythme d'une ville d'environ 22 000 habitants, entre musées, belvédère et tables locales.",
+ "pourquoi": [
+  "Une ville à taille humaine, peu fréquentée, où l'on se déplace sans précipitation.",
+  "Le mont Khao Sakae Krang (เขาสะแกกรัง), avec son belvédère et son sommet, offre une belle occasion de prendre de la hauteur sur la ville.",
+  "Plusieurs musées, dont le Musée d'histoire et de culture locale de la province d'Uthai Thani (พิพิธภัณฑ์ประวัติศาสตร์และวัฒนธรรมท้องถิ่น จังหวัดอุทัยธานี), permettent de comprendre la région.",
+  "Une cuisine variée, entre plats thaïs, japonais, fruits de mer et nombreux cafés.",
+  "Des prix nettement plus bas qu'en France : le niveau général est d'environ 40 % de celui de la France."
+ ],
+ "conseils": [
+  "Montez au Khao Sakae Krang tôt le matin : les maxima moyens dépassent 37 °C en mars et en avril, et la chaleur devient vite pesante.",
+  "Le belvédère et le sommet se visitent dans la même excursion, ce qui évite de redescendre et de remonter.",
+  "Pour un repas thaï copieux, essayez ตั้งหม้อแจ่วฮ้อน ou บ้านตำสั่ง, qui proposent ส้มตำ, ยำ et ลาบ.",
+  "Pour les fruits de mer, le restaurant เบ็นซ์ บอล ปลาทู est une adresse à retenir.",
+  "Pour une pause sucrée ou un jus pressé à froid, TAKOYAKI LAB x น้ำผลไม้สกัดเย็น propose aussi des glaces.",
+  "Pour un repas en groupe, ลุงเชียรหมูกะทะ ชาบู ทะเลเผา se prête bien aux plats à partager.",
+  "Les cafés ne manquent pas : Cafe Amazon, คาเฟ่ อเมซอน, Corner Cafe & Restaurant et ปริ๊นซ์คอฟฟี่ sont de bonnes options pour une pause entre deux visites.",
+  "De mai à octobre, emportez un imperméable et prévoyez un plan B pour les visites en extérieur."
+ ],
+ "a_eviter": [
+  "Programmer les visites en extérieur au milieu de la journée en février, mars ou avril, quand les températures moyennes maximales atteignent 35 à 38 °C.",
+  "Venir en septembre sans prévoir d'alternative à la marche, puisque c'est le mois le plus arrosé avec environ 250 mm de pluie.",
+  "Concentrer toutes les visites sur une seule journée : les musées, le parc et la colline se trouvent à des endroits différents, mieux vaut les répartir."
+ ],
+ "quand_partir": "La période la plus agréable correspond à novembre-janvier, avec des maxima moyens autour de 30 à 32 °C et peu de pluie (entre 8 et 25 mm par mois). Février, mars et avril sont les plus chauds, jusqu'à 38 °C en moyenne en avril. De mai à octobre, la saison des pluies s'installe, avec un pic de 250 mm en septembre.",
+ "un_jour": [
+  "Matin : montée au Khao Sakae Krang (เขาสะแกกรัง), jusqu'au belvédère puis au sommet.",
+  "Fin de matinée : Musée d'histoire et de culture locale de la province d'Uthai Thani (พิพิธภัณฑ์ประวัติศาสตร์และวัฒนธรรมท้องถิ่น จังหวัดอุทัยธานี).",
+  "Déjeuner : ตั้งหม้อแจ่วฮ้อน ou บ้านตำสั่ง ส้มตำ ยำ ลาบ.",
+  "Après-midi : พิพิธภัณฑ์ฮกแซตึ้ง, puis le musée บ้านนกเขา.",
+  "Fin de journée : promenade dans le parc สวน200ปี, suivie d'un dîner chez ลุงเชียรหมูกะทะ ou d'un café."
+ ],
+ "trois_jours": [
+  "Jour 1 : ascension du Khao Sakae Krang (เขาสะแกกรัง) tôt le matin, belvédère et sommet, puis déjeuner chez ตั้งหม้อแจ่วฮ้อน et après-midi libre en ville.",
+  "Jour 2 : visite du Musée d'histoire et de culture locale (พิพิธภัณฑ์ประวัติศาสตร์และวัฒนธรรมท้องถิ่น จังหวัดอุทัยธานี), du พิพิธภัณฑ์ฮกแซตึ้ง et du musée บ้านนกเขา, puis détente au parc สวน200ปี en fin de journée.",
+  "Jour 3 : journée gourmande entre le restaurant เบ็นซ์ บอล ปลาทู pour les fruits de mer, une pause à TAKOYAKI LAB x น้ำผลไม้สกัดเย็น, et un dernier repas chez ลุงเชียรหมูกะทะ ชาบู ทะเลเผา avant de finir au Cafe Amazon."
+ ],
+ "pour_qui": "Le voyageur curieux qui veut sortir des grands circuits thaïlandais, aime les musées, les points de vue et la cuisine locale, et prend le temps de flâner.",
+ "date": "2026-12-09T23:00:03Z",
+ "modele": "claude-haiku-5-5"
+}

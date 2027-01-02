@@ -1,0 +1,41 @@
+{
+ "accroche": "Red Deer compte 100 844 habitants et réunit une série de parcs, de belvédères et de musées faciles à relier entre eux. Entre nature, sport et histoire locale, la ville se découvre à son propre rythme.",
+ "pourquoi": [
+  "Une ville de taille moyenne, avec ses 100 844 habitants, où les lieux à visiter restent accessibles.",
+  "Une quantité notable de parcs, du Great Chief Park au Rosdale Natural Park, qui se prêtent bien aux promenades.",
+  "Plusieurs belvédères, dont le Bird Lookout, le Second Gaetz Lakes Viewpoint et l'Observation Tower, pour découvrir le paysage depuis les hauteurs.",
+  "Des musées aux thèmes variés : l'Alberta Sports Hall of Fame, le Kerry Wood Nature Centre et le Red Deer Museum and Art Gallery.",
+  "Une cuisine diversifiée, avec des adresses régionales et western, japonaises, vietnamiennes ou philippines-thaïes."
+ ],
+ "conseils": [
+  "Le Red Deer Migratory Bird Sanctuary est un espace naturel protégé : renseignez-vous sur place avant de vous y rendre pour connaître les conditions d'accès.",
+  "Les belvédères se combinent bien avec une promenade dans un parc : le Michener Centre Lookout et le Forest of Hope peuvent s'intégrer dans la même demi-journée.",
+  "Pour un repas posé, The Keg et Mr Mikes proposent des grillades, et Shiso Japanese Restaurant une cuisine japonaise.",
+  "Pour un repas rapide, les enseignes Five Guys, A&W et Wendy's figurent dans la liste, mais les adresses ne sont pas précisées dans ces données.",
+  "Certaines entrées apparaissent en double dans la liste, notamment « Courtyard » et « BarBurrito » : vérifiez-les avant de les intégrer à votre itinéraire.",
+  "Le St. Mary's Catholic Church est un lieu de culte : une tenue discrète est de mise pendant la visite.",
+  "Les tarifs et les horaires ne figurant pas dans les données disponibles, consultez les lieux directement avant de vous déplacer.",
+  "Le Kerry Wood Nature Centre complète bien une visite des parcs, en prolongeant la découverte de la nature locale."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires des musées ou des lieux de culte, ces informations n'étant pas fournies ici.",
+  "Se limiter aux musées : la ville compte aussi de nombreux parcs et belvédères qui méritent du temps.",
+  "Considérer les deux entrées « Courtyard » comme deux lieux distincts sans les avoir vérifiées.",
+  "Ne manger qu'en restauration rapide alors que la liste propose des tables plus variées."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les données disponibles, aucun conseil de saison ne peut donc être fondé ici. Consultez les relevés météorologiques officiels avant de fixer vos dates, car la plupart des parcs et des belvédères se visitent en extérieur.",
+ "un_jour": [
+  "Matin : Alberta Sports Hall of Fame, puis Red Deer Museum and Art Gallery.",
+  "Midi : déjeuner au Granary Kitchen, cuisine régionale et western.",
+  "Après-midi : Great Chief Park, puis Red Deer Migratory Bird Sanctuary.",
+  "Fin de journée : Observation Tower pour le panorama, avant un dîner chez Shiso Japanese Restaurant ou Barkada Grill."
+ ],
+ "trois_jours": [
+  "Jour 1 : Musées. Alberta Sports Hall of Fame, Kerry Wood Nature Centre et Red Deer Museum and Art Gallery, puis dîner à Thap Ba Restaurant.",
+  "Jour 2 : Parcs et nature. Great Chief Park, Barrett Park, Rosdale Natural Park, Victoria Park et Red Deer Migratory Bird Sanctuary, avec un déjeuner à Yummy Noodle.",
+  "Jour 3 : Belvédères et patrimoine. Bird Lookout, Second Gaetz Lakes Viewpoint, Forest of Hope, Michener Centre Lookout, Observation Tower, Red Deer Cenotaph et St. Mary's Catholic Church, avec un dîner à The Keg."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à celui qui aime alterner visites de musées, promenades dans les parcs et points de vue, et qui apprécie de passer du temps en plein air.",
+ "date": "2026-12-18T20:41:17Z",
+ "modele": "claude-haiku-5-5"
+}

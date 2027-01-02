@@ -1,0 +1,40 @@
+{
+ "accroche": "Meppel est une ville néerlandaise d'environ 30 700 habitants, à taille humaine. Les faits disponibles sur elle sont peu détaillés, donc ces conseils restent volontairement généraux et invitent à vérifier les informations sur place.",
+ "pourquoi": [
+  "Avec 30 697 habitants, la ville reste à taille humaine, ce qui permet de la parcourir à pied sans longs trajets.",
+  "Située aux Pays-Bas, elle offre une façon de découvrir le pays en dehors des grandes métropoles.",
+  "Son rythme plus calme se prête à l'observation de la vie quotidienne d'une ville moyenne néerlandaise.",
+  "Elle peut servir de halte dans un itinéraire plus large à travers le pays."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez les horaires d'ouverture des lieux qui vous intéressent, car ces informations ne figurent pas dans les faits disponibles.",
+  "Aux Pays-Bas, le vélo est le moyen de déplacement le plus répandu ; renseignez-vous sur les possibilités de location dès votre arrivée.",
+  "Demandez à l'office de tourisme local une carte à jour, qui vous aidera à repérer les lieux d'intérêt.",
+  "Vérifiez à l'avance les moyens de paiement acceptés sur place pour éviter les mauvaises surprises.",
+  "Comparez les liaisons ferroviaires vers et depuis la ville avant de réserver votre trajet.",
+  "Consultez les dates des marchés et des événements locaux, qui ne sont pas indiqués ici et peuvent changer d'une année à l'autre.",
+  "Gardez du temps libre dans votre programme : dans une ville de cette taille, on découvre souvent le plus de choses en flânant.",
+  "Préparez votre séjour à partir de sources récentes, car la population citée est une donnée de référence qui peut évoluer."
+ ],
+ "a_eviter": [
+  "Réserver sans avoir vérifié les horaires d'ouverture, qui peuvent varier selon les jours et les saisons.",
+  "Vouloir tout voir en une seule journée, car une ville de taille moyenne se découvre mieux à un rythme lent.",
+  "Se déplacer en voiture sans avoir vérifié les conditions de stationnement, alors que le vélo ou la marche sont souvent plus pratiques.",
+  "Se fier à des informations anciennes : confirmez les chiffres et les renseignements pratiques avant de partir."
+ ],
+ "quand_partir": "Les normales climatiques ne figuraient pas dans les faits vérifiés, je ne peux donc pas recommander une saison en m'appuyant sur elles. Consultez les données climatiques officielles des Pays-Bas avant de fixer vos dates, puis choisissez la période qui correspond à vos préférences de température et de luminosité.",
+ "un_jour": [
+  "Matin : arrivée et premier tour à pied du centre pour prendre le rythme de la ville.",
+  "Midi : pause dans un café ou un restaurant, après avoir vérifié ses horaires.",
+  "Après-midi : visite des lieux retenus sur la carte fournie par l'office de tourisme.",
+  "Fin de journée : balade libre dans les rues les plus calmes, sans programme fixe."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et découverte à pied du centre-ville, avec une première carte en main.",
+  "jour 2 : location d'un vélo pour explorer les environs à votre rythme, en vérifiant les itinéraires et les horaires de retour.",
+  "jour 3 : temps libre pour flâner, passer dans les commerces et profiter d'un dernier repas avant le départ, après avoir confirmé vos liaisons ferroviaires."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime découvrir une ville à son rythme et qui accepte de préparer lui-même son programme, faute d'informations détaillées sur place.",
+ "date": "2026-12-18T22:05:07Z",
+ "modele": "claude-haiku-5-5"
+}

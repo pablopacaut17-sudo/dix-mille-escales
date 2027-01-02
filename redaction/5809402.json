@@ -1,0 +1,40 @@
+{
+ "accroche": "Sammamish, ville d'environ 52 000 habitants aux États-Unis, se découvre au fil de ses nombreux parcs, réserves naturelles et belvédères. Ses cafés et restaurants, de la cuisine méditerranéenne à la coréenne en passant par l'indienne, l'argentine et la japonaise, offrent de quoi rythmer agréablement une journée.",
+ "pourquoi": [
+  "Les espaces verts y sont nombreux, des réserves naturelles comme Evans Creek Natural Area aux parcs de quartier comme Idylwood Park.",
+  "Les belvédères Heron Loop Pier et Bird Trail Viewing Mound permettent de prendre le paysage à distance, sans programme chargé.",
+  "La cuisine y est variée : méditerranéenne chez Sahara, indienne à Taste of Hyderabad, yéménite chez Qamaria, coréenne chez Stone, japonaise chez TOWA.",
+  "Les cafés sont nombreux, de Mercurys Coffee Co. à Peet's Coffee en passant par Sammamish Pointe Espresso, ce qui facilite les pauses entre deux balades."
+ ],
+ "conseils": [
+  "Les informations disponibles ne précisent ni horaires ni tarifs : vérifiez l'ouverture de chaque lieu avant de partir, en particulier pour les restaurants et les cafés.",
+  "Plusieurs noms se ressemblent : Viewpoint Open Space (réserve naturelle) et Viewpoint Neighborhood Park (parc) sont deux lieux distincts, à repérer précisément sur la carte.",
+  "Les réserves naturelles, comme Evans Crest Natural Area ou Evans Creek Natural Area, demandent des chaussures adaptées au terrain.",
+  "La formule buffet de Taste of Hyderabad permet de goûter plusieurs plats en une seule visite.",
+  "Qamaria Yemeni Coffee Co., classé dans la catégorie moyen-orientale, offre une halte différente des cafés habituels.",
+  "Pour un repas rapide, Subway et Chipotle relèvent de la restauration rapide, tandis que Sammamish Deli propose des sandwichs.",
+  "Postdoc Brewing, classé comme pub, convient à une pause en fin de journée.",
+  "Pour un dîner plus classique, Pomegranate Bistro (cuisine américaine et italienne, pizza) et Mulligans (cuisine américaine) couvrent des goûts familiers."
+ ],
+ "a_eviter": [
+  "Confondre réserves naturelles et parcs aménagés : Evans Creek Natural Area et Evans Creek Preserve n'ont pas le même statut dans les données.",
+  "Chercher deux fois le même lieu : Idylwood Park figure deux fois dans la liste de référence.",
+  "Partir sans vérifier les horaires des restaurants et cafés, dont les données ne précisent rien.",
+  "Ignorer le caractère particulier de Sunrise Cremation Garden et Green Burial Garden, lieux à caractère funéraire qui appellent le respect."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Sammamish, si bien qu'aucune saison ne peut être recommandée ici avec précision. Consultez une source météorologique locale avant de fixer vos dates, et prévoyez des vêtements adaptés aux sentiers et aux parcs, quelle que soit la période.",
+ "un_jour": [
+  "Matin : commencez par Viewpoint Open Space, réserve naturelle, pour une première promenade dans un cadre naturel.",
+  "Midi : pause au café Mercurys Coffee Co. ou Sammamish Pointe Espresso, puis déjeuner à Sahara Mediterranean Kitchen.",
+  "Après-midi : rejoignez Marymoor Park, puis Evans Creek Natural Area pour changer de paysage.",
+  "Fin de journée : prenez le temps de la vue depuis Heron Loop Pier, avant de dîner à Taste of Hyderabad."
+ ],
+ "trois_jours": [
+  "Jour 1 : nature et réserves. Viewpoint Open Space, Idylwood Park, Evans Creek Natural Area et Evans Crest Natural Area, avec une pause au café Peet's Coffee.",
+  "Jour 2 : parcs et belvédères. Marymoor Park, Tam O'Shanter Community Park, Sammamish Landing, Heron Loop Pier et Bird Trail Viewing Mound, avec un dîner à Pomegranate Bistro.",
+  "Jour 3 : tables variées. Déjeuner chez Rocky's Empanadas ou Maki Stand, dîner à Stone Korean Restaurant ou TOWA Japanese Cuisine, et verre en fin de soirée au Postdoc Brewing."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur qui aime alterner promenades tranquilles dans les parcs et découvertes culinaires variées, sans chercher de grands monuments.",
+ "date": "2026-12-18T21:18:12Z",
+ "modele": "claude-haiku-5-5"
+}

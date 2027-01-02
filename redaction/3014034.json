@@ -1,0 +1,44 @@
+{
+ "accroche": "Halluin, ville d'un peu plus de 20 000 habitants, se découvre à pied, entre parcs, églises et mémoriaux. Une visite lente, sans programme serré, suffit à en saisir le caractère.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui se parcourt entièrement à pied, avec des distances courtes entre les sites recensés.",
+  "Une belle variété de parcs, de Ter Walle au Bois de Boulogne, en passant par le Brouwerspark, le Barakkenpark et le Leopoldplein, pour des pauses au calme.",
+  "Un patrimoine religieux dense, avec cinq églises ou lieux de culte à découvrir : Sint-Niklaaskerk, Sint-Vedastuskerk, Sint-Jozefkerk, Sint-Jan Baptistkerk et Sint-Theresia van het Kind Jezuskerk.",
+  "De nombreux mémoriaux, dont le N° 432 Squadron RCAF Memorial, qui invitent à une lecture attentive de l'histoire locale au fil de la promenade.",
+  "Une offre de tables variée, des friteries au restaurant thaï Orchidee, en passant par un glacier et des cafés."
+ ],
+ "conseils": [
+  "Vérifiez d'abord la localisation des sites : plusieurs noms de la liste (Belfort Menen, Kazematten Menen, Stadsmuseum 't Schippershof) renvoient à Menen, et leur présence à Halluin mérite confirmation avant de bâtir un itinéraire.",
+  "La plupart des lieux portent des noms néerlandais ou flamands ; notez-les tels quels pour les retrouver sur un plan ou auprès des habitants.",
+  "Ter Walle figure à la fois comme lieu à voir et comme parc : prévoyez-y du temps, il se prête bien à une pause entre deux visites.",
+  "Pour une friture, Frites D'or et Friethuis sont deux adresses à comparer selon votre envie du moment.",
+  "Les mémoriaux sont nombreux et se rencontrent surtout en marchant : arrêtez-vous à ceux qui croisent votre parcours plutôt que de chercher à tous les voir.",
+  "Pour une glace, Café Glacé et Friola sont deux options, idéales en fin d'après-midi.",
+  "Pour une pause café plus calme, Violetta's Koffie- en Theehuis est recensé parmi les cafés.",
+  "Les horaires et les tarifs ne figurent pas dans les données disponibles : renseignez-vous sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Le Stadsmuseum 't Schippershof est le seul musée recensé : c'est la meilleure entrée pour approfondir l'histoire de la ville."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié que les sites cités se trouvent bien à Halluin, et non dans la ville voisine de Menen.",
+  "Concentrer toute la visite sur la restauration rapide : la liste compte aussi des restaurants, des cafés et un glacier.",
+  "Négliger les parcs, qui structurent la ville et offrent d'excellents points de départ entre deux visites.",
+  "Se présenter sans vérifier les horaires : ils ne figurent pas dans les informations disponibles.",
+  "Traverser les mémoriaux sans s'y arrêter, alors qu'ils sont nombreux et forment une part importante de la visite."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Halluin, il n'est donc pas possible de recommander une saison à partir de données vérifiées. Consultez un service météorologique avant le départ, car la visite repose largement sur des promenades en extérieur dans les parcs.",
+ "un_jour": [
+  "Matinée au Belfort Menen (Belvédère), pour un premier coup d'œil sur la ville.",
+  "Promenade au Ter Walle puis au Bois de Boulogne, en s'arrêtant aux mémoriaux croisés en chemin.",
+  "Visite du Stadsmuseum 't Schippershof, puis des Kazematten.",
+  "Déjeuner aux Frites D'or ou au Friethuis, puis passage par la Sint-Niklaaskerk et les autres églises du centre.",
+  "Fin d'après-midi au Café Glacé ou chez Violetta's Koffie- en Theehuis."
+ ],
+ "trois_jours": [
+  "Jour 1 : centre et patrimoine religieux, avec la Sint-Niklaaskerk, la Sint-Vedastuskerk, la Sint-Jozefkerk, la Sint-Jan Baptistkerk et la Sint-Theresia van het Kind Jezuskerk, le Belfort Menen (Belvédère) comme point de repère.",
+  "Jour 2 : parcs et mémoire, avec Ter Walle, le Bois de Boulogne, le Brouwerspark, le Barakkenpark et le Leopoldplein, le N° 432 Squadron RCAF Memorial, le In Memoriam In Spem et le Molen De Goede Hoop.",
+  "Jour 3 : musée et gourmandise, avec le Stadsmuseum 't Schippershof et les Kazematten, puis un repas à l'Orchidee, au The Lemon ou au De Eenhoorn, et une glace au Friola ou au Café Glacé."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de promenades à pied, qui aime alterner parcs, mémoriaux et tables variées sans programme trop serré.",
+ "date": "2026-12-18T22:58:43Z",
+ "modele": "claude-haiku-5-5"
+}

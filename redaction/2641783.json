@@ -1,0 +1,37 @@
+{
+ "accroche": "Nether Edge est une localité du Royaume-Uni d'environ 18 890 habitants, à taille humaine. Les informations vérifiées sur cette ville étant peu nombreuses, ce guide se limite à ce qui peut être affirmé avec certitude.",
+ "pourquoi": [
+  "Sa taille modeste, avec environ 18 890 habitants, permet de se déplacer à pied sans se perdre dans l'anonymat d'une grande métropole.",
+  "Elle offre une immersion dans la vie quotidienne d'une communauté britannique de taille moyenne, loin des circuits les plus fréquentés.",
+  "Pour le voyageur qui préfère observer plutôt que cocher des monuments, c'est un terrain d'exploration calme."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez la localisation exacte de Nether Edge auprès d'une source récente, car les données dont nous disposons ne précisent ni la région ni les accès.",
+  "Renseignez-vous sur les liaisons depuis la grande ville la plus proche avant de réserver votre trajet, les dessertes vers les petites localités étant souvent moins fréquentes.",
+  "Vérifiez sur place les horaires des commerces et services, qui peuvent être plus restreints dans une localité de cette taille.",
+  "Demandez à votre hébergement ses adresses favorites : pour une petite ville, ce sont souvent les conseils les plus fiables.",
+  "Emportez une veste imperméable et des chaussures confortables pour marcher, quelle que soit la saison.",
+  "Téléchargez une carte hors ligne avant le départ pour vous orienter sans connexion.",
+  "Gardez une marge de temps dans votre itinéraire afin de ne pas dépendre d'une correspondance unique."
+ ],
+ "a_eviter": [
+  "Se fier à ce guide pour des horaires, des tarifs ou des adresses : aucune de ces données n'a été vérifiée.",
+  "Arriver sans hébergement réservé ni plan de transport pour le retour.",
+  "Aborder Nether Edge comme une grande ville touristique : elle compte environ 18 890 habitants et une offre limitée."
+ ],
+ "quand_partir": "Les normales climatiques de la région n'ont pas été fournies, nous ne pouvons donc recommander aucune période précise. Consultez les données météorologiques officielles avant de fixer vos dates, en privilégiant une saison dont le climat vous convient pour de longues marches.",
+ "un_jour": [
+  "Matin : marcher dans la localité pour repérer les commerces et services essentiels.",
+  "Midi : déjeuner dans un établissement recommandé par votre hébergement.",
+  "Après-midi : explorer à pied les rues résidentielles et les espaces accessibles sans voiture.",
+  "Fin de journée : observer la vie quotidienne puis préparer le trajet du lendemain."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et repérage à pied du centre, avec vérification des horaires des services utiles.",
+  "Jour 2 : exploration des quartiers environnants et temps libre pour découvrir la vie locale à votre rythme.",
+  "Jour 3 : excursion vers la grande ville voisine, dont le nom et les liaisons sont à confirmer avant le départ, puis retour."
+ ],
+ "pour_qui": "Le voyageur autonome qui apprécie les localités calmes et accepte de préparer lui-même son itinéraire, faute de données touristiques détaillées.",
+ "date": "2026-12-18T23:08:43Z",
+ "modele": "claude-haiku-5-5"
+}

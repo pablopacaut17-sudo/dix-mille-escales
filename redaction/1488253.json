@@ -1,0 +1,43 @@
+{
+ "accroche": "Zelenogorsk, ville d'environ 71 000 habitants en Russie, se découvre d'abord à travers sa mémoire : monuments, avions et hélicoptères exposés en plein air. Entre places commémoratives, parcs et cafés, c'est une étape sobre et instructive.",
+ "pourquoi": [
+  "Les monuments commémoratifs y sont nombreux, dont plusieurs consacrés aux soldats, aux bâtisseurs de la ville et aux participants à la liquidation de l'accident de Tchernobyl.",
+  "Des appareils militaires sont exposés en plein air : hélicoptères Mi-4 et Mi-8, avions MiG-15, MiG-21 et Su-15.",
+  "Les parcs et squares offrent des pauses au calme, notamment le parc du Lac (Озеро-парк) et la Allée de la Victoire (Аллея Победы).",
+  "Le choix de restaurants et de cafés est varié, de la pizzeria à la cuisine régionale, en passant par le kebab et la cuisine orientale.",
+  "Le musée DOSAAF permet de prolonger la visite par une approche plus documentée."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en russe, avec leur traduction française entre parenthèses. Notez-les en cyrillique pour vos recherches et pour demander votre chemin.",
+  "Les sites aéronautiques sont de vrais appareils : prenez le temps de les observer, de l'hélicoptère au chasseur.",
+  "Renseignez-vous à l'avance sur les conditions d'accès à la ville, qui peuvent être particulières pour les visiteurs étrangers.",
+  "Alternez monuments et parcs au cours de la journée pour ne pas enchaîner les stèles sans pause.",
+  "Pour un café le matin ou l'après-midi, la liste comprend Green House, Ёлочки et Сливки.",
+  "Pour un repas rapide, Rostic's, Додо Пицца et « Дёнер » répondent à une faim pressante.",
+  "Pour goûter une cuisine régionale, Bar Kafe est l'adresse citée dans les faits.",
+  "Pour une pause en soirée, Спорт-бар, Вираж et У парома offrent des ambiances de bar.",
+  "Les horaires et adresses ne figurent pas dans les données disponibles : vérifiez-les sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les conditions d'accès à la ville.",
+  "Vouloir tout voir en une seule journée, au point de traverser les monuments sans s'arrêter.",
+  "Compter sur des horaires supposés pour les musées ou les sites en plein air, alors qu'ils ne sont pas connus ici.",
+  "Négliger la barrière de la langue : enseignes, menus et noms de lieux sont en russe.",
+  "Planifier une visite aéronautique sans tenir compte de la météo, puisque la plupart des appareils se voient en extérieur."
+ ],
+ "quand_partir": "Les données climatiques n'ayant pas été fournies, aucune période idéale ne peut être indiquée ici. Consultez des normales de température et de précipitations avant de fixer vos dates, car la visite des sites en plein air dépend beaucoup du temps qu'il fait.",
+ "un_jour": [
+  "Matin : Памятник воинам-интернационалистам (mémorial aux soldats internationalistes), puis памятник Ленину (monument à Lénine).",
+  "Milieu de journée : pause sur la Аллея Победы (allée de la Victoire) ou au Сквер (square).",
+  "Après-midi : découverte des sites aéronautiques, Ми-4, Ми-8, МиГ-21, Су-15 et МиГ-15, à votre rythme.",
+  "Fin de journée : promenade au Озеро-парк (parc du Lac), puis dîner au Bar Kafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcours mémoriel au centre, avec la Стелла Победы (stèle de la Victoire), le Памятник строителям (monument aux bâtisseurs), le Памятник участникам ликвидации аварии на ЧАЭС (monument aux liquidateurs de Tchernobyl), le Мирный атом (l'atome pacifique) et le Камень основания города (pierre de fondation de la ville).",
+  "Jour 2 : aviation et musée, avec les hélicoptères Mi-4 et Mi-8, les avions MiG-15, MiG-21 et Su-15, puis le musée DOSAAF en fin de journée.",
+  "Jour 3 : temps de détente dans les parcs, Сквер « Дружба » (square de l'Amitié), Аллея Победы et Озеро-парк, avec un dîner à Джаз, Гринтаун, Мюнхен ou Дискавери selon l'envie."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux d'histoire militaire et de mémoire, qui apprécieront les monuments commémoratifs et les appareils exposés en plein air.",
+ "date": "2026-12-18T20:57:51Z",
+ "modele": "claude-haiku-5-5"
+}

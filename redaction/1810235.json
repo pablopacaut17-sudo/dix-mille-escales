@@ -1,0 +1,40 @@
+{
+ "accroche": "Gelan est une ville chinoise d'environ 56 000 habitants, à l'écart des grands circuits touristiques, où l'on vient surtout pour voir une ville chinoise de taille modeste hors des sentiers battus. Les données dont nous disposons décrivent un climat très contrasté et un niveau de prix nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "Gelan est une ville de taille modeste, d'environ 56 000 habitants, où l'on peut sortir des parcours standard et observer la vie quotidienne sans grande affluence.",
+  "Le niveau des prix y est d'environ 62 % de celui de la France, ce qui rend un séjour de plusieurs jours plus économique.",
+  "Les températures sont assez douces de mars à novembre, avec des maxima mensuels compris entre 16,9 °C et 32,1 °C selon la saison.",
+  "Les hivers sont secs : janvier et décembre ne reçoivent chacun qu'environ 20 mm de pluie, ce qui limite les contraintes sur les déplacements à pied."
+ ],
+ "conseils": [
+  "Les données disponibles ne précisent ni les sites à visiter ni les horaires d'ouverture : renseignez-vous sur place ou auprès de votre hébergement avant de planifier vos journées.",
+  "Prévoyez des vêtements légers en été : les maxima de juin à août dépassent 29 °C et atteignent 32 °C en juillet et août.",
+  "Emportez un vêtement chaud pour l'hiver : en janvier, la température maximale moyenne n'atteint que 10,1 °C.",
+  "Si vous voyagez en été, prévoyez un parapluie : juin est le mois le plus arrosé, avec environ 205 mm de pluie en moyenne.",
+  "Les normales fournies ne donnent pas le nombre de jours de pluie par mois : ne vous fiez qu'aux cumuls mensuels pour anticiper l'humidité.",
+  "Le niveau de prix étant plus bas qu'en France, prévoyez un budget quotidien plus léger, mais vérifiez les tarifs sur place, car les données ne donnent pas de prix précis.",
+  "Les hivers secs peuvent être une bonne option pour marcher en ville : les précipitations y sont faibles, même si les températures restent fraîches.",
+  "Pour vos déplacements, renseignez-vous localement sur les moyens de transport disponibles, les données dont nous disposons n'en faisant pas état."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans préparation : la combinaison de chaleur (32 °C en juillet et août) et de fortes pluies peut être éprouvante.",
+  "Sous-estimer les pluies de la saison chaude : entre mai et septembre, les cumuls mensuels oscillent entre 139 et 205 mm.",
+  "Partir en hiver avec une garde-robe trop légère : les minima ne sont pas indiqués, mais les maxima de janvier restent autour de 10 °C.",
+  "Planifier sans renseignements locaux : les données ne mentionnent ni lieux précis ni horaires, il faut donc vérifier ce qui est ouvert avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de la mi-saison : mars (18,4 °C pour environ 58 mm de pluie) et novembre (16,9 °C pour 50 mm) offrent un compromis intéressant entre douceur et faibles précipitations. Les mois de juin à août sont à la fois les plus chauds et les plus arrosés, et janvier, le plus froid, reste sec.",
+ "un_jour": [
+  "Matinée : commencez par marcher dans le centre pour vous repérer et observer le rythme de la ville.",
+  "Midi : prenez le temps de manger dans un lieu fréquenté par les habitants, plutôt que dans un établissement repéré pour les touristes.",
+  "Après-midi : explorez à pied les rues et quartiers qui vous semblent les plus animés, en vous arrêtant selon vos envies.",
+  "Fin de journée : profitez de la fraîcheur du soir pour flâner, en gardant un parapluie si vous êtes en saison des pluies."
+ ],
+ "trois_jours": [
+  "jour 1 : Installez-vous et prenez vos repères dans la ville, en vous renseignant sur place sur les sites et les horaires disponibles.",
+  "jour 2 : Consacrez la journée à la découverte à pied des quartiers, en privilégiant les matinées fraîches si vous êtes en été.",
+  "jour 3 : Prenez le temps de revenir sur ce qui vous a plu, en flânant et en laissant de la place à l'imprévu avant votre départ."
+ ],
+ "pour_qui": "Gelan conviendra surtout au voyageur curieux, qui apprécie les villes chinoises de taille moyenne hors des circuits touristiques et qui ne craint pas de se renseigner sur place.",
+ "date": "2026-12-09T11:55:46Z",
+ "modele": "claude-haiku-5-5"
+}

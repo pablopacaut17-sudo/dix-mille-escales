@@ -1,0 +1,42 @@
+{
+ "accroche": "Lebedinovka est un village de la province de Tchouï, dans le district d'Alamüdün, fondé en 1898 et peuplé d'environ 21 000 habitants. Peu de monuments, mais une vie locale réelle et une offre de restauration variée à des prix nettement inférieurs à ceux de la France.",
+ "pourquoi": [
+  "Le village, fondé en 1898, compte environ 21 000 habitants et se découvre hors des circuits touristiques habituels.",
+  "Le Mémorial, un monument multidimensionnel dédié au travailleur, et l'Arka, un monument en arche, constituent les deux repères recensés.",
+  "La restauration offre un éventail large : pizza, kebab, cuisine asiatique, cuisine kirghize et cuisine régionale, dans des cafés, des restaurants et des enseignes de restauration rapide.",
+  "Selon l'indice fourni, les prix sont en moyenne environ 44 % de ceux pratiqués en France, ce qui permet de voyager à petit budget.",
+  "Les températures varient fortement d'une saison à l'autre, de 5 °C en janvier à près de 35 °C en juillet, ce qui donne une bonne idée du climat continental de la région."
+ ],
+ "conseils": [
+  "Les deux monuments recensés, le Mémorial et l'Arka, se combinent facilement avec un repas dans la même journée.",
+  "Certaines enseignes apparaissent deux fois dans la liste, comme Wok Lagman ou Империя пиццы, parfois avec des catégories différentes : ne les comptez pas comme établissements distincts.",
+  "Les noms des lieux sont en alphabet cyrillique ; notez-les dans cet alphabet pour les montrer ou les lire facilement sur place.",
+  "Pour goûter à la cuisine kirghize, Лепешка et У сестёр sont des options citées, respectivement comme restaurant et comme café.",
+  "Les horaires d'ouverture ne figurant pas dans les informations disponibles, vérifiez-les sur place avant de vous déplacer pour un repas.",
+  "Le niveau de prix indiqué permet de manger et de se déplacer à budget modéré, y compris dans les établissements de restauration rapide.",
+  "Si vous venez en été, prévoyez une protection contre la chaleur : la température maximale moyenne de juillet atteint 34,7 °C.",
+  "Pour un repas rapide, les enseignes de kebab (Муслим, Oasis) et de restauration rapide (Бибигон, KFC) figurent parmi les options citées."
+ ],
+ "a_eviter": [
+  "Attendre une offre culturelle dense : les faits ne recensent que deux lieux à voir, donc prévoyez un séjour court et ciblé.",
+  "Venir en avril sans prévoir la pluie, car c'est le mois le plus arrosé avec 61 mm de précipitations en moyenne.",
+  "Vous fier à la seule liste de restauration pour compter les adresses : plusieurs enseignes y sont répétées.",
+  "Sous-estimer la chaleur de juillet et d'août, où les maximales moyennes dépassent 33 °C.",
+  "Planifier des visites sans vérifier les horaires sur place, les informations disponibles n'en donnant aucun."
+ ],
+ "quand_partir": "Août et septembre sont les mois les plus secs, avec 13 à 15 mm de pluie, mais août reste très chaud (33,3 °C en moyenne). Septembre (27,2 °C) offre le meilleur compromis entre douceur et faibles précipitations. Avril est le mois le plus pluvieux (61 mm), et janvier et février sont les plus froids (5,3 °C et 7,9 °C en maximale moyenne).",
+ "un_jour": [
+  "Matin : visite du Mémorial, monument multidimensionnel dédié au travailleur (Многомерный памятник рабочему).",
+  "Milieu de matinée : passage par l'Arka (Арка), second monument recensé dans le village.",
+  "Déjeuner : restaurant Лепешка ou Алтын-Казына, selon votre envie.",
+  "Après-midi : pause café au У сестёр (cuisine kirghize) ou au Dream bar (cuisine régionale), puis dîner dans une enseigne de kebab ou de restauration rapide."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et découverte du Mémorial et de l'Arka, puis dîner dans un restaurant de votre choix parmi ceux recensés (Лепешка, Алтын-Казына).",
+  "jour 2 : journée consacrée à la vie locale, avec des pauses dans les cafés recensés (У сестёр, Dream bar, Ирина, Камилла) et un repas de cuisine asiatique chez ИНТИЗАР ou Wok Lagman.",
+  "jour 3 : repas de cuisine variée (pizza chez Империя пиццы, kebab chez Oasis), puis retour, en vérifiant au préalable les horaires des établissements choisis."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, qui aime les villes peu fréquentées, accepte un programme court et apprécie une cuisine variée à petit budget.",
+ "date": "2026-12-09T23:27:44Z",
+ "modele": "claude-haiku-5-5"
+}

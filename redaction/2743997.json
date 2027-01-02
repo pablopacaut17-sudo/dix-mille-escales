@@ -1,0 +1,38 @@
+{
+ "accroche": "Zeewolde est une ville néerlandaise d'environ 19 000 habitants, qui se découvre surtout à table. Voici cinq adresses pour organiser vos repas sur place.",
+ "pourquoi": [
+  "Vous y trouverez une cuisine variée, des burgers de restauration rapide aux plats de restaurant.",
+  "La ville est assez petite pour que les adresses se côtoient facilement pendant une même journée.",
+  "Une halte chez un poissonnier fumeur, la Palingrokerij De Groot, permet de goûter à une spécialité locale.",
+  "Le restaurant Telstar Beach, au nom évocateur, offre une pause plus détendue entre deux étapes."
+ ],
+ "conseils": [
+  "Prévoyez vos repas à l'avance si vous voyagez en groupe, les faits disponibles ne précisant pas les disponibilités.",
+  "Pour un repas rapide, McDonald's et la Palingrokerij De Groot relèvent de la restauration rapide et conviennent à une pause courte.",
+  "Pour un dîner plus posé, réservez plutôt Wok-Inn ou Bellini's, deux restaurants proposant un service assis.",
+  "Vérifiez les horaires d'ouverture directement sur place ou auprès de chaque établissement avant de vous déplacer.",
+  "Si vous souhaitez goûter du poisson, la Palingrokerij De Groot est une adresse à privilégier.",
+  "Répartissez vos repas sur la journée pour profiter de chaque adresse sans vous presser.",
+  "Gardez de la monnaie et vérifiez les moyens de paiement acceptés, que les faits ne précisent pas."
+ ],
+ "a_eviter": [
+  "Ne composer votre journée qu'autour d'un seul type de cuisine : la sélection couvre la restauration rapide comme le restaurant.",
+  "Ne pas vous fier à des horaires supposés : vérifiez-les avant chaque sortie.",
+  "Ne pas négliger la Palingrokerij De Groot si vous aimez les produits de la mer, en la réduisant à une simple pause."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de données climatiques, je ne peux donc pas indiquer de période idéale à partir de normales. Consultez les prévisions avant votre départ pour adapter vos sorties.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou café dans l'une des adresses de la ville, en fonction de vos horaires.",
+  "Midi : déjeuner rapide chez McDonald's ou à la Palingrokerij De Groot.",
+  "Après-midi : pause plus détendue au restaurant Telstar Beach.",
+  "Soir : dîner assis chez Wok-Inn ou Bellini's."
+ ],
+ "trois_jours": [
+  "Jour 1 : découvrez Wok-Inn pour un déjeuner, puis Bellini's pour un dîner.",
+  "Jour 2 : déjeuner à la Palingrokerij De Groot, puis pause au restaurant Telstar Beach en fin d'après-midi.",
+  "Jour 3 : petit déjeuner ou pause rapide chez McDonald's, puis dîner de clôture chez Bellini's ou Wok-Inn selon votre préférence."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs qui aiment découvrir une ville par sa restauration et qui s'accommodent d'une offre gastronomique simple.",
+ "date": "2026-12-18T23:07:38Z",
+ "modele": "claude-haiku-5-5"
+}

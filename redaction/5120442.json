@@ -1,0 +1,42 @@
+{
+ "accroche": "Hell's Kitchen réunit sur un même espace des musées aux thèmes très variés, des sciences à l'art en passant par l'histoire naturelle. Ses adresses culinaires vont du bagel au restaurant indien, en passant par les diners et les pizzerias.",
+ "pourquoi": [
+  "Les musées y sont nombreux et très différents les uns des autres : mathématiques, planétarium, histoire naturelle, art, sexualité.",
+  "Le Guggenheim Museum et le Musée d'Art métropolitain permettent de découvrir l'art sous deux approches distinctes.",
+  "La Morgan Library & Museum et le Rubin Museum of Art offrent un autre registre culturel, à intégrer selon vos centres d'intérêt.",
+  "Le Hayden Planetarium convient aux curieux de sciences et d'astronomie.",
+  "La liste de restaurants est variée : cuisines mexicaine, grecque, indienne, américaine et française, avec des cafés et des diners pour les pauses."
+ ],
+ "conseils": [
+  "Regroupez les musées scientifiques (National Museum of Mathematics, Hayden Planetarium, Muséum américain d'histoire naturelle) sur une même journée pour gagner du temps.",
+  "Vérifiez les horaires, jours de fermeture et tarifs de chaque musée directement auprès de l'établissement, car ces informations ne figurent pas dans les faits vérifiés.",
+  "Pour manger vite, Burrito Box, Chipotle et Shake Shack sont des options de restauration rapide bien identifiées.",
+  "Pour un petit-déjeuner ou une pause café, Best Bagel & Coffee et Le Pain Quotidien sont des adresses à retenir.",
+  "Pour un repas plus posé dans l'esprit diner, Brooklyn Diner et Chat n Chew sont à privilégier.",
+  "Pour la cuisine grecque, The Greek Kitchen et The Flame proposent deux ambiances différentes, dont l'une est un diner.",
+  "Pour un dîner indien, Junoon figure sur la liste ; pour une table plus élaborée de cuisine américaine et française, Per Se est l'adresse à considérer.",
+  "Plusieurs enseignes (Starbucks, McDonald's) apparaissent en plusieurs exemplaires : précisez la succursale choisie avant de vous y rendre."
+ ],
+ "a_eviter": [
+  "Vouloir visiter tous les musées en une seule journée, au risque de n'en apprécier aucun.",
+  "Ne manger que dans les grandes chaînes alors que la liste compte des adresses plus singulières comme Best Bagel & Coffee ou Brooklyn Diner.",
+  "Partir sans vérifier les horaires et les jours de fermeture des musées.",
+  "Se fier au nom seul d'un établissement sans confirmer l'adresse exacte de la succursale visée.",
+  "Établir un budget sans avoir vérifié les tarifs des musées et des restaurants."
+ ],
+ "quand_partir": "Les faits vérifiés ne comportent aucune normale climatique pour Hell's Kitchen, je ne propose donc pas de saison précise. Avant de fixer vos dates, consultez les données météorologiques officielles pour la période envisagée, car elles détermineront surtout le choix entre visites en intérieur et déambulations en extérieur.",
+ "un_jour": [
+  "Matin : commencez par le National Museum of Mathematics ou le Hayden Planetarium.",
+  "Midi : déjeunez au Brooklyn Diner ou au Chat n Chew, deux adresses de type diner et cuisine américaine.",
+  "Après-midi : poursuivez avec The Morgan Library & Museum ou le Guggenheim Museum.",
+  "Soir : dînez à Junoon pour la cuisine indienne, ou à Per Se pour une table américaine et française."
+ ],
+ "trois_jours": [
+  "jour 1 : journée scientifique avec le National Museum of Mathematics, le Hayden Planetarium et le Muséum américain d'histoire naturelle, puis dîner à The Greek Kitchen.",
+  "jour 2 : journée consacrée à l'art avec le Guggenheim Museum, le Musée d'Art métropolitain et le Rubin Museum of Art, en prenant une pause à Best Bagel & Coffee ou au Pain Quotidien.",
+  "jour 3 : visites de The Morgan Library & Museum et du Museum of Sex, suivies d'un dîner à Beer Authority ou à Junoon selon votre envie."
+ ],
+ "pour_qui": "Le voyageur curieux de musées aux thèmes variés, qui aime alterner visites culturelles, cafés et tables simples de quartier.",
+ "date": "2026-12-18T21:28:18Z",
+ "modele": "claude-haiku-5-5"
+}

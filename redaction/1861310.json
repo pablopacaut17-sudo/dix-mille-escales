@@ -1,0 +1,41 @@
+{
+ "accroche": "Itami, ville d'environ 198 000 habitants au Japon, se découvre à pied entre musées, parcs et anciens sites historiques. Elle récompense le voyageur qui s'intéresse à l'histoire locale, aux maisons de saké et aux petits lieux que l'on ne croise pas sur les grands circuits.",
+ "pourquoi": [
+  "Le 伊丹市立伊丹ミュージアム offre un point de départ pour comprendre l'histoire de la ville avant de partir à la découverte de ses sites.",
+  "Le 旧岡田家住宅・酒蔵 associe une demeure ancienne à une cave à saké, une combinaison peu fréquente qui permet de mêler architecture et tradition brassicole.",
+  "Le 有岡城公園 et le 西国街道・髭の渡し・髭茶屋跡 rattachent la visite à des lieux liés au passé militaire et routier de la région.",
+  "Les parcs, dont le 大井戸公園, le 西武庫公園 et le あいあいパーク, offrent des pauses tranquilles entre deux visites.",
+  "La carte des restaurants est variée : cuisine japonaise, barbecue, ramen, cuisine indienne, italienne ou hawaïenne figurent parmi les adresses relevées."
+ ],
+ "conseils": [
+  "Les noms des lieux et des restaurants sont en japonais : notez-les en caractères sur votre téléphone pour les montrer aux taxis et aux commerçants.",
+  "Les horaires d'ouverture et les jours de fermeture ne figurent pas dans les données disponibles : vérifiez-les auprès de chaque lieu avant de vous déplacer.",
+  "Certaines adresses apparaissent deux fois dans la liste, comme サイゼリヤ et ヒロコーヒー, qui semblent correspondre à plusieurs établissements : précisez l'adresse avant de vous rendre sur place.",
+  "Le 旧岡田家住宅・酒蔵 se prête bien à une visite en fin d'après-midi, après les sites en plein air, pour se reposer à l'intérieur.",
+  "Pour un repas simple et sans surprise, les restaurants de type 松のや ou サイゼリヤ constituent des options directes.",
+  "Les sites archéologiques comme le 大井戸古墳 se visitent surtout sur place : lisez quelques informations sur leur histoire avant de partir pour mieux les apprécier.",
+  "Prévoyez de la marge entre les sites, les trajets n'étant pas détaillés dans les données, et ne cherchez pas à tout voir en une seule journée.",
+  "Pour une pause café, le 菓子工房 ぷちぷち アンサンブル et le THUMBS UP MARKET sont listés parmi les adresses utiles."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires d'ouverture sans les vérifier, les informations disponibles ne les mentionnant pas.",
+  "Confondre deux établissements portant le même nom, comme les deux entrées サイゼリヤ ou les différentes boutiques ヒロコーヒー.",
+  "Enchaîner les sites historiques sans prévoir de temps de déplacement ni de pauses.",
+  "Se rendre dans un restaurant sans avoir noté son nom en japonais, ce qui complique la recherche sur place."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Itami, je ne peux donc pas recommander une saison sur cette base. Le 武庫川コスモス園 figure parmi les lieux à voir, mais sa période de floraison n'est pas précisée : vérifiez-la avant de fixer vos dates. Consultez les normales climatiques officielles pour choisir la période qui vous convient.",
+ "un_jour": [
+  "Matin : visite du 伊丹市立伊丹ミュージアM pour découvrir l'histoire de la ville.",
+  "Midi : déjeuner au restaurant 一膳 ou 遠山, deux adresses de cuisine japonaise.",
+  "Après-midi : promenade au 有岡城公園, puis pause au 大井戸公園.",
+  "Fin d'après-midi : visite du 旧岡田家住宅・酒蔵, avant un dîner au 焼肉のリッチ ou au 松のや."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du 伊丹市立伊丹ミュージアム, du 旧岡田家住宅・酒蔵 et du 有岡城公園, puis dîner à l'pub さんご.",
+  "jour 2 : parcours du 西国街道・髭の渡し・髭茶屋跡, du 稲野村道路元標 et du 伊丹町道路元標, suivi du 大井戸古墳 et du 大井戸公園, avec une visite du 尼崎市立田能資料館 si le temps le permet.",
+  "jour 3 : découverte du 農業公園, du 武庫川コスモス園, du 西武庫公園 et de l'あいあいパーク, avec une pause au café ヒロコーヒー 伊丹あらまき店 et un dîner à エス タージマハル エベレスト ou au Pa'ina Wharf."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de petits sites, qui aime alterner visites culturelles, parcs et repas variés, sans chercher les grands monuments.",
+ "date": "2026-12-18T20:23:35Z",
+ "modele": "claude-haiku-5-5"
+}

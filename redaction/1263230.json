@@ -1,0 +1,39 @@
+{
+ "accroche": "Medak est une ville indienne à taille humaine, peuplée d'un peu moins de 47 000 habitants, dont les lieux recensés sont avant tout des parcs. Elle convient à qui aime découvrir une ville sans programme chargé et à petit budget.",
+ "pourquoi": [
+  "Cinq parcs sont recensés, ce qui en fait la principale piste de visite disponible pour cette ville.",
+  "Le niveau des prix y est nettement inférieur à celui de la France, à environ 30 % de l'indice français.",
+  "Avec 46 880 habitants, la ville se parcourt à un rythme de promenade, plus facilement qu'une grande métropole.",
+  "De novembre à février, les températures maximales restent entre 28 et 34 °C avec très peu de pluie, ce qui rend les sorties agréables."
+ ],
+ "conseils": [
+  "Les faits disponibles ne donnent ni adresses ni horaires des parcs : vérifiez les heures d'ouverture sur place avant de partir.",
+  "Visez la saison fraîche, de novembre à février, quand les précipitations mensuelles restent entre 2 et 12 mm.",
+  "De mars à mai, la chaleur devient forte, avec des maximales moyennes de 37 à 40 °C : organisez vos sorties tôt le matin.",
+  "De juin à septembre, la pluie s'intensifie, jusqu'à 204 mm en août : prévoyez des activités ou des abris couverts en plan B.",
+  "Les noms des parcs, tels qu'ils figurent dans les données comme « ntr » ou « govtdite college », peuvent différer de leur appellation locale : demandez le nom usuel sur place.",
+  "Le budget reste modéré, mais les faits ne fournissent aucun tarif : renseignez-vous directement sur les prix pratiqués.",
+  "Les lieux recensés étant peu nombreux, une ou deux journées suffisent pour les parcs, à compléter par une flânerie libre."
+ ],
+ "a_eviter": [
+  "Sortir en milieu de journée entre mars et mai, période où les maximales moyennes dépassent 37 °C.",
+  "Venir en pleine saison des pluies, de juin à septembre, sans prévoir d'activité couverte.",
+  "Se fier aux noms bruts des parcs sans vérification, car ils ressemblent à des libellés de données plutôt qu'à des appellations touristiques.",
+  "Partir sans compléter les informations pratiques : les données disponibles sont limitées sur l'hébergement, les transports et les horaires."
+ ],
+ "quand_partir": "La meilleure fenêtre se situe de novembre à février, avec des maximales entre 28 et 34 °C et de faibles précipitations. De mars à mai, la chaleur devient intense, avec un pic de 40,4 °C en mai, tandis que de juin à septembre les pluies se concentrent, jusqu'à 204 mm en août.",
+ "un_jour": [
+  "En matinée, commencez par Indore Park, avant que la chaleur ne monte.",
+  "Poursuivez avec Children Park, puis rejoignez Children's Pard.",
+  "En début d'après-midi, visitez le parc associé à govtdite college, tel qu'il figure dans les données.",
+  "En fin de journée, terminez par ntr (Parc)."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite matinale d'Indore Park, puis Children Park, en évitant les heures les plus chaudes si vous êtes en mars, avril ou mai.",
+  "Jour 2 : Children's Pard et le parc associé à govtdite college, avec une pause à l'ombre en milieu de journée.",
+  "Jour 3 : ntr (Parc), puis temps libre pour flâner à pied, les faits ne détaillant pas d'autres lieux à visiter."
+ ],
+ "pour_qui": "Le voyageur curieux et patient, à l'aise dans une ville peu documentée, qui préfère flâner dans des espaces verts et chercher ses repères sur place plutôt que suivre un parcours balisé.",
+ "date": "2026-12-09T14:26:54Z",
+ "modele": "claude-haiku-5-5"
+}

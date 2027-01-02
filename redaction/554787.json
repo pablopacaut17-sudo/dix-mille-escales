@@ -1,0 +1,42 @@
+{
+ "accroche": "Izmaylovo est un quartier de Moscou, fondé en 1389, qui réunit un nombre inhabituel de musées, du bunker de Staline au musée du chocolat en passant par le musée du Pinocchio. Ses restaurants vont des enseignes de restauration rapide aux tables géorgiennes et japonaises, à des prix nettement inférieurs à ceux de la France.",
+ "pourquoi": [
+  "La concentration de musées est remarquable : armes, histoire de la vodka, histoire de la flotte russe, pain, chocolat, lubok et art naïf, ou encore l'histoire mondiale en pâte à modeler.",
+  "Le domaine d'Izmaylovo (Усадьба Измайлово) et la galerie Bogorodskoye (Богородское) offrent une part de patrimoine plus calme, loin des parcours muséaux.",
+  "Le complexe « Bunker de Staline » (Музейный комплекс « Бункер Сталина ») permet d'aborder une page sombre de l'histoire soviétique dans un cadre très particulier.",
+  "Pour un budget serré, le niveau de prix est évalué à environ 0,46 fois celui de la France, ce qui rend les repas et les sorties accessibles.",
+  "La diversité culinaire est réelle, avec de la cuisine géorgienne, japonaise, italienne et des cafés, ce qui permet de varier les repas sur plusieurs jours."
+ ],
+ "conseils": [
+  "Organisez vos visites par thème plutôt qu'au hasard : les musées de l'alimentation (pain, chocolat, vodka) se prêtent bien à une même demi-journée.",
+  "Le musée du Pinocchio (Музей Буратино-Пиноккио) et le musée des jouets Забавушка (Забавушка) conviennent particulièrement bien si vous voyagez avec des enfants.",
+  "La galerie Doll's Lane est une étape courte et agréable à intégrer entre deux visites plus longues.",
+  "Les enseignes Burger King apparaissent à plusieurs reprises dans la liste de restauration, ce qui en fait un repli facile si vous cherchez un repas rapide.",
+  "Pour un dîner plus soigné, les restaurants géorgiens Саамо (Саамо) et Джонджоли (Джонджоли) sont cités comme options de restaurant plutôt que de restauration rapide.",
+  "Si vous aimez la cuisine japonaise, Якитория (Якитория) et Море Суши (Море Суши) sont cités comme restaurants, tandis que Суши Wok (Суши Wok) relève de la restauration rapide.",
+  "Pour une pause café, Casa Lia, Holder et Pizzamento sont listés parmi les cafés du quartier.",
+  "Le grand manège, la Большое колесо обозрения (Большое колесо обозрения), constitue un point de repère pratique pour terminer la journée."
+ ],
+ "a_eviter": [
+  "Ne pas prévoir un programme trop chargé : le nombre de musées invite à en choisir trois ou quatre par jour pour rester attentif.",
+  "Ne pas sortir sans équipement en hiver : les températures maximales moyennes restent négatives de décembre à février.",
+  "Ne pas négliger la pluie en automne : octobre et novembre comptent environ 12 à 14 jours de pluie par mois.",
+  "Ne pas compter sur un seul type de repas : la liste comprend surtout de la restauration rapide, il vaut mieux repérer à l'avance les restaurants que vous souhaitez tester."
+ ],
+ "quand_partir": "Les mois de mai, juin et septembre offrent les températures les plus douces, avec des maximales moyennes de 17 à 23 °C et moins de jours de pluie que l'été. Juillet est le mois le plus chaud (25,7 °C en moyenne) mais aussi le plus arrosé, avec 74 mm de pluie. De décembre à février, les maximales restent négatives, ce qui convient surtout aux visiteurs qui aiment les musées et les espaces couverts.",
+ "un_jour": [
+  "Matin : domaine d'Izmaylovo (Усадьба Измайлово), puis galerie Bogorodskoye (Богородское).",
+  "Midi : déjeuner rapide au Subway ou au Bургер Кинг, ou café chez Holder.",
+  "Début d'après-midi : musée des armes (Музей оружия) et musée de l'histoire de la vodka (Музей истории водки).",
+  "Fin d'après-midi : musée du chocolat (Музей шоколада) ou musée du pain (Музей хлеба).",
+  "Soirée : dîner chez Джонджоли (Джонджоли) puis tour en grande roue (Большое колесо обозрения)."
+ ],
+ "trois_jours": [
+  "Jour 1 : domaine d'Izmaylovo (Усадьба Измайлово), galerie Bogorodskoye (Богородское), musée du lubok et de l'art naïf (Музей русского лубка и наивного искусства), puis galerie Doll's Lane.",
+  "Jour 2 : musée des armes (Музей оружия), musée de l'histoire de la vodka (Музей истории водки), musée de l'histoire de la flotte russe (Музей истории Российского флота), et dîner chez Саамо (Саамо).",
+  "Jour 3 : complexe « Бункер Сталина » (Музейный комплекс « Бункер Сталина »), musée du Pinocchio (Музей Буратино-Пиноккио), musée des jouets Забавушка (Забавушка), et dîner chez Якитория (Якитория) avant la grande roue (Большое колесо обозрения)."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire et de musées, aux familles avec enfants et aux budgets modérés qui aiment alterner visites culturelles et bonnes tables.",
+ "date": "2026-12-09T09:34:24Z",
+ "modele": "claude-haiku-5-5"
+}

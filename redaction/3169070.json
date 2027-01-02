@@ -1,0 +1,42 @@
+{
+ "accroche": "Rome se lit comme un palimpseste : plus de vingt-huit siècles d'histoire affleurent au détour de chaque rue, du Mont Palatin, où selon la légende Romulus fonda la ville, jusqu'aux basiliques qui jalonnent le grand pèlerinage chrétien. Bâtie sur sept collines, elle se parcourt à pied, quartier après quartier.",
+ "pourquoi": [
+  "La profondeur historique y est exceptionnelle : fondation légendaire en 753 av. J.-C., République, puis Empire, dont les traces se côtoient dans le même tissu urbain.",
+  "Rome abrite un État dans la ville : la cité-État du Vatican, dont le pape est le souverain, est le seul exemple existant d'un État à l'intérieur d'une ville.",
+  "Avec Jérusalem et Compostelle, Rome compte parmi les trois principaux pèlerinages chrétiens, dont le parcours inclut les quatre basiliques majeures.",
+  "Le Centre historique de Rome figure au patrimoine mondial de l'UNESCO, tout comme la voie Appienne.",
+  "Le niveau des prix y est légèrement inférieur à celui de la France, avec un indice de 0,901."
+ ],
+ "conseils": [
+  "Découpez votre visite selon les vingt-deux rioni plutôt que monument par monument : on comprend mieux la ville en passant d'un quartier à l'autre.",
+  "Traitez le Vatican comme une visite à part entière, car c'est un État distinct, enclavé dans la ville, et non un simple quartier.",
+  "La basilique Saint-Pierre contient le tombeau de saint Pierre, tandis que Saint-Paul-hors-les-Murs, comme son nom l'indique, se situe hors de l'enceinte : prévoyez le temps de trajet.",
+  "Si vous suivez l'esprit des pèlerins, sachez qu'ils arrivent dans la ville sainte par la via Francigena.",
+  "Le centre se trouve près de l'embouchure du Tibre : une promenade le long du fleuve offre une pause agréable entre deux visites.",
+  "Pour le Mont Palatin, dominant le Tibre, commencez le matin : c'est là que s'installèrent les premiers occupants du site au VIIIe siècle av. J.-C.",
+  "Au printemps et à l'automne, les températures restent douces pour marcher toute la journée.",
+  "En été, organisez vos visites les plus exigeantes tôt le matin, la chaleur étant la contrainte principale."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans adapter son programme : juillet atteint en moyenne 34 °C, alors que les pluies y sont très rares.",
+  "Confondre la ville et le Vatican : ce sont deux entités distinctes, et la cité-État a ses propres limites territoriales.",
+  "Choisir novembre pour une visite en plein air : c'est le mois le plus arrosé, avec 150 mm de pluie réparties sur 12 jours.",
+  "Ignorer l'histoire des sièges et des sacs successifs de la ville : sans ces épisodes, de nombreux vestiges et remparts restent difficiles à interpréter.",
+  "Juger la ville sur ses seules ruines antiques : c'est aussi une capitale de plus de deux millions d'habitants, dont la vie quotidienne mérite un peu de temps."
+ ],
+ "quand_partir": "Avril et mai offrent des maximales de 19,4 à 23,9 °C, idéales pour marcher longuement. L'été est sec, avec 18 à 45 mm de pluie par mois, mais la chaleur peut atteindre 34 °C en juillet. Janvier et février restent relativement doux, entre 12,9 et 15 °C, tandis que novembre est le mois le plus humide.",
+ "un_jour": [
+  "Le matin, montez au Mont Palatin, colline qui domine le Tibre et berceau des premiers occupants du site selon l'archéologie.",
+  "Au midi, traversez le centre historique, inscrit à l'UNESCO, en passant par ses rioni et en longeant le Tibre.",
+  "L'après-midi, consacrez du temps au Vatican et à la basilique Saint-Pierre, qui abrite le tombeau de saint Pierre.",
+  "En fin de journée, rejoignez Saint-Jean-de-Latran, cathédrale de Rome, pour clore la découverte des basiliques."
+ ],
+ "trois_jours": [
+  "Jour 1 : l'Antiquité et le centre. Mont Palatin, bord du Tibre, puis déambulation dans les rioni du centre historique.",
+  "Jour 2 : le Vatican. Cité-État enclavée, basilique Saint-Pierre et tombeau de saint Pierre, puis Saint-Jean-de-Latran.",
+  "Jour 3 : le pèlerinage. Sainte-Marie-Majeure, Saint-Paul-hors-les-Murs et son tombeau de saint Paul, et la voie Appienne, inscrite à l'UNESCO."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire antique et de patrimoine religieux, prêt à beaucoup marcher et à composer avec la chaleur estivale.",
+ "date": "2026-12-19T02:00:03Z",
+ "modele": "claude-haiku-5-5"
+}

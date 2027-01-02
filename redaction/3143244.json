@@ -1,0 +1,41 @@
+{
+ "accroche": "Capitale de la Norvège, Oslo compte un peu plus d'un million d'habitants et propose une grande variété de musées, des navires vikings aux expéditions polaires en passant par la résistance norvégienne. Entre deux visites, cafés et tables de quartier permettent de faire une pause sans se presser.",
+ "pourquoi": [
+  "Les musées couvrent des sujets très différents, du Vikingskipshuset au Kon-Tiki Museet en passant par le Musée norvégien de la résistance.",
+  "Le Norsk Folkemuseum et le Musée national d'architecture permettent de comprendre la culture et la construction du pays.",
+  "Les galeries d'art, comme Galleri Pingvin, Galleri Duer ou Atelier Nord, complètent l'offre muséale.",
+  "La cuisine est variée, avec des restaurants indiens, italiens et régionaux, ainsi que des cafés végétaliens et biologiques.",
+  "Le Centre Nobel de la paix offre un point de départ sur les questions internationales."
+ ],
+ "conseils": [
+  "Regroupez vos visites : le Vikingskipshuset, le Kon-Tiki Museet et le Frammuseet se trouvent tous sur la presqu'île de Bygdøy, ce qui permet de les enchaîner.",
+  "Consultez les horaires et jours d'ouverture directement auprès de chaque établissement avant de vous déplacer.",
+  "Pour une pause café, le Kaffebrenneriet et l'Espresso House Parkveien sont deux adresses de la liste.",
+  "Pour un brunch ou un repas sans viande, KUMI propose une cuisine végétale et biologique.",
+  "Pour la cuisine indienne, Theka et Gutta fra Calcutta sont deux options bien identifiées.",
+  "Si vous vous intéressez à l'histoire récente, le Musée norvégien de la résistance, le 22. juli-senteret et le Senter for studier av Holocaust og livssynsminoriteter se complètent.",
+  "Le Lorry et l'Asylet proposent une cuisine régionale, à intégrer dans votre programme si vous voulez goûter aux spécialités locales.",
+  "Le Dufthagen, jardin de la liste, convient à une pause plus calme entre deux musées."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste est longue, choisissez deux ou trois lieux par jour.",
+  "Négliger la presqu'île de Bygdøy, où se trouvent plusieurs grands musées maritimes et d'exploration.",
+  "Multiplier les trajets sans regrouper les visites par secteur.",
+  "Partir sans vérifier les horaires, qui peuvent varier d'un établissement à l'autre."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Oslo, je ne peux donc pas recommander une saison précise. Consultez des données météorologiques officielles avant de fixer vos dates, surtout si vous comptez profiter de lieux en plein air comme le Dufthagen.",
+ "un_jour": [
+  "Matin : visite du Vikingskipshuset, du Kon-Tiki Museet et du Frammuseet sur la presqu'île de Bygdøy.",
+  "Midi : déjeuner au Lorry, qui propose une cuisine régionale.",
+  "Après-midi : Norsk Folkemuseum, puis une pause au Kaffebrenneriet.",
+  "Soir : dîner au Theka ou chez Trattoria Popolare, puis un verre au Café Fiasco."
+ ],
+ "trois_jours": [
+  "jour 1 : musées de Bygdøy (Vikingskipshuset, Kon-Tiki Museet, Frammuseet) et Norsk Folkemuseum, avec un dîner au Villa Paradiso Grünerløkka.",
+  "jour 2 : Centre Nobel de la paix, Musée norvégien de la résistance, 22. juli-senteret et Senter for studier av Holocaust og livssynsminoriteter, avec un déjeuner à Asylet.",
+  "jour 3 : galeries (Galleri Pingvin, Galleri Duer, Atelier Nord, Prinsesse Ingrid Alexandras Skulpturpark) et Astrup Fearnley Museet, avec un café à l'Espresso House Parkveien et un dîner chez Lindos."
+ ],
+ "pour_qui": "Ce voyageur qui aime les musées d'histoire, de culture et d'art contemporain, et qui apprécie de passer d'une visite à une table ou un café sans précipitation.",
+ "date": "2026-12-18T20:03:58Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,41 @@
+{
+ "accroche": "Songling est une ville chinoise de 77 566 habitants, à taille humaine, où le rythme se choisit surtout selon la saison. Son climat est très marqué : étés chauds et pluvieux, hivers secs et frais.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui se parcourt à pied sans la densité d'une grande métropole.",
+  "Un niveau de prix nettement inférieur à celui de la France, d'après les données disponibles : environ 62 % du niveau français.",
+  "Des mi-saisons agréables : en avril et en octobre, les températures maximales moyennes tournent autour de 22 à 23 °C, avec des cumuls de pluie plus réduits qu'en été.",
+  "Des hivers secs, avec décembre et janvier parmi les mois les moins arrosés (22 mm et 41 mm en moyenne), pour des maximales autour de 10 °C."
+ ],
+ "conseils": [
+  "Visez la mi-saison pour marcher longuement en ville : en avril, les maximales moyennes sont de 22 °C environ.",
+  "Mai et octobre offrent un bon compromis, avec des maximales d'environ 26 °C en mai et 23 °C en octobre, mais prévoyez tout de même un vêtement de pluie en mai, mois qui cumule 111 mm.",
+  "Emportez un vêtement imperméable pour l'été : juin et juillet comptent chacun 16 à 17 jours de pluie en moyenne.",
+  "En juillet et août, où les maximales moyennes dépassent 33 °C, privilégiez les vêtements légers, une protection solaire et les sorties tôt le matin ou en fin de journée.",
+  "En hiver, couvrez-vous bien : les maximales de décembre à février restent autour de 10 °C, mais il pleut peu.",
+  "Le budget reste confortable, mais comparez les tarifs sur place plutôt que de vous fier à une référence unique.",
+  "Dans une ville de cette taille, la marche reste le moyen le plus simple pour découvrir les quartiers et se repérer.",
+  "Préparez vos moyens de paiement et vos démarches numériques avant le départ, et vérifiez les conditions d'entrée applicables à votre nationalité.",
+  "Renseignez-vous sur place sur les horaires des établissements, qui peuvent varier selon la saison."
+ ],
+ "a_eviter": [
+  "Visiter en plein été sans pause dans la journée, alors que les maximales moyennes de juillet et août dépassent 33 °C.",
+  "Partir sans parapluie en juin ou juillet, deux mois qui cumulent plus de 220 mm de pluie chacun.",
+  "Arriver sans programme précis : les données disponibles ne décrivent pas de sites en particulier, il vaut donc mieux se renseigner sur place avant de sortir.",
+  "Sous-estimer le froid d'hiver : les maximales de janvier restent autour de 10 °C, avec des journées fraîches malgré un ciel souvent sec."
+ ],
+ "quand_partir": "Les mi-saisons sont les plus équilibrées : avril, mai et octobre combinent des maximales comprises entre 22 et 26 °C et des pluies modérées, sauf en mai où elles atteignent 111 mm. Juin à septembre sont chauds et très arrosés, juin et juillet étant les mois les plus pluvieux. Pour un séjour sec, décembre et janvier conviennent, à condition d'accepter des températures autour de 10 °C.",
+ "un_jour": [
+  "Matin : une marche de repérage dans le centre-ville, à l'heure où il fait encore doux en mi-saison.",
+  "Midi : un déjeuner dans un établissement fréquenté par les habitants, souvent plus agréable et plus abordable qu'une adresse tournée vers les visiteurs.",
+  "Après-midi : une pause à l'ombre ou à l'intérieur si la chaleur est forte, puis reprise de la visite à la fraîcheur du soir.",
+  "Fin de journée : une flânerie dans les rues animées, avec un parapluie à portée de main si vous êtes en juin ou juillet."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et premier repérage à pied du centre-ville, pour prendre les repères de la ville.",
+  "Jour 2 : journée consacrée aux quartiers et à la vie locale, en profitant des heures fraîches du matin et du soir.",
+  "Jour 3 : journée souple, à ajuster selon la météo : sorties extérieures si le temps est sec, pause et déplacements plus calmes en cas de pluie."
+ ],
+ "pour_qui": "Un voyageur curieux de la vie quotidienne d'une ville de taille modeste, à l'aise avec un climat contrasté et désireux de garder un budget mesuré.",
+ "date": "2026-12-09T10:32:15Z",
+ "modele": "claude-haiku-5-5"
+}

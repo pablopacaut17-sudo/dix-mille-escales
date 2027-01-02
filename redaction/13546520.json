@@ -1,0 +1,45 @@
+{
+ "accroche": "Solomyanka est une subdivision administrative de Kiev, fondée dans les années 1840, où les musées techniques et les parcs occupent une place importante. Entre collections d'aviation, locomotives historiques et cuisines géorgienne, ouzbèke ou italienne, le quartier se prête à une journée bien remplie.",
+ "pourquoi": [
+  "Le quartier réunit des musées moins courants dans un parcours touristique : le Musée d'État de l'aviation, le Musée polytechnique d'État et une exposition de locomotives et wagons historiques.",
+  "Le Chêne de Shuliavka (Шулявський дуб) est un site à voir qui s'ajoute facilement à une promenade dans les parcs.",
+  "Plusieurs parcs et squares, dont le Parc Sport et le Parc Orlyatko, offrent des pauses vertes entre deux visites.",
+  "Le Zoo de Kiev se trouve dans le quartier, une option pratique pour une visite en famille.",
+  "La carte des restaurants est variée, avec des adresses géorgiennes, ouzbèkes, italiennes, japonaises et des cafés, et les prix sont nettement plus bas qu'en France, l'indice fourni étant de 0,405 par rapport à la France."
+ ],
+ "conseils": [
+  "Solomyanka n'est pas une ville indépendante mais un quartier de Kiev : préparez vos déplacements en pensant à la ville entière et repérez vos lieux à l'avance.",
+  "Pour un déjeuner géorgien, Мама Манана, Гага et Dediko sont trois adresses de la sélection, à comparer selon votre humeur.",
+  "Pour goûter un plat de riz, Узбецький плов №1 propose de la cuisine ouzbèke.",
+  "Mountains Coffee Bar, avec ses pancakes, son cake et ses glaces, convient bien à une pause de l'après-midi.",
+  "Pour un petit-déjeuner à la locale, Олівʼє et Home Cafe sont des options à considérer ; Home Cafe propose aussi de la cuisine ukrainienne.",
+  "Accordez du temps aux musées techniques : ils demandent une attention plus longue qu'un simple passage rapide.",
+  "Les parcs sont agréables pour se reposer entre deux visites, surtout si vous alternez musées et promenades.",
+  "Si vous venez en hiver, habillez-vous en couches : les maximales de janvier et février restent négatives.",
+  "Pour un budget modéré, les tarifs locaux sont nettement inférieurs aux prix français, selon l'indice disponible.",
+  "Le Zoo de Kiev et le Parc Orlyatko conviennent bien à une journée en famille avec enfants."
+ ],
+ "a_eviter": [
+  "Ne pas chercher un centre historique ou un centre-ville : Solomyanka est une subdivision administrative, et le tourisme s'y organise autour de musées et de parcs plutôt que de monuments urbains.",
+  "Ne pas venir en hiver sans équipement chaud, les maximales de décembre à février étant négatives.",
+  "Ne pas oublier l'imperméable en juin, mois le plus pluvieux avec une moyenne de 73 mm.",
+  "Ne pas supposer que tous les restaurants et musées sont ouverts aux mêmes heures : les horaires ne figurent pas dans les données disponibles, il faut les vérifier sur place.",
+  "Ne pas enchaîner toutes les visites le même jour sans prévoir de pause, car le quartier se découvre mieux à un rythme détendu."
+ ],
+ "quand_partir": "Les mois de mai à août sont les plus chauds, avec des maximales de 21 à 27 °C, et juin est le plus pluvieux avec 73 mm. De décembre à février, les maximales restent négatives, ce qui rend les visites en plein air plus difficiles. Les intersaisons, avril-mai et septembre-octobre, offrent des températures plus douces, à condition de garder un vêtement de pluie.",
+ "un_jour": [
+  "Matin : Державний музей авіації (Musée d'État de l'aviation), puis une pause au Parc Sport.",
+  "Midi : déjeuner à Мама Манана ou Гага pour goûter la cuisine géorgienne.",
+  "Début d'après-midi : Державний політехнічний музей (Musée polytechnique d'État).",
+  "Fin d'après-midi : Шулявський дуб (Chêne de Shuliavka), puis le Parc Орлятко (Parc Orlyatko).",
+  "Soirée : dîner à Mi Corazon, qui propose pizzas et barbecue."
+ ],
+ "trois_jours": [
+  "jour 1 : musées techniques. Державний музей авіації (Musée d'État de l'aviation), Державний політехнічний музей (Musée polytechnique d'État) et l'exposition Виставка історичних локомотивів та вагонів (locomotives et wagons historiques), avec un déjeuner à Дрова pour la cuisine régionale.",
+  "jour 2 : parcs et nature. Шулявський дуб (Chêne de Shuliavka), Сквер імені Августина Волошина (square Augustin Voloshyn), Сквер на вул. Ушинського 16-24 (square de la rue Ouchynskoho 16-24), Parc Sport et Parc Орлятко, avec une pause au Mountains Coffee Bar.",
+  "jour 3 : Київський зоопарк (Zoo de Kiev) le matin, déjeuner à Узбецький плов №1, puis dîner à Сито-П'яно Italiano ou Япіко selon votre goût pour la cuisine italienne ou japonaise."
+ ],
+ "pour_qui": "Solomyanka plaira surtout aux voyageurs curieux de musées techniques et de cuisines variées, qui préfèrent les quartiers moins fréquentés aux circuits touristiques classiques.",
+ "date": "2026-12-09T16:45:27Z",
+ "modele": "claude-haiku-5-5"
+}

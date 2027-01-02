@@ -1,0 +1,42 @@
+{
+ "accroche": "Duluth est une ville de 29 193 habitants où l'on peut combiner musée ferroviaire, parcs de quartier et monuments militaires en une seule journée. Sa carte de restaurants, des barbecues aux tacos en passant par les donuts, permet de manger à tous les moments de la journée.",
+ "pourquoi": [
+  "Le Southeastern Railway Museum offre une visite centrée sur le rail, dans une ville où l'on peut aussi regarder les trains depuis le Duluth Train Watching Park.",
+  "Les parcs de la ville, comme Rogers Bridge Park, Pleasant Hill Park, Bunten Road Park ou Taylor Park, se prêtent à une pause en plein air entre deux visites.",
+  "Les deux chars « M60 Patton » et « M56 Scorpion » figurent parmi les sites à voir, pour les amateurs d'histoire militaire.",
+  "Le mémorial de l'Eastern Continental Divide ajoute une étape plus contemplative à l'itinéraire.",
+  "La diversité de l'offre culinaire, avec cuisines américaine, mexicaine, coréenne, chinoise et méditerranéenne, permet de varier les repas au fil du séjour."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les avant de vous déplacer vers le musée ou les sites militaires.",
+  "Le Duluth Train Watching Park est tout indiqué si vous aimez les trains : prévoyez un moment d'attente calme plutôt qu'une visite à heure fixe.",
+  "Pour un petit-déjeuner à l'américaine, le Duluth Diner et le Waffle House sont deux adresses listées pour ce type de repas.",
+  "Pour un déjeuner rapide entre deux visites, les enseignes de restauration rapide comme Subway, Wendy's ou Panda Express sont faciles à trouver dans la liste.",
+  "Si vous cherchez une cuisine plus appuyée, Dreamland BBQ pour le barbecue et Chef's House - Peking Duck pour la cuisine chinoise sont des options à considérer.",
+  "Les parcs peuvent servir de pause entre deux lieux : le Chattapoochee Dog Park est dédié aux chiens, donc à éviter si vous voyagez sans animal ou si vous êtes gêné par eux.",
+  "Plusieurs enseignes apparaissent deux fois dans la liste, comme McDonald's et Dunkin' : vérifiez l'adresse exacte avant de vous y rendre, car les informations fournies ne précisent pas leur localisation.",
+  "Pour les glaces, Baskin-Robbins et Freddy's sont listés, et Dunkin' ou Starbucks conviennent pour un café entre deux visites."
+ ],
+ "a_eviter": [
+  "Se fier uniquement à cette liste pour les horaires : les informations disponibles n'en donnent aucun, il faut donc les vérifier auprès de chaque lieu.",
+  "Prévoir une visite du musée et des chars le même jour sans vérifier les créneaux d'ouverture, faute de données fiables sur ce point.",
+  "Choisir un restaurant sans confirmer qu'il est ouvert au moment de votre passage, car aucun horaire n'est fourni.",
+  "Oublier que les parcs de la ville comptent des espaces dédiés aux chiens, qui peuvent ne pas convenir à tous les visiteurs."
+ ],
+ "quand_partir": "Les faits disponibles ne comprennent pas de normales climatiques pour Duluth, et nous ne pouvons donc pas recommander une saison à partir de données. Avant de partir, consultez les relevés météo de la ville pour choisir la période qui vous convient le mieux, surtout si vous prévoyez de passer plusieurs heures dans les parcs ou devant les chars.",
+ "un_jour": [
+  "Petit-déjeuner au Duluth Diner, restaurant américain listé pour ce repas.",
+  "Visite du Southeastern Railway Museum, consacré au chemin de fer.",
+  "Pause dans le Duluth Train Watching Park pour observer les trains.",
+  "Découverte des chars M60 « Patton » et M56 « Scorpion » en fin d'après-midi.",
+  "Dîner au Dreamland BBQ, restaurant de barbecue."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Southeastern Railway Museum, puis après-midi au Duluth Train Watching Park et petit-déjeuner au Duluth Diner le lendemain si vous restez plus longtemps ; dîner au Chef's House - Peking Duck.",
+  "jour 2 : visite des chars M60 « Patton » et M56 « Scorpion », suivie d'une pause au Rogers Bridge Park ; déjeuner rapide chez Subway ou Wendy's, dîner à Pure Taqueria.",
+  "jour 3 : promenade au Taylor Park, Pleasant Hill Park et Bunten Road Park, arrêt au mémorial de l'Eastern Continental Divide, puis dernier dîner au Dreamland BBQ ou à BQ Wings avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux amateurs de trains et d'histoire militaire, ainsi qu'aux voyageurs qui aiment alterner visites, promenades dans les parcs et repas variés.",
+ "date": "2026-12-18T22:11:15Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Le 9e arrondissement de Lyon s'étend sur la rive droite de la Saône, de Vaise à la Duchère, jusqu'à l'île Barbe, seule île fluviale de la ville. Loin des grands axes du centre, il se découvre à pied, entre musées, galeries et bonnes tables.",
+ "pourquoi": [
+  "Sa géographie est singulière : l'arrondissement occupe la rive droite de la Saône et l'île Barbe, et il constitue le secteur le plus septentrional de Lyon.",
+  "Son offre muséale est variée, avec le Musée Cinéma & Miniature, les Musées Gadagne et la boutique du Petit Musée de Guignol.",
+  "La scène artistique se découvre à travers la Fondation Bullukian, la Galerie d'Art Platini et l'Artclub Gallery.",
+  "La table est diversifiée, de la cuisine régionale aux adresses japonaises, italiennes ou macrobiotiques.",
+  "Les prix sont alignés sur la moyenne française, ce qui permet un séjour sans surcoût particulier."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des musées et galeries avant de partir, car ils ne sont pas forcément ouverts les mêmes jours ou aux mêmes heures.",
+  "Réservez une demi-journée pour l'île Barbe et Saint-Rambert-l'Île-Barbe : ce secteur se parcourt plus lentement que le reste de l'arrondissement.",
+  "Pour une pause entre deux visites, le Tomé (café et teahouse) offre un cadre adapté à un arrêt tranquille.",
+  "Pour un déjeuner rapide, Basilic & Co et Falcone proposent des pizzas, tandis que The People Lyon et BHV servent des burgers.",
+  "Si vous visez le Restaurant Fond Rose - Bocuse, réservez à l'avance, car c'est une table de fine dining.",
+  "Emportez un parapluie en automne : octobre est le mois le plus arrosé, avec 107 mm de pluie en moyenne.",
+  "Pour l'apéritif, l'AlternatiBar est référencé comme bar dans l'arrondissement."
+ ],
+ "a_eviter": [
+  "Enchaîner plusieurs musées dans la même journée sans pause, ce qui fatigue vite et réduit le plaisir de chaque visite.",
+  "Venir en plein été sans vous organiser : juillet et août dépassent 27 °C en moyenne maximale, et il vaut mieux sortir tôt.",
+  "Ignorer la saison des pluies : de septembre à novembre, on compte 9 à 12 jours de pluie par mois.",
+  "Arriver dans une table prisée sans réserver, en particulier aux heures de déjeuner ou de dîner."
+ ],
+ "quand_partir": "De mai à septembre, les températures maximales vont d'environ 21 °C à près de 29 °C, ce qui convient bien aux longues journées de visite à pied. Août est le mois le plus sec (48 mm), tandis qu'octobre est le plus arrosé (107 mm). Pour l'hiver, janvier et décembre affichent des maximales autour de 7 à 8 °C.",
+ "un_jour": [
+  "Matinée à la Fondation Bullukian, puis passage à la Galerie d'Art Platini ou à l'Artclub Gallery pour une autre lecture de l'art contemporain.",
+  "Déjeuner au Micro Sillon, en cuisine régionale, ou à la Brasserie Le Sud - Bocuse.",
+  "Après-midi au Musée Cinéma & Miniature, puis arrêt à la boutique du Petit Musée de Guignol.",
+  "Visite des Musées Gadagne, puis verre à l'AlternatiBar en fin de journée."
+ ],
+ "trois_jours": [
+  "Jour 1 : galeries et art contemporain, avec la Fondation Bullukian, la Galerie d'Art Platini et l'Artclub Gallery, puis dîner à Braise & Vin, en cuisine régionale et grillades.",
+  "Jour 2 : musées, avec le Musée Cinéma & Miniature et les Musées Gadagne ; déjeuner à Flair (française et japonaise) et dîner chez Falcone (italienne).",
+  "Jour 3 : île Barbe et Saint-Rambert-l'Île-Barbe à pied, pause au Tomé, déjeuner au Bistrot des voisines, boutique du Petit Musée de Guignol, puis dîner au Restaurant Fond Rose - Bocuse."
+ ],
+ "pour_qui": "Le voyageur curieux de musées et d'art contemporain, qui aime flâner hors des itinéraires classiques et goûter une cuisine variée sans dépenser plus qu'ailleurs en France.",
+ "date": "2026-12-09T12:18:20Z",
+ "modele": "claude-haiku-5-5"
+}

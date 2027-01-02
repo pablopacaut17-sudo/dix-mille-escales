@@ -1,0 +1,42 @@
+{
+ "accroche": "Decatur, ville de 21 957 habitants aux États-Unis, se parcourt à pied entre parcs, jardins et petites galeries. Ses musées d'histoire naturelle et d'histoire locale côtoient une table très variée, des tacos aux tapas en passant par la cuisine thaïe.",
+ "pourquoi": [
+  "Le Fernbank Museum of Natural History et le Delafield Planetarium offrent une belle entrée dans les sciences et l'histoire naturelle.",
+  "Les parcs sont nombreux, du Willis Park au Glenlake Park, et permettent de faire une pause entre deux visites.",
+  "La Woodlands Garden et le Cator Woolford Gardens offrent un contact plus paisible avec la nature.",
+  "Plusieurs galeries, comme la Seen Gallery, la Sycamore Place Gallery ou la Decatur Fine Art, animent la scène artistique locale.",
+  "La cuisine est variée : thaïe chez Siam Thai, indienne chez Chai Pani, coréenne chez D92 Korean BBQ, espagnole chez The Iberian Pig."
+ ],
+ "conseils": [
+  "Commencez par le Decatur History Center ou le DeKalb History Center pour mieux comprendre la ville avant de flâner dans ses rues.",
+  "Le Waffle House Museum est un arrêt original pour qui s'intéresse à la culture populaire américaine.",
+  "Le Fernbank Forest and Recreational Center permet de marcher en forêt sans quitter la ville.",
+  "Pour un café ou un petit déjeuner, Wallers Coffee Shop et Rebel Teahouse proposent deux ambiances différentes.",
+  "Pour un déjeuner rapide, Farm Burger et Smiley's Burger Club sont des options simples.",
+  "Pour une soirée en pub, Twain's, O'Sullivans Irish Pub et Marlay House sont à considérer.",
+  "Le Flame of Freedom et le WWI Cannon sont des sites courts à voir entre deux balades.",
+  "Regroupez parcs et galeries par secteur pour limiter les allers-retours.",
+  "Vérifiez les horaires d'ouverture des musées, galeries et restaurants avant de vous déplacer, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste de lieux est longue et les musées demandent du temps.",
+  "Partir sans vérifier les horaires d'ouverture des musées et des galeries.",
+  "Ne manger que dans les restaurants rapides, alors que la ville propose des cuisines bien plus variées.",
+  "Négliger les parcs, qui forment une part importante de l'offre de la ville."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune information climatique (températures, précipitations, saisons), et je ne peux donc pas recommander une période précise sans supposer. Consultez des normales climatiques fiables avant de fixer vos dates. La météo comptera particulièrement pour les parcs et les jardins, qui sont nombreux.",
+ "un_jour": [
+  "Matin : Fernbank Museum of Natural History, puis marche au Fernbank Forest and Recreational Center.",
+  "Midi : déjeuner à Farm Burger ou au Chai Pani.",
+  "Après-midi : DeKalb History Center, puis Decatur History Center.",
+  "Fin de journée : détente au Glenlake Park, puis dîner au The Iberian Pig ou au Siam Thai."
+ ],
+ "trois_jours": [
+  "Jour 1 : Fernbank Museum of Natural History, Delafield Planetarium, marche au Fernbank Forest and Recreational Center, dîner au Kimball House.",
+  "Jour 2 : DeKalb History Center, Decatur History Center, Waffle House Museum, galeries Seen Gallery et Sycamore Place Gallery, soirée à Twain's.",
+  "Jour 3 : Woodlands Garden, Cator Woolford Gardens, Willis Park, Legacy Park, Avondale Arts Alliance, déjeuner à Vietvana, dîner à La Fonda Latina."
+ ],
+ "pour_qui": "Le voyageur qui aime alterner musées, balades dans les parcs et tables variées, et qui préfère une ville calme, verte et à taille humaine.",
+ "date": "2026-12-18T22:47:20Z",
+ "modele": "claude-haiku-5-5"
+}

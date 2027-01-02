@@ -1,0 +1,41 @@
+{
+ "accroche": "Çayeli est une petite ville portuaire de la province de Rize, posée sur la côte sud de la mer Noire. Elle se découvre au rythme lent d'une ville de près de 25 000 habitants, loin des circuits habituels.",
+ "pourquoi": [
+  "Vous y trouverez une ville à taille humaine, avec une vie locale qui se lit facilement dans ses rues et ses quartiers.",
+  "Le parc 100. Yıl Şehitler Parkı offre un lieu de promenade simple pour se poser au cœur de la ville.",
+  "La cuisine locale se goûte dans des adresses comme Lale Lokantasi, qui propose une cuisine régionale.",
+  "Les prix sont sensiblement plus bas qu'en France : l'indice fourni est de 0,536, la France servant de référence à 1.",
+  "Son statut de ville portuaire et de chef-lieu de district donne une idée concrète de la vie économique de la région."
+ ],
+ "conseils": [
+  "Installez-vous au calme dans le parc 100. Yıl Şehitler Parkı en fin de journée, c'est l'un des rares lieux de repos identifiés en ville.",
+  "Déjeunez au Lale Lokantasi pour goûter la cuisine régionale plutôt que de vous rabattre sur la restauration rapide.",
+  "Gardez une adresse de secours : Domino's est présent en ville si vous cherchez un repas rapide et familier.",
+  "Prévoyez un budget modéré, les prix étant nettement inférieurs à ceux pratiqués en France.",
+  "Emportez des vêtements de pluie, surtout si vous venez en automne ou en hiver, car ce sont les saisons les plus arrosées.",
+  "Vérifiez les horaires des restaurants avant de vous déplacer, les informations disponibles ne les précisant pas.",
+  "Si vous venez en hiver, prévoyez des couches chaudes : les températures maximales descendent autour de 4 °C en janvier et février.",
+  "Utilisez les heures de lumière pour les déplacements à pied dans la ville portuaire, et gardez un plan à portée de main."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans équipement adapté, octobre étant le mois le plus arrosé avec environ 149 mm.",
+  "Compter sur une offre de visites très étoffée : la ville compte peu de lieux identifiés à ce jour.",
+  "Arriver en espérant des chaleurs estivales en mars ou en novembre, les températures maximales restant alors modestes.",
+  "Improviser un repas sans repère, en particulier en dehors des horaires habituels des restaurants."
+ ],
+ "quand_partir": "Les mois les plus doux sont juin à août, avec des maximales moyennes entre 20,8 et 23,8 °C, et mai reste agréable avec 17 °C. Les pluies sont plus faibles en mai, juin, juillet et août, autour de 66 à 79 mm par mois. Septembre à décembre sont les mois les plus humides, avec un pic en octobre.",
+ "un_jour": [
+  "Matin : promenade au calme dans le parc 100. Yıl Şehitler Parkı.",
+  "Midi : déjeuner à Lale Lokantasi pour la cuisine régionale.",
+  "Après-midi : flânerie dans la ville portuaire, à pied, en prenant le temps d'observer la vie locale.",
+  "Soir : dîner à Hüsrev Lokantari, ou à Domino's si vous préférez un repas plus simple."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre et du parc 100. Yıl Şehitler Parkı, puis dîner à Hüsrev Lokantari.",
+  "jour 2 : déjeuner à Lale Lokantasi, puis balade à pied dans la ville portuaire et le reste de la commune.",
+  "jour 3 : journée libre pour explorer les environs de Çayeli à votre rythme, avec une dernière halte dans le parc avant le départ."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, qui aiment découvrir une ville turque ordinaire, en dehors des grands circuits touristiques, et qui apprécient les repas locaux à prix modérés.",
+ "date": "2026-12-09T22:02:55Z",
+ "modele": "claude-haiku-5-5"
+}

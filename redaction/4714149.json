@@ -1,0 +1,43 @@
+{
+ "accroche": "New Caney est une ville texane d'environ 20 000 habitants, où l'on fait halte entre un mémorial, deux parcs et une carte de restaurants étonnamment variée. C'est une étape simple, à vivre sans programme serré.",
+ "pourquoi": [
+  "Une ville texane d'environ 20 000 habitants, à découvrir hors des circuits les plus fréquentés.",
+  "Une restauration très variée : tex-mex, grillades, fruits de mer, cuisine japonaise et coréenne, pizzas et burgers.",
+  "Deux espaces de plein air à fréquenter : l'Ed Rinehart Sports Complex et le tavola park.",
+  "Un mémorial portant le nom de la ville, à visiter pour qui s'intéresse à la mémoire locale.",
+  "Des prix qui, selon l'indice disponible, se situent environ 30 % au-dessus du niveau français."
+ ],
+ "conseils": [
+  "Regroupez le mémorial et les deux parcs dans une même sortie pour gagner du temps.",
+  "Pour un déjeuner rapide, les enseignes de restauration rapide comme Chipotle, Taco Bell, Wingstop ou Little Caesars répondent aux envies simples.",
+  "Pour un repas plus posé, Saltgrass Steak House propose des grillades et Overall Crawfish and Seafood des fruits de mer.",
+  "Airi Poke and Ramen est une bonne option si vous recherchez une cuisine japonaise ou coréenne plutôt que le tex-mex.",
+  "Pour une pause sucrée ou fraîche, Snowflake Donuts, Sub Zero (glacier) et Overall Nutrition (jus et smoothies) couvrent les envies légères.",
+  "Cue Club est référencé comme bar, une étape possible en fin de journée.",
+  "Vérifiez les horaires et les adresses avant de vous déplacer : ces informations ne figurent pas dans nos données.",
+  "Prévoyez un budget supérieur à celui que vous auriez en France, en tenant compte de l'indice de prix."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans prévoir la chaleur, les maximales moyennes atteignant 33 à 34,5 °C de juin à août.",
+  "Sous-estimer les pluies de mai à octobre, où chaque mois enregistre au moins 110 mm.",
+  "Partir sans avoir vérifié les horaires des lieux choisis, qui ne sont pas indiqués dans nos données.",
+  "Supposer que les prix seront comparables à ceux de la France, l'indice étant nettement plus élevé.",
+  "Compter uniquement sur les restaurants et oublier de prévoir des activités de plein air en journée."
+ ],
+ "quand_partir": "Janvier, février et mars sont les mois les plus doux, avec des maximales moyennes de 15,9 à 22,3 °C, février étant le mois le moins arrosé avec 69 mm. Avril et octobre restent agréables autour de 26 à 28 °C, mais octobre est le mois le plus pluvieux avec 128 mm. Juin à août, avec des maximales de 33 à 34,5 °C, sont les mois les plus chauds.",
+ "un_jour": [
+  "Matin : visite du mémorial New Caney.",
+  "Midi : déjeuner à Saltgrass Steak House ou Overall Crawfish and Seafood, selon l'envie.",
+  "Après-midi : promenade à l'Ed Rinehart Sports Complex, puis au tavola park.",
+  "Goûter : Snowflake Donuts ou Sub Zero (glacier).",
+  "Soir : dîner chez Russo's Pizza ou Taqueria Mi Taquito, puis verre au Cue Club."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du mémorial New Caney et de l'Ed Rinehart Sports Complex, déjeuner à Saltgrass Steak House, soirée au Cue Club.",
+  "jour 2 : promenade au tavola park, dîner à Airi Poke and Ramen, pause sucrée chez Snowflake Donuts.",
+  "jour 3 : journée plus libre avec un déjeuner chez Overall Crawfish and Seafood, un passage par Overall Nutrition pour un smoothie, et un dîner à Buffalo Wild Wings ou Chili's."
+ ],
+ "pour_qui": "Le voyageur curieux de petites villes américaines, qui aime goûter à une cuisine variée et profiter d'espaces de plein air, de préférence hors des mois les plus chauds.",
+ "date": "2026-12-10T00:01:13Z",
+ "modele": "claude-haiku-5-5"
+}

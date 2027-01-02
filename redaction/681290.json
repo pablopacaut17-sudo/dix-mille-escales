@@ -1,0 +1,43 @@
+{
+ "accroche": "Deuxième ville de Roumanie, Cluj-Napoca porte plusieurs noms selon la langue, roumaine, hongroise, allemande ou latine, et chacun raconte une part de son histoire. Fondée en 1213 dans la vallée du Someșul Mic, elle se découvre à pied, entre églises médiévales, musées universitaires et galeries d'art contemporain.",
+ "pourquoi": [
+  "Une histoire superposée, du camp romain de Napoca, dont les vestiges se trouvent sous le centre actuel, jusqu'aux franchises médiévales accordées par Sigismond Ier en 1405.",
+  "Une vie universitaire et muséale dense : les collections de l'université Babeș-Bolyai couvrent la zoologie, la minéralogie, la paléontologie et la botanique.",
+  "Une scène d'art contemporain avec plusieurs galeries, dont IAGA Contemporary Art, MATCA artspace et Unic Art Gallery.",
+  "Les Carpates occidentales roumaines qui entourent la ville, à portée de regard pour qui aime la nature.",
+  "Des prix modérés : l'indice fourni place le niveau général à environ 0,58 fois celui de la France."
+ ],
+ "conseils": [
+  "Les noms de la ville changent selon la langue : Cluj en roumain, Kolozsvár en hongrois, Klausenburg en allemand. Le nom Napoca, imposé par décret en 1974, ne s'est pas substitué à Cluj dans l'usage courant.",
+  "Plusieurs musées sont rattachés à l'université Babeș-Bolyai. Regroupez le Muzeul de Mineralogie, le Muzeul de Paleontologie-Stratigrafie et le Vivariul sur une même demi-journée, puis choisissez le reste selon vos centres d'intérêt.",
+  "Pour le petit-déjeuner ou un café, Cafe del Mars est indiqué dans les adresses sélectionnées pour ce moment de la journée.",
+  "Pour une cuisine régionale, Marty, Engels Bistro, Meron et Bujolé figurent parmi les adresses recensées. Si vous voulez changer d'horizon, Toulouse propose une cuisine française et Tokyo une cuisine japonaise.",
+  "Les lieux de culte cités appartiennent à plusieurs confessions : catholique avec l'église Saint-Michel, réformée, unitarienne et gréco-catholique avec la cathédrale « Schimbarea la Față ». Prévoyez de les intégrer à vos promenades.",
+  "Les espaces verts sont nombreux : le jardin botanique Alexandru Borza, le parc Bizușa et le parc Iuliu Prodan offrent des pauses agréables entre deux visites.",
+  "Les galeries comme White Cuib, Zina Project Space ou Unirea Open Studios se visitent facilement et permettent de rencontrer la création locale contemporaine.",
+  "Pour une visite insolite, le MINA Museum of Immersive New Art et le Steampunk Transylvania proposent des univers très différents des musées traditionnels."
+ ],
+ "a_eviter": [
+  "Ne pas s'attendre à entendre Napoca au quotidien : le décret de 1974 n'a pas remplacé Cluj dans la bouche des habitants.",
+  "Ne pas réduire la visite aux seuls musées universitaires : les églises et les vestiges médiévaux méritent une part du temps.",
+  "Ne pas venir en plein hiver sans préparation : en janvier et décembre, les températures maximales moyennes ne dépassent pas 2 °C.",
+  "Ne pas se limiter aux enseignes de restauration rapide : McDonald's figure dans la liste, mais la sélection de restaurants régionaux est bien plus riche.",
+  "Ne pas traiter la ville comme une bourgade : Cluj-Napoca est la deuxième ville du pays après Bucarest, avec un tissu universitaire et économique dense."
+ ],
+ "quand_partir": "Les mois les plus agréables sont mai et septembre, avec des maximales moyennes d'environ 21 °C en mai et 22 °C en septembre. Juillet et août sont les plus chauds (27 à 28 °C), mais juin est le mois le plus pluvieux avec 97 mm de pluie. De novembre à février, les maximales restent comprises entre 1 et 9 °C, et les pluies sont plus modérées.",
+ "un_jour": [
+  "Matin : visite de la Biserica Romano-Catolică Sfântul Mihail, dont la construction commence au début du XIVe siècle, à l'époque où la ville obtient le statut de ville royale.",
+  "Fin de matinée : Muzeul Național de Istorie a Transilvaniei, pour replacer la ville dans l'histoire de la région.",
+  "Midi : déjeuner à Marty ou Engels Bistro, adresses de cuisine régionale.",
+  "Après-midi : promenade au jardin botanique Alexandru Borza ou au parc Bizușa.",
+  "Soirée : passage par une galerie, par exemple IAGA Contemporary Art, puis dîner au Bistro Viena pour la cuisine autrichienne."
+ ],
+ "trois_jours": [
+  "jour 1 : l'histoire, du camp romain au Moyen Âge. Vestigii romane (1521), Biserica Romano-Catolică Sfântul Mihail et Muzeul Național de Istorie a Transilvaniei, puis dîner à la Pizza Acrobatica ou chez Memo 10.",
+  "jour 2 : les musées de l'université Babeș-Bolyai. Muzeul Universității, Muzeul de Mineralogie al Universității, Muzeul de Paleontologie-Stratigrafie al Universității et Vivariul. L'après-midi, Muzeul de Artă ou Muzeul memorial David Prodan, et dîner chez Tokyo ou Toulouse.",
+  "jour 3 : nature et art contemporain. Grădina Botanică Alexandru Borza, Parcul Etnografic „Romulus Vuia”, puis les galeries White Cuib et Zina Project Space, et pour finir le MINA Museum of Immersive New Art."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de musées, qui aime marcher, découvrir des lieux de culte de plusieurs confessions et suivre la création contemporaine, à budget maîtrisé.",
+ "date": "2026-12-19T02:42:20Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Anjō, ville de la préfecture d'Aichi d'environ 188 000 habitants, se découvre à pied, entre parcs, sites archéologiques et tables de quartier. C'est une escale calme pour qui veut voir le Japon du quotidien, loin des itinéraires les plus fréquentés.",
+ "pourquoi": [
+  "Une ville à taille humaine, fondée le 5 mai 1952, qui compte environ 188 000 habitants.",
+  "Un réseau de parcs variés, des espaces numérotés 昭和 (Shōwa) comme le 昭和４号公園 aux espaces plus boisés comme le 住吉緑地.",
+  "Un patrimoine archéologique discret, avec tumulus et sites de fouilles répartis sur le territoire, comme le 東川古墳 ou le 釈迦山遺跡.",
+  "Une offre gastronomique variée, des sushis aux ramen, en passant par les beef bowls, l'udon et les cafés.",
+  "Des prix inférieurs d'environ 15 % à ceux de la France, selon les données disponibles."
+ ],
+ "conseils": [
+  "Les noms de lieux sont écrits en japonais : notez-les en kanji ou gardez-les sur votre téléphone pour les montrer à un passant ou à un chauffeur.",
+  "Les parcs et sites sont dispersés sur le territoire : préparez votre itinéraire à l'avance, par quartier, pour limiter les allers-retours.",
+  "Pour un repas rapide, 松屋 et 松屋 三河安城店 proposent des beef bowls, et 丸亀製麺安城 sert de l'udon.",
+  "Pour des sushis en restaurant, 寿司善 et 魚魚丸 三河安城店 sont des options, tandis que スシロー 安城東栄町店 pratique le service tournant.",
+  "Pour le ramen, 横綱ラーメン et ラーメン本丸 figurent parmi les adresses de la ville.",
+  "La 星野珈琲 三河安城店 propose petit-déjeuner, pancakes et sandwichs, pratique pour bien commencer la journée.",
+  "Les horaires des sites et des restaurants ne figurent pas dans ces informations : vérifiez-les avant de vous déplacer.",
+  "Le niveau de prix est environ 0,85 fois celui de la France : un budget modéré suffit pour les repas et les cafés."
+ ],
+ "a_eviter": [
+  "Partir sans vérifier les horaires des sites et des restaurants, qui ne sont pas connus ici.",
+  "Sous-estimer la chaleur estivale : en août, la température maximale moyenne atteint 30,3 °C.",
+  "Ignorer la saison des pluies : juillet (225 mm) et septembre (215 mm) sont parmi les mois les plus arrosés.",
+  "Se fier uniquement aux catégories : l'étiquette « Site à voir » de C12 69 est peu explicite, renseignez-vous avant d'y aller.",
+  "Compter sur des enseignes en français : la plupart des noms sont en japonais."
+ ],
+ "quand_partir": "Novembre (16,4 °C, 90 mm de pluie) et avril-mai (de 18 °C à 22,6 °C) offrent des températures douces et des précipitations plus modérées que l'été. Décembre à mars sont les mois les plus frais, avec 7,8 °C en janvier. De juin à septembre, les pluies sont les plus abondantes et les températures les plus élevées, jusqu'à 30,3 °C en août.",
+ "un_jour": [
+  "Matin : promenade dans le 昭和４号公園 ou le 昭和６号公園, selon votre point de départ.",
+  "Midi : déjeuner à 丸亀製麺安城 pour l'udon ou à 横綱ラーメン pour le ramen.",
+  "Après-midi : visite du 安祥城址公園, puis du 東川古墳, site archéologique.",
+  "Fin d'après-midi : pause au 星野珈琲 三河安城店 ou à la 珈琲館べるの木.",
+  "Soir : dîner au 寿司善 ou au 花寮 花の宴, qui propose cuisine française et italienne."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs de la série Shōwa, dont 昭和２号公園, 昭和３号公園, 昭和４号公園 et 昭和６号公園, puis 住吉緑地, 川島児童遊園 et SL広場.",
+  "Jour 2 : sites archéologiques, avec 倭姫命御井古跡, 中狭間遺跡, 二タ子遺跡, 釈迦山遺跡, 本神遺跡, 桜林遺跡, 宮下遺跡 et 古井堤遺跡, complétés par les mémoriaux 忠魂碑 et 大岡学校跡.",
+  "Jour 3 : parcs 矢田良根公園, 谷田公園 et 西ノ割公園, le 安祥城址公園, puis déjeuner à スシロー 安城東栄町店 ou 魚魚丸 三河安城店 et dîner à 横綱ラーメン ou ラーメン本丸."
+ ],
+ "pour_qui": "Le voyageur curieux du Japon ordinaire, qui aime marcher entre parcs et vestiges et préfère les escales calmes aux grandes villes touristiques.",
+ "date": "2026-12-19T03:06:48Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Meidling est le douzième arrondissement de Vienne, un quartier d'environ 98 000 habitants. On y trouve une belle série de musées, un aquarium, un zoo et une vie de cafés et de restaurants qui mêle cuisine régionale et adresses venues d'ailleurs.",
+ "pourquoi": [
+  "Pour la variété des musées, du Technisches Museum au Retro Gaming Museum, en passant par le Kindermuseum et le Wiener Rauchfangkehrermuseum.",
+  "Pour l'aquarium Haus des Meeres et le zoo Tiergarten Schönbrunn, deux sorties qui conviennent aussi bien aux familles qu'aux visiteurs seuls.",
+  "Pour la diversité des tables, entre cuisine régionale autrichienne, italienne, turque, pizzas et pita.",
+  "Pour ses cafés, où l'on peut prendre un petit-déjeuner, une part de gâteau ou une glace au fil de la journée.",
+  "Pour un niveau de prix proche de celui de la France, environ 7 % au-dessus."
+ ],
+ "conseils": [
+  "Le niveau des prix est d'environ 7 % supérieur à celui de la France : prévoyez votre budget en conséquence, sans vous attendre à un écart important.",
+  "Pour un petit-déjeuner à l'autrichienne, le Café Raimann est cité pour cet usage, tandis que l'Eissalon Garda convient mieux à une pause sucrée ou à un sandwich.",
+  "Si vous voyagez avec des enfants, le Kindermuseum leur est destiné ; associez-le à l'aquarium ou au zoo pour répartir la journée.",
+  "Les musées techniques et le musée du jeu vidéo sont de bons refuges lorsque le temps se gâte.",
+  "Le zoo et l'aquarium demandent chacun du temps : évitez de les enchaîner le même après-midi si vous voulez profiter de l'un et de l'autre.",
+  "Pour une pause entre deux visites, The Good Coffee Society et Brass Monkey proposent cafés, gâteaux et cupcakes.",
+  "Pour un dîner régional, Marktbeisl, Kess ou Brandauers Schlossbräu sont les adresses à essayer, Marktbeisl proposant aussi une cuisine internationale.",
+  "Vérifiez les horaires et tarifs des musées, des restaurants et des sites avant de partir : ces informations ne figurent pas dans nos relevés et peuvent changer.",
+  "Prévoyez un parapluie en septembre, le mois le plus arrosé de l'année."
+ ],
+ "a_eviter": [
+  "Partir en septembre sans protection contre la pluie, puisque ce mois enregistre en moyenne 102 mm de précipitations.",
+  "Vouloir tout voir en une seule journée : la liste de lieux est dense, mieux vaut choisir deux ou trois visites par jour.",
+  "Supposer que les prix sont identiques à ceux de la France, alors qu'ils sont en moyenne environ 7 % plus élevés.",
+  "Sous-estimer le froid de janvier et de décembre, avec des températures maximales autour de 5 °C.",
+  "Compter sur des horaires d'ouverture sans les vérifier sur place ou auprès des établissements."
+ ],
+ "quand_partir": "De juin à août, les températures maximales atteignent 26 à 27,5 °C, avec environ 70 à 75 mm de pluie par mois. Mai est le mois où il pleut le plus souvent (13 jours), tandis que mars compte le moins de jours de pluie (6) et février le moins de millimètres (29 mm). Janvier et décembre restent froids, avec des maximales autour de 5 °C.",
+ "un_jour": [
+  "Matin : petit-déjeuner au Café Raimann, cité pour cet usage.",
+  "Fin de matinée : Technisches Museum, Qwien ou Brennpunkt°, selon vos envies.",
+  "Déjeuner : Freiraum, qui propose de l'italien, des burgers et de la cuisine autrichienne, ou Café Wortner pour la cuisine régionale.",
+  "Après-midi : le zoo Tiergarten Schönbrunn ou l'aquarium Haus des Meeres.",
+  "Soirée : dîner à Brandauers Schlossbräu, ou chez Marktbeisl pour une cuisine régionale et internationale."
+ ],
+ "trois_jours": [
+  "jour 1 : musées. Technisches Museum, Retro Gaming Museum et Wiener Rauchfangkehrermuseum, puis dîner chez Kess.",
+  "jour 2 : animaux et eau. Haus des Meeres et Tiergarten Schönbrunn, avec une pause glacée à l'Eissalon Garda.",
+  "jour 3 : musées plus petits et cafés. Bezirksmuseum Wieden, Kindermuseum ou Qwien, puis pause à Brass Monkey et dîner chez Tiziano pour la pizza."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux familles et aux amateurs de musées, qui apprécieront la variété des visites et la diversité des tables.",
+ "date": "2026-12-09T09:47:08Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,35 @@
+{
+ "accroche": "Touboro est une ville camerounaise d'environ 29 000 habitants, à découvrir à son rythme loin des circuits les plus fréquentés. Les informations vérifiées sur elle sont peu nombreuses, et ce guide s'en tient strictement à ce qui est établi.",
+ "pourquoi": [
+  "Une ville de taille modeste, qui permet d'observer le quotidien d'une cité moyenne du Cameroun.",
+  "Une étape possible pour qui souhaite sortir des itinéraires les plus courus du pays.",
+  "Une adresse de restauration identifiée : le VIP, restaurant de cuisine régionale."
+ ],
+ "conseils": [
+  "Avant de partir, renseignez-vous auprès de sources locales récentes sur l'hébergement et les transports, car ces informations ne sont pas documentées ici.",
+  "Pour un repas, le VIP est la seule adresse référencée à ce jour : demandez sur place si elle est ouverte à l'heure de votre visite.",
+  "Gardez de la monnaie et des moyens de paiement adaptés, en vérifiant les usages locaux avant votre arrivée.",
+  "Prévenez un proche de votre itinéraire et de vos dates de déplacement.",
+  "Demandez votre chemin aux habitants : dans une ville de cette taille, c'est souvent le moyen le plus direct de s'orienter.",
+  "Prévoyez une marge de temps dans votre programme, car les déplacements et les services peuvent être moins prévisibles qu'en grande ville."
+ ],
+ "a_eviter": [
+  "Compter sur une offre de restauration variée : une seule adresse est référencée à ce jour.",
+  "Partir sans avoir vérifié hébergement et transports, qui ne sont pas couverts par les informations disponibles.",
+  "Se fier à des horaires ou des tarifs anciens, faute de données récentes à ce sujet."
+ ],
+ "quand_partir": "Les normales climatiques de Touboro ne figurent pas dans les faits disponibles, aucune recommandation saisonnière fondée ne peut donc être formulée ici. Consultez un service météorologique et des voyageurs récents avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : flâner à pied dans la ville et observer son quotidien, en demandant votre chemin aux habitants.",
+  "Midi : déjeuner au restaurant VIP, qui propose une cuisine régionale.",
+  "Après-midi : revenir sur vos pas à votre rythme, puis vérifier sur place les autres possibilités de visite."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et recueil sur place des informations pratiques sur l'hébergement et les transports.",
+  "Jour 2 : exploration à pied de la ville et rencontres avec les habitants, en prenant le temps d'observer le quotidien local.",
+  "Jour 3 : déjeuner au restaurant VIP avant le départ, après avoir vérifié ses horaires sur place."
+ ],
+ "pour_qui": "Le voyageur autonome, curieux de la vie quotidienne d'une ville moyenne camerounaise, à l'aise avec l'imprévu et prêt à préparer son séjour sur place.",
+ "date": "2026-12-18T22:11:56Z",
+ "modele": "claude-haiku-5-5"
+}

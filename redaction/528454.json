@@ -1,0 +1,42 @@
+{
+ "accroche": "Matveyevskoye, ville russe d'environ 30 000 habitants, se parcourt à pied entre une galerie d'art contemporain, un musée consacré à la Victoire et un jardin botanique universitaire. Selon les indicateurs disponibles, les prix y atteignent environ 46 % du niveau français, ce qui rend les repas et les cafés particulièrement accessibles.",
+ "pourquoi": [
+  "Une ville de taille modeste, à 30 000 habitants, où l'on peut tout voir sans se presser.",
+  "Une offre culturelle variée, avec la Галерея XXI века, le Музей Победы et le Музей Г.О.Р.А.",
+  "Le Ботанический сад МГУ offre une pause verte au milieu de la visite.",
+  "Une cuisine très diverse, des burgers aux grillades, en passant par la cuisine géorgienne, ouzbek ou argentine.",
+  "Le Второй «круглый» дом, site à voir, complète utilement un parcours d'un ou deux jours."
+ ],
+ "conseils": [
+  "Les fiches disponibles ne précisent ni horaires ni tarifs des lieux : vérifiez-les avant de vous déplacer.",
+  "Les noms sont donnés en cyrillique ; notez-les ou transcrivez-les pour les montrer à un chauffeur ou à un serveur.",
+  "Pour un déjeuner plus local, privilégiez Vasilchuki Chaihona №1 (cuisine ouzbek) ou Kulinari (café géorgien).",
+  "Pour un café dans la journée, 12 ярдов, Кофе Хауз et Шоколадница figurent parmi les adresses répertoriées.",
+  "Le Сан Сан propose une carte très large (sushis, nouilles, pizzas, fruits de mer), pratique si vos compagnons ont des goûts différents.",
+  "En fin de journée, le bar Инициатива est une option simple pour se poser.",
+  "Pour un dîner de viande, Бутчер (grillades) et el Gauchito (cuisine argentine) sont les deux restaurants à considérer.",
+  "En hiver, prévoyez des vêtements chauds et imperméables, car les jours de pluie sont nombreux."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement : de décembre à février, les températures maximales sont négatives, avec -4,1 °C en janvier.",
+  "Prévoir des visites en plein air en automne sans plan B : octobre à décembre comptent 12 à 15 jours de pluie par mois.",
+  "Vous fier à des horaires supposés pour les musées : ces informations ne figurent pas dans les faits disponibles.",
+  "Vous limiter aux enseignes de restauration rapide, alors que la liste propose aussi des restaurants aux cuisines très différentes."
+ ],
+ "quand_partir": "Les températures maximales dépassent 17 °C de mai à septembre, avec 25,7 °C en juillet, mais juillet est aussi le mois le plus pluvieux (74 mm). Mai et septembre offrent un bon compromis, avec 11 jours de pluie en mai et 8 en septembre, ce dernier mois n'enregistrant que 40 mm de pluie.",
+ "un_jour": [
+  "Matin : visite de la Галерея XXI века.",
+  "Midi : déjeuner à Kulinari (café géorgien) ou Vasilchuki Chaihona №1 (restaurant ouzbek).",
+  "Après-midi : promenade au Ботанический сад МГУ.",
+  "Fin d'après-midi : Музей Победы, puis Музей Г.О.Р.А.",
+  "Soir : dîner au Сан Сан ou chez el Gauchito, selon l'envie."
+ ],
+ "trois_jours": [
+  "Jour 1 : Галерея XXI века le matin, déjeuner à Kulinari, Музей Победы l'après-midi, dîner de grillades chez Бутчер.",
+  "Jour 2 : Ботанический сад МГУ le matin, déjeuner à Vasilchuki Chaihona №1, Музей Г.О.Р.А. l'après-midi, pause café chez 12 ярдов.",
+  "Jour 3 : Второй «круглый» дом, puis verre au bar Инициатива, et dernier repas au Сан Сан."
+ ],
+ "pour_qui": "Le voyageur curieux de culture et de cuisine variée, qui apprécie les petites villes à taille humaine et un budget mesuré.",
+ "date": "2026-12-09T17:21:56Z",
+ "modele": "claude-haiku-5-5"
+}

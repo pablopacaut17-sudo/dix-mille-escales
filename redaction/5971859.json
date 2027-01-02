@@ -1,0 +1,41 @@
+{
+ "accroche": "Hastings-Sunrise, ville canadienne de 34 575 habitants, se découvre au fil de ses parcs, avec une sélection de cafés et de restaurants qui va de la cuisine philippine à la cuisine belge. On y passe facilement de la promenade à la table, du petit-déjeuner au bubble tea.",
+ "pourquoi": [
+  "La liste compte 23 parcs, autant d'occasions de marcher, de s'arrêter et de changer de décor au cours d'une journée.",
+  "La cuisine y est variée : philippine, japonaise, vietnamienne, mexicaine, italienne ou belge figurent dans la sélection.",
+  "Les cafés sont nombreux et se prêtent aux pauses entre deux visites, qu'il s'agisse d'un café, d'un brunch ou d'un bubble tea.",
+  "La sélection de lieux est courte et concrète, ce qui permet de l'explorer sur quelques jours sans se disperser."
+ ],
+ "conseils": [
+  "Ne cherchez pas à voir les 23 parcs : choisissez-en quelques-uns et prenez le temps de vous y arrêter.",
+  "Pour un petit-déjeuner, Prado Cafe est cité dans les sources, tandis que The Red Wagon Cafe est indiqué pour le brunch.",
+  "Pour un bubble tea, CoCo Fresh Tea & Juice et Xing Fu Tang sont les deux adresses retenues.",
+  "Pour un repas assis, Kokoro Tokyo Mazesoba, Sushi Garden et Song Huong offrent des cuisines japonaise et vietnamienne bien distinctes.",
+  "Pour un café, Moja Coffee et JJ Bean sont les adresses à retenir, en plus de Starbucks si vous cherchez une option familière.",
+  "Si vous voulez manger vite entre deux parcs, Dante Italian Sandwich, Pizza Pizza ou The Juice Truck répondent à ce besoin.",
+  "Vérifiez les horaires d'ouverture avant de vous déplacer : les informations disponibles ne les précisent pas.",
+  "Notez l'orthographe exacte des noms de parcs, plusieurs commencent par des noms proches, comme Victoria Park et Hastings Community Park."
+ ],
+ "a_eviter": [
+  "Vouloir tout visiter en une seule journée, la liste des parcs étant longue.",
+  "Prendre tous ses repas en restauration rapide alors que la sélection de restaurants est plus large.",
+  "Partir sans vérifier les horaires des lieux choisis, qui ne figurent pas dans les informations disponibles.",
+  "Confondre des parcs aux noms voisins, par exemple Victoria Park et Hastings Community Park."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques, il n'est donc pas possible de recommander une saison en s'appuyant sur des données. Avant de programmer votre séjour, consultez les normales climatiques officielles de la localité et choisissez la période où les promenades dans les parcs vous semblent les plus agréables.",
+ "un_jour": [
+  "Petit-déjeuner à Prado Cafe.",
+  "Matinée au Grandview Park, puis promenade au Victoria Park.",
+  "Déjeuner à Kulinarya Filipino Eatery ou à Sal y Limón Mexican Cuisine.",
+  "Après-midi au Clinton Park, puis au Mosaic Creek Park.",
+  "Fin de journée avec un bubble tea chez Xing Fu Tang."
+ ],
+ "trois_jours": [
+  "Jour 1 : petit-déjeuner à Prado Cafe, puis matinée au Grandview Park et au Victoria Park. Déjeuner chez Kulinarya Filipino Eatery, après-midi au Templeton Park et au Clinton Park, dîner chez Song Huong.",
+  "Jour 2 : brunch au The Red Wagon Cafe, puis visite du New Brighton Park et du Mosaic Creek Park. Pause café chez Moja Coffee, après-midi au Cambridge Park et au McGill Park, dîner chez Sushi Garden.",
+  "Jour 3 : café chez JJ Bean, puis promenade au Sunrise Park, au Kaslo Park et au Garden Park. Déjeuner chez Sal y Limón Mexican Cuisine, après-midi au Falaise Park et au Hastings Community Park, fin de séjour avec un bubble tea chez CoCo Fresh Tea & Juice."
+ ],
+ "pour_qui": "Le voyageur qui aime marcher de parc en parc, goûter une cuisine variée et prendre le temps dans les cafés.",
+ "date": "2026-12-18T21:52:21Z",
+ "modele": "claude-haiku-5-5"
+}

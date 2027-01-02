@@ -1,0 +1,42 @@
+{
+ "accroche": "Andrychów est une petite ville polonaise d'environ 22 000 habitants, où se côtoient églises, palais, mémoriaux et plusieurs sommets alentour. C'est une étape calme pour qui veut découvrir la Pologne hors des grands circuits.",
+ "pourquoi": [
+  "L'église Świętego Macieja et le palais Bobrowski offrent un aperçu du patrimoine local, sans foule à attendre.",
+  "Le parc municipal Hrabiego Stefana Bobrowskiego complète cette visite par une promenade plus paisible.",
+  "Les sommets de Kobylica, Gronie, Czuby et Pańska Góra invitent à sortir de la ville pour découvrir les environs.",
+  "Les ruines de l'ancien tremplin de saut à ski rappellent une vocation sportive moins connue de la localité.",
+  "La restauration est variée, entre cuisine régionale polonaise, pizzerias, kebabs et cuisine asiatique."
+ ],
+ "conseils": [
+  "Associez le palais Bobrowski et le parc Bobrowski dans une même demi-journée, puisqu'ils partagent le nom de leur fondateur.",
+  "Pour un repas traditionnel, Sami Swoi et Bar Frykas proposent de la cuisine régionale, tandis que Kuchnia u Helenki et Cafe Bar Emi servent de la cuisine polonaise.",
+  "Pour un café, WuZetka et Kawka sont des adresses citées dans les données.",
+  "Les lieux de mémoire, de la source Kościuszki au mural des Żołnierze Wyklęci, se regardent mieux à pied et sans précipitation.",
+  "Pour une pause le soir, la Piwiarnia Warka est un pub de la ville.",
+  "Pour un repas simple et rapide, Da Grasso, Avanti ou Beskidzka proposent des pizzas.",
+  "Les horaires et les modalités d'accès ne figurent pas dans les données : vérifiez-les sur place avant de vous déplacer.",
+  "Le Samolot Lim-2R est signalé comme site à voir ; renseignez-vous sur ses conditions de visite avant de venir."
+ ],
+ "a_eviter": [
+  "Chercher l'ancien tremplin de saut à ski comme une installation en activité, alors qu'il ne reste que des ruines.",
+  "Organiser une ascension des sommets sans préparation, faute de détails sur leurs chemins dans les données.",
+  "Compter sur des horaires précis sans les vérifier, ceux-ci n'étant pas renseignés ici.",
+  "Se limiter aux enseignes de restauration rapide, nombreuses dans la liste, et passer à côté de la cuisine régionale."
+ ],
+ "quand_partir": "Les données fournies ne contiennent aucune normale climatique pour Andrychów, donc aucune période ne peut être recommandée à partir de ce seul document. Consultez des relevés météo fiables avant de fixer vos dates, surtout si vous prévoyez de monter sur les sommets.",
+ "un_jour": [
+  "Matinée : commencez par l'église Świętego Macieja, puis le monument de Grunwald et le monument de Jean-Paul II.",
+  "Pause café au Kawka ou au WuZetka.",
+  "Après-midi : visite du palais Bobrowski, puis promenade dans le parc municipal Hrabiego Stefana Bobrowskiego.",
+  "Fin d'après-midi : source Kościuszki, mural des Żołnierze Wyklęci et ancienne pompe à incendie.",
+  "Dîner à Sami Swoi ou au Bar Frykas pour la cuisine régionale."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et patrimoine, avec l'église Świętego Macieja, le palais Bobrowski, le parc municipal et les monuments de Grunwald et de Jean-Paul II.",
+  "jour 2 : mémoire et curiosités, avec la source Kościuszki, le mural des Żołnierze Wyklęci, la pompe à incendie ancienne, le Samolot Lim-2R et le jardin paroissial Ogród Parafialny św. Franciszka.",
+  "jour 3 : sommets et ruines, avec Kobylica, Gronie, Czuby, Pańska Góra et les vestiges du tremplin de saut à ski, puis un dîner à la Piwiarnia Warka."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale et de petites villes hors des circuits habituels, qui aime alterner visites patrimoniales, promenades et tables simples.",
+ "date": "2026-12-18T22:47:28Z",
+ "modele": "claude-haiku-5-5"
+}

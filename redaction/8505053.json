@@ -1,0 +1,41 @@
+{
+ "accroche": "Degounino Est est un district municipal du nord de Moscou, dont la première mention remonte à 1331, dans un testament d'Ivan Ier. Entre musées consacrés à la culture slave et à Sergueï Essenine, parc de Lianozovo et restaurants aux cuisines variées, il se découvre à un rythme tranquille.",
+ "pourquoi": [
+  "Le district a une histoire ancienne : sa première mention date de 1331, dans un testament d'Ivan Ier, et le village de Boussinovo se trouvait sur son territoire.",
+  "Deux musées vous attendent, dont un consacré à la culture slave et une branche du musée de Sergueï Essenine.",
+  "Le parc de culture et de loisirs de Lianozovo offre un espace pour une promenade entre deux visites.",
+  "La restauration est variée, des cafés aux restaurants japonais, russes ou régionaux, en passant par les pizzerias.",
+  "D'après l'indice de prix fourni, le niveau des prix serait d'environ 46 % de celui de la France, ce qui rend les repas et les cafés abordables."
+ ],
+ "conseils": [
+  "Commencez par le musée de la culture slave Konstantin Vassiliev, puis poursuivez avec la branche du musée Essenine, qui se visitent facilement dans la même journée.",
+  "Les horaires d'ouverture ne figurent pas dans ces informations : consultez-les avant de vous déplacer.",
+  "Les noms des lieux sont en russe. Une application de traduction ou une carte capable d'afficher l'alphabet cyrillique vous aidera à les repérer sur place.",
+  "Pour un déjeuner sur le pouce, les pizzerias et les restaurations rapides sont nombreuses dans la liste, comme Pizza Heart ou Sergio Pizza.",
+  "Pour goûter la cuisine régionale, Лиза propose ce type de plats ; pour la cuisine russe, essayez Зелёное яблоко.",
+  "Pour une pause sucrée, Vaffel est spécialisé dans les gaufres, et Coffee Bean est un café de la liste.",
+  "Adaptez votre tenue à la saison : les mois d'hiver sont froids, avec des températures maximales négatives de décembre à février.",
+  "Prévoyez un parapluie en automne, car octobre et décembre comptent respectivement 14 et 15 jours de pluie."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement chaud, car les maximales moyennes restent négatives de décembre à février.",
+  "Partir en octobre ou en décembre sans protection contre la pluie, ces deux mois étant parmi les plus pluvieux en nombre de jours.",
+  "Vous attendre à un centre historique aux nombreux monuments : les informations disponibles ne mentionnent pas de tels sites.",
+  "Compter sur des horaires ou des adresses précis sans les vérifier, car ces informations ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "Les maximales moyennes sont négatives de décembre à février et ne dépassent 3 °C qu'en mars. Entre mai et août, elles vont de 17 à 25,7 °C, mais juillet est aussi le mois le plus pluvieux (74 mm). Mai, juin et septembre offrent un bon compromis entre températures et précipitations.",
+ "un_jour": [
+  "Matin : visite du musée de la culture slave Konstantin Vassiliev.",
+  "Midi : déjeuner à Золотая Роща, qui propose des plats orientaux, internationaux et russes, ou à Лиза pour la cuisine régionale.",
+  "Après-midi : visite de la branche du Musée d'État de Moscou S.A. Essenine.",
+  "Fin de journée : promenade au parc de Lianozovo, puis dîner à Якитория ou Тануки, deux restaurants japonais de la liste."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du musée de la culture slave Konstantin Vassiliev, déjeuner à Лиза, puis dessert à Vaffel.",
+  "jour 2 : visite de la branche du musée Essenine, déjeuner à Sergio Pizza ou à Ла Гатта, et dîner dans un restaurant japonais comme Тануки.",
+  "jour 3 : promenade au parc de Lianozovo, pause au café Coffee Bean, et dernier repas à Зелёное яблоко avant de quitter le district."
+ ],
+ "pour_qui": "Ce district conviendra surtout au voyageur curieux de la vie de quartier moscovite, qui apprécie les musées spécialisés, les promenades tranquilles et les cuisines variées à petit budget.",
+ "date": "2026-12-09T09:51:42Z",
+ "modele": "claude-haiku-5-5"
+}

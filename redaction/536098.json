@@ -1,0 +1,42 @@
+{
+ "accroche": "Leninskiye Gory est un établissement humain du district de Ramenki, à Moscou, où les musées se succèdent entre collines boisées et quartiers résidentiels. C'est une étape calme pour qui veut voir autre chose que le centre-ville.",
+ "pourquoi": [
+  "La zone réunit une belle variété de musées : sciences naturelles avec le Musée Darwin d'État, art avec la galerie et le musée de l'avant-garde sur Shabolovka, et des lieux plus insolites comme le Musée du chien.",
+  "Le Monastère Novodievitchi, cité parmi les lieux à voir, offre une pause patrimoniale sans la foule des grands sites du centre.",
+  "Le Musée minéralogique Fersman et le Centre écologique « Vorobyovy Gory » attirent qui aime la géologie, la nature et les expositions pédagogiques.",
+  "Avec des prix qui, selon l'indice fourni, atteindraient environ 46 % du niveau français, le séjour peut peser moins lourd sur le budget.",
+  "La liste de restauration est variée : cuisine internationale, cafés, pizzerias, restauration rapide, spécialités ouzbèkes et belges."
+ ],
+ "conseils": [
+  "Regroupez vos visites par thème : les musées scientifiques et le Centre écologique forment un ensemble cohérent pour une même demi-journée.",
+  "Prévoyez la pluie en toute saison : les mois de juillet et de décembre comptent respectivement 12 et 15 jours de pluie en moyenne.",
+  "Vérifiez les horaires d'ouverture de chaque musée avant de partir, car les fiches fournies ne les indiquent pas.",
+  "Pour un café entre deux visites, plusieurs enseignes de cafés figurent dans la liste, dont Surf Coffee, Shokoladnitsa et Engineer coffee.",
+  "Pour un repas typique de la région, la Boulangerie chez l'oncle Misha est citée comme adresse de cuisine régionale.",
+  "Le restaurant Narsharab propose une cuisine internationale ; la Brasserie Lambic, elle, mise sur la cuisine belge.",
+  "Les chaînes de pizza et de burgers sont nombreuses ; si vous voulez manger vite, elles restent une solution pratique.",
+  "Au printemps et au début de l'automne, vous profiterez davantage des espaces extérieurs, puisque septembre est le mois le moins arrosé."
+ ],
+ "a_eviter": [
+  "Prévoir une sortie en plein air en janvier ou en février sans vêtements chauds : les températures maximales moyennes sont négatives.",
+  "Oublier un parapluie en juillet, mois le plus arrosé avec 74 mm de pluie.",
+  "Compter sur la liste des restaurants comme exhaustive : certaines enseignes, comme Vkusno i tochka, apparaissent plusieurs fois, ce qui signifie qu'il faut vérifier les adresses sur place.",
+  "Enchaîner tous les musées dans la même journée : ils sont nombreux et demandent du temps pour être vraiment appréciés."
+ ],
+ "quand_partir": "Le printemps (mai-juin) et le début de l'automne (septembre) offrent des températures maximales moyennes agréables, entre 17 et 23 °C, avec peu de pluie en septembre. Juillet est le mois le plus chaud (25,7 °C en moyenne) mais aussi le plus arrosé. L'hiver, de novembre à mars, est froid, avec des maximales moyennes négatives de décembre à février.",
+ "un_jour": [
+  "Commencer le matin par le Musée Darwin d'État, pour une visite consacrée aux sciences naturelles.",
+  "Poursuivre avec le Musée minéralogique Fersman, qui complète la matinée par une visite géologique.",
+  "Déjeuner à la Boulangerie chez l'oncle Misha, pour goûter à la cuisine régionale.",
+  "Passer l'après-midi au Centre écologique « Vorobyovy Gory », puis visiter le Monastère Novodievitchi en fin de journée.",
+  "Terminer par un café à Surf Coffee ou Engineer coffee."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Musée Darwin d'État et du Musée minéralogique Fersman, avec déjeuner à la Boulangerie chez l'oncle Misha.",
+  "Jour 2 : galerie sur Shabolovka et Musée de l'avant-garde sur Shabolovka, suivies d'une pause au Musée du chien et d'un dîner à la Brasserie Lambic.",
+  "Jour 3 : Centre écologique « Vorobyovy Gory », Monastère Novodievitchi, et dernier repas au restaurant Narsharab."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux de musées et de sciences naturelles, qui apprécient les visites tranquilles et les lieux moins fréquentés que le centre de Moscou.",
+ "date": "2026-12-09T17:21:54Z",
+ "modele": "claude-haiku-5-5"
+}

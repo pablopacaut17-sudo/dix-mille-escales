@@ -1,0 +1,39 @@
+{
+ "accroche": "Pout est une ville sénégalaise d'environ 23 700 habitants, à taille humaine, où le quotidien local se découvre à un rythme lent. Les informations vérifiées sur elle sont peu nombreuses, donc ces conseils restent généraux et doivent être complétés sur place.",
+ "pourquoi": [
+  "Sa taille modeste, avec environ 23 700 habitants, permet de se repérer sans effort et de prendre le temps d'observer la vie ordinaire.",
+  "Loin des grands pôles touristiques, elle offre une immersion plus directe dans le quotidien sénégalais.",
+  "Elle peut servir de halte calme pour qui découvre le Sénégal et souhaite alterner avec des étapes plus animées."
+ ],
+ "conseils": [
+  "Avant de partir, renseignez-vous auprès de sources locales ou de voyageurs récents, car les informations pratiques sur la ville sont rares.",
+  "Prévoyez de l'argent liquide et ne comptez pas sur les paiements par carte sans l'avoir vérifié au préalable.",
+  "Engagez la conversation avec les salutations d'usage : au Sénégal, prendre des nouvelles avant d'aborder une demande est apprécié.",
+  "Habillez-vous de façon sobre et respectueuse, en particulier lorsque vous circulez dans les quartiers résidentiels.",
+  "Demandez toujours l'autorisation avant de photographier une personne.",
+  "Organisez vos déplacements vers et depuis la ville à l'avance, car les options de transport peuvent être limitées dans une localité de cette taille.",
+  "Réservez votre hébergement en amont et demandez des précisions sur l'emplacement exact et l'accès.",
+  "Gardez sur vous une copie de vos documents et des coordonnées de votre hébergement."
+ ],
+ "a_eviter": [
+  "Arriver sans avoir vérifié l'hébergement ni les moyens de transport pour repartir.",
+  "Photographier les gens ou leurs maisons sans les avoir prévenus.",
+  "Vous fier uniquement à des informations en ligne non datées pour organiser votre visite.",
+  "Supposer que les commerces et services seront ouverts à toute heure sans l'avoir confirmé sur place."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Pout, il n'est donc pas possible de recommander une période précise à partir de ces données. Avant de réserver, consultez des sources climatiques fiables pour la région afin de connaître les périodes de pluie et de chaleur.",
+ "un_jour": [
+  "Matinée : flânez à pied dans le centre-ville et prenez le temps d'observer l'animation des rues.",
+  "Milieu de journée : arrêtez-vous dans un lieu de restauration local et demandez les spécialités du jour.",
+  "Après-midi : explorez les quartiers à pied en restant attentif aux usages et en demandant l'autorisation avant toute photo.",
+  "Fin de journée : retournez à votre hébergement avant la tombée de la nuit, en ayant préparé votre trajet à l'avance."
+ ],
+ "trois_jours": [
+  "jour 1 : installation, repérage à pied du centre et de votre hébergement, puis premier contact avec les habitants autour d'un repas.",
+  "jour 2 : journée consacrée à la découverte des quartiers et à la rencontre de commerçants, en prenant le temps de discuter.",
+  "jour 3 : matinée de flânerie et d'achats de souvenirs locaux, puis organisation du départ en vérifiant les horaires de transport sur place."
+ ],
+ "pour_qui": "Le voyageur curieux, qui apprécie la lenteur, la rencontre avec les habitants et les petites villes peu fréquentées, et qui accepte de préparer son séjour en amont.",
+ "date": "2026-12-18T22:36:03Z",
+ "modele": "claude-haiku-5-5"
+}

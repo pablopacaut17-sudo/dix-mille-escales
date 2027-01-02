@@ -1,0 +1,40 @@
+{
+ "accroche": "Kāmyārān est une ville iranienne d'environ 57 000 habitants, dont les espaces verts constituent l'essentiel des lieux recensés. C'est une étape discrète, à découvrir à pied et à rythme lent.",
+ "pourquoi": [
+  "Ses parcs, au nombre de six dans les données recensées, offrent des pauses agréables au fil de la journée.",
+  "Avec une ville de taille modeste, elle se prête à un voyage hors des circuits touristiques habituels.",
+  "Le climat très contrasté permet de choisir sa saison, les intersaisons étant les plus douces.",
+  "Une adresse de restauration est recensée, ce qui facilite la préparation d'un repas sur place."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en persan : montrez-les en écriture persane sur votre téléphone pour vous orienter ou demander votre chemin.",
+  "Aucun horaire n'est fourni pour les parcs : vérifiez leur ouverture sur place avant de vous déplacer.",
+  "Une entrée de la liste de restauration est en réalité un parking : confirmez l'existence et l'ouverture d'un restaurant avant de compter dessus.",
+  "En été, emportez de l'eau et un chapeau : les températures moyennes maximales dépassent 31 °C de juin à août et atteignent 35,7 °C en juillet.",
+  "De décembre à février, les maximales moyennes restent sous 6 °C : prévoyez des vêtements chauds.",
+  "Les pluies sont les plus marquées de février à avril et en novembre, tandis que l'été est presque sec : un imperméable reste utile hors saison chaude.",
+  "Privilégiez les promenades dans les parcs le matin ou en fin de journée, aux heures les moins chaudes.",
+  "Les données sur les prix ne suffisent pas à établir un budget : renseignez-vous sur place avant de le fixer."
+ ],
+ "a_eviter": [
+  "Prendre la liste pour une sélection touristique : le bureau d'une société de marketing y figure comme site à voir.",
+  "Visiter la ville en plein été, en juillet et août, aux heures les plus chaudes de la journée.",
+  "Partir sans vérifier les horaires des parcs et du restaurant recensé.",
+  "Venir en hiver sans vêtements chauds, les températures moyennes restant basses de décembre à février."
+ ],
+ "quand_partir": "Le printemps (avril-mai) et l'automne (octobre) offrent les températures les plus agréables, avec des maximales moyennes d'environ 17 à 24 °C. Les pluies sont plus fréquentes en mars et avril, et les mois de juin à août, dépassant 31 °C en moyenne, sont les moins adaptés à la marche dans les parcs.",
+ "un_jour": [
+  "Matin : promenade dans le Parc Moallem (پارک معلم), aux heures encore fraîches.",
+  "Midi : pause au Parc Laleh (پارک لاله) ou au Parc Shora (پارک شورا).",
+  "Après-midi : visite du Parc Molavi (پارک مولوی), puis du Parc Shahed (پارک شاهد).",
+  "Fin de journée : dîner au Restaurant Bita (رستوران بیتا), après avoir vérifié ses horaires."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre et des parcs Moallem (پارک معلم) et Laleh (پارک لاله), puis dîner au Restaurant Bita (رستوران بیتا) si ouvert.",
+  "Jour 2 : journée dans les parcs Shora (پارک شورا), Molavi (پارک مولوی) et Shahed (پارک شاهد), en profitant des heures fraîches.",
+  "Jour 3 : promenade au Parc Ribowar (پارک ریبوار) et flânerie libre dans la ville avant le départ, sans prévoir de visite du bureau de la société de marketing."
+ ],
+ "pour_qui": "Le voyageur curieux, qui aime les escales tranquilles hors des grands circuits et qui accepte de vérifier lui-même les informations pratiques sur place.",
+ "date": "2026-12-09T11:50:26Z",
+ "modele": "claude-haiku-5-5"
+}

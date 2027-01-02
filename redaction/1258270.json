@@ -1,0 +1,43 @@
+{
+ "accroche": "Rāzām, ville indienne d'environ 42 000 habitants, se découvre à son rythme entre parcs animaliers, jardin et tables de dhabas. Les prix y sont environ 30 % de ceux de la France, à condition de bien choisir sa saison.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 42 000 habitants, qui permet de découvrir son quotidien loin des grands flux touristiques.",
+  "Trois parcs animaliers à visiter : Emu Park, Snake Park et Rabbit Park, tous classés comme zoos dans nos données.",
+  "Le jardin POTTA VAARI THOTALU, un espace vert idéal pour faire une pause entre deux visites.",
+  "Un coût de la vie très inférieur à celui de la France : le niveau des prix y est d'environ 0,3 fois celui de la France.",
+  "Une cuisine populaire à goûter dans les dhabas, avec le Royal Garden Dhaba et le Spicy Dhaba, ainsi que le café Lipton."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et conditions d'entrée des lieux ne figurent pas dans nos données : vérifiez-les sur place avant de vous déplacer.",
+  "Visitez les parcs et le jardin tôt le matin ou en fin d'après-midi, car les maximales moyennes d'avril et mai dépassent 37 °C.",
+  "De juin à octobre, la pluie est abondante : gardez un imperméable ou un parapluie à portée de main et prévoyez des trajets plus souples.",
+  "Ne partez pas sans quelques espèces, car les paiements par carte ne sont pas garantis partout.",
+  "Dans les dhabas, précisez au personnel votre tolérance au piment, puis commandez un plat simple pour découvrir la cuisine locale.",
+  "Le Lipton est classé comme café dans nos données : c'est une bonne halte pour se reposer entre deux visites.",
+  "Regroupez le jardin et deux parcs sur une même demi-journée pour limiter les déplacements.",
+  "Nos données sur la ville sont limitées : demandez à votre hébergement ou à des habitants les meilleurs itinéraires et moyens de transport."
+ ],
+ "a_eviter": [
+  "Programmer des visites en extérieur en avril ou mai, mois où les températures moyennes maximales frôlent ou dépassent 37 °C.",
+  "Organiser votre séjour en juillet, août ou septembre, mois où la pluie dépasse en moyenne 220 mm par mois.",
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, car ils ne figurent pas dans nos sources.",
+  "Partir en espérant une documentation touristique détaillée : préparez vos questions et vos repères avant d'arriver.",
+  "Venir sans liquide et supposer que tous les établissements acceptent la carte bancaire."
+ ],
+ "quand_partir": "Les mois les plus favorables sont décembre à février, avec des maximales moyennes entre 26,6 et 31,8 °C et seulement 5 à 18 mm de pluie par mois. Avril et mai sont les plus chauds, tandis que juin à octobre concentrent l'essentiel des pluies, avec plus de 160 mm par mois.",
+ "un_jour": [
+  "Matin : visite du Snake Park, idéalement tôt pour profiter de la fraîcheur relative.",
+  "Fin de matinée : Emu Park, puis Rabbit Park pour compléter la découverte des zoos.",
+  "Midi : déjeuner au Royal Garden Dhaba ou au Spicy Dhaba.",
+  "Après-midi : pause et promenade au jardin POTTA VAARI THOTALU.",
+  "Fin de journée : halte au café Lipton avant de rentrer."
+ ],
+ "trois_jours": [
+  "Jour 1 : matin au Snake Park, après-midi à l'Emu Park, dîner au Spicy Dhaba.",
+  "Jour 2 : matin au Rabbit Park, après-midi au jardin POTTA VAARI THOTALU, déjeuner au Royal Garden Dhaba, soirée libre pour flâner dans la ville.",
+  "Jour 3 : journée plus souple, retour sur un lieu apprécié, pause au café Lipton et marge pour les imprévus et les trajets."
+ ],
+ "pour_qui": "Le voyageur curieux de vie locale, à budget modéré, qui aime les parcs animaliers et les adresses populaires, et qui accepte une ville peu documentée.",
+ "date": "2026-12-09T15:00:51Z",
+ "modele": "claude-haiku-5-5"
+}

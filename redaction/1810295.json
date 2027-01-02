@@ -1,0 +1,43 @@
+{
+ "accroche": "Gaozhou est une ville-district du Guangdong, rattachée à la préfecture de Maoming, où l'on parle le cantonais. Ses parcs, ses sommets boisés et ses temples offrent une découverte de la Chine du Sud loin des grands circuits.",
+ "pourquoi": [
+  "Les sommets et belvédères des collines (笔架岭, 挂榜岭, 金井岭, 小观山) offrent des points de vue sur la ville et la campagne environnante.",
+  "Le parc forestier 笔架山森林公园 et le parc 文笔岭森林公园 permettent de marcher en pleine nature à quelques pas du centre.",
+  "Les temples, comme le 冼太庙, la pagode 宝光塔 et le 迴龙庵, donnent un aperçu du patrimoine religieux local.",
+  "Les trois musées de la ville, dont le 高州市博物馆 et le 高州市革命历史博物馆, complètent la visite avec l'histoire régionale.",
+  "La cuisine cantonaise est bien représentée, avec des restaurants de congee, de wontons et de riz au pied de porc, pour un budget modéré (indice de prix de 0,617 par rapport à la France)."
+ ],
+ "conseils": [
+  "Logez-vous de préférence près du centre pour rejoindre à pied les parcs urbains 潘州公园, 瀛洲公园 et 城东公园.",
+  "Pour les sommets, prévoyez des chaussures de marche et de l'eau, car les sentiers de la forêt-parc 笔架山森林公园 sont à faire en plein effort.",
+  "Le cantonais est la langue locale : notez en caractères chinois les noms de lieux et de plats, plus fiables que la prononciation pour vous faire comprendre.",
+  "Les restaurants de quartier, comme le 中山新鲜猪杂粥 pour le congee ou le 隆江猪脚饭 pour le riz au pied de porc, sont le meilleur moyen de manger local.",
+  "Pour un repas plus varié, le 牛客来牛排自助西餐厅 propose une formule buffet et des grillades, et le 小乔寿司 des sushis.",
+  "Les cafés de chaîne (古茗, 蜜雪冰城, 瑞幸咖啡) sont nombreux et pratiques pour une pause entre deux visites.",
+  "Visitez les temples et musées en matinée, avant la chaleur de l'après-midi, les températures moyennes estivales dépassant 30 °C.",
+  "Gardez un parapluie ou un imperméable en saison des pluies : de mai à septembre, les précipitations mensuelles dépassent 240 mm.",
+  "Le 电视塔 et la galerie 高州市美术馆 se prêtent bien à une visite de fin de journée, en alternance avec les parcs."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies sans prévoir de plan B pour les randonnées en forêt-parc et sur les sommets.",
+  "Compter sur l'anglais dans les commerces et restaurants : le cantonais est la langue usuelle, préparez quelques mots ou des noms écrits en chinois.",
+  "Entreprendre les sentiers des collines en milieu de journée en été, quand la chaleur et l'humidité sont les plus fortes.",
+  "Vous contenter de la restauration rapide : la ville offre des tables cantonaises et chinoises qui valent le détour.",
+  "Négliger les temples et musées en les rattachant à la visite des parcs, alors qu'ils demandent du temps pour être appréciés."
+ ],
+ "quand_partir": "Les mois les plus secs vont de décembre à février, avec des températures moyennes d'environ 21 à 23 °C et des précipitations de 34 à 51 mm par mois, ce qui convient bien aux randonnées. De mai à septembre, les températures moyennes maximales dépassent 30 °C et les pluies sont abondantes, jusqu'à 289 mm en août. Les mois de mars, avril, octobre et novembre offrent un compromis entre douceur et précipitations modérées.",
+ "un_jour": [
+  "Matin : marche dans le parc 潘州公园, puis visite du 冼太庙 tout proche.",
+  "Midi : déjeuner au 中山新鲜猪杂粥 ou au 隆江猪脚饭.",
+  "Après-midi : montée vers l'un des sommets, 笔架岭 ou 小观山, avec pause sur les belvédères.",
+  "Fin de journée : passage au 电视塔 et dîner au 云汤记•三鲜云吞 ou au 粤式美食."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du centre, avec les parcs 潘州公园 et 瀛洲公园, le 冼太庙 et la pagode 宝光塔, puis dîner au 富生宅家膳坊.",
+  "jour 2 : randonnée dans la forêt-parc 笔架山森林公园, montée vers le 笔架岭 et le 挂榜岭, belvédères et pique-nique sur place ; retour par le 文笔岭森林公园 si le temps le permet.",
+  "jour 3 : découverte culturelle avec les musées 高州市博物馆 et 高州市革命历史博物馆, la galerie 高州市美术馆 et le 迴龙庵, puis déjeuner au 邱记陈皮鸡翅 avant de finir par le 城东公园."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux qui aiment marcher en forêt, visiter des temples et musées locaux et goûter la cuisine cantonaise hors des circuits touristiques.",
+ "date": "2026-12-19T02:41:28Z",
+ "modele": "claude-haiku-5-5"
+}

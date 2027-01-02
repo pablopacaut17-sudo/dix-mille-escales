@@ -1,0 +1,42 @@
+{
+ "accroche": "Tursunzoda est une ville tadjike d'environ 37 000 habitants, où l'on circule surtout entre parcs, monuments et chaykhanas. Ce guide s'appuie uniquement sur les lieux recensés et vous indique comment les enchaîner.",
+ "pourquoi": [
+  "Le Parc Бахори Истиклолият et le Пахташиркат таги Чинор offrent des espaces verts où marcher entre deux visites.",
+  "Les monuments dédiés à Mirzo Tursunzoda et à Исмоили Сомони permettent de découvrir la mémoire que la ville entretient autour de ses figures historiques.",
+  "Le Музей города и библиотека donne une vue d'ensemble de la ville avant de partir explorer ses quartiers.",
+  "Les chaykhanas (Чойхона Вахдат, Чойхона \"Саркор\", Чойхонаи Саёхат) sont des lieux où l'on prend le temps de s'asseoir, de boire un thé et d'observer la vie locale.",
+  "Une ville de taille modeste se parcourt à pied, ce qui laisse la liberté de flâner sans programme serré."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en cyrillique dans les sources disponibles : notez-les dans cet alphabet pour pouvoir les montrer ou les demander sur place.",
+  "Commencez par le Музей города и библиотека : c'est le meilleur point de départ pour comprendre le contexte local avant les monuments.",
+  "Prévoyez de vous arrêter dans une chaykhana plutôt que de n'y passer qu'en coup de vent : c'est là que se déroule une bonne part de la vie sociale.",
+  "Le Танк et le Байрақ sont des sites en extérieur, faciles à intégrer dans un itinéraire à pied entre le centre et les parcs.",
+  "Pour une pause sucrée ou légère, le glacier Алгида et le café Кафе Сафо (чашма) sont des options simples à combiner avec une balade.",
+  "Les restaurants asiatiques (Самбусаи Кабургаги, Нури Худжанд, Ресторан Регар) offrent une cuisine locale, tandis que Кафе Хот-Дог et Дилкушо conviennent pour un repas rapide.",
+  "Si vous voulez prolonger la soirée, le pub Chill Out et les clubs Чашма et Хабиби sont répertoriés, mais leurs horaires ne figurent pas dans les données : renseignez-vous sur place.",
+  "Les horaires d'ouverture, les tarifs et les conditions d'accès aux musées et monuments ne sont pas connus à partir des faits disponibles : vérifiez-les avant votre visite."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville est petite, mais les parcs et les monuments demandent du temps pour être appréciés.",
+  "Arriver sans nom cyrillique des lieux : les panneaux et interlocuteurs locaux ne reprendront pas forcément la transcription que vous connaissez.",
+  "Limiter vos repas aux options rapides : les chaykhanas et restaurants locaux sont la meilleure façon de goûter la cuisine de la ville.",
+  "Supposer que les lieux sont ouverts à toute heure : les horaires ne sont pas connus ici, vérifiez-les avant de vous déplacer."
+ ],
+ "quand_partir": "Les données dont je dispose ne contiennent aucune normale climatique pour Tursunzoda, je ne peux donc pas recommander une saison à partir de faits vérifiés. Consultez les moyennes mensuelles de températures et de précipitations avant de fixer vos dates, car elles conditionneront le temps passé dans les parcs et en extérieur.",
+ "un_jour": [
+  "Matin : commencer par le Музей города и библиотека pour découvrir l'histoire de la ville.",
+  "Fin de matinée : se rendre au Памятник Мирзо Турсунзаде, puis au Памятник Исмоили Сомони.",
+  "Midi : déjeuner à Ресторан Чинор ou Самбусаи Кабургаги, selon votre appétit.",
+  "Après-midi : marcher jusqu'au Парк Бахори Истиклолият, puis au Пахташиркат таги Чинор pour se reposer à l'ombre.",
+  "Fin de journée : prendre un thé à Чойхона Вахдат ou à Чойхонаи Саёхат, puis un dessert chez Алгида."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Музей города и библиотека, puis des monuments Мирзо Турсунзаде et Исмоили Сомони, avec déjeuner au Ресторан Суруш.",
+  "Jour 2 : promenade dans le Парк Бахори Истиклолият et le Пахташиркат таги Чинор, avec une pause à Кафе Самарканд, puis découverte du Танк et du Байрақ.",
+  "Jour 3 : temps libre pour revenir dans une chaykhana préférée (Чойхона \"Саркор\" ou Чойхона Вахдат), dîner au Ресторан Молодежка ou au Ресторан Бехруз (Райхон), et détour par le Дом ветерана труда и войны Т. Исомитдин."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux qui aime flâner, observer la vie locale autour du thé et découvrir une petite ville à son rythme.",
+ "date": "2026-12-18T21:45:58Z",
+ "modele": "claude-haiku-5-5"
+}

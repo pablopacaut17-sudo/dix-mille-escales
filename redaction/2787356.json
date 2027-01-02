@@ -1,0 +1,41 @@
+{
+ "accroche": "Saint-Nicolas, commune belge de plus de 22 000 habitants, rassemble musées, galeries d'art, églises et deux châteaux dans un même séjour. Les fiches de la ville sont courtes, mais elles dessinent un parcours riche en lieux à découvrir à pied.",
+ "pourquoi": [
+  "Les galeries sont nombreuses : Galerie Liehrmann, Espace Gothier, Galerie Christine Colon, Yoko Uhoda Gallery et Galerie Monos offrent de quoi occuper un après-midi entier.",
+  "Le patrimoine religieux est bien représenté, avec la Cathédrale Saint-Paul, l'Église Saint-Jacques, l'Église Saint-Christophe, la Collégiale Saint-Jean l'Évangéliste et la Basilique Saint-Martin.",
+  "Deux châteaux, le Château de Saint-Nicolas et le Château Mayette, complètent la visite pour qui aime l'architecture et les promenades.",
+  "La ville offre une belle variété de tables, de la cuisine régionale belge aux pâtes italiennes en passant par la cuisine libanaise, ce qui permet de varier les repas au fil du séjour."
+ ],
+ "conseils": [
+  "Organisez votre visite par pôles : les églises et la basilique se regroupent facilement, de même que les galeries, ce qui évite les allers-retours inutiles.",
+  "Prévoyez une halte au Trinkhall Museum et au Trésor de Liège si vous aimez les collections, en gardant du temps pour les galeries voisines.",
+  "Pour le déjeuner, la Brasserie Liégeoise propose une cuisine régionale, tandis que le Pain Quotidien et les Cafés Ubuntu conviennent bien à une pause plus légère.",
+  "Pour un repas du soir plus détendu, Gusto Pasta Bar, Punto e Pasta et Marghè offrent pâtes et pizzas, et Le Huggy's Bar propose des burgers.",
+  "Si vous cherchez une pause sucrée ou un thé, Thélixir et les Cafés Ubuntu (pâtisseries, gâteaux, brunch) sont cités dans les fiches.",
+  "Les Mechouis de chez Hamada proposent une cuisine moyen-orientale, une option agréable si vous souhaitez sortir des plats belges.",
+  "Vérifiez à l'avance les horaires et les adresses exactes de chaque lieu, car les fiches fournies n'indiquent ni horaires ni tarifs.",
+  "Gardez du temps libre pour la flânerie : les lieux étant répartis dans la ville, une marche entre deux visites reste le moyen le plus simple de les relier."
+ ],
+ "a_eviter": [
+  "Ne pas supposer que tous les lieux sont ouverts en même temps : sans horaires vérifiés, mieux vaut confirmer avant de vous déplacer.",
+  "Ne pas confondre le Château de Saint-Nicolas et le Château Mayette, deux lieux distincts figurant dans les fiches.",
+  "Ne pas limiter ses repas aux enseignes de restauration rapide (McDonald's, Burger King, Le Coin Poste) si l'on souhaite découvrir la table locale.",
+  "Ne pas planifier une journée trop chargée : entre musées, galeries et églises, le rythme peut vite devenir dense."
+ ],
+ "quand_partir": "Les données fournies sur la ville ne comportent pas de normales climatiques, je ne peux donc pas recommander une période précise en m'appuyant sur elles. Consultez des relevés météo officiels pour la région avant de fixer vos dates, en particulier si vous comptez passer une partie de votre temps en extérieur.",
+ "un_jour": [
+  "Commencez par la Cathédrale Saint-Paul, puis rejoignez l'Église Saint-Jacques dans le même secteur.",
+  "Poursuivez avec la Basilique Saint-Martin et la Collégiale Saint-Jean l'Évangéliste pour compléter le volet religieux.",
+  "Déjeunez à la Brasserie Liégeoise pour une cuisine régionale, ou au Pain Quotidien pour une option plus légère.",
+  "Passez l'après-midi dans les galeries : Galerie Liehrmann, Espace Gothier, Galerie Christine Colon, puis Yoko Uhoda Gallery ou Galerie Monos.",
+  "Terminez la journée par le Trinkhall Museum ou le Trésor de Liège, puis dînez chez Gusto Pasta Bar ou Marghè."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du patrimoine religieux avec la Cathédrale Saint-Paul, l'Église Saint-Jacques, l'Église Saint-Christophe, la Collégiale Saint-Jean l'Évangéliste et la Basilique Saint-Martin, avec une pause au Péristyle ou à Thélixir.",
+  "Jour 2 : parcours des galeries, de la Galerie Liehrmann à la Galerie Monos en passant par l'Espace Gothier, Europa Expo, la Galerie Christine Colon et la Yoko Uhoda Gallery, avec un déjeuner à la Brasserie Sauvenière.",
+  "Jour 3 : visite des châteaux (Château de Saint-Nicolas et Château Mayette), suivie des musées Trinkhall Museum et Trésor de Liège, puis un dîner aux Mechouis de chez Hamada ou chez Punto e Pasta."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout à un voyageur curieux d'art contemporain, de patrimoine religieux et d'architecture, qui aime alterner visites de musées et pauses gourmandes à pied.",
+ "date": "2026-12-18T22:43:00Z",
+ "modele": "claude-haiku-5-5"
+}

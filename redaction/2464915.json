@@ -1,0 +1,41 @@
+{
+ "accroche": "Sousse rassemble portes de ville, catacombes, musées et jardins sur un même territoire, avec des vestiges antiques qui côtoient la vie des cafés et des restaurants. Entre visites patrimoniales et pauses gourmandes, elle se prête à des journées variées.",
+ "pourquoi": [
+  "Le patrimoine antique y est bien représenté, avec la nécropole punico-romaine, la Maison aux masques, la colonne romaine et la citerne Sofra.",
+  "Les musées (archéologique, Dar Essid, El Kobba) complètent les vestiges par des collections d'art et de costumes traditionnels.",
+  "Les lieux de culte et de mémoire, comme l'église Saint-Félix, la Grande Mosquée ou les catacombes du Bon Pasteur, racontent des pans différents de l'histoire religieuse de la ville.",
+  "Les cafés et restaurants proposent une cuisine variée, des plats régionaux aux sushis, en passant par la pizza et le steakhouse.",
+  "Les parcs Sahloul, Charles-Nicolle et Sfeya offrent des pauses de verdure entre deux visites."
+ ],
+ "conseils": [
+  "Les horaires, tarifs et jours de fermeture ne figurent pas dans nos relevés : vérifiez-les sur place ou auprès de chaque site avant de vous déplacer.",
+  "Les noms s'écrivent de plusieurs façons (Bab el Jebli et Bab el Kebli, Musée El-Kobba et Museum El-Kobba) : utilisez les deux graphies pour vous repérer.",
+  "Certains lieux apparaissent deux fois dans notre liste, comme le Musée archéologique et le Sousse Archaeological Museum ; vérifiez qu'il s'agit bien du même endroit avant d'organiser votre parcours.",
+  "Les catacombes sont deux lieux distincts : les Catacombes et les Catacombes du Bon Pasteur. Il vaut la peine de les identifier séparément.",
+  "Les portes de ville (Bab el Jebli, Bab El-Gharbi, Bab el Finga) se prêtent à une visite en chemin, entre deux autres étapes.",
+  "Le Ribat (رباط سوسة, classé fort) et la Kasbah (château) forment un bon duo à visiter ensemble.",
+  "Le Cimetière figure dans la liste comme mémorial : une visite discrète et respectueuse y est de mise.",
+  "Pour un café, Shaghaf, La République ou Café du Peuple font partie des adresses citées ; pour le déjeuner, la Couscousserie La Medina ou le Bistrot 73 offrent des registres différents."
+ ],
+ "a_eviter": [
+  "Se fier à des horaires ou tarifs anciens, car nous n'en disposons d'aucun vérifié.",
+  "Prévoir deux fois la même visite en oubliant qu'un même lieu peut porter deux noms dans les sources.",
+  "Ne consacrer son temps qu'au centre sans prendre le temps des parcs, qui offrent une autre facette de la ville.",
+  "Choisir un restaurant uniquement sur son nom : la liste mêle cafés, restauration rapide et tables plus formelles, à adapter à l'envie du moment."
+ ],
+ "quand_partir": "Nos faits ne comprennent pas de normales climatiques pour Sousse, nous ne pouvons donc pas recommander une saison à partir de données chiffrées. Consultez une source météorologique récente avant de fixer vos dates, surtout si vous comptez passer beaucoup de temps sur les sites en plein air, comme les ruines et les parcs.",
+ "un_jour": [
+  "Matin : Musée archéologique de Sousse, puis les Catacombes du Bon Pasteur.",
+  "Mi-journée : déjeuner à la Couscousserie La Medina ou au Bistrot 73.",
+  "Après-midi : Ribat et Kasbah, puis la Grande Mosquée de Sousse.",
+  "Fin de journée : Parc Sahloul ou Jardin Sfeya, puis un café à La République."
+ ],
+ "trois_jours": [
+  "jour 1 : Musées et patrimoine antique. Musée archéologique de Sousse, Musée Dar Essid et Musée El-Kobba, puis la colonne romaine et la Roman House of Masks.",
+  "jour 2 : Nécropoles et lieux religieux. Punico-Roman Necropolis, Sofra Cistern, Catacombes, église Saint-Félix et Grande Mosquée de Sousse.",
+  "jour 3 : Portes, forts et jardins. Bab el Jebli, Bab El-Gharbi et Bab el Finga, Ribat et Kasbah, puis Parc Charles-Nicolle, avant un dîner au Tao Sushi bar ou chez Hacienda."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire antique et de musées, qui aime alterner visites à pied, pauses dans les cafés et découverte de la cuisine locale.",
+ "date": "2026-12-18T20:21:27Z",
+ "modele": "claude-haiku-5-5"
+}

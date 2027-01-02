@@ -1,0 +1,43 @@
+{
+ "accroche": "Naesŏ est une ville sud-coréenne d'environ 81 000 habitants, où l'on vient surtout pour flâner entre parcs et petits sommets, puis s'attabler autour d'un bouillon fumant ou d'un plateau de poisson cru. Ce n'est pas une destination de carte postale, et c'est justement ce qui la rend agréable à découvrir sans se presser.",
+ "pourquoi": [
+  "La ville compte un nombre remarquable de petits parcs, dont plusieurs parcs pour enfants numérotés, qui offrent des pauses tranquilles au fil de la journée.",
+  "Les sommets de la ville, comme le 시루봉, le 화개산 ou le 안산, se prêtent à une balade courte et à une vue sur les alentours.",
+  "Le zoo 애니멀스토리 permet une sortie simple en famille ou entre amis.",
+  "La cuisine locale est variée : bouillon de 함안가마솥국밥, cuisine de 돈비, poulet frit dans de nombreuses enseignes, et une grande concentration de restaurants de poisson cru (횟집).",
+  "Le niveau de prix est d'environ 0,75 par rapport à la France, ce qui rend les repas et les sorties plus abordables qu'à Paris ou Lyon."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en coréen (hangul) sur votre téléphone : une partie des enseignes et des parcs n'est signalée qu'en coréen, et montrer l'écriture facilite grandement les échanges.",
+  "Les parcs de quartier (삼계근린공원, 중앙공원, 풀내음 공원) sont les meilleurs endroits pour une pause : prévoyez-y un moment de repos plutôt que de les traverser en passant.",
+  "Les petits espaces nommés « 어린이공원 » suivis d'un numéro sont des aires de jeux de quartier ; ils sont pensés pour les enfants du voisinage et se découvrent en se promenant.",
+  "Pour les sommets, emportez de l'eau et des chaussures adaptées, et partez de bonne heure pour profiter de la lumière et éviter la chaleur de l'après-midi en été.",
+  "Les restaurants de poisson cru sont nombreux et tous se ressemblent par le nom : comparez les avis locaux ou demandez l'avis d'un passant avant de choisir.",
+  "Pour un déjeuner rapide, les enseignes de poulet frit (교촌치킨, 굽네치킨, 노랑통닭) sont une option simple et sans surprise.",
+  "Le café ne manque pas : la chaîne 컴포즈커피 est une halte pratique entre deux visites.",
+  "Gardez un parapluie dans votre sac pendant l'été, car les pluies y sont abondantes et souvent concentrées sur quelques semaines.",
+  "Au moment de payer, vérifiez les prix affichés, surtout dans les restaurants de poisson, où la carte peut varier selon la saison et la pêche du jour."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies de juillet et août sans prévoir de plan B pour les sorties en extérieur, les sommets et les parcs étant alors moins agréables.",
+  "Monter aux sommets en milieu de journée estival, à des températures moyennes dépassant 28 °C en juillet et août.",
+  "Se fier uniquement à la carte en français ou en anglais : beaucoup de noms de lieux et de restaurants ne sont lisibles qu'en coréen.",
+  "Vouloir tout voir en une journée : les parcs et les sommets se méritent un peu de temps, surtout si l'on veut s'arrêter pour manger.",
+  "Oublier que les restaurants de poisson cru et les enseignes de poulet frit se côtoient : bien repérer le type d'établissement avant d'entrer évite les malentendus."
+ ],
+ "quand_partir": "Le printemps (avril et mai, avec des maxima de 17,7 °C à 23,1 °C et des pluies modérées) et l'automne (octobre, avec 19,4 °C et 69 mm de pluie) offrent les conditions les plus agréables pour marcher et profiter des parcs. L'hiver est sec mais froid, avec des maxima autour de 3 °C en janvier, tandis que juillet et août sont chauds et très arrosés, avec plus de 250 mm de pluie chacun.",
+ "un_jour": [
+  "Commencez la matinée au zoo 애니멀스토리, puis prenez un moment au parc 삼풍대공원 ou au 버찌공원 pour vous reposer.",
+  "Déjeunez d'un bouillon à la 함안가마솥국밥 ou d'un plat à la 돈비 (돈가스, 비빔밥).",
+  "Dans l'après-midi, faites une balade vers le 시루봉 ou le 화개산 et profitez de la vue depuis le sommet.",
+  "Terminez la journée par une pause au 중앙공원 ou au 풀내음 공원, avant de dîner dans un restaurant de poisson cru de votre choix parmi la liste des 횟집."
+ ],
+ "trois_jours": [
+  "jour 1 : Matinée au zoo 애니멀스토리, puis visite des parcs 삼계근린공원 et 중리체육공원. Dîner de poulet frit dans l'une des enseignes citées, par exemple 교촌치킨 ou 굽네치킨.",
+  "jour 2 : Montée au 시루봉 le matin, puis descente vers le 안산 et le 화개산 selon votre forme. Déjeuner à la 돈비 et après-midi au 중앙공원 et au 삼풍대공원.",
+  "jour 3 : Tour des petits parcs de quartier (제59호, 제61호 ou 제63호 어린이공원), puis pause café au 컴포즈커피. Dernier repas dans un restaurant de poisson cru, par exemple 통영횟집 ou 독도횟집."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux qui aiment les balades simples, les parcs et les petits sommets, et qui apprécient de manger local sans chercher le grand luxe.",
+ "date": "2026-12-09T10:23:32Z",
+ "modele": "claude-haiku-5-5"
+}

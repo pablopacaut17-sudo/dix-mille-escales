@@ -1,0 +1,42 @@
+{
+ "accroche": "LOHAS Park réunit huit gratte-ciel résidentiels de 200 à 215 mètres, ouverts entre 2009 et 2012, au bord d'un paysage de parcs, de sommets, de baies et de vestiges. Venez pour alterner vie de quartier et balades en hauteur ou au bord de la mer.",
+ "pourquoi": [
+  "Le complexe est l'un des plus grands ensembles résidentiels de Hong Kong, et ses huit immeubles offrent un aperçu concret de la vie dans une ville verticale.",
+  "La liste des sommets est longue, de Tin Ha Shan à Sha Kiu Shan en passant par Devil's Peak et Mau Wu Shan, ce qui permet de varier les marches.",
+  "Les baies sont nombreuses, de Silverstrand à Pan Long Wan, en passant par Chiu Keng Wan et Tiu Keng Wan.",
+  "Les vestiges donnent une autre lecture du territoire : bastion en ruines à Devil's Peak, ancienne station de douane à Fat Tong Chau, inscriptions rupestres à Joss House Bay et à Lung Ha Wan.",
+  "La cuisine proposée est variée, entre restauration cantonaise, régionale, française et méditerranéenne, et les prix sont en moyenne un peu inférieurs à ceux de la France (indice 0,925)."
+ ],
+ "conseils": [
+  "Organisez vos journées par zone (parcs, sommets, baies, ruines) plutôt que de passer d'un lieu à l'autre au hasard.",
+  "Notez les noms en chinois et en anglais : la plupart des lieux sont indiqués sous les deux formes, ce qui facilite les repérages.",
+  "Pour les sommets, emportez de l'eau et des chaussures adaptées, surtout en saison humide.",
+  "Après une marche, Silverstrand et Tiu Keng Wan sont de bons endroits pour une pause au bord de l'eau.",
+  "Pour un repas rapide, Tsui Wah Restaurant, Shing Kee Store et Milk Cafe figurent parmi les adresses de la liste.",
+  "Pour un déjeuner plus posé, Picnic Casual Eatery et Bistro La Baie proposent une cuisine méditerranéenne et française.",
+  "Aux belvédères de Tai Hang Tun, prenez le temps de vous arrêter : plusieurs points de vue y sont signalés.",
+  "Le quartier étant avant tout résidentiel, gardez un ton discret dans les ensembles d'habitation et sur les abords des immeubles.",
+  "Les horaires d'ouverture des parcs et des sites ne figurent pas dans nos informations : vérifiez-les avant de partir."
+ ],
+ "a_eviter": [
+  "Partir en plein été sans prévoir la pluie : de juin à septembre, on compte entre 22 et 28 jours de pluie par mois.",
+  "Sous-estimer les sommets : une grande partie des lieux à voir sont des sommets, donc des marches en altitude.",
+  "Compter sur la liste de restaurants sans vérifier leur présence sur place, faute d'adresses ou d'horaires dans nos données.",
+  "Traiter les sites historiques comme des monuments entretenus : ruines, inscriptions rupestres et vestiges sont bruts et demandent de la prudence."
+ ],
+ "quand_partir": "Les mois les plus secs sont décembre, janvier et février, avec moins de 60 mm de pluie mensuelle et des maximales entre 19 et 23 °C. De juin à septembre, les maximales dépassent 29 °C et les précipitations atteignent 294 à 358 mm par mois, c'est la période la plus humide. Octobre et novembre offrent un bon compromis, avec des maximales entre 25 et 28 °C.",
+ "un_jour": [
+  "Matin : Po Hong Park, puis Hang Hau Man Kuk Lane Park, pour une première approche du quartier par ses espaces verts.",
+  "Midi : déjeuner à Picnic Casual Eatery ou Bistro La Baie.",
+  "Après-midi : montée vers Tin Ha Shan ou Sha Kiu Shan, selon votre niveau de marche.",
+  "Fin de journée : détour par Silverstrand ou Tiu Keng Wan pour terminer au bord de l'eau."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et quartier. Po Hong Park, Hang Hau Man Kuk Lane Park, Hong Kong Velodrome Park et Tseung Lam Highway Garden, puis dîner au Tsui Wah Restaurant.",
+  "Jour 2 : sommets. Tin Ha Shan, Devil's Peak, Sheung Yeung Shan et Mau Wu Shan, avec un arrêt au belvédère de Tai Hang Tun.",
+  "Jour 3 : côte et vestiges. Silverstrand, Pan Long Wan et Chiu Keng Wan, les inscriptions rupestres de Joss House Bay, puis le site de l'ancienne station de douane de Fat Tong Chau, avec un dîner à The Alchemist Cafe Bistro."
+ ],
+ "pour_qui": "Le randonneur curieux d'architecture résidentielle verticale et de vestiges, qui préfère les sommets et les baies aux rues commerçantes.",
+ "date": "2026-12-09T12:29:44Z",
+ "modele": "claude-haiku-5-5"
+}

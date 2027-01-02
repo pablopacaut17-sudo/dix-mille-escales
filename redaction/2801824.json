@@ -1,0 +1,42 @@
+{
+ "accroche": "Blauwput, ville belge d'environ 30 000 habitants, se découvre à pied, entre quelques musées, une église et une vie de cafés et de restaurants très diversifiée. Ces conseils s'appuient uniquement sur les lieux recensés, sans promettre ce que nous ne pouvons pas vérifier.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 30 000 habitants, où l'on peut circuler sans longs trajets.",
+  "Une offre muséale variée, du musée scout et guide au Museum voor Dierkunde, en passant par le M-Museum et Parcum.",
+  "Une scène de restauration très diversifiée : cuisines japonaise, vietnamienne, chinoise, indienne, mexicaine et belge.",
+  "Une halte patrimoniale avec la Sint-Pieterskerk, à intégrer à une journée de visites.",
+  "Des pauses gourmandes bien identifiées, du chocolat chez CHOCOlatte à la glace chez Tante Maris."
+ ],
+ "conseils": [
+  "Les cinq lieux de visite se prêtent bien à un programme resserré : alternez musées et pauses pour garder un bon rythme.",
+  "Les horaires, tarifs et jours d'ouverture ne figurent pas dans nos informations : vérifiez-les avant de vous déplacer.",
+  "Pour un café du matin, plusieurs adresses sont possibles : Koffie en Staal, Madmum, Koffie Onan, Elisa ou le Wereldcafé.COOP.",
+  "Pour goûter à la cuisine belge, Domus et Den Dreef sont des options, la seconde étant plutôt orientée friture et frites.",
+  "Lunch Garden propose une cuisine régionale, à privilégier si vous voulez manger local sans vous éloigner du centre de votre programme.",
+  "Les amateurs de cuisine asiatique ont le choix entre Asian Bowl, Samourai, Mama Wong et Wabi Sabi.",
+  "Pour un repas léger ou sur le pouce, Foodmaker propose des salades, et Burger King des burgers.",
+  "Les amateurs de viande trouveront des grillades chez Resto Ribs, et des plats mexicains chez El Sombrero."
+ ],
+ "a_eviter": [
+  "Organiser votre journée sans avoir confirmé les horaires des musées et de l'église, faute de ces informations dans nos données.",
+  "Limiter vos repas aux enseignes de restauration rapide alors que la ville compte de nombreux restaurants et cafés.",
+  "Négliger les pauses café, qui font partie de la vie locale recensée et permettent de ponctuer la visite.",
+  "Supposer qu'une réservation est inutile : vérifiez-le auprès de chaque restaurant avant de vous présenter."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent pas de normales climatiques pour Blauwput, et nous ne pouvons donc pas recommander une saison en nous appuyant sur des données vérifiées. Consultez les normales de la station météo la plus proche avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : prenez un café chez Koffie en Staal ou Madmum.",
+  "Late morning : visitez le M-Museum ou le Museum voor Dierkunde.",
+  "Midi : déjeunez chez Lunch Garden pour une cuisine régionale, ou chez Domus pour la cuisine belge.",
+  "Après-midi : rendez-vous à la Sint-Pieterskerk, puis au Scouts- en Gidsenmuseum.",
+  "Fin de journée : terminez par un chocolat chez CHOCOlatte ou une glace chez Tante Maris."
+ ],
+ "trois_jours": [
+  "jour 1 : consacrez la journée aux musées, avec le M-Museum, Parcum et le Museum voor Dierkunde, en ménageant des pauses café chez Koffie Onan ou Elisa.",
+  "jour 2 : visitez le Scouts- en Gidsenmuseum et la Sint-Pieterskerk, puis prenez le temps d'un café au Wereldcafé.COOP ou chez Madmum.",
+  "jour 3 : composez vos repas à travers la ville, entre Asian Bowl, Samourai, Mama Wong, Wabi Sabi, Food with Varinder, El Sombrero et Resto Ribs."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie locale et de cuisines variées, qui aime flâner entre musées, cafés et restaurants dans une ville de taille moyenne.",
+ "date": "2026-12-18T22:06:47Z",
+ "modele": "claude-haiku-5-5"
+}

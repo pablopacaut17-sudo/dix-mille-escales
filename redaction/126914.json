@@ -1,0 +1,43 @@
+{
+ "accroche": "Dans le golfe Persique, l'île de Kich est une zone de libre-échange où l'on flâne entre centres commerciaux, parcs et cafés, avec une histoire qui remonte à Néarque et à Alexandre le Grand. Ses jardins, sa mer et ses restaurants donnent au séjour un rythme plus détendu que dans le reste de l'Iran.",
+ "pourquoi": [
+  "Une histoire ancienne, des premiers récits de Néarque au IVe siècle av. J.-C. aux vestiges de la ville de Harireh, témoin de la prospérité commerciale de l'île à l'époque achéménide.",
+  "Une île qui applique les lois de la République islamique avec plus de souplesse qu'ailleurs en Iran, même si l'alcool y reste interdit.",
+  "Une vie de jardins et de parcs, nombreux dans les lieux recensés, qui permet de marcher à l'ombre et de profiter du bord de mer.",
+  "Une cuisine variée, des restaurants de fruits de mer aux cafés persans proposant un petit-déjeuner, en passant par les kebabs et les burgers.",
+  "Le statut de zone de libre-échange, avec plusieurs centres commerciaux et boutiques, qui fait de l'île une destination d'achats."
+ ],
+ "conseils": [
+  "Privilégiez la saison fraîche : les maxima dépassent 31 °C de mai à octobre, alors que l'hiver et le printemps restent nettement plus doux.",
+  "Gardez en tête que l'alcool reste illégal sur l'île, même si les règles y sont appliquées avec plus de souplesse.",
+  "Prévoyez un budget en conséquence : l'indice de prix fourni est de 4,6 par rapport à la France, il vaut mieux comparer avant d'acheter.",
+  "Les parcs et jardins se parcourent plus agréablement tôt le matin ou en fin de journée, quand la chaleur tombe.",
+  "Profitez du statut de zone de libre-échange pour comparer les boutiques et les centres commerciaux avant de faire vos achats.",
+  "Pour un déjeuner de fruits de mer, le restaurant Khæchang (رستوران خرچنگ) est indiqué dans les adresses recensées ; pour un petit-déjeuner, le café-restaurant Shirin Polo (کافه رستوران شیرین پلو) propose un menu persan.",
+  "Si l'histoire vous intéresse, les vestiges de la ville de Harireh rappellent l'époque où Kich était un producteur de perles et un centre commercial notable.",
+  "Respectez les usages locales : la population autochtone est arabe, sunnite et chiite, et une minorité chrétienne vit aussi sur l'île.",
+  "Pour le téléphérique Mika (تله کابین میکا) et le parc de ski sur câble (پارک کیبل اسکی), renseignez-vous sur place, les horaires ne figurent pas dans les faits recensés."
+ ],
+ "a_eviter": [
+  "Venir au cœur de l'été, car en juillet et août les maxima atteignent 34 à 35 °C, ce qui rend les visites en extérieur très éprouvantes.",
+  "Chercher de l'alcool sur l'île : il reste illégal, malgré une application plus souple des lois que dans le reste du pays.",
+  "Présumer que la zone de libre-échange garantit des prix bas, car l'indice de prix fourni est de 4,6 par rapport à la France.",
+  "Oublier la saison des pluies : novembre (28 mm), décembre (34 mm) et janvier (27 mm) sont les mois les plus arrosés.",
+  "Réduire Kich à une station balnéaire : son histoire et sa population locale donnent à l'île une profondeur qui dépasse le tourisme de loisirs."
+ ],
+ "quand_partir": "Les normales climatiques montrent des maxima de 21 à 24 °C de décembre à février, puis de 24 à 27 °C en mars et avril, avec des pluies modérées. De mai à octobre, les températures dépassent 31 °C, avec des maxima de 34 à 35 °C en juillet et août. Le printemps, de mars à avril, offre donc le meilleur compromis entre douceur et faibles précipitations.",
+ "un_jour": [
+  "Le matin, promenade dans le jardin Ferdows (باغ فردوس) ou le jardin Mehd Gol (بوستان مهد گل), à l'heure où la chaleur reste supportable.",
+  "Déjeuner au restaurant de fruits de mer Khæchang (رستوران خرچنگ).",
+  "L'après-midi, visite de la galerie Zhian (گالری ژیان), puis du parc de la Statue (پارک مجسمه).",
+  "En fin de journée, balade au parc côtier du pêcheur (پارک ساحلی مرد ماهیگیر), avant un dîner au café-restaurant côtier Ci Wan (کافه رستوران ساحلی سی وان)."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte des jardins et du centre, avec le jardin Dibā (باغچه دیبا), le jardin Azar Abadegan (باغ آذر آبادگان) et le parc des Martyrs anonymes (بوستان شهدای گمنام), puis un dîner au restaurant Pamadour (پامادور).",
+  "Jour 2 : journée d'attractions avec le téléphérique Mika (تله کابین میکا), le parc de ski sur câble (پارک کیبل اسکی), le parc de la Cascade (پارک آبشار) et la tour Eiffel (برج ایفل), à compléter par un déjeuner à l'Anna café-restaurant (کافه رستوران آنا), réputé pour son fish and chips.",
+  "Jour 3 : histoire et shopping, avec une visite des vestiges de la ville de Harireh, puis du château Kish Elite (کیش الیت), et une fin de séjour dans les centres commerciaux de l'île, profitant de la zone de libre-échange."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire et de culture locale, qui aime flâner dans les jardins, goûter une cuisine variée et comparer les boutiques en zone franche, plutôt que le vacancier en quête d'un séjour balnéaire purement reposant.",
+ "date": "2026-12-09T15:23:01Z",
+ "modele": "claude-haiku-5-5"
+}

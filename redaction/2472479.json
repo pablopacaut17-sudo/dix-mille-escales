@@ -1,0 +1,42 @@
+{
+ "accroche": "Ben Arous est une ville tunisienne d'environ 88 000 habitants, où les jardins et parcs occupent une place notable. Ce guide s'appuie sur une liste de lieux et d'adresses sans horaires ni tarifs, qu'il faudra donc vérifier sur place.",
+ "pourquoi": [
+  "Une dizaine d'espaces verts, entre jardins et parcs, permettent de passer plusieurs moments agréables dans la journée.",
+  "Le Parc Al Muntazah, le Parc du Martyr Lieutenant Maher Kabsi et le Jardin d'El Yasminette figurent parmi les espaces les plus identifiés.",
+  "Les cafés sont nombreux, de Café Zénith à Tiki Taka, ce qui rend les pauses faciles entre deux visites.",
+  "La cuisine proposée est variée : régionale, pizza, fruits de mer, grillades, kebab ou cuisine indienne.",
+  "Ben Arous convient à qui souhaite découvrir une ville tunisienne sans suivre un itinéraire touristique balisé."
+ ],
+ "conseils": [
+  "Les adresses précises et les horaires ne figurent pas dans les données : renseignez-vous sur place avant de vous déplacer.",
+  "Il existe une enseigne Route 66 à Ben Arous et une autre à Megrine : vérifiez laquelle se trouve sur votre itinéraire.",
+  "Pour un repas régional, Restaurent Amir, Vente épices et Resto Chemi sont listés.",
+  "Pour les fruits de mer, GUSTO DEL MARE est référencé ; pour les grillades, Route 66 l'est aussi.",
+  "Pour une pause café, Café Hamdi, Rayan, Frontière ou Café Zénith sont dans la liste.",
+  "Plusieurs lieux portent des noms en arabe : notez les deux graphies pour mieux les repérer.",
+  "Les prix ne sont pas indiqués : demandez-les avant de commander.",
+  "Les parcs ont des noms parfois proches (Parc Al Muntazah, Parc Sidi Rézig, petit parc) : précisez bien le nom en demandant votre chemin."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires fixes sans les avoir vérifiés, faute de données à ce sujet.",
+  "Confondre les deux enseignes Route 66 de Ben Arous et de Megrine.",
+  "Se fier uniquement à cette liste pour choisir un lieu, car elle ne décrit pas les établissements.",
+  "Commander sans demander le prix au préalable."
+ ],
+ "quand_partir": "Aucune normale climatique n'a été fournie, donc ce guide ne peut pas recommander une saison précise. Consultez des prévisions récentes avant le départ et adaptez vos visites en plein air, comme les parcs et jardins, à la météo du moment.",
+ "un_jour": [
+  "Matin : promenade au Parc Al Muntazah.",
+  "Midi : déjeuner au Restaurent Amir, cuisine régionale.",
+  "Après-midi : visite du Parc du Martyr Lieutenant Maher Kabsi.",
+  "Fin d'après-midi : détente au Jardin d'El Yasminette.",
+  "Pause : café à Café Hamdi ou au Café Zénith."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Parc Al Muntazah, déjeuner à Vente épices, après-midi au Jardin d'El Yasminette, pause au Café Zénith.",
+  "jour 2 : visite du Parc du Martyr Lieutenant Maher Kabsi et du park Sidi Rézig, déjeuner à Resto Chemi, fin de journée au Café Hamdi.",
+  "jour 3 : promenade dans la rue 11049 et au Jardin de la Jardin (الجردة), dîner au GUSTO DEL MARE pour les fruits de mer, dernière pause à Tiki Taka."
+ ],
+ "pour_qui": "Un voyageur curieux qui aime flâner dans les jardins, goûter la cuisine locale et accepte de vérifier horaires et adresses sur place.",
+ "date": "2026-12-18T20:47:13Z",
+ "modele": "claude-haiku-5-5"
+}

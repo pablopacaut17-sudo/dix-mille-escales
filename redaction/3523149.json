@@ -1,0 +1,41 @@
+{
+ "accroche": "Miramar est une ville mexicaine d'environ 118 000 habitants, où l'on circule surtout entre parcs, monuments et cafés universitaires. Son rythme est celui d'une ville de taille moyenne, loin des circuits touristiques habituels.",
+ "pourquoi": [
+  "Le réseau de parcs est dense : le Parque Lineal Monte Alto, le Parque Banderas, le Parque Vilas Nautico et le Parque Los Mangos offrent des promenades variées au fil de la journée.",
+  "Le Barquito, monument de la ville, est un point de repère simple pour commencer une visite à pied.",
+  "Les cafés et restaurants locaux, comme Perolles 77 ou le Comedor \"Del Angel\", permettent de manger en dehors des circuits touristiques.",
+  "Le niveau des prix y est d'environ 0,70 fois celui de la France, selon les données disponibles, ce qui rend les repas et les sorties accessibles.",
+  "Le Mémorial du Borrego Salvaje, sur le campus de Tampico du Tec de Monterrey, et le café Degas qui s'y trouve donnent un aperçu de la vie universitaire locale."
+ ],
+ "conseils": [
+  "Prévoyez de sortir tôt le matin ou en fin de journée : d'avril à septembre, les températures maximales dépassent couramment 30 °C.",
+  "Gardez un parapluie ou une veste légère à portée de main entre juin et octobre, périodes où les pluies sont les plus abondantes.",
+  "Le Parque Lineal Monte Alto, qui apparaît plusieurs fois dans les données, est un bon endroit pour une longue promenade ; il peut être combiné avec la Cancha de Monte Alto voisine.",
+  "Pour une pause déjeuner, Mangos et Perolles 77 font partie des adresses citées dans les données ; vérifiez sur place leurs horaires, qui ne sont pas indiqués ici.",
+  "Le café Degas se trouve sur le campus de Tampico du Tec de Monterrey : mieux vaut vérifier à l'avance les conditions d'accès à un campus universitaire.",
+  "Les parcs se visitent facilement à pied ou en taxi entre eux, mais renseignez-vous localement sur les trajets, dont les durées ne sont pas précisées ici.",
+  "Le Campo \"El Arenoso\" et le Campo de futbol sont des espaces ouverts : c'est un bon endroit pour observer la vie quotidienne des habitants en fin de journée.",
+  "Emportez de l'argent liquide pour les petites dépenses, les cafés et les restaurants de quartier ne sont pas toujours équipés pour les cartes (conseil général, à vérifier sur place)."
+ ],
+ "a_eviter": [
+  "Visiter la ville en plein après-midi d'été : les maximales de juin à août atteignent environ 31 à 32,5 °C, et les parcs sont plus agréables tôt le matin.",
+  "Partir sans protection contre la pluie en septembre, mois le plus arrosé avec environ 213 mm de précipitations.",
+  "Considérer Miramar comme une destination purement touristique : les lieux cités sont surtout des parcs, des monuments et des adresses locales, sans grand circuit organisé.",
+  "Compter sur des horaires sans les vérifier : les données ne contiennent aucune information sur l'ouverture des lieux."
+ ],
+ "quand_partir": "Les mois les plus agréables vont de novembre à avril, avec des maximales entre 23 et 28 °C environ et des pluies limitées, notamment en décembre et janvier (21 et 29 mm). De juin à octobre, la chaleur et les pluies sont nettement plus marquées, avec un pic en septembre (213 mm).",
+ "un_jour": [
+  "Matin : commencez par le Barquito, puis rejoignez à pied le Parque Lineal Monte Alto pour une promenade tranquille.",
+  "Fin de matinée : poursuivez vers la Cancha de Monte Alto, puis le Parque Vilas Nautico.",
+  "Déjeuner : prenez une pause à Mangos ou au Comedor \"Del Angel\".",
+  "Après-midi : découvrez le Parque Banderas et le Campo \"El Arenoso\", avant de finir au Mémorial du Borrego Salvaje sur le campus de Tampico."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du centre autour du Barquito et de la Plaza de la UMF 16, puis déjeuner à Perolles 77.",
+  "Jour 2 : journée dans les parcs, du Parque Lineal Monte Alto au Parque Banderas, avec une pause au Parque Los Mangos ; dîner au Comedor \"Del Angel\".",
+  "Jour 3 : visite des espaces plus verts comme le Vivero de la Retama, le Tamul et l'Area Verde Garza Blanca, puis pause café au Degas sur le campus de Tampico."
+ ],
+ "pour_qui": "Ce sera surtout le voyageur curieux de la vie quotidienne mexicaine, qui aime les promenades dans les parcs, les petites adresses locales et les découvertes sans programme serré.",
+ "date": "2026-12-19T03:46:32Z",
+ "modele": "claude-haiku-5-5"
+}

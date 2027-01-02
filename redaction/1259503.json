@@ -1,0 +1,42 @@
+{
+ "accroche": "Pithoragarh est une ville de taille modeste, peuplée d'environ 47 500 habitants, où l'on vient surtout pour ses sommets et ses espaces verts. Ses monuments et ses cafés se découvrent à un rythme tranquille, loin des grands circuits.",
+ "pourquoi": [
+  "Les sommets qui entourent la ville, comme Chandak, Udaipur Danda et Kapileshwar Mandir, offrent des points de vue et une bonne occasion de marcher.",
+  "Le monument Holy Cross donne une étape facile à intégrer dans une journée de visite.",
+  "Le school park permet une pause calme au milieu de la ville.",
+  "Avec moins de 50 000 habitants, la ville se parcourt à pied et laisse le temps de s'attarder.",
+  "Les deux adresses de restauration proposent des cuisines variées, de l'indienne aux burgers en passant par la chinoise et la pizza."
+ ],
+ "conseils": [
+  "Organisez vos ascensions tôt dans la journée, puis redescendez avant la fin d'après-midi pour éviter de vous retrouver en difficulté sur les pentes.",
+  "Prévoyez de l'eau et des en-cas avant de partir vers les sommets, car il n'est pas certain de trouver de quoi vous ravitailler en chemin.",
+  "Chandak, Udaipur Danda et Kapileshwar Mandir se visitent facilement dans la même journée si vous gardez un rythme raisonnable.",
+  "Pour Holy Cross et le school park, un passage en début ou en fin de journée permet de profiter de la lumière sans trop de monde.",
+  "Daju Meals est une bonne option si votre groupe a des goûts différents, puisque le menu couvre plusieurs cuisines.",
+  "Maggi Point, Cafe & Restaurant se prête à une pause entre deux visites, dans un cadre simple.",
+  "Gardez des vêtements adaptés à la marche et à des variations de température, en particulier si vous passez du fond de vallée aux sommets.",
+  "Demandez votre chemin sur place plutôt que de vous fier uniquement à une carte, surtout pour rejoindre les sommets."
+ ],
+ "a_eviter": [
+  "Entreprendre les ascensions en milieu de journée, quand la chaleur et la fatigue s'accumulent.",
+  "Partir sans eau ni provisions, en comptant sur des points de ravitaillement qui ne sont pas garantis.",
+  "Vouloir enchaîner trop de sommets en une seule journée, au risque de finir épuisé.",
+  "Consacrer toute votre visite aux sommets en oubliant les lieux plus paisibles de la ville, comme le school park."
+ ],
+ "quand_partir": "Les données climatiques ne figurent pas dans les faits disponibles, je ne peux donc pas recommander une saison précise en m'appuyant sur des normales. Avant de fixer vos dates, consultez des sources météo fiables pour la période envisagée, en particulier si vous prévoyez des ascensions.",
+ "un_jour": [
+  "Matinée : montée vers Kapileshwar Mandir, en commençant tôt pour profiter de la fraîcheur.",
+  "Milieu de matinée : retour en ville et visite de Holy Cross.",
+  "Mi-journée : déjeuner à Daju Meals, qui propose plusieurs cuisines.",
+  "Après-midi : détente au school park.",
+  "Fin d'après-midi : si vous êtes en forme, montée vers Chandak ou Udaipur Danda pour un dernier point de vue, puis dîner à Maggi Point, Cafe & Restaurant."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte de la ville, avec Holy Cross le matin, puis le school park l'après-midi, et un dîner à Maggi Point, Cafe & Restaurant.",
+  "Jour 2 : ascension de Chandak tôt le matin, retour en ville pour déjeuner à Daju Meals, puis repos l'après-midi.",
+  "Jour 3 : montée vers Kapileshwar Mandir ou Udaipur Danda selon votre énergie, en gardant le temps de redescendre avant la nuit."
+ ],
+ "pour_qui": "Ce lieu conviendra surtout aux voyageurs curieux qui aiment marcher, prendre de la hauteur et découvrir une petite ville sans programme trop chargé.",
+ "date": "2026-12-18T21:25:18Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,35 @@
+{
+ "accroche": "Kerkrade est une ville des Pays-Bas d'un peu moins de 50 000 habitants. Les faits vérifiés disponibles ne décrivent pas ses lieux, mais ils suffisent à situer une ville de taille modeste, à l'échelle humaine.",
+ "pourquoi": [
+  "Sa population, un peu moins de 50 000 habitants, en fait une ville à taille humaine, facile à parcourir à pied.",
+  "Elle se trouve aux Pays-Bas, ce qui permet de l'intégrer à un itinéraire plus large dans le pays.",
+  "Elle convient à qui préfère préparer sa visite lui-même plutôt que suivre un parcours tout tracé."
+ ],
+ "conseils": [
+  "Les faits dont nous disposons ne mentionnent aucun lieu précis : commencez par demander une liste à l'office de tourisme local.",
+  "Vérifiez directement auprès des gestionnaires les horaires d'ouverture de tout lieu qui vous intéresse, car aucun horaire n'est connu ici.",
+  "Renseignez-vous sur les tarifs avant de partir, car aucun prix n'est indiqué dans les données disponibles.",
+  "Consultez une carte à jour ou une application de navigation pour repérer les distances entre vos points d'intérêt.",
+  "Prévoyez de vérifier les moyens de transport sur place, en consultant les horaires officiels plutôt que des informations anciennes.",
+  "Gardez une marge dans votre programme pour pouvoir ajuster vos visites selon ce que vous découvrirez sur place."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture des lieux visés.",
+  "Construire un itinéraire serré sur la seule foi d'informations non confirmées.",
+  "Négliger de consulter une source locale officielle avant le départ."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune donnée climatique, donc aucune normale saisonnière ne peut être citée ici. Consultez un service météorologique officiel pour les mois qui vous intéressent avant de fixer vos dates.",
+ "un_jour": [
+  "Étape 1 : se renseigner à l'office de tourisme sur les lieux ouverts à la visite.",
+  "Étape 2 : établir une liste personnelle de ce qui vous intéresse le plus.",
+  "Étape 3 : vérifier les horaires et les accès de chaque lieu avant de partir."
+ ],
+ "trois_jours": [
+  "jour 1 : se renseigner auprès de l'office de tourisme et choisir les lieux à visiter.",
+  "jour 2 : parcourir à pied le centre et les lieux retenus, en vérifiant les horaires sur place.",
+  "jour 3 : réserver une marge pour les imprévus et pour revisiter ce qui vous a le plus plu."
+ ],
+ "pour_qui": "Le voyageur autonome, qui aime préparer sa visite et découvrir une ville de taille modeste à son rythme.",
+ "date": "2026-12-18T21:21:53Z",
+ "modele": "claude-haiku-5-5"
+}

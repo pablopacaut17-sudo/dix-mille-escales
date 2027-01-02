@@ -1,0 +1,42 @@
+{
+ "accroche": "Los Patios, commune de Colombie d'environ 58 000 habitants, se découvre à pied entre parcs, belvédère et mémorial. Les faits disponibles décrivent surtout une ville de places et de parcs, à parcourir sans programme trop serré.",
+ "pourquoi": [
+  "Les parcs se succèdent dans la ville, du Parque San Isidro au Parque Villa Verde, ce qui permet de marcher d'un espace vert à l'autre.",
+  "La Trocha a la Palmita offre un belvédère pour embrasser la ville d'un coup d'œil.",
+  "Les ruines de l'ancienne ligne sud du chemin de fer rappellent l'histoire ferroviaire de la région.",
+  "Le Cerro de la Cruz, lieu de mémoire, donne une dimension plus recueillie à la visite.",
+  "Les restaurants proposent une palette variée, de la cuisine régionale à la cuisine chinoise, en passant par les grillades."
+ ],
+ "conseils": [
+  "Commencez par le Parque San Isidro, le plus cité dans les lieux à voir, pour prendre vos repères au centre.",
+  "Le Parque Principal San Juan Evangelista se prête bien à une pause entre deux visites.",
+  "Pour vous déplacer, repérez le paradero de busetas : c'est le point de départ des buses locales.",
+  "Montez à la Trocha a la Palmita pour la vue, plutôt qu'en fin de journée si vous craignez l'obscurité.",
+  "Le Cementerio Jardines de La Esperanza et le Parque Cementerio Jardines de San José se visitent avec le recueillement qu'exigent les cimetières.",
+  "Pour dîner, La Vaca Ebria est un pub, tandis que Mr. Badillo est un bar : choisissez selon l'ambiance recherchée.",
+  "Les faits ne donnent ni horaires ni prix : vérifiez-les sur place avant de vous déplacer.",
+  "Certains noms de parcs apparaissent de façon générique dans les données ; demandez l'adresse exacte sur place pour éviter de vous tromper."
+ ],
+ "a_eviter": [
+  "Se fier à une liste d'adresses sans les vérifier : plusieurs établissements sont signalés en double dans les données.",
+  "Confondre les parcs au nom générique « Parque » ou « Park » : précisez toujours le nom du lieu auprès de votre interlocuteur.",
+  "Aborder le Cerro de la Cruz ou les cimetières comme de simples curiosités touristiques : ce sont des lieux de mémoire et de recueillement.",
+  "Planifier une journée entière sans marge : les horaires ne figurant pas dans les faits, prévoyez des alternatives."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Los Patios, je ne peux donc pas recommander une saison précise. Consultez un service météorologique officiel avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : promenade au Parque San Isidro, puis au Parque Principal San Juan Evangelista.",
+  "Milieu de matinée : découverte du Parque Villa Verde et du Parque de la virgen.",
+  "Midi : déjeuner au Restaurante Evangelico ou chez El Maná, pour la cuisine locale.",
+  "Après-midi : visite des ruines de l'ancienne ligne sud du chemin de fer.",
+  "Fin de journée : montée au Cerro de la Cruz, puis retour vers le paradero de busetas."
+ ],
+ "trois_jours": [
+  "Jour 1 : prise de repères autour du Parque San Isidro, du Parque Principal San Juan Evangelista et du Parque San Antonio de Padua, avec un dîner à La Vaca Ebria.",
+  "Jour 2 : Trocha a la Palmita pour le belvédère, puis les ruines de l'ancienne ligne sud du chemin de fer, et le déjeuner au Restaurant Tertulia.",
+  "Jour 3 : visite du Cerro de la Cruz et des cimetières Jardines de La Esperanza et Jardines de San José, avant de finir sur la plaza de eventos San Martín."
+ ],
+ "pour_qui": "Ce séjour convient aux voyageurs curieux qui aiment marcher, découvrir des parcs et des lieux de mémoire, et goûter une cuisine locale sans attendre de grandes infrastructures touristiques.",
+ "date": "2026-12-18T21:10:19Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,39 @@
+{
+ "accroche": "Chamrān est une ville iranienne d'environ 33 500 habitants, où la vie se concentre autour de ses trois parcs et de quelques adresses où manger. Les étés y sont brûlants, et le printemps est la saison la plus agréable pour flâner.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 33 500 habitants, qui se parcourt sans programme serré.",
+  "Trois parcs à découvrir : پارک ارم, پارک ولایت et پارک شورا, pour une pause à l'ombre ou une balade en plein air.",
+  "Quatre adresses pour se restaurer : رستوران اندیشه, رستوران ارم, رستوران خیام et رستوران و بیرون بر ریحون.",
+  "Un rythme de séjour simple, où l'on alterne promenades dans les parcs et repas sur place ou à emporter."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en persan : notez-les dans leur graphie d'origine pour pouvoir les montrer ou les demander sur place.",
+  "Les horaires d'ouverture des parcs et des restaurants ne figurent pas dans nos sources : vérifiez-les auprès de sources locales récentes avant de vous déplacer.",
+  "En été, sortez tôt le matin ou en fin de journée, car les températures maximales dépassent 40 °C de mai à septembre.",
+  "Emportez une bouteille d'eau et un chapeau si vous marchez entre les parcs en journée.",
+  "Le nom رستوران و بیرون بر ریحون indique une formule à emporter : c'est une option pratique si vous souhaitez pique-niquer dans un parc.",
+  "Demandez sur place les adresses exactes des restaurants, car nos sources ne les précisent pas.",
+  "De décembre à février, les températures sont douces mais la pluie est plus fréquente : prévoyez une veste imperméable légère."
+ ],
+ "a_eviter": [
+  "Visiter en plein été : entre juin et août, les températures maximales moyennes atteignent 44 à 46 °C.",
+  "Prévoir un programme chargé de visites : seuls trois parcs et quatre restaurants sont recensés dans nos sources.",
+  "Partir sans vérifier les horaires des parcs et des restaurants, qui ne sont pas indiqués ici.",
+  "Négliger la pluie de novembre à janvier, avec environ 36 à 39 mm par mois."
+ ],
+ "quand_partir": "Le printemps, de mars à avril, offre les conditions les plus douces : 26,6 °C de maximale moyenne en mars, puis 32,3 °C en avril, pour 16 à 18 mm de pluie par mois. Novembre reste envisageable en fin de saison, avec 26,2 °C, mais les pluies reviennent (36 mm). De mai à septembre, les maximales dépassent 39 °C et atteignent 46,2 °C en juillet.",
+ "un_jour": [
+  "Commencer par le parc ارم (پارک ارم) pour une première balade.",
+  "Rejoindre le parc ولایت (پارک ولایت), puis le parc شورا (پارک شورا), qui complètent la découverte des trois espaces verts de la ville.",
+  "Déjeuner au رستوران ارم ou au رستوران اندیشه.",
+  "Dîner au رستوران خیام, ou emporter un repas du رستوران و بیرون بر ریحون pour le manger dans un parc."
+ ],
+ "trois_jours": [
+  "Jour 1 : découverte du parc ارم (پارک ارم), puis repas au رستوران اندیشه (رستوران اندیشه) et temps libre pour flâner.",
+  "Jour 2 : visite du parc ولایت (پارک ولایت), suivie d'un dîner au رستوران خیام (رستوران خیام).",
+  "Jour 3 : balade au parc شورا (پارک شورا), pique-nique avec un repas du رستوران و بیرون بر ریحون (رستوران و بیرون بر ریحون), puis repos en fin de séjour."
+ ],
+ "pour_qui": "Le voyageur curieux et au rythme lent, qui apprécie les balades en parc et les repas simples, et qui voyage de préférence au printemps ou en automne.",
+ "date": "2026-12-09T16:32:10Z",
+ "modele": "claude-haiku-5-5"
+}

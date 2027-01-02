@@ -1,0 +1,42 @@
+{
+ "accroche": "Ganshoren, commune belge d'environ 25 000 habitants, se prête bien à une journée centrée sur l'art : la liste de lieux mêle musées, galeries d'art contemporain et chocolateries-musées. Les tables couvrent un large éventail, de la brasserie belge à la cuisine grecque ou libanaise.",
+ "pourquoi": [
+  "Une offre culturelle dense pour une commune de cette taille, avec dix-sept lieux recensés, du Museum René Magritte au Musée d'Art Abstrait.",
+  "Un parcours d'art contemporain cohérent, avec l'Alice Gallery, la Galerie Christophe Gaillard, la Galerie Greta Meert, Cloud Seven et Queens Brussels.",
+  "Des thèmes variés pour un même séjour, entre migrations, histoire de la vie flamande, art religieux moderne et chocolat.",
+  "Une cuisine éclectique, avec des adresses italiennes, grecques, libanaises, de poisson et de brasserie belge.",
+  "Une sortie familiale possible avec la Ferme du Parc Maximilien, classée zoo dans les faits."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les jours d'ouverture de chaque lieu avant de partir : les faits disponibles ne les indiquent pas.",
+  "Contrôlez la localisation exacte de chaque adresse. Plusieurs lieux sont liés à Bruxelles, dont l'Atelier KANAL, Queens Brussels et les Archives et Musée de la Vie flamande « à Bruxelles » : ne supposez pas qu'ils se trouvent tous à Ganshoren.",
+  "Organisez vos visites par thème plutôt qu'au hasard : l'art moderne et contemporain d'un côté, les musées d'histoire et de société de l'autre.",
+  "Pour un petit-déjeuner ou un brunch, Le Phare du Kanaal est référencé pour ces deux repas, ainsi que pour le déjeuner et le café.",
+  "Pour un dîner belge sans chichis, Schievelavabo et Le Dynastie, brasserie et bistro, offrent une cuisine locale.",
+  "Si vous aimez le poisson, Jacques et Bij den Boer sont tous deux référencés pour cette spécialité.",
+  "Pour les pâtes et les pizzas, Giulia Trattoria, Pasta Factory et Bar à Pâtes l'Aquarelle sont des options à comparer selon votre humeur.",
+  "Gardez une pause glace chez Gaston pour la fin d'une après-midi de visites."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires des musées et galeries : aucune information horaire n'est fournie dans les faits.",
+  "Supposer que tous les lieux listés se trouvent dans la commune de Ganshoren, au risque de perdre du temps en trajets.",
+  "Enchaîner plus de trois ou quatre visites dans la même demi-journée : la liste est longue, mieux vaut choisir quelques lieux par jour.",
+  "Considérer Domino's comme un dîner de découverte : il s'agit de restauration rapide, à réserver aux envies rapides."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, je ne peux donc pas recommander une saison en m'appuyant sur des données chiffrées. Consultez un service météorologique belge avant de fixer vos dates, et prévoyez éventuellement une journée d'intérieur, les musées et galeries se prêtant bien à un jour de pluie.",
+ "un_jour": [
+  "Matin : petit-déjeuner ou brunch au Phare du Kanaal.",
+  "Fin de matinée : visite du Museum René Magritte Musée.",
+  "Après-midi : Musée d'Art Abstrait, puis Alice Gallery ou Galerie Greta Meert selon vos envies.",
+  "Fin d'après-midi : pause glace chez Gaston.",
+  "Soir : dîner à Il Rifugio, cuisine italienne et française, ou au Dynastie, brasserie belge."
+ ],
+ "trois_jours": [
+  "Jour 1 : art contemporain. Visite de l'Atelier KANAL, de la Galerie Greta Meert et de Cloud Seven. Déjeuner chez Patagaf, cuisine française, puis dîner au Central, bistro.",
+  "Jour 2 : musées d'histoire et de société. Visites du MigratieMuseumMigration, de La Fonderie, du Musée des Sœurs Noires et du Musée d'Art Religieux Moderne. Dîner chez Grill Land, cuisine libanaise et grill.",
+  "Jour 3 : pour les familles et les curieux. Visites du Belgian Chocolate Village, de World of Mind et de la Ferme du Parc Maximilien. Déjeuner chez Bij den Boer ou Jacques, spécialistes du poisson, puis glace chez Gaston."
+ ],
+ "pour_qui": "Le voyageur curieux d'art contemporain et de musées, qui aime alterner visites culturelles et tables variées sans chercher une destination touristique classique.",
+ "date": "2026-12-18T22:30:31Z",
+ "modele": "claude-haiku-5-5"
+}

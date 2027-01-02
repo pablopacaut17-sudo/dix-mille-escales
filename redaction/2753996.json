@@ -1,0 +1,37 @@
+{
+ "accroche": "Hoensbroek est une ville néerlandaise d'environ 25 000 habitants, qui se découvre à un rythme calme et sans précipitation. Les informations vérifiées dont nous disposons sont limitées, donc ces conseils restent généraux et sont à compléter par vos propres recherches.",
+ "pourquoi": [
+  "Une taille humaine : avec environ 25 000 habitants, la ville se parcourt facilement à pied sans itinéraire compliqué.",
+  "Une escale aux Pays-Bas à l'écart des grands circuits, pour qui recherche la tranquillité.",
+  "Un lieu de séjour calme, idéal pour alterner découverte à pied et temps de repos."
+ ],
+ "conseils": [
+  "Vérifiez les horaires des commerces, des services et des transports avant de vous déplacer, car ils peuvent varier selon les jours.",
+  "Renseignez-vous auprès de l'office de tourisme local ou de votre hébergement pour obtenir les adresses et informations à jour.",
+  "Préparez votre itinéraire à l'avance et notez les lieux qui vous intéressent, puisque la ville est plus calme que les grandes capitales.",
+  "Emportez une carte hors ligne ou une application téléchargée au préalable, au cas où la connexion serait faible.",
+  "Dans les Pays-Bas, le néerlandais est la langue officielle, mais l'anglais est généralement bien compris, notamment dans les services touristiques.",
+  "Vérifiez les moyens de paiement acceptés avant vos achats et prévoyez une petite somme en espèces par précaution.",
+  "Habillez-vous par couches, car la météo peut changer rapidement."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires d'ouverture, en particulier le dimanche ou en soirée.",
+  "Compter uniquement sur le GPS sans avoir consulté un plan de la ville.",
+  "Supposer que tous les services et commerces sont ouverts en même temps, sans réserver à l'avance si nécessaire."
+ ],
+ "quand_partir": "Les normales climatiques de la ville n'ayant pas été fournies, ce guide ne peut pas recommander de mois précis. Consultez les données météo récentes et les prévisions avant de fixer vos dates, puis adaptez votre tenue à des conditions qui peuvent évoluer rapidement.",
+ "un_jour": [
+  "Matin : commencer par une promenade à pied dans le centre pour repérer les rues principales et les services utiles.",
+  "Midi : faire une pause dans un café ou un restaurant de votre choix, après avoir vérifié ses horaires.",
+  "Après-midi : explorer les quartiers résidentiels et les espaces verts alentour, à votre rythme.",
+  "Fin de journée : revenir au centre pour un moment calme avant le dîner."
+ ],
+ "trois_jours": [
+  "jour 1 : installation et découverte du centre-ville à pied, avec repérage des transports et des services.",
+  "jour 2 : exploration des quartiers et des environs, à pied ou à vélo selon vos préférences.",
+  "jour 3 : activité au choix selon vos centres d'intérêt, puis temps libre avant le départ."
+ ],
+ "pour_qui": "Ce séjour convient surtout aux voyageurs curieux qui aiment les villes calmes et sont prêts à préparer eux-mêmes leur itinéraire.",
+ "date": "2026-12-18T22:29:32Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Saint-Quentin, commune de 55 407 habitants dans l'Aisne, réunit des musées, un patrimoine religieux varié et une succession de parcs qui se découvrent au fil de la journée. C'est une ville à arpenter à pied, entre édifices anciens, monuments commémoratifs et espaces verts.",
+ "pourquoi": [
+  "La ville compte de nombreux lieux de culte d'époques et de traditions différentes, de la basilique aux temples et à la mosquée, ce qui permet de lire son histoire religieuse sur quelques kilomètres.",
+  "Les musées offrent des approches complémentaires : les métiers d'autrefois au Village des Métiers d'Antan, l'art au musée Antoine Lécuyer, et l'histoire locale à l'Espace Saint-Jacques.",
+  "Le parc d'Isle et la réserve naturelle des marais d'Isle permettent de sortir de la ville sans quitter le territoire communal.",
+  "La liste des parcs est longue, du parc du Millénaire au bois de la Chocque, ce qui laisse de quoi se promener selon l'humeur du moment.",
+  "Les monuments et mémoriaux, comme ceux consacrés à Jeanne d'Arc, à Albert Ier ou à l'école laïque, rappellent les grandes étapes de la vie de la cité."
+ ],
+ "conseils": [
+  "Les horaires d'ouverture des musées, de la galerie Le 115 et des lieux de culte ne figurent pas dans les informations dont je dispose : vérifiez-les sur place ou auprès de l'office de tourisme avant de organiser votre journée.",
+  "Les églises sont nombreuses. Entrez avec discrétion dans celles qui sont en usage, et ne vous attardez pas pendant un office.",
+  "Pour vos promenades, prévoyez des chaussures confortables : les parcs et le bois de la Chocque se parcourent facilement à pied, mais le centre se visite aussi aisément.",
+  "Dans la réserve naturelle, restez sur les chemins et respectez la quiétude des lieux, qui abritent une faune et une flore fragiles.",
+  "Le Village des Métiers d'Antan associe deux thèmes, le travail d'autrefois et l'histoire du Musée Motobécane : consacrez-lui un temps suffisant pour ne pas le survoler.",
+  "Plusieurs monuments portent des inscriptions ou des plaques explicatives. Prenez le temps de les lire, notamment devant le monument à l'école laïque et le monument Albert Ier.",
+  "Pour un repas traditionnel, La Maison S&L, Le Rouget Noir et Chez Jean proposent une cuisine française ; pour une option plus détendue, les brasseries et pizzerias de la liste conviennent bien.",
+  "La liste des restaurations mentionne deux adresses Subway : vérifiez laquelle vous correspond avant de vous déplacer.",
+  "Le Buffet de la Gare figure parmi les sites à voir et peut servir de pause entre deux visites."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la ville propose plus d'une quarantaine de lieux, entre églises, parcs et musées.",
+  "Vous fier uniquement à ce guide pour les horaires et les jours de fermeture, qui peuvent changer.",
+  "Oublier de vous renseigner sur la fréquentation des églises pendant les célébrations, qui peuvent limiter les visites.",
+  "Quitter les sentiers de la réserve naturelle des marais d'Isle, qui impose une fréquentation respectueuse.",
+  "Limiter vos repas aux enseignes de restauration rapide alors que la ville propose aussi des restaurants français, italien et indien."
+ ],
+ "quand_partir": "Les informations fournies ne contiennent pas de normales climatiques pour Saint-Quentin, je ne peux donc pas recommander une saison à partir de ces seules données. Consultez les normales de la station météorologique la plus proche avant de fixer vos dates, en fonction de votre envie de promenades en plein air ou de visites surtout intérieures.",
+ "un_jour": [
+  "Matin : visite du Village des Métiers d'Antan & Musée Motobécane, puis du musée Antoine Lécuyer.",
+  "Midi : déjeuner à La Maison S&L, au Rouget Noir ou chez Jean, selon vos préférences.",
+  "Après-midi : découverte de l'Espace Saint-Jacques et de la galerie Le 115.",
+  "Fin de journée : promenade au parc d'Isle, avant de rejoindre la réserve naturelle des marais d'Isle si le temps le permet."
+ ],
+ "trois_jours": [
+  "jour 1 : centre-ville et patrimoine religieux. Visite de la Basilique Saint-Quentin, de l'Église Saint-Martin, de l'Église Saint-Jean-Baptiste et de la Chapelle de la Charité, puis flânerie à la Place du Marché Franc et devant le Monument de 1557 et le Vieux-Puits.",
+  "jour 2 : musées et mémoire. Matinée au Village des Métiers d'Antan & Musée Motobécane, déjeuner au Buffet de la Gare, après-midi au musée Antoine Lécuyer et à l'Espace Saint-Jacques, puis lecture des monuments à Jeanne d'Arc, à Albert Ier et à l'école laïque.",
+  "jour 3 : nature et jardins. Promenade au parc d'Isle et à la réserve naturelle des marais d'Isle, puis découverte du Parc du Millénaire, du bois de la Chocque et du Parc Saint-Just, avec une visite du jardin Du jardin à l'assiette et un dîner aux 3 Brasseurs."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine varié, de musées de terroir et de promenades dans les parcs, qui aime alterner visites culturelles et moments en pleine nature.",
+ "date": "2026-12-18T21:14:20Z",
+ "modele": "claude-haiku-5-5"
+}

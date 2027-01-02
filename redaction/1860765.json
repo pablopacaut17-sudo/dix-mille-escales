@@ -1,0 +1,41 @@
+{
+ "accroche": "Kaizuka, une ville d'environ 92 600 habitants, se visite à pied entre musées, parcs, anciens bâtiments bancaires et vestiges de tumulus et de château. C'est une étape calme, qui laisse le temps de flâner et de manger local.",
+ "pourquoi": [
+  "Les musées réunissent l'histoire locale, la nature et la culture populaire, dont le musée du danjiri (だんじり会館), consacré aux chars de fête.",
+  "Le parc Nishiki no Hama (二色の浜公園) et le parc Higashi-Kishiwada (東岸和田公園) offrent des espaces de promenade variés.",
+  "Le tumulus Maruyama (丸山古墳) et les vestiges du château Izumi Shakuzenji-jō (和泉積善寺城跡) rappellent le passé ancien du territoire.",
+  "Les anciens sièges de banques, comme l'ancienne agence de la Banque Shijūsan (旧四十三銀行 岸和田支店跡), se prêtent à une balade architecturale.",
+  "La diversité culinaire, des tonkatsu aux takoyaki en passant par les udon, permet de manger sur place à tous les budgets."
+ ],
+ "conseils": [
+  "Vérifiez les adresses et les horaires avant de partir : la liste mêle des lieux qui semblent appartenir à la ville voisine de Kishiwada, comme le musée du danjiri, et les informations de localisation doivent être confirmées.",
+  "Regroupez les visites par secteur pour limiter les déplacements, en commençant par les musées le matin.",
+  "Pour un déjeuner typique, le tonkatsu de Katsuki (とんかつ かつ喜) et les takoyaki de Sumiyoshi (たこ焼き住吉) sont de bons choix, selon l'envie.",
+  "Pour un repas rapide ou tardif, les enseignes Matsuya (松屋), Yoshinoya (吉野家) et Marugame Udon (丸亀うどん) figurent dans la liste.",
+  "Le restaurant Eiraku Bekkan et la cuisine japonaise de Mojie (御田家もへじ) sont à considérer pour un dîner plus posé.",
+  "Si vous aimez le chant, la salle de karaoké Familia (カラオケルーム ファミリア) fait partie des adresses recensées pour une soirée.",
+  "Le jardin Hachijin no Niwa (八陣の庭) se visite facilement entre deux autres étapes."
+ ],
+ "a_eviter": [
+  "Supposer que tous les lieux de la liste sont situés dans Kaizuka sans les vérifier sur une carte.",
+  "Planifier vos journées sans horaires confirmés : les données disponibles ne les indiquent pas.",
+  "Ne manger que dans les grandes chaînes en négligeant les restaurants locaux de la liste.",
+  "Concentrer toutes les visites sur un seul secteur sans tenir compte des distances entre les lieux."
+ ],
+ "quand_partir": "Aucune normale climatique n'ayant été fournie pour Kaizuka, ce guide ne peut pas recommander une saison en se fondant sur le climat. Consultez des données météorologiques fiables avant de fixer vos dates, puis adaptez vos visites en plein air (parcs, tumulus, jardin) aux conditions observées.",
+ "un_jour": [
+  "Matin : promenade au parc Nishiki no Hama (二色の浜公園).",
+  "Midi : déjeuner de tonkatsu chez Katsuki (とんかつ かつ喜).",
+  "Début d'après-midi : visite du tumulus Maruyama (丸山古墳) puis du jardin Hachijin no Niwa (八陣の庭).",
+  "Fin d'après-midi : balade devant les anciens bâtiments bancaires, dont la Banque Shijūsan (旧四十三銀行 岸和田支店跡).",
+  "Soir : takoyaki à Sumiyoshi (たこ焼き住吉) ou soirée au karaoké Familia (カラオケルーム ファミリア)."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées. Musée du danjiri (だんじり会館), musée de la nature de Kishiwada (きしわだ自然資料館), musée d'histoire locale (岸和田市立郷土資料館) et Furusato Shittokan (ふるさと知っとこ館), puis dîner au restaurant Eiraku Bekkan.",
+  "Jour 2 : parcs et vestiges. Parc Higashi-Kishiwada (東岸和田公園), jardin Hachijin no Niwa (八陣の庭), tumulus Maruyama (丸山古墳), site du château Izumi Shakuzenji-jō (和泉積善寺城跡) et belvédère Sakaimachi S-ji (堺町S字), avec déjeuner aux udon de Marugame (丸亀うどん).",
+  "Jour 3 : mémoire et architecture. Mémorial de l'ancien lycée Izumi (大阪府立和泉高校開創の地), monument à Fujiwara Masajirō (消防功労者藤原政治郎翁記念之碑), anciens sièges bancaires (旧四十三銀行 岸和田支店跡 et 五十一銀行跡), puis dîner de cuisine japonaise chez Mojie (御田家もへじ)."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire locale et de vie de quartier, qui aime flâner, visiter des musées modestes et manger dans des adresses ordinaires.",
+ "date": "2026-12-18T20:45:22Z",
+ "modele": "claude-haiku-5-5"
+}

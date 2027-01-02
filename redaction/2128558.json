@@ -1,0 +1,44 @@
+{
+ "accroche": "Otofuke est un bourg de l'île de Hokkaidō, dans la sous-préfecture de Tokachi, où l'on croise surtout des parcs, un musée consacré aux produits laitiers et des adresses simples pour manger. Son caractère tranquille et ses prix inférieurs à ceux de la France en font une étape à prendre le temps de découvrir.",
+ "pourquoi": [
+  "Le bourg réunit plusieurs parcs, dont le 若葉公園 (Wakaba Kōen), le 千畳敷公園 (Sendajiki Kōen) et le 希望が丘運動公园 (Kibōgaoka Undō Kōen), ce qui permet de passer du temps en plein air à votre rythme.",
+  "Le よつ葉乳業 おいしさまっすぐ館 est un musée qui offre un aperçu concret d'une entreprise laitière locale, rare à découvrir hors des grandes villes.",
+  "Le 柳月スイートピア・ガーデン et le site 48624 figurent parmi les lieux à voir, pour une visite plus contemplative qu'un circuit de monuments.",
+  "La cuisine locale se déguste dans des restaurants aux spécialités bien identifiées, du ramen au curry en passant par les udon.",
+  "Le niveau de prix est d'environ 85 % de celui de la France, ce qui rend le séjour plus économique."
+ ],
+ "conseils": [
+  "Otofuke est un bourg de taille modeste (environ 44 000 habitants) : prévoyez de vous organiser à l'avance pour vos déplacements entre les parcs et les restaurants.",
+  "Les hivers sont très froids, avec des températures maximales négatives de décembre à février : habillez-vous en conséquence si vous venez à cette période.",
+  "Les mois de juillet à septembre sont les plus pluvieux, avec jusqu'à 149 mm en août : emportez un vêtement imperméable et un parapluie.",
+  "Les noms des lieux sont écrits en japonais ; notez-les en caractères avant de partir pour pouvoir les montrer à un chauffeur ou à un passant.",
+  "Les restaurants cités (ラーメンさぼりや, インデアン, 山賊うどん, 山の猿) sont de types très différents : répartissez-les sur vos repas pour goûter plusieurs spécialités.",
+  "Le 山の猿 est un pub, il convient donc davantage à une fin de journée qu'à un déjeuner.",
+  "Le musée よつ葉乳業 おいしさまっすぐ館 se visite bien en matinée, avant de rejoindre les parcs.",
+  "Les parcs se prêtent à une pause déjeuner en plein air ; pensez à emporter de quoi vous asseoir si vous voulez profiter de la végétation.",
+  "Les horaires d'ouverture ne figurent pas dans les informations disponibles : vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Venir en plein hiver sans équipement adapté, alors que les températures maximales descendent sous zéro de décembre à février.",
+  "Programmer une visite en août sans prévoir de solution en cas de pluie, le mois le plus arrosé de l'année avec 149 mm.",
+  "Compter sur les seuls restaurants pour dîner tard : les horaires ne sont pas connus ici, vérifiez-les à l'avance.",
+  "Se déplacer sans noter les noms en japonais des lieux, difficiles à retrouver sans caractères.",
+  "Négliger le musée laitier en pensant que c'est un simple magasin : il mérite une visite à part entière."
+ ],
+ "quand_partir": "Les températures les plus douces s'observent de mai à octobre, avec des maximales dépassant 15 °C et jusqu'à 24,4 °C en août. Les mois de mai, juin et septembre-octobre offrent un bon compromis entre températures modérées et pluviométrie plus contenue que pendant l'été. Les mois de décembre à février, avec des maximales négatives, réservent aux voyageurs bien équipés.",
+ "un_jour": [
+  "Matinée : visite du よつ葉乳業 おいしさまっすぐ館 (Musée).",
+  "Midi : déjeuner dans l'un des restaurants cités, comme インデアン (curry) ou 山賊うどん (noodle).",
+  "Début d'après-midi : promenade dans le 若葉公園 (Parc).",
+  "Fin d'après-midi : découverte du 千畳敷公園 (Parc) ou du 希望が丘運動公園 (Parc).",
+  "Soirée : dîner à ラーメンさぼりや (ramen) ou verre au 山の猿 (Pub)."
+ ],
+ "trois_jours": [
+  "jour 1 : visite du よつ葉乳業 おいしさまっすぐ館 (Musée) le matin, puis déjeuner à インデアン (curry) et promenade au 若葉公園 (Parc) l'après-midi.",
+  "jour 2 : découverte du 柳月スイートピア・ガーデン (Site à voir) et du 48624 (Site à voir) à votre rythme, avec pause déjeuner à 山賊うどん (noodle).",
+  "jour 3 : flânerie au 千畳敷公園 (Parc), au 希望が丘運動公園 (Parc) et au 交通公園 (Parc), puis dîner à ラーメンさぼりや (ramen) et verre au 山の猿 (Pub)."
+ ],
+ "pour_qui": "Ce bourg conviendra surtout aux voyageurs curieux de la vie locale hors des circuits touristiques, qui apprécient les parcs, les petits musées et les adresses de quartier.",
+ "date": "2026-12-09T14:44:52Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,40 @@
+{
+ "accroche": "Yeyuan est une ville chinoise d'environ 98 000 habitants, qui se découvre à travers deux espaces verts : le parc 老龙湾风景区 et le parc 海浮山公园. Ce guide reste volontairement sobre, faute de données détaillées sur la ville.",
+ "pourquoi": [
+  "Yeyuan offre une vie urbaine à taille humaine, avec une population d'environ 98 000 habitants, loin de l'affluence des grandes métropoles chinoises.",
+  "Le parc 老龙湾风景区 invite à une promenade en plein air au cœur de la ville.",
+  "Le parc 海浮山公园 complète la visite par un second espace de nature, idéal pour alterner les moments de découverte et de repos.",
+  "Une escapade de deux ou trois jours suffit pour voir l'essentiel de ce qui est recensé dans les données disponibles."
+ ],
+ "conseils": [
+  "Notez les noms des lieux en caractères chinois (老龙湾风景区 et 海浮山公园) pour les montrer à un chauffeur de taxi ou à un passant, car l'anglais peut être peu répandu hors des zones touristiques.",
+  "Vérifiez les horaires d'ouverture des deux parcs avant de partir, les données dont nous disposons ne les mentionnant pas.",
+  "Prévoyez de la monnaie et un moyen de paiement local, en vérifiant à l'avance les modes de paiement acceptés.",
+  "Renseignez-vous sur les transports entre votre hébergement et chaque parc, en demandant l'itinéraire à votre hôtel.",
+  "Emportez de l'eau et une casquette si vous visitez les espaces de plein air en journée.",
+  "Pour vos déplacements, gardez l'adresse de votre hébergement écrite en chinois sur votre téléphone ou sur papier.",
+  "Gardez une journée souple dans votre programme : un parc peut être fermé ou modifier ses accès sans préavis.",
+  "Respectez les consignes affichées dans les parcs, notamment celles concernant les sentiers et la protection de la végétation."
+ ],
+ "a_eviter": [
+  "Ne supposez pas que les deux parcs sont ouverts toute la journée : vérifiez leurs horaires sur place ou auprès de votre hébergement.",
+  "Ne vous fiez pas uniquement à l'anglais pour vous orienter ; préparez les noms en chinois.",
+  "Évitez de programmer les deux visites le même jour sans marge, si vous comptez vous déplacer en transports en commun ou en taxi.",
+  "Ne partez pas sans avoir vérifié la météo du moment, les données climatiques de la ville n'étant pas disponibles dans ce guide."
+ ],
+ "quand_partir": "Les données dont nous disposons ne comprennent pas de normales climatiques pour Yeyuan, et ce guide ne peut donc pas recommander une saison précise. Consultez une source météorologique fiable pour les dates envisagées, puis adaptez la part de plein air de votre programme en conséquence.",
+ "un_jour": [
+  "Matin : rendez-vous au parc 老龙湾风景区 pour une première promenade en plein air.",
+  "Midi : pause déjeuner dans la ville, à proximité de votre itinéraire.",
+  "Après-midi : direction le parc 海浮山公园 pour une seconde découverte des espaces verts.",
+  "Fin de journée : retour tranquille vers votre hébergement, en vérifiant à l'avance l'itinéraire et les horaires des transports."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du parc 老龙湾风景区, avec une promenade au rythme libre et une pause pour observer le site.",
+  "jour 2 : visite du parc 海浮山公园, suivie d'un temps libre pour explorer les environs de votre hébergement.",
+  "jour 3 : journée souple, à consacrer à une visite supplémentaire de l'un des deux parcs ou à un retour sur les lieux appréciés, selon vos envies et la météo."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout aux voyageurs curieux, qui aiment découvrir une ville chinoise de taille moyenne à leur rythme, en plein air et loin des circuits touristiques habituels.",
+ "date": "2026-12-18T20:42:43Z",
+ "modele": "claude-haiku-5-5"
+}

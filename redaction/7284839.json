@@ -1,0 +1,41 @@
+{
+ "accroche": "Sur l'île de Csepel, le XXIe arrondissement de Budapest offre un visage plus calme et plus quotidien que le centre de la capitale hongroise. Entre parcs, musées de quartier et mémoriaux, on y prend le temps de regarder la ville vivre.",
+ "pourquoi": [
+  "Vous découvrez une partie de Budapest rarement racontée : l'arrondissement occupe toute l'île de Csepel, avec ses quartiers, ses places et ses anciens sites industriels.",
+  "Les musées de quartier, comme le Csepeli Helytörténeti Gyűjtemény ou le Pesterzsébeti Múzeum, racontent l'histoire locale de manière concrète et accessible.",
+  "Les parcs sont nombreux, du Rákóczi Kert au Bonn park, en passant par le Tamariska-domb TT, une réserve naturelle.",
+  "Les prix sont sensiblement plus bas qu'en France : l'indice fourni place le niveau général à environ 68 % de celui de la France.",
+  "La cuisine locale côtoie des adresses venues d'ailleurs, du japonais aux pizzerias, en passant par les cafés et les pâtisseries."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied ou en transports une fois sur place : les lieux à voir sont répartis sur toute l'île, et les distances entre certains d'entre eux peuvent vite s'allonger.",
+  "Commencez par le Csepeli Helytörténeti Gyűjtemény si vous voulez comprendre l'histoire de l'île avant de voir le reste ; il vous donnera des repères utiles.",
+  "Les sites de mémoire sont nombreux : statues, monuments et mémoriaux jalonnent les parcs et les places. Ils se visitent facilement en marchant, sans billet à acheter.",
+  "Le Törley-kastély et le Sacelláry-kastély sont deux châteaux à inscrire à votre parcours si vous aimez l'architecture.",
+  "Pour une pause, les cafés comme le Mokka Corner ou le Lord Mignon Cukrászda proposent des pâtisseries et des glaces, pratiques entre deux visites.",
+  "Pour déjeuner à moindre frais, la Budafoki Gyors ou le Belfrit conviennent bien à une pause rapide.",
+  "Vérifiez les horaires d'ouverture des musées et galeries avant de partir, car ils ne sont pas précisés ici et peuvent varier.",
+  "Si vous voulez goûter la cuisine hongroise, le Bogrács Vendéglő et le Promontor kertvendéglő sont tous deux classés comme restaurants hongrois ou régionaux."
+ ],
+ "a_eviter": [
+  "Ne venez pas en pensant trouver les attractions du centre de Budapest : l'arrondissement est plus résidentiel, et ses sites sont dispersés.",
+  "Ne limitez pas votre visite à un seul musée ou un seul parc : les lieux sont nombreux et gagnent à être combinés dans une même journée.",
+  "Ne négligez pas la saison : en mai, la pluie est la plus abondante de l'année, avec 84 mm réparties sur 12 jours.",
+  "Ne partez pas sans vérifier les horaires des lieux de visite, qui ne figurent pas dans les informations disponibles."
+ ],
+ "quand_partir": "Les mois de juin et septembre sont les plus agréables : juin combine une température moyenne maximale de 27,5 °C avec 6 jours de pluie seulement, et septembre reste doux avec 23,2 °C. Juillet et août sont les mois les plus chauds, autour de 29 °C, tandis que janvier et décembre, avec des maximales voisines de 5 °C, demandent des vêtements chauds.",
+ "un_jour": [
+  "Matin : visite du Csepeli Helytörténeti Gyűjtemény pour découvrir l'histoire locale de l'île.",
+  "Midi : déjeuner à la Budafoki Gyors ou au Belfrit, pour une pause simple et rapide.",
+  "Après-midi : promenade au Rákóczi Kert, puis arrêt sur la Szent Imre tér.",
+  "Fin d'après-midi : passage par le Tamariska-domb TT, une réserve naturelle, avant de dîner au Bogrács Vendéglő ou au Promontor kertvendéglő."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Pesterzsébeti Múzeum, déjeuner au Korona Pizzéria, puis après-midi au Csepel Galéria et au Csili Művelődési Központ.",
+  "jour 2 : visite du Törley-kastély et du Törley Gyűjtemény et Látogatóközpont, promenade dans le Parti-Kert, puis dîner à La Guna Étterem és Mori Sushi.",
+  "jour 3 : matinée au Tamariska-domb TT et au Bonn park, passage par les mémoriaux comme l'Aradi vértanúk ou le Kossuth Lajos, puis pause au Lord Mignon Cukrászda avant le départ."
+ ],
+ "pour_qui": "Ce quartier conviendra surtout aux voyageurs curieux d'histoire locale et de vie de quartier, qui apprécient les musées modestes, les parcs et les tables sans prétention.",
+ "date": "2026-12-09T10:36:02Z",
+ "modele": "claude-haiku-5-5"
+}

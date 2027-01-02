@@ -1,0 +1,41 @@
+{
+ "accroche": "Piacenza, ville italienne d'environ 104 000 habitants, se découvre à un rythme posé, entre un monument à visiter et quelques adresses pour le café, la glace et la pizza. Ce guide s'en tient aux adresses vérifiées, peu nombreuses, et signale ce qui manque.",
+ "pourquoi": [
+  "Une ville à taille humaine, d'environ 104 000 habitants, que l'on peut parcourir à pied à son propre rythme.",
+  "Le Monumento ai Caduti di San Rocco al Porto, à voir pour qui s'intéresse au souvenir local.",
+  "Une halte gourmande : la pizza à La Conchiglia et une glace chez Cremosonda.",
+  "Deux cafés, Corte Biffi et Meridiana, pour une pause entre deux visites."
+ ],
+ "conseils": [
+  "Les faits disponibles ne précisent ni horaires ni adresses : vérifiez-les sur place ou auprès de l'office de tourisme avant de vous déplacer.",
+  "La Conchiglia propose des pizzas ; renseignez-vous à l'avance sur les modalités de réservation, surtout pour un dîner.",
+  "Cremosonda se prête à une pause glacée entre deux visites, sans qu'il soit nécessaire de planifier longtemps à l'avance.",
+  "Corte Biffi et Meridiana, deux cafés, conviennent bien à une pause en milieu de matinée ou dans l'après-midi.",
+  "Le monument étant le seul lieu de visite documenté ici, ne surchargez pas la journée : une balade libre complétera utilement votre programme.",
+  "Cette liste n'est pas exhaustive ; demandez un plan local dès votre arrivée pour repérer d'autres adresses.",
+  "Renseignez-vous sur les moyens de paiement acceptés par les cafés et glaciers, et gardez un peu d'espèces par précaution.",
+  "Pour vos trajets, consultez les horaires de transport en vigueur avant de partir."
+ ],
+ "a_eviter": [
+  "Considérer cette sélection comme un guide complet : elle ne recense qu'un monument et quatre adresses.",
+  "Partir sans avoir vérifié les horaires des établissements, qui ne figurent pas dans les informations disponibles.",
+  "Vouloir remplir trois journées de visites : les lieux documentés ne permettent pas un programme chargé.",
+  "Négliger la question de la réservation pour La Conchiglia avant de vous y rendre."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits fournis, ce guide ne peut donc pas recommander une saison précise. Consultez les températures et précipitations moyennes du mois envisagé avant de réserver, et prévoyez des vêtements adaptés à la météo.",
+ "un_jour": [
+  "Commencer par le Monumento ai Caduti di San Rocco al Porto.",
+  "Faire une pause au café Corte Biffi ou au Meridiana.",
+  "Déjeuner à La Conchiglia, pour une pizza.",
+  "Flâner librement en ville dans l'après-midi.",
+  "Terminer par une glace chez Cremosonda."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, visite du Monumento ai Caduti di San Rocco al Porto, puis pause au café Corte Biffi.",
+  "jour 2 : aucun autre lieu de visite n'est documenté dans les faits ; prévoyez une flânerie libre et une pause au café Meridiana, en complétant le programme avec un plan local.",
+  "jour 3 : dîner de pizza à La Conchiglia, puis glace chez Cremosonda avant le départ."
+ ],
+ "pour_qui": "Ce guide convient surtout au voyageur qui aime flâner dans une ville à taille humaine et qui accepte de compléter lui-même les informations pratiques sur place.",
+ "date": "2026-12-18T20:40:08Z",
+ "modele": "claude-haiku-5-5"
+}

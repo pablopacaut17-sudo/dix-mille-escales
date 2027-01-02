@@ -1,0 +1,40 @@
+{
+ "accroche": "Lerik se découvre à travers une sélection resserrée de cinq lieux, entre musées et mémoriaux, complétée par trois adresses où s'arrêter pour manger. Le temps de la visite suffit pour regarder chaque lieu sans se presser.",
+ "pourquoi": [
+  "Les cinq lieux de visite sont peu nombreux, ce qui permet de les voir tous sans précipitation.",
+  "Deux musées, Tarix Muzeyi et Uzunömürlülər Muzeyi, offrent un premier aperçu de l'histoire et des particularités locales.",
+  "Les mémoriaux consacrés à Heydər Əliyev et à Nəriman Nərimanov permettent de découvrir deux personnalités nommées dans les faits, à rapprocher du Heydər Əliyev Muzeyi.",
+  "Trois restaurants sont identifiés, Nur Şadlıq Sarayı, Elvin et Baba Cafe, ce qui facilite l'organisation des repas pendant la visite."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des musées et des mémoriaux avant de partir, car ils ne figurent pas dans les informations disponibles.",
+  "Regroupez les lieux consacrés à Heydər Əliyev, le musée et le mémorial, afin de les visiter à la suite et de gagner du temps.",
+  "Renseignez-vous sur les tarifs et les moyens de paiement acceptés sur place avant de vous présenter.",
+  "Demandez l'autorisation avant de photographier à l'intérieur des musées et devant les mémoriaux.",
+  "Réservez une table dans l'un des trois restaurants si vous voyagez à plusieurs, ou au moins appelez pour vérifier qu'il est ouvert ce jour-là.",
+  "Notez les noms des lieux en azerbaïdjanais, cela vous aidera à demander votre chemin et à lire les panneaux.",
+  "Gardez une marge dans votre journée pour les imprévus, notamment si un lieu ferme plus tôt que prévu.",
+  "Commencez par les musées le matin, lorsque votre énergie est la meilleure pour lire les explications et apprécier les collections."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés, ce qui peut vous faire arriver devant une porte close.",
+  "Tenter de tout voir en une demi-journée, alors que les musées demandent du temps pour être appréciés.",
+  "Arriver sans repérer à l'avance les restaurants, surtout si vous voyagez en fin de journée et que vous avez faim.",
+  "Photographier sans demander, dans les musées comme devant les mémoriaux."
+ ],
+ "quand_partir": "Les informations fournies ne comportent aucune normale climatique pour Lerik, je ne peux donc pas indiquer une saison idéale sans l'inventer. Consultez un service météorologique fiable pour les mois que vous envisagez, et choisissez des dates qui vous permettent de caler votre visite sur les horaires des musées.",
+ "un_jour": [
+  "Matin : visite du Tarix Muzeyi, puis de l'Uzunömürlülər Muzeyi.",
+  "Milieu de journée : découverte du Heydər Əliyev Muzeyi, suivie du Heydər Əliyev Mémorial.",
+  "Début d'après-midi : pause déjeuner au restaurant Elvin ou au Baba Cafe.",
+  "Fin d'après-midi : visite du mémorial Nəriman Nərimanov, à votre rythme."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite des deux musées, Tarix Muzeyi et Uzunömürlülər Muzeyi, puis repas au Nur Şadlıq Sarayı.",
+  "Jour 2 : visite du Heydər Əliyev Muzeyi et du Heydər Əliyev Mémorial, pause déjeuner au Baba Cafe.",
+  "Jour 3 : retour au mémorial Nəriman Nərimanov, puis un dernier repas à Elvin, en prenant le temps de revoir les lieux qui vous ont le plus marqué."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire et de mémoire, qui apprécie les musées et les mémoriaux et qui accepte une ville de taille modeste, loin des circuits les plus fréquentés.",
+ "date": "2026-12-18T20:48:06Z",
+ "modele": "claude-haiku-5-5"
+}

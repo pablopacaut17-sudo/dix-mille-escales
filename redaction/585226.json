@@ -1,0 +1,42 @@
+{
+ "accroche": "Gazakh, ville d'environ 20 800 habitants en Azerbaïdjan, se découvre à pied, entre musées, monuments et parcs. On y prend le temps de s'arrêter dans les maisons de thé, en flânant d'un hommage à l'autre.",
+ "pourquoi": [
+  "Plusieurs musées aux thèmes variés, de l'histoire locale à la littérature, en passant par la maison-musée consacrée à Heydar Aliyev.",
+  "Des statues et monuments qui honorent des figures locales, comme Vaqif et Vidadi, Səməd Vurğun, Müseyib Allahverdiyev ou İsmayıl Şıxlı.",
+  "Un patrimoine plus ancien, avec le caravansérail Miyan Karvansara et le hammam İsrafil Ağa Hamamı.",
+  "Des parcs nombreux, dont le Heydar Aliyev Park et le Səməd Vurğun parkı, pour faire une pause entre deux visites.",
+  "Une offre de cafés et de maisons de thé qui permet de déjeuner simplement, au rythme local."
+ ],
+ "conseils": [
+  "Les informations disponibles ne donnent pas d'adresses précises : repérez les lieux sur une carte récente avant de partir, et notez leurs noms en azerbaïdjanais pour les demander sur place.",
+  "Aucun horaire d'ouverture n'est connu pour les musées, galeries ou parcs : renseignez-vous auprès de votre hébergement ou sur place avant de programmer une visite.",
+  "Les maisons de thé (çay evi, çayxana) sont nombreuses et conviennent bien à une pause entre deux monuments.",
+  "Certains noms existent en plusieurs graphies, comme Heydar Aliyev Park et Heydər Əliyev Parkı : utilisez les deux pour vérifier que vous parlez du même lieu.",
+  "Les lieux dont le nom comporte « Əzizbəyli » (la fontaine artésienne, la Maison régionale d'Əzizbəyli) forment un groupe à part : vérifiez leur emplacement avant de les intégrer à un itinéraire.",
+  "Pour un repas rapide, la liste comprend un restaurant de döner (Köz Dönər) et une enseigne de pizza (Pizza Hinn).",
+  "Le Mig 17 - Təyyarə Abidəsi est un monument consacré à un avion de chasse : il est facile à repérer et peut s'intégrer à une promenade dans la ville."
+ ],
+ "a_eviter": [
+  "Organiser la journée sans vérifier les horaires : aucune information d'ouverture n'est disponible dans les faits.",
+  "Se fier à un intitulé sans contrôle : « Olimpiya Otel Qazax » est classé comme parc, ce qui mérite confirmation sur place.",
+  "Chercher les cafés sur la seule base de la liste : plusieurs entrées ne portent que le nom générique « Kafe ».",
+  "Confondre les deux parcs Heydar Aliyev : l'un est nommé en anglais, l'autre en azerbaïdjanais, et ils sont tous deux listés.",
+  "Négliger les sites en plein air si le temps est incertain, puisque la plupart des lieux listés sont des parcs, monuments ou statues."
+ ],
+ "quand_partir": "Les faits fournis ne comportent aucune normale climatique pour Gazakh, je ne peux donc pas recommander une saison à partir de données chiffrées. Consultez des relevés météo fiables avant de fixer vos dates, d'autant que de nombreux lieux sont en extérieur.",
+ "un_jour": [
+  "Matin : le Musée de la littérature et le Qazax Tarix Diyarşünaslıq Muzeyi, pour découvrir l'histoire locale.",
+  "Visite des monuments : le Vaqif və Vidadi heykəli, puis le Səməd Vurğun heykəli.",
+  "Midi : une pause dans une maison de thé, par exemple Çay Evi qazax ou Yaşıl Çayxana.",
+  "Après-midi : le Heydar Aliyev Park, puis la Heydər Əliyev Muzeyi.",
+  "Fin de journée : le Miyan Karvansara et le Mig 17 - Təyyarə Abidəsi."
+ ],
+ "trois_jours": [
+  "jour 1 : centre et musées : Qazax Rəsm Qalereyası, Musée de la littérature, Vaqif və Vidadin xatirə müzeyi et le Vaqif və Vidadi heykəli.",
+  "jour 2 : patrimoine et parcs : Miyan Karvansara, İsrafil Ağa Hamamı, Dədə Qorqud abidəsi, Diliboz At abidəsi, Çingiz Ağanın Evi et le Mütəfəkkirlər Parkı.",
+  "jour 3 : hommages et sites plus récents : Bayraq Dairəsi Qazax, Şəhidlər Parkı, Şəhidlər Xiyabanı Qazax, Qazi döngəsi, SU 15 dairəsi, puis les lieux portant le nom Əzizbəyli."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire locale, de monuments et de cafés, qui aime flâner à son rythme dans une ville de taille modeste.",
+ "date": "2026-12-18T22:54:11Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,43 @@
+{
+ "accroche": "Kalaban-Koro, commune malienne d'environ 148 000 habitants, se découvre à pied, entre espaces verts, monuments insolites et adresses où l'on mange et où l'on boit en bonne compagnie. Les prix y sont nettement plus bas qu'en France, ce qui permet de s'attarder sans compter.",
+ "pourquoi": [
+  "Une ville de taille humaine, où la vie se lit dans les cafés, les rôtisseries et les terrasses.",
+  "Une cuisine variée, avec grillades, cuisine africaine, spécialités sénégalaises et burgers parmi les adresses recensées.",
+  "Des espaces verts, comme le Rond-Point de Sogolon ou l'Espace vert, pour souffler entre deux visites.",
+  "Des sites aux caractères très différents, des ruines d'Airplane au monument Le Buffle, qui donnent du relief à une promenade.",
+  "Un budget confortable : selon nos données, le niveau des prix atteint environ 0,45 fois celui de la France."
+ ],
+ "conseils": [
+  "Prenez le Rond-Point de Sogolon et l'Espace vert comme points de repère pour organiser vos déplacements à pied.",
+  "Pour un premier repas sans hésitation, la rôtisserie Lamp Fall propose grillades, poulet et beef bowl.",
+  "Les cafés comme Potterhead Cafe, Café Coffee Day ou Café Amazon conviennent à une pause en journée ; vérifiez sur place leurs horaires, que nos informations ne précisent pas.",
+  "Pour la soirée, La Cave, Django ou Arizona sont des adresses à repérer, avec un renseignement local sur leurs horaires.",
+  "Pour goûter la cuisine sénégalaise, le restaurant AG spécialité sénégalaise est une adresse à essayer.",
+  "Pour l'Aire loisir et le Show club, demandez l'avis d'un habitant : nos faits ne donnent ni horaires ni programme.",
+  "Groupez vos visites par secteur plutôt que de multiplier les allers-retours, et gardez une marge pour les imprévus.",
+  "Dans la chaleur de la saison sèche, réservez les sorties aux débuts et fins de journée."
+ ],
+ "a_eviter": [
+  "Partir en pleine saison des pluies : de juillet à septembre, les cumuls mensuels dépassent 190 mm et atteignent 296 mm en août.",
+  "Sortir en milieu de journée entre mars et mai, où les maximales moyennes dépassent 38 °C et atteignent 40 °C en avril.",
+  "Supposer que tous les lieux listés sont ouverts ou accessibles : plusieurs entrées ne précisent ni horaires ni conditions de visite.",
+  "Se fier aux intitulés : un « château » ou un « monument » de la liste ne correspond pas forcément à ce que le nom laisse imaginer.",
+  "Choisir une adresse sans la vérifier sur place, car plusieurs entrées ne donnent qu'une catégorie et aucun détail."
+ ],
+ "quand_partir": "Les mois les plus agréables, selon les normales, sont décembre à février : presque pas de pluie (0 à 1 mm) et des maximales autour de 33 à 36 °C. La saison des pluies, de juin à septembre, apporte des cumuls importants avec des températures un peu plus douces. Mars à mai sont les mois les plus chauds de l'année.",
+ "un_jour": [
+  "Matin : première balade à l'Espace vert (Parc), à l'ombre des arbres.",
+  "Midi : déjeuner à la Resto-rôtisserie Lamp Fall, grillades et cuisine africaine.",
+  "Après-midi : passage au Rond-Point de Sogolon, puis visite du monument Le Buffle.",
+  "Fin d'après-midi : découverte des ruines d'Airplane, suivie d'une pause au Potterhead Cafe.",
+  "Soirée : dîner au restaurant Tribeca, ou verre à Django."
+ ],
+ "trois_jours": [
+  "Jour 1 : parcs et espaces verts, avec l'Espace vert (Parc) et le Rond-Point de Sogolon, puis une pause au Café Amazon.",
+  "Jour 2 : sites et monuments, avec IB House, Chez seydou, Le Buffle et les ruines d'Airplane ; déjeuner au Bon Goût, cuisine africaine.",
+  "Jour 3 : loisirs et sorties, avec l'Aire loisir kalaban coro, le Show club et Chez Bassirou Kane ; dîner au restaurant AG spécialité sénégalaise, puis soirée à La Cave."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout au voyageur curieux, qui aime flâner, goûter cuisines de rue et de restaurant, et découvrir une ville hors des circuits touristiques balisés.",
+ "date": "2026-12-19T03:24:14Z",
+ "modele": "claude-haiku-5-5"
+}

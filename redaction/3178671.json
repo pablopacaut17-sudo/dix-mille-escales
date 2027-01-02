@@ -1,0 +1,43 @@
+{
+ "accroche": "Cinisello Balsamo, commune italienne d'environ 76 000 habitants, n'est pas une ville de carte postale : c'est une étape à taille humaine, où musées consacrés au jeu, à la photographie et à la publicité, grand parc et château attendent le voyageur curieux. Prenez le temps d'y flâner entre deux visites.",
+ "pourquoi": [
+  "Les musées sont variés et sortent des sentiers battus, du Museo del Giocattolo e del Bambino à la Galleria Campari en passant par le MUNAF, consacré à la photographie.",
+  "Le Parco Nord Milano, classé comme réserve naturelle, offre un espace de respiration à quelques pas de la vie urbaine.",
+  "Le Palazzo Omodei, un château, donne une touche de patrimoine historique au parcours.",
+  "Bì La fabbrica del gioco e delle arti et la Locomotiva Breda 830.017 plairont aux familles comme aux amateurs de patrimoine ferroviaire.",
+  "La restauration couvre une large palette, de l'italienne traditionnelle aux sushis, en passant par la cuisine régionale sarde et les pizzerias."
+ ],
+ "conseils": [
+  "Mes sources ne donnent ni horaires ni jours de fermeture : consultez le site ou les réseaux de chaque musée avant de vous déplacer.",
+  "Le Museo del Giocattolo e del Bambino et Bì La fabbrica del gioco e delle arti se prêtent bien à une visite en famille, et peuvent être combinés dans la même journée.",
+  "Pour le Parco Nord Milano, prévoyez des chaussures confortables et gardez-le pour une promenade sans contrainte d'horaire.",
+  "Les églises paroissiales sont nombreuses (Sant'Ambrogio, San Martino Vescovo, Sant'Alessandro, Sant'Antonino Martire, entre autres) : passez-y en respectant les offices et la tenue appropriée.",
+  "Associez la Galleria Campari au restaurant Villa Campari, qui partagent l'univers de la marque, pour une journée autour d'un même fil conducteur.",
+  "Karma Pizza figure deux fois dans la liste des restaurants : vérifiez l'adresse exacte avant de vous y rendre.",
+  "Pour un repas sushi, MU fish, Ginza Sushi et KAM'S sont cités ; pour une cuisine régionale, pensez à Vento di Sardegna.",
+  "Pour un déjeuner rapide entre deux visites, la Pizzeria San Pietro est une option simple, à côté d'enseignes de restauration rapide."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : entre musées, églises et parc, mieux vaut étaler le programme.",
+  "Partir sans avoir vérifié les horaires des musées, qui ne figurent pas dans mes sources.",
+  "Chercher une ville historique au centre piéton : les sites cités sont des musées, des églises, un château et un parc.",
+  "Oublier que le parc est un espace de plein air : sans alternative intérieure, une journée de pluie gâchera le programme.",
+  "Se fier à une seule adresse pour Karma Pizza, citée deux fois : contrôlez le lieu avant de vous déplacer."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, je ne peux pas indiquer de saison précise. Le Parco Nord Milano dépend naturellement de la météo, il est donc prudent de prévoir un programme alternatif avec musées et églises pour les jours de pluie. Consultez les prévisions quelques jours avant le départ.",
+ "un_jour": [
+  "Matin : visite du Museo del Giocattolo e del Bambino.",
+  "Midi : déjeuner à l'Osteria Barbagianni, cuisine italienne.",
+  "Après-midi : découverte de Bì La fabbrica del gioco e des arti, puis de la Locomotiva Breda 830.017.",
+  "Fin d'après-midi : promenade au Parco Nord Milano.",
+  "Soir : dîner à la Pizzeria Anacapri ou au Ristorante Pizzeria Costa."
+ ],
+ "trois_jours": [
+  "Jour 1 : journée consacrée aux musées ludiques, avec le Museo del Giocattolo e del Bambino, le Baloon Museum et Bì La fabbrica del gioco e delle arti.",
+  "Jour 2 : journée dédiée à l'image et au patrimoine, avec le MUNAF, les Archivio Giovanni Sacchi, le Palazzo Omodei et la Locomotiva Breda 830.017.",
+  "Jour 3 : journée nature et églises, avec le Parco Nord Milano, quelques églises paroissiales comme Sant'Ambrogio ou San Martino Vescovo, puis la Galleria Campari et un dîner au Villa Campari."
+ ],
+ "pour_qui": "Familles avec enfants et amateurs de musées insolites ou de patrimoine industriel, qui apprécieront un séjour calme, à taille humaine et sans foule.",
+ "date": "2026-12-18T20:54:38Z",
+ "modele": "claude-haiku-5-5"
+}

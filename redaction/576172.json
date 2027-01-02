@@ -1,0 +1,43 @@
+{
+ "accroche": "Blagodarny est une ville du kraï de Stavropol, dans le sud de la Russie, fondée en 1782 et chef-lieu administratif du raïon qui porte son nom. Ses parcs, son monument à Lénine et ses cafés en font une étape calme pour qui veut voir la vie d'une ville de taille moyenne du Caucase du Nord.",
+ "pourquoi": [
+  "Blagodarny est une ville au passé ancien, fondée en 1782, et chef-lieu administratif de son raïon.",
+  "Les parcs de la ville, dont le Parc central et le parc de la Victoire, offrent des espaces de promenade.",
+  "L'allée de la rue Sovetskaïa et le parc d'attractions pour enfants permettent de passer un moment simple en famille ou entre amis.",
+  "Le monument à Lénine et le musée donnent un aperçu de l'histoire locale.",
+  "Les prix y sont modérés : l'indicateur fourni place le niveau des prix à 0,462 par rapport à la France."
+ ],
+ "conseils": [
+  "Prévoyez de vous déplacer à pied entre les parcs et le centre, qui se découvrent plus facilement ainsi.",
+  "Commencez la journée par les parcs, plus agréables avant la chaleur de l'après-midi en été.",
+  "Gardez de la place dans votre emploi du temps pour le musée, dont les horaires sont à vérifier sur place avant votre venue.",
+  "Pour les repas, les cafés sont nombreux dans les données : Europa Café, Magnolia, Legenda et Imperia figurent parmi les adresses citées.",
+  "Si vous cherchez un repas rapide, MacBurger est répertorié comme restauration rapide, tandis que le Shashlychny Dvorik est indiqué comme bar.",
+  "Apprenez quelques mots de russe ou ayez une application de traduction : les noms des lieux et des enseignes sont en cyrillique.",
+  "Préparez des vêtements adaptés à la saison, les écarts de température étant très marqués entre l'hiver et l'été.",
+  "Vérifiez les horaires et l'état actuel des lieux avant de partir, les informations disponibles pouvant ne pas être à jour."
+ ],
+ "a_eviter": [
+  "Venir en hiver sans vêtements chauds : les températures maximales moyennes descendent à 0,8 °C en janvier.",
+  "Visiter en plein été sans protection contre le soleil : les maximales atteignent environ 31 °C en juillet et août.",
+  "Compter sur des horaires précis sans les avoir confirmés, notamment pour le musée et le parc d'attractions.",
+  "Oublier un parapluie ou un imperméable en mai, mois le plus pluvieux avec environ 61 mm de pluie en moyenne.",
+  "Partir sans indication d'adresse ou sans carte : les données ne fournissent pas de détails précis sur chaque lieu."
+ ],
+ "quand_partir": "Les mois les plus agréables semblent être ceux de transition, avec des maximales d'environ 23 °C en mai et 24,6 °C en septembre. La fin de l'été, vers août, reste chaude, avec des maximales autour de 31 °C, et l'hiver est très froid, avec des maximales proches de 0 °C de décembre à février. Les précipitations sont les plus fortes en mai et juin.",
+ "un_jour": [
+  "Matinée : admirez le monument à Lénine (« памятник Ленину ») sur la place de la ville.",
+  "Late morning : visitez le Musée de la ville, dont les horaires sont à confirmer avant votre venue.",
+  "Déjeuner : arrêtez-vous au café Europa Café ou au Magnolia selon votre envie.",
+  "Après-midi : promenez-vous dans le Parc central puis dans le parc de la Victoire.",
+  "Soirée : terminez par une marche dans l'allée de la rue Sovetskaïa, avant de dîner au Shashlychny Dvorik."
+ ],
+ "trois_jours": [
+  "Jour 1 : Découverte du centre. Visitez le monument à Lénine et le musée, puis déjeunez au Europa Café. Terminez l'après-midi au Parc central.",
+  "Jour 2 : Détente dans les parcs. Passez la matinée au parc de la Victoire, puis l'après-midi à l'allée de la rue Sovetskaïa. Dînez au café Legenda.",
+  "Jour 3 : Moment en famille ou entre amis. Consacrez la journée au parc d'attractions pour enfants, avec un repas rapide à MacBurger ou un dîner à l'Imperia café avant de repartir."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux de la vie quotidienne d'une ville russe de taille moyenne, qui apprécient les promenades dans les parcs, les cafés et les lieux historiques simples, et qui acceptent de préparer leur visite sans trop compter sur les infrastructures touristiques.",
+ "date": "2026-12-09T16:01:26Z",
+ "modele": "claude-haiku-5-5"
+}

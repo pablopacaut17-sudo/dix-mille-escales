@@ -1,0 +1,40 @@
+{
+ "accroche": "Pekan Bahapal est une ville indonésienne d'environ 40 000 habitants, où les températures restent presque stables toute l'année, autour de 28 °C. Les données disponibles disent peu de ses sites, mais elles permettent de bien préparer le climat et le budget d'un séjour.",
+ "pourquoi": [
+  "Une ville de taille modeste, d'environ 40 000 habitants, qui se découvre à pied et à une échelle humaine.",
+  "Des températures maximales très stables, entre 27,4 °C en décembre et 28,9 °C en avril, mai et juin.",
+  "Un niveau de prix d'environ 37 % de celui de la France selon l'indicateur disponible, ce qui allège nettement le budget quotidien.",
+  "Un séjour envisageable à presque toute saison, la chaleur variant peu d'un mois à l'autre, seules les pluies changeant davantage."
+ ],
+ "conseils": [
+  "Les faits dont nous disposons ne citent aucun site, aucune adresse et aucun horaire : avant de partir, consultez une source locale ou un office de tourisme pour construire votre programme.",
+  "Téléchargez une carte hors ligne avant le départ, car rien n'indique la qualité de la couverture réseau sur place.",
+  "Emportez des vêtements légers et respirants, les maximales dépassant 27 °C chaque mois de l'année.",
+  "Prévoyez un vêtement de pluie ou un parapluie si vous venez entre septembre et décembre, période où les cumuls mensuels dépassent 280 mm.",
+  "Sortez tôt le matin pour vos déplacements à pied, puis faites une pause à l'ombre pendant les heures les plus chaudes de l'après-midi.",
+  "Vérifiez à l'avance les moyens de paiement acceptés, les données ne les précisant pas ; prévoyez des espèces pour les petites dépenses.",
+  "Si vous voulez éviter les pluies importantes, février et juin sont les mois les moins arrosés des données fournies.",
+  "Comparez les prix sur place plutôt que de vous fier à une conversion mentale : l'indicateur est une moyenne relative à la France, non un tarif."
+ ],
+ "a_eviter": [
+  "Venir en octobre sans protection contre la pluie, puisque c'est le mois le plus arrosé des données (354 mm).",
+  "Partir sans préparation : aucune information fiable sur les sites, les horaires ou les transports n'est disponible ici.",
+  "Prévoir des vêtements chauds, les températures moyennes ne descendant jamais sous 27 °C.",
+  "Estimer le budget uniquement en euros à partir de l'indicateur, sans le confronter aux prix réels relevés sur place."
+ ],
+ "quand_partir": "Les normales fournies montrent des maximales presque constantes, entre 27,4 et 28,9 °C, si bien que la saison compte surtout pour la pluie. Février (136 mm) et juin (156 mm) sont les mois les moins arrosés, tandis qu'octobre (354 mm), septembre, novembre et décembre (de 280 à 298 mm) sont les plus humides.",
+ "un_jour": [
+  "Matin : parcourir le centre à pied avant la chaleur de la journée, la ville étant de taille modeste.",
+  "Fin de matinée : prendre un repas local et observer les prix, nettement inférieurs au niveau français selon l'indicateur.",
+  "Début d'après-midi : pause à l'ombre pendant les heures les plus chaudes, les maximales avoisinant 28 °C.",
+  "Fin d'après-midi : retour vers l'hébergement en profitant de la lumière, avec un parapluie en saison des pluies."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et repérage à pied du quartier de l'hébergement, en évitant l'après-midi le plus chaud.",
+  "Jour 2 : découverte libre de la ville, tôt le matin puis pause pendant la chaleur ; vérifiez au préalable les horaires auprès d'une source locale.",
+  "Jour 3 : temps libre pour les achats et le départ, avec une marge de temps en cas de pluie si la saison est humide."
+ ],
+ "pour_qui": "Ce voyageur qui apprécie une ville à échelle humaine, un budget modéré et qui accepte de préparer son séjour en amont, faute d'informations touristiques dans les faits disponibles.",
+ "date": "2026-12-09T15:21:04Z",
+ "modele": "claude-haiku-5-5"
+}

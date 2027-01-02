@@ -1,0 +1,37 @@
+{
+ "accroche": "Bayonne est une ville française d'environ 44 000 habitants, à taille humaine. On peut la découvrir à pied, au rythme que l'on choisit.",
+ "pourquoi": [
+  "Sa taille modeste permet de tout parcourir à pied sans longs trajets.",
+  "Une ville de cette taille offre un rythme plus calme que celui des grandes métropoles.",
+  "Elle convient à qui préfère observer la vie locale plutôt que de multiplier les visites express.",
+  "Un séjour court y suffit pour en prendre une première impression, et un séjour plus long permet d'aller plus loin."
+ ],
+ "conseils": [
+  "Organisez vos journées autour de la marche : à cette échelle, un plan papier ou une carte sur téléphone suffit largement.",
+  "Vérifiez les horaires d'ouverture des lieux que vous souhaitez visiter, car ils changent selon les saisons et les jours de la semaine.",
+  "Prévoyez des temps libres dans votre programme plutôt que de remplir chaque heure.",
+  "Renseignez-vous sur place auprès de l'office de tourisme pour obtenir les informations à jour sur les visites et les activités.",
+  "Gardez un peu de marge pour les imprévus : une ville moyenne réserve souvent de bonnes surprises en dehors des itinéraires prévus.",
+  "Pensez à vérifier les moyens de transport et les déplacements depuis votre point d'arrivée avant de partir."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée, ce qui donne un séjour pressé et superficiel.",
+  "Partir sans avoir vérifié les horaires d'ouverture, qui peuvent limiter vos visites.",
+  "Ne pas se renseigner sur les conditions météo avant le départ et s'équiper de façon inadaptée."
+ ],
+ "quand_partir": "Les normales climatiques de Bayonne n'ont pas été fournies, je ne peux donc pas fonder de recommandation saisonnière précise. Avant de choisir vos dates, consultez des données météo fiables et récentes pour la ville.",
+ "un_jour": [
+  "Matin : commencer par une promenade à pied dans le centre-ville, sans itinéraire rigide, pour repérer les rues et la vie locale.",
+  "Milieu de journée : faire une pause déjeuner dans un lieu choisi sur place, en demandant conseil aux habitants ou à l'office de tourisme.",
+  "Après-midi : visiter un ou deux lieux dont vous aurez vérifié les horaires d'ouverture au préalable.",
+  "Fin de journée : flâner de nouveau à pied pour profiter de l'ambiance de la ville à l'heure où elle s'anime."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre-ville à pied, avec une première visite des principaux lieux culturels dont vous aurez vérifié les horaires.",
+  "jour 2 : journée consacrée à un quartier ou à une activité choisie sur place, en laissant du temps pour les rencontres et les imprévus.",
+  "jour 3 : temps plus libre pour revenir sur les lieux qui vous ont plu, ou explorer les environs selon vos moyens de transport."
+ ],
+ "pour_qui": "Ce sera surtout le voyageur qui aime flâner à pied et découvrir une ville française de taille moyenne à son propre rythme.",
+ "date": "2026-12-18T21:30:18Z",
+ "modele": "claude-haiku-5-5"
+}

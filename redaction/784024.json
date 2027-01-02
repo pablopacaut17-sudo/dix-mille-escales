@@ -1,0 +1,42 @@
+{
+ "accroche": "Zaječar, ville serbe d'environ 50 000 habitants, se découvre à pied, entre musées, mémoriaux et parcs le long du Timok. Les lieux à voir y forment un parcours compact, qui se prête bien à une visite sans hâte.",
+ "pourquoi": [
+  "Le parcours mêle musées, monuments et mémoriaux, ce qui donne une lecture concrète de l'histoire locale, notamment à travers la Timočka buna, dont plusieurs monuments portent la mémoire.",
+  "La ville compte plusieurs espaces verts, dont le Parc Cara Dušana, la zone verte le long du Timok et la Spomen parc-šuma « Kraljevica ».",
+  "Les deux forts, la Forteresse occidentale et la Forteresse orientale, offrent une visite différente des musées et des parcs.",
+  "Les hauteurs de Beli breg et de Mogila permettent de voir la ville depuis le sommet.",
+  "Les cafés et restaurants de la ville, des pizzerias aux restaurants régionaux, rendent les pauses faciles entre deux visites."
+ ],
+ "conseils": [
+  "Les noms des lieux figurent en cyrillique dans les listes disponibles : repérez-les en cyrillique et en latin pour vous orienter sur les panneaux et les plans.",
+  "Les fiches disponibles ne donnent pas d'horaires : renseignez-vous sur place ou auprès de chaque lieu avant de fixer l'ordre de vos visites.",
+  "Groupez les musées du centre (Radul-begov konak, Musée de la ville, Archives historiques « Timočka Krajina ») sur une même matinée pour limiter les allers-retours.",
+  "Réservez une partie de votre temps pour les mémoriaux : ils sont nombreux et répartis dans la ville, et chacun se visite en quelques minutes.",
+  "Le Parc Cara Dušana et la zone verte le long du Timok se prêtent à une promenade entre deux visites.",
+  "Pour une pause, les cafés sont nombreux, comme le Omladinski centar Zaječar, le F Cafe, le Сквер ou le D.G. Caffe.",
+  "Pour un repas rapide, American Style 019 propose burgers, pizzas et plats régionaux, et Libero sert des kebabs.",
+  "Pour un repas plus posé, Dva Brata, Beba, Rivendell ou Код Меде sont des restaurants cités dans les fiches."
+ ],
+ "a_eviter": [
+  "Ne pas partir sans vérifier les horaires d'ouverture des musées et des forts : ces informations ne figurent pas dans les fiches disponibles.",
+  "Ne pas s'attendre à trouver les noms traduits en français sur place : la plupart sont en serbe, parfois en cyrillique.",
+  "Ne pas enchaîner tous les mémoriaux d'affilée sans pause : ils sont nombreux et leur visite demande de la concentration.",
+  "Ne pas laisser de côté les hauteurs : Beli breg et Mogila offrent une autre perspective sur la ville."
+ ],
+ "quand_partir": "Les faits fournis ne comportent pas de normales climatiques pour Zaječar, et il n'est donc pas possible de recommander une saison précise à partir de ces seules données. Avant de partir, consultez les prévisions et les conditions météo habituelles de la région, car plusieurs étapes se font en extérieur (parcs, forts, sommets).",
+ "un_jour": [
+  "Matin : visite du Radul-begov konak, puis du Musée de la ville (Музеј града Зајечара).",
+  "Milieu de matinée : passage aux Archives historiques « Timočka Krajina » et au monument à Nikola Pašić.",
+  "Midi : déjeuner à Dva Brata ou American Style 019.",
+  "Après-midi : promenade au Parc Cara Dušana, puis le long de la zone verte du Timok, et visite de la Костурница.",
+  "Fin de journée : pause au Omladinski centar Zaječar ou au F Cafe."
+ ],
+ "trois_jours": [
+  "Jour 1 : Centre-ville et musées, avec le Radul-begov konak, le Musée de la ville et les Archives historiques « Timočka Krajina », suivis du monument à Nikola Pašić et du Parc Cara Dušana.",
+  "Jour 2 : Mémoire et hauteurs, avec la visite des monuments de la Timočka buna (Споменик Вешала, Споменик стрељаним жртвама Тимочке буне, Споменик палим борцима Тимочке Крајине), puis la montée à Beli breg et à Mogila.",
+  "Jour 3 : Forts et nature, avec la Forteresse occidentale et la Forteresse orientale, la Spomen parc-šuma « Kraljevica » et la zone verte le long du Timok, avec un déjeuner à Libero ou Роштиљ Која."
+ ],
+ "pour_qui": "Ce voyage convient surtout à un voyageur curieux d'histoire et de mémoire locale, qui aime marcher, visiter à son rythme et découvrir une ville peu touristique.",
+ "date": "2026-12-18T21:21:54Z",
+ "modele": "claude-haiku-5-5"
+}

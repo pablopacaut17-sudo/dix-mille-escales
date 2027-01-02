@@ -1,0 +1,40 @@
+{
+ "accroche": "Maştağa, ville d'Azerbaïdjan de 40 092 habitants, se découvre à un rythme tranquille, entre monuments, parcs et cafés de quartier. Ce guide ne retient que ce que les données vérifiées permettent d'affirmer, et signale ce qu'il faudra vérifier sur place.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec ses 40 092 habitants, qui se prête à une découverte sans hâte.",
+  "Une série de monuments et de lieux de mémoire, du Monument Çıldağ à l'Abidə en passant par le Mémorial consacré à M. Məmmədyarov.",
+  "Des parcs variés, du Heydər Əliyev Parkı au Mədəniyyət Parkı de Nardaran, pour une pause au calme entre deux visites.",
+  "Une vie de café animée, avec une quinzaine d'adresses de restauration, des salons de thé aux tables plus formelles."
+ ],
+ "conseils": [
+  "Les noms des lieux sont donnés en azerbaïdjanais : notez-les avant de partir et montrez-les aux passants ou sur une carte pour vous orienter.",
+  "Le nom de Nardaran revient plusieurs fois (parc, district, site à voir) : précisez l'adresse exacte que vous cherchez avant de vous déplacer.",
+  "Plusieurs adresses portent le nom de « Şadlıq » (Şadlıq Evi ou Şadlıq Sarayı) : il s'agit de lieux de fête, pas nécessairement de restaurants ordinaires, donc renseignez-vous avant de venir pour un simple repas.",
+  "Les monuments Çıldağ, Abidə et 8 Qapı Ziyarətgahı peuvent être regroupés dans un même trajet pour limiter les allers-retours.",
+  "Les Çay Evi (maisons de thé) comme Araz Çay Evi ou Orient Çay Evi conviennent bien comme étape entre deux visites.",
+  "Les horaires, tarifs et jours de fermeture ne figurent pas dans les données disponibles : vérifiez-les sur place ou auprès de chaque établissement.",
+  "Une carte à jour, sur téléphone, sera plus utile qu'une liste d'adresses, car aucune coordonnée précise n'est fournie ici.",
+  "Un traducteur sur téléphone facilitera les échanges, l'azerbaïdjanais étant la langue des noms de lieux comme des menus."
+ ],
+ "a_eviter": [
+  "Confondre les parcs : le Mədəniyyət Parkı de Nardaran et le Heydər Əliyev Parkı sont deux lieux distincts.",
+  "Se rendre dans une adresse de restauration sans vérifier s'il s'agit d'une salle de fête (Şadlıq) ou d'un café.",
+  "Compter sur des horaires supposés : aucune donnée d'horaire n'est disponible pour ces lieux.",
+  "Aborder le Şəhidlər Xiyabanı (Allée des Martyrs) comme un simple espace de promenade : c'est un lieu de mémoire."
+ ],
+ "quand_partir": "Les données fournies ne contiennent pas de normales climatiques pour Maştağa : je ne peux donc recommander ni saison ni mois précis sans risquer d'inventer. Consultez un service météorologique récent avant de fixer vos dates, et choisissez des jours où les parcs et les monuments en plein air vous semblent praticables.",
+ "un_jour": [
+  "Matin : visite du Monument Çıldağ, puis de l'Abidə (Monument).",
+  "Midi : déjeuner au Qəsr Restoran ou au Şahin Restoran.",
+  "Après-midi : 8 Qapı Ziyarətgahı, puis promenade au Heydər Əliyev Parkı.",
+  "Fin de journée : pause au Sərin Kafe ou à l'Orient Çay Evi."
+ ],
+ "trois_jours": [
+  "Jour 1 : monuments. Monument Çıldağ, Abidə, 8 Qapı Ziyarətgahı, puis le Mémorial M. Məmmədyarov heykəli.",
+  "Jour 2 : parcs et détente. Heydər Əliyev Parkı, Şəhidlər Xiyabanı, İstirahət Mərkəzi, puis Mədəniyyət Parkı de Nardaran.",
+  "Jour 3 : quartiers et cafés. Kirov Dairəsi, Məmmədyarov Dairəsi, Nardaran Dairəsi et Abşeron Dairəsi, avec des pauses au Dostluq Kafe, au Bizim Mətbəxt Kafe ou au Karvan Restoran."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie de quartier et des monuments, qui aime flâner sans programme serré et accepte de vérifier les informations pratiques sur place.",
+ "date": "2026-12-18T21:38:54Z",
+ "modele": "claude-haiku-5-5"
+}

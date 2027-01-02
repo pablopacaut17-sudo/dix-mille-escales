@@ -1,0 +1,43 @@
+{
+ "accroche": "Macaé, au nord-est de l'État de Rio de Janeiro, est une ville côtière où la route longe la mer et où l'on traverse le centre-ville sans quitter le rythme local. Entre places ombragées, sommets accessibles et restaurants de fruits de mer, elle se visite à petite vallée, au gré des envies.",
+ "pourquoi": [
+  "Le littoral est au centre de la vie locale : la route RJ-106 suit toute la côte, de Rio das Ostras à Carapebus, en traversant le centre-ville.",
+  "Le Morro do Engenheiro offre un point de vue depuis son sommet, une belle étape pour embrasser la ville d'un coup d'œil.",
+  "Les nombreuses places et parcs, comme la Praça da Imbetiba ou le Parque da Cidade, permettent de flâner entre deux visites.",
+  "La ville garde des traces de son passé, avec les ruines du Farol Velho et le Solar dos Mellos, qui se visitent en mêlant histoire et paysages.",
+  "Les prix sont sensiblement plus bas qu'en France, d'après l'indicateur disponible, ce qui rend la table et les sorties plus accessibles."
+ ],
+ "conseils": [
+  "Pour rejoindre les villes voisines, comme Rio das Ostras au sud ou Conceição de Macabu au nord, la voiture est le moyen le plus commode, la BR-101 et la RJ-168 desservant ces axes.",
+  "Le centre-ville se parcourt à pied, mais prévoyez de la marche sous une chaleur soutenue, car les températures maximales dépassent souvent 25 °C toute l'année.",
+  "Pour le sommet du Morro do Engenheiro et les ruines du Farol Velho, partez tôt dans la journée, avant la chaleur de midi.",
+  "Les places de la ville, nombreuses et de quartiers différents, sont d'agréables haltes pour se reposer à l'ombre entre deux visites.",
+  "Au Solar dos Mellos et au Museu do legislativo, vérifiez les horaires d'ouverture sur place, car ils ne figurent pas dans ce guide.",
+  "Pour manger du poisson et des fruits de mer, O Lagostão est une adresse à retenir, tandis que O Esquinão propose la costela no bafo.",
+  "Si vous aimez les pâtes ou les pizzas, plusieurs restaurants italiens et pizzerias sont présents dans la ville, comme Família La Massas ou Babbo Giovanni.",
+  "Pour une pause plus légère, le Café com Arte et le Pier 17 offrent un cadre agréable pour un café ou un repas régional."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée en voiture : les lieux sont dispersés entre le centre, le littoral et l'arrière-pays, et les trajets prennent du temps.",
+  "Visiter les sites en plein après-midi sous le soleil, surtout le sommet du Morro do Engenheiro, sans eau ni protection.",
+  "Partir en novembre ou en décembre sans prévoir de pluie : ce sont les mois les plus arrosés, avec près de 200 mm en décembre.",
+  "Compter sur le train pour se déplacer : la voie Leopoldina, qui reliait Rio de Janeiro à l'Espírito Santo, sert aujourd'hui à peine.",
+  "Supposer que tous les musées et monuments sont ouverts à toute heure : vérifiez les horaires avant de vous déplacer."
+ ],
+ "quand_partir": "Les mois de juin à août sont les plus secs, avec environ 35 à 40 mm de pluie par mois, et les températures maximales restent autour de 25 °C. Janvier, novembre et décembre sont au contraire les plus pluvieux, avec des cumuls qui dépassent 170 mm, à éviter si vous tenez aux visites en extérieur. Février reste la période la plus chaude, avec des maximales proches de 28,5 °C.",
+ "un_jour": [
+  "Commencez par le Largo do Pão de Queijo, puis rejoignez la Praça da Imbetiba, en bord de mer, pour vous imprégner du rythme local.",
+  "Visitez le Solar dos Mellos, puis le Museu do legislativo, en prenant le temps de flâner dans les rues du centre.",
+  "Déjeunez à O Lagostão pour des fruits de mer, ou au Pier 17 pour une cuisine régionale.",
+  "Dans l'après-midi, rendez-vous au Parque da Cidade, ou à la Praça Santos Dumont, pour une pause à l'ombre.",
+  "Terminez par la Chama do petróleo, un monument qui rappelle la place de l'activité pétrolière dans la ville, avant de dîner à Le Risotto Gourmet ou Café com Arte."
+ ],
+ "trois_jours": [
+  "jour 1 : Découverte du centre-ville, avec le Largo do Pão de Queijo, la Praça Santos Dumont et l'Igreja de Santana, puis dîner au Restaurante Santa Fé ou à Brazão.",
+  "jour 2 : Journée sur le littoral, avec la Praça da Imbetiba, les ruines du Farol Velho et un déjeuner à O Lagostão, suivi d'une balade au Parque Valentina Miranda.",
+  "jour 3 : Sortie vers le sommet du Morro do Engenheiro tôt le matin, puis visite du Solar dos Mellos et de la Chama do petróleo, avant de rejoindre la RJ-162 vers l'arrière-pays pour une demi-journée nature à l'APA Municipal Rio Novo."
+ ],
+ "pour_qui": "Le voyageur curieux de villes côtières authentiques, qui aime marcher, découvrir des places et des restaurants locaux, et qui accepte de louer une voiture pour explorer les environs.",
+ "date": "2026-12-19T02:45:51Z",
+ "modele": "claude-haiku-5-5"
+}

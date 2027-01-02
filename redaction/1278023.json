@@ -1,0 +1,42 @@
+{
+ "accroche": "Badagara, ville indienne d'environ 76 500 habitants, se découvre surtout à pied et à table, avec un parc nommé SandBanks et une vingtaine d'adresses où manger. Les données disponibles sont modestes, alors vérifiez sur place ce qui compte pour votre visite.",
+ "pourquoi": [
+  "Badagara est une ville de taille modeste, d'environ 76 500 habitants, à l'écart des itinéraires les plus fréquentés.",
+  "Le parc SandBanks, seul lieu de visite recensé, offre une pause en plein air à intégrer à une journée tranquille.",
+  "La restauration est variée : hôtels avec restaurant, cafés, glaciers, boulangeries et grills figurent dans la liste.",
+  "Les prix sont nettement plus bas qu'en France : l'indicateur fourni les situe à environ 0,3 fois le niveau français.",
+  "Les mois de décembre à février sont très secs, avec peu de pluie et des températures maximales autour de 29 à 32 °C."
+ ],
+ "conseils": [
+  "Le seul lieu de visite recensé étant le parc SandBanks, prévoyez une journée légère : la ville se prête davantage à la flânerie et aux pauses gourmandes qu'aux visites chargées.",
+  "Les hôtels de la liste, comme Hotel Midtown ou Hotel Silver, proposent des restaurants et peuvent servir de point de repère pour un repas sur place.",
+  "Pour une pause sucrée ou une petite faim en journée, Savory Bakes et la Bakery sont les adresses à retenir.",
+  "Après la chaleur de mars et avril, le glacier dessi cuppa est une étape toute trouvée.",
+  "Chicking et MRA apparaissent deux fois dans la liste, avec des descriptions différentes : ne les confondez pas et précisez ce que vous cherchez.",
+  "Les horaires et adresses précises ne figurent pas dans les données : confirmez-les auprès de votre hébergement ou sur place avant de vous déplacer.",
+  "Avec des prix environ trois fois inférieurs à ceux de la France selon l'indicateur, votre budget ira loin, mais gardez une marge pour les imprévus.",
+  "Entre mars et mai, les températures maximales atteignent ou dépassent 30 °C : emportez de l'eau et un chapeau, et sortez plutôt tôt le matin."
+ ],
+ "a_eviter": [
+  "Venir en pleine mousson, en juin et juillet, quand les pluies dépassent 570 mm par mois, ce qui complique les sorties en plein air.",
+  "Partir du principe que tous les restaurants sont ouverts aux mêmes heures : aucun horaire n'étant fourni, vérifiez avant de vous déplacer.",
+  "Prévoir des visites en extérieur en milieu de journée en mars et avril, quand les maxima avoisinent 32 °C.",
+  "Confondre les deux entrées Chicking ou les deux entrées MRA, qui n'ont pas la même activité dans la liste.",
+  "Chercher une offre culturelle riche : les données ne recensent qu'un seul lieu à visiter."
+ ],
+ "quand_partir": "Les mois les plus secs vont de décembre à février, avec 25, 4 et 7 mm de pluie, et des maxima entre 29 et 32 °C. Mars et avril sont secs mais très chauds, autour de 32 °C. Juin et juillet, avec plus de 570 mm de pluie chacun, sont les mois les plus arrosés ; septembre à novembre reste humide, avec des températures un peu plus douces.",
+ "un_jour": [
+  "Matinée : rejoindre le parc SandBanks et y flâner avant la chaleur de la journée.",
+  "Midi : déjeuner à l'Hotel Midtown ou au North Park Restaurant, deux adresses de la liste.",
+  "Après-midi : pause glacée chez dessi cuppa.",
+  "Soir : dîner au Chicking, adresse proposée pour les burgers, le poulet et le grill."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du parc SandBanks le matin, puis déjeuner à l'Hotel Midtown et repos l'après-midi.",
+  "jour 2 : pause café au Cafe Lorca, puis dîner au Savoury Restaurant ou au Metro, selon l'envie.",
+  "jour 3 : petit-déjeuner à Savory Bakes ou à la Bakery, puis dessert chez dessi cuppa avant de quitter la ville."
+ ],
+ "pour_qui": "Ce voyageur curieux, attiré par les tables locales et les escales sans programme chargé, qui apprécie les budgets modérés et accepte de vérifier les informations pratiques sur place.",
+ "date": "2026-12-09T10:35:24Z",
+ "modele": "claude-haiku-5-5"
+}

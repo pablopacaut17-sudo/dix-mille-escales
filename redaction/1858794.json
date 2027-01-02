@@ -1,0 +1,41 @@
+{
+ "accroche": "Kōnosu est une ville de la préfecture de Saitama, au Japon, peuplée d'environ 116 800 habitants. On y découvre un quotidien japonais ordinaire, rythmé par de nombreux parcs de quartier, une histoire locale claire et des restaurants simples.",
+ "pourquoi": [
+  "Une ville à taille humaine, qui permet d'observer la vie quotidienne d'une cité de la préfecture de Saitama.",
+  "Un réseau de parcs dense : les fiches recensent une quarantaine d'espaces verts, du grand 鴻巣公園 à de petits jardins de quartier.",
+  "Une histoire lisible : bourg créé en 1889, ville depuis le 30 septembre 1954, puis agrandie le 1er octobre 2005 par l'intégration de Fukiage et Kawasato.",
+  "Une cuisine variée et abordable, des ramen et udon aux menus de restauration japonaise, en passant par la cuisine italienne.",
+  "Un climat très contrasté, avec des étés chauds et humides et des hivers frais, qui donne des visages différents à la ville selon la saison."
+ ],
+ "conseils": [
+  "Faites des parcs le cœur de votre visite : commencez par 鴻巣公園 ou 上谷総合公園, qui figurent parmi les espaces les plus cités.",
+  "Pour comprendre la commune, passez au 川里郷土資料館, le musée de Kawasato, dont l'intégration en 2005 marque l'histoire récente de la ville.",
+  "Le site 一里塚 est un site archéologique : prévoyez-le en fin de parcours, à pied, pour le replacer dans le paysage local.",
+  "Pour un déjeuner rapide, 資さんうどん propose des udon, et 福よし ou 九州筑豊ラーメン山小屋 des ramen.",
+  "Pour un repas plus proche des habitudes locales, 大衆食堂 定食のまる大 sert des menus japonais simples.",
+  "Selon l'indice fourni, les prix sont environ 15 % inférieurs à ceux de la France (0,847), ce qui facilite le budget repas.",
+  "Les familles trouveront de nombreuses petites aires de jeux, comme 小松二丁目遊園地 ou 松原4丁目遊園地.",
+  "Prévoyez un parapluie en mai et en septembre, les mois les plus arrosés, et sortez tôt en été pour éviter la chaleur de l'après-midi."
+ ],
+ "a_eviter": [
+  "Attendre des monuments spectaculaires : la liste des lieux à voir repose surtout sur des parcs, avec un musée et quelques sites ponctuels.",
+  "Visiter en pleine chaleur d'août, mois où la température maximale moyenne atteint 32,6 °C.",
+  "Partir sans protection contre la pluie en septembre, qui compte en moyenne 202 mm de précipitations sur 14 jours.",
+  "Se fier uniquement à ces fiches pour organiser sa journée : horaires, fermetures et prix sont à vérifier sur place avant de se déplacer."
+ ],
+ "quand_partir": "Avril (19,6 °C de maximale moyenne, 152 mm de pluie) et novembre (17,4 °C, 79 mm sur 7 jours de pluie) offrent des températures modérées et moins de pluie qu'en mai ou en septembre. Juillet et août sont chauds, avec des maximales de 31,9 °C et 32,6 °C. Janvier est le mois le plus frais, avec une maximale moyenne de 9,4 °C, mais aussi le plus sec, avec 35 mm.",
+ "un_jour": [
+  "Matin : promenade dans le parc 鴻巣公園, l'un des espaces verts les plus notables de la ville.",
+  "Midi : déjeuner à la 大衆食堂 定食のまる大, pour un repas japonais simple, ou aux udon de 資さんうどん.",
+  "Après-midi : visite du 川里郷土資料館, le musée qui retrace l'histoire du secteur de Kawasato.",
+  "Fin de journée : détour par le site archéologique 一里塚, puis halte au 上谷総合公園."
+ ],
+ "trois_jours": [
+  "jour 1 : parcs et nature urbaine — matinée au 上谷総合公園, déjeuner au 鴻巣公園 ou dans les environs, après-midi au parc 城山ふるさとの森.",
+  "jour 2 : histoire locale — visite du 川里郷土資料館 et du site 一里塚, puis découverte du 宮地公園 et du mémorial 正四尺玉煙火筒.",
+  "jour 3 : quartiers et gourmandises — balade dans les parcs 川里中央公園, せせらぎ公園 et 箕田水上公園, repas aux ramen de 福よし, et pause glace chez サーティワンアイスクリーム."
+ ],
+ "pour_qui": "Ce sera le voyageur curieux du quotidien japonais, qui aime flâner dans les parcs, prendre son temps et manger simplement, plutôt que celui qui cherche des monuments à cocher.",
+ "date": "2026-12-19T03:49:01Z",
+ "modele": "claude-haiku-5-5"
+}

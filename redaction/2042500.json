@@ -1,0 +1,44 @@
+{
+ "accroche": "Namyang-nodongjagu, ville d'environ 66 000 habitants, se découvre à pied entre un mémorial, un musée et deux parcs. Ses adresses de barbecue, de nouilles et de cafés donnent un aperçu de la table locale.",
+ "pourquoi": [
+  "Le mémorial 영생탑 offre un point d'entrée simple pour découvrir la ville.",
+  "Les parcs 日月山公园 et 图们江公园 se prêtent à des promenades tranquilles.",
+  "Le 图们博物馆 permet d'approfondir l'histoire locale avant de flâner.",
+  "Avec une population d'environ 66 000 habitants, la ville reste à taille humaine.",
+  "Les restaurants de barbecue, de nouilles et les cafés offrent une variété de repas et de pauses."
+ ],
+ "conseils": [
+  "Prévoir du temps pour les deux parcs, qui se parcourent aisément à pied.",
+  "Comparer deux adresses de barbecue, 小筋烧烤 et 江浦东烧烤城, pour trouver celle qui vous convient.",
+  "Pour les nouilles, 刘老六, 李先生, 清真牛肉 et 米线 sont les adresses à retenir.",
+  "Faire une pause sucrée à 蜜雪冰城, réputé pour ses glaces et son bubble tea.",
+  "Noter à l'avance les noms des lieux, donnés ici en hangeul ou en caractères chinois, pour faciliter les demandes sur place.",
+  "Vérifier les horaires des musées et du mémorial avant de vous déplacer.",
+  "Emporter un parapluie en juillet et en août, mois les plus arrosés de l'année.",
+  "S'habiller en couches selon la saison, les températures variant fortement entre hiver et été.",
+  "Terminer la journée au bar 蓝瑟 si vous souhaitez une soirée calme."
+ ],
+ "a_eviter": [
+  "Venir en plein été sans parapluie : juillet (137 mm) et août (133 mm) sont les mois les plus pluvieux.",
+  "Sous-estimer le froid de janvier et février, avec des températures maximales moyennes négatives.",
+  "Concentrer toutes les visites sur une seule journée, entre mémorial, musée et deux parcs.",
+  "Se limiter à un seul restaurant alors que plusieurs adresses de barbecue et de nouilles sont disponibles.",
+  "Partir sans avoir noté les noms des lieux dans leur écriture d'origine."
+ ],
+ "quand_partir": "Les mois les plus agréables selon les normales sont mai et juin, avec des maximales moyennes de 20,2 °C puis 24,6 °C, et septembre (21,7 °C). Juillet et août sont les plus chauds (26,8 °C et 26,6 °C), mais aussi les plus pluvieux, avec plus de 130 mm chacun. Janvier et février sont très froids, avec des maximales moyennes de -8,5 °C et -4,2 °C.",
+ "un_jour": [
+  "Matin : visite du mémorial 영생탑.",
+  "Midi : déjeuner de nouilles chez 刘老六 ou 李先生.",
+  "Après-midi : découverte du 图们博物馆.",
+  "Fin d'après-midi : promenade au parc 图们江公园 ou 日月山公园.",
+  "Soir : barbecue à 江浦东烧烤城 ou 小筋烧烤, puis verre au bar 蓝瑟."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du mémorial 영생탑 et du 图们博物馆, déjeuner de nouilles chez 清真牛肉.",
+  "Jour 2 : promenade au parc 日月山公园, pause au café Cafe Rottibun, dîner de barbecue à 小筋烧烤.",
+  "Jour 3 : balade au parc 图们江公園, pause au café 因咖啡 ou chez 蜜雪冰城, soirée au bar 蓝瑟."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne dans une ville modeste, qui aime les promenades dans les parcs, la cuisine simple et les lieux de mémoire.",
+ "date": "2026-12-09T11:10:23Z",
+ "modele": "claude-haiku-5-5"
+}

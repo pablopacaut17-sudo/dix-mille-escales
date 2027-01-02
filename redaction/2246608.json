@@ -1,0 +1,35 @@
+{
+ "accroche": "Poukham Un est une ville sénégalaise d'environ 24 000 habitants, qui se découvre à pied et au gré des rencontres. Les informations vérifiées sur elle sont encore peu nombreuses, ce qui invite à arriver avec un esprit d'exploration.",
+ "pourquoi": [
+  "Avec environ 24 000 habitants, la ville offre une échelle humaine, facile à parcourir à pied.",
+  "Ce type de localité permet de se confronter à un quotidien sénégalais loin des itinéraires les plus fréquentés.",
+  "Le Café de la Gare fournit un point d'arrêt simple pour observer la vie locale."
+ ],
+ "conseils": [
+  "Le Café de la Gare est la seule adresse de restauration dont nous disposons ; prévoyez de vérifier ses horaires sur place, car ils ne figurent pas dans nos informations.",
+  "Renseignez-vous auprès des habitants ou de votre hébergement sur les lieux à visiter, nos faits ne mentionnant pas d'autres sites.",
+  "Prévoyez des liquidités, les moyens de paiement acceptés n'étant pas précisés.",
+  "Avant le départ, vérifiez les moyens de transport pour rejoindre la ville, ces informations n'étant pas disponibles dans nos faits.",
+  "Gardez le contact d'un interlocuteur local ou de votre hébergement pour vous orienter une fois sur place.",
+  "Demandez le nom des lieux à votre arrivée plutôt que de compter sur une liste préétablie : nous n'en avons pas pour cette ville."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires du Café de la Gare, qui ne sont pas connus de notre côté.",
+  "Se fier à une liste d'adresses ou de prix non vérifiée ; aucune donnée tarifaire n'est disponible pour cette ville.",
+  "Arriver sans plan de transport ni d'hébergement confirmé, faute d'informations fiables à ce sujet."
+ ],
+ "quand_partir": "Les normales climatiques de Poukham Un ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une période précise. Consultez des données météorologiques récentes pour la région avant de fixer vos dates.",
+ "un_jour": [
+  "Matin : arrivée et installation, en vérifiant vos moyens de transport et votre hébergement.",
+  "Midi : pause au Café de la Gare, dont il convient de confirmer les horaires avant de s'y rendre.",
+  "Après-midi : promenade à pied à travers la ville pour se familiariser avec ses rues et ses habitants."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et déjeuner au Café de la Gare.",
+  "jour 2 : journée libre pour explorer la ville à pied et interroger les habitants sur les lieux à découvrir.",
+  "jour 3 : dernières visites selon vos découvertes, puis départ."
+ ],
+ "pour_qui": "Ce voyageur autonome, à l'aise pour s'orienter sans itinéraire balisé et curieux de la vie quotidienne dans une petite ville sénégalaise.",
+ "date": "2026-12-18T22:33:42Z",
+ "modele": "claude-haiku-5-5"
+}

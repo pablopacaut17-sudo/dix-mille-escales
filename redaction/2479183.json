@@ -1,0 +1,42 @@
+{
+ "accroche": "Souma est une ville algérienne d'environ 40 745 habitants, qui se découvre à un rythme simple : un parc, quelques cafés et restaurants. Les informations vérifiées sur la ville sont peu nombreuses, mais elles suffisent pour une journée bien remplie.",
+ "pourquoi": [
+  "Souma est une ville de taille modeste, où l'on peut se déplacer sans longue logistique.",
+  "Le Parc Dounia est le lieu de visite recensé dans nos informations.",
+  "Les cafés, comme Café lahbab chez Rabah ou Buvette 10', offrent des pauses agréables pour observer la vie locale.",
+  "Khaimat Hadj Brahim propose une cuisine régionale, une bonne occasion de goûter aux saveurs du pays."
+ ],
+ "conseils": [
+  "Vérifiez les horaires et les jours d'ouverture de chaque adresse avant de vous déplacer, car ces informations ne figurent pas dans nos relevés.",
+  "Pour goûter à la cuisine régionale, réservez votre déjeuner à Khaimat Hadj Brahim, en demandant sur place ce qui est proposé ce jour-là.",
+  "Faites de Café lahbab chez Rabah une halte de fin d'après-midi, un bon moyen de prendre le rythme de la ville.",
+  "Gardez Buvette 10' pour un café rapide entre deux visites.",
+  "Le Resto U figure parmi les adresses de restauration, mais ses conditions d'accès ne sont pas précisées ici : renseignez-vous avant de compter dessus.",
+  "Notez les adresses et les numéros utiles avant de partir, afin de pouvoir vous repérer même sans réseau.",
+  "Demandez à votre hébergement ou à des habitants les meilleurs moments pour profiter du parc.",
+  "Prévoyez vos moyens de paiement en vérifiant à l'avance ce qu'acceptent les établissements."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires d'ouverture sans les avoir vérifiés sur place.",
+  "Limiter votre séjour au seul parc : prévoyez aussi du temps pour les cafés et restaurants.",
+  "Supposer que le Parc Dounia est accessible à toute heure.",
+  "Vous fier uniquement à ces fiches sans les croiser avec des sources récentes.",
+  "Arriver sans plan de repli si l'un des établissements est fermé le jour de votre visite."
+ ],
+ "quand_partir": "Les normales climatiques de Souma ne figurent pas dans les faits vérifiés dont nous disposons : nous ne pouvons donc recommander aucune période précise. Consultez des prévisions récentes avant de partir, en particulier si vous comptez passer du temps en plein air au parc.",
+ "un_jour": [
+  "Commencez la matinée au Parc Dounia, seul lieu à visiter recensé dans nos informations.",
+  "Faites une pause café à Buvette 10' à la sortie du parc.",
+  "Déjeunez à Khaimat Hadj Brahim, restaurant de cuisine régionale.",
+  "Passez l'après-midi à marcher dans la ville à votre rythme, en gardant en tête les adresses citées.",
+  "Terminez la journée au Café lahbab chez Rabah, si vous souhaitez une dernière halte tranquille."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Parc Dounia, déjeuner à Khaimat Hadj Brahim et pause au Café lahbab chez Rabah.",
+  "Jour 2 : retour au Parc Dounia à un autre moment de la journée, puis café à Buvette 10' et découverte libre de la ville à pied.",
+  "Jour 3 : dîner au Resto U après avoir vérifié ses conditions d'accès, puis temps libre pour revenir sur les lieux appréciés. Nos informations ne recensant pas d'autres lieux, prévoyez de compléter votre programme sur place."
+ ],
+ "pour_qui": "Le voyageur curieux qui aime les petites villes, les cafés de quartier et la cuisine régionale, et qui accepte de préparer lui-même son itinéraire.",
+ "date": "2026-12-18T21:37:31Z",
+ "modele": "claude-haiku-5-5"
+}

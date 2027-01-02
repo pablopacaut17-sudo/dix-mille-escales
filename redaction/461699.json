@@ -1,0 +1,42 @@
+{
+ "accroche": "Nichée dans l'oblast de Riazan, Sassovo est née d'un village de marais traversé par une ligne de chemin de fer. Elle se découvre à pied, entre monuments de guerre, parcs, musées locaux et cafés de la rue centrale.",
+ "pourquoi": [
+  "Une histoire ferroviaire ancienne : la ligne Riazan-Sasovo, ouverte en 1893 dans le cadre du chemin de fer Moscou-Kazan, a longtemps rythmé la vie locale, et une locomotive est aujourd'hui un site à voir.",
+  "Une mémoire de guerre dense : l'ensemble commémoratif, l'obélisque de la Victoire, l'allée des héros et le buste de bronze du héros de l'Union soviétique A.S. Michinou, érigé dans la rue centrale.",
+  "Une légende locale : le nom de la ville renverrait au marais où se cachait Sasa, un défenseur des pauvres qui redistribuait aux paysans l'argent pris aux propriétaires fonciers.",
+  "Un lien littéraire : Varvara Petrovna, mère de l'écrivain Ivan Tourgueniev, était une riche propriétaire de Sassovo au XIXe siècle.",
+  "Une ville en mutation : au début du XXIe siècle, de nouvelles rues et de nouveaux immeubles apparaissent, et une usine dotée d'une chaîne de production automatique lui donne une seconde vie."
+ ],
+ "conseils": [
+  "Commencez par la rue centrale, où se dresse le buste d'A.S. Michinou : c'est le point de départ idéal pour se repérer.",
+  "Les lieux sont référencés sous leur nom russe, souvent en cyrillique : notez-les dans cet alphabet ou gardez une application de traduction à portée de main.",
+  "Réservez une matinée aux parcs et allées de mémoire, comme le parc du 40e anniversaire du VLKSM, le parc Pionerski ou l'allée des héros.",
+  "Pour un café, vous avez le choix entre Mario, Oazis, « 3 ступеньки » et Жаренное солнце ; pour un repas assis, Охотник, Сага, Цна ou Старый Город.",
+  "Pour un repas rapide, Time Food (doner, shawarma, pizza) et Горячие пирожки sont les adresses relevées.",
+  "Le musée d'histoire et d'étude du terroir (Сасовский историко-краеведческий музей) et le musée de la chanson russe A. Averkine complètent utilement la visite.",
+  "Le niveau des prix est, selon l'indice disponible, d'environ 0,46 de celui de la France : un budget modéré suffit largement.",
+  "Les horaires et tarifs des sites ne figurent pas dans mes relevés : renseignez-vous sur place avant de vous déplacer."
+ ],
+ "a_eviter": [
+  "Venir en attendant un programme de grande ville : l'essentiel tient en quelques lieux de mémoire, quelques musées et des promenades.",
+  "Ignorer la saison : l'hiver est très froid, avec des températures maximales autour de -8 °C en janvier.",
+  "Vous arrêter à un seul chiffre de population : les données divergent, avec 27 564 habitants en 2013 d'un côté et 29 858 de l'autre.",
+  "Traiter les monuments comme de simples arrêts photo : ils honorent des habitants morts pendant la Grande Guerre patriotique et d'autres conflits."
+ ],
+ "quand_partir": "Les mois les plus doux vont de mai à septembre, avec des maximales de 19,2 °C en mai et jusqu'à 25,4 °C en juillet. Juin est le mois le plus pluvieux, avec 77 mm de pluie, mais l'été reste agréable pour marcher. L'hiver, avec des maximales de -8,1 °C en janvier, est nettement plus rude.",
+ "un_jour": [
+  "Matin : promenade dans la rue centrale et halte devant le buste de bronze d'A.S. Michinou.",
+  "Fin de matinée : parc du 40e anniversaire du VLKSM, parc Pionerski et allée des héros.",
+  "Midi : déjeuner à Охотник, Сага ou Цна.",
+  "Après-midi : visite du musée d'histoire locale (Сасовский историко-краеведческий музей) et du musée de la chanson russe A. Averkine.",
+  "Fin de journée : obélisque de la Victoire et flamme éternelle (Вечный огонь), puis café à « 3 ступеньки »."
+ ],
+ "trois_jours": [
+  "jour 1 : histoire ferroviaire et ville ancienne, avec la locomotive Паровоз Л-3498, les ruines de la Казарма 379 км, la rue centrale et le buste de A.S. Michinou.",
+  "jour 2 : mémoire de guerre, avec le monument à la mère du soldat, le monument à Tarane, le monument aux liquidateurs de Tchernobyl, le monument aux Afghans, l'avion AN-2, le monument aux garde-frontières et l'obélisque de la Victoire.",
+  "jour 3 : musées et vie locale, avec le musée d'histoire locale, le musée de la chanson russe, les quartiers récents et un déjeuner au bord de la Tsna, en évoquant Varvara Petrovna, propriétaire à Sassovo au XIXe siècle."
+ ],
+ "pour_qui": "Le voyageur curieux d'histoire soviétique et ferroviaire, qui aime les petites villes peu fréquentées et prend le temps de flâner entre monuments et cafés.",
+ "date": "2026-12-09T17:24:23Z",
+ "modele": "claude-haiku-5-5"
+}

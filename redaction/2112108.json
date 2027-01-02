@@ -1,0 +1,40 @@
+{
+ "accroche": "Kumakura est une petite ville japonaise d'environ 20 800 habitants, où la vie quotidienne se découvre surtout à table, entre ramen, soba et cuisine chinoise. Les prix y sont un peu plus bas qu'en France, et le rythme y reste celui d'une ville à taille humaine.",
+ "pourquoi": [
+  "Pour manger à la japonaise dans des adresses de quartier : la liste locale mêle restaurants de nouilles (ramen et soba), cuisine chinoise et spécialités de poisson.",
+  "Pour un budget maîtrisé, puisque le niveau de prix est d'environ 15 % inférieur à celui de la France selon les données disponibles.",
+  "Pour une ville à taille humaine, loin de l'agitation des grandes métropoles japonaises, qui permet de flâner et de se repérer facilement.",
+  "Pour une pause café dans une ambiance simple, avec l'adresse « はな » parmi les cafés recensés."
+ ],
+ "conseils": [
+  "Les enseignes sont affichées en japonais : repérez-les avant de partir (みつわ亭, えびまさ, はな善, 滋味菨館, 朝日や, いまの家, 魚がうまい店, はな) et montrez le nom au moment de demander une place.",
+  "Les ramen et les soba sont les spécialités les plus représentées dans la sélection : c'est un bon point de départ pour un premier repas sur place.",
+  "Pour un déjeuner ou un dîner sur le pouce, les restaurants de nouilles sont souvent le choix le plus simple à comprendre.",
+  "Si vous aimez les produits de la mer, la mention « 魚がうまい店 » (le restaurant où le poisson est bon) indique une adresse à privilégier.",
+  "Le niveau de prix étant inférieur à celui de la France, prévoyez un budget repas plus léger que chez vous, sans pour autant négliger le budget transport.",
+  "Les informations disponibles ne précisent ni horaires ni jours de fermeture : vérifiez-les sur place avant de vous déplacer.",
+  "Pour vous orienter dans une ville de cette taille, un plan papier ou une carte hors ligne sur votre téléphone reste utile, car les noms sont en japonais.",
+  "Pour la cuisine chinoise, la mention « 滋味菜館 » désigne un restaurant de cuisine chinoise, à essayer pour varier les repas."
+ ],
+ "a_eviter": [
+  "Venir en plein été ou à l'automne sans protection : juillet, août et septembre cumulent chaleur et pluie, avec des précipitations de 152 à 199 mm par mois.",
+  "Partir sans noter les noms des adresses en japonais : sans écriture japonaise, il est difficile de les retrouver ou de les identifier.",
+  "Compter sur la seule carte pour tout organiser : les horaires et jours de fermeture ne figurent pas dans les données, il faut les confirmer.",
+  "Ignorer la saison des pluies d'octobre (177 mm, le mois le plus arrosé) pour prévoir des activités en extérieur."
+ ],
+ "quand_partir": "Les normales climatiques indiquent des températures maximales douces d'avril à mai (14,2 °C puis 20 °C), avec des précipitations modérées (111 à 120 mm). Juillet à septembre sont les mois les plus chauds et les plus pluvieux, tandis que janvier et février restent froids (1,6 °C et 2,9 °C de maximale moyenne).",
+ "un_jour": [
+  "Matin : petit-déjeuner au café « はな », pour commencer la journée à un rythme calme.",
+  "Midi : déjeuner de nouilles chez みつわ亭 ou えびまさ, les deux adresses de ramen de la liste.",
+  "Après-midi : promenade libre dans la ville à pied, en notant les enseignes qui vous intéressent pour les repas suivants.",
+  "Soir : dîner de poisson au 魚がうまい店, ou de cuisine chinoise à 滋味菜館 si vous préférez varier."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation et premier repas aux ramen de みつわ亭, puis promenade d'orientation à pied dans la ville.",
+  "jour 2 : petit-déjeuner à はな, déjeuner de soba chez はな善 et dîner de cuisine chinoise à 滋味菨館.",
+  "jour 3 : matinée libre, déjeuner à 朝日や ou いまの家 selon vos envies, et dîner d'adieu au 魚がうまい店."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux et sans pressé, qui aime découvrir une ville par sa table et ses petites adresses de quartier plutôt que par ses monuments.",
+ "date": "2026-12-09T23:36:11Z",
+ "modele": "claude-haiku-5-5"
+}

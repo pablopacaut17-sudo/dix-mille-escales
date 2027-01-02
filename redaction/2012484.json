@@ -1,0 +1,42 @@
+{
+ "accroche": "Zima est une petite ville russe d'environ 33 000 habitants, où l'on se déplace à pied entre musée, mémoriaux et parcs. Les faits disponibles sont peu nombreux, mais ils dessinent une étape tranquille, centrée sur la mémoire locale.",
+ "pourquoi": [
+  "La ville compte environ 33 000 habitants, ce qui donne un rythme calme et une vraie impression de vie locale.",
+  "Le Краеведческий музей (musée d'histoire locale) permet de comprendre le passé de la ville avant de parcourir le reste.",
+  "Plusieurs mémoriaux sont rassemblés dans la ville : le Паровоз (locomotive), le Мемориальный комплекс Славы (complexe du Mémorial de la Gloire) et le mémorial dédié à Evgueni Evtouchenko.",
+  "Les parcs Победы (de la Victoire) et Сквер Космонавтов (square des Cosmonautes) offrent des pauses en plein air entre les visites.",
+  "Le café Колибри (Kolibri), de cuisine italienne, est une option pour se restaurer."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture du musée et des mémoriaux avant de partir, car les faits disponibles ne les précisent pas.",
+  "Prévoyez de la monnaie ou un moyen de paiement adapté pour le café et les éventuels droits d'entrée, en confirmant sur place les modalités acceptées.",
+  "Commencez la journée par le musée d'histoire locale : il donne un contexte utile pour lire les mémoriaux de la ville.",
+  "Regroupez les visites des mémoriaux dans une même demi-journée, les lieux étant tous situés dans la ville.",
+  "Réservez une pause au parc de la Victoire ou au square des Cosmonautes entre deux visites, pour souffler.",
+  "Le café Kolibri peut servir de halte déjeuner ou de goûter ; vérifiez qu'il est ouvert au moment de votre passage.",
+  "Gardez du temps libre : la liste des lieux est courte, et une visite approfondie de chacun peut suffire à remplir une journée.",
+  "Si vous parlez russe, les panneaux et les explications seront plus accessibles ; sinon, préparez une application de traduction."
+ ],
+ "a_eviter": [
+  "Venir un jour de fermeture sans l'avoir vérifié, en particulier pour le musée et les mémoriaux.",
+  "Compter sur une offre de restauration variée : les faits ne mentionnent qu'un seul établissement, Kolibri.",
+  "Traiter les mémoriaux comme de simples monuments de passage, alors qu'ils concentrent l'essentiel de l'intérêt signalé dans la ville.",
+  "Organiser la visite sans marge de temps, car les parcs et le musée méritent qu'on s'y arrête."
+ ],
+ "quand_partir": "Les normales climatiques de Zima ne figurent pas dans les faits fournis, il est donc impossible de recommander une saison précise en s'appuyant sur des données. Consultez des relevés météorologiques fiables avant le départ, et adaptez vos visites en plein air aux conditions du moment.",
+ "un_jour": [
+  "Matinée : visite du Краеведческий музей (musée d'histoire locale) pour découvrir l'histoire de la ville.",
+  "Fin de matinée : arrêt au Паровоз (locomotive), mémorial de la ville.",
+  "Déjeuner au café Колибри (Kolibri), cuisine italienne.",
+  "Après-midi : recueillement au Мемориальный комплекс Славы (complexe du Mémorial de la Gloire) et au mémorial Evgueni Evtouchenko.",
+  "Fin de journée : promenade dans le parc de la Victoire ou le square des Cosmonautes."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du Краеведческий музей (musée d'histoire locale) et du Паровоз (locomotive-mémorial), puis découverte à pied du centre.",
+  "Jour 2 : recueillement au Мемориальный комплекс Славы (complexe du Mémorial de la Gloire) et au mémorial Evgueni Evtouchenko, avec un déjeuner au café Колибри (Kolibri).",
+  "Jour 3 : temps libre dans les parcs Победы (de la Victoire) et Сквер Космонавтов (square des Cosmonautes), à votre rythme, pour revenir sur les lieux qui vous ont le plus touché."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout aux voyageurs curieux d'histoire et de mémoire, qui aiment les petites villes calmes et les visites à pied.",
+ "date": "2026-12-18T21:56:27Z",
+ "modele": "claude-haiku-5-5"
+}

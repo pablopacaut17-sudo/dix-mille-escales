@@ -1,0 +1,43 @@
+{
+ "accroche": "Zaltbommel compte un peu plus de 26 000 habitants et se découvre à pied, entre sa Markt, ses églises et ses ponts. Musées, jardins et vestiges de châteaux invitent à une visite lente, sans programme trop chargé.",
+ "pourquoi": [
+  "Le centre se parcourt à pied, autour de la Markt, des églises et des deux ponts qui structurent la ville.",
+  "Les amateurs de patrimoine trouveront plusieurs châteaux et ruines, dont le Maarten van Rossumhuis et les vestiges du Kasteel Goudenstein.",
+  "Les jardins De TorenTuin, Heemtuin de Mispelhof et Kruidentuin De Kloosterhof offrent des pauses calmes entre deux visites.",
+  "Le Stadskasteel et le Natuurhistorisch Museum donnent de quoi occuper une journée de pluie comme une journée de curiosité.",
+  "La table est variée, avec des cafés de cuisine régionale comme In de Roos et des restaurants japonais, thaïlandais, libanais, grecs ou français."
+ ],
+ "conseils": [
+  "Commencez par la Markt : c'est le repère le plus simple pour organiser le reste de la visite à pied.",
+  "Regroupez les lieux de culte, comme la Sint-Martinuskerk et la Grote of Sint-Maartenskerk, sur un même parcours pour gagner du temps.",
+  "Vérifiez les horaires des musées, du Maarten van Rossumhuis et du belvédère avant de vous déplacer, les faits ne les détaillant pas.",
+  "Le belvédère (uitkijktoren) offre une vue d'ensemble de la ville : à intégrer si le temps est dégagé.",
+  "Les jardins se visitent sans hâte : prévoyez-en un ou deux par demi-journée plutôt que de les enchaîner.",
+  "Pour un déjeuner rapide, les options de restauration rapide sont nombreuses ; pour un repas posé, choisissez une table à l'avance.",
+  "Le café In de Roos est cité pour sa cuisine régionale : une bonne façon de goûter une table locale.",
+  "La Waterpoort et le Fiepstunnel se visitent en quelques minutes : glissez-les entre deux étapes plutôt que de leur consacrer un détour.",
+  "Avant de partir vers les ruines comme l'IJskelder ou le Kasteel Goudenstein, renseignez-vous sur l'accès, les faits ne le précisant pas."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une journée : la liste des lieux est longue, mieux vaut en choisir une dizaine.",
+  "Partir sans vérifier les horaires des musées et des sites, qui ne figurent pas dans les informations disponibles.",
+  "Négliger les mémoriaux, comme le Joods Monument Zaltbommel ou le monument P-47 Thunderbolt, qui méritent un temps de recueillement.",
+  "Chercher uniquement les grandes chaînes de restauration rapide alors que la ville propose des cafés et restaurants de cuisine variée."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique pour Zaltbommel : il n'est donc pas possible de recommander une saison à partir de ces données. Consultez les moyennes mensuelles d'un service météorologique néerlandais avant de fixer vos dates, et privilégiez les jours secs pour les visites extérieures, comme les jardins et le belvédère.",
+ "un_jour": [
+  "Matin : commencez par la Markt, point de départ naturel de la visite.",
+  "Matin : visitez le Stadskasteel, puis le Natuurhistorisch Museum selon votre intérêt.",
+  "Midi : déjeunez à In de Roos (cuisine régionale) ou chez Heeren van Bommel (cuisine française).",
+  "Après-midi : promenez-vous au Koning Willem-Alexanderpark, puis visitez le Maarten van Rossumhuis.",
+  "Fin de journée : montez à l'uitkijktoren pour une vue d'ensemble, si elle est accessible."
+ ],
+ "trois_jours": [
+  "jour 1 : centre historique. Markt, Sint-Maartenskerk, Sint-Martinuskerk, Waterpoort et Maarten van Rossumhuis, puis dîner chez Zorba (grecque) ou Zusje (tapas).",
+  "jour 2 : musées et patrimoine. Stadskasteel, Natuurhistorisch Museum, Kinderboerderij Beestenboel, Vesting Zaltbommel, Joods Monument Zaltbommel et le monument P-47 Thunderbolt, en ménageant une pause au Koning Willem-Alexanderpark.",
+  "jour 3 : jardins et environs. De TorenTuin, Heemtuin de Mispelhof et Kruidentuin De Kloosterhof, puis Kasteel Waardenburg et Kasteel Goudenstein si vous disposez d'un moyen de déplacement, les distances n'étant pas précisées."
+ ],
+ "pour_qui": "Le voyageur curieux de patrimoine et de jardins, qui aime flâner dans une petite ville et goûter une cuisine variée sans courir d'un site à l'autre.",
+ "date": "2026-12-18T22:22:32Z",
+ "modele": "claude-haiku-5-5"
+}

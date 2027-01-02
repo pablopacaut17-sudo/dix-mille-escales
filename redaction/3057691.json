@@ -1,0 +1,42 @@
+{
+ "accroche": "Senica, ville slovaque d'environ 19 000 habitants, réunit églises, château, musées et une longue série de mémoriaux. Une étape sans prétention, qui se découvre à son rythme, loin des itinéraires habituels.",
+ "pourquoi": [
+  "Une ville à taille humaine, où l'on peut voir beaucoup de choses sans se presser.",
+  "Un patrimoine religieux varié, avec une église évangélique, l'église de la Visitation de la Vierge Marie et la chapelle Sainte-Anne.",
+  "Une mémoire locale bien représentée, entre le Múzeum Senica, la Záhorská galéria Jána Mudrocha et de nombreux mémoriaux.",
+  "Le château (Kaštieľ Senica) et le Mestský park, pour alterner visites et moments de calme.",
+  "Une offre de restauration assez large, du café à la cuisine régionale, en passant par la pizza et le kebab."
+ ],
+ "conseils": [
+  "Commencez par les lieux de culte et le centre, qui concentrent une bonne partie des points recensés.",
+  "Le Múzeum Senica et la Záhorská galéria Jána Mudrocha se complètent bien pour l'histoire et l'art.",
+  "Les mémoriaux sont nombreux et dispersés : prévoyez une carte ou un plan, car les adresses précises ne figurent pas dans nos données.",
+  "Pour un déjeuner de cuisine régionale, Babičkina kuchyňa et le Pekařství Bistro Křižákovi sont les adresses à retenir.",
+  "Pour une pause café entre deux visites, Tanker, Delikana, KM ou Positivo peuvent convenir.",
+  "Pour un repas rapide, Bagetáreň Jana, Platia et Kemi kebab proposent des formules simples.",
+  "Le Mestský park offre un endroit pour souffler entre deux visites.",
+  "Si vous aimez gravir un sommet, Hrbatá figure parmi les lieux à découvrir.",
+  "Les horaires d'ouverture des musées, églises et restaurants ne sont pas indiqués ici : confirmez-les sur place avant de partir."
+ ],
+ "a_eviter": [
+  "Partir sans avoir vérifié les horaires : une visite de musée ou d'église peut tomber sur une fermeture.",
+  "Vouloir tout voir en une demi-journée : entre mémoriaux, églises et musées, il faut faire des choix.",
+  "Compter sur une navigation sans carte pour trouver les mémoriaux, dispersés dans la ville.",
+  "Oublier que la plupart des visites se font à pied et en extérieur, et porter des chaussures peu adaptées."
+ ],
+ "quand_partir": "Les normales climatiques de Senica ne figurent pas dans les faits fournis, nous ne pouvons donc pas recommander une saison précise. Avant de partir, consultez les prévisions et les normales de la région auprès d'un service météorologique. Prévoyez une tenue adaptée, car une partie importante de la visite se fait en extérieur, dans le parc, sur le sommet et devant les mémoriaux.",
+ "un_jour": [
+  "Matinée au Múzeum Senica, puis visite du Kaštieľ Senica, deux lieux à découvrir en une seule demi-journée.",
+  "Déjeuner à Babičkina kuchyňa, pour goûter à la cuisine régionale.",
+  "Après-midi de promenade au Mestský park, puis découverte des mémoriaux du centre, comme le Pomník popravených 1848.",
+  "Pause café à Tanker, avant un dîner à la Pizzeria Morgen."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées et château. Múzeum Senica, Kaštieľ Senica et Záhorská galéria Jána Mudrocha, avec un dîner à Babičkina kuchyňa.",
+  "Jour 2 : églises et mémoriaux. Kostol Navštívenia Panny Márie, Evanjelický a. v. kostol, Kaplnka sv. Anny, Pomník popravených 1848 et Záhorácka stena slávy, avec un déjeuner au Pekařství Bistro Křižákovi.",
+  "Jour 3 : nature et détente. Ascension de Hrbatá, promenade au Mestský park et visite de Stará ledovňa, avec une pause à Delikana et un dîner à Grazie ristorante italiano."
+ ],
+ "pour_qui": "Ce voyage conviendra surtout à un voyageur curieux d'histoire, de patrimoine religieux et de petites villes peu fréquentées, qui aime flâner et prendre le temps.",
+ "date": "2026-12-18T23:05:27Z",
+ "modele": "claude-haiku-5-5"
+}

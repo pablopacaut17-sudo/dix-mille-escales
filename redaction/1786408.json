@@ -1,0 +1,40 @@
+{
+ "accroche": "Yizhuang est une ville chinoise d'environ 35 000 habitants, où le climat et le niveau de prix sont les éléments les plus clairs. Les informations sur ses lieux, ses sites et ses adresses manquent encore, ce qui invite à préparer le séjour avec des sources locales récentes.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec environ 35 000 habitants, qui se découvre à un rythme posé, loin de l'agitation des grands centres.",
+  "Un niveau de prix nettement inférieur à celui de la France, d'après l'indice fourni (0,617), ce qui permet de voyager avec un budget plus souple.",
+  "Des saisons contrastées : les printemps et les automnes offrent des températures agréables pour marcher, avec des pluies modérées.",
+  "Un climat continental marqué, hiver froid et été chaud et très arrosé, qui donne au voyage un caractère bien défini selon le mois choisi."
+ ],
+ "conseils": [
+  "Les prix sont en moyenne environ 38 % plus bas qu'en France, selon l'indice disponible : prévoyez un budget courant plus léger, tout en gardant une marge pour les imprévus.",
+  "En juillet et août, les cumuls de pluie dépassent 160 mm par mois ; consultez les prévisions chaque matin et gardez un vêtement imperméable à portée de main.",
+  "En janvier, la température maximale moyenne atteint à peine 5,1 °C : emportez des vêtements chauds et des couches superposables.",
+  "Les données ne précisent pas le nombre de jours de pluie par mois ; prévoyez malgré tout une activité couverte pour les journées humides.",
+  "Le printemps (avril-mai) et l'automne (septembre-octobre) combinent températures douces et précipitations plus faibles, c'est la fenêtre la plus confortable pour marcher.",
+  "Avant le départ, vérifiez horaires, adresses et accès auprès de sources récentes : les faits dont nous disposons n'en contiennent pas.",
+  "Pour vos déplacements sur place, renseignez-vous auprès de votre hébergement et utilisez une application de cartographie à jour, plutôt que de vous fier à un plan ancien.",
+  "Téléchargez un traducteur utilisable hors connexion et apprenez quelques expressions de base en mandarin, pour ne pas dépendre d'une langue commune."
+ ],
+ "a_eviter": [
+  "Venir en pleine été sans plan de repli : juillet affiche une température maximale moyenne de 32,3 °C et 228 mm de pluie.",
+  "Sous-estimer le froid de l'hiver, où les maximales moyennes ne dépassent pas 9 °C de décembre à février.",
+  "Partir sans informations pratiques vérifiées : horaires, adresses et accès ne figurent pas dans les faits disponibles.",
+  "Planifier une journée entière en extérieur sans prévoir de pause au sec, surtout entre juin et août."
+ ],
+ "quand_partir": "Les mois les plus agréables sont avril-mai et septembre-octobre, avec des maximales moyennes comprises entre 22 et 29 °C et des pluies mensuelles de 38 à 80 mm. Juin à août concentre les fortes chaleurs, avec plus de 31 °C de maximale moyenne, et l'essentiel des pluies, jusqu'à 228 mm en juillet. De décembre à février, les maximales restent entre 5 et 9 °C environ.",
+ "un_jour": [
+  "Matin : une promenade à pied dans la ville, en profitant de la douceur de la journée si vous venez au printemps ou en automne.",
+  "Midi : déjeuner sur place, dans un établissement trouvé au fil des rues, le niveau de prix étant plus bas qu'en France.",
+  "Début d'après-midi : repérer les accès et les moyens de transport avec une carte à jour avant de vous éloigner du centre.",
+  "Fin de journée : rentrer avant la nuit et prévoir une tenue chaude si la saison est fraîche."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, puis premier repérage à pied des environs de votre hébergement pour vous orienter.",
+  "jour 2 : journée d'exploration, en planifiant vos déplacements selon des informations récentes sur les horaires et les accès, et en gardant une option couverte en cas de pluie.",
+  "jour 3 : matinée libre pour flâner et faire vos derniers achats, puis départ en prévoyant la marge nécessaire pour les transports."
+ ],
+ "pour_qui": "Le voyageur autonome et curieux, qui aime découvrir la vie d'une ville chinoise de taille modeste hors des grands circuits, et qui accepte de préparer son séjour avec des sources à jour.",
+ "date": "2026-12-09T16:12:54Z",
+ "modele": "claude-haiku-5-5"
+}

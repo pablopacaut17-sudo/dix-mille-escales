@@ -1,0 +1,43 @@
+{
+ "accroche": "Nizhneudinsk est une ville russe d'environ 38 700 habitants, où musées, mémoriaux et parcs se découvrent à pied. Prenez le temps de flâner entre la mémoire locale et les espaces verts.",
+ "pourquoi": [
+  "Le Нижнеудинский музейно-культурный центр offre un premier aperçu de la ville et de son histoire.",
+  "Les nombreux mémoriaux, comme la « Скорбящая мать » (la Mère en deuil) ou le monument au jeune habitant de Nizhneudinsk, invitent au recueillement.",
+  "Les parcs ferroviaire, Прибрежный (Pribrezhny, au bord de l'eau) et Саяны offrent des espaces pour une promenade.",
+  "Les sites naturels, comme les « нижнеудинские столбы » (les piliers de Nizhneudinsk) et le sommet Вознесенка, complètent la visite.",
+  "Les cafés et restaurants proposent une cuisine variée, du sushi à la cuisine ouzbèke."
+ ],
+ "conseils": [
+  "Les lieux cités sont répartis dans la ville : regroupez-les par secteur plutôt que de les enchaîner au hasard.",
+  "Beaucoup de noms sont en cyrillique : notez-les dans cette écriture pour les montrer à un chauffeur ou demander votre chemin.",
+  "Les horaires d'ouverture du musée et des cafés ne figurent pas dans ces informations : vérifiez-les sur place ou auprès de chaque établissement avant de partir.",
+  "Le San Sushi Sendo est une restauration rapide, pratique pour un déjeuner sur le pouce entre deux visites.",
+  "Le café Позная et le café Нижнеудинское conviennent à une pause au milieu de la journée.",
+  "La Узбекская чайхана (salon de thé ouzbek) permet une pause plus calme, loin de l'agitation des rues.",
+  "Le restaurant Империя est le seul de la liste à être désigné comme tel : c'est l'option la plus adaptée pour un dîner assis.",
+  "Les inscriptions des mémoriaux sont souvent en russe : un traducteur sur téléphone peut vous aider à les comprendre."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : les musées et mémoriaux demandent du temps pour être appréciés.",
+  "Compter sur l'anglais ou le français pour lire les noms des lieux et les panneaux.",
+  "Partir sans vérifier les horaires d'ouverture des musées et des cafés.",
+  "Négliger les mémoriaux : plusieurs sont dédiés à la mémoire locale et méritent un arrêt.",
+  "Se limiter aux cafés et oublier les parcs et les sites naturels, qui font partie de l'intérêt de la ville."
+ ],
+ "quand_partir": "Les normales climatiques de Nizhneudinsk n'ont pas été fournies, je ne peux donc pas recommander une saison à partir de données vérifiées. Avant de réserver, consultez les moyennes mensuelles de température et de précipitations auprès d'une source météorologique officielle, puis choisissez des dates compatibles avec les visites en plein air dans les parcs et sur les sites naturels.",
+ "un_jour": [
+  "Matin : visite du Нижнеудинский музейно-культурный центр (musée).",
+  "Fin de matinée : arrêt au mémorial « Скорбящая мать » (la Mère en deuil) et au monument au jeune habitant de Nizhneudinsk.",
+  "Midi : déjeuner au café Позная ou au café Нижнеудинское.",
+  "Après-midi : promenade au parc Прибрежный ou au parc ferroviaire.",
+  "Fin de journée : dîner au restaurant Империя."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du musée Нижнеудинский музейно-культурный центр, puis des mémoriaux Участникам ВОВ (aux participants de la Grande Guerre patriotique), Поклонный крест (la Croix de recueillement) et Ленин (monument à Lénine).",
+  "Jour 2 : promenade au parc ferroviaire, arrêt devant le Паровоз (locomotive) et le Камень, puis balade au parc Саяны. Dîner à la Узбекская чайхана.",
+  "Jour 3 : montée au sommet Вознесенка, visite des нижнеудинские столбы (les piliers de Nizhneudinsk), puis promenade au parc Прибрежный et déjeuner au San Sushi Sendo."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux d'histoire et de mémoire locale, qui aime flâner dans les parcs et découvrir une ville sans programme trop serré.",
+ "date": "2026-12-18T21:41:58Z",
+ "modele": "claude-haiku-5-5"
+}

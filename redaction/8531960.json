@@ -1,0 +1,40 @@
+{
+ "accroche": "Lincoln est une ville américaine d'environ 21 670 habitants, à taille humaine, où le rythme est celui d'une petite ville. Les faits vérifiés sur elle sont peu nombreux, donc ce guide se limite à ce qui peut être affirmé avec certitude et renvoie aux sources locales pour le reste.",
+ "pourquoi": [
+  "Sa population d'environ 21 670 habitants permet de la parcourir sans organisation complexe et de sentir rapidement son quotidien.",
+  "Elle convient à qui préfère une ville américaine de taille modeste à une grande métropole.",
+  "Une ville de cette taille se prête à la flânerie, sans programme chargé.",
+  "Un séjour court y suffit pour observer la vie locale de près."
+ ],
+ "conseils": [
+  "Avant de partir, vérifiez auprès d'une source locale les lieux ouverts et les horaires : ces informations ne figurent pas dans notre dossier et peuvent changer.",
+  "Le nom Lincoln est porté par plusieurs localités aux États-Unis : assurez-vous de la ville précise que vous visez avant de réserver votre transport et votre hébergement.",
+  "Dans une ville de cette taille, les transports en commun sont généralement limités : prévoyez un moyen de déplacement personnel ou vérifiez les options à l'avance.",
+  "Demandez conseil à l'accueil de votre hébergement, souvent le meilleur relais pour les activités et les adresses du moment.",
+  "Vérifiez à l'avance les modes de paiement acceptés sur place, pour éviter les mauvaises surprises.",
+  "Notez les coordonnées de l'office de tourisme local avant de partir, afin de disposer d'informations à jour sur place.",
+  "Prévoyez une marge dans votre emploi du temps : dans une petite ville, certains services peuvent fermer plus tôt que dans les grandes villes."
+ ],
+ "a_eviter": [
+  "Partir sans avoir confirmé la localité précise, le nom Lincoln désignant plusieurs villes américaines.",
+  "Compter sur des horaires supposés : ils n'ont pas été vérifiés ici et peuvent varier.",
+  "Se fier à ce guide pour des adresses, des tarifs ou des dates, qui ne figurent pas dans les faits disponibles.",
+  "Arriver sans moyen de déplacement personnel dans une ville de cette taille.",
+  "Supposer que les services sont accessibles à toute heure de la journée."
+ ],
+ "quand_partir": "Les normales climatiques ne figurent pas dans les faits vérifiés dont nous disposons : nous ne pouvons donc pas recommander une saison en nous appuyant sur elles. Consultez un service météorologique officiel pour la période envisagée et adaptez votre valise en conséquence.",
+ "un_jour": [
+  "Matinée : marchez dans les rues du secteur central, en demandant à l'accueil de votre hébergement les axes les plus agréables.",
+  "Midi : déjeunez dans un établissement recommandé sur place, plutôt que de compter sur une adresse non vérifiée.",
+  "Après-midi : rendez-vous à l'office de tourisme local pour faire le point sur les lieux ouverts et les visites possibles.",
+  "Fin de journée : prenez le temps d'observer la vie locale, à pied, avant de rentrer."
+ ],
+ "trois_jours": [
+  "jour 1 : installez-vous, repérez le centre et les moyens de déplacement avec l'accueil de votre hébergement, puis flânez à pied.",
+  "jour 2 : consacrez la journée aux lieux de visite confirmés sur place, en vérifiant les horaires la veille.",
+  "jour 3 : prenez une matinée libre pour une dernière promenade, puis organisez votre départ en tenant compte des horaires de transport."
+ ],
+ "pour_qui": "Le voyageur qui apprécie les petites villes calmes, la découverte à pied et les séjours sans programme chargé.",
+ "date": "2026-12-18T22:48:53Z",
+ "modele": "claude-haiku-5-5"
+}

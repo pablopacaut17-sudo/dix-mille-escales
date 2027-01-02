@@ -1,0 +1,40 @@
+{
+ "accroche": "Satānā est une ville indienne d'environ 37 700 habitants, de taille modeste. Les données disponibles décrivent surtout son climat et son niveau de prix, plutôt que ses lieux, et le voyageur gagnera à préparer son séjour avec soin.",
+ "pourquoi": [
+  "Une ville de taille modeste, où la vie quotidienne se découvre plus facilement que dans une grande métropole.",
+  "Un niveau de prix nettement inférieur à la France : selon l'indicateur fourni, il atteint environ 30 % du niveau français.",
+  "Des températures d'hiver douces et une pluie presque absente de décembre à février, favorables aux journées passées dehors.",
+  "Une étape pour découvrir l'Inde hors des itinéraires les plus fréquentés, à condition de planifier son trajet à l'avance."
+ ],
+ "conseils": [
+  "Choisissez votre période en priorité : décembre à février offrent les conditions les plus confortables, avec des maxima autour de 28 à 32 °C et très peu de pluie.",
+  "Évitez de planifier votre séjour de mars à mai, quand les maxima mensuels montent entre 36 et 39,4 °C.",
+  "De juin à septembre, la mousson apporte l'essentiel des pluies, jusqu'à 231 mm en juillet : prévoyez des vêtements imperméables et un plan de repli pour vos déplacements.",
+  "En saison chaude, sortez tôt le matin et en fin de journée, en gardant de l'eau et une protection solaire avec vous.",
+  "Réservez votre hébergement et vos transports à l'avance, car les services d'une ville de cette taille peuvent être plus limités que dans les grands centres.",
+  "Demandez sur place les lieux ouverts, leurs horaires et les modalités de visite : les faits disponibles ne permettent pas de les vérifier.",
+  "Gardez une marge dans votre budget pour les imprévus, même si le niveau de prix local est bas.",
+  "Vérifiez les prévisions météo avant chaque sortie, surtout pendant la période de mousson."
+ ],
+ "a_eviter": [
+  "Arriver en pleine période chaude d'avril et de mai sans adaptation à la chaleur.",
+  "Partir en juillet ou en août sans équipement contre la pluie, au cœur de la mousson.",
+  "Programmer des marches longues aux heures les plus chaudes de la journée.",
+  "Compter sur des informations touristiques détaillées : les données disponibles ne documentent aucun site précis, il faut donc s'appuyer sur des sources récentes et sur les habitants."
+ ],
+ "quand_partir": "Décembre à février est la période la plus agréable, avec des maxima entre 28,6 et 32,4 °C et moins de 4 mm de pluie par mois. Mars à mai est la période la plus chaude, avec des maxima de 36 à 39,4 °C, tandis que la mousson de juin à septembre concentre les précipitations.",
+ "un_jour": [
+  "Matin : marcher dans la ville avant la chaleur, en choisissant un quartier au hasard pour observer la vie locale.",
+  "Milieu de matinée : faire une pause à l'ombre et s'hydrater, en profitant d'un café ou d'un lieu couvert.",
+  "Midi et début d'après-midi : se reposer pendant les heures les plus chaudes, en période de forte chaleur.",
+  "Fin d'après-midi : reprendre la découverte à pied, avec des lieux à repérer sur place, puisque les faits fournis n'en citent aucun."
+ ],
+ "trois_jours": [
+  "Jour 1 : arrivée, installation et première promenade à pied dans la ville, en repérant les axes principaux et les moyens de transport disponibles.",
+  "Jour 2 : journée consacrée à l'observation de la vie quotidienne, en se rendant dans les lieux animés que l'on recommande sur place, à éviter aux heures les plus chaudes.",
+  "Jour 3 : journée libre pour compléter la visite, avec une marge pour les imprévus et le départ."
+ ],
+ "pour_qui": "Le voyageur autonome, à l'aise avec l'imprévu et la préparation, qui cherche une ville indienne moins fréquentée et un budget modéré.",
+ "date": "2026-12-09T15:43:10Z",
+ "modele": "claude-haiku-5-5"
+}

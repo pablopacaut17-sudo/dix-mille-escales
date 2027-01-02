@@ -1,0 +1,37 @@
+{
+ "accroche": "Thamesmead est une localité du Royaume-Uni d'environ 31 800 habitants. Les seules données vérifiées dont nous disposons ne décrivent ni ses lieux, ni son climat, ni ses services, si bien que ces conseils restent volontairement généraux.",
+ "pourquoi": [
+  "Avec 31 824 habitants, Thamesmead est une localité de taille modeste, où le rythme de la vie quotidienne se découvre plus facilement qu'au cœur d'une grande métropole.",
+  "Elle offre l'occasion de compléter un séjour au Royaume-Uni par une étape éloignée des itinéraires les plus fréquentés.",
+  "Faute de repères touristiques établis, la visite invite à observer la ville par soi-même et à construire son propre parcours sur place."
+ ],
+ "conseils": [
+  "Vérifiez les horaires d'ouverture des commerces, des services et des transports avant votre départ, car ces informations ne figurent pas dans les données disponibles.",
+  "Renseignez-vous auprès de l'office de tourisme ou des services d'information locaux à votre arrivée pour obtenir des adresses et des recommandations à jour.",
+  "Préparez votre itinéraire de transport à l'avance en consultant les horaires en vigueur pour la date de votre visite.",
+  "Prévoyez de la livre sterling, monnaie du Royaume-Uni, et vérifiez auprès de votre banque les conditions de paiement par carte.",
+  "Pour les déplacements, comparez les options disponibles et gardez une marge de temps, surtout si vous devez rejoindre une correspondance.",
+  "Gardez à portée de main les coordonnées de votre hébergement, en version papier comme sur téléphone, pour pouvoir vous orienter sans connexion."
+ ],
+ "a_eviter": [
+  "Se fier à ce guide pour les horaires, adresses ou tarifs : aucune de ces informations n'a été fournie et il convient de les vérifier auprès de sources actuelles.",
+  "Présumer que les services sont ouverts le dimanche ou les jours fériés sans l'avoir confirmé au préalable.",
+  "Arriver sans plan de transport ni itinéraire de retour, dans une localité dont les liaisons n'ont pas été décrites ici.",
+  "Partir sans consulter les prévisions météorologiques pour la période visée, faute de normales climatiques dans les données disponibles."
+ ],
+ "quand_partir": "Les normales climatiques n'ayant pas été fournies, aucune recommandation saisonnière fondée ne peut être formulée. Consultez des prévisions ou des données météorologiques récentes pour les dates envisagées avant de réserver.",
+ "un_jour": [
+  "Matin : commencez par une promenade à pied pour repérer les axes principaux et les points de transport.",
+  "Milieu de journée : renseignez-vous sur place auprès de l'office de tourisme ou d'un service d'information pour identifier les lieux à visiter.",
+  "Après-midi : consacrez du temps à un quartier ou à un espace que vous aurez repéré, en prenant le temps d'observer la vie locale.",
+  "Fin de journée : vérifiez les horaires de transport pour votre retour avant de vous mettre en route."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée, installation, repérage du quartier de votre hébergement et des liaisons de transport.",
+  "jour 2 : journée consacrée aux lieux identifiés avec les services d'information locaux, en suivant les horaires vérifiés au préalable.",
+  "jour 3 : dernière matinée pour un déplacement libre à pied, puis contrôle des horaires de départ et des correspondances."
+ ],
+ "pour_qui": "Un voyageur autonome, à l'aise pour préparer son itinéraire et s'informer sur place, qui recherche une localité de taille modeste.",
+ "date": "2026-12-18T22:01:35Z",
+ "modele": "claude-haiku-5-5"
+}

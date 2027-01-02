@@ -1,0 +1,42 @@
+{
+ "accroche": "Anju est une ville du Pyongan du Sud, traversée par le Chongchon et marquée par la production de charbon. Peu de lieux y sont recensés, ce qui invite à un voyage lent, centré sur l'eau, le parc et le paysage urbain.",
+ "pourquoi": [
+  "Le parc Chilsong (칠성공원) est le seul lieu à visiter recensé dans les faits, ce qui permet de concentrer une journée sans dispersion.",
+  "Le Chongchon traverse la ville et peut servir de repère naturel pour se déplacer et comprendre sa géographie.",
+  "La production massive de charbon fait de la ville un cas concret d'économie industrielle régionale, à observer sur place.",
+  "Le climat est contrasté : hivers froids, étés chauds et très pluvieux, et deux intersaisons plus douces, ce qui donne des visages très différents de la ville selon la période.",
+  "Anju se situe dans le Pyongan du Sud, une province à découvrir à un rythme calme, loin des itinéraires les plus fréquentés."
+ ],
+ "conseils": [
+  "Les informations disponibles sur les lieux sont très limitées : avant de partir, vérifiez les conditions d'accès et les démarches à accomplir, car les faits fournis ne les détaillent pas.",
+  "Le parc Chilsong est le principal point d'arrêt connu ; prévoyez-y du temps pour une promenade plutôt qu'une visite rapide.",
+  "Utilisez le Chongchon comme fil conducteur : longer la rivière est le moyen le plus simple de s'orienter dans la ville.",
+  "Entre juillet et août, les pluies sont abondantes (308 mm en juillet, 250 mm en août) : prévoyez un imperméable et adaptez vos déplacements aux éclaircies.",
+  "De décembre à février, les températures maximales restent proches de zéro, voire négatives en janvier (-2,3 °C) : habillez-vous en couches et protégez-vous du froid.",
+  "Les données climatiques fournies sont des normales, non des prévisions : elles donnent une tendance, pas le temps qu'il fera réellement.",
+  "Gardez un rythme souple dans la journée, car la liste des lieux est courte et le programme ne doit pas reposer sur une succession de visites.",
+  "Gardez en tête le rôle du charbon dans la ville : c'est une clé pour lire le paysage, les activités et l'économie locale."
+ ],
+ "a_eviter": [
+  "Venir en attendant une offre de visites étoffée : les lieux recensés se limitent au parc Chilsong.",
+  "Partir en plein été sans protection contre la pluie, alors que juillet et août concentrent l'essentiel des précipitations de l'année.",
+  "Sous-estimer le froid de l'hiver, avec des maximales autour de zéro de décembre à février.",
+  "Se fier à un seul chiffre de population : les faits fournis donnent 50 196 habitants sans date, et 240 117 en 2008. Vérifiez avant de citer un chiffre.",
+  "Ignorer la dimension industrielle de la ville en ne regardant que le parc et la rivière."
+ ],
+ "quand_partir": "Les normales montrent des températures maximales douces de mai à septembre, avec des pointes autour de 25 à 27 °C en juin, juillet et août. Ces mois sont aussi les plus arrosés, surtout juillet et août, et les intersaisons d'avril-mai et de septembre-octobre offrent un compromis plus sec avec des températures agréables. L'hiver, de décembre à février, est nettement plus froid.",
+ "un_jour": [
+  "Matinée : repérer le cours du Chongchon, qui traverse la ville, et le suivre à pied pour se familiariser avec son tracé.",
+  "Milieu de journée : rejoindre le parc Chilsong (칠성공원), le lieu à visiter recensé dans les faits, et y prendre le temps d'une promenade.",
+  "Début d'après-midi : revenir vers la rivière et observer la ville, en gardant à l'esprit que la production de charbon en structure l'activité.",
+  "Fin de journée : reprendre le parc à une autre lumière, si les conditions de visite le permettent."
+ ],
+ "trois_jours": [
+  "jour 1 : arrivée et découverte du parc Chilsong (칠성공원), en prenant le temps de l'explorer à pied.",
+  "jour 2 : journée consacrée au Chongchon, qui traverse la ville, en la suivant pour comprendre son rôle dans la géographie urbaine.",
+  "jour 3 : retour au parc à un autre moment de la journée, observation de la ville et de son activité charbonnière, puis départ."
+ ],
+ "pour_qui": "Le voyageur curieux des villes peu documentées, qui accepte un programme resserré autour de quelques lieux et apprécie de lire un paysage urbain façonné par l'eau et l'industrie.",
+ "date": "2026-12-09T12:28:12Z",
+ "modele": "claude-haiku-5-5"
+}

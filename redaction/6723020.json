@@ -1,0 +1,43 @@
+{
+ "accroche": "Zhuravlivka réunit en un même périmètre un grand parc central, une vingtaine de musées et galeries, et une cuisine variée, des grillades géorgiennes aux pizzas. Le tout se découvre à pied, à un rythme tranquille.",
+ "pourquoi": [
+  "La diversité des musées surprend : littérature, aviation, beaux-arts, sciences naturelles, histoire de l'informatique et musée de l'Holocauste figurent parmi les adresses listées.",
+  "Les galeries d'art contemporain, comme Art-Hall, AVEK ou Кристина, complètent utilement la visite des musées.",
+  "Le Центральний парк offre une pause verte entre deux visites.",
+  "La restauration couvre des registres très différents, de la cuisine géorgienne (One Gogi, Шоті) à l'italienne (Papa Roma, Forchino).",
+  "Le niveau des prix s'établit à environ 40 % de celui de la France, ce qui rend le séjour accessible."
+ ],
+ "conseils": [
+  "Le niveau des prix est d'environ 40 % de celui de la France : prévoyez un budget nettement plus léger pour les repas et les sorties, tout en vérifiant les tarifs sur place.",
+  "Les horaires des musées et des galeries ne figurent pas dans nos données : vérifiez-les avant de vous déplacer, surtout si vous visez plusieurs établissements dans la même journée.",
+  "Pour une pause café ou une pâtisserie, Urban Coffee Place, Sweeter et CoffeDOOR sont les adresses de la liste à combiner avec une promenade.",
+  "Pour un repas rapide, Good Time, Marcello et BUFET proposent pizzas et restauration rapide.",
+  "Корчма propose une carte très large, de la cuisine régionale au fish and chips, en passant par les crêpes et les grillades : pratique si les goûts du groupe diffèrent.",
+  "Pour une soirée, Port wine bar et Сова (Drinking OWL) sont les bars cités dans nos données.",
+  "Les noms des établissements sont en ukrainien (cyrillique) : copiez-les tels quels dans votre application de cartes pour éviter les erreurs de recherche.",
+  "Habillez-vous en couches : les écarts de température sont marqués selon les saisons, du froid sous zéro en hiver à plus de 28 °C en été."
+ ],
+ "a_eviter": [
+  "Planifier des visites en plein hiver sans prévoir de vêtements chauds : les températures maximales moyennes restent négatives de décembre à février.",
+  "Organiser une journée entière en extérieur en plein été sans pause : juillet et août affichent des maximales moyennes d'environ 28 à 29 °C.",
+  "Partir sans avoir vérifié les horaires et les tarifs : ces informations ne figurent pas dans nos données.",
+  "Enchaîner les musées d'histoire le même jour, comme le Musée de l'Holocauste et le Mémorial de la famille Grizodubov : mieux vaut les répartir.",
+  "Se fier à une adresse sans vérifier qu'elle est toujours en activité."
+ ],
+ "quand_partir": "Mai (21,1 °C en moyenne) et septembre (21,6 °C) offrent des températures douces pour marcher et visiter. En juin, la moyenne atteint 25,3 °C, mais les pluies sont plus fortes (64 mm), tandis que juillet et août restent autour de 28 à 29 °C. Les mois de décembre à février sont les plus froids, avec des maximales moyennes négatives.",
+ "un_jour": [
+  "Matin : promenade au Центральний парк.",
+  "Midi : Харківський художній музей, puis déjeuner à la Корчма ou chez Мені б м'яса.",
+  "Après-midi : Харківська муніципальна галерея et Art-Hall ou AVEK, puis le Харківський літературний музей.",
+  "Fin de journée : Колесо огляду pour la vue, suivie d'un dîner chez Шоті ou One Gogi."
+ ],
+ "trois_jours": [
+  "Jour 1 : musées d'art et d'histoire, avec le Харківський художній музей, la Харківська муніципальна галерея, le Меморіальний музей-квартира сім'ї Гризодубових et le Музей Харківського авіаційного заводу.",
+  "Jour 2 : sciences et curiosités, avec le Software and Computer Museum, le LandauCentre Музей науки, le Державний музей природи Харківського національного університету ім. В. Н. Каразіна et le Навчальний музей кафедри анатомії людини.",
+  "Jour 3 : parc et galeries, avec le Центральний парк, les galeries ЄРМІЛОВЦЕНТР, Art-Hall et Кристина, puis le Колесо огляду et le 50 Паралель, avant un dîner chez Papa Roma ou Forchino et un verre à Сова (Drinking OWL)."
+ ],
+ "pour_qui": "Ce voyageur curieux de musées variés, de galeries d'art contemporain et de cuisine, qui souhaite un séjour bien équilibré à petit budget.",
+ "verification": "Incohérence dans les faits fournis : la ville est nommée Zhuravlivka, mais la quasi-totalité des lieux listés porte la mention « Харківський » ou « Харків » (Kharkiv). Le texte reprend les lieux tels qu'ils sont fournis ; il est recommandé de vérifier la ville et la liste de lieux avant publication.",
+ "date": "2026-12-10T00:01:12Z",
+ "modele": "claude-haiku-5-5"
+}

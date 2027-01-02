@@ -1,0 +1,43 @@
+{
+ "accroche": "Le XVe arrondissement de Budapest, né en 1950 de la fusion de Pestújhely et Rákospalota, n'a rien d'un centre touristique. C'est un quartier de vie, de parcs et de petits musées locaux, à parcourir à pied et à table.",
+ "pourquoi": [
+  "Avec ses 80 218 habitants, l'arrondissement montre la Budapest du quotidien, loin des itinéraires les plus fréquentés.",
+  "Son histoire locale est lisible : il résulte de la réunion de deux anciennes localités, et plusieurs musées d'histoire locale en témoignent.",
+  "Les parcs sont nombreux, du Pestújhelyi tér à l'Aktív Szilas Park, et offrent des pauses agréables entre deux visites.",
+  "La cuisine est variée, de la hongroise à la mexicaine, en passant par le sushi, le kebab et la cuisine italienne.",
+  "Les prix sont plus doux qu'en France : le niveau des prix est d'environ 68 % de celui de la France."
+ ],
+ "conseils": [
+  "Les lieux sont dispersés sur tout l'arrondissement : regroupez vos visites par secteur plutôt que de passer d'un bout à l'autre.",
+  "Vérifiez les horaires des musées, galeries et centres culturels avant de vous déplacer, car ces informations ne figurent pas dans nos données.",
+  "Plusieurs lieux sont des galeries ou des maisons de la culture : renseignez-vous sur place sur les expositions en cours.",
+  "Notez les noms hongrois des lieux sur votre téléphone pour les montrer facilement aux habitants ou à un chauffeur.",
+  "Pour un déjeuner rapide entre deux visites, la restauration rapide est très présente : burgers, kebab, gyros, wok ou poulet.",
+  "Pour un repas plus posé, Öreghalász Étterem propose poisson et fruits de mer, et Calavera Budapest la cuisine mexicaine.",
+  "Le Központ Bisztró sert petit-déjeuner, plats régionaux et burgers : une bonne option pour commencer la journée.",
+  "Les parcs se prêtent bien aux pauses : prévoyez de quoi grignoter et de quoi vous asseoir, surtout si vous voyagez avec des enfants."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule journée : la liste compte une vingtaine de lieux éparpillés sur l'arrondissement.",
+  "Attendre les attractions d'un centre historique : c'est un quartier résidentiel, qui se découvre au rythme de ses musées de quartier et de ses parcs.",
+  "Partir sans vérifier les horaires de visite des musées, galeries et du mémorial.",
+  "Venir en plein été sans prévoir de l'ombre et de l'eau : juillet atteint en moyenne 29,5 °C de maximales.",
+  "Ignorer la pluie de mai, le mois le plus arrosé, avec en moyenne 84 mm sur 12 jours."
+ ],
+ "quand_partir": "Juin et octobre offrent un bon compromis : en juin, les maximales moyennes atteignent 27,5 °C pour 49 mm de pluie sur 6 jours, et en octobre 16,9 °C pour 45 mm sur 6 jours. Juillet et août sont les mois les plus chauds, autour de 29 °C, tandis que janvier et décembre restent frais, autour de 5 °C. Mai est le mois le plus humide de l'année.",
+ "un_jour": [
+  "Matinée au Rákospalotai Múzeum, puis à la Neogrády László Helytörténeti Gyűjtemény pour l'histoire locale.",
+  "Déjeuner au Központ Bisztró, pour un repas simple entre petit-déjeuner, plats régionaux et burgers.",
+  "Après-midi au Magyar Vasúttörténeti Park, consacré à l'histoire ferroviaire.",
+  "Promenade au Pestújhelyi tér, puis pause à l'Aktív Szilas Park.",
+  "Dîner à l'Öreghalász Étterem, pour le poisson et les fruits de mer."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Rákospalotai Múzeum et à la Neogrády László Helytörténeti Gyűjtemény ; déjeuner au Pépi Söröző (pub hongrois, pâtes, poulet) ; après-midi à l'Angyalföldi Helytörténeti Gyűjtemény puis à la galerie du Csokonai Művelődési Ház ; dîner au TexMex 13 Bisztró.",
+  "jour 2 : matinée au Magyar Vasúttörténeti Park ; visite du Pozsonyi Közösségi Tankert (jardin) et du Kerekes kút ; déjeuner au Star Sushi ; après-midi aux mémoriaux Antall József, de la Première Guerre mondiale et de 1848 ; dîner au Calavera Budapest ou au Donna Rosa Konyhája.",
+  "jour 3 : balade dans le Pestújhelyi tér, l'Aktív Szilas Park, le Gróf Károlyi István park et le Városkapu park ; visite de l'Asian Culture Wall et du Magyar Autóklub ; déjeuner au Gyrosom ; dîner à l'Öreghalász Étterem."
+ ],
+ "pour_qui": "Ce quartier plaira surtout aux voyageurs curieux de la vie de quartier et de l'histoire locale, qui aiment flâner dans les parcs et découvrir des musées modestes, loin de la foule touristique.",
+ "date": "2026-12-09T10:25:26Z",
+ "modele": "claude-haiku-5-5"
+}

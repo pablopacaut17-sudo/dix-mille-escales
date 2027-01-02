@@ -1,0 +1,40 @@
+{
+ "accroche": "Baimajing est une ville chinoise d'environ 60 000 habitants, qui se découvre à travers sa baie, ses salines et un site historique. Son coût de la vie reste nettement inférieur à celui de la France.",
+ "pourquoi": [
+  "La baie de Yangpu (洋浦湾) se prête à une promenade calme au bord de l'eau.",
+  "Les salines de Yangpu (洋浦盐田) ajoutent un intérêt concret à la visite du littoral.",
+  "Le site 白馬井古跡 permet de compléter la journée par une étape historique.",
+  "Les prix sont environ 38 % moins élevés qu'en France, d'après l'indicateur disponible (0,617 fois le niveau français).",
+  "La ville ne compte que trois lieux recensés, ce qui permet une visite sans programme chargé."
+ ],
+ "conseils": [
+  "Les noms des sites et des restaurants sont en caractères chinois : notez-les ou montrez-les à l'écran pour les demander sur place.",
+  "Pour un café ou un bubble tea, la chaîne 益禾堂 figure parmi les adresses à essayer.",
+  "Pour un repas rapide et local, 洋洋早餐店 est l'adresse à privilégier, notamment le matin.",
+  "Avec des prix à environ 0,62 fois ceux de la France, un budget modéré suffit pour bien se restaurer.",
+  "Les données ne fournissent pas d'horaires d'ouverture : vérifiez-les sur place avant de vous déplacer vers un site.",
+  "Pour les visites en extérieur, commencez tôt la journée, car les températures maximales dépassent 32 °C en avril et mai.",
+  "Consultez les prévisions avant de fixer vos sorties en bord de baie, car les mois d'août à octobre sont les plus arrosés."
+ ],
+ "a_eviter": [
+  "Venir en pleine saison des pluies sans plan de repli : août, septembre et octobre cumulent plus de 300 mm de pluie par mois.",
+  "Chercher une offre culturelle dense : les données ne recensent que trois sites à voir.",
+  "Partir sans avoir vérifié horaires et accès, faute d'informations fiables dans nos données.",
+  "Se fier aux seules traductions des noms : certains repères ne sont identifiables qu'en chinois."
+ ],
+ "quand_partir": "Les mois de janvier, février et décembre sont les plus secs, avec des températures maximales d'environ 23 à 26 °C, ce qui convient bien aux balades en bord de baie. De mars à mai, les températures montent vers 30 à 33 °C et les pluies s'intensifient à partir d'avril. De juillet à octobre, les précipitations sont les plus fortes, entre 256 et 344 mm par mois.",
+ "un_jour": [
+  "Matin : petit-déjeuner au 洋洋早餐店, adresse locale de restauration rapide.",
+  "Fin de matinée : visite du 白馬井古跡, site historique de la ville.",
+  "Midi : pause au 益禾堂 pour un café ou un bubble tea.",
+  "Après-midi : promenade le long de la 洋浦湾, puis découverte des 洋浦盐田."
+ ],
+ "trois_jours": [
+  "Jour 1 : visite du 白馬井古跡 le matin, repas au 洋洋早餐店, puis après-midi calme en ville.",
+  "Jour 2 : balade sur la 洋浦湾 et visite des 洋浦盐田, de préférence en début de journée pour éviter la chaleur.",
+  "Jour 3 : journée libre pour retourner dans l'un des restaurants ou cafés repérés, et flâner au rythme de la ville."
+ ],
+ "pour_qui": "Ce voyageur curieux de petites villes peu touristiques, à budget modéré, qui aime les paysages de bord de mer et les visites simples.",
+ "date": "2026-12-09T11:38:47Z",
+ "modele": "claude-haiku-5-5"
+}

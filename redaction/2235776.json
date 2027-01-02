@@ -1,0 +1,39 @@
+{
+ "accroche": "Akonolinga, ville camerounaise d'environ 30 000 habitants, se découvre d'abord à table, entre restaurants de cuisine africaine, bars et adresses de quartier. Les informations disponibles sont modestes, mais cette taille humaine invite à flâner et à demander son chemin.",
+ "pourquoi": [
+  "Une ville d'environ 30 000 habitants, à taille humaine, pour qui préfère les petites villes aux grandes agglomérations.",
+  "Une cuisine africaine recensée sur place, avec l'adresse Madayane.",
+  "Un repas en terrasse à La Terrasse De Vero, et une sélection de restaurants variée.",
+  "Des bars pour les soirées, avec le Gabonais Bar et le Titanic Bar."
+ ],
+ "conseils": [
+  "Commencez par la cuisine africaine chez Madayane, seule adresse recensée qui affiche ce type de cuisine.",
+  "Pour un repas plus simple, le restaurant municipal figure parmi les adresses recensées.",
+  "Pour un verre, deux bars sont recensés : le Gabonais Bar et le Titanic Bar.",
+  "Pour manger en extérieur, La Terrasse De Vero est indiquée comme restaurant.",
+  "Les données ne donnent ni horaires ni tarifs : vérifiez-les sur place avant de vous déplacer.",
+  "Les adresses précises ne figurent pas dans les données : demandez votre chemin aux habitants, le moyen le plus simple dans une ville de cette taille.",
+  "Alternez les adresses, un restaurant le midi et un bar le soir, pour éviter de répéter les mêmes tables."
+ ],
+ "a_eviter": [
+  "Compter sur des horaires précis : aucun n'est connu à ce stade, il faut les vérifier sur place.",
+  "Se fier uniquement à cette liste : elle ne compte que cinq adresses et ne couvre pas toute la ville.",
+  "Confondre bars et restaurants : le Gabonais Bar et le Titanic Bar sont des bars, Madayane, le restaurant municipal et La Terrasse De Vero des restaurants.",
+  "Arriver sans repères d'adresse : les rues ne figurent pas dans les données disponibles."
+ ],
+ "quand_partir": "Les faits disponibles ne comportent aucune normale climatique pour Akonolinga, et nous ne pouvons donc pas recommander une saison précise. Avant de réserver, consultez des données météorologiques locales fiables pour la période envisagée.",
+ "un_jour": [
+  "Déjeuner chez Madayane pour goûter à la cuisine africaine.",
+  "Passer au restaurant municipal pour comparer une autre adresse de la ville.",
+  "Prendre un verre au Gabonais Bar ou au Titanic Bar.",
+  "Dîner à La Terrasse De Vero, adresse de restaurant en terrasse."
+ ],
+ "trois_jours": [
+  "jour 1 : déjeuner chez Madayane pour la cuisine africaine, puis un passage au restaurant municipal pour comparer.",
+  "jour 2 : découvrir la ville à pied et demander les adresses intéressantes aux habitants, avant un verre au Gabonais Bar ou au Titanic Bar.",
+  "jour 3 : dîner à La Terrasse De Vero, puis retourner vers les adresses appréciées. Les données ne suffisent pas à proposer d'autres visites : complétez votre programme sur place."
+ ],
+ "pour_qui": "Ce voyageur qui aime découvrir une petite ville camerounaise par ses tables et ses rencontres, et qui accepte de compléter lui-même les informations pratiques.",
+ "date": "2026-12-18T22:07:11Z",
+ "modele": "claude-haiku-5-5"
+}

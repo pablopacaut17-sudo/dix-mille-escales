@@ -1,0 +1,39 @@
+{
+ "accroche": "Himora, ville d'environ 46 100 habitants, se découvre d'abord autour de la table, entre cafés de quartier et restaurant local. Les faits disponibles ne décrivent ni monuments ni itinéraires, mais ils permettent de repérer six adresses où faire halte.",
+ "pourquoi": [
+  "La ville est de taille modeste, avec environ 46 100 habitants, ce qui rend les déplacements à pied ou en petit trajet simples à organiser.",
+  "Six adresses de cafés et de petit-déjeuner sont recensées, ce qui en fait un bon point de départ pour une journée tranquille.",
+  "Le restaurant Tsega-Shuro Humera figure parmi les adresses repérées, pour une pause de déjeuner sur place.",
+  "Les noms sont donnés en écriture guèze et en transcription latine, ce qui aide à les repérer sur place."
+ ],
+ "conseils": [
+  "Notez chaque nom dans les deux écritures, guèze et latine, pour pouvoir montrer le nom écrit à un passant ou à un chauffeur.",
+  "Commencez la journée par un café : cinq des six adresses recensées sont classées comme cafés, dont ኤልሳ ሻሂ ቡና et መቐለ ቤት ቁርሲ.",
+  "Pour le déjeuner, Tsega-Shuro Humera ፀጋ ሽሮ ሑመራ est la seule adresse recensée comme restaurant.",
+  "Les horaires d'ouverture ne figurent pas dans les faits : renseignez-vous sur place avant de vous déplacer, surtout en fin d'après-midi.",
+  "Aucun prix n'est fourni : prévoyez de demander les tarifs sur place et de vérifier le mode de paiement accepté.",
+  "Tekeze Shore n'est indiquée qu'en transcription latine et sans nom local : faites-vous confirmer l'adresse exacte sur place.",
+  "Les adresses citées proviennent uniquement de la liste fournie : vérifiez qu'elles sont toujours en activité avant de compter dessus."
+ ],
+ "a_eviter": [
+  "Se fier au pays indiqué sans vérification : le nom Humera désigne couramment une ville du Tigré, dans l'ouest de l'Éthiopie, près de la frontière soudanaise, et non en Érythrée. Confirmez la localisation avant tout déplacement.",
+  "Partir sans adresse précise ni horaires, faute d'informations complètes dans les faits disponibles.",
+  "Construire une journée autour de visites : aucun monument, musée ou site n'est mentionné dans les faits fournis.",
+  "Organiser le séjour à partir de ce guide seul : les faits ne couvrent ni transports, ni hébergement, ni formalités."
+ ],
+ "quand_partir": "Les faits fournis ne contiennent aucune normale climatique, je ne peux donc pas recommander une saison en toute certitude. Consultez des données météorologiques fiables pour la période envisagée, ainsi que les conseils de voyage officiels en vigueur avant de réserver.",
+ "un_jour": [
+  "Petit-déjeuner à ዓይጋ ቁርስ ቤት (Café).",
+  "Café de la matinée à ኤልሳ ሻሂ ቡና (Café).",
+  "Déjeuner à Tsega-Shuro Humera ፀጋ ሽሮ ሑመራ (Restaurant).",
+  "Pause de l'après-midi à Tekeze Shore (Café)."
+ ],
+ "trois_jours": [
+  "Jour 1 : cafés ኤልሳ ሻሂ ቡና (Café) et መቐለ ቤት ቁርሲ (Café) pour le début de journée.",
+  "Jour 2 : ዓይጋ ቁርስ ቤት (Café) pour le petit-déjeuner, puis ባር ቅሳነት ንዳ ሰላጣ (Café) pour une pause.",
+  "Jour 3 : déjeuner à Tsega-Shuro Humera ፀጋ ሽሮ ሑመራ (Restaurant), puis Tekeze Shore (Café) avant de partir. Les faits ne citant aucun autre lieu, le programme reste centré sur ces adresses."
+ ],
+ "pour_qui": "Ce séjour convient à un voyageur qui aime les cafés de quartier et les tables locales, et qui est prêt à compléter lui-même les informations pratiques sur place.",
+ "date": "2026-12-18T21:27:40Z",
+ "modele": "claude-haiku-5-5"
+}

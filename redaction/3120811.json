@@ -1,0 +1,33 @@
+{
+ "accroche": "Hernani est une ville espagnole d'environ 20 000 habitants. Les faits disponibles sur elle sont toutefois trop limités pour décrire ses rues, ses lieux ou son atmosphère.",
+ "pourquoi": [
+  "Les données fournies ne citent aucun lieu, monument ou activité, donc aucune raison précise d'y aller ne peut être établie à partir de ces seuls faits.",
+  "La taille de la commune, d'environ 20 000 habitants, suggère une ville à échelle humaine, plus calme que les grandes agglomérations, mais cela reste une indication générale.",
+  "Pour des raisons concrètes de visite, il faudra compléter ces informations avec des sources locales ou un office de tourisme."
+ ],
+ "conseils": [
+  "Avant le départ, consultez l'office de tourisme local pour obtenir la liste des lieux à visiter, ses horaires et ses tarifs, car ces éléments ne figurent pas dans les faits disponibles.",
+  "Vérifiez les horaires des commerces et des transports directement sur place ou auprès d'une source officielle, car une petite ville peut avoir des fermetures à certaines heures.",
+  "Un plan détaillé de la commune ou une application cartographique hors ligne sera utile pour vous repérer, les données fournies ne précisant ni quartiers ni adresses.",
+  "Prévoyez de payer en espèces ou par carte, en vérifiant à l'avance les moyens acceptés localement.",
+  "Renseignez-vous sur les liaisons de transport en commun vers et depuis la ville avant de réserver votre hébergement.",
+  "Apprendre quelques mots d'espagnol facilitera les échanges, même si le paysage linguistique local n'est pas précisé dans les faits."
+ ],
+ "a_eviter": [
+  "Se fier à des informations anciennes sans les vérifier auprès d'une source actuelle.",
+  "Arriver sans plan ni réservation, dans une ville dont les faits ne décrivent ni l'offre d'hébergement ni les services.",
+  "Supposer que tous les services sont ouverts en permanence, notamment en dehors des heures habituelles."
+ ],
+ "quand_partir": "Les normales climatiques de la ville ne figurent pas dans les faits fournis, il n'est donc pas possible de recommander une période précise. Consultez un service météorologique officiel pour la commune avant de fixer vos dates.",
+ "un_jour": [
+  "Les faits fournis ne citent aucun lieu : un programme d'une journée ne peut pas être établi à partir de ces seules données. Demandez à l'office de tourisme une liste de points d'intérêt, avec horaires et accès."
+ ],
+ "trois_jours": [
+  "Jour 1 : données insuffisantes pour proposer des lieux précis ; prévoir une découverte libre du centre après vérification des informations locales.",
+  "Jour 2 : données insuffisantes pour proposer des lieux précis ; réserver si possible une activité ou une visite guidée auprès d'un organisme local.",
+  "Jour 3 : données insuffisantes pour proposer des lieux précis ; garder une journée souple pour les déplacements et les imprévus."
+ ],
+ "pour_qui": "Ce guide conviendra surtout à un voyageur qui souhaite préparer sa visite avec des sources locales et qui apprécie découvrir une ville de taille moyenne à son propre rythme.",
+ "date": "2026-12-18T22:58:04Z",
+ "modele": "claude-haiku-5-5"
+}

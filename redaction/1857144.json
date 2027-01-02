@@ -1,0 +1,40 @@
+{
+ "accroche": "Minamirinkan est une ville japonaise d'environ 224 000 habitants, mais les données disponibles ne décrivent que son statut d'établissement humain, sans lieux ni adresses vérifiés. Ces conseils s'appuient donc sur ce qui est établi : le climat, la taille de la ville et son niveau de prix.",
+ "pourquoi": [
+  "Une ville de taille moyenne, d'environ 224 000 habitants, à parcourir à son rythme.",
+  "Un niveau de prix d'environ 15 % inférieur à celui de la France (indice 0,847), ce qui allège le budget.",
+  "Des saisons nettement contrastées, avec des maximales mensuelles allant de 6,9 °C en janvier à 29,9 °C en août.",
+  "Un printemps et un début d'automne aux températures douces, entre 12 et 22 °C, avec des pluies plus modérées au printemps."
+ ],
+ "conseils": [
+  "Les données disponibles ne citent aucun site, aucune adresse ni aucun horaire : confirmez-les auprès de l'office de tourisme local avant votre départ.",
+  "Le niveau de prix est une moyenne par rapport à la France ; comparez tout de même les tarifs sur place, notamment pour l'hébergement.",
+  "Octobre est le mois le plus arrosé (222 mm) : emportez un vêtement imperméable et un parapluie compact.",
+  "De juin à octobre, chaque mois dépasse 150 mm de pluie ; prévoyez des activités couvertes en secours.",
+  "Entre décembre et février, les maximales restent sous 10 °C : une couche chaude et des chaussures adaptées sont indispensables.",
+  "Les jours de pluie n'étant pas renseignés, raisonnez en millimètres mensuels pour évaluer la fréquence des averses.",
+  "En août, la maximale moyenne atteint 29,9 °C : sortez tôt le matin et réservez les heures les plus chaudes pour un repos à l'ombre.",
+  "Les transports locaux ne sont pas décrits dans les faits : vérifiez les liaisons et les moyens de déplacement avant d'arriver."
+ ],
+ "a_eviter": [
+  "Suivre un programme détaillé sans l'avoir vérifié : les lieux précis manquent dans les données disponibles.",
+  "Venir en été sans prévoir la pluie, de juin à octobre où les précipitations sont les plus fortes de l'année.",
+  "Sous-estimer le froid de janvier, mois où la maximale moyenne n'atteint que 6,9 °C.",
+  "Croire que tout sera moins cher qu'en France : l'écart de 15 % est une moyenne qui ne vaut pas pour chaque dépense."
+ ],
+ "quand_partir": "Le printemps, de mars à mai, offre des maximales comprises entre 12 et 22 °C, avec des pluies modérées. Octobre et novembre sont également doux, mais octobre est le mois le plus humide. Juillet et août cumulent chaleur (jusqu'à 29,9 °C) et pluies fréquentes, tandis que janvier et février sont les mois les plus frais.",
+ "un_jour": [
+  "Matin : commencez tôt, avant la chaleur si vous visitez en été, et réservez une marche dans le centre de la ville (les lieux précis sont à confirmer sur place).",
+  "Midi : déjeunez dans un établissement local, où les prix sont, en moyenne, environ 15 % inférieurs à ceux de la France.",
+  "Après-midi : prévoyez une activité couverte si le mois est pluvieux, par exemple de juin à octobre.",
+  "Fin de journée : revenez à votre hébergement avant la nuit, une fois les transports locaux vérifiés."
+ ],
+ "trois_jours": [
+  "jour 1 : installation et découverte du centre à pied, en adaptant l'heure de sortie à la saison et à la météo du mois.",
+  "jour 2 : journée consacrée à une activité couverte ou à une sortie plus longue, selon la pluviosité du mois choisi.",
+  "jour 3 : matinée libre pour revisiter un quartier apprécié, puis départ en tenant compte des liaisons vérifiées avant le voyage."
+ ],
+ "pour_qui": "Le voyageur autonome et flexible, prêt à préparer lui-même son itinéraire, qui apprécie les villes de taille moyenne et les budgets modérés.",
+ "date": "2026-12-19T02:55:32Z",
+ "modele": "claude-haiku-5-5"
+}

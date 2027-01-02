@@ -1,0 +1,41 @@
+{
+ "accroche": "Saratok compte à peine plus de 19 000 habitants, et sa vie de quartier se lit surtout dans ses cafés, ses stands et ses grillades. C'est une étape tranquille où l'on prend le temps de manger sur le pouce comme les locaux.",
+ "pourquoi": [
+  "Une ville de taille modeste, avec 19 009 habitants, où l'on se déplace à pied et où l'on rencontre plus facilement une atmosphère de quartier qu'une foule touristique.",
+  "Une offre de restauration variée, qui va des grillades et burgers aux glaces, en passant par le poisson frit et les keropok lekor.",
+  "Des prix sensiblement plus bas qu'en France : le niveau général est d'environ 41 % de celui de la France, ce qui permet de manger et de se rafraîchir sans compter.",
+  "Des températures diurnes stables toute l'année, autour de 28 à 29 °C, qui ne changent pas beaucoup d'un mois à l'autre.",
+  "Une halte idéale pour qui découvre la Malaisie au fil de la route, en alternant pauses gourmandes et découverte des rues."
+ ],
+ "conseils": [
+  "Prévoyez de manger à plusieurs endroits plutôt qu'un seul : la sélection va du café de quartier au stand de rue, et chacun a sa spécialité.",
+  "Le Meow Ice Cream Cafe est une bonne pause l'après-midi, quand la chaleur est la plus forte.",
+  "Pour un déjeuner rapide, Aznor Station propose burgers, poulet, grillades et hot dog, ce qui convient à une journée de visite sans longue attente.",
+  "Le Teh Cafe Aspalele est adapté à un arrêt détendu entre deux visites, pour goûter un thé local.",
+  "Au Hoe Corner, cherchez le stall No.5 : c'est l'indication précise à retenir pour le repérer.",
+  "Les horaires des établissements ne sont pas garantis d'un jour à l'autre : vérifiez-les sur place ou par une recherche récente avant de vous déplacer.",
+  "Le Stall Keropok Lekor Sihat et le Potato King Saratok sont de bons choix pour grignoter sans repas complet.",
+  "Emportez toujours un vêtement léger et imperméable, la pluie peut tomber à tout moment de l'année."
+ ],
+ "a_eviter": [
+  "Planifier vos sorties extérieures pendant les mois les plus pluvieux, de décembre à janvier, où les cumuls dépassent 430 mm.",
+  "Oublier que la chaleur reste élevée toute l'année : prévoyez de l'eau et des pauses à l'ombre ou dans les cafés.",
+  "Vous fier à des horaires anciens : les établissements peuvent changer leurs heures d'ouverture.",
+  "Concentrer tout votre temps sur un seul restaurant : la variété de l'offre se découvre en multipliant les arrêts."
+ ],
+ "quand_partir": "Les mois les plus secs sont juin, juillet et août, avec des cumuls de pluie autour de 212 à 231 mm, ce qui favorise les déplacements à pied. Les températures moyennes maximales varient peu, entre 28 et 29 °C, avec un pic d'environ 29,4 °C en mai. Décembre et janvier sont les mois les plus arrosés, avec 433 à 491 mm de pluie.",
+ "un_jour": [
+  "Matin : petit-déjeuner au Teh Cafe Aspalele, pour un thé et une entrée en matière tranquille dans la journée.",
+  "Fin de matinée : promenade à pied jusqu'au Hoe Corner, stall No.5, pour goûter un plat local au rythme du quartier.",
+  "Midi : déjeuner à Aznor Station, entre burgers, poulet et grillades, selon votre envie.",
+  "Après-midi : pause fraîcheur au Meow Ice Cream Cafe, avant de reprendre la route ou de grignoter au Stall Keropok Lekor Sihat."
+ ],
+ "trois_jours": [
+  "Jour 1 : Installez-vous au Teh Cafe Aspalele le matin, puis déjeunez à Aznor Station. Terminez la journée par une glace au Meow Ice Cream Cafe.",
+  "Jour 2 : Commencez par le Hoe Corner (stall No.5), puis goûtez un fish and chips ou une grillade chez Dango Nek Kochon. Finissez par un passage au Potato King Saratok.",
+  "Jour 3 : Faites une dernière halte au Stall Keropok Lekor Sihat pour les keropok lekor, avant un déjeuner dans l'un des restaurants que vous n'avez pas encore testés."
+ ],
+ "pour_qui": "Le voyageur curieux de la vie quotidienne malaisienne, qui apprécie les petites villes, la cuisine de rue et les cafés de quartier plus que les sites touristiques.",
+ "date": "2026-12-10T00:30:47Z",
+ "modele": "claude-haiku-5-5"
+}

@@ -1,0 +1,44 @@
+{
+ "accroche": "Piendamo est une petite ville colombienne d'environ 44 000 habitants, avec ses belvédères de quartier, ses deux parcs et une vie de café et de restaurants qui se découvre à pied. Elle convient à qui aime flâner sans programme serré et goûter la cuisine locale.",
+ "pourquoi": [
+  "Les belvédères des quartiers Los Andes, Brisas et Fátima offrent des points de vue sur la ville sans quitter les habitations ordinaires.",
+  "La Rancheria est un site à voir qui permet de compléter la visite du centre par un lieu plus particulier.",
+  "Le Parque Principal et le Parque del Amor forment deux pauses agréables pour se poser entre deux visites.",
+  "La liste de restaurants et de cafés est assez variée pour alterner plats de grillades, poulet et pâtisseries locales comme le pandebono.",
+  "La ville est assez petite pour être explorée à pied, sans longs trajets entre les lieux cités."
+ ],
+ "conseils": [
+  "Commencez par le Parque Principal : c'est un bon point de repère pour vous orienter avant de partir vers les quartiers en hauteur.",
+  "Pour les belvédères, prévoyez de vous renseigner sur place sur le chemin le plus simple, car les adresses précises ne figurent pas dans les données dont je dispose.",
+  "Le pandebono se mange de préférence chaud ; La esquina del pandebono caliente, comme son nom l'indique, en est une adresse pour le goûter à la sortie d'une visite.",
+  "Pour un café en milieu de journée, Kumis patiano et Titos sont deux options recensées, à associer à une pause sur un banc de parc.",
+  "Quelques noms apparaissent deux fois dans la liste, comme Pollo al limón et Pollo al limon : vérifiez l'adresse exacte avant de vous y rendre.",
+  "Certaines entrées ne donnent qu'un nom générique, « Restaurante » : demandez le nom complet sur place avant de vous y rendre.",
+  "Les horaires d'ouverture ne sont pas connus ici ; renseignez-vous auprès des établissements, surtout pour les cafés et les bars.",
+  "Un bar comme Bar las palmas peut être une étape en soirée, à condition de vérifier qu'il est ouvert ce jour-là.",
+  "Pour les déplacements vers les belvédères, les distances restent courtes à l'échelle d'une petite ville, mais prévoyez de bonnes chaussures pour les pentes."
+ ],
+ "a_eviter": [
+  "Vouloir tout voir en une seule demi-journée : la ville se parcourt plus agréablement à un rythme lent, en alternant visites et pauses.",
+  "Se fier à la seule liste des adresses sans rien vérifier : plusieurs noms sont dupliqués ou génériques, et les horaires ne sont pas indiqués.",
+  "Arriver sans connaître le chemin vers les belvédères : mieux vaut demander la route sur place plutôt que de compter sur des repères approximatifs.",
+  "Négliger les cafés pour les seuls restaurants : les pandebonos et les cafés font partie du quotidien local et valent le détour.",
+  "Partir sans prévoir de quoi se protéger de la pluie ou du soleil, faute de données climatiques vérifiées pour choisir le bon moment."
+ ],
+ "quand_partir": "Les faits disponibles ne contiennent pas de normales climatiques pour Piendamo, je ne peux donc pas indiquer la meilleure saison à partir de données vérifiées. Avant de réserver, consultez des relevés météo récents pour la région et prévoyez des vêtements adaptés à la pluie par précaution.",
+ "un_jour": [
+  "Commencer la journée au Parque Principal pour se repérer dans la ville.",
+  "Monter vers le belvédère de Barrio los Andes pour voir la ville depuis le haut.",
+  "Déjeuner à Restaurante La Fogata ou à Sabrosito, deux restaurants recensés dans la liste.",
+  "Visiter La Rancheria dans l'après-midi, puis se poser au Parque del Amor.",
+  "Terminer par un café à Kumis patiano ou un pandebono à La esquina del pandebono caliente."
+ ],
+ "trois_jours": [
+  "jour 1 : découverte du centre avec le Parque Principal, le Parque del Amor et un déjeuner à La Fogata, puis un café à Titos en fin d'après-midi.",
+  "jour 2 : belvédères des quartiers Los Andes, Brisas et Fátima, en prenant le temps de s'arrêter à chacun, avec une pause à Kumis patiano entre deux.",
+  "jour 3 : visite de La Rancheria, puis repas à La Berraquera ou Quebrada grande, et fin de séjour au Parque Principal ou par un passage à Bar las palmas si l'établissement est ouvert."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout à un voyageur curieux qui aime marcher, observer la vie d'une petite ville et s'arrêter souvent pour manger et prendre un café.",
+ "date": "2026-12-18T21:31:03Z",
+ "modele": "claude-haiku-5-5"
+}

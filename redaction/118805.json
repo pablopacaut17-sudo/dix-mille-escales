@@ -1,0 +1,40 @@
+{
+ "accroche": "Rāmshīr est une petite ville iranienne d'environ 25 000 habitants, où la vie se concentre autour de ses six parcs. Ici, on prend le temps, à l'ombre des espaces verts, loin des grands circuits touristiques.",
+ "pourquoi": [
+  "Les six parcs de la ville (بوستان شهدا, پارک خلیج‌فارس, پارک دانشجو, پارک رضوان, پارc چمران, پارک بانوان) offrent des lieux de promenade variés pour découvrir la vie locale.",
+  "Avec 25 009 habitants, Rāmshīr reste à taille humaine : on s'y déplace facilement et on y croise un quotidien peu marqué par le tourisme.",
+  "Les hivers y sont doux, avec des tmax moyennes d'environ 18 à 21 °C de décembre à février, ce qui rend les sorties en plein air agréables une bonne partie de l'année.",
+  "La ville se prête à une halte prolongée plutôt qu'à une visite éclair, pour qui souhaite observer le rythme d'une agglomération de taille modeste."
+ ],
+ "conseils": [
+  "Les mois de juin, juillet et août affichent des températures maximales moyennes supérieures à 45 °C : évitez absolument les sorties en milieu de journée et réservez les parcs aux premières heures du matin ou à la fin de l'après-midi.",
+  "Prévoyez de l'eau en quantité suffisante pour toute sortie dans les parcs, surtout en période estivale.",
+  "Pour une visite confortable, privilégiez le printemps ou l'automne : en avril, la tmax moyenne est d'environ 33 °C, et en novembre elle descend à environ 26 °C.",
+  "Les précipitations sont concentrées de novembre à janvier, avec environ 40 à 45 mm par mois ; emportez une protection adaptée si vous venez pendant ces mois.",
+  "Les parcs de la ville constituent votre principal fil conducteur : répartissez-les sur plusieurs demi-journées plutôt que de tout vouloir voir d'un coup.",
+  "Les étés sont très secs (0 à 7 mm de pluie par mois de mai à septembre), ce qui signifie peu de répit climatique, mais aussi des soirées souvent plus praticables que les journées.",
+  "Prenez le temps d'une halte à l'ombre dans un parc : c'est le meilleur moyen de rencontrer le quotidien de la ville.",
+  "Les prix sont sensiblement plus élevés qu'en France selon les indicateurs disponibles : prévoyez un budget en conséquence."
+ ],
+ "a_eviter": [
+  "Visiter les parcs en plein après-midi d'été, alors que les maximales dépassent 40 °C de mai à octobre.",
+  "Venir en juillet ou en août sans organiser ses journées autour de la chaleur.",
+  "Partir sans eau ni protection solaire, même pour une courte promenade.",
+  "Sous-estimer les pluies de novembre à janvier, quand les précipitations atteignent leur niveau le plus élevé de l'année."
+ ],
+ "quand_partir": "Le printemps (mars à avril) et l'automne (octobre à novembre) offrent les conditions les plus supportables, avec des maximales situées entre environ 26 et 36 °C. Les hivers sont doux mais plus pluvieux en novembre, décembre et janvier. Les mois de juin à août, avec des maximales moyennes de 45 à 47,5 °C, sont les moins adaptés à une visite en journée.",
+ "un_jour": [
+  "Matin : promenade au Bustān-e Shohadā (بوستان شهدا), tôt, avant que la chaleur ne monte.",
+  "Fin de matinée : pause dans le Parc du Golfe Persique (پارک خلیج‌فارس) pour observer le quotidien des habitants.",
+  "Après-midi : repos à l'ombre, puis visite du Parc des Étudiants (پارک دانشجو).",
+  "Fin de journée : dernière promenade au Parc Chamran (پارک چمران), quand la température baisse."
+ ],
+ "trois_jours": [
+  "jour 1 : matinée au Bustān-e Shohadā (بوستان شهدا), après-midi de repos, soirée au Parc Rezvan (پارک رضوان).",
+  "jour 2 : matinée au Parc des Étudiants (پارک دانشجو), après-midi calme, fin de journée au Parc des Dames (پارک بانوان).",
+  "jour 3 : départ matinal vers le Parc du Golfe Persique (پارک خلیج‌فارس), puis dernière promenade au Parc Chamran (پارک چمران) avant de quitter la ville."
+ ],
+ "pour_qui": "Ce séjour conviendra surtout au voyageur curieux de vie quotidienne, qui apprécie les villes modestes, la flânerie dans les parcs et les échanges calmes, plutôt qu'aux amateurs de monuments ou d'activités organisées.",
+ "date": "2026-12-09T21:51:19Z",
+ "modele": "claude-haiku-5-5"
+}
