@@ -304,6 +304,19 @@ def main():
         if ko and age_r < 30:
             problemes.append("Dépôts de réserve : copie incomplète pour " + ", ".join(f"{t} (-{th[t].get('depot')})" for t in ko)
                              + " (recopier-archives.yml du dépôt de réserve en échec ?).")
+        # 02/01/2027 : la 1re recopie nocturne (4 h 23 UTC) n'a tourné dans aucun des 4 dépôts : le dire clairement
+        vieux = []
+        for n, d in (rsv.get("copies") or {}).items():
+            try:
+                dv = date_iso(rsv["date"])
+                nuit = dv.replace(hour=4, minute=0, second=0, microsecond=0)  # recopie à 4 h 23 UTC
+                if dv.hour >= 5 and date_iso(d) < nuit:
+                    vieux.append(f"-{n}")
+            except Exception:
+                pass
+        if vieux and age_r < 30:
+            problemes.append("Dépôts de réserve : la recopie de la nuit n'a pas tourné dans dix-mille-escales-donnees" + ", ".join(vieux)
+                             + " (dernière copie d'avant 4 h UTC ; onglet Actions du dépôt, « Recopier les archives », Run workflow).")
         if age_r > 50:
             problemes.append(f"Dépôts de réserve : dernière vérification il y a {age_r:.0f} h (verifier-reserve.yml arrêté ?).")
     rtr = c.lire("journal/retrait_reserve.json")
