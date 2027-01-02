@@ -1216,6 +1216,10 @@ LIEUX_PAS_A_VOIR = re.compile(r"\b(?:centre de rétention|centre pénitentiaire|
                               r"detention center|correctional|penitentiary|police station)\b", re.I)
 
 
+LIEU_DEMO_ID = re.compile(r"^osm:(?:node|way|relation)/\d{1,2}$")
+LIEU_DEMO_NOM = re.compile(r"\b(?:Exemple|Fictif|Fictive)\b")
+
+
 def _lieux_ville(chemins):
     if not chemins:
         return None
@@ -1236,6 +1240,9 @@ def _lieux_ville(chemins):
         # 29/12/2026 (relecture) : « Centre de rétention administrative Paris 1 » proposé comme « Château » dans les idées
         # d'excursions de Paris (bâtiment dans un ancien fort) : lieux d'enfermement, de police ou militaires écartés des lieux à voir
         d["lieux"] = [x for x in d["lieux"] if not (x.get("rubrique") in ("voir", "alentours") and LIEUX_PAS_A_VOIR.search(x.get("nom") or ""))]
+        # 02/01/2027 : « Belvédère Exemple », « Aire de jeux Exemple » (osm:node/4 et /7, lieux de démonstration de robot_lieux.py --demo)
+        # trouvés dans les lieux EN LIGNE de Lisbonne : tout lieu de démonstration (identifiant OSM < 100 et nom « … Exemple / Fictif ») écarté
+        d["lieux"] = [x for x in d["lieux"] if not (LIEU_DEMO_ID.match(str(x.get("id") or "")) and LIEU_DEMO_NOM.search(x.get("nom") or ""))]
         for x in d.get("lieux", []):
             if x.get("cuisine") and _CUI_RE.search(x["cuisine"]):  # cuisines relevées avant le 29/12/2026 restées en anglais
                 x["cuisine"] = ", ".join(_CUI_FR.get(c.strip().replace(" ", "_"), c.strip()) for c in x["cuisine"].split(","))

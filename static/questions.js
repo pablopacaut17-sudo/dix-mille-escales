@@ -925,6 +925,19 @@
       return 'Avec des enfants ' + aV(d.nom) + ', ' + cpt(tot, 'idée de sortie recensée', 'idées de sortie recensées') + ' par OpenStreetMap :' + h
         + '<p class="note">Horaires et tarifs à vérifier sur place. ♿ = accessible en fauteuil.</p>' + lien(d, 'faire', 'Voir toutes les activités');
     }
+    // 02/01/2027 (Regard du voyageur : belvédères et coucher de soleil) : « où voir Lisbonne d'en haut ? », « plus belle vue sur Prague »,
+    // « où regarder le coucher de soleil à Porto ? » : belvédères de la fiche (OpenStreetMap tourism=viewpoint) + heure du coucher calculée (0 octet)
+    if (/ (belvederes?|miradouros?|miradors?|points? de vue|panoramas?|panoramiques?|(plus )?belles? vues?|vue (sur|d ensemble|imprenable)|d en haut|vue de haut|rooftops?|viewpoints?) /.test(n)
+        || (/ (coucher|lever) (du|de) soleil /.test(n) && / (ou |endroits?|meilleurs?|spots?|lieux?|regarder|admirer|voir le) /.test(n))) {
+      var bv = (L || []).filter(function (f) { return f.type === 'Belvédère'; }).sort(function (x, y) { return (x.rubrique === 'alentours') - (y.rubrique === 'alentours') || (x.distance_km || 0) - (y.distance_km || 0); });  // ville d'abord, alentours (Sintra) ensuite
+      var hauts = (L || []).filter(function (f) { return f.type !== 'Belvédère' && /(^| )(tour|torre|tower|turm|wieza|vez|observatoire|colline|mont|monte|hill|butte|castelo|chateau|château)( |$)/i.test(norm(f.nom)) && /^(voir|alentours)$/.test(f.rubrique); });
+      if (!bv.length && !hauts.length) return manque(d, 'les belvédères et points de vue');
+      var sl = '';
+      try { sl = d.lat != null && d.fuseau ? '<p>' + soleil(d, -1, '') + '</p>' : ''; } catch (e) { sl = ''; }
+      return 'Belvédères et points de vue ' + aV(d.nom) + ' d’après OpenStreetMap :' + (bv.length ? '<p><b>Belvédères</b> (' + bv.length + ')</p>' + liste(bv.slice(0, 10), ligne) : '')
+        + (hauts.length ? '<p><b>À voir d’en haut aussi</b> (tours, collines, châteaux)</p>' + liste(hauts.slice(0, 5), ligne) : '') + sl
+        + '<p class="note">Belvédères signalés par les contributeurs d’OpenStreetMap (ODbL) ; accès et horaires à vérifier sur place, surtout le soir.</p>' + lien(d, 'lieux', 'Voir les lieux sur la carte de la fiche');
+    }
     if (/ (gratuite?s?|gratos|sans payer|entree libre|free) /.test(n) && / (musees?|visites?|visiter|voir|faire|sorties?|monuments?|activites?|que faire) /.test(n)) {
       var gr = (L || []).filter(function (f) { return f.payant === 'non' && /^(voir|faire|alentours)$/.test(f.rubrique); });
       var pay = (L || []).filter(function (f) { return f.payant === 'oui' && /^(voir|faire)$/.test(f.rubrique); }).length;
@@ -2618,7 +2631,7 @@
             if (pp) { rep.innerHTML = tete + pp + boutonIA(q, d, 1) + '</div>'; return; }
             var cm = commodites(q, d, f);
             if (cm) { rep.innerHTML = tete + cm + boutonIA(q, d, 1) + '</div>'; return; }
-            var th = !f || / (enfants?|famille|gratuite?s?) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
+            var th = !f || / (enfants?|famille|gratuite?s?|belvederes?|miradouros?|points? de vue|panoramas?|d en haut|coucher de soleil) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
             if (th) { rep.innerHTML = tete + th + boutonIA(q, d, 1) + '</div>'; return; }
             if (f) {
               rep.innerHTML = tete + repLieu(f, d) + (/^(Plage|Plage aménagée|Baignade)$/.test(f.type) ? '<div class="q-plage"><p>Conditions en ce moment…</p></div>' : '') + boutonIA(q, d, 1) + '</div>';
