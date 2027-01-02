@@ -50,9 +50,14 @@ def point(v):
     return (float(m.group(2)), float(m.group(1))) if m else None
 
 
-def interroger():
+def interroger(duree_max=25):
     lieux, personnes, echecs = {}, {}, 0
+    fin = time.time() + duree_max * 60  # 02/01/2027 : le groupe base restait > 2 h dans son étape longue ; durée bornée
     for bas, haut in TRANCHES:
+        if time.time() > fin:
+            echecs += 1
+            print(f"  tranche {bas}-{haut} : durée maximale atteinte, remise au passage suivant", flush=True)
+            continue
         brut = c.http(SPARQL + "?" + urllib.parse.urlencode({"query": REQUETE % (bas, haut), "format": "json"}), delai=30, timeout=120)
         try:
             lignes = json.loads(brut)["results"]["bindings"] if brut else None
@@ -146,6 +151,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--duree-max", type=float, default=25, help="minutes au plus pour interroger Wikidata")
     a = ap.parse_args()
     doc = c.lire("sepultures.json", {}) or {}
     limite = time.strftime("%Y-%m-%dT", time.gmtime(time.time() - RELECTURE_JOURS * 86400))
@@ -156,7 +162,7 @@ def main():
     if a.demo:
         lp = demo()
     else:
-        lp, echecs = interroger()
+        lp, echecs = interroger(a.duree_max)
     if not lp:
         c.journal("sepultures", "echec", villes=len(doc.get("villes", {})), informations=0, mode="réel")
         print("Sépultures : Wikidata n'a pas répondu, données précédentes gardées.")
