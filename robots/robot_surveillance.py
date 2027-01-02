@@ -286,8 +286,11 @@ def main():
                             else "plafond de l'archiveur (3,3 Go) pas en vue."))
             if jours is not None and jours < 45:
                 problemes.append(f"Place : plafond de 3,3 Go du dépôt atteint vers le {quand:%d/%m/%Y} (dans {jours:.0f} jours) ; ensuite "
-                                 "l'archiveur ne garde plus que la liste des données changées. Pablo : installer les dépôts de réserve "
-                                 "dix-mille-escales-donnees-3 à -6 (écrire à Claude depuis la conversation : « installe les dépôts de réserve »).")
+                                 "l'archiveur ne garde plus que la liste des données changées. "
+                                 + ("Dépôts de réserve installés : le retrait des 9 thèmes recopiés (après 2 passages identiques de suite) "
+                                    "libérera la place (séance Amélioration)." if c.lire("journal/reserve.json") else
+                                    "Pablo : installer les dépôts de réserve dix-mille-escales-donnees-3 à -6 (écrire à Claude depuis la "
+                                    "conversation : « installe les dépôts de réserve »)."))
     elif not en_cours:
         problemes.append("Archiveur : aucun passage enregistré (journal/archiveur.json absent de la branche donnees-archiveur).")
 
@@ -310,7 +313,10 @@ def main():
             try:
                 dv = date_iso(rsv["date"])
                 nuit = dv.replace(hour=4, minute=0, second=0, microsecond=0)  # recopie à 4 h 23 UTC
-                if dv.hour >= 5 and date_iso(d) < nuit:
+                # 02/01/2027 : une recopie sans changement ne fait pas de commit (la date reste ancienne) : ce n'est une panne
+                # que si un thème de ce dépôt n'est plus identique (fausse alerte pour -6 le 02/01, thèmes inchangés depuis le 01/01)
+                ko_depot = [t for t in ko if str(th[t].get("depot")) == str(n)]
+                if dv.hour >= 5 and date_iso(d) < nuit and ko_depot:
                     vieux.append(f"-{n}")
             except Exception:
                 pass
