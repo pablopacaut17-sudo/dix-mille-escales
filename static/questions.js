@@ -1256,6 +1256,32 @@
   /* 01/01/2027 (Amélioration du soir ; Regard du voyageur, idée « Dernier jour et départ ») : « je pars demain de Lisbonne,
      que faire ? », « dernier jour à Rome » : consignes à bagages, aéroport et temps de trajet indicatif, derniers achats
      (marchés, spécialités à rapporter), liquides en cabine, météo du départ ; assemblé depuis la fiche, 0 octet de données. */
+  /* 02/01/2027 (séance de 7 h 15, Regard du voyageur « marchés de Noël et marchés saisonniers ») : « marché de Noël à Strasbourg »,
+     « quand ouvre le Christkindlmarkt de Vienne ? » : date du premier dimanche de l'Avent calculée (0 octet), marchés de la fiche
+     dont le nom parle de Noël (OpenStreetMap, toutes langues), agenda des offices de tourisme en France (DATAtourisme), tradition du pays. */
+  var NOEL_NOM = /(noel|weihnacht|christkind|advent|christmas|xmas|navidad|natale|natalizio|kerst|vanocni|vanoce|bozonarodzeniow|karacsony|craciun|julemarked|julmarknad|joulu|bozicn|natal|rozdestven|yule)/;
+  var NOEL_PAYS = {DE: 1, AT: 1, CH: 1, FR: 2, CZ: 1, SK: 1, HU: 1, PL: 1, BE: 1, NL: 1, LU: 1, IT: 1, DK: 1, SE: 1, NO: 1, FI: 1, EE: 1, LV: 1, LT: 1, HR: 1, SI: 1, RO: 1, GB: 1, IE: 1};
+  function premierAvent(an) {  // premier dimanche de l'Avent : le dimanche entre le 27 novembre et le 3 décembre
+    var n = new Date(Date.UTC(an, 11, 25)), j = n.getUTCDay() || 7;  // dimanche = 7
+    return new Date(Date.UTC(an, 11, 25 - j - 21));
+  }
+  function noelQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !d.nom || !/ (marches? de (noel|l avent)|marches? (de|du) fin d annee|christkindl?(es)?markt|christkindlmarkt|weihnachtsmarkt|weihnachtsmarkte|adventmarkt|christmas markets?|xmas markets?|mercados? navidenos?|mercatini? di natale|kerstmarkt(en)?|vanocni trhy?) /.test(q)) return '';
+    var auj = new Date(), an = +((q.match(/ (20[2-4]\d) /) || [])[1] || 0);
+    if (!an) an = auj.getUTCFullYear() + (auj.getUTCMonth() === 11 && auj.getUTCDate() > 24 ? 1 : 0);  // après Noël : la saison suivante
+    var av = premierAvent(an), avs = av.toISOString().slice(0, 10);
+    var mk = (d.marches || []).filter(function (x) { return x && x.nom && NOEL_NOM.test(norm(x.nom)); });
+    var ag = (d.agenda || []).filter(function (x) { return x && x[0] && NOEL_NOM.test(norm(x[0])); });
+    var h = '<p><b>Marchés de Noël ' + aV(d.nom) + '</b></p>';
+    if (mk.length) h += '<p>Marchés de la fiche dont le nom parle de Noël (OpenStreetMap) :</p>' + liste(mk.slice(0, 8), function (x) { return '<b>' + E(x.nom) + '</b>' + (x.distance_km != null ? ', à ' + virg(x.distance_km) + ' km du centre' : ''); });
+    if (ag.length) h += '<p>Annoncés par les offices de tourisme (DATAtourisme) :</p>' + liste(ag.slice(0, 8), function (x) { return '<b>' + E(x[0]) + '</b> · ' + (x[2] && x[2] !== x[1] ? 'du ' + dateLongue(x[1]) + ' au ' + dateLongue(x[2]) : 'le ' + dateLongue(x[1])) + (x[3] ? ' · ' + E(x[3]) : ''); });
+    if (!mk.length && !ag.length) h += '<p>Aucun marché de Noël n’est nommé comme tel dans les données de la fiche (OpenStreetMap' + (/^(FR|RE|GP|MQ|GF|YT)$/.test(d.cc || '') ? ', agenda des offices de tourisme' : '') + ').'
+      + (NOEL_PAYS[d.cc] ? ' Les chalets s’installent en général sur la place principale ou dans le centre historique : l’office de tourisme publie le programme en novembre.' : ' Les marchés de Noël sont surtout une tradition d’Europe centrale et du Nord ; ailleurs, ils restent rares (parfois un marché dans un quartier européen ou un centre commercial).') + '</p>';
+    h += '<p>📅 En ' + an + ', le premier dimanche de l’Avent tombe le <b>' + dateLongue(avs) + '</b> : la plupart des marchés de Noël ouvrent entre la mi-novembre et ce week-end-là, et ferment le 23 ou le 24 décembre ; quelques-uns restent ouverts jusqu’au Nouvel An ou à l’Épiphanie (6 janvier).</p>';
+    if (NOEL_PAYS[d.cc]) h += '<p>' + E(d.pays) + ' : pays de tradition des marchés de Noël' + (d.cc === 'FR' ? ' (surtout en Alsace et en Lorraine)' : '') + ' ; les week-ends de décembre sont les plus fréquentés, venez en semaine ou à l’ouverture.</p>';
+    return h + '<p class="note">Dates d’ouverture propres à chaque marché, à vérifier sur le site de la ville ou de l’office de tourisme. Date de l’Avent calculée par le guide ; marchés : OpenStreetMap (ODbL)' + (ag.length ? ', DATAtourisme (Licence Ouverte 2.0)' : '') + '.</p>' + lien(d, 'agenda', 'Voir la fiche');
+  }
   function dernierJourQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (/ (plu|pleuvoir|pleut|neige|neige|temps|meteo|fait il|faisait il) /.test(q) && !/ (je pars|on part|nous partons|avant (mon|notre|le) (depart|vol|avion|train)) /.test(q)) return '';  // « a-t-il plu ces derniers jours à Lyon ? » = archives météo (testeur, 01/01/2027, 19 h 15)
@@ -2525,6 +2551,8 @@
             if (psq) { rep.innerHTML = tete + '<p>Lecture du guide…</p></div>'; psq.then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var pxq = prixQ(q, d);  // « combien coûte un café à Tokyo ? » : estimation + prix cités par Wikivoyage (02/01/2027)
             if (pxq) { rep.innerHTML = tete + '<p>Lecture du guide…</p></div>'; pxq.then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var nlq = noelQ(q, d);  // marchés de Noël (02/01/2027, séance de 7 h 15), avant l'agenda
+            if (nlq) { rep.innerHTML = tete + nlq + boutonIA(q, d, 1) + '</div>'; return; }
             var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
