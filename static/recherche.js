@@ -221,6 +221,11 @@
     if (vc && !question && / (pass|passe|ticket|billet|carte) (de )?(transports?|metro|bus|tram|journee|touristique|24 ?h|48 ?h|72 ?h) /.test(t)) rub.unshift({ t: 'question', q: 'pass de transport à ' + vc.n + ', ça vaut le coup ?', label: '🎫 Pass de transport à ' + vc.n, sub: vc.p + ' · prix du guide, à partir de combien de trajets' });
     // 01/01/2027 (séance du soir) : « dernier jour Lisbonne », « départ Lisbonne » → la boîte (bagages, aéroport, derniers achats)
     if (vc && !question && / (dernier jour|derniere journee|jour du depart|depart|je pars|check out) /.test(t) && !/ (premier|arrivee|train de nuit|trains? de nuit) /.test(t)) rub.unshift({ t: 'question', q: 'dernier jour à ' + vc.n + ' avant le départ, que faire ?', label: '🧳 Dernier jour à ' + vc.n, sub: vc.p + ' · bagages, aéroport, derniers achats' });
+    // 02/01/2027 : « laverie Lisbonne », « lessive Tokyo » → la boîte (OpenStreetMap)
+    if (vc && !question && / (laveries?|laundromat|laundry|lavomatic|pressings?|lessive) /.test(t)) rub.unshift({ t: 'question', q: 'où faire une lessive à ' + vc.n + ' ?', label: '🧺 Laveries à ' + vc.n, sub: vc.p + ' · laveries et pressings les plus proches' });
+    // 02/01/2027 : « prix café Tokyo », « prix bière Prague » → la boîte (estimation + prix cités par Wikivoyage)
+    var pxm = t.match(/ (?:prix|cout|combien) (?:d un |d une |du |de la |des |de |d )?(cafe|biere|repas|menu|sandwich|glace|taxi|chambre|nuit|dortoir|verre de vin) /);
+    if (vc && !question && pxm) rub.unshift({ t: 'question', q: 'combien coûte ' + ({ cafe: 'un café', biere: 'une bière', repas: 'un repas', menu: 'un menu', sandwich: 'un sandwich', glace: 'une glace', taxi: 'un taxi', chambre: 'une chambre', nuit: 'une nuit d’hôtel', dortoir: 'un lit en dortoir', 'verre de vin': 'un verre de vin' }[pxm[1]]) + ' à ' + vc.n + ' ?', label: '💶 Prix ' + ({ cafe: 'd’un café', biere: 'd’une bière', repas: 'd’un repas', menu: 'd’un menu', sandwich: 'd’un sandwich', glace: 'd’une glace', taxi: 'd’un taxi', chambre: 'd’une chambre', nuit: 'd’une nuit', dortoir: 'd’un dortoir', 'verre de vin': 'd’un verre de vin' }[pxm[1]]) + ' à ' + vc.n, sub: vc.p + ' · estimation et prix cités par le guide' });
     add('Aller directement à', rub);
     // 3. Villes : début du nom ou d'un mot, puis fautes de frappe
     var vl = [], tq = mots_.join(' ') || n;

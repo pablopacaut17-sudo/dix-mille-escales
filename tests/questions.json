@@ -1201,5 +1201,27 @@
   "contient": [
    "Espèces ou carte à Lisbonne"
   ]
+ },
+ {
+  "q": "Combien coûte une bière à Prague ?",
+  "contient": [
+   "Prix : bière à Prague",
+   "Niveau des prix"
+  ]
+ },
+ {
+  "q": "Combien coûte un café à Lisbonne ?",
+  "contient": [
+   "Prix : café à Lisbonne",
+   "Café : ≈"
+  ]
+ },
+ {
+  "q": "Où faire une lessive à Lisbonne ?",
+  "contient": [
+   "Lisbonne",
+   "OpenStreetMap",
+   "laverie"
+  ]
  }
 ]

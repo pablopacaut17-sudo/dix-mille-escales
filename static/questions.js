@@ -1199,7 +1199,7 @@
      règle de calcul simple (à partir de combien de trajets un pass se rentabilise) ; 0 octet de plus, aucun appel payant. */
   function passQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
-    if (!d || !/ (pass (de )?transports?|pass (metro|bus|tram|journee|touristique|navigo|illimite)|passe (de )?transports?|(carte|ticket|billet|titre|abonnement)s? (de transports?|touristiques?|journee|journalier|illimite|24 ?h|48 ?h|72 ?h|[1-7] jours?|(de |d )?une journee|semaine|hebdomadaire)|(city ?card|citypass|travelcard|oyster|viva viagem|navegante|lisboa card|roma pass|paris visite)|(prix|cout|combien coute) (d un |du |des )?(ticket|billet|trajet)s? (de |du )?(metro|bus|tram|transport)) /.test(q)) return null;
+    if (!d || !/ (pass (de )?transports?|pass (metro|bus|tram|journee|touristique|navigo|illimite)|passe (de )?transports?|(carte|ticket|billet|titre|abonnement)s? (de transports?|touristiques?|journee|journalier|illimite|24 ?h|48 ?h|72 ?h|[1-7] jours?|(de |d )?une journee|semaine|hebdomadaire)|(city ?card|citypass|travelcard|oyster|viva viagem|navegante|lisboa card|roma pass|paris visite)|(prix|cout|combien coute|combien coutent) (d un |du |des |un |une |les )?(ticket|billet|trajet)s? (de |du )?(metro|bus|tram|transport)) /.test(q)) return null;
     var p1 = textesCache[d.slug] ? Promise.resolve(textesCache[d.slug]) : (d.complet ? Promise.resolve({ resume: d.complet.resume, textes: d.complet.textes, guide: d.complet.guide })
       : lireJson(root + 'villes/' + d.slug + '/textes.json.gz').catch(function () { return {}; }));
     return p1.then(function (T) {
@@ -1213,6 +1213,7 @@
         });
       });
       var h = '<p><b>Pass et tickets de transport ' + aV(d.nom) + '</b></p>';
+      if (d.cout && d.cout.prix && d.cout.prix['ticket de transport'] != null) h += '<p>Ticket simple : ≈ ' + virg(d.cout.prix['ticket de transport']) + ' € (estimation du guide d’après le niveau des prix national, Banque mondiale, ' + E(d.cout.annee) + ').</p>';  // 02/01/2027 : « combien coûte un ticket de métro ? » arrive désormais ici
       if (ph.length) h += '<p>Ce qu’en dit le guide Wikivoyage (rubrique « Se déplacer ») :</p>' + ph.slice(0, 5).map(function (x) { return '<p class="q-extrait">' + E(x) + '</p>'; }).join('')
         + '<p class="note">Texte Wikivoyage (contributeurs, CC BY-SA)' + (d.complet && d.complet.guide_source && d.complet.guide_source.url ? ', <a href="' + E(d.complet.guide_source.url) + '" rel="noopener" target="_blank">article</a>' : '') + ' : les prix changent souvent, vérifiez-les sur le site de l’exploitant avant d’acheter.</p>';
       else h += '<p>Le guide Wikivoyage de ' + E(d.nom) + ' ne donne pas de prix de pass ou de ticket.</p>';
@@ -1221,6 +1222,51 @@
       else h += '<p>Aucun réseau de transport en commun n’est recensé pour ' + E(d.nom) + ' : un pass n’a sans doute pas d’intérêt, le centre se visite à pied, en taxi ou en voiture.</p>';
       h += '<p><b>Le calcul</b> : divisez le prix du pass par celui d’un ticket simple. Un pass d’une journée coûte en général 3 à 5 tickets : il ne vaut le coup que si vous prenez au moins autant de trajets ce jour-là (aller, retour, et 1 ou 2 sauts entre quartiers éloignés). Les itinéraires du guide sont pensés à pied : si vos étapes sont à moins de 2 km les unes des autres, des tickets à l’unité (ou une carte rechargeable) suffisent souvent. Une carte touristique (musées + transports) n’est rentable qu’avec 2 ou 3 entrées payantes par jour.</p>'
         + '<p>Pour préparer : « que faire en 1 jour ' + aV(d.nom) + ' » (distances entre les étapes), « comment aller à l’aéroport ' + deV(d.nom).replace(/^de /, 'depuis ') + ' ».</p>';
+      return h;
+    });
+  }
+  /* 02/01/2027 (Regard du voyageur, idée « Prix des courses et du quotidien ») : « combien coûte un café à Tokyo ? »,
+     « prix d'une bière à Prague », « combien coûte une chambre en auberge à Lisbonne ? » : estimation du guide (niveau des
+     prix national, Banque mondiale) PUIS les phrases du guide Wikivoyage de la ville (rubriques Manger, Sortir, Se loger,
+     Se déplacer, CC BY-SA, déjà collectées et archivées avec les guides) qui citent cet article AVEC un montant ; 0 octet,
+     aucun appel payant. Les tickets de transport restent à passQ (placé avant). */
+  var PRIX_ARTICLES = [
+    ['café', /\b(caf[ée]s?|espresso|expresso|cappuccino|cafe con leche|bica|kaffee|coffee)(?![a-zà-ÿ])/i, / (cafe|cafes|expresso|espresso|cappuccino) /, ['manger', 'sortir'], 'café'],
+    ['bière', /\b(bi[èe]res?|beers?|pintes?|demis?|pivo|cerveza|cervejas?|birra)(?![a-zà-ÿ])/i, / (bieres?|pintes?|demi|biere pression) /, ['sortir', 'manger'], null],
+    ['verre de vin', /\b(vins?|wine|verre)(?![a-zà-ÿ])/i, / (verre de vin|vin|vins|cocktails?) /, ['sortir', 'manger'], null],
+    ['repas', /\b(repas|menus?|plats?|d[ée]jeuners?|d[îi]ners?|formules?|buffets?|meals?|lunch|dinner|assiettes?)(?![a-zà-ÿ])/i, / (repas|menu|menus|plat|dejeuner|diner|manger au restaurant|restaurant|formule|buffet) /, ['manger'], 'repas simple'],
+    ['sandwich ou en-cas', /\b(sandwichs?|sandwiches|kebabs?|pizzas?|burgers?|hamburgers?|tapas|pastel|past[ée]is|snacks?|en-cas|street food)(?![a-zà-ÿ])/i, / (sandwichs?|kebabs?|pizzas?|burgers?|tapas|pastel de nata|pasteis|en cas|snack|street food) /, ['manger'], null],
+    ['glace', /\b(glaces?|gelato|gelati|helados?|ice cream)(?![a-zà-ÿ])/i, / (glaces?|gelato|une glace) /, ['manger'], null],
+    ['nuit', /\b(chambres?|nuits?|nuitées?|dortoirs?|lits?|auberges?|h[ôo]tels?|hostels?|rooms?|dorms?)(?![a-zà-ÿ])/i, / (chambres?|nuit d hotel|nuit a l hotel|nuitee|dortoir|lit en dortoir|auberge|hostel|hotel|dormir) /, ['loger'], 'nuit d’hôtel moyen'],
+    ['taxi', /\b(taxis?|course|uber|bolt|tuk-?tuks?|vtc)(?![a-zà-ÿ])/i, / (taxi|taxis|course de taxi|uber|bolt|tuk tuk|vtc) /, ['circuler', 'aller'], null]
+  ];
+  function prixQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !d.nom || !/ (combien (coute|coutent|faut il compter|ca coute|payer)|ca coute combien|quel (est le )?prix|prix (d une|d un|du|de la|des|moyen|d|de)|cout (d une|d un|du|de la|des)|tarif (d une|d un|du|de la|des)|est ce cher|c est cher) /.test(q)) return null;
+    if (/ (visa|essence|gazole|carburant|diesel|vol|avion|billet d avion|ticket de (metro|bus|tram)|pass|abonnement|loyer|immobilier|appartement a vendre) /.test(q)) return null;
+    var art = PRIX_ARTICLES.filter(function (a) { return a[2].test(q); })[0];
+    if (!art) return null;
+    var p1 = textesCache[d.slug] ? Promise.resolve(textesCache[d.slug]) : (d.complet ? Promise.resolve({ resume: d.complet.resume, textes: d.complet.textes, guide: d.complet.guide })
+      : lireJson(root + 'villes/' + d.slug + '/textes.json.gz').catch(function () { return {}; }));
+    return p1.then(function (T) {
+      T = T || {}; textesCache[d.slug] = T;
+      var G = T.guide || {}, ph = [];
+      var PRIX = /(\d+(?:[.,]\d+)?\s?(?:€|euros?|EUR|\$|US\$|£|CHF|Kč|CZK|zł|PLN|Ft|HUF|kr|DKK|SEK|NOK|¥|yens?|JPY|bahts?|THB|dirhams?|MAD|TL|lires?|₺|R\$|reais|pesos?|soles?|dongs?|VND|roupies?|Rs|rands?|dinars?|shekels?|₪|wons?|₩|ringgits?|RM|yuans?|CNY|RMB|leks?|lei|levs?|kunas?)|(?:€|\$|£|¥|₺|₪|₩|R\$|US\$|Rs\.?|RM)\s?\d+(?:[.,]\d+)?)/;
+      art[3].forEach(function (k) {
+        (G[k] || '').split(/\n+/).forEach(function (par) {
+          (par.match(/[^.!?]+(?:[.!?](?=\s|$)|$)/g) || []).forEach(function (x) { x = x.trim(); if (x.length > 20 && x.length < 420 && art[1].test(x) && PRIX.test(x) && ph.indexOf(x) < 0) ph.push(x); });
+        });
+      });
+      var h = '<p><b>Prix : ' + E(art[0]) + ' ' + aV(d.nom) + '</b></p>';
+      var pr = d.cout && d.cout.prix;
+      if (pr && art[4] && pr[art[4]] != null) h += '<ul><li>' + E(art[4].charAt(0).toUpperCase() + art[4].slice(1)) + ' : ≈ ' + virg(pr[art[4]]) + ' € (estimation du guide)</li></ul>'
+        + '<p class="note">Estimation à partir du niveau des prix national (Banque mondiale, ' + E(d.cout.annee) + ') : ' + aV(d.nom) + ', les prix sont en moyenne à ' + Math.round(d.cout.indice * 100) + ' % de ceux de la France.</p>';
+      else if (d.cout) h += '<p>Niveau des prix ' + aV(d.nom) + ' : en moyenne <b>' + Math.round(d.cout.indice * 100) + ' %</b> de celui de la France (Banque mondiale, ' + E(d.cout.annee) + ') : comptez à peu près ce que vous payeriez en France multiplié par ' + virg(Math.round(d.cout.indice * 100) / 100) + '.</p>';
+      if (ph.length) h += '<p>Prix cités par le guide Wikivoyage ' + deV(d.nom) + ' :</p>' + ph.slice(0, 5).map(function (x) { return '<p class="q-extrait">' + E(x) + '</p>'; }).join('')
+        + '<p class="note">Texte Wikivoyage (contributeurs, CC BY-SA)' + (d.complet && d.complet.guide_source && d.complet.guide_source.url ? ', <a href="' + E(d.complet.guide_source.url) + '" rel="noopener" target="_blank">article</a>' : '') + ' : ces prix ont été écrits à une date inconnue et peuvent être anciens ; ils donnent un ordre de grandeur, pas un tarif.</p>';
+      else h += '<p>Le guide Wikivoyage ' + deV(d.nom) + ' ne cite pas de prix pour cet article.</p>';
+      if (d.devise && d.devise !== 'EUR' && d.taux) h += '<p>Change : 1 € ≈ ' + virg(Math.round(d.taux * 100) / 100) + ' ' + E(d.devise) + ' (Banque centrale européenne) ; demandez « convertir 1000 ' + E(d.devise) + ' en euros » pour un montant précis.</p>';
+      h += '<p>Pour tout le budget : « budget ' + aV(d.nom) + ' », « manger pas cher ' + aV(d.nom) + ' », « faut-il des espèces ' + aV(d.nom) + ' ? ».</p>';
       return h;
     });
   }
@@ -1489,6 +1535,23 @@
           if (x.horaires) det.push('horaires : ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires));
           return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
         }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Horaires et prix à vérifier sur place ; votre hébergement peut aussi garder vos valises.</p>';
+    }
+    // 02/01/2027 (Regard du voyageur : lessive en voyage) : laveries automatiques et pressings OpenStreetMap (shop=laundry, dry_cleaning)
+    if (/ (laveries?|laverie automatique|lavomatic|laundromat|laundry|pressings?|teinturerie|lessives?|laver (mon |mes |du |le )?(linge|vetements|affaires)|faire (une |la |ma )?lessive|machine a laver|lave linge|nettoyage a sec) /.test(n)) {
+      var psg = / (pressings?|teinturerie|nettoyage a sec) /.test(n);
+      var lv = (psg ? (d.pressings || []).concat(d.laveries || []) : (d.laveries || []).concat(d.pressings || [])).filter(function (x) { return x.lat != null; });
+      if (!lv.length) return 'Aucune laverie ni aucun pressing n’est encore recensé ' + aV(d.nom) + ' dans OpenStreetMap (relevé depuis le 2 janvier 2027, il se complète chaque semaine). Demandez à votre hébergement : beaucoup d’auberges et d’appartements ont une machine à laver, et certains hôtels proposent un service de blanchisserie.' + lien(d);
+      lv.forEach(function (x) { x._d = distKm(o.lat, o.lon, x.lat, x.lon); });
+      lv.sort(function (a, b) { return a._d - b._d; });
+      var nl_ = (d.nb_laveries || (d.laveries || []).length), np_ = (d.nb_pressings || (d.pressings || []).length);
+      return (psg ? 'Pressings et laveries' : 'Laveries et pressings') + ' les plus proches ' + de + ' (' + (nl_ ? cpt(nl_, 'laverie recensée', 'laveries recensées') : '') + (nl_ && np_ ? ', ' : '') + (np_ ? cpt(np_, 'pressing recensé', 'pressings recensés') : '') + ' ' + aV(d.nom) + ') :'
+        + liste(lv.slice(0, 6), function (x) {
+          var det = [];
+          if ((d.pressings || []).indexOf(x) >= 0) det.push('pressing');
+          if (x.adresse) det.push(E(x.adresse));
+          if (x.horaires) det.push('horaires : ' + E(typeof heuresFr === 'function' ? heuresFr(x.horaires) : x.horaires));
+          return '<b>' + (x.nom ? E(x.nom) : m_(x._d)) + '</b>' + (x.nom ? ', ' + m_(x._d) : '') + ' à vol d’oiseau' + (det.length ? ' (' + det.join(', ') + ')' : '') + carte(x);
+        }) + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL). Une laverie automatique demande souvent des pièces : prévoyez de la monnaie ; horaires à vérifier sur place.</p>';
     }
     // 01/01/2027 (22 h, « espèces ou carte », 2e partie) : robot_paiements.py (Banque mondiale, Global Findex, CC BY 4.0), par pays
     var pmQ = d.paiements || {};
@@ -2349,6 +2412,8 @@
             if (pjq) { rep.innerHTML = tete + pjq + boutonIA(q, d, 1) + '</div>'; return; }
             var psq = passQ(q, d);  // « pass de transport à Lisbonne, ça vaut le coup ? » (01/01/2027, séance de 19 h 15)
             if (psq) { rep.innerHTML = tete + '<p>Lecture du guide…</p></div>'; psq.then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var pxq = prixQ(q, d);  // « combien coûte un café à Tokyo ? » : estimation + prix cités par Wikivoyage (02/01/2027)
+            if (pxq) { rep.innerHTML = tete + '<p>Lecture du guide…</p></div>'; pxq.then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
