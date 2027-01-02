@@ -14,7 +14,7 @@
   ('manger dormir boire sortir visiter voyager loger acheter nager marcher').split(' ').forEach(function (m) { vide[m] = 1; });
   // 01/01/2027 : « dernier jour à Tokyo avant mon vol » comparait Tokyo et Vólos (Grèce, alias « Vol ») : mots du départ jamais pris seuls pour une ville
   ('vol vols avion depart demain soir dernier derniere chambre valise valises bagages escale').split(' ').forEach(function (m) { vide[m] = 1; });
-  var index = null, noms = null, paysNoms = null, cache = {};
+  var index = null, noms = null, paysNoms = null, prim = {}, cache = {};
 
   function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`\-|?!.,;:()«»"]/g, ' ').replace(/\s+/g, ' ').trim(); }
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -25,9 +25,10 @@
   function chargerIndex(cb) {
     if (index) return cb();
     fetch(root + 'static/index.json').then(function (r) { return r.json(); }).then(function (d) {
-      index = d; noms = {}; paysNoms = {};
+      index = d; noms = {}; paysNoms = {}; prim = {};
       d.forEach(function (r) { var k = norm(r[2]); if (k && (!paysNoms[k] || paysNoms[k][3] < r[3])) paysNoms[k] = r; });
       d.forEach(function (r) {
+        var kp = norm(r[0]); if (kp && /[^\x00-\x7f]/.test(r[0]) && (!prim[kp] || poids(prim[kp]) < poids(r))) prim[kp] = r;  // nom accentué écrit tel quel (02/01/2027, Maní)
         var cand = [r[0]].concat((r[4] || '').split('|'));
         cand.forEach(function (n) {
           var k = norm(n); if (!k) return;
@@ -35,6 +36,9 @@
           [k, sans].forEach(function (x) { if (x.length >= 3 && !x.split(' ').every(function (m) { return vide[m]; }) && (!noms[x] || poids(noms[x]) < poids(r))) noms[x] = r; });  // nom fait de petits mots (« a la », alias GeoNames d'Arrah, 05/12/2026) : ignoré
         });
       });
+      // 02/01/2027 : lieux connus sous un autre nom que leur ville (« île de Pâques » = Hanga Roa, Chili)
+      var EXTRA = { 'ile de paques': 'hanga-roa-cl', 'rapa nui': 'hanga-roa-cl' };
+      d.forEach(function (r) { Object.keys(EXTRA).forEach(function (k) { if (EXTRA[k] === r[1] && !noms[k]) noms[k] = r; }); });
       cb();
     }).catch(function () { cb('erreur'); });
   }
@@ -44,6 +48,7 @@
   // la ville de la page (trouverVille)
   var parMois = false;
   var COURANTS = { change: 1, taux: 1, prix: 1, temps: 1, semaine: 1, hier: 1, demain: 1, avant: 1, apres: 1, centre: 1, plage: 1, ville: 1, gare: 1, port: 1, pont: 1, marche: 1, eglise: 1, musee: 1, parc: 1,
+    ile: 1, iles: 1,  // 02/01/2027 : « île de Pâques » → Killeen (code d'aéroport ILE)
     dire: 1, aller: 1, montrer: 1, emmener: 1, conduire: 1, adresse: 1, chauffeur: 1 };  // 31/12/2026 : « dire au taxi… » → Diré (Mali)
   function trouverVilleIndex(q) {  // parMois = vrai si la ville trouvée n'est qu'un nom de mois
     parMois = false;
@@ -61,7 +66,11 @@
         if (noms[g] && (l > long || (l === long && poids(noms[g]) > poids(meilleur)))) { meilleur = noms[g]; long = l; break; }
       }
     }
-    if (meilleur) return meilleur;
+    // 02/01/2027 (contrôle questions-réponses, issue 109) : « Quelle monnaie à Maní ? » répondait pour Man (Côte d’Ivoire, dont
+    // « Mani » est un autre nom) : une ville au nom accentué écrit tel quel dans la question passe devant un homonyme trouvé par un autre nom
+    if (meilleur) { var km = norm(meilleur[0]), gm = null;
+      for (i = 0; i < mots.length && !gm; i++) for (l = Math.min(5, mots.length - i); l >= 1; l--) { g = mots.slice(i, i + l).join(' '); if (prim[g] && noms[g] === meilleur && km !== g && ecritTel(q, prim[g][0])) { gm = prim[g]; break; } }
+      return gm || meilleur; }
     // Pas de ville citée : un pays ? On prend sa plus grande ville du guide.
     for (i = 0; i < mots.length; i++) {
       for (l = Math.min(4, mots.length - i); l >= 1; l--) {
@@ -72,6 +81,11 @@
     return null;
   }
 
+  function ecritTel(q, nom) {  // nom écrit tel quel (accents compris), comme un mot entier
+    var t = String(q || '').toLowerCase(), n = String(nom || '').toLowerCase(), i = t.indexOf(n);
+    while (i > -1) { var a = t.charAt(i - 1), b = t.charAt(i + n.length); if (!/[a-z\u00c0-\u024f]/.test(a) && !/[a-z\u00c0-\u024f]/.test(b)) return true; i = t.indexOf(n, i + 1); }
+    return false;
+  }
   function paysCite(q) {  // pays nommé dans la question → sa plus grande ville du guide (archives des conseils, 16/12/2026)
     var mots = norm(q).split(' ');
     for (var i = 0; i < mots.length; i++) for (var l = Math.min(4, mots.length - i); l >= 1; l--) { var g = mots.slice(i, i + l).join(' '); if (paysNoms[g]) return paysNoms[g]; }
@@ -1314,6 +1328,42 @@
     if (NOEL_PAYS[d.cc]) h += '<p>' + E(d.pays) + ' : pays de tradition des marchés de Noël' + (d.cc === 'FR' ? ' (surtout en Alsace et en Lorraine)' : '') + ' ; les week-ends de décembre sont les plus fréquentés, venez en semaine ou à l’ouverture.</p>';
     return h + '<p class="note">Dates d’ouverture propres à chaque marché, à vérifier sur le site de la ville ou de l’office de tourisme. Date de l’Avent calculée par le guide ; marchés : OpenStreetMap (ODbL)' + (ag.length ? ', DATAtourisme (Licence Ouverte 2.0)' : '') + '.</p>' + lien(d, 'agenda', 'Voir la fiche');
   }
+  /* 02/01/2027 (séance de 9 h 15, idée nouvelle « Pâques et Semaine sainte ») : « quand est Pâques à Séville ? », « semaine sainte
+     à Antigua », « Pâques orthodoxe à Athènes » : dates calculées par le guide (comput grégorien et julien, 0 octet), jours fériés
+     de la fiche, effets sur le voyage (processions, fermetures, affluence) ; rien n'est inventé sur une ville précise. */
+  var PAQ_ORTHO = {GR: 1, CY: 1, RU: 1, UA: 1, RO: 1, BG: 1, RS: 1, MK: 1, ME: 1, GE: 1, BY: 1, MD: 1, ET: 1, ER: 1};
+  var PAQ_SEMANA = {ES: 1, PT: 1, MT: 1, IT: 1, PH: 1, MX: 1, GT: 1, HN: 1, SV: 1, NI: 1, CR: 1, PA: 1, CO: 1, VE: 1, EC: 1, PE: 1, BO: 1, PY: 1, AR: 1, UY: 1, CL: 1, BR: 1, DO: 1, PR: 1, CU: 1};
+  var PAQ_CHRET = {FR: 1, BE: 1, LU: 1, CH: 1, DE: 1, AT: 1, NL: 1, GB: 1, IE: 1, PL: 1, CZ: 1, SK: 1, HU: 1, HR: 1, SI: 1, LT: 1, LV: 1, EE: 1, DK: 1, SE: 1, NO: 1, FI: 1, IS: 1, US: 1, CA: 1, AU: 1, NZ: 1, ZA: 1, RE: 1, GP: 1, MQ: 1, GF: 1, YT: 1, MC: 1, AD: 1, SM: 1, VA: 1, LI: 1};
+  function paquesGreg(y) {  // comput de Meeus-Jones-Butcher → [mois 1-12, jour]
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+      h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    return Date.UTC(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, ((h + l - 7 * m + 114) % 31) + 1);
+  }
+  function paquesOrtho(y) {  // comput julien (Meeus) + 13 jours (valable de 1900 à 2099)
+    var a = y % 4, b = y % 7, c = y % 19, d = (19 * c + 15) % 30, e = (2 * a + 4 * b - d + 34) % 7;
+    return Date.UTC(y, Math.floor((d + e + 114) / 31) - 1, ((d + e + 114) % 31) + 1) + 13 * 864e5;
+  }
+  function paquesQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !d.nom || !/ (paques|paque|semaine sainte|semana santa|settimana santa|holy week|vendredi saint|jeudi saint|rameaux|easter|pasqua|pascua|ostern|osterferien|lundi de paques) /.test(q)) return '';
+    if (/ (ile de paques|rapa nui) /.test(q)) return '';  // l'île de Pâques est un lieu, pas la fête
+    var auj = Date.now(), an = +((q.match(/ (20[2-9]\d) /) || [])[1] || 0), ortho = !!PAQ_ORTHO[d.cc] || / (orthodoxe?s?|pascha) /.test(q);
+    var calc = function (y) { return ortho && !/ (catholique|occidentale?) /.test(q) ? paquesOrtho(y) : paquesGreg(y); };
+    if (!an) { an = new Date(auj).getUTCFullYear(); if (calc(an) + 2 * 864e5 < auj) an++; }
+    var P = calc(an), J = function (n) { return new Date(P + n * 864e5).toISOString().slice(0, 10); };
+    var h = '<p><b>Pâques ' + an + (ortho ? ' (orthodoxe)' : '') + ' ' + aV(d.nom) + '</b> : dimanche <b>' + dateLongue(J(0)) + '</b>.</p>';
+    h += '<ul><li>Semaine sainte : du dimanche des Rameaux (' + dateLongue(J(-7)) + ') au dimanche de Pâques.</li><li>' + (ortho ? 'Grand Jeudi' : 'Jeudi saint') + ' : ' + dateLongue(J(-3)) + ' ; ' + (ortho ? 'Grand Vendredi' : 'Vendredi saint') + ' : ' + dateLongue(J(-2)) + '.</li><li>Lundi de Pâques : ' + dateLongue(J(1)) + '.</li></ul>';
+    var autre = ortho ? paquesGreg(an) : paquesOrtho(an);
+    if (autre !== P) h += '<p>' + (ortho ? 'Pâques catholique et protestante' : 'Pâques orthodoxe') + ' ' + an + ' : ' + dateLongue(new Date(autre).toISOString().slice(0, 10)) + '.</p>';
+    else h += '<p>En ' + an + ', Pâques catholique et orthodoxe tombent le même jour.</p>';
+    var fr = (d.feries || []).filter(function (f) { return f && f.date && f.date >= J(-3) && f.date <= J(1); });
+    if (fr.length) h += '<p>Jours fériés ' + E(d.pays ? 'du pays (' + d.pays + ')' : 'du pays') + ' ces jours-là :</p>' + liste(fr, function (f) { return '<b>' + E(f.date) + '</b> : ' + E(f.nom); });
+    if (PAQ_SEMANA[d.cc]) h += '<p>🕯️ ' + E(d.pays) + ' : la Semaine sainte y est un grand moment, avec des processions dans beaucoup de villes et de villages. Hôtels souvent complets et plus chers : réservez tôt ; le Jeudi et le Vendredi saint, beaucoup de commerces, de bureaux et certains musées ferment ou ont des horaires réduits ; les routes et les transports sont chargés au début et à la fin de la semaine.</p>';
+    else if (ortho) h += '<p>🕯️ ' + E(d.pays) + ' : Pâques est la plus grande fête de l’année orthodoxe : office et procession aux bougies dans la nuit du samedi au dimanche, repas de famille le dimanche ; beaucoup de commerces ferment le vendredi, le dimanche et souvent le lundi.</p>';
+    else if (PAQ_CHRET[d.cc]) h += '<p>🐣 ' + E(d.pays) + ' : week-end prolongé pour beaucoup d’habitants' + (/^(DE|AT|CH|NL|GB|IE|DK|SE|NO|FI|PL|CZ)$/.test(d.cc) ? ' et vacances scolaires autour de Pâques' : '') + ' : sites touristiques plus fréquentés, commerces fermés le dimanche et souvent le lundi ; réservez trains et hébergements à l’avance.</p>';
+    else h += '<p>Pâques n’est pas forcément une fête nationale dans ce pays' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' : regardez les jours fériés de la fiche ; les églises de la ville peuvent néanmoins célébrer la Semaine sainte.</p>';
+    return h + '<p class="note">Dates calculées par le guide (comput ' + (ortho ? 'julien de l’Église orthodoxe' : 'grégorien') + ') ; jours fériés : fiche du pays (Nager.Date). Horaires et programmes des célébrations à vérifier auprès de l’office de tourisme.</p>' + lien(d);
+  }
   function dernierJourQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (/ (plu|pleuvoir|pleut|neige|neige|temps|meteo|fait il|faisait il) /.test(q) && !/ (je pars|on part|nous partons|avant (mon|notre|le) (depart|vol|avion|train)) /.test(q)) return '';  // « a-t-il plu ces derniers jours à Lyon ? » = archives météo (testeur, 01/01/2027, 19 h 15)
@@ -2257,7 +2307,8 @@
     var p = r && vp && r[1] !== vp ? lignePage(vp) : null;
     if (!p) return r;
     var t = ' ' + norm(q) + ' ', np = norm(p[0]), nr = norm(r[0]);
-    if (np.length >= 3 && t.indexOf(' ' + np + ' ') > -1 && t.indexOf(' ' + nr + ' ') < 0 && np.indexOf(nr) < 0) return p;
+    // 02/01/2027 (issue 109) : mot entier et non morceau de mot (fiche de Maní : « Man » n'est pas dans « mani »)
+    if (np.length >= 3 && t.indexOf(' ' + np + ' ') > -1 && t.indexOf(' ' + nr + ' ') < 0 && (' ' + np + ' ').indexOf(' ' + nr + ' ') < 0) return p;
     return r;
   }
   function deuxVilles(q, vp) {
@@ -2267,7 +2318,8 @@
       for (var l = Math.min(5, mots.length - i); l >= 1; l--) {
         var g = mots.slice(i, i + l).join(' ');
         if (l === 1 && (vide[g] || g.length < 3)) continue;
-        if (noms[g]) { if (!trouves.some(function (r) { return r[1] === noms[g][1]; })) trouves.push(noms[g]); pris = l; break; }
+        if (noms[g]) { var rg = prim[g] && prim[g] !== noms[g] && norm(noms[g][0]) !== g && ecritTel(q, prim[g][0]) ? prim[g] : noms[g];  // Maní (02/01/2027)
+          if (!trouves.some(function (r) { return r[1] === rg[1]; })) trouves.push(rg); pris = l; break; }
       }
       i += pris || 1;
     }
@@ -2587,6 +2639,8 @@
             if (nlq) { rep.innerHTML = tete + nlq + boutonIA(q, d, 1) + '</div>'; return; }
             var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
+            var pqq = paquesQ(q, d);  // Pâques et Semaine sainte (02/01/2027, séance de 9 h 15)
+            if (pqq) { rep.innerHTML = tete + pqq + boutonIA(q, d, 1) + '</div>'; return; }
             var sdq = soldesQ(q, d);  // dates officielles des soldes (02/01/2027, séance de 7 h 15)
             if (sdq) { rep.innerHTML = tete + sdq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
