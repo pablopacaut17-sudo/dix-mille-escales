@@ -124,7 +124,8 @@
       fetch(root + 'static/index.json').then(function (r) { return r.json(); }),
       fetch(root + 'static/recherche.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
     ]).then(function (x) {
-      villes = x[0].map(function (r, i) { return { i: i, n: r[0], s: r[1], p: r[2], pop: r[3] + (r[5] ? 1e10 : 0), k: norm(r[0] + ' ' + r[4]), kn: norm(r[0]) }; });
+      var EXTRA = { 'hanga-roa-cl': ' | ile de paques | ile paques | rapa nui' };  // 02/01/2027 : lieux connus sous un autre nom que leur ville
+      villes = x[0].map(function (r, i) { return { i: i, n: r[0], s: r[1], p: r[2], pop: r[3] + (r[5] ? 1e10 : 0), k: norm(r[0] + ' ' + r[4] + (EXTRA[r[1]] || '')), kn: norm(r[0]) }; });
       parNom = {}; villes.forEach(function (v) { if (!parNom[v.kn] || parNom[v.kn].pop < v.pop) parNom[v.kn] = v; });
       pays = (x[1].pays || []).map(function (p) { return { c: p[0], n: p[1], capitale: p[3] || '', k: norm([p[1]].concat(p[2] || []).join(' | ')), noms: [p[1]].concat(p[2] || []).map(norm) }; });
       return true;
