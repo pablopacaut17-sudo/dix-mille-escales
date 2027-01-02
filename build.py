@@ -2408,7 +2408,8 @@ def page_ville(v, ctx):
     # Bornes de recharge et espaces de coworking (01/12/2026) : mêmes listes compactes
     for cle_, type_, n_max in (("toilettes", "Toilettes publiques", 10), ("eau_potable", "Eau potable", 5),
                                ("bornes", "Borne de recharge", 6), ("coworking", "Espace de coworking", 10), ("consignes", "Consigne à bagages", 6),
-                               ("distributeurs", "Distributeur de billets", 6), ("bureaux_change", "Bureau de change", 4)):  # peu, pour le poids du site ; espèces : 01/01/2027
+                               ("distributeurs", "Distributeur de billets", 6), ("bureaux_change", "Bureau de change", 4),
+                               ("laveries", "Laverie", 6), ("pressings", "Pressing", 3)):  # laveries : 02/01/2027  # peu, pour le poids du site ; espèces : 01/01/2027
         l_ = sorted([f for f in pratique_ if f["type"] == type_], key=lambda f: f.get("distance_km", 99))
         if l_:
             champs_ = ("nom", "lat", "lon", "distance_km", "direction", "payant", "fauteuil", "table_a_langer", "horaires") if cle_ in ("toilettes", "eau_potable") \
@@ -2955,6 +2956,13 @@ def page_ville(v, ctx):
                 blocs_q.append(f'<p class="lead"><b>{t_}</b> ({essentiels["nb_" + k_]}) : le plus proche du centre à {str(l_[0].get("distance_km", 0)).replace(".", ",")} km'
                                + (f" {E(l_[0]['direction'])}" if l_[0].get("direction") and l_[0].get("distance_km", 0) >= 0.3 else "")
                                + (f" ({E(l_[0].get('nom') or l_[0].get('exploitant'))})" if l_[0].get("nom") or l_[0].get("exploitant") else "") + ". Demandez « où retirer de l’argent… » dans la boîte à questions.</p>")
+    if essentiels.get("laveries") or essentiels.get("pressings"):  # 02/01/2027 (Regard du voyageur : lessive en voyage)
+        for k_, t_ in (("laveries", "Laveries"), ("pressings", "Pressings")):
+            l_ = essentiels.get(k_)
+            if l_:
+                blocs_q.append(f'<p class="lead"><b>{t_}</b> ({essentiels["nb_" + k_]}) : la plus proche du centre à {str(l_[0].get("distance_km", 0)).replace(".", ",")} km'
+                               + (f" {E(l_[0]['direction'])}" if l_[0].get("direction") and l_[0].get("distance_km", 0) >= 0.3 else "")
+                               + (f" ({E(l_[0]['nom'])})" if l_[0].get("nom") else "") + ". Demandez « où faire une lessive… » dans la boîte à questions.</p>")
     if blocs_q:
         corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport, quartiers et commodités</h2>' + "".join(blocs_q)
                      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p></section>')
