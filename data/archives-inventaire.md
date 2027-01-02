@@ -124,6 +124,8 @@ faite le 01/01/2027 (2e séance) : fiche (« Voir à une date passée », un cho
 
 01/01/2027 (4e séance) : journal des lieux (nouveaux lieux, horaires, fermetures) lisible aussi par la boîte (« qu'est-ce qui a changé à Lyon ? », « les horaires du musée X ont-ils changé ? »), 30 changements par ville dans les données.
 
+02/01/2027 (séance de 3 h 15) : nouvelle donnée « sépultures » (robot_sepultures.py, sepultures.json de donnees-base) archivée dès son premier passage (thème « sepultures », clé « villes/<id> »), lisible à une date passée sur la fiche.
+
 ## Place
 
 - **01/01/2027 (séance du soir) : dépôts de réserve installés** (14 h 15, conversation avec Pablo) : dix-mille-escales-donnees-3 (datatourisme), -4 (notoriete, incontournables), -5 (encyclopedie, histoires, guides), -6 (redaction, photos, liens), branche « archives » de chacun, recopie chaque nuit à 4 h 23 UTC (.github/workflows/recopier-archives.yml de chacun, sans jeton). 1er passage identique (273, 12, 85, 21, 38, 18, 56, 17, 19 fichiers ; ≈ 256 Mo). Vérification chaque matin : robots/robot_reserve.py (verifier-reserve.yml → journal/reserve.json, branche donnees-reserve). Retrait : robots/robot_retrait_reserve.py (retrait-reserve.yml, verrouillé par data/reserve-retrait.json) garde index.json et 14 jours ici (la réserve vient les chercher) et republie la branche archives en un commit, seule façon de libérer la place. Le site lit ces thèmes dans la réserve d'abord (static/archives.js, RESERVE) ; l'archiveur y relit ses empreintes si son cache est perdu. Ces thèmes font ≈ 90 % des archives du jour (01/01 : incontournables 2,9 Mo et datatourisme 2,7 Mo sur 6,0 Mo) ; plafond de 3,3 Go repoussé vers le 15/02/2027, puis vers mi-mars une fois les anciennes versions effacées par GitHub.
