@@ -15,7 +15,7 @@
     plus: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>'
   };
   var ONGLETS = [
-    { id: 'faire', nom: 'À faire', long: 'À voir et à faire : incontournables, itinéraires, carte', secs: ['itineraires', 'voir', 'fetes', 'agenda', 'guide-voir', 'faire', 'guide-faire', 'activites', 'galerie', 'photos-ville', 'carte-lieux', 'patrimoine', 'essentiels', 'lieux', 'acheter', 'guide-acheter', 'shopping'] },
+    { id: 'faire', nom: 'À faire', long: 'À voir et à faire : incontournables, itinéraires, carte', secs: ['itineraires', 'voir', 'fetes', 'agenda', 'guide-voir', 'faire', 'guide-faire', 'activites', 'galerie', 'photos-ville', 'carte-lieux', 'patrimoine', 'sepultures', 'essentiels', 'lieux', 'acheter', 'guide-acheter', 'shopping'] },
     { id: 'manger', nom: 'Manger', long: 'Manger et sortir', secs: ['manger', 'guide-manger', 'voyageurs', 'sortir', 'guide-sortir', 'gastronomie', 'donnees-robots'] },
     { id: 'dormir', nom: 'Dormir', long: 'Dormir : quartiers et hébergements', secs: ['quartiers', 'guide-loger', 'dormir'] },
     { id: 'autour', nom: 'Autour', long: 'Autour de moi et aux alentours', secs: ['autour-moi', 'alentours', 'guide-environs', 'plages', 'parcs', 'parcs-regionaux', 'proches'] },
@@ -27,7 +27,7 @@
   // Liens de la recherche universelle (#manger, #quartiers…) quand la fiche n'a pas cette rubrique précise (15/12/2026)
   var VOISINES = { quartiers: ['dormir'], dormir: ['quartiers'], securite: ['arnaques', 'conseils'], arriver: ['guide-aller', 'transports-communs', 'bouger'],
     plages: ['alentours', 'proches'], 'parcs-regionaux': ['parcs', 'alentours'], voyageurs: ['manger', 'dormir'], 'carte-lieux': ['itineraires', 'lieux', 'voir'], fetes: ['feries'], histoire: ['en-bref'], manger: ['adresses'],
-    'autour-moi': ['alentours', 'proches'], langue: ['conseils'], sante: ['conseils'], itineraires: ['voir', 'lieux'] };
+    'autour-moi': ['alentours', 'proches'], langue: ['conseils'], sante: ['conseils'], itineraires: ['voir', 'lieux'], sepultures: ['patrimoine', 'voir'] };
   var ONGLET_DE = { voyageurs: 'manger', 'parcs-regionaux': 'autour', manger: 'manger', quartiers: 'dormir', dormir: 'dormir', itineraires: 'faire', 'carte-lieux': 'faire', fetes: 'faire', plages: 'autour',
     'autour-moi': 'autour', formalites: 'pratique', budget: 'pratique', securite: 'pratique', arriver: 'pratique', langue: 'pratique', sante: 'pratique',
     'quand-partir': 'meteo', meteo: 'meteo', histoire: 'plus' };

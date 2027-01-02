@@ -1088,6 +1088,44 @@
      gouvernement indien (DoPT, O.M. F. No. 12/2/2023-JCA du 16/07/2026, annexe I, Delhi). Ajouter une année seulement après
      vérification sur la liste officielle de cette année-là ; sinon, réponse sans date. 0 octet de données. */
   var FETES_INDE = { 2027: { holi: [3, 23], holika: [3, 22], diwali: [10, 29], naraka: [10, 28] } };
+  // 02/01/2027 (Regard du voyageur : cimetières célèbres et lieux de mémoire) : robot_sepultures.py (Wikidata CC0, « lieu de
+  // sépulture » P119) : « qui est enterré au Père-Lachaise ? », « où est enterré Chopin à Paris ? », « tombe de Jim Morrison »
+  var MOTS_SEP = { cimetiere: 1, du: 1, de: 1, des: 1, la: 1, le: 1, les: 1, l: 1, d: 1, et: 1, saint: 0, cemetery: 1, friedhof: 1, cementerio: 1, cimitero: 1, cemiterio: 1 };
+  function sepulturesQ(q0, d) {
+    var n = ' ' + norm(q0) + ' ';
+    if (!/ (enterres?|enterrees?|inhumes?|inhumees?|reposent|repose (au|a|dans|ici)|sepultures?|tombe (de|d)|la tombe|tombes|tombeaux?|cimetieres?|necropoles?|mausolees?|lieux? de memoire|personnalites? (enterrees|inhumees)) /.test(n)) return null;
+    if (/ (horaires?|ouverts?|ouverture|fermes?|fermeture|prix|tarifs?|entree|billets?|acces|comment (y )?aller) /.test(n)) return null;  // « horaires du cimetière de Montmartre » : aux lieux
+    var S = d.sepultures || [];
+    var vie = function (x) { return x.n != null || x.d != null ? ' (' + (x.n != null ? x.n : '?') + '-' + (x.d != null ? x.d : '?') + ')' : ''; };
+    var wp = function (x) { return '<a href="https://fr.wikipedia.org/wiki/Special:GoToLinkedPage/frwiki/' + E(x.q) + '" target="_blank" rel="noopener">' + E(x.nom) + '</a>'; };
+    var carteL = function (l) { return ' · <a href="https://www.openstreetmap.org/?mlat=' + l.lat + '&mlon=' + l.lon + '#map=17/' + l.lat + '/' + l.lon + '" target="_blank" rel="noopener">voir sur la carte</a>'; };
+    var maj = function (t) { return t.charAt(0).toUpperCase() + t.slice(1); };
+    var note = '<p class="note">Source : Wikidata (CC0), « lieu de sépulture » des personnalités présentes dans au moins 15 Wikipédia ; emplacement exact de la tombe à demander à l’accueil du cimetière (plans souvent affichés à l’entrée).</p>';
+    if (!S.length) return '<p>Aucun lieu de sépulture de personnalité connue n’est relevé ' + aV(d.nom) + ' ni tout près dans Wikidata. Les cimetières de la ville restent visibles sur la carte de la fiche.</p>' + lien(d) + note;
+    // une personne citée (nom complet, ou nom de famille d'au moins 4 lettres)
+    var trouve = null;
+    S.forEach(function (l) { (l.personnes || []).forEach(function (x) {
+      if (trouve && trouve.plein) return;
+      var nn = norm(x.nom), mots = nn.split(' '), der = mots[mots.length - 1];
+      if (n.indexOf(' ' + nn + ' ') >= 0) trouve = { l: l, x: x, plein: true };
+      else if (!trouve && der.length >= 4 && n.indexOf(' ' + der + ' ') >= 0 && norm(d.nom).indexOf(der) < 0) trouve = { l: l, x: x };
+    }); });
+    if (trouve) return '<p><b>' + wp(trouve.x) + '</b>' + vie(trouve.x) + (trouve.x.desc ? ', ' + E(trouve.x.desc) : '') + '. Lieu de sépulture : <b>' + E(maj(trouve.l.nom)) + '</b>' + carteL(trouve.l) + '.</p>' + note;
+    // un lieu cité (mots propres de son nom)
+    var lc = null;
+    S.forEach(function (l) {
+      if (lc) return;
+      var mots = norm(l.nom).split(' ').filter(function (m) { return m.length >= 3 && !MOTS_SEP[m]; });
+      if (mots.length && mots.every(function (m) { return n.indexOf(' ' + m + ' ') >= 0 || n.indexOf(m) >= 0; })) lc = l;
+    });
+    var un = function (l, k) {
+      var ps = l.personnes || [];
+      return '<p><b>' + E(maj(l.nom)) + '</b> : ' + cpt(l.nb || ps.length, 'personnalité connue y repose', 'personnalités connues y reposent') + carteL(l) + '</p>'
+        + liste(ps.slice(0, k), function (x) { return '<b>' + wp(x) + '</b>' + vie(x) + (x.desc ? ', ' + E(x.desc) : ''); });
+    };
+    if (lc) return un(lc, 12) + note;
+    return '<p>Cimetières et lieux de mémoire ' + deV(d.nom) + ' et tout près (' + cpt(S.length, 'lieu', 'lieux') + ') :</p>' + S.slice(0, 4).map(function (l) { return un(l, 5); }).join('') + note + lien(d, 'sepultures', 'Voir la section « Cimetières et lieux de mémoire » de la fiche');
+  }
   function indeQ(q0, d) {
     var q = ' ' + norm(q0) + ' ', holi = / (holi|fete des couleurs) /.test(q), diw = / (diwali|deepavali|divali|dipavali|fete des lumieres (en inde|indienne|a )) /.test(q);
     if (!holi && !diw) return '';
@@ -2327,6 +2365,10 @@
       var r = trouverVilleIndex(q);
       if (r && parMois && villePage) return null;
       r = preferePage(r, q, villePage);  // seul un nom de mois ressemble à une ville : c'est la ville de la page
+      // 02/01/2027 : « où est enterré Victor Hugo ? » sur la fiche de Paris : « Victor » (autre nom d'une ville) n'est pas une ville citée ;
+      // dans une question de sépulture, une ville trouvée seulement par un autre nom (son nom n’est pas écrit) cède la place à la page
+      if (r && villePage && r[1] !== villePage && / (enterres?|enterrees?|inhumes?|inhumees?|tombe|tombeau|sepulture|repose|reposent) /.test(' ' + norm(q) + ' ')
+          && (' ' + norm(q) + ' ').indexOf(' ' + norm(r[0]) + ' ') < 0) { var lp_ = lignePage(villePage); if (lp_) return lp_; }
       if (r && villePage && r[1] !== villePage && baseSlug(r[1]) === baseSlug(villePage)) {
         var x = r.slice(); x[1] = villePage; return x;
       }
@@ -2412,6 +2454,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var spq = sepulturesQ(q, d);  // cimetières célèbres et lieux de mémoire (02/01/2027), avant les lieux cités (« Père-Lachaise »)
+            if (spq) { rep.innerHTML = tete + spq + boutonIA(q, d, 1) + '</div>'; return; }
             var inq = indeQ(q, d);  // Holi et Diwali, dates vérifiées (01/01/2027, séance du soir)
             if (inq) { rep.innerHTML = tete + inq + boutonIA(q, d, 1) + '</div>'; return; }
             var fvq = fetesVoyageQ(q, d);  // Semaine d'or, Songkran… (01/01/2027, 3e séance)

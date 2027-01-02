@@ -592,6 +592,19 @@ def auteur_photo(a):
     return m_.group(1) if m_ else a
 
 
+def sepultures_html(sep):
+    """02/01/2027 : lieux de sépulture de la ville et personnalités qui y reposent (Wikidata, CC0)."""
+    h = ""
+    for l in sep[:6]:
+        ps = l.get("personnes") or []
+        vie = lambda x: f' <small>({x["n"] if x.get("n") is not None else "?"}-{x["d"] if x.get("d") is not None else "?"})</small>' if x.get("n") is not None or x.get("d") is not None else ""
+        h += (f'<p class="lead"><b><a href="https://www.wikidata.org/wiki/{E(l["q"])}" rel="noopener" target="_blank">{E(l["nom"][:1].upper() + l["nom"][1:])}</a></b>'
+              f' : {l.get("nb", len(ps))} personnalité{"s" if l.get("nb", len(ps)) > 1 else ""} connue{"s" if l.get("nb", len(ps)) > 1 else ""} y repose{"nt" if l.get("nb", len(ps)) > 1 else ""}, dont '
+              + ", ".join(f'<a href="https://fr.wikipedia.org/wiki/Special:GoToLinkedPage/frwiki/{E(x["q"])}" rel="noopener" target="_blank">{E(x["nom"])}</a>{vie(x)}' for x in ps[:8]) + ".</p>")
+    return h + ('<p class="note">Source : Wikidata (CC0), propriété « lieu de sépulture » des personnalités présentes dans au moins 15 Wikipédia. '
+                'Demandez « qui est enterré au… » ou « où est enterré… » dans la boîte à questions.</p>')
+
+
 def paiements_txt(pm):
     """01/01/2027 : « carte ou téléphone : 98 % des adultes (2021) · carte : 68 % · 112 distributeurs pour 100 000 adultes »."""
     p = []
@@ -2972,6 +2985,11 @@ def page_ville(v, ctx):
         corps.append('<section class="block" id="essentiels"><h2>Plages, marchés, randonnées, sport, quartiers et commodités</h2>' + "".join(blocs_q)
                      + '<p class="note">Source : OpenStreetMap (contributeurs, ODbL).</p></section>')
 
+    # 02/01/2027 (Regard du voyageur : cimetières célèbres et lieux de mémoire) : robot_sepultures.py (Wikidata CC0)
+    sep_ = ctx.get("sepultures", {}).get(str(v["id"]))
+    if sep_:
+        corps.append('<section class="block" id="sepultures"><h2>Cimetières et lieux de mémoire</h2>' + sepultures_html(sep_) + "</section>")
+
     # Patrimoine
     if enc.get("unesco") or "patrimoine" in wps:
         h = '<section class="block" id="patrimoine"><h2>Patrimoine</h2>'
@@ -3040,6 +3058,7 @@ def page_ville(v, ctx):
                "signes": [x["nom"] for x in ctx.get("langue_signes", {}).get(v["pays"], [])],
                **({"paiements": {**ctx["paiements"][v["pays"]], **({"fr": ctx["paiements"]["FR"]} if v["pays"] != "FR" and ctx["paiements"].get("FR") else {})}}
                   if ctx.get("paiements", {}).get(v["pays"]) else {}),
+               **({"sepultures": ctx["sepultures"][str(v["id"])]} if ctx.get("sepultures", {}).get(str(v["id"])) else {}),  # 02/01/2027
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
@@ -3832,6 +3851,7 @@ def main():
     ctx["pourboire_eau"] = (lire("pourboire_eau.json", {}) or {}).get("pays", {})  # 21/12/2026
     ctx["paiements"] = (lire("paiements.json", {}) or {}).get("pays", {})  # 01/01/2027 : robot_paiements.py (Banque mondiale, CC BY 4.0)
     ctx["langue_signes"] = (lire("langue_signes.json", {}) or {}).get("pays", {})  # 31/12/2026 : robot_langue_signes.py (Wikidata CC0)
+    ctx["sepultures"] = (lire("sepultures.json", {}) or {}).get("villes", {})  # 02/01/2027 : robot_sepultures.py (Wikidata CC0)
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
     # 31/12/2026 : langue officielle de la ville ou de sa région (Montréal : français, Barcelone : catalan…), robot_langues_regions.py
     ctx["langues_regions"] = {k: x["langues"] for k, x in ((lire("langues_regions.json", {}) or {}).get("villes", {}) or {}).items()

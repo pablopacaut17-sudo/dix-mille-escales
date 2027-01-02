@@ -146,6 +146,10 @@
       var L_ = { numerique: 'paiement par carte, téléphone ou virement', carte: 'achats en magasin par carte ou téléphone', compte: 'compte en banque ou mobile', atm: 'distributeurs pour 100 000 adultes' };
       return '<ul>' + Object.keys(L_).filter(function (k) { return v[k]; }).map(function (k) { return '<li>' + L_[k] + ' : <b>' + String(v[k][0]).replace('.', ',') + (k === 'atm' ? '' : ' %') + '</b> (' + E(v[k][1]) + ')</li>'; }).join('') + '</ul><p class="note">Banque mondiale (Global Findex, FMI), CC BY 4.0.</p>';
     }]);
+    // 02/01/2027 : cimetières et lieux de mémoire (robot_sepultures.py, Wikidata CC0), clé « villes/<id> »
+    if (d.sepultures && d.sepultures.length) l.push(['sepultures', 'villes/' + g, 'Cimetières et lieux de mémoire (personnalités inhumées)', function (v) {
+      return liste(v, function (x) { return '<b>' + E(x.nom || '') + '</b> : ' + (x.personnes || []).slice(0, 6).map(function (p) { return E(p.nom || ''); }).join(', ') + (x.nb > 6 ? '…' : ''); });
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     // 31/12/2026 (4e séance) : part des nuitées étrangères de la région NUTS 2 (Eurostat), clé « regions/<code> » ; 5e élément = nom pour la boîte
     var vr = d.visiteurs && d.visiteurs.region;
