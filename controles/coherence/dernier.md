@@ -1,10 +1,10 @@
-# Cohérence des données — 01/01/2027 23:29 UTC
+# Cohérence des données — 02/01/2027 01:43 UTC
 
-Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8351 distances de lieux.
+Durée : 0 min. Vérifié : 69441 villes de la liste, 16 doublons déjà renvoyés par build.py, 56 pays comparés à la référence, 250 fiches lues, 250 climats, 8312 distances de lieux.
 
-Villes contrôlées : srinagar-in, yerbabuena-mx, maracaibo-ve, huckarde-de, kirov-ru, sayama-jp, mbita-ke, ballarat-au, guaratingueta-br, whanganui-nz, labe-gn, adelaide-au, ecatepec-de-morelos-mx, chandrapur-in, port-harcourt-ng, whalley-ca, pentecoste-br, novosibirsk-ru, isfahan-ir, margate-city-us, valencia-ve, seini-ro, mykilska-borshchahivka-ua, ampang-my, almis-du-guigou-ma, lower-hutt-nz, vitoria-de-santo-antao-br, st-johns-park-au, kiambu-ke, auckland-nz, jacksonville-us, causeway-bay-hk, douala-cm, chetumal-mx, nuestra-senora-del-rosario-de-caa-cati-ar, voronezh-ru, yishui-cn, studio-city-us, belem-br, gattinara-it, le-mans-fr, ezhou-cn-1811619, ouragahio-ci, hobart-au, indaiatuba-br, saint-johns-nz, praia-cv, sydney-au, iztapalapa-mx, taohuayuan-cn, nouakchott-mr, elizabeth-us, santa-barbara-de-goias-br, moscou-ru, taiyuan-cn, greenville-us-5222476, sao-paulo-br, tielt-be, ussuriysk-ru, kakinada-in, abuko-gm, tauranga-nz, nova-friburgo-br, lospalos-tl, chlef-dz, perth-au, ciudad-nezahualcoyotl-mx, nipani-in, pretoria-za, ajax-ca, joao-alfredo-br, dublin-ie, kunshan-cn, iron-mountain-us, arequipa-pe, wadenswil-ch, circoiscrizione-viii-it, laohekou-cn, dananon-ci, wollongong-au …
+Villes contrôlées : thohoyandou-za, el-marsa-eh, jamaica-us, ochakovo-matveyevskoye-ru, shikang-cn, barcelone-es, harare-zw, perth-au, arabkir-am, wetteren-be, joaquim-gomes-br, buenos-aires-ar, clarinda-au, mill-creek-us-4559655, makkah-sa, manizales-co, los-angeles-us, toowoomba-au, abeokuta-ng, baleyara-ne, ottawa-south-ca, islington-gb, minicoy-in, bucarest-ro, kananga-cd, adelaide-au, raj-nandgaon-in, marupe-lv, navegantes-br, la-paz-bo, pago-pago-as, newport-us, bien-hoa-vn, caruaru-br, port-au-prince-ht, ballarat-au, tunduma-tz, malava-ke, baltimore-us, marino-ru, caojie-cn, paris-fr, antananarivo-mg, brisbane-au, jajmau-in, bischofsheim-de, funes-ar, barranquilla-co, happy-valley-au, north-tonawanda-us, zibo-cn, santa-barbara-d-oeste-br, guadalajara-mx, logan-city-au, toliara-mg, greikro-ci, paterson-us, wigan-gb, kabri-in, rostov-on-don-ru, bamako-ml, auckland-nz, qarchak-ir, sande-de, nazarezinho-br, caracas-ve, frenchville-au, college-point-us, saitama-jp, ceilandia-br, new-york-us, lower-hutt-nz, east-london-za, ilongero-tz, memphis-us, messina-it, sinduria-in, chelyabinsk-ru, n-djamena-td, melbourne-au …
 
-## 🟡 À surveiller (8)
+## 🟡 À surveiller (12)
 
 ### Doublon probable (7)
 - **La Ceiba (HN, la-ceiba-hn-8556321)** : même nom et à 5.5 km de la-ceiba-hn (222055 hab.) : non traité par build.py (seuil 3 km)
@@ -15,8 +15,14 @@ Villes contrôlées : srinagar-in, yerbabuena-mx, maracaibo-ve, huckarde-de, kir
 - **Adolfo Ruíz Cortínes (MX, adolfo-ruiz-cortines-mx-4019727)** : même nom et à 6.0 km de adolfo-ruiz-cortines-mx (12978 hab.) : non traité par build.py (seuil 3 km)
 - **Bluefield (US, bluefield-us-4748125)** : même nom et à 4.7 km de bluefield-us (10323 hab.) : non traité par build.py (seuil 3 km)
 
-### Accroche rédigée qui ne nomme pas la ville (1)
-- **Oujda (MA, oujda-ma)** : « Ce guide reste volontairement sobre, faute d'informations sur ses lieux, son climat et ses pratiques locales.… »
+### Accroche rédigée qui ne nomme pas la ville (3)
+- **N'Djamena (TD, n-djamena-td)** : « Le voyageur qui prend le temps de flâner y trouvera une ville à déchiffrer au fil des rues.… »
+- **Bindki (IN, bindki-in)** : « Elle invite à arriver avec une curiosité ouverte et à se laisser guider par ceux qui y vivent.… »
+- **Delicias (ES, delicias-es)** : « Une ville où les grands édifices religieux et les musées voisinent avec une offre de tables variée, de la cuisine régionale aux tapas, en passant par le ramen e… »
+
+### Adresse d'une autre ville (code postal d'un autre département) (2)
+- **Paris (FR, paris-fr)** : faire « Arkose Montreuil » : code postal 93100 (la ville est dans le 75)
+- **Paris (FR, paris-fr)** : acheter « BO&MIE » : code postal 70075 (la ville est dans le 75)
 
 ## Notes
 
