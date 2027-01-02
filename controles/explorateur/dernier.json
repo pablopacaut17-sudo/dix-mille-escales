@@ -1,11 +1,11 @@
 {
  "robot": "explorateur",
  "titre": "Explorateur du site (téléphone et ordinateur)",
- "date": "2027-01-01T22:43:43Z",
+ "date": "2027-01-02T00:02:39Z",
  "verifie": {
   "pages visitées": 24,
-  "sections repliables ouvertes": 5,
-  "boutons touchés": 265,
+  "sections repliables ouvertes": 4,
+  "boutons touchés": 254,
   "questions de l'accueil": 4,
   "outils essayés": 8,
   "recherches tapées": 16,
@@ -15,27 +15,21 @@
   "liens internes vérifiés": 250
  },
  "villes": [
-  "westchester-us",
-  "fort-worth-us",
-  "suleja-ng",
-  "sengkurong-bn",
-  "tlalnepantla-mx",
-  "buenos-aires-ar",
-  "sydney-au",
-  "ibarra-ec"
+  "bexley-au",
+  "kazan-ru",
+  "iztapalapa-mx",
+  "adelaide-au",
+  "thohoyandou-za",
+  "bedford-gb",
+  "glenbrook-ca",
+  "glendale-us-5352423"
  ],
  "problemes": [
   {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Buenos Aires (Argentine, grande) [téléphone]",
-   "detail": "la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)"
-  },
-  {
-   "gravite": "a_corriger",
-   "categorie": "Débordement sur téléphone (390 px)",
-   "ou": "Buenos Aires (Argentine, grande) [téléphone]",
-   "detail": "onglet « À faire » : la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)"
+   "gravite": "a_surveiller",
+   "categorie": "Fichier introuvable (requête en échec)",
+   "ou": "Accueil [téléphone]",
+   "detail": "502 https://relais-ia.pablopacaut17.workers.dev/"
   },
   {
    "gravite": "a_surveiller",
@@ -47,7 +41,7 @@
  "corrige": [],
  "totaux": {
   "grave": 0,
-  "a_corriger": 2,
-  "a_surveiller": 1
+  "a_corriger": 0,
+  "a_surveiller": 2
  }
 }

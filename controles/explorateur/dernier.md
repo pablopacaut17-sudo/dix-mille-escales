@@ -1,18 +1,13 @@
-# Explorateur du site (téléphone et ordinateur) — 01/01/2027 22:43 UTC
+# Explorateur du site (téléphone et ordinateur) — 02/01/2027 00:02 UTC
 
-Durée : 14 min. Vérifié : 24 pages visitées, 5 sections repliables ouvertes, 265 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
+Durée : 13 min. Vérifié : 24 pages visitées, 4 sections repliables ouvertes, 254 boutons touchés, 4 questions de l'accueil, 8 outils essayés, 16 recherches tapées, 2 suggestions ouvertes, 2 icônes « Chercher » touchées, 108 onglets cliqués, 250 liens internes vérifiés.
 
-Villes contrôlées : westchester-us, fort-worth-us, suleja-ng, sengkurong-bn, tlalnepantla-mx, buenos-aires-ar, sydney-au, ibarra-ec
+Villes contrôlées : bexley-au, kazan-ru, iztapalapa-mx, adelaide-au, thohoyandou-za, bedford-gb, glenbrook-ca, glendale-us-5352423
 
-## 🟠 À corriger (2)
+## 🟡 À surveiller (2)
 
-### Débordement sur téléphone (390 px) (2)
-- **Buenos Aires (Argentine, grande) [téléphone]** : la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)
-- **Buenos Aires (Argentine, grande) [téléphone]** : onglet « À faire » : la page dépasse de 9 px : a (399 px « +541143312845;+541143453369;+5 »)
-
-## 🟡 À surveiller (1)
-
-### Fichier introuvable (requête en échec) (1)
+### Fichier introuvable (requête en échec) (2)
+- **Accueil [téléphone]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 - **Accueil [ordinateur]** : 502 https://relais-ia.pablopacaut17.workers.dev/
 
 ## Notes
