@@ -507,6 +507,18 @@
     });
     return h + '<p class="note">Horaires OpenStreetMap connus pour ' + nb(connus.length) + ' adresse' + (connus.length > 1 ? 's' : '') + ' sur ' + nb(cand.length) + ' ; jours fériés et fermetures exceptionnelles non pris en compte. Vérifiez avant de vous déplacer.</p>';
   }
+  // Gratuités nationales connues des musées (02/01/2027) : règles générales et stables, présentées comme à vérifier
+  var GRATUITE_PAYS = {
+    FR: 'les collections permanentes des musées et monuments nationaux sont gratuites pour les moins de 26 ans résidant dans l’Union européenne ; beaucoup de musées (dont ceux de la Ville de Paris pour leurs collections permanentes) sont gratuits toute l’année, et de nombreux musées nationaux le sont le premier dimanche du mois (parfois seulement d’octobre à mars) ; Journées européennes du patrimoine en septembre.',
+    IT: '« Domenica al museo » : les musées et sites archéologiques de l’État sont gratuits le premier dimanche du mois (réservation souvent obligatoire pour les plus courus).',
+    ES: 'beaucoup de musées publics ont des heures gratuites (le Prado et le Reina Sofía à Madrid en fin de journée, par exemple) et la plupart des musées d’État sont gratuits le 18 mai (Journée internationale des musées) et le 12 octobre.',
+    GB: 'les grands musées nationaux (British Museum, National Gallery, Tate, musées d’histoire naturelle et des sciences…) sont gratuits pour leurs collections permanentes ; les expositions temporaires sont payantes.',
+    US: 'à Washington, les musées de la Smithsonian Institution et la National Gallery of Art sont gratuits ; ailleurs, beaucoup de musées ont un soir ou un jour gratuit par mois.',
+    DE: 'de nombreuses villes ont un jour gratuit ou à prix réduit dans leurs musées (à Berlin, un dimanche par mois dans beaucoup de musées ; à Munich, les musées de l’État à 1 € le dimanche).',
+    PT: 'les musées et monuments nationaux sont gratuits les dimanches et jours fériés pour les résidents au Portugal (pas pour les touristes).',
+    BE: 'à Bruxelles, beaucoup de musées sont gratuits le premier mercredi du mois l’après-midi.',
+    NL: 'peu de gratuités ; la carte musées (Museumkaart) rend l’entrée moins chère si l’on visite plusieurs musées.'
+  };
   // Règle générale d'ouverture des commerces le dimanche (lois nationales connues et stables ; exceptions locales possibles)
   var DIMANCHE_PAYS = {
     DE: 'la loi ferme presque tous les magasins le dimanche (Ladenschluss) ; restent ouverts les boulangeries quelques heures le matin, les commerces des gares et des aéroports, les stations-service et quelques « dimanches ouverts » (verkaufsoffener Sonntag) par an.',
@@ -993,9 +1005,11 @@
       var parcs = (L || []).filter(function (f) { return !f.payant && /^(Parc|Jardin|Belvédère|Plage)$/.test(f.type) && f.rubrique !== 'alentours'; });
       if (gr.length) h += '<p><b>Signalés gratuits</b> (' + gr.length + ')</p>' + liste(gr.slice(0, 10), ligne);
       if (parcs.length) h += '<p><b>Généralement en accès libre</b> : parcs, jardins, belvédères et plages (' + parcs.length + ')</p>' + liste(parcs.slice(0, 6), ligne);
-      if (!h) return manque(d, 'les visites gratuites');
-      return 'Visites et sorties gratuites ' + aV(d.nom) + ' d’après OpenStreetMap' + (pay ? ' (' + cpt(pay, 'autre lieu est signalé payant', 'autres lieux sont signalés payants') + ')' : '') + ' :' + h
-        + '<p class="note">Gratuité déclarée par les contributeurs d’OpenStreetMap : elle peut ne concerner que les collections permanentes ou certains jours. À vérifier avant de partir.</p>';
+      // 02/01/2027 (séance de 12 h 15, idée nouvelle « musées gratuits et jours de gratuité ») : règles nationales connues (0 octet)
+      var gp = GRATUITE_PAYS[d.cc] ? '<p>🎟️ <b>Jours et publics gratuits</b> (' + E(d.pays || '') + ') : ' + GRATUITE_PAYS[d.cc] + '</p>' : '';
+      if (!h && !gp) return manque(d, 'les visites gratuites');
+      return 'Visites et sorties gratuites ' + aV(d.nom) + (h ? ' d’après OpenStreetMap' + (pay ? ' (' + cpt(pay, 'autre lieu est signalé payant', 'autres lieux sont signalés payants') + ')' : '') : '') + ' :' + gp + h
+        + '<p class="note">Gratuité déclarée par les contributeurs d’OpenStreetMap : elle peut ne concerner que les collections permanentes ou certains jours. Règles nationales générales, qui changent parfois et ont des exceptions : à vérifier sur le site du musée avant de partir.</p>';
     }
     if (/ (fauteuils?|handicap|handicapes?|pmr|mobilite reduite|personnes a mobilite|accessibles? aux? (personnes|handicap)) /.test(n)) {
       var ok = (L || []).filter(function (f) { return f.fauteuil === 'oui'; }), part = (L || []).filter(function (f) { return f.fauteuil === 'partiel'; });
