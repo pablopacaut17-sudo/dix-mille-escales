@@ -1090,6 +1090,7 @@
   var FETES_INDE = { 2027: { holi: [3, 23], holika: [3, 22], diwali: [10, 29], naraka: [10, 28] } };
   // 02/01/2027 (Regard du voyageur : cimetières célèbres et lieux de mémoire) : robot_sepultures.py (Wikidata CC0, « lieu de
   // sépulture » P119) : « qui est enterré au Père-Lachaise ? », « où est enterré Chopin à Paris ? », « tombe de Jim Morrison »
+  var SEP_Q = / (enterres?|enterrees?|inhumes?|inhumees?|tombe de|tombe d|tombeau|tombeaux|sepultures?|repose (au|a|dans)|reposent) /;  // question de sépulture (02/01/2027)
   var MOTS_SEP = { cimetiere: 1, du: 1, de: 1, des: 1, la: 1, le: 1, les: 1, l: 1, d: 1, et: 1, saint: 0, cemetery: 1, friedhof: 1, cementerio: 1, cimitero: 1, cemiterio: 1 };
   function sepulturesQ(q0, d) {
     var n = ' ' + norm(q0) + ' ';
@@ -2399,6 +2400,8 @@
         if (cel) { var nqc = ' ' + norm(q) + ' ', dtc = dateCitee(nqc) || / (evolution|historique|a change|archives?) /.test(nqc);
           if (dtc && (/ (site|sites|lien|page web|site web|site internet) /.test(nqc) && / (marche|marchait|fonctionne|fonctionnait|en ligne|mort|casse|accessible|verifie|etat|evolution|historique) /.test(nqc)
             || / (histoire|anecdotes?|notoriete|celebre|connu|wikipedia|description) /.test(nqc))) { celVille = [cel[2], cel[1], cel[0]]; cel = null; } }
+        // 02/01/2027 : « qui est enterré au Père-Lachaise ? », « où est enterré Victor Hugo ? » (Maison de Victor Hugo) : réponse lue dans la fiche de la ville (robot Sépultures)
+        if (cel && SEP_Q.test(' ' + norm(q) + ' ')) { celVille = [cel[2], cel[1], cel[0]]; cel = null; }
         if (cel && !(vc && motsLieu(cel[0]).join(' ') === motsLieu(vc[0]).join(' '))) {
           var aLe = !ch || (cel[3] || {})[ch[0]] != null || (ch[0] === 'cr' && (cel[3] || {}).ou != null);
           rep.innerHTML = repCelebre(cel) + (aLe ? boutonIA(q, {}, 1) : pasLeChiffre(ch, cel[0]) + boutonIA(q, {})); if (!aLe) memoireIA(rep, q, {}); return;
@@ -2416,6 +2419,7 @@
         var v = trouverVille(q), slug;
         // « histoire de la tour de Belém le 30 décembre » : Belém (Brésil) n'est que le nom du lieu, la ville est celle du lieu célèbre
         if (celVille && (!v || (' ' + motsLieu(celVille[2]).join(' ') + ' ').indexOf(' ' + motsLieu(v[0]).join(' ') + ' ') >= 0)) v = celVille;
+        if (celVille && v && v !== celVille && SEP_Q.test(' ' + norm(q) + ' ') && (' ' + norm(q) + ' ').indexOf(' ' + norm(v[0]) + ' ') < 0) v = celVille;  // « Victor » n'est pas Victorville
         slug = v ? v[1] : derniere;
         var cp0 = !v && changeQ(q);  // « taux de change du yen il y a un mois » sans ville : la devise suffit (archives, 16/12/2026)
         if (cp0 && cp0.dev) {
