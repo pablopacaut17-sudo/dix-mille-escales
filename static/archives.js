@@ -150,6 +150,10 @@
     if (d.sepultures && d.sepultures.length) l.push(['sepultures', 'villes/' + g, 'Cimetières et lieux de mémoire (personnalités inhumées)', function (v) {
       return liste(v, function (x) { return '<b>' + E(x.nom || '') + '</b> : ' + (x.personnes || []).slice(0, 6).map(function (p) { return E(p.nom || ''); }).join(', ') + (x.nb > 6 ? '…' : ''); });
     }]);
+    // 02/01/2027 : lieux de tournage (robot_tournages.py, Wikidata CC0), clé « villes/<id> »
+    if (d.tournages && d.tournages.length) l.push(['tournages', 'villes/' + g, 'Lieux de tournage (films et séries)', function (v) {
+      return liste(v, function (x) { return '<b>' + E(x.ville ? 'Dans la ville' : (x.nom || '')) + '</b> : ' + (x.oeuvres || []).slice(0, 6).map(function (o) { return E(o.nom || ''); }).join(', ') + (x.nb > 6 ? '…' : ''); });
+    }]);
     l.push(['langue_signes', 'pays/' + cc, 'Langue des signes du pays', function (v) { return liste(v, function (x) { return E(x.nom || ''); }); }]);  // 31/12/2026
     // 31/12/2026 (4e séance) : part des nuitées étrangères de la région NUTS 2 (Eurostat), clé « regions/<code> » ; 5e élément = nom pour la boîte
     var vr = d.visiteurs && d.visiteurs.region;

@@ -223,6 +223,8 @@
     if (vc && !question && / (dernier jour|derniere journee|jour du depart|depart|je pars|check out) /.test(t) && !/ (premier|arrivee|train de nuit|trains? de nuit) /.test(t)) rub.unshift({ t: 'question', q: 'dernier jour à ' + vc.n + ' avant le départ, que faire ?', label: '🧳 Dernier jour à ' + vc.n, sub: vc.p + ' · bagages, aéroport, derniers achats' });
     // 02/01/2027 : « cimetière Paris », « tombe Vienne », « qui est enterré à Prague » → la boîte (Wikidata, lieu de sépulture)
     if (vc && !question && / (cimetieres?|tombes?|tombeaux?|enterres?|enterrees?|inhumes?|necropoles?|mausolees?|sepultures?|lieux? de memoire) /.test(t)) rub.unshift({ t: 'question', q: 'qui est enterré à ' + vc.n + ' ?', label: '🪦 Cimetières et lieux de mémoire à ' + vc.n, sub: vc.p + ' · personnalités qui y reposent' });
+    // 02/01/2027 : « tournage Paris », « films tournés à Dubrovnik » → la boîte (Wikidata, lieu de tournage)
+    if (vc && !question && / (tournages?|tourne|tournes|tournee|tournees|filme|filmes|films? cultes?|decors? de films?) /.test(t)) rub.unshift({ t: 'question', q: 'quels films ont été tournés à ' + vc.n + ' ?', label: '🎬 Lieux de tournage à ' + vc.n, sub: vc.p + ' · films et séries tournés ici' });
     // 02/01/2027 : « laverie Lisbonne », « lessive Tokyo » → la boîte (OpenStreetMap)
     if (vc && !question && / (laveries?|laundromat|laundry|lavomatic|pressings?|lessive) /.test(t)) rub.unshift({ t: 'question', q: 'où faire une lessive à ' + vc.n + ' ?', label: '🧺 Laveries à ' + vc.n, sub: vc.p + ' · laveries et pressings les plus proches' });
     // 02/01/2027 : « réparer vélo Lyon », « crevaison Lyon » → la boîte (OpenStreetMap)

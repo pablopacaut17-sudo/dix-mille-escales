@@ -605,6 +605,21 @@ def sepultures_html(sep):
                 'Demandez « qui est enterré au… » ou « où est enterré… » dans la boîte à questions.</p>')
 
 
+def tournages_html(tn):
+    """02/01/2027 : films et séries tournés dans la ville ou dans un lieu précis tout près (Wikidata, CC0)."""
+    h = ""
+    for l in tn[:8]:
+        os_ = l.get("oeuvres") or []
+        n = l.get("nb", len(os_))
+        an = lambda x: f' <small>({x["a"]})</small>' if x.get("a") else ""
+        t = (f'Tournés dans la ville : {n} film{"s" if n > 1 else ""} ou série{"s" if n > 1 else ""} connu{"s" if n > 1 else ""}, dont ' if l.get("ville") else
+             f'<b><a href="https://www.wikidata.org/wiki/{E(l["q"])}" rel="noopener" target="_blank">{E(l["nom"][:1].upper() + l["nom"][1:])}</a></b> : ')
+        h += (f'<p class="lead">{t}'
+              + ", ".join(f'<a href="https://fr.wikipedia.org/wiki/Special:GoToLinkedPage/frwiki/{E(x["q"])}" rel="noopener" target="_blank">{E(x["nom"])}</a>{an(x)}' for x in os_[:10]) + ".</p>")
+    return h + ('<p class="note">Source : Wikidata (CC0), propriété « lieu de tournage » des films et séries présents dans au moins 15 Wikipédia. '
+                'Demandez « films tournés à… » ou « où a été tourné… » dans la boîte à questions.</p>')
+
+
 def paiements_txt(pm):
     """01/01/2027 : « carte ou téléphone : 98 % des adultes (2021) · carte : 68 % · 112 distributeurs pour 100 000 adultes »."""
     p = []
@@ -2989,6 +3004,10 @@ def page_ville(v, ctx):
     sep_ = ctx.get("sepultures", {}).get(str(v["id"]))
     if sep_:
         corps.append('<section class="block" id="sepultures"><h2>Cimetières et lieux de mémoire</h2>' + sepultures_html(sep_) + "</section>")
+    # 02/01/2027 (Regard du voyageur : lieux de tournage de films et séries) : robot_tournages.py (Wikidata CC0)
+    tn_ = ctx.get("tournages", {}).get(str(v["id"]))
+    if tn_:
+        corps.append('<section class="block" id="tournages"><h2>Lieux de tournage</h2>' + tournages_html(tn_) + "</section>")
 
     # Patrimoine
     if enc.get("unesco") or "patrimoine" in wps:
@@ -3059,6 +3078,7 @@ def page_ville(v, ctx):
                **({"paiements": {**ctx["paiements"][v["pays"]], **({"fr": ctx["paiements"]["FR"]} if v["pays"] != "FR" and ctx["paiements"].get("FR") else {})}}
                   if ctx.get("paiements", {}).get(v["pays"]) else {}),
                **({"sepultures": ctx["sepultures"][str(v["id"])]} if ctx.get("sepultures", {}).get(str(v["id"])) else {}),  # 02/01/2027
+               **({"tournages": ctx["tournages"][str(v["id"])]} if ctx.get("tournages", {}).get(str(v["id"])) else {}),  # 02/01/2027
                "infos": total_infos, "maj": ctx["date_txt"]}
     if v.get("doublon_de"):
         donnees["doublon_de"] = v["doublon_de"][0]
@@ -3852,6 +3872,7 @@ def main():
     ctx["paiements"] = (lire("paiements.json", {}) or {}).get("pays", {})  # 01/01/2027 : robot_paiements.py (Banque mondiale, CC BY 4.0)
     ctx["langue_signes"] = (lire("langue_signes.json", {}) or {}).get("pays", {})  # 31/12/2026 : robot_langue_signes.py (Wikidata CC0)
     ctx["sepultures"] = (lire("sepultures.json", {}) or {}).get("villes", {})  # 02/01/2027 : robot_sepultures.py (Wikidata CC0)
+    ctx["tournages"] = (lire("tournages.json", {}) or {}).get("villes", {})  # 02/01/2027 : robot_tournages.py (Wikidata CC0)
     ctx["langues"] = (lire("langues.json", {}) or {}).get("langues", {})
     # 31/12/2026 : langue officielle de la ville ou de sa région (Montréal : français, Barcelone : catalan…), robot_langues_regions.py
     ctx["langues_regions"] = {k: x["langues"] for k, x in ((lire("langues_regions.json", {}) or {}).get("villes", {}) or {}).items()

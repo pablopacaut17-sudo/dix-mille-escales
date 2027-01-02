@@ -141,12 +141,21 @@ def rattacher(lieux, oeuvres, villes):
             res.setdefault(str(v["id"]), []).append(dict(fiche))
     for k, l in res.items():
         l.sort(key=lambda x: (-x["_score"], x["nom"]))
-        vu, garde = set(), []
+        vu, garde, ville = set(), [], None
         for x in l:
             x.pop("_score", None)
             if x["q"] in vu:
                 continue
             vu.add(x["q"])
+            if x.get("ville") and ville:
+                # 02/01/2027 (diagnostic) : Tokyo a deux objets Wikidata (métropole et 23 arrondissements) : une seule entrée « dans la ville »
+                deja = {o["q"] for o in ville["oeuvres"]}
+                plus = [o for o in x["oeuvres"] if o["q"] not in deja]
+                ville["oeuvres"] = (ville["oeuvres"] + plus)[:MAX_OEUVRES]
+                ville["nb"] += x["nb"] - (len(x["oeuvres"]) - len(plus))
+                continue
+            if x.get("ville"):
+                ville = x
             garde.append(x)
         res[k] = garde[:MAX_LIEUX]
     return res

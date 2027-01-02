@@ -1127,6 +1127,40 @@
     if (lc) return un(lc, 12) + note;
     return '<p>Cimetières et lieux de mémoire ' + deV(d.nom) + ' et tout près (' + cpt(S.length, 'lieu', 'lieux') + ') :</p>' + S.slice(0, 4).map(function (l) { return un(l, 5); }).join('') + note + lien(d, 'sepultures', 'Voir la section « Cimetières et lieux de mémoire » de la fiche');
   }
+  // 02/01/2027 (Regard du voyageur : lieux de tournage de films et séries) : robot_tournages.py (Wikidata CC0, « lieu de
+  // tournage » P915) : « quels films ont été tournés à Dubrovnik ? », « où a été tourné Amélie Poulain ? », « lieux de tournage à Paris »
+  var MOTS_TN = { le: 1, la: 1, les: 1, l: 1, de: 1, du: 1, des: 1, d: 1, et: 1, un: 1, une: 1, the: 1, of: 1, a: 1, en: 1, au: 1 };
+  function tournagesQ(q0, d) {
+    var n = ' ' + norm(q0) + ' ';
+    if (!/ (tournages?|tourne|tournes|tournee|tournees|filme|filmes|filmee|filmees|decors? de (films?|series?|cinema)|films? (cultes?|celebres?|connus?) (a|de|sur|tournes?)|series? tournees?) /.test(n)) return null;
+    if (/ (horaires?|ouverts?|prix|tarifs?|billets?|seance|seances|salles? de cinema|cinemas? (ouverts?|pres)) /.test(n)) return null;  // « séances de cinéma » : aux lieux
+    var T = d.tournages || [];
+    var wp = function (x) { return '<a href="https://fr.wikipedia.org/wiki/Special:GoToLinkedPage/frwiki/' + E(x.q) + '" target="_blank" rel="noopener">' + E(x.nom) + '</a>' + (x.a ? ' (' + x.a + ')' : ''); };
+    var carteL = function (l) { return l.ville ? '' : ' · <a href="https://www.openstreetmap.org/?mlat=' + l.lat + '&mlon=' + l.lon + '#map=17/' + l.lat + '/' + l.lon + '" target="_blank" rel="noopener">voir sur la carte</a>'; };
+    var maj = function (t) { return t.charAt(0).toUpperCase() + t.slice(1); };
+    var nomL = function (l) { return l.ville ? 'Dans la ville même' : maj(l.nom); };
+    var note = '<p class="note">Source : Wikidata (CC0), « lieu de tournage » des films et séries présents dans au moins 15 Wikipédia ; les lieux précis (rue, café, château) ne sont connus que pour une partie des œuvres.</p>';
+    if (!T.length) return '<p>Aucun lieu de tournage de film ou de série connu n’est relevé ' + aV(d.nom) + ' ni tout près dans Wikidata.</p>' + lien(d) + note;
+    // une œuvre citée (titre complet, ou tous ses mots propres d'au moins 4 lettres)
+    var tr = null;
+    T.forEach(function (l) { (l.oeuvres || []).forEach(function (x) {
+      if (tr && tr.plein) return;
+      var nn = norm(x.nom), mots = nn.split(' ').filter(function (m) { return m.length >= 4 && !MOTS_TN[m]; });
+      if (nn.length >= 3 && n.indexOf(' ' + nn + ' ') >= 0) tr = { x: x, plein: true };
+      else if (!tr && mots.length && mots.every(function (m) { return n.indexOf(' ' + m + ' ') >= 0 && norm(d.nom).indexOf(m) < 0; })) tr = { x: x };
+    }); });
+    if (tr) {
+      var ou = T.filter(function (l) { return (l.oeuvres || []).some(function (o) { return o.q === tr.x.q; }); });
+      return '<p><b>' + wp(tr.x) + '</b>' + (tr.x.desc ? ', ' + E(tr.x.desc) : '') + '. Tourné ' + aV(d.nom) + ' ou tout près :</p>'
+        + liste(ou, function (l) { return '<b>' + E(nomL(l)) + '</b>' + carteL(l); }) + note;
+    }
+    var un = function (l, k) {
+      var os = l.oeuvres || [];
+      return '<p><b>' + E(nomL(l)) + '</b> : ' + cpt(l.nb || os.length, 'film ou série connu', 'films ou séries connus') + carteL(l) + '</p>'
+        + liste(os.slice(0, k), function (x) { return wp(x) + (x.desc ? ', ' + E(x.desc) : ''); });
+    };
+    return '<p>Lieux de tournage ' + deV(d.nom) + ' et tout près (' + cpt(T.length, 'lieu', 'lieux') + ') :</p>' + T.slice(0, 4).map(function (l) { return un(l, l.ville ? 8 : 4); }).join('') + note + lien(d, 'tournages', 'Voir la section « Lieux de tournage » de la fiche');
+  }
   function indeQ(q0, d) {
     var q = ' ' + norm(q0) + ' ', holi = / (holi|fete des couleurs) /.test(q), diw = / (diwali|deepavali|divali|dipavali|fete des lumieres (en inde|indienne|a )) /.test(q);
     if (!holi && !diw) return '';
@@ -2458,6 +2492,8 @@
               }).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; })
                 .catch(function () { rep.innerHTML = tete + (programme(q, d, L) || repondre(q, d) || portrait(d)) + boutonIA(q, d, 1) + '</div>'; });
             };
+            var tnq = tournagesQ(q, d);  // lieux de tournage de films et séries (02/01/2027), avant les lieux cités
+            if (tnq) { rep.innerHTML = tete + tnq + boutonIA(q, d, 1) + '</div>'; return; }
             var spq = sepulturesQ(q, d);  // cimetières célèbres et lieux de mémoire (02/01/2027), avant les lieux cités (« Père-Lachaise »)
             if (spq) { rep.innerHTML = tete + spq + boutonIA(q, d, 1) + '</div>'; return; }
             var inq = indeQ(q, d);  // Holi et Diwali, dates vérifiées (01/01/2027, séance du soir)
