@@ -226,6 +226,8 @@
     if (vc && !question && / (cimetieres?|tombes?|tombeaux?|enterres?|enterrees?|inhumes?|necropoles?|mausolees?|sepultures?|lieux? de memoire) /.test(t)) rub.unshift({ t: 'question', q: 'qui est enterré à ' + vc.n + ' ?', label: '🪦 Cimetières et lieux de mémoire à ' + vc.n, sub: vc.p + ' · personnalités qui y reposent' });
     // 02/01/2027 (séance de 9 h 15) : « pâques Séville », « semaine sainte Antigua » → la boîte (dates calculées, jours fériés)
     if (vc && !question && / (paques|semaine sainte|semana santa|settimana santa|easter|vendredi saint) /.test(t) && !/ ile de paques /.test(t)) rub.unshift({ t: 'question', q: 'quand est Pâques à ' + vc.n + ' ?', label: '🕯️ Pâques et Semaine sainte à ' + vc.n, sub: vc.p + ' · dates et jours fériés' });
+    // 02/01/2027 (séance de 9 h 15) : « tabaski Dakar », « aïd al-adha Istanbul » → la boîte (dates du calendrier hégirien)
+    if (vc && !question && / (tabaski|aid al adha|aid el adha|aid el kebir|eid al adha|kurban|hajj) /.test(t)) rub.unshift({ t: 'question', q: 'quand est l’Aïd al-Adha à ' + vc.n + ' ?', label: '🐑 Aïd al-Adha et hajj à ' + vc.n, sub: vc.p + ' · dates et jours fériés' });
     // 02/01/2027 (séance de 9 h 15) : « carnaval Rio », « mardi gras La Nouvelle-Orléans » → la boîte (jours gras calculés)
     if (vc && !question && / (carnaval|carnival|karneval|fasching|fasnacht|carnevale|mardi gras) /.test(t)) rub.unshift({ t: 'question', q: 'quand est le carnaval à ' + vc.n + ' ?', label: '🎭 Carnaval à ' + vc.n, sub: vc.p + ' · dates des jours gras' });
     // 02/01/2027 (séance de 7 h 15) : « soldes Paris » → la boîte (dates officielles)

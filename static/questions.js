@@ -1070,6 +1070,38 @@
     }
     return r.deb ? r : null;
   }
+  /* 02/01/2027 (séance de 9 h 15, idée nouvelle « pèlerinages et grandes fêtes religieuses », 1re partie) : « quand a lieu le hajj ? »,
+     « Tabaski à Dakar », « Aïd al-Adha à Istanbul » : 8 à 13 dhou al-hijja calculés par le calendrier Umm al-Qura du navigateur
+     (0 octet) ; effets pour le voyageur (La Mecque, fêtes de plusieurs jours, transports pleins). */
+  var ADHA_NOM = { SN: 'Tabaski', ML: 'Tabaski', GN: 'Tabaski', BF: 'Tabaski', NE: 'Tabaski', GM: 'Tabaski', MR: 'Tabaski', CI: 'Tabaski', CM: 'Tabaski', TD: 'Tabaski',
+    TR: 'Kurban Bayramı', ID: 'Idul Adha', MY: 'Hari Raya Haji', BN: 'Hari Raya Haji', MA: 'Aïd el-Kébir', DZ: 'Aïd el-Kébir', TN: 'Aïd el-Kébir', BD: 'Eid ul-Adha', PK: 'Eid ul-Adha' };
+  function dhouHijja(an) {  // 8 dhou al-hijja (début du hajj) et 10 (Aïd al-Adha) de l'année grégorienne an
+    var f; try { f = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { month: 'numeric', day: 'numeric' }); } catch (e) { return null; }
+    var r = { hajj: null, aid: null };
+    for (var t = Date.UTC(an, 0, 1); t < Date.UTC(an + 1, 0, 1); t += 864e5) {
+      var p = f.formatToParts(new Date(t + 432e5)), m = 0, j = 0;
+      p.forEach(function (x) { if (x.type === 'month') m = +x.value; if (x.type === 'day') j = +x.value; });
+      if (m === 12 && j === 8 && !r.hajj) r.hajj = new Date(t);
+      if (m === 12 && j === 10 && !r.aid) r.aid = new Date(t);
+    }
+    return r.aid ? r : null;
+  }
+  function hajjQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !/ (hajj|hadj|haj|pelerinage a la mecque|grand pelerinage|aid al adha|aid el adha|aid el kebir|aid el kabir|eid al adha|eid ul adha|tabaski|kurban bayram\S*|kurban|fete du sacrifice|fete du mouton|idul adha|hari raya haji) /.test(q)) return '';
+    var ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear(), r = dhouHijja(an);
+    if (!ma && r && r.aid.getTime() + 4 * 864e5 < Date.now()) { an += 1; r = dhouHijja(an); }
+    if (!r) return '';
+    var fmt = function (x) { return x ? x.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '?'; };
+    var fin = r.hajj ? new Date(r.hajj.getTime() + 5 * 864e5) : null, mus = PAYS_MUSULMANS.indexOf(' ' + (d.cc || '') + ' ') >= 0 || ADHA_NOM[d.cc];
+    var nom = ADHA_NOM[d.cc] ? ADHA_NOM[d.cc] + ' (Aïd al-Adha)' : 'Aïd al-Adha (fête du Sacrifice)';
+    var pel = / (hajj|hadj|haj|pelerinage a la mecque|grand pelerinage) /.test(q), tH = '<b>Hajj ' + an + '</b> (grand pèlerinage à La Mecque) : du <b>' + fmt(r.hajj) + '</b> au ' + fmt(fin) + ' environ', tA = '<b>' + E(nom) + ' ' + an + '</b> : le <b>' + fmt(r.aid) + '</b>';
+    var h = '<p>' + (pel ? tH + ' ; ' + tA : tA + ' ; ' + tH) + '. Les dates réelles peuvent varier d’un jour selon le pays et l’observation de la lune.</p>';
+    if (d.cc === 'SA') h += '<p>' + E(d.nom) + ' (Arabie saoudite) : La Mecque est interdite aux non-musulmans toute l’année ; pendant le hajj, l’accès à La Mecque et aux lieux saints est réservé aux pèlerins munis d’un permis, et Djeddah comme Médine sont pleines : évitez ces semaines pour un voyage touristique.</p>';
+    else if (mus) h += '<p>' + E(d.nom) + ' (' + E(d.pays) + ') : l’' + E(nom) + ' est un jour férié, souvent de plusieurs jours : retours en famille, gares routières, trains et avions pleins, prix en hausse, beaucoup de commerces et d’administrations fermés ; réservez tôt et prévoyez des espèces.</p>';
+    else h += '<p>À ' + E(d.nom) + ' (' + E(d.pays) + '), la fête change peu la vie du voyageur ; vols vers l’Arabie saoudite et le Moyen-Orient plus chargés et plus chers autour de ces dates.</p>';
+    return h + '<p class="note">Dates calculées par votre navigateur (calendrier hégirien Umm al-Qura) ; usages résumés par Dix Mille Escales, à titre indicatif.</p>' + lien(d);
+  }
   function ramadanQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/ (ramadan|ramadhan|ramazan|aid el fitr|aid al fitr|eid|iftar|jeune musulman) /.test(q)) return '';
@@ -2757,6 +2789,8 @@
             if (ja) { rep.innerHTML = tete + '<p>Lecture des archives de la qualité de l’air…</p></div>'; airPasse(ja, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var jp = jourPasse(q);
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
+            var hjq = hajjQ(q, d);  // hajj et Aïd al-Adha (02/01/2027, séance de 9 h 15), avant le ramadan (« eid »)
+            if (hjq) { rep.innerHTML = tete + hjq + boutonIA(q, d, 1) + '</div>'; return; }
             var rq = ramadanQ(q, d);  // voyager pendant le ramadan (01/01/2027)
             if (rq) { rep.innerHTML = tete + rq + boutonIA(q, d, 1) + '</div>'; return; }
             var mq = medicQ(q, d);  // voyager avec un traitement médical (31/12/2026, 4e séance)
