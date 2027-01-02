@@ -127,7 +127,10 @@ def main():
     themes = comparer(src, copies)
     identique = all(t["identique"] for t in themes.values())
     jour = maintenant.date().isoformat()
-    apres = FENETRE[0] <= maintenant.hour * 60 + maintenant.minute <= FENETRE[1]
+    # 02/01/2027 : les dépôts de réserve recopient aussi toutes les 6 h (GitHub a sauté le passage de 4 h 23 UTC du 02/01) ;
+    # une copie vérifiée identique arbre par arbre compte pour le jour, quelle que soit l'heure du contrôle (la source
+    # change deux fois par jour avec l'archiveur : deux jours identiques de suite prouvent deux recopies réussies).
+    apres = identique or FENETRE[0] <= maintenant.hour * 60 + maintenant.minute <= FENETRE[1]
     hist = [h for h in (prec.get("historique") or []) if h.get("jour") != jour]
     hist.append({"jour": jour, "heure": maintenant.strftime("%H:%M"), "identique": identique, "apres_copie": apres,
                  "themes_identiques": sum(t["identique"] for t in themes.values()), "themes": len(themes),
