@@ -124,7 +124,7 @@
       fetch(root + 'static/index.json').then(function (r) { return r.json(); }),
       fetch(root + 'static/recherche.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
     ]).then(function (x) {
-      var EXTRA = { 'hanga-roa-cl': ' | ile de paques | ile paques | rapa nui' };  // 02/01/2027 : lieux connus sous un autre nom que leur ville
+      var EXTRA = { 'hanga-roa-cl': ' | ile de paques | ile paques | rapa nui', 'santiago-de-compostela-es': ' | compostelle | saint jacques de compostelle' };  // 02/01/2027 : lieux connus sous un autre nom que leur ville
       villes = x[0].map(function (r, i) { return { i: i, n: r[0], s: r[1], p: r[2], pop: r[3] + (r[5] ? 1e10 : 0), k: norm(r[0] + ' ' + r[4] + (EXTRA[r[1]] || '')), kn: norm(r[0]) }; });
       parNom = {}; villes.forEach(function (v) { if (!parNom[v.kn] || parNom[v.kn].pop < v.pop) parNom[v.kn] = v; });
       pays = (x[1].pays || []).map(function (p) { return { c: p[0], n: p[1], capitale: p[3] || '', k: norm([p[1]].concat(p[2] || []).join(' | ')), noms: [p[1]].concat(p[2] || []).map(norm) }; });
@@ -226,6 +226,8 @@
     if (vc && !question && / (cimetieres?|tombes?|tombeaux?|enterres?|enterrees?|inhumes?|necropoles?|mausolees?|sepultures?|lieux? de memoire) /.test(t)) rub.unshift({ t: 'question', q: 'qui est enterré à ' + vc.n + ' ?', label: '🪦 Cimetières et lieux de mémoire à ' + vc.n, sub: vc.p + ' · personnalités qui y reposent' });
     // 02/01/2027 (séance de 9 h 15) : « pâques Séville », « semaine sainte Antigua » → la boîte (dates calculées, jours fériés)
     if (vc && !question && / (paques|semaine sainte|semana santa|settimana santa|easter|vendredi saint) /.test(t) && !/ ile de paques /.test(t)) rub.unshift({ t: 'question', q: 'quand est Pâques à ' + vc.n + ' ?', label: '🕯️ Pâques et Semaine sainte à ' + vc.n, sub: vc.p + ' · dates et jours fériés' });
+    // 02/01/2027 (séance de 10 h 30) : « pèlerinage Lourdes », « Compostelle année sainte », « kumbh mela Nashik » → la boîte
+    if (vc && !question && / (pelerinage\S*|pelerin\S*|kumbh|simhastha|annee sainte|jacquaire|camino) /.test(t)) rub.unshift({ t: 'question', q: 'quand a lieu le pèlerinage à ' + vc.n + ' ?', label: '🙏 Pèlerinages à ' + vc.n, sub: vc.p + ' · dates et affluence' });
     // 02/01/2027 (séance de 9 h 15) : « tabaski Dakar », « aïd al-adha Istanbul » → la boîte (dates du calendrier hégirien)
     if (vc && !question && / (tabaski|aid al adha|aid el adha|aid el kebir|eid al adha|kurban|hajj) /.test(t)) rub.unshift({ t: 'question', q: 'quand est l’Aïd al-Adha à ' + vc.n + ' ?', label: '🐑 Aïd al-Adha et hajj à ' + vc.n, sub: vc.p + ' · dates et jours fériés' });
     // 02/01/2027 (séance de 9 h 15) : « carnaval Rio », « mardi gras La Nouvelle-Orléans » → la boîte (jours gras calculés)

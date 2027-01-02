@@ -1,5 +1,10 @@
 # Feuille de route de Dix Mille Escales
 
+> **Amélioration du 02/01/2027, séance de 10 h 35 (heure de Paris ; détails dans data/ameliorations.md)** : publication en marche (9 h 24 UTC) ; 0 🔴, 0 🟠 nouveaux ; sépultures et tournages prêts sur donnees-base (issue 108 se fermera au testeur suivant).
+> - [x] *(02/01/2027)* **Dépôts de réserve : 1er jour identique compté** (Pablo a ajouté des recopies toutes les 6 h et relancé la copie à 9 h 29 UTC ; vérification de 9 h 43 UTC : 9 thèmes sur 9 identiques). robot_reserve.py : une copie identique compte pour le jour quelle que soit l'heure.
+> - [x] *(02/01/2027)* Pèlerinages, 2e partie : Lourdes, Compostelle (année sainte calculée), Fátima, Guadalupe, Częstochowa, Kumbh Mela de Nashik 2027 (boîte, recherche, testeur).
+> **Reste en priorité** : (1) **03/01 au matin** : journal/reserve.json ; si pret_a_retirer: true → retrait-reserve.yml à la main (essai = non), vérifications (index.json, 14 jours gardés, « Voir à une date passée » lue dans la réserve), data/reserve-retrait.json « actif », recalcul de la date du plafond (≈ 26/01 sans retrait) ; (2) issue 108 au testeur après la publication de 9 h 24 UTC ; sépultures : 2 tranches en échec reprises au prochain groupe base ; (3) trains de nuit, consignes et distributeurs vers le 8/01 ; laveries vers le 9/01 ; incontournables vers le 4/01 ; (4) soldes d'été 2027 au printemps ; Holi/Diwali 2028 en juillet 2027 ; dates du Kumbh de Nashik à revérifier à l'été 2027 ; (5) 9 branches de diagnostic périmées (conversation) ; (6) Rédaction arrêtée (crédits API, Pablo seul).
+
 > **Amélioration du 02/01/2027, séance de 9 h 15 (heure de Paris ; détails dans data/ameliorations.md)** : publication en marche ; 3 🔴 + 2 🟠 (issue 109, Maní/Man) corrigés à la source ; issue 108 (cimetières, tournages) : données en cours de publication.
 > - [x] *(02/01/2027)* Boîte : nom accentué écrit tel quel prioritaire sur un homonyme trouvé par un autre nom (Maní ≠ Man) ; codes d'aéroport pris pour des mots (ILE, BAR, BUS, EAU…) : ville seulement en majuscules ; « île de Pâques » → Hanga Roa.
 > - [x] *(02/01/2027)* Sépultures et tournages : relevé partiel repris au passage suivant.

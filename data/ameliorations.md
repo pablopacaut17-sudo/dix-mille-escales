@@ -2,6 +2,14 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 2 janvier 2027, séance de 10 h 35 (« Amélioration », heure de Paris, 1 h au plus)
+
+- Publication : passages annulés en chaîne ce matin = remplacements normaux (concurrency) ; passage de 9 h 24 UTC en cours, sépultures (3 676 villes, partiel : 2 tranches reprises au prochain passage) et tournages (1 496 villes, Prague → Casino Royale, Rome → Vacances romaines…) déjà sur donnees-base : l'issue 108 se fermera au testeur suivant ; issue 109 (Maní) déjà corrigée à 9 h 15. Rapport du robot du 01/01 : 0 échec pour Dix Mille Escales. Contrôles : 0 🔴 nouveau, 0 🟠 nouveau ; 0 signalement, 0 question sans réponse.
+- **Dépôts de réserve** : Pablo a ajouté des recopies de secours toutes les 6 h (« 47 */6 ») et relancé la copie à 9 h 29 UTC (-3, -4, -5 recopiés ; -6 sans différence). Vérification relancée à la main à 9 h 43 UTC : **9 thèmes sur 9 identiques** (289, 13, 101, 38, 39, 18, 56, 17, 19 fichiers, index.json identiques) → **1er jour compté** (journal/reserve.json). robot_reserve.py : une copie identique arbre par arbre compte désormais pour le jour quelle que soit l'heure du contrôle (les recopies ne sont plus seulement à 4 h 23 UTC ; la source change deux fois par jour, deux jours identiques de suite prouvent deux recopies réussies). Retrait possible dès le 03/01 si la vérification du matin dit pret_a_retirer.
+- Archives : inventaire repris, toutes les branches de données (base, découvertes, lieux, encyclopédie, guides, histoires, rédaction, climat) sont couvertes par l'archiveur ; rien de nouveau écrasé.
+- Rattrapages : lieux OpenStreetMap 0 région restante sur les 4 branches ; Rédaction arrêtée (crédits API épuisés, Pablo seul).
+- Croissance, « pèlerinages et grandes fêtes religieuses », 2e partie : boîte pelerinageQ (Lourdes, Saint-Jacques-de-Compostelle avec année sainte calculée — 2027 en est une —, Fátima, Guadalupe, Częstochowa, Kumbh Mela de Nashik-Trimbakeshwar 2027 : Amrit Snan les 2 août, 31 août, 11-12 septembre, d'après le calendrier annoncé par le gouvernement du Maharashtra en juin 2025, Deccan Herald et ThePrint/PTI) ; recherche « pèlerinage Lourdes » ; 3 questions fixes du testeur ; 0 octet de données.
+
 ## 2 janvier 2027, séance de 9 h 15 (« Amélioration », heure de Paris, 9 h 15-10 h)
 
 - Publication : en marche (passage planifié de 6 h 55 UTC dans son groupe base, poussées de la séance publiées à part : l'étape base n'est jamais annulée par une poussée, seule l'étape de publication l'est).

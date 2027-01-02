@@ -38,7 +38,7 @@
         });
       });
       // 02/01/2027 : lieux connus sous un autre nom que leur ville (« île de Pâques » = Hanga Roa, Chili)
-      var EXTRA = { 'ile de paques': 'hanga-roa-cl', 'rapa nui': 'hanga-roa-cl' };
+      var EXTRA = { 'ile de paques': 'hanga-roa-cl', 'rapa nui': 'hanga-roa-cl', 'compostelle': 'santiago-de-compostela-es', 'saint jacques de compostelle': 'santiago-de-compostela-es' };  // + Compostelle (02/01/2027, 10 h 35)
       d.forEach(function (r) { Object.keys(EXTRA).forEach(function (k) { if (EXTRA[k] === r[1] && !noms[k]) noms[k] = r; }); });
       cb();
     }).catch(function () { cb('erreur'); });
@@ -1101,6 +1101,28 @@
     else if (mus) h += '<p>' + E(d.nom) + ' (' + E(d.pays) + ') : l’' + E(nom) + ' est un jour férié, souvent de plusieurs jours : retours en famille, gares routières, trains et avions pleins, prix en hausse, beaucoup de commerces et d’administrations fermés ; réservez tôt et prévoyez des espèces.</p>';
     else h += '<p>À ' + E(d.nom) + ' (' + E(d.pays) + '), la fête change peu la vie du voyageur ; vols vers l’Arabie saoudite et le Moyen-Orient plus chargés et plus chers autour de ces dates.</p>';
     return h + '<p class="note">Dates calculées par votre navigateur (calendrier hégirien Umm al-Qura) ; usages résumés par Dix Mille Escales, à titre indicatif.</p>' + lien(d);
+  }
+  /* 02/01/2027 (séance de 10 h 30, « pèlerinages et grandes fêtes religieuses », 2e partie) : Lourdes, Compostelle (année sainte
+     calculée : 25 juillet un dimanche), Fátima, Guadalupe, Częstochowa, Kumbh Mela (Nashik-Trimbakeshwar 2027, calendrier annoncé
+     par le gouvernement du Maharashtra en juin 2025). 0 octet de données : dates fixes ou calculées par le navigateur. */
+  var PELE = [
+    { re: / (lourdes) /, t: function (an) { return '<b>Lourdes</b> : saison des pèlerinages d’avril à fin octobre ; grandes affluences le <b>11 février</b> (fête de Notre-Dame de Lourdes), à la mi-mai (pèlerinage militaire international), autour du <b>15 août</b> (Assomption, pèlerinage national) et en septembre-octobre (Rosaire). Lourdes est la 2e ville hôtelière de France après Paris : hôtels complets ces jours-là, mais beaucoup fermés de novembre à mars.'; } },
+    { re: / (compostelle|compostela|santiago de compostela|saint jacques de compostelle|camino|chemin de saint jacques|annee sainte|annee jacquaire|jacquaire|xacobeo|credencial|compostela) /, t: function (an) {
+        var saint = function (y) { return new Date(Date.UTC(y, 6, 25)).getUTCDay() === 0; }, pro = an; while (!saint(pro)) pro++;
+        return '<b>Saint-Jacques-de-Compostelle</b> : fête de saint Jacques le <b>25 juillet</b> (feu d’artifice la veille au soir) ; affluence maximale de juin à septembre sur le chemin et dans la ville. ' + (saint(an) ? '<b>' + an + ' est une année sainte (jacquaire)</b> : le 25 juillet tombe un dimanche, la Porte sainte de la cathédrale est ouverte toute l’année et les pèlerins sont bien plus nombreux ; réservez les hébergements du chemin très tôt.' : 'Prochaine année sainte (jacquaire, 25 juillet un dimanche) : <b>' + pro + '</b>.') + ' La « Compostela » est remise au bureau des pèlerins à qui a fait au moins les 100 derniers kilomètres à pied (200 à vélo), tampons de la crédenciale à l’appui.'; } },
+    { re: / (fatima) /, t: function () { return '<b>Fátima</b> : grands pèlerinages les <b>12 et 13 mai</b> et les <b>12 et 13 octobre</b> (plusieurs centaines de milliers de pèlerins, procession aux chandelles le 12 au soir), plus petits le 13 de chaque mois de mai à octobre ; hôtels complets et routes encombrées ces jours-là.'; } },
+    { re: / (guadalupe|tepeyac|virgen de guadalupe) /, t: function () { return '<b>Basilique de Guadalupe (Mexico)</b> : fête de la Vierge de Guadalupe le <b>12 décembre</b> ; des millions de pèlerins du 10 au 12 décembre, souvent à pied depuis tout le pays : quartier de la basilique noir de monde, rues fermées, métro (ligne 6, La Villa-Basílica) saturé.'; } },
+    { re: / (czestochowa|jasna gora|vierge noire) /, t: function () { return '<b>Częstochowa (Jasna Góra)</b> : grandes fêtes le <b>15 août</b> (Assomption) et le <b>26 août</b> (Notre-Dame de Częstochowa) ; en août arrivent des pèlerinages à pied venus de toute la Pologne (celui de Varsovie marche 9 jours) : hébergements complets.'; } },
+    { re: / (kumbh|kumbha|kumbh mela|simhastha|maha kumbh|ardh kumbh) /, t: function (an) { return '<b>Kumbh Mela</b> : plus grand rassemblement religieux du monde, tour à tour à Prayagraj, Haridwar, Nashik-Trimbakeshwar et Ujjain (le dernier Maha Kumbh a eu lieu à Prayagraj en 2025). <b>Simhastha Kumbh de Nashik-Trimbakeshwar</b> : ouvert le 31 octobre 2026 (lever du drapeau), bains principaux (Amrit Snan) les <b>2 août</b>, <b>31 août</b> et <b>11 septembre 2027</b> à Nashik (12 septembre à Trimbakeshwar), clôture prévue le 24 juillet 2028 (calendrier annoncé par le gouvernement du Maharashtra en juin 2025, à revérifier). Les jours de bain, des millions de personnes : trains et bus pris d’assaut, accès aux ghats filtrés, hôtels hors de prix.'; } }
+  ];
+  function pelerinageQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ', n = ' ' + norm((d && d.nom) || '') + ' ';
+    var parle = / (pelerinage\S*|pelerin\S*|sanctuaire|procession\S*|kumbh|simhastha|annee sainte|annee jacquaire|jacquaire|xacobeo|camino|compostela|credencial|jasna gora) /.test(q);
+    if (!d || !parle) return '';
+    var ma = q.match(/ (20\d\d) /), an = ma ? +ma[1] : new Date().getFullYear(), h = '';
+    PELE.forEach(function (x) { if (!h && (x.re.test(q) || x.re.test(n))) h = x.t(an); });
+    if (!h) return '';
+    return '<p>' + h + '</p><p class="note">Dates fixes du calendrier religieux (ou calculées par votre navigateur) ; usages résumés par Dix Mille Escales, à titre indicatif : vérifiez le programme auprès du sanctuaire.</p>' + lien(d);
   }
   function ramadanQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
@@ -2791,6 +2813,8 @@
             if (jp) { rep.innerHTML = tete + '<p>Lecture des archives météo…</p></div>'; meteoPassee(jp, d).then(function (h) { rep.innerHTML = tete + h + boutonIA(q, d, 1) + '</div>'; }); return; }
             var hjq = hajjQ(q, d);  // hajj et Aïd al-Adha (02/01/2027, séance de 9 h 15), avant le ramadan (« eid »)
             if (hjq) { rep.innerHTML = tete + hjq + boutonIA(q, d, 1) + '</div>'; return; }
+            var plq = pelerinageQ(q, d);  // pèlerinages (02/01/2027, séance de 10 h 30)
+            if (plq) { rep.innerHTML = tete + plq + boutonIA(q, d, 1) + '</div>'; return; }
             var rq = ramadanQ(q, d);  // voyager pendant le ramadan (01/01/2027)
             if (rq) { rep.innerHTML = tete + rq + boutonIA(q, d, 1) + '</div>'; return; }
             var mq = medicQ(q, d);  // voyager avec un traitement médical (31/12/2026, 4e séance)
