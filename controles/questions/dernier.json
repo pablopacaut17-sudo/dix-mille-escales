@@ -1,23 +1,23 @@
 {
  "robot": "questions",
  "titre": "Questions-réponses par ville",
- "date": "2027-01-02T00:41:05Z",
+ "date": "2027-01-02T06:36:36Z",
  "verifie": {
   "questions posées": 420
  },
  "villes": [
-  "barcelone-es",
-  "istanbul-tr",
-  "bexley-au",
-  "vienne-at",
-  "ciudad-nezahualcoyotl-mx",
-  "brisbane-au",
-  "thohoyandou-za",
-  "bedford-gb",
-  "glenbrook-ca",
-  "glendale-us-5352423",
-  "multan-pk",
-  "magogeni-za"
+  "londres-gb",
+  "paris-fr",
+  "bogor-id",
+  "fes-al-bali-ma",
+  "den-den-tn",
+  "malambo-co",
+  "ottawa-ca",
+  "saugus-us",
+  "munich-de",
+  "ashford-gb-2656954",
+  "omdurman-sd",
+  "arroio-do-meio-br"
  ],
  "problemes": [],
  "corrige": [],

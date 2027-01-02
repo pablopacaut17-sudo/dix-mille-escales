@@ -1,8 +1,8 @@
-# Questions-réponses par ville — 02/01/2027 00:41 UTC
+# Questions-réponses par ville — 02/01/2027 06:36 UTC
 
 Durée : 11 min. Vérifié : 420 questions posées.
 
-Villes contrôlées : barcelone-es, istanbul-tr, bexley-au, vienne-at, ciudad-nezahualcoyotl-mx, brisbane-au, thohoyandou-za, bedford-gb, glenbrook-ca, glendale-us-5352423, multan-pk, magogeni-za
+Villes contrôlées : londres-gb, paris-fr, bogor-id, fes-al-bali-ma, den-den-tn, malambo-co, ottawa-ca, saugus-us, munich-de, ashford-gb-2656954, omdurman-sd, arroio-do-meio-br
 
 ✅ Aucun problème trouvé.
 
