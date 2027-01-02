@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       quoi:
-        description: "vitesse, horsligne, verif, relecture, langues, regions, signes, paiements, sonde (plusieurs séparés par des virgules)"
+        description: "vitesse, horsligne, verif, relecture, langues, regions, signes, paiements, sepultures, sonde (plusieurs séparés par des virgules)"
         required: false
         default: "vitesse,horsligne"
       villes:
@@ -102,6 +102,15 @@ jobs:
           python3 -c "import json;d=json.load(open('diag/paiements.json'));print(d['indicateurs']);p=d['pays'];print(len(p),'pays');[print(k,p.get(k)) for k in ('FR','JP','PT','DE','US','GB','IN','CN','MA','TH','BR','SE')]" >> diag/paiements.txt 2>&1 || true
           curl -s -m 120 'https://api.worldbank.org/v2/sources/28/indicators?format=json&per_page=5000' | python3 -c "import json,sys;r=json.load(sys.stdin);[print(x['id'],'|',x['name']) for x in r[1] if 'card' in x['name'].lower() and '15+' in x['name'] and not any(w in x['name'].lower() for w in ('female','male','poorest','richest','young','older','primary','secondary','tertiary','rural','urban','labor','income'))]" >> diag/paiements.txt 2>&1 || true
           cat diag/paiements.txt
+      - name: "02/01/2027 : cimetières et lieux de mémoire (robot_sepultures.py --force, Wikidata P119), dans diag/ seulement"
+        if: contains(inputs.quoi, 'sepultures')
+        run: |
+          mkdir -p diag
+          cp data/villes.json diag/ 2>/dev/null || true
+          DME_DONNEES=$PWD/diag timeout 1500 python3 robots/robot_sepultures.py --force > diag/sepultures.txt 2>&1 || true
+          python3 -c "import json;d=json.load(open('diag/sepultures.json'))['villes'];v={x['id']:x['nom'] for x in json.load(open('data/villes.json'))};print(len(d),'villes',sum(len(x) for x in d.values()),'lieux');[print(k,v.get(int(k)),[(l['nom'],l['nb'],[p['nom'] for p in l['personnes'][:4]]) for l in d[k][:4]]) for k in ('2988507','2994540','2761369','3067696','2267057','3169070','2643743','5128581','1850147','3117735') if k in d]" >> diag/sepultures.txt 2>&1 || true
+          rm -f diag/villes.json
+          cat diag/sepultures.txt
       - name: "01/01/2027 : sonde des fiches (débordement onglet par onglet, sections présentes), robots/sonde_pages.py"
         if: contains(inputs.quoi, 'sonde')
         run: |
