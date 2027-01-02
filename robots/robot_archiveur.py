@@ -63,6 +63,7 @@ THEMES = [
     ("langue_signes", "Langues des signes de chaque pays", "donnees-base", ["langue_signes.json"], "Wikidata, CC0", "jour", None),  # 31/12/2026
     ("paiements", "Espèces ou carte : paiements numériques, cartes, comptes et distributeurs par pays", "donnees-base", ["paiements.json"], "Banque mondiale, CC BY 4.0", "jour", None),  # 01/01/2027
     ("sepultures", "Cimetières et lieux de mémoire : personnalités inhumées près de chaque ville", "donnees-base", ["sepultures.json"], "Wikidata, CC0", "jour", None),  # 02/01/2027, clé « villes/<id> »
+    ("tournages", "Lieux de tournage de films et séries près de chaque ville", "donnees-base", ["tournages.json"], "Wikidata, CC0", "jour", None),  # 02/01/2027, clé « villes/<id> »
     ("langues_regions", "Langue officielle de la ville ou de sa région (31/12/2026)", "donnees-base", ["langues_regions.json"], "Wikidata, CC0", "jour", None),
     ("aeroports", "Aéroports proches de chaque ville", "donnees-base", ["aeroports.json.gz", "aeroports_meta.json"], "OurAirports, domaine public", "semaine", None),
     ("fetes_releves", "Fêtes et festivals relevés par ville", "donnees-decouvertes", ["fetes/"], "Wikidata CC0, DATAtourisme Licence Ouverte", "jour", None),
