@@ -25,7 +25,7 @@ RAYON_KM = 8
 MAX_LIEUX = 6       # par ville
 MAX_PERSONNES = 12  # par lieu (les plus connues)
 # tranches de notoriété : une requête par tranche, pour rester sous la limite de 60 s du service
-TRANCHES = [(15, 22), (22, 35), (35, 60), (60, 100000)]
+TRANCHES = [(15, 18), (18, 22), (22, 28), (28, 35), (35, 42), (42, 50), (50, 60), (60, 100000)]  # 02/01/2027 : 35-60 d'un bloc → erreurs 500 (diagnostic)
 REQUETE = """SELECT ?p ?lieu ?coord ?sl ?pfr ?pen ?pdesc ?lfr ?len ?n ?d WHERE {
   ?p wdt:P119 ?lieu ; wikibase:sitelinks ?sl .
   FILTER(?sl >= %d && ?sl < %d)
@@ -111,10 +111,13 @@ def rattacher(lieux, personnes, villes):
                         grandes.append(v)  # aussi sur la fiche de la grande ville (Père-Lachaise : « Paris 20 » et Paris)
         if not mieux:
             continue
+        if l["nom"].strip().lower() in (mieux["nom"].lower(), (mieux.get("nom_local") or "").lower()):
+            continue  # 02/01/2027 : « lieu de sépulture : Lisbonne » (la ville elle-même, sans tombe précise) n'est pas un lieu à visiter
         ps = sorted((personnes[q] for q in l["p"] if q in personnes), key=lambda x: (-x["sl"], x["nom"]))
         if not ps:
             continue
-        fiche = {"q": l["q"], "nom": l["nom"], "lat": l["lat"], "lon": l["lon"], "nb": len(ps), "_score": sum(x["sl"] for x in ps[:5]),
+        fiche = {"q": l["q"], "nom": l["nom"], "lat": l["lat"], "lon": l["lon"], "nb": len(ps), "_score": sum(x["sl"] for x in ps[:5]) + 3 * min(len(ps), 200),  # le Père-Lachaise (521) avant le Panthéon (36)
+                
                  "personnes": [{k: x[k] for k in ("q", "nom", "desc", "n", "d") if k in x} for x in ps[:MAX_PERSONNES]]}
         for v in [mieux] + [g for g in grandes if g["id"] != mieux["id"]][:1]:
             res.setdefault(str(v["id"]), []).append(dict(fiche))
