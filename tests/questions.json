@@ -1367,5 +1367,19 @@
    "Kumbh Mela",
    "2 août"
   ]
+ },
+ {
+  "q": "Les magasins sont-ils ouverts le dimanche à Munich ?",
+  "contient": [
+   "Ouverts le dimanche",
+   "Ladenschluss"
+  ]
+ },
+ {
+  "q": "Magasins ouverts dimanche à Cracovie",
+  "contient": [
+   "Ouverts le dimanche",
+   "2018"
+  ]
  }
 ]

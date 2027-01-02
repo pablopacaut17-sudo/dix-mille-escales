@@ -2,6 +2,16 @@
 
 Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en haut.
 
+## 2 janvier 2027, séance de 12 h 15 (« Amélioration », heure de Paris, 1 h au plus)
+
+- Publication : deux passages « Robots et publication » en marche (11 h 10 UTC, groupes base et découvertes ; 11 h 13 UTC, publication seule), rien de bloqué (génération plus longue que d'habitude : 47 min à 11 h 59 UTC, à surveiller) ; les fichiers du site de la séance (questions.js, recherche.js) sont poussés avec [skip ci] pour ne pas annuler cette publication : ils partent avec la publication suivante.
+- Rapport du matin (issue 110) : 2 fausses alertes corrigées dans robot_surveillance.py. (1) « la recopie de la nuit n'a pas tourné dans dix-mille-escales-donnees-6 » : -6 avait ses 3 thèmes identiques (redaction 56, photos 17, liens 19 fichiers) ; une recopie sans changement ne fait pas de commit, la date de la branche reste au 01/01 : l'alerte n'est plus donnée que si un thème du dépôt n'est pas identique. (2) « Pablo : installer les dépôts de réserve » : remplacé, quand journal/reserve.json existe, par « le retrait des 9 thèmes recopiés libérera la place ». Reste de l'issue 110 : Rédaction arrêtée (crédits API, Pablo seul) ; plafond vers le 25/01 sans retrait.
+- Issues 108 (sépultures, tournages) et 109 (Maní) : données et correctifs déjà sur main ; sepultures.json (3 676 villes, Père-Lachaise présent) et tournages.json (1 496 villes) vérifiés sur donnees-base ; se fermeront au testeur et au contrôle après la publication en cours.
+- Dépôts de réserve : branches archives de -3 à -6 relues (git ls-remote) ; journal/reserve.json du 02/01 à 9 h 43 UTC : 9 thèmes sur 9 identiques, 1 jour sur 2 ; retrait au plus tôt après la vérification du 03/01.
+- Archives : rien de nouveau écrasé (sépultures, tournages, paiements archivés et lisibles) ; réponse de la séance calculée sur les lieux déjà archivés (0 donnée nouvelle).
+- Signalements et questions : 0 à vérifier, 0 sans réponse, aucune issue « Question ».
+- Croissance, « Soldes et jours d'ouverture des commerces », 2e partie : « les magasins sont-ils ouverts le dimanche à Munich ? » → liste des commerces ouverts le dimanche (déjà faite), plus la part des commerces aux horaires connus qui ouvrent le dimanche et la règle générale du pays (13 pays, lois connues et stables ; exceptions locales signalées) ; recherche « magasins dimanche Munich » ; 2 questions fixes et 1 recherche au testeur. Idée nouvelle notée : « Musées gratuits et jours de gratuité ».
+
 ## 2 janvier 2027, séance de 10 h 35 (« Amélioration », heure de Paris, 1 h au plus)
 
 - Publication : passages annulés en chaîne ce matin = remplacements normaux (concurrency) ; passage de 9 h 24 UTC en cours, sépultures (3 676 villes, partiel : 2 tranches reprises au prochain passage) et tournages (1 496 villes, Prague → Casino Royale, Rome → Vacances romaines…) déjà sur donnees-base : l'issue 108 se fermera au testeur suivant ; issue 109 (Maní) déjà corrigée à 9 h 15. Rapport du robot du 01/01 : 0 échec pour Dix Mille Escales. Contrôles : 0 🔴 nouveau, 0 🟠 nouveau ; 0 signalement, 0 question sans réponse.

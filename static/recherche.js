@@ -232,6 +232,8 @@
     if (vc && !question && / (tabaski|aid al adha|aid el adha|aid el kebir|eid al adha|kurban|hajj) /.test(t)) rub.unshift({ t: 'question', q: 'quand est l’Aïd al-Adha à ' + vc.n + ' ?', label: '🐑 Aïd al-Adha et hajj à ' + vc.n, sub: vc.p + ' · dates et jours fériés' });
     // 02/01/2027 (séance de 9 h 15) : « carnaval Rio », « mardi gras La Nouvelle-Orléans » → la boîte (jours gras calculés)
     if (vc && !question && / (carnaval|carnival|karneval|fasching|fasnacht|carnevale|mardi gras) /.test(t)) rub.unshift({ t: 'question', q: 'quand est le carnaval à ' + vc.n + ' ?', label: '🎭 Carnaval à ' + vc.n, sub: vc.p + ' · dates des jours gras' });
+    // 02/01/2027 (séance de 12 h 15) : « magasins dimanche Munich », « shopping dimanche Vienne » → la boîte (commerces ouverts le dimanche)
+    if (vc && !question && / dimanche /.test(t) && / (magasins?|commerces?|boutiques?|shopping|courses|supermarches?) /.test(t)) rub.unshift({ t: 'question', q: 'les magasins sont-ils ouverts le dimanche à ' + vc.n + ' ?', label: '🛍️ Magasins ouverts le dimanche à ' + vc.n, sub: vc.p + ' · horaires OpenStreetMap et règle du pays' });
     // 02/01/2027 (séance de 7 h 15) : « soldes Paris » → la boîte (dates officielles)
     if (vc && !question && / (soldes|black friday) /.test(t)) rub.unshift({ t: 'question', q: 'quand sont les soldes à ' + vc.n + ' ?', label: '🛍️ Soldes à ' + vc.n, sub: vc.p + ' · dates officielles' });
     // 02/01/2027 (séance de 7 h 15) : « ski Grenoble », « station de ski Innsbruck » → la boîte (stations OpenStreetMap de la fiche et des alentours)

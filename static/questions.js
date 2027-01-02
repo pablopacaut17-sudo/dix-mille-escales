@@ -495,12 +495,34 @@
       .sort(function (a, b) { return (a.distance_km || 99) - (b.distance_km || 99); });
     var quoi = tq.length ? tq.join(', ').toLowerCase() : rub.length ? rub.map(function (r) { return { manger: 'restaurants, cafés et bars', acheter: 'commerces', sante: 'santé', voir: 'lieux à visiter', faire: 'activités' }[r]; }).join(', ') : 'adresses';
     var h = '<p><b>Ouverts ' + libelle + '</b> (' + E(quoi) + ') : ' + (ouverts.length ? nb(ouverts.length) + ' adresse' + (ouverts.length > 1 ? 's' : '') + ', les plus proches du centre d’abord.' : 'aucune parmi celles dont les horaires sont connus.') + '</p>';
+    // 02/01/2027 (séance de 12 h 15, Regard du voyageur « soldes », 2e partie) : « les magasins sont-ils ouverts le dimanche à
+    // Munich ? » : part des commerces de la fiche ouverts ce jour-là (horaires OpenStreetMap) et règle générale du pays (0 octet)
+    if (j === 6 && mn === -1 && (rub.indexOf('acheter') > -1 || /(magasin|commerce|boutique|supermarche|shopping|courses)/.test(qn))) {
+      if (connus.length >= 5) h += '<p>🛍️ Sur <b>' + nb(connus.length) + '</b> commerces dont les horaires sont connus ' + aV(d.nom) + ', <b>' + Math.round(100 * ouverts.length / connus.length) + ' %</b> ouvrent le dimanche.</p>';
+      if (DIMANCHE_PAYS[d.cc]) h += '<p>' + E(d.pays || '') + ' : ' + DIMANCHE_PAYS[d.cc] + '</p>';
+    }
     if (ouverts.length) h += liste(ouverts.slice(0, 12), function (x) {
       var fin = mn >= 0 ? fermeA(x.horaires, j, mn) : null;
       return '<b>' + E(x.nom) + '</b>, ' + E((x.type || '').toLowerCase()) + (x.distance_km != null ? ' · ' + virg(x.distance_km) + ' km du centre' : '') + (fin != null && !/^24\/7$/.test(x.horaires) ? ' · jusqu’à ' + hmFr(fin) : '') + (mn < 0 ? ' · ' + E(heuresFr(x.horaires)) : '');
     });
     return h + '<p class="note">Horaires OpenStreetMap connus pour ' + nb(connus.length) + ' adresse' + (connus.length > 1 ? 's' : '') + ' sur ' + nb(cand.length) + ' ; jours fériés et fermetures exceptionnelles non pris en compte. Vérifiez avant de vous déplacer.</p>';
   }
+  // Règle générale d'ouverture des commerces le dimanche (lois nationales connues et stables ; exceptions locales possibles)
+  var DIMANCHE_PAYS = {
+    DE: 'la loi ferme presque tous les magasins le dimanche (Ladenschluss) ; restent ouverts les boulangeries quelques heures le matin, les commerces des gares et des aéroports, les stations-service et quelques « dimanches ouverts » (verkaufsoffener Sonntag) par an.',
+    AT: 'les magasins sont fermés le dimanche, sauf dans les gares, les aéroports, les stations-service et quelques zones touristiques.',
+    CH: 'la plupart des magasins sont fermés le dimanche ; restent ouverts ceux des gares, des aéroports et des stations-service, et certains commerces des zones touristiques.',
+    PL: 'depuis 2018, la loi interdit l’ouverture de la plupart des commerces presque tous les dimanches (quelques dimanches marchands par an, surtout avant Noël et Pâques) ; petites épiceries tenues par leur propriétaire, gares et stations-service exceptées.',
+    FR: 'beaucoup de commerces ferment le dimanche ; les commerces d’alimentation ouvrent souvent le matin, et les grands magasins restent ouverts dans les zones touristiques (à Paris notamment) ; les maires peuvent autoriser jusqu’à 12 dimanches par an.',
+    NO: 'la plupart des magasins sont fermés le dimanche ; seules les petites épiceries (surface limitée), les stations-service et les commerces des gares ouvrent.',
+    BE: 'le dimanche est en principe un jour de repos des commerces (grandes surfaces souvent fermées) ; boulangeries, commerces de proximité et centres touristiques ouvrent souvent.',
+    NL: 'l’ouverture le dimanche dépend de chaque commune : ouverte presque partout dans les grandes villes (Amsterdam, Rotterdam), plus rare dans les petites villes et dans les régions protestantes.',
+    IT: 'l’ouverture le dimanche est libre depuis 2012 : dans les villes, beaucoup de magasins et de centres commerciaux ouvrent, au moins l’après-midi.',
+    ES: 'chaque région fixe ses dimanches d’ouverture : à Madrid l’ouverture est libre, ailleurs les grandes surfaces n’ouvrent que quelques dimanches par an, sauf dans les zones touristiques.',
+    GB: 'les magasins ouvrent le dimanche, mais les grandes surfaces d’Angleterre et du pays de Galles ne peuvent ouvrir que 6 heures (souvent de 10 h ou 11 h à 16 h ou 17 h).',
+    US: 'les magasins ouvrent presque tous le dimanche, parfois avec des horaires réduits.',
+    JP: 'les magasins et les grands magasins ouvrent le dimanche, l’un des jours les plus animés pour les courses.'
+  };
   /* « Dans un rayon de 1 km autour de mon hôtel X / du centre / de moi : quoi faire, manger, commerces ? »
      Lieux de la fiche (OpenStreetMap) à vol d'oiseau du point choisi, rangés par rubrique. Rien n'est envoyé ni gardé. */
   function rayonQ(q0) {
