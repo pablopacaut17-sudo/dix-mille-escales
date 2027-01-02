@@ -14,7 +14,7 @@
   ('manger dormir boire sortir visiter voyager loger acheter nager marcher').split(' ').forEach(function (m) { vide[m] = 1; });
   // 01/01/2027 : « dernier jour à Tokyo avant mon vol » comparait Tokyo et Vólos (Grèce, alias « Vol ») : mots du départ jamais pris seuls pour une ville
   ('vol vols avion depart demain soir dernier derniere chambre valise valises bagages escale').split(' ').forEach(function (m) { vide[m] = 1; });
-  var index = null, noms = null, paysNoms = null, prim = {}, cache = {};
+  var index = null, noms = null, paysNoms = null, prim = {}, codeSeul = {}, cache = {};
 
   function norm(t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`\-|?!.,;:()«»"]/g, ' ').replace(/\s+/g, ' ').trim(); }
   function E(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -25,7 +25,7 @@
   function chargerIndex(cb) {
     if (index) return cb();
     fetch(root + 'static/index.json').then(function (r) { return r.json(); }).then(function (d) {
-      index = d; noms = {}; paysNoms = {}; prim = {};
+      index = d; noms = {}; paysNoms = {}; prim = {}; codeSeul = {};
       d.forEach(function (r) { var k = norm(r[2]); if (k && (!paysNoms[k] || paysNoms[k][3] < r[3])) paysNoms[k] = r; });
       d.forEach(function (r) {
         var kp = norm(r[0]); if (kp && /[^\x00-\x7f]/.test(r[0]) && (!prim[kp] || poids(prim[kp]) < poids(r))) prim[kp] = r;  // nom accentué écrit tel quel (02/01/2027, Maní)
@@ -33,7 +33,8 @@
         cand.forEach(function (n) {
           var k = norm(n); if (!k) return;
           var sans = k.replace(/^(le|la|les|l) /, '');
-          [k, sans].forEach(function (x) { if (x.length >= 3 && !x.split(' ').every(function (m) { return vide[m]; }) && (!noms[x] || poids(noms[x]) < poids(r))) noms[x] = r; });  // nom fait de petits mots (« a la », alias GeoNames d'Arrah, 05/12/2026) : ignoré
+          var code = n !== r[0] && /^[A-Z]{3}$/.test(n);  // code d'aéroport (ILE, ART, MER…) : ne vaut ville qu'écrit en majuscules (02/01/2027)
+          [k, sans].forEach(function (x) { if (x.length >= 3 && !x.split(' ').every(function (m) { return vide[m]; }) && (!noms[x] || poids(noms[x]) < poids(r))) { noms[x] = r; if (code) codeSeul[x] = n; else delete codeSeul[x]; } });  // nom fait de petits mots (« a la », alias GeoNames d'Arrah, 05/12/2026) : ignoré
         });
       });
       // 02/01/2027 : lieux connus sous un autre nom que leur ville (« île de Pâques » = Hanga Roa, Chili)
@@ -62,6 +63,7 @@
         var g = mots.slice(i, i + l).join(' ');
         if (l === 1 && (vide[g] || g.length < 3 || MOIS.indexOf(g) > -1)) continue;
         // 29/12/2026 : mot courant qui n'est une ville qu'une fois les accents ôtés (« taux de change du yen » → Changé) : ville retenue seulement si écrite telle quelle
+        if (l === 1 && codeSeul[g] && !new RegExp('(^|[^A-Za-z])' + codeSeul[g] + '([^A-Za-z]|$)').test(String(q))) continue;
         if (l === 1 && COURANTS[g] && noms[g] && String(q).toLowerCase().indexOf(String(noms[g][0]).toLowerCase()) < 0) continue;
         if (noms[g] && (l > long || (l === long && poids(noms[g]) > poids(meilleur)))) { meilleur = noms[g]; long = l; break; }
       }
