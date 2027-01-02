@@ -590,3 +590,4 @@ Une entrée par jour (tâche « Amélioration » du matin). Le plus récent en h
 - Rapport du matin (issue 12) : robot Chiffres sans journal (réponse Wikidata coupée → JSONDecodeError → plantage). Corrigé en parallèle par la session de Pablo (commit be8b537) ; ma correction a été abandonnée au profit de la sienne lors du rebase.
 - Chantier du jour : « Que faire en 2 jours à X » (programme jour par jour calculé dans le navigateur, sans stockage). Ajouté aux exemples de la boîte et aux questions fixes du testeur.
 - Deuxième espace : étape 2 (bascule) poussée ce matin par la session de Pablo ; taille à confirmer après la prochaine publication (github.io inaccessible depuis cette tâche).
+- 02/01/2027 11 h 20 (veille) : panne grave « Maní → Man (Côte d'Ivoire) » du contrôle de 07:43 déjà corrigée par le commit d304b90 (08:32) ; contrôle questions relancé à 11:09 : aucun problème.
