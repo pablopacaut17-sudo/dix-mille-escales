@@ -56,8 +56,14 @@ def main():
     ok = absents = ech = 0
     for cc in pays:
         ancien = c.lire(f"feries/{cc}.json")
-        if ancien and not a.demo and (c.maintenant() - datetime.fromisoformat(ancien["date"].replace("Z", "+00:00"))).days < 30:
-            continue
+        if ancien and not a.demo:
+            age = (c.maintenant() - datetime.fromisoformat(ancien["date"].replace("Z", "+00:00"))).days
+            # 02/01/2027 (contrôle « feries » : Ouzbékistan sans 2027, années présentes [2026]) : au changement d'année,
+            # un pays relu en décembre n'avait plus aucun jour de l'année en cours pendant un mois ; on le relit donc
+            # dès qu'il lui manque l'année en cours (au plus une fois tous les 2 jours si la source ne l'a pas encore).
+            a_jour = any(str(j.get("date", "")).startswith(str(an)) for j in ancien.get("jours", []))
+            if age < (30 if a_jour else 2):
+                continue
         jours = []
         for y in (an, an + 1):
             if a.demo and cc in OUTRE_MER:
