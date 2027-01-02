@@ -925,6 +925,17 @@
       return 'Avec des enfants ' + aV(d.nom) + ', ' + cpt(tot, 'idée de sortie recensée', 'idées de sortie recensées') + ' par OpenStreetMap :' + h
         + '<p class="note">Horaires et tarifs à vérifier sur place. ♿ = accessible en fauteuil.</p>' + lien(d, 'faire', 'Voir toutes les activités');
     }
+    // 02/01/2027 (séance de 7 h 15, Regard du voyageur « vacances de neige ») : « stations de ski près de Grenoble ? », « où skier autour
+    // d'Innsbruck ? » : stations de ski de la fiche et des alentours (OpenStreetMap landuse=winter_sports, déjà collectées), 0 octet
+    if (/ (stations? de ski|domaines? skiables?|skier|faire du ski|du ski|pistes? de ski|sports? d hiver|snowboard|ski de fond|ski alpin|luge) /.test(n)) {
+      var sk = (L || []).filter(function (f) { return f.type === 'Station de ski'; }).sort(function (x, y) { return (x.distance_km || 0) - (y.distance_km || 0); });
+      var vu = {}; sk = sk.filter(function (f) { var k = norm(f.nom); if (vu[k]) return false; vu[k] = 1; return true; });
+      if (!sk.length) return 'Aucune station de ski n’est recensée ' + aV(d.nom) + ' ni dans ses alentours par OpenStreetMap' + (d.lat != null && Math.abs(d.lat) < 30 ? ' (ville des tropiques : en dehors des hautes montagnes, il n’y en a presque jamais)' : '') + '.' + lien(d, 'faire', 'Voir les activités');
+      return 'Stations de ski ' + aV(d.nom) + (sk.some(function (f) { return f.rubrique === 'alentours'; }) ? ' et dans ses alentours' : '') + ' d’après OpenStreetMap (' + sk.length + ') :'
+        + liste(sk.slice(0, 10), function (f) { return '<b>' + E(f.nom) + '</b>' + (f.distance_km ? ', à ' + virg(f.distance_km) + ' km' + (f.direction ? ' ' + E(f.direction) : '') : '') + (f.site ? ' · <a href="' + E(f.site) + '" rel="noopener" target="_blank">site</a>' : ''); })
+        + '<p>Pour la neige, demandez « météo ' + aV(d.nom) + ' en février » (climat de la fiche) ; la hauteur de neige et l’ouverture des pistes se lisent sur le site de chaque station.</p>'
+        + '<p class="note">Domaines skiables signalés par les contributeurs d’OpenStreetMap (ODbL) ; distances à vol d’oiseau depuis le centre.</p>' + lien(d, 'faire', 'Voir les activités');
+    }
     // 02/01/2027 (Regard du voyageur : belvédères et coucher de soleil) : « où voir Lisbonne d'en haut ? », « plus belle vue sur Prague »,
     // « où regarder le coucher de soleil à Porto ? » : belvédères de la fiche (OpenStreetMap tourism=viewpoint) + heure du coucher calculée (0 octet)
     if (/ (belvederes?|miradouros?|miradors?|points? de vue|panoramas?|panoramiques?|(plus )?belles? vues?|vue (sur|d ensemble|imprenable)|d en haut|vue de haut|rooftops?|viewpoints?) /.test(n)
@@ -2659,7 +2670,7 @@
             if (pp) { rep.innerHTML = tete + pp + boutonIA(q, d, 1) + '</div>'; return; }
             var cm = commodites(q, d, f);
             if (cm) { rep.innerHTML = tete + cm + boutonIA(q, d, 1) + '</div>'; return; }
-            var th = !f || / (enfants?|famille|gratuite?s?|belvederes?|miradouros?|points? de vue|panoramas?|d en haut|coucher de soleil) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
+            var th = !f || / (enfants?|famille|gratuite?s?|ski|skier|stations? de ski|sports? d hiver|belvederes?|miradouros?|points? de vue|panoramas?|d en haut|coucher de soleil) /.test(' ' + norm(q) + ' ') ? thematique(q, d, L) : '';
             if (th) { rep.innerHTML = tete + th + boutonIA(q, d, 1) + '</div>'; return; }
             if (f) {
               rep.innerHTML = tete + repLieu(f, d) + (/^(Plage|Plage aménagée|Baignade)$/.test(f.type) ? '<div class="q-plage"><p>Conditions en ce moment…</p></div>' : '') + boutonIA(q, d, 1) + '</div>';
