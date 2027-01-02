@@ -1366,6 +1366,44 @@
     else h += '<p>Pâques n’est pas forcément une fête nationale dans ce pays' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' : regardez les jours fériés de la fiche ; les églises de la ville peuvent néanmoins célébrer la Semaine sainte.</p>';
     return h + '<p class="note">Dates calculées par le guide (comput ' + (ortho ? 'julien de l’Église orthodoxe' : 'grégorien') + ') ; jours fériés : fiche du pays (Nager.Date). Horaires et programmes des célébrations à vérifier auprès de l’office de tourisme.</p>' + lien(d);
   }
+  /* 02/01/2027 (séance de 9 h 15, idée nouvelle « Carnavals ») : « quand est le carnaval de Rio en 2027 ? », « Mardi gras à
+     La Nouvelle-Orléans », « Rosenmontag à Cologne » : jours gras calculés depuis Pâques (0 octet), carnavals de la fiche
+     (Wikidata), usages du pays. Les dates propres à un défilé (Nice, Dunkerque…) ne sont jamais devinées. */
+  function carnavalQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !d.nom || !/ (carnaval|carnavals|carnival|karneval|fasching|fastnacht|fasnacht|carnevale|mardi gras|jeudi gras|lundi gras|rosenmontag|weiberfastnacht|mercredi des cendres|apokries|lundi pur) /.test(q)) return '';
+    if (/ (en|de|annee|edition) (1[5-9]\d\d|200\d|201\d|202[0-5]) /.test(q) || / (editions?|historique|derniere fois|annees passees|dates passees) /.test(q)) return '';  // éditions passées : archives des fêtes
+    var ortho = !!PAQ_ORTHO[d.cc], auj = Date.now(), an = +((q.match(/ (20[2-9]\d) /) || [])[1] || 0);
+    var calc = function (y) { return ortho ? paquesOrtho(y) : paquesGreg(y); };
+    if (!an) { an = new Date(auj).getUTCFullYear(); if (calc(an) - 46 * 864e5 < auj) an++; }
+    var P = calc(an), J = function (n) { return dateLongue(new Date(P + n * 864e5).toISOString().slice(0, 10)); };
+    var h = '<p><b>Carnaval ' + an + ' ' + aV(d.nom) + '</b></p>';
+    if (ortho && /^(RU|UA|BY)$/.test(d.cc)) h += '<p>' + E(d.pays) + ' : la fête d’avant le carême orthodoxe est <b>Maslenitsa</b> (semaine des crêpes, « blinis »), du ' + J(-55) + ' au dimanche du Pardon (' + J(-49) + ') ; le carême commence le Lundi pur (' + J(-48) + ').</p>';
+    else if (ortho) h += '<p>' + E(d.pays) + ' : le carnaval orthodoxe' + (/^(GR|CY)$/.test(d.cc) ? ' (Apokries) dure environ trois semaines et' : '') + ' se termine la veille du <b>Lundi pur</b> (' + J(-48) + '), premier jour du carême orthodoxe' + (/^(GR|CY)$/.test(d.cc) ? ', jour férié : pique-niques et cerfs-volants' : '') + '.</p>';
+    else h += '<ul><li>Jeudi gras : ' + J(-52) + '</li><li>Dimanche gras : ' + J(-49) + ' ; lundi gras : ' + J(-48) + '</li><li><b>Mardi gras : ' + J(-47) + '</b>, point culminant de la plupart des carnavals</li><li>Mercredi des Cendres : ' + J(-46) + ' (fin du carnaval, début du carême)</li></ul>';
+    var notes = {
+      BR: 'Au Brésil, le carnaval occupe le pays du vendredi (' + J(-51) + ') au Mercredi des Cendres à midi : défilés des écoles de samba, « blocos » dans les rues, beaucoup de bureaux fermés le lundi et le mardi. Hôtels et vols très chers : réservez des mois à l’avance.',
+      DE: 'En Allemagne, les jours forts vont du Weiberfastnacht (jeudi gras) au Mardi gras, avec les grands défilés du Rosenmontag (lundi gras), surtout en Rhénanie (Cologne, Düsseldorf, Mayence).',
+      AT: 'En Autriche, le Fasching se termine le Mardi gras, après la saison des bals.',
+      CH: 'En Suisse, à Bâle, la Fasnacht commence le lundi qui suit le Mercredi des Cendres (' + J(-41) + ', à 4 h du matin, « Morgestraich ») et dure trois jours ; à Lucerne, elle va du jeudi gras au Mardi gras.',
+      IT: 'En Italie, le Carnevale se termine le Mardi gras (à Venise, les festivités durent environ deux semaines avant) ; à Milan, selon le rite ambrosien, il se prolonge jusqu’au samedi suivant (' + J(-43) + ').',
+      BE: 'En Belgique, le carnaval de Binche culmine le Mardi gras avec les Gilles ; d’autres carnavals wallons ont lieu pendant le carême.',
+      FR: 'En France, chaque carnaval (Nice, Dunkerque, Granville, Limoux…) a ses propres dates, souvent entre janvier et mars : consultez le programme de la ville ou de l’office de tourisme.',
+      US: 'Aux États-Unis, Mardi gras est surtout fêté en Louisiane (La Nouvelle-Orléans) et sur la côte du golfe du Mexique : défilés pendant les deux semaines qui précèdent.',
+      TT: 'À Trinité-et-Tobago, les deux grands jours sont le lundi et le Mardi gras (J’ouvert à l’aube du lundi).',
+      ES: 'En Espagne, les carnavals les plus connus (Cadix, Santa Cruz de Tenerife) culminent autour du Mardi gras et débordent souvent sur le week-end suivant.',
+      GB: 'Au Royaume-Uni, le Mardi gras est surtout le « Pancake Day » (jour des crêpes) ; le grand carnaval de Londres, à Notting Hill, a lieu fin août, pendant le week-end du lundi férié d’août (' + (function () { var x = new Date(Date.UTC(an, 7, 31)); x.setUTCDate(31 - ((x.getUTCDay() + 6) % 7)); return dateLongue(x.toISOString().slice(0, 10)); })() + ' en ' + an + ').',
+      PT: 'Au Portugal, le Mardi gras (Entrudo) est souvent chômé ; défilés à Torres Vedras, Ovar, Loulé et à Madère.'
+    };
+    if (notes[d.cc]) h += '<p>' + notes[d.cc] + '</p>';
+    else if (!ortho && !PAQ_SEMANA[d.cc] && !PAQ_CHRET[d.cc]) h += '<p>Le carnaval n’est pas une grande tradition dans ce pays' + (d.pays ? ' (' + E(d.pays) + ')' : '') + ' : ces dates comptent surtout pour les communautés chrétiennes et les fêtes organisées par quelques quartiers ou établissements.</p>';
+    var ca = (d.fetes_hist || []).filter(function (f) { return f && f[0] && / (carnaval|carnival|karneval|fasching|fastnacht|fasnacht|carnevale|mardi gras) /.test(' ' + norm(f[0]) + ' '); });
+    var ag = (d.agenda || []).filter(function (x) { return x && x[0] && / (carnaval|mardi gras) /.test(' ' + norm(x[0]) + ' '); });
+    if (ca.length) h += '<p>Carnavals liés à ' + E(d.nom) + ' dans Wikidata : ' + ca.slice(0, 5).map(function (f) { return '<b>' + E(f[0]) + '</b>'; }).join(', ') + '.</p>';
+    if (ag.length) h += '<p>Annoncés par les offices de tourisme (DATAtourisme) :</p>' + liste(ag.slice(0, 6), function (x) { return '<b>' + E(x[0]) + '</b>' + (x[1] ? ' · ' + (x[2] && x[2] !== x[1] ? 'du ' + dateLongue(x[1]) + ' au ' + dateLongue(x[2]) : 'le ' + dateLongue(x[1])) : ''); });
+    h += '<p>Pendant un grand carnaval : hébergements plus chers et vite complets, rues fermées à la circulation, transports chargés ; gardez papiers et argent dans une poche fermée dans la foule.</p>';
+    return h + '<p class="note">Jours gras calculés par le guide à partir de la date de Pâques' + (ortho ? ' orthodoxe' : '') + ' ; le programme de chaque carnaval est publié par la ville : à vérifier avant de partir.</p>' + lien(d);
+  }
   function dernierJourQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (/ (plu|pleuvoir|pleut|neige|neige|temps|meteo|fait il|faisait il) /.test(q) && !/ (je pars|on part|nous partons|avant (mon|notre|le) (depart|vol|avion|train)) /.test(q)) return '';  // « a-t-il plu ces derniers jours à Lyon ? » = archives météo (testeur, 01/01/2027, 19 h 15)
@@ -2643,6 +2681,8 @@
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
             var pqq = paquesQ(q, d);  // Pâques et Semaine sainte (02/01/2027, séance de 9 h 15)
             if (pqq) { rep.innerHTML = tete + pqq + boutonIA(q, d, 1) + '</div>'; return; }
+            var cvq = carnavalQ(q, d);  // carnavals et jours gras (02/01/2027, séance de 9 h 15)
+            if (cvq) { rep.innerHTML = tete + cvq + boutonIA(q, d, 1) + '</div>'; return; }
             var sdq = soldesQ(q, d);  // dates officielles des soldes (02/01/2027, séance de 7 h 15)
             if (sdq) { rep.innerHTML = tete + sdq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
