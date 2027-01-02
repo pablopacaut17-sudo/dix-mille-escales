@@ -1,0 +1,19 @@
+{
+ "date": "2027-01-01T15:23:52+00:00",
+ "essai": true,
+ "etat": "essai (rien poussé)",
+ "fichiers_avant": 1996,
+ "retires": 146,
+ "gardes_recents_ou_absents": 384,
+ "par_theme": {
+  "datatourisme": 32,
+  "encyclopedie": 16,
+  "guides": 16,
+  "histoires": 32,
+  "liens": 16,
+  "notoriete": 2,
+  "photos": 16,
+  "redaction": 16
+ },
+ "ancien_commit": "82c1bcb2429c7240c4ef178dfc0a9266f6e3fb62"
+}

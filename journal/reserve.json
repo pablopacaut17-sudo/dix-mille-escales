@@ -1,0 +1,136 @@
+{
+ "date": "2027-01-02T09:43:04+00:00",
+ "identique": true,
+ "themes": {
+  "datatourisme": {
+   "depot": 3,
+   "source": 289,
+   "copie": 289,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "notoriete": {
+   "depot": 4,
+   "source": 13,
+   "copie": 13,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "incontournables": {
+   "depot": 4,
+   "source": 101,
+   "copie": 101,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "encyclopedie": {
+   "depot": 5,
+   "source": 38,
+   "copie": 38,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "histoires": {
+   "depot": 5,
+   "source": 39,
+   "copie": 39,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "guides": {
+   "depot": 5,
+   "source": 18,
+   "copie": 18,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "redaction": {
+   "depot": 6,
+   "source": 56,
+   "copie": 56,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "photos": {
+   "depot": 6,
+   "source": 17,
+   "copie": 17,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  },
+  "liens": {
+   "depot": 6,
+   "source": 19,
+   "copie": 19,
+   "manque": 0,
+   "exemples_manquants": [],
+   "differents": 0,
+   "index_identique": true,
+   "identique": true
+  }
+ },
+ "jours_identiques_de_suite": 1,
+ "jours_requis": 2,
+ "pret_a_retirer": false,
+ "copies": {
+  "3": "2027-01-02T09:29:39Z",
+  "4": "2027-01-02T09:30:01Z",
+  "5": "2027-01-02T09:29:47Z",
+  "6": "2027-01-01T13:15:10Z"
+ },
+ "historique": [
+  {
+   "jour": "2027-01-01",
+   "heure": "15:20",
+   "identique": true,
+   "apres_copie": false,
+   "themes_identiques": 9,
+   "themes": 9,
+   "copies": {
+    "3": "2027-01-01T13:15:01Z",
+    "4": "2027-01-01T13:15:02Z",
+    "5": "2027-01-01T13:15:07Z",
+    "6": "2027-01-01T13:15:10Z"
+   }
+  },
+  {
+   "jour": "2027-01-02",
+   "heure": "09:43",
+   "identique": true,
+   "apres_copie": true,
+   "themes_identiques": 9,
+   "themes": 9,
+   "copies": {
+    "3": "2027-01-02T09:29:39Z",
+    "4": "2027-01-02T09:30:01Z",
+    "5": "2027-01-02T09:29:47Z",
+    "6": "2027-01-01T13:15:10Z"
+   }
+  }
+ ],
+ "note": "Copie des 9 thèmes lourds dans dix-mille-escales-donnees-3…6 (branche archives). Retrait de la branche archives d'ici seulement quand pret_a_retirer est vrai (deux passages nocturnes identiques de suite)."
+}
