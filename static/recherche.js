@@ -223,6 +223,8 @@
     if (vc && !question && / (dernier jour|derniere journee|jour du depart|depart|je pars|check out) /.test(t) && !/ (premier|arrivee|train de nuit|trains? de nuit) /.test(t)) rub.unshift({ t: 'question', q: 'dernier jour à ' + vc.n + ' avant le départ, que faire ?', label: '🧳 Dernier jour à ' + vc.n, sub: vc.p + ' · bagages, aéroport, derniers achats' });
     // 02/01/2027 : « cimetière Paris », « tombe Vienne », « qui est enterré à Prague » → la boîte (Wikidata, lieu de sépulture)
     if (vc && !question && / (cimetieres?|tombes?|tombeaux?|enterres?|enterrees?|inhumes?|necropoles?|mausolees?|sepultures?|lieux? de memoire) /.test(t)) rub.unshift({ t: 'question', q: 'qui est enterré à ' + vc.n + ' ?', label: '🪦 Cimetières et lieux de mémoire à ' + vc.n, sub: vc.p + ' · personnalités qui y reposent' });
+    // 02/01/2027 (séance de 7 h 15) : « soldes Paris » → la boîte (dates officielles)
+    if (vc && !question && / (soldes|black friday) /.test(t)) rub.unshift({ t: 'question', q: 'quand sont les soldes à ' + vc.n + ' ?', label: '🛍️ Soldes à ' + vc.n, sub: vc.p + ' · dates officielles' });
     // 02/01/2027 (séance de 7 h 15) : « ski Grenoble », « station de ski Innsbruck » → la boîte (stations OpenStreetMap de la fiche et des alentours)
     if (vc && !question && / (ski|skier|stations? de ski|sports? d hiver|snowboard) /.test(t)) rub.unshift({ t: 'question', q: 'stations de ski près de ' + vc.n + ' ?', label: '⛷️ Stations de ski autour de ' + vc.n, sub: vc.p + ' · domaines skiables proches' });
     // 02/01/2027 (séance de 7 h 15) : « marché de Noël Strasbourg », « weihnachtsmarkt Vienne » → la boîte (marchés de la fiche, date de l'Avent)

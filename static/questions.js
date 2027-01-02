@@ -1224,6 +1224,27 @@
   // 01/01/2027 (Regard du voyageur, idée « Jour de repos hebdomadaire ») : jours du week-end du pays d'après les données CLDR
   // intégrées au navigateur (Intl.Locale weekInfo : vendredi-samedi en Arabie saoudite, dimanche seul en Inde…) ; 0 octet.
   // 01/01/2027 (3e séance) : shabbat en Israël (transports arrêtés du vendredi soir au samedi soir).
+  /* 02/01/2027 (séance de 7 h 15, Regard du voyageur « soldes ») : « quand sont les soldes à Paris ? », « soldes d'hiver 2027 à Lyon » :
+     dates officielles vérifiées (economie.gouv.fr et service-public.gouv.fr, 23/12/2026 ; arrêté du 22/12/2026 : 5 semaines en 2027),
+     table à compléter chaque année comme FETES_INDE ; ailleurs, réponse honnête (pas de dates légales relevées). 0 octet. */
+  var SOLDES_FR = {
+    '2027-hiver': {deb: '2027-01-06', fin: '2027-02-09', note: 'durée portée exceptionnellement à 5 semaines par l’arrêté du 22 décembre 2026 ; Meurthe-et-Moselle, Meuse, Moselle et Vosges : du 2 janvier au 5 février 2027'}
+  };
+  var SOLDES_OM = {GP: ['du 2 janvier au 5 février 2027', 'Guadeloupe'], PM: ['du 20 janvier au 23 février 2027', 'Saint-Pierre-et-Miquelon'], BL: ['du 1er mai au 4 juin 2027', 'Saint-Barthélemy'], MF: ['du 1er mai au 4 juin 2027', 'Saint-Martin'], RE: ['soldes d’été du 6 février au 12 mars 2027, soldes d’hiver du 4 septembre au 1er octobre 2027', 'La Réunion']};
+  function soldesQ(q0, d) {
+    var q = ' ' + norm(q0) + ' ';
+    if (!d || !d.nom || !/ (soldes|periode des soldes|black friday|rebajas|saldi|sales season|winter sales|summer sales|sommerschlussverkauf|winterschlussverkauf) /.test(q)) return '';
+    var src = '<p class="note">Source : <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027" rel="noopener" target="_blank">economie.gouv.fr</a> et service-public.gouv.fr (dates fixées par l’article L. 310-3 du code de commerce et l’arrêté du 27 mai 2019). Les ventes en ligne suivent les dates nationales.</p>';
+    if (SOLDES_OM[d.cc]) return '<p><b>Soldes ' + aV(d.nom) + '</b> (' + SOLDES_OM[d.cc][1] + ') : ' + SOLDES_OM[d.cc][0] + ' (dates propres au territoire).</p>' + src;
+    if (d.cc === 'FR' || d.cc === 'MQ' || d.cc === 'GF' || d.cc === 'YT') {
+      var auj = new Date().toISOString().slice(0, 10), h = SOLDES_FR['2027-hiver'];
+      if (d.cc !== 'FR') return '<p>Les dates des soldes ' + aV(d.nom) + ' sont fixées localement par la préfecture ; celles de 2027 ne sont pas encore dans le guide. Pour la métropole : du ' + dateLongue(h.deb) + ' au ' + dateLongue(h.fin) + '.</p>' + src;
+      var etat = auj < h.deb ? 'commencent le' : auj <= h.fin ? 'ont commencé le' : 'ont eu lieu du';
+      return '<p><b>Soldes d’hiver 2027 ' + aV(d.nom) + '</b> : elles ' + etat + ' <b>mercredi ' + dateLongue(h.deb) + ' à 8 h</b>' + (auj > h.fin ? '' : ' et durent jusqu’au <b>mardi ' + dateLongue(h.fin) + '</b> inclus') + (auj > h.fin ? ' au ' + dateLongue(h.fin) : '') + '.</p>'
+        + '<p>À noter : ' + h.note + '. Les soldes d’été commencent en général fin juin (dates 2027 publiées au printemps). Hors soldes, un commerçant ne peut pas annoncer de « soldes », seulement des promotions.</p>' + src;
+    }
+    return 'Le guide ne connaît pas de dates de soldes fixées par la loi dans ce pays (' + E(d.pays) + ') : dans beaucoup de pays, chaque enseigne choisit ses dates (souvent après Noël et en juillet). Renseignez-vous auprès de l’office de tourisme ' + deV(d.nom) + '.' + lien(d);
+  }
   function reposQ(q0, d) {
     var q = ' ' + norm(q0) + ' ';
     if (!/ (shabbat|shabbath|chabbat|sabbat|jours? de repos|jour de conge hebdomadaire|repos hebdomadaire|semaine de travail|quels? jours? (est|sont|c est|tombe) (le )?week ?end|week ?end (est|tombe|c est) (quel|le vendredi|le samedi|le jeudi)|le week ?end (au|en|a|aux) [a-z]+ (est|c est|tombe)) /.test(q) || !d.cc) return '';
@@ -2566,6 +2587,8 @@
             if (nlq) { rep.innerHTML = tete + nlq + boutonIA(q, d, 1) + '</div>'; return; }
             var djq = dernierJourQ(q, d);  // « je pars demain de Lisbonne, que faire ? » (01/01/2027, séance du soir)
             if (djq) { rep.innerHTML = tete + djq + boutonIA(q, d, 1) + '</div>'; return; }
+            var sdq = soldesQ(q, d);  // dates officielles des soldes (02/01/2027, séance de 7 h 15)
+            if (sdq) { rep.innerHTML = tete + sdq + boutonIA(q, d, 1) + '</div>'; return; }
             var rpq = reposQ(q, d);  // jours du week-end du pays (01/01/2027), avant « que faire ce week-end »
             if (rpq) { rep.innerHTML = tete + rpq + boutonIA(q, d, 1) + '</div>'; return; }
             var vq0 = visiteQ(q, null, null);
